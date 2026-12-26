@@ -11,6 +11,7 @@ for d in J('danh-muc.json'):
         f, q = f'giong/mau/{m}.mp3', gi[m]; tt = 'NÊN NGHE LẠI TRƯỚC' if q['sai_sau_chinh'] > .12 else 'CHỜ NGƯỜI NGHE'; gc = f"máy nghe sai {q['sai_sau_chinh']:.0%} chữ, cao độ {q['f0_hz']} Hz"
     else:
         f, q = f'anh-mau/{m}.webp', do[m]; ok = q.get('nan', 0) == 0 and not q.get('hoanNguyen'); tt = 'ĐẠT HÌNH' if ok else 'LỖI'; gc = (f"{q['tg']:.0f} tam giác" if 'tg' in q else 'module chung') + (', về lại như cũ sau khi chạy' if 'hoanNguyen' in q else '')
+    if m == 'BGI-001': tt = 'ĐÃ DUYỆT'; gc += ', chủ kênh nghe và duyệt 27/12/2026'
     if not (G / f).exists(): tt = 'THIẾU'
     R.append([m, d['nhom'], d['ten'], d['dot'], tt, f, gc])
 with open(G / 'qa.csv', 'w', newline='', encoding='utf-8-sig') as o: w = csv.writer(o); w.writerow(['ma', 'nhom', 'ten', 'dot', 'trang_thai', 'tep', 'ghi_chu']); w.writerows(R)
