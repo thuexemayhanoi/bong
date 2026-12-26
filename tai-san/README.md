@@ -23,7 +23,7 @@ Ngoài 700 mã còn có **25 giọng mang từ `xalo2097`** ở `giong/xalo/`: `
 - Hình: khối gọt cạnh, tô ba bậc, bóng chấm bi, viền màu; Bi là nhựa bo tròn bóng mượt.
 - Hiệu ứng: giấy cắt, ruy băng, nơ. Chuyển cảnh bằng cái nơ nở ra.
 - Tiếng: đàn tranh, t'rưng, sáo, đàn môi, mõ, nhịp nhanh; Bi dùng lofi.
-- Giọng: nữ, ba phương án cho Bông (BGI-001, 002, 003).
+- Giọng: nữ. MC chính của Bông là Trúc Ly (BGI-001), đã chốt; xem `AGENTS.md`.
 
 Kho này không chép mã, hình hay tiếng nào từ kho Bi.
 

@@ -1,12 +1,12 @@
 {
  "BGI-001": {
-  "sai_loi": 0.022,
-  "chu_giay": 4.37,
-  "seed": 152,
-  "sai_sau_chinh": 0.043,
-  "f0_hz": 281,
-  "len_xuong_nua_cung": 3.47,
-  "giay": 5.92
+  "sai_loi": 0.098,
+  "chu_giay": 4.57,
+  "seed": 101,
+  "sai_sau_chinh": 0.12,
+  "f0_hz": 255,
+  "len_xuong_nua_cung": 3.29,
+  "giay": 6.46
  },
  "BGI-002": {
   "sai_loi": 0.054,
