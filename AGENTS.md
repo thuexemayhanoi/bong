@@ -6,6 +6,7 @@
 
 - Người kể duy nhất của kênh là **Bông, 13 tuổi, nữ**, xưng "tớ" hoặc "Bông".
 - Giọng: **Trúc Ly**, mã `BGI-001` trong `tai-san/giong/giong.json`. Không đổi giọng, không pha thêm giọng khác, không đổi cao độ hay tốc độ nếu chủ kênh chưa duyệt.
+- Tốc độ và mẫu đã được chủ kênh nghe và duyệt ngày 27/12/2026 (`nhanh` = 1.05, `cao` = 1.02).
 - Mẫu chuẩn để so: `tai-san/giong/mau/bong-truc-ly-chot.mp3`.
 - Đọc lời: `python cong-cu/giong.py doc loi.json <thư mục ra>` với `"giong": "BGI-001"`.
 - `BGI-002`, `BGI-003` là phương án cũ, không dùng cho Bông.
