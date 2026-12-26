@@ -1,0 +1,177 @@
+"""Dịch kịch bản thành bảng dựng phim:  python3 xuong/dich.py phim/tap-001 <thư mục tạm>
+Chưa có giọng: ra loi.txt và phim.json với giờ ước lượng. Có giong.flac + giong.json: canh từng cảnh theo giọng thật, ra thêm phu-de.srt, seo.json.
+Cú pháp: xuong/README.md. Cách gộp cụm đọc và canh chữ theo quãng lặng lấy từ xưởng của kênh Bi (cùng chủ), phần còn lại viết riêng cho Bông."""
+import json, math, pathlib, re, sys
+G = pathlib.Path(__file__).resolve().parent.parent; K = G / 'tai-san'; DM = {d['ma']: d['ten'] for d in json.loads((K / 'danh-muc.json').read_text('utf8'))}; FPS = 24
+js = lambda f, a: (lambda s: set(re.findall(r"(?:^|[,{]\s*)'([^']+)':", s[s.index(a):s.index('\n};', s.index(a)) if '\n};' in s[s.index(a):] and a != 'BIEUCAM={' else s.index('};', s.index(a))], re.M)))((K / 'kho' / f).read_text('utf8'))
+DIEN, MAT = js('dien.js', 'DONGTAC={'), js('nguoi.js', 'BIEUCAM={')
+VAI = dict(BONG=1, BI=2, ME=3, BO=4, ONG=5, BA=6, ONGN=7, BAN=8, COM=9, TEO=10, DUY=11, MIT=12, THAY=17, CO=18, HT=19, BV=20)
+PX = {'PX-1': 'Phố nhà ống', 'PX-2': 'Phố nhà ống ban đêm', 'PX-3': 'Phố nhà ống dãy khác', 'PX-4': 'Làng quê mái ngói'}
+CHO = {1: [(0, 0)], 2: [(-.42, 0), (.42, 0)], 3: [(-.72, 0), (0, -.35), (.72, 0)], 4: [(-.78, .1), (-.28, -.45), (.28, .1), (.78, -.45)], 5: [(-.95, 0), (-.48, -.5), (0, .1), (.48, -.5), (.95, 0)]}
+NHAC = dict(mo=31, vd=1, rac=2, nguy=37, buon=44, nghi=42, giai=3, ket=48, lat=49, chao=50)  # 1, 2, 3 = bài của nhóm chủ đề
+NHOM = ['Tủ đồ phép thuật', 'Nhà Bông', 'Sân trường', 'Ăn gì hôm nay', 'Hội thú cưng', 'Công nghệ dở khóc dở cười', 'Phố xá kỳ quặc', 'Thi đấu mà như diễn hài', 'Cổ tích bị lỗi', 'Vũ trụ xàm xí']
+THUOC = {'di', 'nhay', 'run', 'xoay', 'to', 'nho', 'roi', 'nang', 'lo', 'm2', 'd2', 'cham', 'noi', 'lat'}
+class Loi(Exception): pass
+def mon(t):
+    m = re.match(r'^("[^"]+"|[=%&*]?(?:[A-ZĐ]+-?\d+|[A-ZĐ]+|\d+)(?::\d+)?)', t)
+    if not m: raise Loi(f'không hiểu: {t}')
+    ten, con, o = m[1], t[m.end():], {'f': {}}
+    for a, v in re.findall(r'\^([a-zA-Z]+\d?)(?:=([^\^]+?))?(?=\^|@|$)', con):
+        if a not in THUOC: raise Loi(f'thuộc tính lạ ^{a}')
+        v = v.replace('_', ' ') if v else True
+        if a == 'm2' and v not in MAT or a == 'd2' and v not in DIEN: raise Loi(f'không có nét mặt/động tác: {v}')
+        o['f'][a] = v if a in ('m2', 'd2') or v is True else float(v)
+    con = re.sub(r'\^[^@^]+', '', con); u = re.search(r'\((-?[\d.]+)(?:>(-?[\d.]+))?\)', con)
+    if u: o['u'] = [float(u[1]), float(u[2] or u[1])]; con = con.replace(u[0], '')
+    v = re.search(r'@(-?[\d.]*)(?:,(-?[\d.]*))?(?:,(-?[\d.]+))?', con)
+    if v: o['x'], o['z'], o['r'] = float(v[1] or 0), float(v[2] or 0), float(v[3]) if v[3] else None; con = con.replace(v[0], '')
+    for k, c in (('k', r'\*([\d.]+)'), ('y', r'/(-?[\d.]+)')):
+        q = re.search(c, con)
+        if q: o[k] = float(q[1]); con = con.replace(q[0], '')
+    dt = [a.replace('_', ' ') for a in con.split('.') if a]
+    if ten[0] == '"': o |= dict(loai='chu', ten=ten[1:-1].replace('_', ' '))
+    elif ten[0] in '=%&*':
+        ma = ten[1:]; ma = ma if '-' in ma else {'=': 'BDC-', '%': 'BSV-', '&': 'BLU-', '*': 'BFX-'}[ten[0]] + ma.zfill(3)
+        if ma not in DM: raise Loi(f'không có mã {ma}')
+        o |= dict(loai={'=': 'vat', '%': 'con', '&': 'coche', '*': 'fx'}[ten[0]], ma=ma)
+    else:
+        a, _, mac = ten.partition(':'); so = VAI.get(a) or (int(a[1:]) if re.fullmatch(r'N\d+', a) else 0)
+        if not so or f'BNV-{so:03}' not in DM: raise Loi(f'không có vai: {a}')
+        o |= dict(loai='nv', ma=f'{so:03}', mac=mac.zfill(3) if mac else None, bong=a == 'BONG')
+        for d in dt:
+            if d == 'noi': o['f']['noi'] = True
+            elif d in DIEN: o['d'] = d
+            elif d in MAT: o['m'] = d
+            else: raise Loi(f'không có động tác hoặc nét mặt: {d}')
+    return o
+def doc(f):
+    D, C, doan, canh = {}, [], 'mo', None
+    for n, l in enumerate(pathlib.Path(f).read_text('utf8').splitlines(), 1):
+        l = l.strip()
+        if not l or l.startswith('//'): continue
+        if '|' not in l:
+            if l[0] == '#':
+                doan = l[1:].strip()
+                if doan not in NHAC: raise SystemExit(f'dòng {n}: đoạn lạ {doan}, chỉ dùng {" ".join(NHAC)}')
+            else: k, v = re.sub(r'\s+//.*$', '', l).split(':', 1); D[k.strip()] = v.strip()
+            continue
+        try:
+            a, b, c = [s.strip() for s in (l.split('|') + [''])[:3]]; q = dict(doan=doan, may='trung', mv='', giu=0.)
+            for t in a.split():
+                m = re.fullmatch(r'(rong|trung|can|thap|cao)([-+<>!]*)', t)
+                if m: q['may'], q['mv'] = m[1], m[2]; continue
+                ma, _, neo = t.partition('@')
+                if ma not in PX and not (ma in DM and ma.startswith('BBC')): raise Loi(f'bối cảnh hoặc góc máy lạ: {t}')
+                canh = dict(ma=ma, neo=[float(x or 0) for x in neo.split(',')] if neo else None)
+            if not canh: raise Loi('cảnh đầu chưa có bối cảnh')
+            q['canh'] = canh; q['mon'] = [mon(t) for t in re.findall(r'"[^"]+"\S*|\S+', b)]
+            q['tieng'] = [[m[0], float(m[1] or 0), float(m[2] or 0)] for m in re.findall(r'~((?:BAT|TT)-\d+(?:-\d)?|NBG-\d+)(?:@([\d.]+))?(?::(-?\d+))?', c)]; c = re.sub(r'~(?:BAT|TT|NBG)-[\d-]+(@[\d.]+)?(:-?\d+)?', '', c)
+            for m, *_ in q['tieng']:
+                tep = {'B': f'am/tep/{m}.ogg', 'N': f'nhac/tep/{m}.ogg', 'T': f'am/thu/{m if m.count("-") > 1 else m + "-1"}.ogg'}[m[0]]
+                if not (K / tep).exists(): raise Loi(f'không có tiếng {m}')
+            g = re.search(r'\+([\d.]+)s', c); q['giu'] = float(g[1]) if g else 0.; c = re.sub(r'\+[\d.]+s', '', c); h = re.search(r'!!(.+)$', c); q['nhan'] = h[1].strip() if h else None; q['loi'] = re.sub(r'\s+', ' ', re.sub(r'!!.+$', '', c)).strip()
+            if not q['loi'] and not q['giu']: raise Loi('cảnh không có lời thì phải ghi thời gian, ví dụ +1.2s')
+            tu = [o for o in q['mon'] if 'x' not in o and o['loai'] == 'nv']; S = CHO.get(len(tu)) or [(-1.1 + 2.2 * i / max(1, len(tu) - 1), -.45 * (i % 2)) for i in range(len(tu))]
+            for o, (x, z) in zip(tu, S): o['x'], o['z'] = x, z
+            for o in q['mon']: o.setdefault('x', 0.); o.setdefault('z', 0.); o['r'] = o.get('r') if o.get('r') is not None else (round(-o['x'] * 18, 1) if o['loai'] in ('nv', 'con') else 0)
+            C.append(q)
+        except (Loi, ValueError) as e: raise SystemExit(f'{f} dòng {n}: {e}\n  {l}')
+    return D, C
+am = lambda s: re.search(r'[^\W\d_]|\d', s); sach = lambda s: s.replace('*', '')
+def cum(C):
+    """gộp cảnh thành cụm đọc: hết câu thì cắt"""
+    R, a = [], []
+    for i, q in enumerate(C):
+        if not q['loi']:
+            if a: R.append(a); a = []
+            continue
+        a.append(i); s = ' '.join(sach(C[j]['loi']) for j in a); cuoi = i + 1 == len(C)
+        if cuoi or q['giu'] or re.search(r'[.!?…]["”]?$', q['loi']) and (len(s) > 80 or C[i + 1]['doan'] != q['doan']): R.append(a); a = []
+    return R
+def canh_giong(C, R, d):
+    import numpy as np, soundfile as sf
+    x, sr = sf.read(d / 'giong.flac'); M = json.loads((d / 'giong.json').read_text('utf8')); h = sr // 100; vt = {a[0]: k for k, a in enumerate(R)}; t, dat, i = .12, [], 0
+    if len(M) != len(R): raise SystemExit('kịch bản đã đổi so với giọng: đọc lại giọng')
+    while i < len(C):
+        if i not in vt: C[i]['bd'] = t; C[i]['tu'] = []; t += C[i]['giu']; i += 1; continue
+        a = R[vt[i]]; m = M[vt[i]]; y = x[int(m['a'] * sr):int(m['b'] * sr)]; n = len(y) // h; e = 20 * np.log10(np.sqrt((y[:n * h].reshape(n, h) ** 2).mean(1)) + 1e-6); im = e < e.max() - 26; P, u = [], 0
+        while u < n:
+            v = u
+            while v < n and im[v] == im[u]: v += 1
+            if im[u] and v - u >= 5 and u > 8 and v < n - 6: P.append((u / 100, v / 100))
+            u = v
+        W = [w for k in a for w in sach(C[k]['loi']).split() if am(w)]; dai = n / 100; moc = [(0, 0., 0.)]; dung = []
+        for k in [j + 1 for j, w in enumerate(W[:-1]) if re.search(r'[,.!?:;…]["”]?$', w)]:
+            du = k / len(W) * dai; U = [p for p in P if p not in dung and p[0] > moc[-1][2] and abs((p[0] + p[1]) / 2 - du) < .8]
+            if U: p = max(U, key=lambda p: (p[1] - p[0]) * 1.5 - .3 * abs((p[0] + p[1]) / 2 - du)); dung.append(p); moc.append((k, *p))
+        moc.append((len(W), dai, dai)); bd, kt = [0.] * len(W), [0.] * len(W)
+        for (k0, _, s0), (k1, e1, _) in zip(moc, moc[1:]):
+            for j in range(k0, k1): bd[j] = s0 + (e1 - s0) * (j - k0) / (k1 - k0); kt[j] = s0 + (e1 - s0) * (j + 1 - k0) / (k1 - k0)
+        dat.append([round(t, 3), m['a'], m['b']]); j = 0
+        for k in a: w = [z for z in C[k]['loi'].split() if am(z)]; C[k]['tu'] = [(z, t + bd[j + r], t + kt[j + r]) for r, z in enumerate(w)]; C[k]['bd'] = C[k]['tu'][0][1] if w else t; j += len(w)
+        t += dai + .22 + C[a[-1]]['giu']; i = a[-1] + 1
+    return dat, t
+def uoc(C):
+    t = .12
+    for q in C:
+        w = [z for z in q['loi'].split() if am(z)]; q['bd'] = t; q['tu'] = [(z, t + j * .2, t + j * .2 + .2) for j, z in enumerate(w)]; t += len(w) * .2 + q['giu'] + (.22 if re.search(r'[.!?…]$', q['loi']) else .05)
+    return [], t
+def phu_de(C):
+    R = []
+    for q in C:
+        do, g = False, []
+        for w, a, b in q['tu']:
+            mo = w.lstrip('"“(').startswith('*'); d = do or mo or '*' in w; dong = bool(re.search(r'\*[,.!?:;…"”]*$', w)) and (w.count('*') > 1 or do); do = (do or mo) and not dong; g.append([w.replace('*', ''), int(d), a, b])
+        while g:
+            n = ky = 0
+            while n < len(g) and ky + len(g[n][0]) <= 30:
+                ky += len(g[n][0]) + 1; n += 1
+                if n > 2 and re.search(r'[,.!?:;…]["”]?$', g[n - 1][0]): break
+            n = max(1, n); n = len(g) if len(g) - n == 1 else n; k = g[:n]; g = g[n:]; R.append(dict(t=round(k[0][2] - .03, 3), het=round(k[-1][3] + .35, 3), chu=[[a[0], a[1]] for a in k]))
+    for a, b in zip(R, R[1:]): a['het'] = min(a['het'], b['t'])
+    return R
+def tieng(C):
+    """đặt tiếng: do kịch bản ghi, theo hiệu ứng, theo động tác và lúc đổi cảnh; tối đa khoảng 3 tiếng mỗi 2,5 giây"""
+    FX = {'BFX-003': 57, 'BFX-005': 39, 'BFX-010': 57, 'BFX-011': 44, 'BFX-013': 31, 'BFX-014': 23, 'BFX-015': 34, 'BFX-016': 35, 'BFX-018': 54, 'BFX-036': 25}; DT = {'Vỗ tay': 72, 'Chạy': 70, 'Chạy tại chỗ': 70, 'Phản ứng giật mình': 26, 'Ngã ngồi toon': 31, 'Trượt chân toon': 41, 'Nhảy': 26}; T = []
+    for i, q in enumerate(C):
+        a = q['t']
+        for m, t, d in q['tieng']: T.append((9, a + t, m, d))
+        if i and q['canh']['ma'] != C[i - 1]['canh']['ma']: T.append((5, a - .22, 'NBG-053' if q['wipe'] else f'BAT-{28 + i % 2:03}', -5))
+        for o in q['mon']:
+            if o['loai'] == 'fx' and o['ma'] in FX: T.append((4, a + .1, f'BAT-{FX[o["ma"]]:03}', -4))
+            if o['loai'] == 'nv' and o.get('d') in DT: T.append((2, a + .08, f'BAT-{DT[o["d"]]:03}', -9))
+            if o['loai'] == 'chu' or 'to' in o['f']: T.append((4, a + .05, 'BAT-057', -4))
+            if 'roi' in o['f']: T.append((4, a + .35, 'BAT-032', -3))
+        if q['nhan']: T.append((5, a + .06, 'BAT-023', -2))
+    R, cu = [], {}
+    for u, t, m, d in sorted(T, key=lambda r: (-r[0], r[1])):
+        if u < 9 and (any(abs(t - r[0]) < .16 for r in R) or sum(abs(t - r[0]) < 1.25 for r in R) >= 3 or any(abs(t - c) < 2.5 for c in cu.get(m, []))): continue
+        R.append([round(max(0, t), 3), m, d]); cu.setdefault(m, []).append(t)
+    return sorted(R)
+def srt(C, dai):
+    S, cu = [], []; W = [(w.replace('*', ''), a, b) for q in C for w, a, b in q['tu']]; g = lambda t: '{:02d}:{:02d}:{:02d},{:03d}'.format(int(t // 3600), int(t // 60 % 60), int(t % 60), int(round(t % 1 * 1000)) % 1000)
+    for i, w in enumerate(W):
+        cu.append(w); s = ' '.join(x[0] for x in cu)
+        if i + 1 == len(W) or re.search(r'[.!?…]["”]?$', w[0]) and len(s) > 14 or re.search(r'[,;:]$', w[0]) and len(s) > 34 or len(s) > 66: S.append([cu[0][1], w[2] + .25, s]); cu = []
+    for a, b in zip(S, S[1:]): a[1] = min(a[1], b[0] - .02)
+    def dong(s):
+        if len(s) <= 40: return s
+        w = s.split(); k = min(range(1, len(w)), key=lambda k: abs(len(' '.join(w[:k])) - len(' '.join(w[k:])))); return ' '.join(w[:k]) + '\n' + ' '.join(w[k:])
+    return '\n'.join(f'{i}\n{g(a)} --> {g(min(b, dai))}\n{dong(s)}\n' for i, (a, b, s) in enumerate(S, 1))
+def main(thu, tam):
+    thu, tam = pathlib.Path(thu), pathlib.Path(tam); tam.mkdir(parents=True, exist_ok=True); D, C = doc(thu / 'kich-ban.txt'); R = cum(C); (tam / 'loi.json').write_text(json.dumps([' '.join(sach(C[k]['loi']) for k in a) for a in R], ensure_ascii=False, indent=1), 'utf8'); co = (tam / 'giong.json').exists()
+    dat, het = canh_giong(C, R, tam) if co else uoc(C); dai = math.ceil((het + float(D.get('duoi', 1.6))) * FPS) / FPS
+    for i, q in enumerate(C): q['t'] = 0. if i == 0 else round(max(0, q['bd'] - .08) * FPS) / FPS; q['wipe'] = bool(i and q['doan'] != C[i - 1]['doan'] and q['canh']['ma'] != C[i - 1]['canh']['ma'])
+    for i, q in enumerate(C): q['giay'] = round((C[i + 1]['t'] if i + 1 < len(C) else dai) - q['t'], 4)
+    nh = NHOM.index(D['nhom']) * 3 if 'nhom' in D else 0; NH = dict(NHAC); NH |= dict(vd=nh + 1, rac=nh + 2, giai=nh + 3); NH |= {a: int(b) for a, b in re.findall(r'(\w+)=(\d+)', D.get('nhac', ''))}; doan = []
+    for q in C:
+        if not doan or doan[-1][0] != q['doan']: doan.append([q['doan'], q['t'], NH[q['doan']]])
+    P = dict(tap=int(D['tap']), ten=D['ten'], dai=dai, fps=FPS, canh=[{k: q[k] for k in ('canh', 'may', 'mv', 'mon', 't', 'giay', 'wipe', 'nhan')} for q in C], chu=phu_de(C), tieng=tieng(C), doan=doan, giong=dat, bia=dict(dong=D['bia'].split('/'), canh=int(D.get('bia_canh', 1)) - 1, luc=float(D.get('bia_luc', .6)))); (tam / 'phim.json').write_text(json.dumps(P, ensure_ascii=False), 'utf8')
+    chu = sum(len([w for w in q['loi'].split() if am(w)]) for q in C); print(f"tập {P['tap']} {P['ten']}: {len(C)} cảnh, {chu} chữ, {dai:.1f} giây{'' if co else ' (ước lượng)'}, {len(P['tieng'])} tiếng, {len(R)} cụm đọc")
+    if D.get('thu') != '1' and not 150 <= dai <= 175: print(f'  CHÚ Ý: phải dài 150–175 giây, đang {dai:.0f}. Cắt hoặc thêm chữ, đừng đổi tốc độ giọng.')
+    if co:
+        (thu / 'phu-de.srt').write_text(srt(C, dai), 'utf8')
+        if 'tieude' in D:
+            if len(D['tieude']) > 100: raise SystemExit('tiêu đề dài quá 100 ký tự')
+            (thu / 'seo.json').write_text(json.dumps(dict(tap=P['tap'], kenh='CHƯA LẬP', tieu_de=D['tieude'], mo_ta=D['mota'].replace('\\n', '\n') + '\n\nGiọng đọc trong phim là giọng AI. Hình 3D, nhạc và tiếng động do kênh tự làm.\n\n' + D['hashtag'], tu_khoa=[k.strip() for k in D['tukhoa'].split(',')], hashtag=D['hashtag'].split(), binh_luan_ghim=D.get('ghim', ''), dai_giay=round(dai, 1), dinh_dang='YouTube Shorts dọc 1080x1920', phu_de='phu-de.srt', anh_bia='anh-bia.jpg', noi_dung_ai=True, danh_cho_tre_em=None, ghi_chu='danh_cho_tre_em để trống: chủ kênh tự chọn khi đăng. Nhớ bật nhãn nội dung AI.'), ensure_ascii=False, indent=1) + '\n', 'utf8')
+if __name__ == '__main__': main(*sys.argv[1:3])

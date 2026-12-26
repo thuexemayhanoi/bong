@@ -5,7 +5,7 @@ Mỗi câu đọc vài lần (đổi seed), máy nghe lại để chọn bản �
 import json, os, subprocess, sys, tempfile
 from pathlib import Path
 import librosa, numpy as np, soundfile as sf
-sys.path.insert(0, os.environ.get('VIENEU_DIR', '.'))
+sys.path.insert(0, os.environ.get('VIENEU_DIR') or str(next(iter(Path.home().glob('.claude/skills/**/vieneu-tts/scripts')), '.')))
 import audio_qa as aq, textproc as tp, vieneu_tts as vt
 G = Path(__file__).resolve().parent.parent / 'tai-san/giong'; C = json.loads((G / 'giong.json').read_text('utf8')); SR = 48000
 may = vt.Engine(os.environ.get('PREC', 'int8')); lex = tp.Lexicon.load(None); asr = vt.make_asr(type('A', (), dict(asr=True, asr_model=None, threads=0)))

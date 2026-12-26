@@ -1,0 +1,78 @@
+# Xưởng dựng tập phim của Bông
+
+Viết một file kịch bản bằng chữ, máy tự đọc giọng Trúc Ly, dựng hình 3D, chạy phụ đề, trộn nhạc và tiếng, làm ảnh bìa, xuất MP4 dọc 1080×1920.
+
+```
+sh xuong/lam.sh phim/tap-001 /tmp/tap-001 tap-001.mp4
+```
+
+Trong `phim/tap-001/` chỉ cần có `kich-ban.txt`. Máy ghi thêm vào đó `phu-de.srt`, `anh-bia.jpg`, `seo.json`. Xem mẫu chạy được ở `phim/thu/` (phim thử 16 giây, không phải tập 1).
+
+Cần: Node, Playwright và Chrome (đặt `PLAYWRIGHT`, `CHROME` nếu ở chỗ khác), ffmpeg, bộ giọng VieNeu-TTS (`VIENEU_DIR`, tự tìm nếu cài bằng skill). Máy 2 nhân không GPU quay khoảng 2,5 khung mỗi giây, tức một tập 2:45 mất chừng 25–30 phút (ước tính từ phim thử). Đang quay mà dừng thì chạy lại `quay.mjs`, máy quay tiếp khung còn thiếu.
+
+**Sửa kịch bản hay sửa hình sau khi đã quay: dùng thư mục tạm mới**, vì khung cũ được giữ lại. Chép `cum/` sang thư mục mới để khỏi đọc lại giọng.
+
+## Từng bước
+
+| Lệnh | Làm gì |
+|---|---|
+| `dich.py <tập> <tạm>` | dịch kịch bản, báo lỗi theo dòng, báo độ dài. Chạy lại sau khi có giọng để canh chữ theo giọng thật |
+| `doc.py <tạm>` | đọc giọng BGI-001, giữ lại cụm không đổi chữ |
+| `am.py <tạm>` | nhạc theo đoạn, tiếng động, giọng; ra −14 LUFS |
+| `quay.mjs <tạm> --xem 1` | chụp một khung giữa mỗi cảnh vào `xem/`. **Luôn xem trước khi quay cả tập** |
+| `quay.mjs <tạm> --giay 3,10.5` | chụp đúng giây cần xem |
+| `quay.mjs <tạm>` | quay cả tập |
+
+## Viết kịch bản
+
+Đầu file:
+
+```
+tap: 1
+ten: Đụng hàng là dính nhau
+nhom: Tủ đồ phép thuật        // 1 trong 10 nhóm, quyết định nhạc nền
+bia: ĐỤNG HÀNG/LÀ DÍNH!       // chữ ảnh bìa, / là xuống dòng
+bia_canh: 5                   // lấy hình cảnh thứ mấy
+bia_luc: .6                   // ở quãng nào của cảnh, 0–1
+nhac: nguy=38 ket=47          // tùy chọn: đổi bài NBG cho một đoạn
+tieude: ...                   // có tieude thì máy ra seo.json; cần thêm mota, tukhoa, hashtag, ghim
+```
+
+Đoạn: `# mo`, `# vd` (tình huống), `# rac` (rắc rối), `# nguy`, `# buon`, `# nghi`, `# lat` (lật kèo), `# giai`, `# ket`, `# chao`. Đổi đoạn thì đổi nhạc; đổi đoạn kèm đổi bối cảnh thì có chuyển cảnh nơ.
+
+Mỗi cảnh một dòng, ba phần cách nhau bằng `|`:
+
+```
+bối cảnh + máy quay | người và đồ | lời đọc
+PX-1 rong> | COM@-.95^di=.5 TEO.Chạy@.2,-.7^di=-1 | Ra phố cũng phải *nhìn trước ngó sau*. !!ĐỤNG RỒI! ~TT-009@.4:-6
+```
+
+**Bối cảnh:** `BBC-001` đến `BBC-047`, `PX-1` phố nhà ống, `PX-2` phố đêm, `PX-3` phố dãy khác, `PX-4` làng quê. Bỏ trống thì giữ bối cảnh cảnh trước. Chuyển chỗ đứng: `BBC-004@x,y,z`.
+
+**Máy quay:** `rong`, `trung`, `can`, `thap`, `cao`; thêm `+` tiến vào, `-` lùi ra, `<` `>` lia, `!` rung.
+
+**Người:** `BONG BI ME BO ONG BA ONGN BAN COM TEO DUY MIT THAY CO HT BV`, hoặc `N` kèm số của mã BNV, ví dụ `N21`. Mặc đồ khác: `BONG:005` (mã BTR). Nối thêm bằng dấu chấm: động tác, nét mặt (dấu cách viết `_`), `noi` để miệng nói. Ví dụ `BONG.Chỉ_tay.Cười_hết_cỡ.noi`. Viết sai tên thì máy báo.
+
+**Đồ và phép:** `=BDC-022` hoặc `=BSC-013` đồ vật, `%5` con vật, `&1(0>.6)` cơ chế số 1 chạy từ 0 đến 60%, `*36` hiệu ứng, `"CHỮ_NỔI"` chữ 3D.
+
+**Đặt chỗ:** `@x,z,xoay`, `/cao`, `*cỡ`. Không ghi thì máy tự xếp người.
+
+**Cử động thêm:** `^di=x` đi tới, `^nhay` `^run` `^xoay` `^lo` lơ lửng, `^to` nở ra, `^nho` thu nhỏ, `^roi` rơi xuống, `^nang` bay lên, `^lat` lật, `^m2=` đổi nét mặt và `^d2=` đổi động tác ở nửa sau cảnh.
+
+**Lời:** `*từ khóa*` tô đỏ trên phụ đề, `!!CHỮ TO` nhãn lớn, `~BAT-057@giây:dB` hoặc `~TT-028` thêm tiếng, `+1.2s` nghỉ. Cảnh không lời phải có `+…s`. Máy đã tự thêm tiếng cho chuyển cảnh, hiệu ứng, nhãn và vài động tác.
+
+## Tên dùng được
+
+**Nét mặt:** `Bối_rối`, `Chán_nản`, `Cười_hết_cỡ`, `Cười_ngượng`, `Cười_nhẹ`, `Giận_dỗi`, `Há_hốc`, `Khóc_toon`, `Mắt_long_lanh`, `Mếu`, `Nheo_mắt_nghi_ngờ`, `Nháy_mắt`, `Nhíu_mày_suy_nghĩ`, `Sợ_nhẹ`, `Trung_tính`, `Tự_hào`.
+
+**Động tác:** `Bật_lui`, `Che_miệng_cười`, `Chạy`, `Chạy_tại_chỗ`, `Chỉ_tay`, `Chống_nạnh`, `Chớp_mắt`, `Cúi_chào`, `Cúi_nhặt`, `Cầm_bút_viết`, `Giơ_tay_phát_biểu`, `Gãi_đầu`, `Gõ_điện_thoại`, `Gật_đầu`, `Há_miệng_nói`, `Kéo`, `Leo_cầu_thang`, `Lắc_đầu`, `Múa_nhịp_đơn`, `Nghiêng_đầu`, `Ngã_ngồi_toon`, `Ngồi_xuống`, `Nhảy`, `Nâng_đồ`, `Ném_nhẹ`, `Phản_ứng_giật_mình`, `Quay_người`, `Thì_thầm`, `Thổi_còi`, `Trượt_chân_toon`, `Tạo_dáng_catwalk`, `Vẫy_tay`, `Vỗ_tay`, `Ôm_đồ`, `Đi_thường`, `Đá_bóng`, `Đưa_nhận_đồ`, `Đạp_xe`, `Đẩy`, `Đứng_dậy`.
+
+**Tiếng thu thật:** xem `tai-san/am/thu.json`. Các mã khác tra ở `tai-san/danh-muc.json` hoặc bảng ảnh `tai-san/bang/`.
+
+## Độ dài
+
+Tập thật phải 150–175 giây, máy tự nhắc nếu lệch. Lệch thì thêm bớt chữ, không đổi tốc độ giọng.
+
+## Nguồn
+
+Cách gộp câu thành cụm đọc và canh chữ theo quãng lặng của giọng học từ xưởng kênh Bi (cùng chủ). Hình, nhạc, tiếng, chữ, giọng đều của kho Bông.

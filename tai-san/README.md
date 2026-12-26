@@ -18,6 +18,12 @@ Xem nhanh: mở thư mục `bang/` (bảng ảnh có mã và tên), nghe thử �
 
 Ngoài 700 mã còn có **25 giọng mang từ `xalo2097`** ở `giong/xalo/`: `giong-xalo.json` ghi từng giọng hợp vai nào, `mau/` là câu thử của Bông, `goc/` là 250 câu gốc. Máy đọc ở `cong-cu/giong_xalo/doc.py`.
 
+Thêm nữa, cũng ngoài 700 mã:
+
+- **60 bài nhạc riêng** `NBG-001` đến `NBG-060` ở `nhac/`, tự soạn bằng mã, không lấy nhạc có sẵn.
+- **68 bộ tiếng động thu thật** `TT-xxx` ở `am/thu/`, nguồn và giấy phép từng tiếng trong `thu.json`.
+- **4 cảnh phố và làng Việt Nam** `PX-1` đến `PX-4` ở `kho/pho-xa.js`, ảnh ở `anh-mau/PX-*.webp`.
+
 ## Khác kênh Bi ở đâu
 
 - Hình: khối gọt cạnh, tô ba bậc, bóng chấm bi, viền màu; Bi là nhựa bo tròn bóng mượt.
@@ -50,5 +56,5 @@ Gọi một cơ chế trong tập mới: `const m = BLU[1](); scene.add(m.g); m.
 ## Giấy phép và khi đăng
 
 - three.js (MIT); phông Mali và Paytone One (OFL); giọng VieNeu-TTS v3 Turbo (Apache-2.0), chỉ dùng giọng dựng sẵn pha lại, không nhân bản người thật.
-- Âm thanh tổng hợp bằng mã trong `am/lam-am.py`; tiếng đám đông dùng câu thoại từ các giọng trên.
+- Âm thanh tổng hợp bằng mã trong `am/lam-am.py`, riêng BAT-037, 056, 068, 069, 070, 078 lấy từ tiếng thu thật trong `am/thu/`; tiếng đám đông dùng câu thoại từ các giọng trên.
 - Giọng là AI: khi đăng nhớ bật nhãn nội dung AI.

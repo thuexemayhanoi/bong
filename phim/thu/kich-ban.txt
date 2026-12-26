@@ -1,0 +1,19 @@
+// Phim thử của xưởng, không phải tập 1. Dùng để kiểm máy: đủ kiểu cảnh, đồ, cơ chế, hiệu ứng.
+thu: 1
+tap: 0
+ten: Phim thử xưởng
+nhom: Tủ đồ phép thuật
+bia: PHIM THỬ/CỦA XƯỞNG
+bia_canh: 3
+# mo
+BBC-004 trung+ | BONG.Vẫy_tay.noi | Ở phố của Bông, *đụng hàng* là có chuyện!
+BBC-004 rong! | &1(0.02>0.62) | Mặc giống nhau, là dính lưng như *nam châm*.
+# vd
+PX-1 rong> | COM@-.95^di=.5 TEO.Chạy@.2,-.7^di=-1 | Ra phố mua bánh, cũng phải *nhìn trước ngó sau*.
+PX-1 can | TEO.Phản_ứng_giật_mình.Há_hốc | Ơ, áo ai giống áo mình thế kia?
+# rac
+BBC-014 trung | ME.Chống_nạnh.Nheo_mắt_nghi_ngờ BO.Gãi_đầu.Cười_ngượng =BDC-022@0,.5*1 | Về tới nhà, bố với mẹ lại đang *cãi nhau* cái áo. !!LẠI NỮA À?
+# nghi
+PX-4 can+ | BONG.Giơ_tay_phát_biểu.Mắt_long_lanh.noi "À,_RA_RỒI!"@0,-.2/2.35 | Bông nghĩ ra rồi. Chỉ cần *khác đi một chút*!
+# chao
+BBC-005 rong | BONG.Vẫy_tay.noi COM.Nhảy.Cười_hết_cỡ TEO.Vỗ_tay.Cười_hết_cỡ *36@0,-.6/.8*1.6 | Hẹn gặp lại cả nhà nhé! +.4s
