@@ -1,0 +1,2626 @@
+[
+  {
+    "tap": "BONG-001",
+    "tieu_de": "Đụng hàng là dính nhau",
+    "luat": "Mặc giống hệt nhau là dính lưng vào nhau như hai cục nam châm.",
+    "boi_canh": [
+      "BBC-005",
+      "BBC-006"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BTR-012",
+      "BTR-021",
+      "BTR-023",
+      "BTR-024",
+      "BDC-022",
+      "BSC-031"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC054",
+      "DC096"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-002",
+      "BNV-003",
+      "BNV-004",
+      "BNV-009",
+      "BNV-010"
+    ],
+    "co_che": "BLU-001",
+    "goi_y_dung": "Ghép lưng từng cặp, kéo rộng máy để lộ cả dãy bố áo kẻ.",
+    "uu_tien": "P1",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-002",
+    "tieu_de": "Ông nội có phụ đề",
+    "luat": "Hễ ông đeo kính thì mọi câu ông nói đều có phụ đề… do bà dịch.",
+    "boi_canh": [
+      "BBC-019"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BDC-016",
+      "BSC-016"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC042",
+      "DC094"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-005",
+      "BNV-006"
+    ],
+    "co_che": "BLU-002",
+    "goi_y_dung": "Cho chữ chạy theo ông nhưng ngón tay bà mới là thứ điều khiển.",
+    "uu_tien": "P1",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-003",
+    "tieu_de": "Thầy gọi nhầm tên cái bàn",
+    "luat": "Ở lớp Bông, ai được điểm danh mới cử động được.",
+    "boi_canh": [
+      "BBC-001"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BDC-008",
+      "BSC-005",
+      "BSC-001"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC015",
+      "DO028"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-010",
+      "BNV-011",
+      "BNV-013",
+      "BNV-017"
+    ],
+    "co_che": "BLU-003",
+    "goi_y_dung": "Bàn ghế đồng loạt đứng nghiêm, cánh quạt giơ lên thay tay.",
+    "uu_tien": "P1",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-004",
+    "tieu_de": "Bát phở có một sợi dài hai cây số",
+    "luat": "Cả phố ăn chung đúng một sợi phở.",
+    "boi_canh": [
+      "BBC-026"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BDC-031",
+      "BSC-034",
+      "BSC-035"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC068",
+      "DC170"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-004",
+      "BNV-022"
+    ],
+    "co_che": "BLU-004",
+    "goi_y_dung": "Bám theo sợi phở qua ba bàn, chấm xanh của hành đi ngược từ xa.",
+    "uu_tien": "P1",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-005",
+    "tieu_de": "Mèo thuê Bông làm người",
+    "luat": "Ở hội chợ thú cưng, vật nuôi được tuyển người chăm mình.",
+    "boi_canh": [
+      "BBC-024"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BSV-001",
+      "BSC-046",
+      "BDC-027"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC041",
+      "SV001"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-002",
+      "BNV-004"
+    ],
+    "co_che": "BLU-005",
+    "goi_y_dung": "Mèo đeo kính phỏng vấn, gõ dấu chân lên hợp đồng.",
+    "uu_tien": "P1",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-006",
+    "tieu_de": "Bông lỡ nén cả nhà thành một tệp",
+    "luat": "Cần gửi ảnh nhà cho bà, Bông bấm nhầm “Nén cả thư mục Nhà”.",
+    "boi_canh": [
+      "BBC-019",
+      "BBC-014"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BSC-067",
+      "BDC-063",
+      "BDC-066"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC042",
+      "DO155"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-004",
+      "BNV-006"
+    ],
+    "co_che": "BLU-006",
+    "goi_y_dung": "Biến mái nhà thành khóa kéo, cho hai bố đồng loạt thò đầu qua cửa sổ.",
+    "uu_tien": "P1",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-007",
+    "tieu_de": "Tòa nhà có thang máy đi ngang",
+    "luat": "Thang máy phố Bông chỉ đi ngang và dừng đúng bên cạnh thứ gọi nó.",
+    "boi_canh": [
+      "BBC-013",
+      "BBC-012"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BSC-088",
+      "BSC-085",
+      "BDC-015"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC076",
+      "DC030"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-004",
+      "BNV-020"
+    ],
+    "co_che": "BLU-007",
+    "goi_y_dung": "Thang lướt ngang nhiều khung cửa, bánh xe xoay trên đường dốc.",
+    "uu_tien": "P1",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-008",
+    "tieu_de": "Trận cầu có bóng trong bóng",
+    "luat": "Mỗi cú sút trượt khỏi khung thành sẽ làm quả bóng tách thành hai.",
+    "boi_canh": [
+      "BBC-008"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BDC-046",
+      "BSC-056",
+      "BSC-058"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC046",
+      "DC042"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-010",
+      "BNV-014",
+      "BNV-027"
+    ],
+    "co_che": "BLU-008",
+    "goi_y_dung": "Nhân đôi vật thể trước mắt khán giả, bảng đếm bóng giảm khi ghi bàn.",
+    "uu_tien": "P1",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-009",
+    "tieu_de": "Ma tập dọa nhưng hay bị giật mình",
+    "luat": "Ma ở lâu đài cứ làm ai giật mình là nhỏ đi một nửa, được vỗ tay thì lớn lại.",
+    "boi_canh": [
+      "BBC-037"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BSV-017",
+      "BDC-023",
+      "BSC-092"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC059",
+      "DC144"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-002"
+    ],
+    "co_che": "BLU-009",
+    "goi_y_dung": "Thu nhỏ ma theo từng cú cắt, ưu tiên vẻ mặt ngơ ngác dễ thương.",
+    "uu_tien": "P1",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-010",
+    "tieu_de": "Người sao Hỏa hiểu nhầm cái nơ",
+    "luat": "Ở trạm vũ trụ này, mọi biểu tượng trên quần áo đều được hiểu là chức vụ thật.",
+    "boi_canh": [
+      "BBC-043"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BTR-017",
+      "BDC-008",
+      "BDC-021",
+      "BSV-019"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC057",
+      "DC044"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-002",
+      "BNV-004",
+      "BNV-038"
+    ],
+    "co_che": "BLU-010",
+    "goi_y_dung": "Thay huy hiệu hình lớn trên áo, thêm nền trạm vũ trụ dạng khối.",
+    "uu_tien": "P1",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-011",
+    "tieu_de": "Cái nơ điều khiển gió",
+    "luat": "Nơ tóc Bông nghiêng về đâu, gió trong phố thổi về đấy.",
+    "boi_canh": [
+      "BBC-030"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BDC-021",
+      "BSC-007",
+      "BTR-001"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC066",
+      "DO029"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-009"
+    ],
+    "co_che": "BLU-011",
+    "goi_y_dung": "Nơ xoay như kim chỉ hướng, lá xếp thành một bức tranh.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-012",
+    "tieu_de": "Bố ơi, con lỡ bấm bỏ qua!",
+    "luat": "Nhà Bông có nút bỏ qua đoạn bố mẹ đang giảng giải.",
+    "boi_canh": [
+      "BBC-014"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BDC-017",
+      "BSC-013"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC010",
+      "DO016"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-002",
+      "BNV-003",
+      "BNV-004"
+    ],
+    "co_che": "BLU-012",
+    "goi_y_dung": "Làm cú cắt nhảy giữa hai tư thế của bố, đếm ốc thừa trên bàn.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-013",
+    "tieu_de": "Bông xin thêm một tờ giấy",
+    "luat": "Cứ xin thêm giấy thi là đề dài thêm một trang!",
+    "boi_canh": [
+      "BBC-001",
+      "BBC-007"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BSC-001",
+      "BDC-001",
+      "BDC-009"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC015",
+      "DC003"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-010",
+      "BNV-017"
+    ],
+    "co_che": "BLU-013",
+    "goi_y_dung": "Cuộn đề bò qua khe cửa, thò tận xuống cầu thang.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-014",
+    "tieu_de": "Trứng ốp la có nút báo lại",
+    "luat": "Gõ thìa vào lòng đỏ, bữa sáng tự làm lại từ đầu.",
+    "boi_canh": [
+      "BBC-015"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BDC-033",
+      "BDC-018",
+      "BDC-036"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC037",
+      "DO038"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-002",
+      "BNV-003",
+      "BNV-004"
+    ],
+    "co_che": "BLU-014",
+    "goi_y_dung": "Lặp đúng cảnh rót sữa, chỉ đổi số xe chạy qua cửa sổ.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-015",
+    "tieu_de": "Đàn vịt có xi nhan",
+    "luat": "Hễ vịt đầu đàn chớp mắt bên nào, cả đàn rẽ bên đó.",
+    "boi_canh": [
+      "BBC-031"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BSV-003",
+      "BSV-004"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC064",
+      "SV012"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-002"
+    ],
+    "co_che": "BLU-015",
+    "goi_y_dung": "Gắn hai đèn nhỏ lên đầu vịt, lặp cùng góc máy ở cú rẽ cuối.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-016",
+    "tieu_de": "Mẹ ơi, con còn một phần trăm!",
+    "luat": "Điện thoại còn bao nhiêu pin, Bông chỉ cử động được bấy nhiêu phần cơ thể.",
+    "boi_canh": [
+      "BBC-016"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BDC-061",
+      "BDC-065",
+      "BSC-070"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC023",
+      "DC157"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-003"
+    ],
+    "co_che": "BLU-016",
+    "goi_y_dung": "Cho từng phần cơ thể hiện vạch pin, cận ngón út và khe hở cuối cùng.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-017",
+    "tieu_de": "Cả phố xếp hàng theo chiều ngang",
+    "luat": "Ở chợ này, hàng người phải xếp ngang để không ai thấy mình đứng cuối.",
+    "boi_canh": [
+      "BBC-025"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BSC-078",
+      "BSC-079",
+      "BDC-044"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC031",
+      "DO047"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-021",
+      "BNV-004"
+    ],
+    "co_che": "BLU-017",
+    "goi_y_dung": "Camera từ trên cao cho thấy hàng ngang và vòng tròn giao nhau.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-018",
+    "tieu_de": "Bông thi chạy tiếp sức bằng ghế",
+    "luat": "Cuộc đua này tính tốc độ của cái ghế vận động viên chạm tay vào.",
+    "boi_canh": [
+      "BBC-008"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BDC-057",
+      "BSC-061",
+      "BDC-048"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC046",
+      "DO054"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-002",
+      "BNV-014",
+      "BNV-027"
+    ],
+    "co_che": "BLU-018",
+    "goi_y_dung": "Chuyển động ghế lắc, quay vòng rồi lướt qua vạch đích.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-019",
+    "tieu_de": "Bông làm bà tiên tập sự",
+    "luat": "Đũa thần của bà tiên tập sự chỉ biến được đồ vật thành thứ có cùng chữ cái đầu tiên.",
+    "boi_canh": [
+      "BBC-038"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BTR-015",
+      "BDC-069",
+      "BDC-015"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC057",
+      "DC201"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-032",
+      "BNV-002"
+    ],
+    "co_che": "BLU-019",
+    "goi_y_dung": "Hiện chữ cái đầu sáng lên trên vật trước khi hóa phép.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-020",
+    "tieu_de": "Mặt trăng có dịch vụ giao hàng",
+    "luat": "Trọng lực ở quầy vận chuyển đối xử với kiện hàng theo mũi tên trên hộp.",
+    "boi_canh": [
+      "BBC-044"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BDC-066",
+      "BDC-067",
+      "BDC-068"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC057",
+      "DC048"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-002",
+      "BNV-004",
+      "BNV-038"
+    ],
+    "co_che": "BLU-020",
+    "goi_y_dung": "Hộp đơn giản lướt theo mũi tên, quay ngang dọc rõ ràng.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-021",
+    "tieu_de": "Một áo khoác, hai đầu phố",
+    "luat": "Hai túi chiếc áo khoác của Bông thông với hai đầu phố.",
+    "boi_canh": [
+      "BBC-023",
+      "BBC-001",
+      "BBC-025"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BTR-004",
+      "BDC-026",
+      "BDC-044"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC031",
+      "DO047"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-017",
+      "BNV-021"
+    ],
+    "co_che": "BLU-021",
+    "goi_y_dung": "Màn hình chia đôi hai đầu ống tay, đồng bộ động tác trao đồ.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-022",
+    "tieu_de": "Cái nhà bị mặc trái",
+    "luat": "Nhà Bông lộn trái mỗi khi ai cởi áo mà không lộn lại.",
+    "boi_canh": [
+      "BBC-018",
+      "BBC-014"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BSC-021",
+      "BDC-026",
+      "BSC-012"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC019",
+      "DO020"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-002",
+      "BNV-003",
+      "BNV-004"
+    ],
+    "co_che": "BLU-022",
+    "goi_y_dung": "Đổi chỗ tường và nội thất qua mỗi lần áo lật.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-023",
+    "tieu_de": "Bục giảng có số lùi",
+    "luat": "Mỗi lần cô bảo “Lùi lại một chút”, bục giảng lại lùi về tiết trước.",
+    "boi_canh": [
+      "BBC-001"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BSC-002",
+      "BDC-011",
+      "BDC-015"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC015",
+      "DO022"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-017",
+      "BNV-018"
+    ],
+    "co_che": "BLU-023",
+    "goi_y_dung": "Bục trượt qua các phông lớp thay nhanh như sân khấu.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-024",
+    "tieu_de": "Bánh mì kẹp nhầm buổi họp",
+    "luat": "Gập ổ bánh mì lại là thứ đang nằm giữa hai nửa bánh bị kẹp gọn.",
+    "boi_canh": [
+      "BBC-027"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BDC-032",
+      "BSC-038",
+      "BSC-039"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC078",
+      "DC175"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-023"
+    ],
+    "co_che": "BLU-024",
+    "goi_y_dung": "Cắt tiếng khi hai nửa bánh khép, nới bánh cho vài chữ rơi ra.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-025",
+    "tieu_de": "Chó giữ hộ chữ “không”",
+    "luat": "Tương nghe lệnh cấm là chộp mất đúng chữ “không”.",
+    "boi_canh": [
+      "BBC-018"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BSV-002",
+      "BDC-008"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC019",
+      "SV004"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-002"
+    ],
+    "co_che": "BLU-025",
+    "goi_y_dung": "Chữ KHÔNG tách khỏi câu chạy, Tương ngoạm lấy như bắt đĩa.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-026",
+    "tieu_de": "Biến gà rán thành gà rắn",
+    "luat": "Bộ gõ mới tự sửa cả thế giới theo dấu tiếng Việt Bông vừa gõ.",
+    "boi_canh": [
+      "BBC-015"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BDC-061",
+      "BDC-031"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC037",
+      "DC046"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-002",
+      "BNV-004"
+    ],
+    "co_che": "BLU-026",
+    "goi_y_dung": "Dấu sắc, dấu á, dấu nặng rơi xuống món ăn, đổi hình theo từng phím.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-027",
+    "tieu_de": "Băng qua đường được tặng một ô gạch",
+    "luat": "Mỗi lần qua vạch dành cho người đi bộ, một ô gạch biết đi theo người ấy.",
+    "boi_canh": [
+      "BBC-023"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BSC-084",
+      "BSC-083",
+      "BDC-007"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC048",
+      "DO084"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-002",
+      "BNV-004"
+    ],
+    "co_che": "BLU-027",
+    "goi_y_dung": "Các ô gạch bật khỏi đường và nối đuôi như đàn vịt.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-028",
+    "tieu_de": "Bàn cờ tự nhấc quân khi buồn ngủ",
+    "luat": "Ở giải cờ tí hon, quân nào ngáp sẽ tự nhảy về ô nghỉ.",
+    "boi_canh": [
+      "BBC-011"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BDC-054",
+      "BDC-055",
+      "BSC-063"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC054",
+      "DC007"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-002",
+      "BNV-015",
+      "BNV-027"
+    ],
+    "co_che": "BLU-028",
+    "goi_y_dung": "Gắn mắt đơn giản cho quân cờ, tạo ô nghỉ ngoài viền bàn.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-029",
+    "tieu_de": "Công chúa thuê rồng giữ váy",
+    "luat": "Rồng canh kho báu chỉ nhận ra vật có màu giống mình.",
+    "boi_canh": [
+      "BBC-039",
+      "BBC-006"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BSV-018",
+      "BTR-016",
+      "BSC-093"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC081",
+      "DC096"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-034"
+    ],
+    "co_che": "BLU-029",
+    "goi_y_dung": "Rồng hình khối đơn giản với vảy đổi sắc, phản ứng ôm đồ đỏ.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-030",
+    "tieu_de": "Bông đặt một mét vuông chân không",
+    "luat": "Máy bán hàng vũ trụ đóng gói khoảng trống thành khối vuông.",
+    "boi_canh": [
+      "BBC-016",
+      "BBC-045"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BDC-066",
+      "BDC-012",
+      "BSC-018"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC023",
+      "DC012"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-002",
+      "BNV-004"
+    ],
+    "co_che": "BLU-030",
+    "goi_y_dung": "Thêm đoạn phòng khi mở khối, dùng lưới không gian co giãn.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-031",
+    "tieu_de": "Khóa kéo mở luôn phông trời",
+    "luat": "Mỗi lần kéo khóa áo, Bông kéo theo đường chân trời.",
+    "boi_canh": [
+      "BBC-035"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BTR-005",
+      "BSC-030"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC067",
+      "DO096"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-009"
+    ],
+    "co_che": "BLU-031",
+    "goi_y_dung": "Tạo một đường khóa lớn chia hai nửa sáng tối, đổi màu áo khi băng qua.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-032",
+    "tieu_de": "Con xin phòng riêng, nhà cho hẳn một toa",
+    "luat": "Phòng nào đóng cửa quá ba lần sẽ tự tách thành một toa tàu.",
+    "boi_canh": [
+      "BBC-016",
+      "BBC-014"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BDC-027",
+      "BDC-066",
+      "BSC-017"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC023",
+      "DC226"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-002",
+      "BNV-003",
+      "BNV-004"
+    ],
+    "co_che": "BLU-032",
+    "goi_y_dung": "Gắn bánh xe dưới hai phòng, dựng biển ga ở bàn ăn.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-033",
+    "tieu_de": "Bài văn có mùi hành",
+    "luat": "Chấm văn ở đây phải mở nắp vở ra ngửi.",
+    "boi_canh": [
+      "BBC-001"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BDC-002",
+      "BDC-001",
+      "BSC-002"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC015",
+      "DO022"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-010",
+      "BNV-017",
+      "BNV-003"
+    ],
+    "co_che": "BLU-033",
+    "goi_y_dung": "Làn hương cuộn thành xoài, đôi tất rồi chiếc áo nhỏ.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-034",
+    "tieu_de": "Tô bún tự thắt nơ",
+    "luat": "Khách gọi món càng vòng vo, bún càng thắt nhiều nút.",
+    "boi_canh": [
+      "BBC-026"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BDC-034",
+      "BSC-043"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC068",
+      "DO123"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-004",
+      "BNV-022"
+    ],
+    "co_che": "BLU-034",
+    "goi_y_dung": "Sợi bún tạo từ ba mẫu hình có sẵn, đổi từ nơ sang lưới rồi áo len.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-035",
+    "tieu_de": "Bể cá chiếu ngược nhà Bông",
+    "luat": "Cá vàng bán vé xem người bên ngoài bể như xem thủy cung.",
+    "boi_canh": [
+      "BBC-014"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BSV-005",
+      "BSC-048",
+      "BDC-027"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC010",
+      "DC113"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-002"
+    ],
+    "co_che": "BLU-035",
+    "goi_y_dung": "Quay từ trong bể nhìn ra, đám cá đi tham quan cầm cờ nhỏ.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-036",
+    "tieu_de": "Robot dọn sạch đến mức mất cả cửa",
+    "luat": "Robot hút bụi hút luôn những thứ được khoanh tròn trên bản đồ.",
+    "boi_canh": [
+      "BBC-014"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BSC-012",
+      "BSC-073",
+      "BDC-061"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC010",
+      "DO013"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-002",
+      "BNV-004"
+    ],
+    "co_che": "BLU-036",
+    "goi_y_dung": "Robot hình đĩa, mỗi vùng bị hút để lại khoảng trắng rồi bật ra theo nhịp.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-037",
+    "tieu_de": "Bông mua đúng một mét hàng",
+    "luat": "Mọi món ở chợ được bán theo chiều dài khi người bán đọc con số.",
+    "boi_canh": [
+      "BBC-025"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BDC-059",
+      "BDC-044",
+      "BSC-078"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC031",
+      "DO041"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-004",
+      "BNV-021"
+    ],
+    "co_che": "BLU-037",
+    "goi_y_dung": "Thước kéo dài vật theo số, sau đó cuộn rau vào giỏ.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-038",
+    "tieu_de": "Mỗi lần reo mừng lại thêm một vòng",
+    "luat": "Đường đua xe đạp nở thêm một vòng khi nghe tiếng reo chiến thắng.",
+    "boi_canh": [
+      "BBC-010"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BDC-056",
+      "BDC-048",
+      "BSC-060"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC046",
+      "DC086"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-002",
+      "BNV-027"
+    ],
+    "co_che": "BLU-038",
+    "goi_y_dung": "Vạch đường mở như thước dây, camera nhìn từ trên xuống.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-039",
+    "tieu_de": "Vua chỉ ngồi được đúng chữ “vương”",
+    "luat": "Ngai vàng biến thành ghế thường nếu trên đó không có chữ “vương”.",
+    "boi_canh": [
+      "BBC-039"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BDC-008",
+      "BSC-089",
+      "BSC-090"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC081",
+      "DO192"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-034",
+      "BNV-035"
+    ],
+    "co_che": "BLU-039",
+    "goi_y_dung": "Ngai thay kích thước theo chữ và mọc tay vịn trên bát.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-040",
+    "tieu_de": "Cả trạm vũ trụ có một cái chân trái",
+    "luat": "Máy phát đồ phi hành gia chỉ in đúng bên được ghi đầu tiên.",
+    "boi_canh": [
+      "BBC-043"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BTR-017",
+      "BDC-025",
+      "BSC-109"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC057",
+      "DC128"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-002",
+      "BNV-004",
+      "BNV-038"
+    ],
+    "co_che": "BLU-040",
+    "goi_y_dung": "Đồ in rơi theo hàng toàn một bên, đổi qua gương và ghép đôi.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-041",
+    "tieu_de": "Họa tiết rời áo đi ăn trưa",
+    "luat": "Đến trưa, hình in trên áo được nghỉ giải lao mười lăm phút.",
+    "boi_canh": [
+      "BBC-004"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BTR-006",
+      "BDC-062",
+      "BDC-008"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC036",
+      "DC095"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-009",
+      "BNV-010"
+    ],
+    "co_che": "BLU-041",
+    "goi_y_dung": "Cho họa tiết phẳng trượt khỏi áo, để lại các mảng trắng đúng hình.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-042",
+    "tieu_de": "Bi bán vé vào phòng chị",
+    "luat": "Ai gõ cửa phòng Bông cũng phải mua vé theo số câu định hỏi.",
+    "boi_canh": [
+      "BBC-016",
+      "BBC-017"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BDC-027",
+      "BSC-014",
+      "BDC-015"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC026",
+      "DC191"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-002",
+      "BNV-003",
+      "BNV-004"
+    ],
+    "co_che": "BLU-042",
+    "goi_y_dung": "Quầy vé bằng hộp giấy, vé bị bấm thủng ngay khi Bi vừa há miệng.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-043",
+    "tieu_de": "Tổ trưởng của tổ kiến",
+    "luat": "Ai làm tổ trưởng thì phải quản tất cả các tổ ở trường.",
+    "boi_canh": [
+      "BBC-004"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BSV-013",
+      "BDC-007",
+      "BDC-013"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC034",
+      "DC064"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-010",
+      "BNV-018"
+    ],
+    "co_che": "BLU-043",
+    "goi_y_dung": "Đường kiến xếp thành mũi tên, một chấm đen đi ngược dòng.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-044",
+    "tieu_de": "Hội nghị hạt cơm",
+    "luat": "Trong nồi cơm này, việc gì cũng phải được hơn nửa số hạt đồng ý.",
+    "boi_canh": [
+      "BBC-015"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BDC-035",
+      "BSC-020",
+      "BDC-015"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC037",
+      "DO059"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-002",
+      "BNV-003",
+      "BNV-004"
+    ],
+    "co_che": "BLU-044",
+    "goi_y_dung": "Hai nửa nồi giơ cờ khác màu, giữ im một nhịp trước khi lật vung.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-045",
+    "tieu_de": "Chim sẻ mở sân bay ở ban công",
+    "luat": "Ban công nào có vạch kẻ là chim sẻ được phép hạ cánh.",
+    "boi_canh": [
+      "BBC-021"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BSV-006",
+      "BDC-068",
+      "BSC-050"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC022",
+      "SV006"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-002"
+    ],
+    "co_che": "BLU-045",
+    "goi_y_dung": "Kẻ vạch trên khăn, để bóng một đàn ngỗng lướt qua ở cảnh chốt.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-046",
+    "tieu_de": "Ống kính chỉ nhận diện mỗi cái nơ",
+    "luat": "Bộ lọc làm đẹp lấy món nổi bật nhất làm gương mặt của cả nhóm.",
+    "boi_canh": [
+      "BBC-004",
+      "BBC-001"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BDC-062",
+      "BDC-021",
+      "BSC-074"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC034",
+      "DC095"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-010",
+      "BNV-017"
+    ],
+    "co_che": "BLU-046",
+    "goi_y_dung": "Dựng khung lấy nét nhảy từ nơ sang răng, chèn ngón tay khổng lồ.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-047",
+    "tieu_de": "Ghế công viên có chế độ đặt chỗ",
+    "luat": "Ghế đá dành chỗ bằng cách nở ra đúng hình bóng người đặt.",
+    "boi_canh": [
+      "BBC-030"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BDC-058",
+      "BSC-081",
+      "BDC-003"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC065",
+      "DO001"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-002",
+      "BNV-004"
+    ],
+    "co_che": "BLU-047",
+    "goi_y_dung": "Phản ứng ghế nở đột ngột theo bóng, giữ góc máy toàn cảnh.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-048",
+    "tieu_de": "Trọng tài có ba cái còi",
+    "luat": "Còi thứ nhất dừng người, còi thứ hai dừng bóng, còi thứ ba dừng mọi thứ mặc áo kẻ sọc.",
+    "boi_canh": [
+      "BBC-009"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BDC-047",
+      "BSC-058",
+      "BTR-013"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC047",
+      "DC158"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-027",
+      "BNV-014"
+    ],
+    "co_che": "BLU-048",
+    "goi_y_dung": "Cắt giữa tư thế đông cứng và bóng đang bay, dùng màu phân biệt còi.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-049",
+    "tieu_de": "Cây đèn thần cấp nhầm phiếu thứ tự",
+    "luat": "Thần đèn đáp ứng điều ước theo số ghi trên phiếu khách đang cầm.",
+    "boi_canh": [
+      "BBC-038"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BDC-015",
+      "BSC-095",
+      "BDC-030"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC055",
+      "DC152"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-033"
+    ],
+    "co_che": "BLU-049",
+    "goi_y_dung": "Bảng điện tử nhảy số, thần đèn bưng từng món lớn dần.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-050",
+    "tieu_de": "Một ngày có hai mặt đất",
+    "luat": "Trên hành tinh này mặt đất xuất hiện dưới chân người đang cầm bản đồ.",
+    "boi_canh": [
+      "BBC-046"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BDC-007",
+      "BSC-105",
+      "BDC-011"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC057",
+      "DC064"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-002",
+      "BNV-004"
+    ],
+    "co_che": "BLU-050",
+    "goi_y_dung": "Cả bộ cảnh xoay 90 độ, nhân vật bám vào ghế và đồ cố định.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-051",
+    "tieu_de": "Đôi tất giấu chân",
+    "luat": "Đi tất sọc thì chân sẽ tàng hình ở đúng những đoạn có sọc.",
+    "boi_canh": [
+      "BBC-005"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BTR-007",
+      "BDC-025",
+      "BSC-023"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC054",
+      "DC128"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-009",
+      "BNV-010"
+    ],
+    "co_che": "BLU-051",
+    "goi_y_dung": "Dùng mặt nạ sọc trên chân khối và các cặp nơ phát sáng.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-052",
+    "tieu_de": "Đi tìm bố trong ảnh gia đình",
+    "luat": "Chụp ảnh hẹn giờ xong, người tới muộn nhất sẽ bị kẹt trong ảnh.",
+    "boi_canh": [
+      "BBC-014"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BDC-029",
+      "BSC-016",
+      "BDC-062"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC010",
+      "DC185"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-004",
+      "BNV-003"
+    ],
+    "co_che": "BLU-052",
+    "goi_y_dung": "Dùng khung ảnh làm cửa sổ, bố gõ từ phía trong.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-053",
+    "tieu_de": "Vở ô ly thành chung cư",
+    "luat": "Mỗi ô trống trong vở Bông đều có một hộ tí hon dọn vào ở.",
+    "boi_canh": [
+      "BBC-001"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BDC-002",
+      "BSV-022",
+      "BSC-001"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC015",
+      "DO023"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-010",
+      "BNV-017"
+    ],
+    "co_che": "BLU-053",
+    "goi_y_dung": "Cận ô vở có ban công và cầu thước kẻ, phóng lớn bằng cắt cảnh.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-054",
+    "tieu_de": "Một viên trân châu không chịu chìm",
+    "luat": "Trân châu cứ lọt qua ống hút lại phồng thành một quả bóng.",
+    "boi_canh": [
+      "BBC-028"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BDC-037",
+      "BDC-038",
+      "BSC-041"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC041",
+      "DC026"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-002"
+    ],
+    "co_che": "BLU-054",
+    "goi_y_dung": "Bóng nâu xếp thành cột đỡ màn chiếu, kéo màn cao dần khỏi khung.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-055",
+    "tieu_de": "Thỏ đặt cà rốt bằng tai",
+    "luat": "Cứ dựng hai tai lên là thỏ đặt thêm hai củ cà rốt.",
+    "boi_canh": [
+      "BBC-018"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BSV-007",
+      "BDC-041",
+      "BDC-074"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC020",
+      "SV016"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-002"
+    ],
+    "co_che": "BLU-055",
+    "goi_y_dung": "Cặp tai kéo bộ đếm đơn hàng lên xuống, bác giao hàng giấu đuôi sau lưng.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-056",
+    "tieu_de": "Con trỏ chuột rơi khỏi màn hình",
+    "luat": "Con trỏ trắng dài bằng cái chổi đang kéo nhầm mọi thứ nó chạm vào.",
+    "boi_canh": [
+      "BBC-003"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BDC-063",
+      "BSC-067",
+      "BSC-068"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC073",
+      "DO173"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-004"
+    ],
+    "co_che": "BLU-056",
+    "goi_y_dung": "Vẽ trỏ trắng ngoại cỡ, vùng chọn màu xanh ôm nhiều đồ một lúc.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-057",
+    "tieu_de": "Tiệm cắt tóc cắt luôn đường viền",
+    "luat": "Tiệm dùng kéo phép cắt được đường viền của mọi đồ vật trong ảnh khách mang tới.",
+    "boi_canh": [
+      "BBC-029"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BDC-062",
+      "BDC-029",
+      "BSC-087"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC005",
+      "DC095"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-004",
+      "BNV-026"
+    ],
+    "co_che": "BLU-057",
+    "goi_y_dung": "Dùng nét đứt và đường cắt để đồ vật đổi hình rõ ràng.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-058",
+    "tieu_de": "Cuộc thi nhảy xa tính cả cái nơ",
+    "luat": "Trọng tài đo khoảng cách từ vật xa nhất thuộc về người nhảy.",
+    "boi_canh": [
+      "BBC-008"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BDC-049",
+      "BDC-059",
+      "BSC-059"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC046",
+      "DC002"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-002",
+      "BNV-027"
+    ],
+    "co_che": "BLU-058",
+    "goi_y_dung": "Cận cảnh từng món rơi, hai bảng điểm chính và giải phụ.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-059",
+    "tieu_de": "Lâu đài bị khóa bằng một câu đố quá dễ",
+    "luat": "Cửa lâu đài chỉ mở khi người đứng trước đọc câu trả lời sai.",
+    "boi_canh": [
+      "BBC-040"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BDC-011",
+      "BSC-090",
+      "BDC-015"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC081",
+      "DO103"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-034",
+      "BNV-035"
+    ],
+    "co_che": "BLU-059",
+    "goi_y_dung": "Cửa mở thêm theo câu sai, cận bảng câu hỏi rồi phản ứng vua.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-060",
+    "tieu_de": "Nhà hàng ngoài hành tinh nấu bằng biểu cảm",
+    "luat": "Đầu bếp đọc nét mặt khách để quyết định hình dạng món ăn.",
+    "boi_canh": [
+      "BBC-045"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BSV-020",
+      "BDC-039",
+      "BDC-032"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC068",
+      "DC194"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-002",
+      "BNV-004",
+      "BNV-038"
+    ],
+    "co_che": "BLU-060",
+    "goi_y_dung": "Món ăn biến dạng thành mẫu hình mặt, thêm đầu bếp khối ngoài hành tinh.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-061",
+    "tieu_de": "Nón rộng vành đến đâu, biển tới đó",
+    "luat": "Đội mũ đi biển trong nhà là dưới vành mũ xuất hiện bãi biển.",
+    "boi_canh": [
+      "BBC-014",
+      "BBC-032"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BTR-008",
+      "BDC-020",
+      "BSC-012"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC010",
+      "DC165"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-002",
+      "BNV-004"
+    ],
+    "co_che": "BLU-061",
+    "goi_y_dung": "Một vòng cát trượt theo mũ, chuyển tỷ lệ quanh cùng một lâu đài.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-062",
+    "tieu_de": "Bà ngoại chống phân thân",
+    "luat": "Mỗi câu “Bà ơi” gọi ra thêm một bà ngoại.",
+    "boi_canh": [
+      "BBC-019",
+      "BBC-020"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BSC-013",
+      "BSC-019",
+      "BDC-030"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC042",
+      "DO078"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-002",
+      "BNV-008"
+    ],
+    "co_che": "BLU-062",
+    "goi_y_dung": "Nhân bản bà với những chiếc quạt khác màu, hé lộ tài xế ở cuối.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-063",
+    "tieu_de": "Cô cho lớp nghỉ một dấu phẩy",
+    "luat": "Đọc tới dấu phẩy, cả lớp được nghỉ đúng một phút.",
+    "boi_canh": [
+      "BBC-005"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BDC-001",
+      "BDC-003",
+      "BDC-015"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC054",
+      "DC080"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-016",
+      "BNV-019"
+    ],
+    "co_che": "BLU-063",
+    "goi_y_dung": "Dấu phẩy khổng lồ rơi xuống, đồng hồ chạy và đám đông đổi tư thế.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-064",
+    "tieu_de": "Đĩa bánh có chế độ chia đều",
+    "luat": "Hễ ai nói “chia đều”, đĩa bánh chia cho tất cả những ai đang nhìn.",
+    "boi_canh": [
+      "BBC-015"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BDC-039",
+      "BDC-018",
+      "BTR-006"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC037",
+      "DC194"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-002"
+    ],
+    "co_che": "BLU-064",
+    "goi_y_dung": "Bánh tự tách theo số mắt, đặc tả hoa văn mắt trên áo Bi.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-065",
+    "tieu_de": "Huấn luyện viên tí hon trong vỏ ốc",
+    "luat": "Ốc sên bò tới đâu, mọi thứ trên vệt nhớt đều chạy chậm như nó.",
+    "boi_canh": [
+      "BBC-008"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BSV-008",
+      "BDC-047",
+      "BSC-066"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC046",
+      "DC158"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-010",
+      "BNV-014",
+      "BNV-027"
+    ],
+    "co_che": "BLU-065",
+    "goi_y_dung": "Lồng phần đường chuyển động chậm vào cảnh có khán giả vẫn nhảy bình thường.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-066",
+    "tieu_de": "Nhà mất mạng, cả xóm đứng hình",
+    "luat": "Cứ ai đang kể chuyện qua mạng mà mất sóng thì mắc kẹt ở đúng nét mặt cuối.",
+    "boi_canh": [
+      "BBC-022"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BDC-061",
+      "BSC-073",
+      "BSC-076"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC004",
+      "DC157"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-004",
+      "BNV-021"
+    ],
+    "co_che": "BLU-066",
+    "goi_y_dung": "Làm vòng tròn chờ tải trên đầu, giải phóng từng dãy mặt theo bước Bông.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-067",
+    "tieu_de": "Bác bảo vệ giữ hộ các cái bóng",
+    "luat": "Cổng hội làng tự thu bóng của khách để khỏi chen chúc khi đi qua.",
+    "boi_canh": [
+      "BBC-034"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BSV-015",
+      "BDC-049",
+      "BSC-029"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC041",
+      "DC002"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-020"
+    ],
+    "co_che": "BLU-067",
+    "goi_y_dung": "Bóng trượt như thẻ hình, đổi sừng và mẹt trong vài khung hình.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-068",
+    "tieu_de": "Vợt cầu lông bắt luôn chữ",
+    "luat": "Vợt mới đánh trúng chữ hiện lên mỗi khi ai bình luận trận đấu.",
+    "boi_canh": [
+      "BBC-009"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BDC-051",
+      "BDC-052",
+      "BSC-062"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC047",
+      "DC146"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-002",
+      "BNV-027"
+    ],
+    "co_che": "BLU-068",
+    "goi_y_dung": "Các chữ to xuất hiện cạnh quả cầu, đập trúng là đổi chuyển động.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-069",
+    "tieu_de": "Bông xin mượn cánh của nàng tiên",
+    "luat": "Cánh tiên mọc đúng nơi người mượn đang chỉ tay.",
+    "boi_canh": [
+      "BBC-041"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BDC-069",
+      "BDC-072",
+      "BSC-099"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC081",
+      "DC123"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-032",
+      "BNV-034"
+    ],
+    "co_che": "BLU-069",
+    "goi_y_dung": "Cánh nhỏ mọc bằng animation scale, nồi bay thấp và dừng chính xác.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-070",
+    "tieu_de": "Bông giặt thử một đám tinh vân",
+    "luat": "Máy giặt vũ trụ tách các màu đã chọn thành những viên bi màu.",
+    "boi_canh": [
+      "BBC-046"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BDC-071",
+      "BDC-006",
+      "BSC-101"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC057",
+      "DC173"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-002",
+      "BNV-004"
+    ],
+    "co_che": "BLU-070",
+    "goi_y_dung": "Màu rời vật thành bi, dựng lại từng lớp bằng hiệu ứng wipe.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-071",
+    "tieu_de": "Khăn quàng biết biên tập",
+    "luat": "Thắt nơ thì cảnh vừa quay sẽ có cái kết khác.",
+    "boi_canh": [
+      "BBC-035"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BTR-009",
+      "BDC-023",
+      "BSC-030"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC067",
+      "DC143"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-009",
+      "BNV-010"
+    ],
+    "co_che": "BLU-071",
+    "goi_y_dung": "Giữ nguyên bố cục mỗi lần thắt khăn, chỉ thay phần cuối cảnh.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-072",
+    "tieu_de": "Cả nhà lọt vào cuộc gọi nhóm",
+    "luat": "Cuộc gọi video ở nhà Bông hút cả người vào từng ô bé tí.",
+    "boi_canh": [
+      "BBC-014",
+      "BBC-022"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BDC-061",
+      "BSC-014",
+      "BSC-071"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC011",
+      "DC157"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-002",
+      "BNV-003",
+      "BNV-004"
+    ],
+    "co_che": "BLU-072",
+    "goi_y_dung": "Chia khung thành ô gọi nhóm, cho chiếc kính rơi xuyên đường kẻ.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-073",
+    "tieu_de": "Tẩy một nét, mất một tầng",
+    "luat": "Sơ đồ trường vẽ bằng bút chì. Tẩy chỗ nào, chỗ ấy biến mất!",
+    "boi_canh": [
+      "BBC-002"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BDC-005",
+      "BDC-007",
+      "BDC-012"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC017",
+      "DC064"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-010",
+      "BNV-017"
+    ],
+    "co_che": "BLU-073",
+    "goi_y_dung": "Mảnh tường thu nhỏ dính vào vụn tẩy, khung cửa nằm dưới dép.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-074",
+    "tieu_de": "Bánh sinh nhật chia tầng theo tuổi",
+    "luat": "Mỗi tuổi thêm một tầng bánh. Hôm nay ông tròn tám mươi.",
+    "boi_canh": [
+      "BBC-022"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BDC-039",
+      "BDC-015",
+      "BSC-040"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC004",
+      "DC040"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-002",
+      "BNV-004",
+      "BNV-005"
+    ],
+    "co_che": "BLU-074",
+    "goi_y_dung": "Cột bánh chuyển thành đoàn tàu nhiều màu, thêm một toa vào đuôi.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-075",
+    "tieu_de": "Gà mái đẻ ra mật khẩu",
+    "luat": "Gà mái nghe ai đặt mật khẩu thì đẻ một quả trứng có khóa.",
+    "boi_canh": [
+      "BBC-020"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BSV-009",
+      "BSV-010",
+      "BDC-042"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC021",
+      "SV009"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-008"
+    ],
+    "co_che": "BLU-075",
+    "goi_y_dung": "Ổ khóa bằng biểu tượng nổi trên từng quả, một quả hiện khung quét mỏ.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-076",
+    "tieu_de": "Máy in 3D thiếu mất chiều cao",
+    "luat": "Máy in hết mực chiều cao, in gì ra cũng mỏng đúng một tờ giấy.",
+    "boi_canh": [
+      "BBC-002"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BSC-075",
+      "BDC-012",
+      "BDC-032"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC017",
+      "DC175"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-002",
+      "BNV-010"
+    ],
+    "co_che": "BLU-076",
+    "goi_y_dung": "Lật ngang cốc và ghế để lộ cạnh mỏng, quay một mạch lúc gấp trường.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-077",
+    "tieu_de": "Quầy đổi tiếng ồn lấy đồ yên tĩnh",
+    "luat": "Máy ở lễ hội đổi mỗi âm thanh thành một đồ vật có hình dáng tương ứng.",
+    "boi_canh": [
+      "BBC-035"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BSC-076",
+      "BDC-047",
+      "BDC-015"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC067",
+      "DO064"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-019",
+      "BNV-028"
+    ],
+    "co_che": "BLU-077",
+    "goi_y_dung": "Tạo khối tròn theo tiếng trống, khối dài theo tiếng còi.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-078",
+    "tieu_de": "Hội kéo co kéo mất vạch giữa",
+    "luat": "Sợi dây kéo co hút mọi vạch màu đỏ nó chạm qua.",
+    "boi_canh": [
+      "BBC-008"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BDC-050",
+      "BDC-022",
+      "BSC-065"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC046",
+      "DC008"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-002",
+      "BNV-027"
+    ],
+    "co_che": "BLU-078",
+    "goi_y_dung": "Vạch đỏ cuốn vào dây thành sọc, cọc đứng làm mốc.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-079",
+    "tieu_de": "Tấm biển đang sửa gọi nhầm ngai vàng",
+    "luat": "Đồ vật được treo biển đang sửa sẽ nhường chỗ cho vật cùng chức năng gần nhất.",
+    "boi_canh": [
+      "BBC-036",
+      "BBC-039"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BSC-098",
+      "BDC-011",
+      "BSC-089"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC050",
+      "DC216"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-031",
+      "BNV-034"
+    ],
+    "co_che": "BLU-079",
+    "goi_y_dung": "Đồ thay thế bật tới có kích thước sai hài hước.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-080",
+    "tieu_de": "Hành tinh có bảng điều khiển quá nhiều nút",
+    "luat": "Nhấn nút có hình một đồ vật sẽ phóng to đồ ấy khắp hành tinh.",
+    "boi_canh": [
+      "BBC-046"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BSC-101",
+      "BDC-061",
+      "BDC-021"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC018",
+      "DO155"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-002",
+      "BNV-004"
+    ],
+    "co_che": "BLU-080",
+    "goi_y_dung": "Hiển thị nút icon rõ, scale vật và bóng đổ, không làm người bị thương.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-081",
+    "tieu_de": "Túi xách đi thi hùng biện",
+    "luat": "Túi xách chỉ được mở sau khi chủ thuyết phục được nó.",
+    "boi_canh": [
+      "BBC-005"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BTR-010",
+      "BDC-024",
+      "BDC-053"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC054",
+      "DC115"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-016",
+      "BNV-028"
+    ],
+    "co_che": "BLU-081",
+    "goi_y_dung": "Làm miệng túi bằng khóa kéo, biểu cảm đổi từ lim dim sang thao thao.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-082",
+    "tieu_de": "Chăn chia đôi cả căn phòng",
+    "luat": "Kéo chăn về bên nào, bên đó được thêm từng ấy mét phòng.",
+    "boi_canh": [
+      "BBC-016",
+      "BBC-017"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BDC-019",
+      "BSC-017",
+      "BDC-012"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC026",
+      "DO031"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-002"
+    ],
+    "co_che": "BLU-082",
+    "goi_y_dung": "Hai bức tường trượt ngang theo mép chăn, gấp nếp thành buồng mới.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-083",
+    "tieu_de": "Cái bảng không cho quay lưng",
+    "luat": "Chỉ cần một người quay lưng, bảng đen sẽ đổi đề kiểm tra.",
+    "boi_canh": [
+      "BBC-001"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BSC-003",
+      "BDC-073",
+      "BDC-001"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC015",
+      "DO124"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-010",
+      "BNV-017"
+    ],
+    "co_che": "BLU-083",
+    "goi_y_dung": "Đặt bảng và gương cùng khung, giữ nguyên đề trong phần phản chiếu.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-084",
+    "tieu_de": "Bánh cuốn cuốn luôn thực đơn",
+    "luat": "Bánh cuốn nhà Bông cuốn được cả chữ trên menu.",
+    "boi_canh": [
+      "BBC-026"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BSC-043",
+      "BDC-039",
+      "BDC-013"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC068",
+      "DO122"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-004",
+      "BNV-022"
+    ],
+    "co_che": "BLU-084",
+    "goi_y_dung": "Chữ trên thực đơn bị cuộn vào bánh, kết bằng một chiếc tạp dề tí hon.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-085",
+    "tieu_de": "Cáo đi thi giả giọng… ghế",
+    "luat": "Ở rừng này, con vật bắt chước được tiếng gì sẽ hóa thành thứ ấy.",
+    "boi_canh": [
+      "BBC-042"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BSV-011",
+      "BSC-081",
+      "BDC-008"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC049",
+      "SV023"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-002"
+    ],
+    "co_che": "BLU-085",
+    "goi_y_dung": "Gắn tai, đuôi lên bàn ghế, để một cái đuôi cố co vào khi Bông cúi nhìn.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-086",
+    "tieu_de": "Mở khóa bằng khuôn mặt hôm qua",
+    "luat": "Chiếc tủ chỉ mở nếu chủ nhân làm lại chính xác vẻ mặt lúc đóng.",
+    "boi_canh": [
+      "BBC-006"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BDC-045",
+      "BSC-069",
+      "BDC-028"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC054",
+      "DC213"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-002",
+      "BNV-004"
+    ],
+    "co_che": "BLU-086",
+    "goi_y_dung": "Đặt phần trăm nhận diện cạnh mặt Bông, cắt sang mặt nhăn vì chua.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-087",
+    "tieu_de": "Xe buýt chỉ mở cửa khi khách đồng ý",
+    "luat": "Cửa xe buýt mở khi tất cả hành khách cùng chọn một điểm xuống.",
+    "boi_canh": [
+      "BBC-047"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BSC-086",
+      "BDC-015",
+      "BTR-028"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC085",
+      "DO078"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-002",
+      "BNV-004",
+      "BNV-024"
+    ],
+    "co_che": "BLU-087",
+    "goi_y_dung": "Bảng điểm đến hiện biểu tượng từng người vote bằng nút màu.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-088",
+    "tieu_de": "Giải xếp hình không có mặt dưới",
+    "luat": "Khối thi xếp hình đổi mặt tiếp đất khi nghe tiếng trống.",
+    "boi_canh": [
+      "BBC-011"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BDC-012",
+      "BDC-053",
+      "BSC-064"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC054",
+      "DC081"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-002",
+      "BNV-016",
+      "BNV-027"
+    ],
+    "co_che": "BLU-088",
+    "goi_y_dung": "Cho khối hình xoay 90 độ đúng nhịp trống.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-089",
+    "tieu_de": "Bầy tượng đá rất thích tạo dáng",
+    "luat": "Mỗi khi họa sĩ vẽ một bức tượng, tượng phải giữ tư thế được vẽ.",
+    "boi_canh": [
+      "BBC-042"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BSC-097",
+      "BDC-006",
+      "BDC-004"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC072",
+      "DC173"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-037",
+      "BNV-002"
+    ],
+    "co_che": "BLU-089",
+    "goi_y_dung": "Thay pose theo nét cuối bức tranh, tượng có biểu cảm bằng mắt và mày.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-090",
+    "tieu_de": "Bi gửi bưu thiếp vào lỗ sâu vũ trụ",
+    "luat": "Bưu thiếp dịch chuyển tới nơi được vẽ trên mặt sau.",
+    "boi_canh": [
+      "BBC-043"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BDC-075",
+      "BDC-066",
+      "BSC-100"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC018",
+      "DC062"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-002",
+      "BNV-004",
+      "BNV-030"
+    ],
+    "co_che": "BLU-090",
+    "goi_y_dung": "Khung nét vẽ chuyển thành cổng sáng cỡ tấm thiệp.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-091",
+    "tieu_de": "Váy xếp ly chứa cả khán đài",
+    "luat": "Mỗi nếp váy xòe ra thêm một hàng ghế.",
+    "boi_canh": [
+      "BBC-005"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BTR-011",
+      "BSC-031",
+      "BDC-022"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC054",
+      "DO095"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-009",
+      "BNV-010"
+    ],
+    "co_che": "BLU-091",
+    "goi_y_dung": "Dựng ghế theo cung tròn nở dần từ nếp vải màu phẳng.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-092",
+    "tieu_de": "Ai giành điều khiển thì lên sóng",
+    "luat": "Trong nhà này, ai giật điều khiển tivi sẽ biến thành người của kênh đang mở.",
+    "boi_canh": [
+      "BBC-014"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BDC-017",
+      "BSC-014",
+      "BSC-071"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC010",
+      "DO017"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-002",
+      "BNV-003",
+      "BNV-004"
+    ],
+    "co_che": "BLU-092",
+    "goi_y_dung": "Thay nền chương trình trong khung tivi, giữ cú bò của ốc lâu hơn dự kiến.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-093",
+    "tieu_de": "Chỗ trống cuối lớp",
+    "luat": "Điền gì vào chỗ trống, thứ ấy sẽ ngồi ngay bàn cuối.",
+    "boi_canh": [
+      "BBC-001"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BDC-002",
+      "BSV-003",
+      "BDC-001"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC015",
+      "SV012"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-010",
+      "BNV-017"
+    ],
+    "co_che": "BLU-093",
+    "goi_y_dung": "Lớp lồng trong lớp bằng hai khung hình thu nhỏ, cửa giấy bật mở.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-094",
+    "tieu_de": "Liếm một cái, hết mùa hè",
+    "luat": "Kem tan đến vạch nào, mùa hè lùi về đúng vạch ấy trên bản đồ phố.",
+    "boi_canh": [
+      "BBC-033",
+      "BBC-031"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BDC-040",
+      "BDC-007",
+      "BTR-014"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC064",
+      "DC085"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-002",
+      "BNV-029"
+    ],
+    "co_che": "BLU-094",
+    "goi_y_dung": "Vạch màu lùi trên bản đồ, chia mép hồ thành hai mùa.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-095",
+    "tieu_de": "Con muỗi ăn mất một nốt nhạc",
+    "luat": "Muỗi ở đây chỉ hút đúng nốt nhạc chúng thích.",
+    "boi_canh": [
+      "BBC-005"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BSV-012",
+      "BSC-032",
+      "BDC-008"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC054",
+      "DC208"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-016",
+      "BNV-010"
+    ],
+    "co_che": "BLU-095",
+    "goi_y_dung": "Muỗi làm từ chấm đen có cánh, bay thành hàng nốt theo nhịp quạt.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-096",
+    "tieu_de": "Bà ngoại kéo màn hình xuống tưới rau",
+    "luat": "Vuốt lên hay xuống trong ứng dụng thời tiết sẽ kéo cả bầu trời theo.",
+    "boi_canh": [
+      "BBC-020"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BDC-061",
+      "BSC-022",
+      "BDC-044"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC019",
+      "DO021"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-008",
+      "BNV-007"
+    ],
+    "co_che": "BLU-096",
+    "goi_y_dung": "Mây trượt theo đầu ngón tay, một bông tuyết phồng ra che kín khung.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-097",
+    "tieu_de": "Cột mốc quay mặt vào người lạc",
+    "luat": "Cột mốc phố tự quay mặt nhìn người chưa biết mình đang ở đâu.",
+    "boi_canh": [
+      "BBC-023"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BSV-014",
+      "BSC-082",
+      "BDC-007"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC005",
+      "DO089"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-002",
+      "BNV-004"
+    ],
+    "co_che": "BLU-097",
+    "goi_y_dung": "Làm biển gỗ xoay đồng loạt theo ánh mắt, kết cảnh ngước lên trời.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-098",
+    "tieu_de": "Đội múa có một nhịp dư",
+    "luat": "Cứ múa sai một nhịp, sân khấu sinh ra một bản sao chỉ biết múa đúng nhịp ấy.",
+    "boi_canh": [
+      "BBC-005"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BTR-012",
+      "BTR-021",
+      "BTR-023",
+      "BSC-032"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC054",
+      "DC096"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-009",
+      "BNV-010"
+    ],
+    "co_che": "BLU-098",
+    "goi_y_dung": "Các bản sao lặp động tác khác pha, xếp thành hàng ở đỉnh nhạc.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-099",
+    "tieu_de": "Con ngỗng nhận lệnh của chiếc vương miện",
+    "luat": "Ai đội vương miện thì cả đàn ngỗng đi theo như đoàn hộ vệ.",
+    "boi_canh": [
+      "BBC-039",
+      "BBC-034"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BSV-016",
+      "BDC-070",
+      "BDC-074"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC081",
+      "DC033"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-034",
+      "BNV-036"
+    ],
+    "co_che": "BLU-099",
+    "goi_y_dung": "Đàn nối thành hàng, đổi hướng đồng loạt theo vương miện.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  },
+  {
+    "tap": "BONG-100",
+    "tieu_de": "Trạm cứu hộ cho những cái sạc thất lạc",
+    "luat": "Mọi dây sạc bỏ quên sẽ tập hợp thành một sinh vật chỉ muốn tìm đúng ổ.",
+    "boi_canh": [
+      "BBC-003"
+    ],
+    "do_vat_trang_phuc_sinh_vat": [
+      "BSV-021",
+      "BDC-064",
+      "BSC-077"
+    ],
+    "tu_lieu_bi_tham_chieu": [
+      "BC018",
+      "DC103"
+    ],
+    "nhan_vat_goi_y": [
+      "BNV-001",
+      "BNV-002",
+      "BNV-004"
+    ],
+    "co_che": "BLU-100",
+    "goi_y_dung": "Dây lượn thành sinh vật mềm, tháo từng đoạn theo màu thiết bị.",
+    "uu_tien": "P2",
+    "goi_y": "Chốt đạo cụ phụ, sinh vật và hành động sau khi có kịch bản phân cảnh."
+  }
+]

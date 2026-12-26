@@ -1,0 +1,7036 @@
+{
+  "summary": {
+    "tai_san_ke_hoach": 700,
+    "tap": 100,
+    "bong_nhan_vat_hu_cau_tuoi": 13,
+    "so_luong_theo_nhom": {
+      "Nhân vật": 38,
+      "Trang phục": 28,
+      "Sinh vật": 22,
+      "Bối cảnh": 47,
+      "Đồ nền và nội thất": 110,
+      "Đạo cụ cầm tay": 75,
+      "Cơ chế kỳ lạ riêng từng tập": 100,
+      "Hiệu ứng hình dùng chung": 36,
+      "Module & diễn hoạt": 138,
+      "Âm thanh": 96,
+      "Giọng nữ": 10
+    },
+    "so_luong_theo_dot": {
+      "1": 271,
+      "3": 149,
+      "2": 280
+    },
+    "so_boi_canh_chinh_va_phu_duoc_gan": 47,
+    "tham_chieu_bi": {
+      "catalog_count": 1013,
+      "branch": "lo-1",
+      "commit": "0185993269eb696d5c451c716fb05d35114dcc00",
+      "matrix_unique_boi_canh": 39,
+      "matrix_unique_dao_cu_sinh_vat": 81
+    },
+    "ghi_chu": "Danh mục kế hoạch V1, chưa phải mô hình hay kịch bản đầy đủ. Các gói luật là rig/FX/logic riêng, không đếm lại từng mesh trong gói. Mỗi mẫu vải, camera preset, âm thanh là một mã tái sử dụng; không đếm frame hoặc output phim. Không nhập hình, mesh, đồ vật, hiệu ứng, nhạc của Bi."
+  },
+  "assets": [
+    {
+      "ma": "BNV-001",
+      "nhom": "Nhân vật",
+      "phan_nhom": "Tuyến chính và gia đình",
+      "ten": "Bông 13 tuổi · mặt vuông bo tròn, tóc nơ đặc trưng",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "001,002,003,004,005,006,007,008,009,010,011,012,013,014,015,016,017,018,019,020,021,022,023,024,025,026,027,028,029,030,031,032,033,034,035,036,037,038,039,040,041,042,043,044,045,046,047,048,049,050,051,052,053,054,055,056,057,058,059,060,061,062,063,064,065,066,067,068,069,070,071,072,073,074,075,076,077,078,079,080,081,082,083,084,085,086,087,088,089,090,091,092,093,094,095,096,097,098,099,100"
+    },
+    {
+      "ma": "BNV-002",
+      "nhom": "Nhân vật",
+      "phan_nhom": "Tuyến chính và gia đình",
+      "ten": "Bi em trai (phiên bản thiết kế Bông)",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "001,005,009,010,012,014,015,018,019,020,022,025,026,027,028,030,032,035,036,038,040,042,044,045,047,050,054,055,058,060,061,062,064,068,070,072,074,076,078,080,082,085,086,087,088,089,090,092,094,097,100"
+    },
+    {
+      "ma": "BNV-003",
+      "nhom": "Nhân vật",
+      "phan_nhom": "Tuyến chính và gia đình",
+      "ten": "Mẹ Bông",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "001,012,014,016,022,032,033,042,044,052,072,092"
+    },
+    {
+      "ma": "BNV-004",
+      "nhom": "Nhân vật",
+      "phan_nhom": "Tuyến chính và gia đình",
+      "ten": "Bố Bông",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "001,004,005,006,007,010,012,014,017,020,022,026,027,030,032,034,036,037,040,042,044,047,050,052,056,057,060,061,066,070,072,074,080,084,086,087,090,092,097,100"
+    },
+    {
+      "ma": "BNV-005",
+      "nhom": "Nhân vật",
+      "phan_nhom": "Tuyến chính và gia đình",
+      "ten": "Ông nội",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "002,074"
+    },
+    {
+      "ma": "BNV-006",
+      "nhom": "Nhân vật",
+      "phan_nhom": "Tuyến chính và gia đình",
+      "ten": "Bà nội",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "002,006"
+    },
+    {
+      "ma": "BNV-007",
+      "nhom": "Nhân vật",
+      "phan_nhom": "Tuyến chính và gia đình",
+      "ten": "Ông ngoại",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "096"
+    },
+    {
+      "ma": "BNV-008",
+      "nhom": "Nhân vật",
+      "phan_nhom": "Tuyến chính và gia đình",
+      "ten": "Bà ngoại",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "062,075,096"
+    },
+    {
+      "ma": "BNV-009",
+      "nhom": "Nhân vật",
+      "phan_nhom": "Bạn bè",
+      "ten": "Cốm · bạn mê múa",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "001,011,031,041,051,071,091,098"
+    },
+    {
+      "ma": "BNV-010",
+      "nhom": "Nhân vật",
+      "phan_nhom": "Bạn bè",
+      "ten": "Tèo · bạn lắm trò",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "001,003,008,013,033,041,043,046,051,053,065,071,073,076,083,091,093,095,098"
+    },
+    {
+      "ma": "BNV-011",
+      "nhom": "Nhân vật",
+      "phan_nhom": "Bạn bè",
+      "ten": "Duy · bạn mê toán",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "003"
+    },
+    {
+      "ma": "BNV-012",
+      "nhom": "Nhân vật",
+      "phan_nhom": "Bạn bè",
+      "ten": "Mít · bạn nhỏ hiếu kỳ",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BNV-013",
+      "nhom": "Nhân vật",
+      "phan_nhom": "Bạn bè",
+      "ten": "Bạn mới nhút nhát",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "003"
+    },
+    {
+      "ma": "BNV-014",
+      "nhom": "Nhân vật",
+      "phan_nhom": "Bạn bè",
+      "ten": "Đội trưởng bóng đá",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "008,018,048,065"
+    },
+    {
+      "ma": "BNV-015",
+      "nhom": "Nhân vật",
+      "phan_nhom": "Bạn bè",
+      "ten": "Bạn chơi cờ",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "028"
+    },
+    {
+      "ma": "BNV-016",
+      "nhom": "Nhân vật",
+      "phan_nhom": "Bạn bè",
+      "ten": "Bạn dẫn chương trình học sinh",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "063,081,088,095"
+    },
+    {
+      "ma": "BNV-017",
+      "nhom": "Nhân vật",
+      "phan_nhom": "Người lớn",
+      "ten": "Thầy Nghiêm",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "003,013,021,023,033,046,053,073,083,093"
+    },
+    {
+      "ma": "BNV-018",
+      "nhom": "Nhân vật",
+      "phan_nhom": "Người lớn",
+      "ten": "Cô giáo chủ nhiệm",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "023,043"
+    },
+    {
+      "ma": "BNV-019",
+      "nhom": "Nhân vật",
+      "phan_nhom": "Người lớn",
+      "ten": "Hiệu trưởng",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "063,077"
+    },
+    {
+      "ma": "BNV-020",
+      "nhom": "Nhân vật",
+      "phan_nhom": "Người lớn",
+      "ten": "Bác bảo vệ",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "007,067"
+    },
+    {
+      "ma": "BNV-021",
+      "nhom": "Nhân vật",
+      "phan_nhom": "Người lớn",
+      "ten": "Cô bán rau",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "017,021,037,066"
+    },
+    {
+      "ma": "BNV-022",
+      "nhom": "Nhân vật",
+      "phan_nhom": "Người lớn",
+      "ten": "Bác bán phở",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "004,034,084"
+    },
+    {
+      "ma": "BNV-023",
+      "nhom": "Nhân vật",
+      "phan_nhom": "Người lớn",
+      "ten": "Chú làm bánh",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "024"
+    },
+    {
+      "ma": "BNV-024",
+      "nhom": "Nhân vật",
+      "phan_nhom": "Người lớn",
+      "ten": "Bác tài xe buýt",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "087"
+    },
+    {
+      "ma": "BNV-025",
+      "nhom": "Nhân vật",
+      "phan_nhom": "Người lớn",
+      "ten": "Chú đầu bếp",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BNV-026",
+      "nhom": "Nhân vật",
+      "phan_nhom": "Người lớn",
+      "ten": "Bác thợ cắt tóc",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "057"
+    },
+    {
+      "ma": "BNV-027",
+      "nhom": "Nhân vật",
+      "phan_nhom": "Người lớn",
+      "ten": "Trọng tài",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "008,018,028,038,048,058,065,068,078,088"
+    },
+    {
+      "ma": "BNV-028",
+      "nhom": "Nhân vật",
+      "phan_nhom": "Người lớn",
+      "ten": "Giám khảo hội diễn",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "077,081"
+    },
+    {
+      "ma": "BNV-029",
+      "nhom": "Nhân vật",
+      "phan_nhom": "Người lớn",
+      "ten": "Cô bán kem",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "094"
+    },
+    {
+      "ma": "BNV-030",
+      "nhom": "Nhân vật",
+      "phan_nhom": "Người lớn",
+      "ten": "Chú giao hàng",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "090"
+    },
+    {
+      "ma": "BNV-031",
+      "nhom": "Nhân vật",
+      "phan_nhom": "Người lớn",
+      "ten": "Bác thợ sửa cầu",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "079"
+    },
+    {
+      "ma": "BNV-032",
+      "nhom": "Nhân vật",
+      "phan_nhom": "Cổ tích · vũ trụ",
+      "ten": "Bà tiên hướng dẫn",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "019,069"
+    },
+    {
+      "ma": "BNV-033",
+      "nhom": "Nhân vật",
+      "phan_nhom": "Cổ tích · vũ trụ",
+      "ten": "Thần đèn",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "049"
+    },
+    {
+      "ma": "BNV-034",
+      "nhom": "Nhân vật",
+      "phan_nhom": "Cổ tích · vũ trụ",
+      "ten": "Vua vụng về",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "029,039,059,069,079,099"
+    },
+    {
+      "ma": "BNV-035",
+      "nhom": "Nhân vật",
+      "phan_nhom": "Cổ tích · vũ trụ",
+      "ten": "Quan giữ cổng",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "039,059"
+    },
+    {
+      "ma": "BNV-036",
+      "nhom": "Nhân vật",
+      "phan_nhom": "Cổ tích · vũ trụ",
+      "ten": "Lính nghi thức",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "099"
+    },
+    {
+      "ma": "BNV-037",
+      "nhom": "Nhân vật",
+      "phan_nhom": "Cổ tích · vũ trụ",
+      "ten": "Họa sĩ tượng đá",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "089"
+    },
+    {
+      "ma": "BNV-038",
+      "nhom": "Nhân vật",
+      "phan_nhom": "Cổ tích · vũ trụ",
+      "ten": "Cư dân sao Hỏa · quản trạm",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "010,020,040,060"
+    },
+    {
+      "ma": "BTR-001",
+      "nhom": "Trang phục",
+      "phan_nhom": "Bông · bộ chính và biến thể",
+      "ten": "Kem đen nơ lớn (nhận diện chuẩn)",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "011"
+    },
+    {
+      "ma": "BTR-002",
+      "nhom": "Trang phục",
+      "phan_nhom": "Bông · bộ chính và biến thể",
+      "ten": "Đồng phục áo trắng váy xếp",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BTR-003",
+      "nhom": "Trang phục",
+      "phan_nhom": "Bông · bộ chính và biến thể",
+      "ten": "Đồ ngủ mây",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BTR-004",
+      "nhom": "Trang phục",
+      "phan_nhom": "Bông · bộ chính và biến thể",
+      "ten": "Áo khoác hai túi",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "021"
+    },
+    {
+      "ma": "BTR-005",
+      "nhom": "Trang phục",
+      "phan_nhom": "Bông · bộ chính và biến thể",
+      "ten": "Bộ áo khóa kéo trời",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "031"
+    },
+    {
+      "ma": "BTR-006",
+      "nhom": "Trang phục",
+      "phan_nhom": "Bông · bộ chính và biến thể",
+      "ten": "Áo in hình nghỉ trưa",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "041,064"
+    },
+    {
+      "ma": "BTR-007",
+      "nhom": "Trang phục",
+      "phan_nhom": "Bông · bộ chính và biến thể",
+      "ten": "Tất sọc tàng hình",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "051"
+    },
+    {
+      "ma": "BTR-008",
+      "nhom": "Trang phục",
+      "phan_nhom": "Bông · bộ chính và biến thể",
+      "ten": "Mũ đi biển phối xanh",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "061"
+    },
+    {
+      "ma": "BTR-009",
+      "nhom": "Trang phục",
+      "phan_nhom": "Bông · bộ chính và biến thể",
+      "ten": "Khăn quàng đỏ",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "071"
+    },
+    {
+      "ma": "BTR-010",
+      "nhom": "Trang phục",
+      "phan_nhom": "Bông · bộ chính và biến thể",
+      "ten": "Túi xách tiểu thư",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "081"
+    },
+    {
+      "ma": "BTR-011",
+      "nhom": "Trang phục",
+      "phan_nhom": "Bông · bộ chính và biến thể",
+      "ten": "Váy ly mở khán đài",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "091"
+    },
+    {
+      "ma": "BTR-012",
+      "nhom": "Trang phục",
+      "phan_nhom": "Bông · bộ chính và biến thể",
+      "ten": "Trang phục múa hội trường",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "001,098"
+    },
+    {
+      "ma": "BTR-013",
+      "nhom": "Trang phục",
+      "phan_nhom": "Bông · bộ chính và biến thể",
+      "ten": "Bộ thể thao xanh ngọc",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "048"
+    },
+    {
+      "ma": "BTR-014",
+      "nhom": "Trang phục",
+      "phan_nhom": "Bông · bộ chính và biến thể",
+      "ten": "Đồ bơi hoạt hình kín đáo",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "094"
+    },
+    {
+      "ma": "BTR-015",
+      "nhom": "Trang phục",
+      "phan_nhom": "Bông · bộ chính và biến thể",
+      "ten": "Bộ tiên tập sự",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "019"
+    },
+    {
+      "ma": "BTR-016",
+      "nhom": "Trang phục",
+      "phan_nhom": "Bông · bộ chính và biến thể",
+      "ten": "Váy cổ tích",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "029"
+    },
+    {
+      "ma": "BTR-017",
+      "nhom": "Trang phục",
+      "phan_nhom": "Bông · bộ chính và biến thể",
+      "ten": "Bộ phi hành gia nơ hologram",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "010,040"
+    },
+    {
+      "ma": "BTR-018",
+      "nhom": "Trang phục",
+      "phan_nhom": "Bông · bộ chính và biến thể",
+      "ten": "Áo lab công nghệ",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BTR-019",
+      "nhom": "Trang phục",
+      "phan_nhom": "Biến thể diễn viên có vai",
+      "ten": "Bi · đồng phục",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BTR-020",
+      "nhom": "Trang phục",
+      "phan_nhom": "Biến thể diễn viên có vai",
+      "ten": "Bi · ở nhà",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BTR-021",
+      "nhom": "Trang phục",
+      "phan_nhom": "Biến thể diễn viên có vai",
+      "ten": "Cốm · đồ múa giống Bông",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "001,098"
+    },
+    {
+      "ma": "BTR-022",
+      "nhom": "Trang phục",
+      "phan_nhom": "Biến thể diễn viên có vai",
+      "ten": "Tèo · đồ thi đấu",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BTR-023",
+      "nhom": "Trang phục",
+      "phan_nhom": "Biến thể diễn viên có vai",
+      "ten": "Đội múa đồng phục",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "001,098"
+    },
+    {
+      "ma": "BTR-024",
+      "nhom": "Trang phục",
+      "phan_nhom": "Biến thể diễn viên có vai",
+      "ten": "Ba ông bố áo kẻ",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "001"
+    },
+    {
+      "ma": "BTR-025",
+      "nhom": "Trang phục",
+      "phan_nhom": "Biến thể diễn viên có vai",
+      "ten": "Bố · áo ngôi sao",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BTR-026",
+      "nhom": "Trang phục",
+      "phan_nhom": "Biến thể diễn viên có vai",
+      "ten": "Bà · tạp dề vườn",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BTR-027",
+      "nhom": "Trang phục",
+      "phan_nhom": "Biến thể diễn viên có vai",
+      "ten": "Vua · lễ phục",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BTR-028",
+      "nhom": "Trang phục",
+      "phan_nhom": "Biến thể diễn viên có vai",
+      "ten": "Bác tài · áo nhận diện",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "087"
+    },
+    {
+      "ma": "BSV-001",
+      "nhom": "Sinh vật",
+      "phan_nhom": "Thú cưng và muông thú",
+      "ten": "Mèo Mướp phiên bản Bông",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "005"
+    },
+    {
+      "ma": "BSV-002",
+      "nhom": "Sinh vật",
+      "phan_nhom": "Thú cưng và muông thú",
+      "ten": "Chó Tương phiên bản Bông",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "025"
+    },
+    {
+      "ma": "BSV-003",
+      "nhom": "Sinh vật",
+      "phan_nhom": "Thú cưng và muông thú",
+      "ten": "Vịt đầu đàn",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "015,093"
+    },
+    {
+      "ma": "BSV-004",
+      "nhom": "Sinh vật",
+      "phan_nhom": "Thú cưng và muông thú",
+      "ten": "Vịt theo đàn",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "015"
+    },
+    {
+      "ma": "BSV-005",
+      "nhom": "Sinh vật",
+      "phan_nhom": "Thú cưng và muông thú",
+      "ten": "Cá vàng",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "035"
+    },
+    {
+      "ma": "BSV-006",
+      "nhom": "Sinh vật",
+      "phan_nhom": "Thú cưng và muông thú",
+      "ten": "Chim sẻ",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "045"
+    },
+    {
+      "ma": "BSV-007",
+      "nhom": "Sinh vật",
+      "phan_nhom": "Thú cưng và muông thú",
+      "ten": "Thỏ tai lớn",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "055"
+    },
+    {
+      "ma": "BSV-008",
+      "nhom": "Sinh vật",
+      "phan_nhom": "Thú cưng và muông thú",
+      "ten": "Ốc sên huấn luyện viên",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "065"
+    },
+    {
+      "ma": "BSV-009",
+      "nhom": "Sinh vật",
+      "phan_nhom": "Thú cưng và muông thú",
+      "ten": "Gà mái",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "075"
+    },
+    {
+      "ma": "BSV-010",
+      "nhom": "Sinh vật",
+      "phan_nhom": "Thú cưng và muông thú",
+      "ten": "Gà con",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "075"
+    },
+    {
+      "ma": "BSV-011",
+      "nhom": "Sinh vật",
+      "phan_nhom": "Thú cưng và muông thú",
+      "ten": "Cáo ranh",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "085"
+    },
+    {
+      "ma": "BSV-012",
+      "nhom": "Sinh vật",
+      "phan_nhom": "Thú cưng và muông thú",
+      "ten": "Muỗi nốt nhạc",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "095"
+    },
+    {
+      "ma": "BSV-013",
+      "nhom": "Sinh vật",
+      "phan_nhom": "Thú cưng và muông thú",
+      "ten": "Kiến tổ trưởng",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "043"
+    },
+    {
+      "ma": "BSV-014",
+      "nhom": "Sinh vật",
+      "phan_nhom": "Thú cưng và muông thú",
+      "ten": "Bồ câu",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "097"
+    },
+    {
+      "ma": "BSV-015",
+      "nhom": "Sinh vật",
+      "phan_nhom": "Thú cưng và muông thú",
+      "ten": "Trâu cái bóng",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "067"
+    },
+    {
+      "ma": "BSV-016",
+      "nhom": "Sinh vật",
+      "phan_nhom": "Thú cưng và muông thú",
+      "ten": "Ngỗng hộ vệ",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "099"
+    },
+    {
+      "ma": "BSV-017",
+      "nhom": "Sinh vật",
+      "phan_nhom": "Cổ tích · khoa học viễn tưởng",
+      "ten": "Ma tí hon",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "009"
+    },
+    {
+      "ma": "BSV-018",
+      "nhom": "Sinh vật",
+      "phan_nhom": "Cổ tích · khoa học viễn tưởng",
+      "ten": "Rồng đỏ canh váy",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "029"
+    },
+    {
+      "ma": "BSV-019",
+      "nhom": "Sinh vật",
+      "phan_nhom": "Cổ tích · khoa học viễn tưởng",
+      "ten": "Dân hành tinh mắt ba đốm",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "010"
+    },
+    {
+      "ma": "BSV-020",
+      "nhom": "Sinh vật",
+      "phan_nhom": "Cổ tích · khoa học viễn tưởng",
+      "ten": "Đầu bếp ngoài hành tinh",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "060"
+    },
+    {
+      "ma": "BSV-021",
+      "nhom": "Sinh vật",
+      "phan_nhom": "Cổ tích · khoa học viễn tưởng",
+      "ten": "Sinh vật dây sạc",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "100"
+    },
+    {
+      "ma": "BSV-022",
+      "nhom": "Sinh vật",
+      "phan_nhom": "Cổ tích · khoa học viễn tưởng",
+      "ten": "Người tí hon ô ly",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "053"
+    },
+    {
+      "ma": "BBC-001",
+      "nhom": "Bối cảnh",
+      "phan_nhom": "Bối cảnh dựng riêng theo tập",
+      "ten": "Lớp 7A Bông",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "003,013,021,023,033,046,053,083,093"
+    },
+    {
+      "ma": "BBC-002",
+      "nhom": "Bối cảnh",
+      "phan_nhom": "Bối cảnh dựng riêng theo tập",
+      "ten": "Phòng mỹ thuật kiêm lab in 3D",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "073,076"
+    },
+    {
+      "ma": "BBC-003",
+      "nhom": "Bối cảnh",
+      "phan_nhom": "Bối cảnh dựng riêng theo tập",
+      "ten": "Phòng vẽ công nghệ tương lai",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "056,100"
+    },
+    {
+      "ma": "BBC-004",
+      "nhom": "Bối cảnh",
+      "phan_nhom": "Bối cảnh dựng riêng theo tập",
+      "ten": "Sân trường có cổng mosaic",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "041,043,046"
+    },
+    {
+      "ma": "BBC-005",
+      "nhom": "Bối cảnh",
+      "phan_nhom": "Bối cảnh dựng riêng theo tập",
+      "ten": "Hội trường trường học",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "001,051,063,081,091,095,098"
+    },
+    {
+      "ma": "BBC-006",
+      "nhom": "Bối cảnh",
+      "phan_nhom": "Bối cảnh dựng riêng theo tập",
+      "ten": "Phòng thay đồ sau cánh gà",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "001,029,086"
+    },
+    {
+      "ma": "BBC-007",
+      "nhom": "Bối cảnh",
+      "phan_nhom": "Bối cảnh dựng riêng theo tập",
+      "ten": "Hành lang và cầu thang trường",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "013"
+    },
+    {
+      "ma": "BBC-008",
+      "nhom": "Bối cảnh",
+      "phan_nhom": "Bối cảnh dựng riêng theo tập",
+      "ten": "Sân bóng vạch cong",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "008,018,058,065,078"
+    },
+    {
+      "ma": "BBC-009",
+      "nhom": "Bối cảnh",
+      "phan_nhom": "Bối cảnh dựng riêng theo tập",
+      "ten": "Nhà thi đấu cầu lông",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "048,068"
+    },
+    {
+      "ma": "BBC-010",
+      "nhom": "Bối cảnh",
+      "phan_nhom": "Bối cảnh dựng riêng theo tập",
+      "ten": "Đường đua xe đạp vòng mở",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "038"
+    },
+    {
+      "ma": "BBC-011",
+      "nhom": "Bối cảnh",
+      "phan_nhom": "Bối cảnh dựng riêng theo tập",
+      "ten": "Phòng thi cờ và xếp hình",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "028,088"
+    },
+    {
+      "ma": "BBC-012",
+      "nhom": "Bối cảnh",
+      "phan_nhom": "Bối cảnh dựng riêng theo tập",
+      "ten": "Thư viện nhiều tầng",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "007"
+    },
+    {
+      "ma": "BBC-013",
+      "nhom": "Bối cảnh",
+      "phan_nhom": "Bối cảnh dựng riêng theo tập",
+      "ten": "Hành lang thang máy dốc",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "007"
+    },
+    {
+      "ma": "BBC-014",
+      "nhom": "Bối cảnh",
+      "phan_nhom": "Bối cảnh dựng riêng theo tập",
+      "ten": "Phòng khách nhà Bông",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "006,012,022,032,035,036,052,061,072,092"
+    },
+    {
+      "ma": "BBC-015",
+      "nhom": "Bối cảnh",
+      "phan_nhom": "Bối cảnh dựng riêng theo tập",
+      "ten": "Bếp nhà Bông",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "014,026,044,064"
+    },
+    {
+      "ma": "BBC-016",
+      "nhom": "Bối cảnh",
+      "phan_nhom": "Bối cảnh dựng riêng theo tập",
+      "ten": "Phòng ngủ Bông",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "016,030,032,042,082"
+    },
+    {
+      "ma": "BBC-017",
+      "nhom": "Bối cảnh",
+      "phan_nhom": "Bối cảnh dựng riêng theo tập",
+      "ten": "Phòng Bi · vách chung",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "042,082"
+    },
+    {
+      "ma": "BBC-018",
+      "nhom": "Bối cảnh",
+      "phan_nhom": "Bối cảnh dựng riêng theo tập",
+      "ten": "Sân nhà · giàn phơi",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "022,025,055"
+    },
+    {
+      "ma": "BBC-019",
+      "nhom": "Bối cảnh",
+      "phan_nhom": "Bối cảnh dựng riêng theo tập",
+      "ten": "Nhà ông bà",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "002,006,062"
+    },
+    {
+      "ma": "BBC-020",
+      "nhom": "Bối cảnh",
+      "phan_nhom": "Bối cảnh dựng riêng theo tập",
+      "ten": "Vườn rau ông bà",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "062,075,096"
+    },
+    {
+      "ma": "BBC-021",
+      "nhom": "Bối cảnh",
+      "phan_nhom": "Bối cảnh dựng riêng theo tập",
+      "ten": "Ban công sân bay sẻ",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "045"
+    },
+    {
+      "ma": "BBC-022",
+      "nhom": "Bối cảnh",
+      "phan_nhom": "Bối cảnh dựng riêng theo tập",
+      "ten": "Hành lang khu tập thể",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "066,072,074"
+    },
+    {
+      "ma": "BBC-023",
+      "nhom": "Bối cảnh",
+      "phan_nhom": "Bối cảnh dựng riêng theo tập",
+      "ten": "Ngõ phố cổ màu pastel",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "021,027,097"
+    },
+    {
+      "ma": "BBC-024",
+      "nhom": "Bối cảnh",
+      "phan_nhom": "Bối cảnh dựng riêng theo tập",
+      "ten": "Quầy hội chợ thú cưng",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "005"
+    },
+    {
+      "ma": "BBC-025",
+      "nhom": "Bối cảnh",
+      "phan_nhom": "Bối cảnh dựng riêng theo tập",
+      "ten": "Chợ dân sinh có mái bạt",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "017,021,037"
+    },
+    {
+      "ma": "BBC-026",
+      "nhom": "Bối cảnh",
+      "phan_nhom": "Bối cảnh dựng riêng theo tập",
+      "ten": "Quán phở mẹ",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "004,034,084"
+    },
+    {
+      "ma": "BBC-027",
+      "nhom": "Bối cảnh",
+      "phan_nhom": "Bối cảnh dựng riêng theo tập",
+      "ten": "Lò bánh mì nhỏ",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "024"
+    },
+    {
+      "ma": "BBC-028",
+      "nhom": "Bối cảnh",
+      "phan_nhom": "Bối cảnh dựng riêng theo tập",
+      "ten": "Quầy nước trân châu",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "054"
+    },
+    {
+      "ma": "BBC-029",
+      "nhom": "Bối cảnh",
+      "phan_nhom": "Bối cảnh dựng riêng theo tập",
+      "ten": "Tiệm tóc",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "057"
+    },
+    {
+      "ma": "BBC-030",
+      "nhom": "Bối cảnh",
+      "phan_nhom": "Bối cảnh dựng riêng theo tập",
+      "ten": "Công viên ven hồ",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "011,047"
+    },
+    {
+      "ma": "BBC-031",
+      "nhom": "Bối cảnh",
+      "phan_nhom": "Bối cảnh dựng riêng theo tập",
+      "ten": "Hồ vịt",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "015,094"
+    },
+    {
+      "ma": "BBC-032",
+      "nhom": "Bối cảnh",
+      "phan_nhom": "Bối cảnh dựng riêng theo tập",
+      "ten": "Bãi biển tí hon",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "061"
+    },
+    {
+      "ma": "BBC-033",
+      "nhom": "Bối cảnh",
+      "phan_nhom": "Bối cảnh dựng riêng theo tập",
+      "ten": "Bể bơi giữa phố",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "094"
+    },
+    {
+      "ma": "BBC-034",
+      "nhom": "Bối cảnh",
+      "phan_nhom": "Bối cảnh dựng riêng theo tập",
+      "ten": "Quảng trường hội làng",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "067,099"
+    },
+    {
+      "ma": "BBC-035",
+      "nhom": "Bối cảnh",
+      "phan_nhom": "Bối cảnh dựng riêng theo tập",
+      "ten": "Sân khấu hội làng",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "031,071,077"
+    },
+    {
+      "ma": "BBC-036",
+      "nhom": "Bối cảnh",
+      "phan_nhom": "Bối cảnh dựng riêng theo tập",
+      "ten": "Cầu gỗ làng",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "079"
+    },
+    {
+      "ma": "BBC-037",
+      "nhom": "Bối cảnh",
+      "phan_nhom": "Bối cảnh dựng riêng theo tập",
+      "ten": "Lâu đài ma",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "009"
+    },
+    {
+      "ma": "BBC-038",
+      "nhom": "Bối cảnh",
+      "phan_nhom": "Bối cảnh dựng riêng theo tập",
+      "ten": "Xưởng tiên trên mây",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "019,049"
+    },
+    {
+      "ma": "BBC-039",
+      "nhom": "Bối cảnh",
+      "phan_nhom": "Bối cảnh dựng riêng theo tập",
+      "ten": "Cung vua",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "029,039,079,099"
+    },
+    {
+      "ma": "BBC-040",
+      "nhom": "Bối cảnh",
+      "phan_nhom": "Bối cảnh dựng riêng theo tập",
+      "ten": "Cổng lâu đài",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "059"
+    },
+    {
+      "ma": "BBC-041",
+      "nhom": "Bối cảnh",
+      "phan_nhom": "Bối cảnh dựng riêng theo tập",
+      "ten": "Bếp hoàng gia",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "069"
+    },
+    {
+      "ma": "BBC-042",
+      "nhom": "Bối cảnh",
+      "phan_nhom": "Bối cảnh dựng riêng theo tập",
+      "ten": "Rừng tượng và cáo",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "085,089"
+    },
+    {
+      "ma": "BBC-043",
+      "nhom": "Bối cảnh",
+      "phan_nhom": "Bối cảnh dựng riêng theo tập",
+      "ten": "Trạm thiết bị sao Hỏa",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "010,040,090"
+    },
+    {
+      "ma": "BBC-044",
+      "nhom": "Bối cảnh",
+      "phan_nhom": "Bối cảnh dựng riêng theo tập",
+      "ten": "Kho hàng Mặt Trăng",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "020"
+    },
+    {
+      "ma": "BBC-045",
+      "nhom": "Bối cảnh",
+      "phan_nhom": "Bối cảnh dựng riêng theo tập",
+      "ten": "Chợ vũ trụ kiêm nhà hàng",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "030,060"
+    },
+    {
+      "ma": "BBC-046",
+      "nhom": "Bối cảnh",
+      "phan_nhom": "Bối cảnh dựng riêng theo tập",
+      "ten": "Phòng thí nghiệm trọng lực",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "050,070,080"
+    },
+    {
+      "ma": "BSC-001",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Trường học",
+      "ten": "Bàn liền ghế bo",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "003,013,053"
+    },
+    {
+      "ma": "BSC-002",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Trường học",
+      "ten": "Bàn giáo viên ngăn trượt",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "023,033"
+    },
+    {
+      "ma": "BSC-003",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Trường học",
+      "ten": "Bảng phấn có viền màu",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "083"
+    },
+    {
+      "ma": "BSC-004",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Trường học",
+      "ten": "Bảng thông báo nam châm",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BSC-005",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Trường học",
+      "ten": "Quạt trần ba cánh",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "003"
+    },
+    {
+      "ma": "BSC-006",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Trường học",
+      "ten": "Cổng trường gạch mosaic",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BSC-007",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Trường học",
+      "ten": "Giá tranh học sinh",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "011"
+    },
+    {
+      "ma": "BSC-008",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Trường học",
+      "ten": "Tủ hồ sơ điểm danh",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BSC-009",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Trường học",
+      "ten": "Thềm cầu thang",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BSC-010",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Trường học",
+      "ten": "Cửa lớp ô kính",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BSC-011",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Trường học",
+      "ten": "Căng tin quầy thấp",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BSC-012",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Nhà và gia đình",
+      "ten": "Sofa chân hộp",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "022,036,061"
+    },
+    {
+      "ma": "BSC-013",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Nhà và gia đình",
+      "ten": "Bàn trà có ngăn",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "012,062"
+    },
+    {
+      "ma": "BSC-014",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Nhà và gia đình",
+      "ten": "Kệ tivi",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "042,072,092"
+    },
+    {
+      "ma": "BSC-015",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Nhà và gia đình",
+      "ten": "Bộ rèm hai lớp",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BSC-016",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Nhà và gia đình",
+      "ten": "Kệ ảnh gia đình",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "002,052"
+    },
+    {
+      "ma": "BSC-017",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Nhà và gia đình",
+      "ten": "Giường khối có đầu cong",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "032,082"
+    },
+    {
+      "ma": "BSC-018",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Nhà và gia đình",
+      "ten": "Tủ áo hai ngăn",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "030"
+    },
+    {
+      "ma": "BSC-019",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Nhà và gia đình",
+      "ten": "Bàn ăn bốn chỗ",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "062"
+    },
+    {
+      "ma": "BSC-020",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Nhà và gia đình",
+      "ten": "Bếp và chạn liền",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "044"
+    },
+    {
+      "ma": "BSC-021",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Nhà và gia đình",
+      "ten": "Giàn phơi chữ A",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "022"
+    },
+    {
+      "ma": "BSC-022",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Nhà và gia đình",
+      "ten": "Chạn rau ngoài vườn",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "096"
+    },
+    {
+      "ma": "BSC-023",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Thời trang và diễn",
+      "ten": "Gương toàn thân đèn tròn",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "051"
+    },
+    {
+      "ma": "BSC-024",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Thời trang và diễn",
+      "ten": "Giá treo váy",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BSC-025",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Thời trang và diễn",
+      "ten": "Manocanh khối",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BSC-026",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Thời trang và diễn",
+      "ten": "Sàn catwalk ngắn",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BSC-027",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Thời trang và diễn",
+      "ten": "Bàn phối phụ kiện",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BSC-028",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Thời trang và diễn",
+      "ten": "Tủ hộp nơ",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BSC-029",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Thời trang và diễn",
+      "ten": "Bục diễn thời trang",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "067"
+    },
+    {
+      "ma": "BSC-030",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Thời trang và diễn",
+      "ten": "Rèm cánh gà",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "031,071"
+    },
+    {
+      "ma": "BSC-031",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Thời trang và diễn",
+      "ten": "Hàng ghế khán giả",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "001,091"
+    },
+    {
+      "ma": "BSC-032",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Thời trang và diễn",
+      "ten": "Giàn đèn phòng diễn",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "095,098"
+    },
+    {
+      "ma": "BSC-033",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Thời trang và diễn",
+      "ten": "Bàn giám khảo",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BSC-034",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Đồ ăn",
+      "ten": "Quầy phở khung gỗ",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "004"
+    },
+    {
+      "ma": "BSC-035",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Đồ ăn",
+      "ten": "Nồi nước dùng thân lùn",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "004"
+    },
+    {
+      "ma": "BSC-036",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Đồ ăn",
+      "ten": "Bếp hơi bảo ôn",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BSC-037",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Đồ ăn",
+      "ten": "Bàn ghế quán dạng module",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BSC-038",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Đồ ăn",
+      "ten": "Lò nướng bánh có mặt kính",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "024"
+    },
+    {
+      "ma": "BSC-039",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Đồ ăn",
+      "ten": "Kệ bánh nóng",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "024"
+    },
+    {
+      "ma": "BSC-040",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Đồ ăn",
+      "ten": "Tủ kem nắp trong",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "074"
+    },
+    {
+      "ma": "BSC-041",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Đồ ăn",
+      "ten": "Máy ép ly",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "054"
+    },
+    {
+      "ma": "BSC-042",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Đồ ăn",
+      "ten": "Khay gia vị ngăn màu",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BSC-043",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Đồ ăn",
+      "ten": "Bảng thực đơn thay chữ",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "034,084"
+    },
+    {
+      "ma": "BSC-044",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Đồ ăn",
+      "ten": "Xe đẩy đồ ăn",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BSC-045",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Động vật và thiên nhiên",
+      "ten": "Chuồng gà lưới rộng",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BSC-046",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Động vật và thiên nhiên",
+      "ten": "Nhà mèo khối hai tầng",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "005"
+    },
+    {
+      "ma": "BSC-047",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Động vật và thiên nhiên",
+      "ten": "Khay thức ăn thú",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BSC-048",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Động vật và thiên nhiên",
+      "ten": "Bể cá cong",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "035"
+    },
+    {
+      "ma": "BSC-049",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Động vật và thiên nhiên",
+      "ten": "Hàng rào vườn thỏ",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BSC-050",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Động vật và thiên nhiên",
+      "ten": "Tổ chim nhỏ",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "045"
+    },
+    {
+      "ma": "BSC-051",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Động vật và thiên nhiên",
+      "ten": "Bờ ao khối thấp",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BSC-052",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Động vật và thiên nhiên",
+      "ten": "Lối mòn đá",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BSC-053",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Động vật và thiên nhiên",
+      "ten": "Gốc cây nhỏ",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BSC-054",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Động vật và thiên nhiên",
+      "ten": "Bụi cỏ có tầng",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BSC-055",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Động vật và thiên nhiên",
+      "ten": "Cây hoa vườn bo",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BSC-056",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Thi đấu",
+      "ten": "Khung thành có lưới",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "008"
+    },
+    {
+      "ma": "BSC-057",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Thi đấu",
+      "ten": "Khán đài bậc gọn",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BSC-058",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Thi đấu",
+      "ten": "Bảng điểm xoay",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "008,048"
+    },
+    {
+      "ma": "BSC-059",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Thi đấu",
+      "ten": "Hố nhảy xa",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "058"
+    },
+    {
+      "ma": "BSC-060",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Thi đấu",
+      "ten": "Vạch đường đua module",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "038"
+    },
+    {
+      "ma": "BSC-061",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Thi đấu",
+      "ten": "Băng ghế đội dự bị",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "018"
+    },
+    {
+      "ma": "BSC-062",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Thi đấu",
+      "ten": "Lưới cầu lông",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "068"
+    },
+    {
+      "ma": "BSC-063",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Thi đấu",
+      "ten": "Bàn cờ giải đấu",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "028"
+    },
+    {
+      "ma": "BSC-064",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Thi đấu",
+      "ten": "Bục nhận giải",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "088"
+    },
+    {
+      "ma": "BSC-065",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Thi đấu",
+      "ten": "Hai cọc kéo co",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "078"
+    },
+    {
+      "ma": "BSC-066",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Thi đấu",
+      "ten": "Vạch xuất phát",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "065"
+    },
+    {
+      "ma": "BSC-067",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Công nghệ",
+      "ten": "Bàn máy tính có mặt trượt",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "006,056"
+    },
+    {
+      "ma": "BSC-068",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Công nghệ",
+      "ten": "Ghế xoay bánh thấp",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "056"
+    },
+    {
+      "ma": "BSC-069",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Công nghệ",
+      "ten": "Tủ đồ thông minh",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "086"
+    },
+    {
+      "ma": "BSC-070",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Công nghệ",
+      "ten": "Đế sạc",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "016"
+    },
+    {
+      "ma": "BSC-071",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Công nghệ",
+      "ten": "Màn hình hiển thị lớn",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "072,092"
+    },
+    {
+      "ma": "BSC-072",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Công nghệ",
+      "ten": "Kệ thiết bị",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BSC-073",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Công nghệ",
+      "ten": "Router đèn nhấp nháy",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "036,066"
+    },
+    {
+      "ma": "BSC-074",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Công nghệ",
+      "ten": "Camera lớp học",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "046"
+    },
+    {
+      "ma": "BSC-075",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Công nghệ",
+      "ten": "Bàn in mô hình",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "076"
+    },
+    {
+      "ma": "BSC-076",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Công nghệ",
+      "ten": "Loa hội nghị",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "066,077"
+    },
+    {
+      "ma": "BSC-077",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Công nghệ",
+      "ten": "Giá dây điện",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "100"
+    },
+    {
+      "ma": "BSC-078",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Phố xá",
+      "ten": "Sạp rau mái vải",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "017,037"
+    },
+    {
+      "ma": "BSC-079",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Phố xá",
+      "ten": "Giỏ trưng quả",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "017"
+    },
+    {
+      "ma": "BSC-080",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Phố xá",
+      "ten": "Sạp cá thùng thấp",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BSC-081",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Phố xá",
+      "ten": "Ghế đá cong",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "047,085"
+    },
+    {
+      "ma": "BSC-082",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Phố xá",
+      "ten": "Cột mốc xoay",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "097"
+    },
+    {
+      "ma": "BSC-083",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Phố xá",
+      "ten": "Hộp đèn giao thông",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "027"
+    },
+    {
+      "ma": "BSC-084",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Phố xá",
+      "ten": "Vạch qua phố module",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "027"
+    },
+    {
+      "ma": "BSC-085",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Phố xá",
+      "ten": "Biển ga nhỏ",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "007"
+    },
+    {
+      "ma": "BSC-086",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Phố xá",
+      "ten": "Trạm đón xe mái nhẹ",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "087"
+    },
+    {
+      "ma": "BSC-087",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Phố xá",
+      "ten": "Ki-ốt tiệm tóc",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "057"
+    },
+    {
+      "ma": "BSC-088",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Phố xá",
+      "ten": "Lối dốc công cộng",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "007"
+    },
+    {
+      "ma": "BSC-089",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Cổ tích",
+      "ten": "Ngai vàng bo viền",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "039,079"
+    },
+    {
+      "ma": "BSC-090",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Cổ tích",
+      "ten": "Cổng cung vua",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "039,059"
+    },
+    {
+      "ma": "BSC-091",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Cổ tích",
+      "ten": "Cột cung vân khối",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BSC-092",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Cổ tích",
+      "ten": "Lối đi lâu đài",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "009"
+    },
+    {
+      "ma": "BSC-093",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Cổ tích",
+      "ten": "Giá kho váy",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "029"
+    },
+    {
+      "ma": "BSC-094",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Cổ tích",
+      "ten": "Giàn đèn phép",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BSC-095",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Cổ tích",
+      "ten": "Quầy phát số thần đèn",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "049"
+    },
+    {
+      "ma": "BSC-096",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Cổ tích",
+      "ten": "Kệ cổ vật",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BSC-097",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Cổ tích",
+      "ten": "Bệ tượng",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "089"
+    },
+    {
+      "ma": "BSC-098",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Cổ tích",
+      "ten": "Cầu ghép khối",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "079"
+    },
+    {
+      "ma": "BSC-099",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Cổ tích",
+      "ten": "Bếp cung kiểu gạch",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "069"
+    },
+    {
+      "ma": "BSC-100",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Vũ trụ",
+      "ten": "Cửa trạm bát giác",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "090"
+    },
+    {
+      "ma": "BSC-101",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Vũ trụ",
+      "ten": "Cụm console màu",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "070,080"
+    },
+    {
+      "ma": "BSC-102",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Vũ trụ",
+      "ten": "Ghế trạm có đai",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BSC-103",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Vũ trụ",
+      "ten": "Bàn chuyển hàng",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BSC-104",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Vũ trụ",
+      "ten": "Kệ kiện từ tính",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BSC-105",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Vũ trụ",
+      "ten": "Sàn lưới trọng lực",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "050"
+    },
+    {
+      "ma": "BSC-106",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Vũ trụ",
+      "ten": "Cửa kho khí nén",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BSC-107",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Vũ trụ",
+      "ten": "Vách kính hành tinh",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BSC-108",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Vũ trụ",
+      "ten": "Quầy chợ ngoài hành tinh",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BSC-109",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Vũ trụ",
+      "ten": "Bục điều khiển robot",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "040"
+    },
+    {
+      "ma": "BSC-110",
+      "nhom": "Đồ nền và nội thất",
+      "phan_nhom": "Vũ trụ",
+      "ten": "Cổng kiểm tra thiết bị",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BDC-001",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Trường và thủ công",
+      "ten": "Tờ đề rời",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "013,033,063,083,093"
+    },
+    {
+      "ma": "BDC-002",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Trường và thủ công",
+      "ten": "Vở ô ly",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "033,053,093"
+    },
+    {
+      "ma": "BDC-003",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Trường và thủ công",
+      "ten": "Viên phấn",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "047,063"
+    },
+    {
+      "ma": "BDC-004",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Trường và thủ công",
+      "ten": "Bút chì",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "089"
+    },
+    {
+      "ma": "BDC-005",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Trường và thủ công",
+      "ten": "Cục tẩy",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "073"
+    },
+    {
+      "ma": "BDC-006",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Trường và thủ công",
+      "ten": "Hộp màu",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "070,089"
+    },
+    {
+      "ma": "BDC-007",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Trường và thủ công",
+      "ten": "Tờ sơ đồ giấy",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "027,043,050,073,094,097"
+    },
+    {
+      "ma": "BDC-008",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Trường và thủ công",
+      "ten": "Thẻ tên",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "003,010,025,039,041,085,095"
+    },
+    {
+      "ma": "BDC-009",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Trường và thủ công",
+      "ten": "Giấy in cuộn",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "013"
+    },
+    {
+      "ma": "BDC-010",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Trường và thủ công",
+      "ten": "Thước thẳng",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BDC-011",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Trường và thủ công",
+      "ten": "Bảng con",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "023,050,059,079"
+    },
+    {
+      "ma": "BDC-012",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Trường và thủ công",
+      "ten": "Bìa cứng gấp",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "030,073,076,082,088"
+    },
+    {
+      "ma": "BDC-013",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Trường và thủ công",
+      "ten": "Bút dạ",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "043,084"
+    },
+    {
+      "ma": "BDC-014",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Trường và thủ công",
+      "ten": "Kẹp giấy",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BDC-015",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Trường và thủ công",
+      "ten": "Thẻ số",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "007,019,023,042,044,049,059,063,074,077,087"
+    },
+    {
+      "ma": "BDC-016",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Nhà và thời trang",
+      "ten": "Kính lão",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "002"
+    },
+    {
+      "ma": "BDC-017",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Nhà và thời trang",
+      "ten": "Điều khiển tivi",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "012,092"
+    },
+    {
+      "ma": "BDC-018",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Nhà và thời trang",
+      "ten": "Thìa",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "014,064"
+    },
+    {
+      "ma": "BDC-019",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Nhà và thời trang",
+      "ten": "Chăn",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "082"
+    },
+    {
+      "ma": "BDC-020",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Nhà và thời trang",
+      "ten": "Mũ đi biển",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "061"
+    },
+    {
+      "ma": "BDC-021",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Nhà và thời trang",
+      "ten": "Nơ tóc lớn",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "010,011,046,080"
+    },
+    {
+      "ma": "BDC-022",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Nhà và thời trang",
+      "ten": "Ruy băng",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "001,078,091"
+    },
+    {
+      "ma": "BDC-023",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Nhà và thời trang",
+      "ten": "Khăn tay",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "009,071"
+    },
+    {
+      "ma": "BDC-024",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Nhà và thời trang",
+      "ten": "Túi xách mẫu",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "081"
+    },
+    {
+      "ma": "BDC-025",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Nhà và thời trang",
+      "ten": "Chiếc tất",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "040,051"
+    },
+    {
+      "ma": "BDC-026",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Nhà và thời trang",
+      "ten": "Áo khoác trơn",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "021,022"
+    },
+    {
+      "ma": "BDC-027",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Nhà và thời trang",
+      "ten": "Vé giấy",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "005,032,035,042"
+    },
+    {
+      "ma": "BDC-028",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Nhà và thời trang",
+      "ten": "Hộp quần áo",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "086"
+    },
+    {
+      "ma": "BDC-029",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Nhà và thời trang",
+      "ten": "Ảnh in",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "052,057"
+    },
+    {
+      "ma": "BDC-030",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Nhà và thời trang",
+      "ten": "Khay trà",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "049,062"
+    },
+    {
+      "ma": "BDC-031",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Đồ ăn và chăn nuôi",
+      "ten": "Tô phở",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "004,026"
+    },
+    {
+      "ma": "BDC-032",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Đồ ăn và chăn nuôi",
+      "ten": "Ổ bánh mì",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "024,060,076"
+    },
+    {
+      "ma": "BDC-033",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Đồ ăn và chăn nuôi",
+      "ten": "Lòng đỏ trứng",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "014"
+    },
+    {
+      "ma": "BDC-034",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Đồ ăn và chăn nuôi",
+      "ten": "Tô bún",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "034"
+    },
+    {
+      "ma": "BDC-035",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Đồ ăn và chăn nuôi",
+      "ten": "Hạt cơm",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "044"
+    },
+    {
+      "ma": "BDC-036",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Đồ ăn và chăn nuôi",
+      "ten": "Ly sữa",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "014"
+    },
+    {
+      "ma": "BDC-037",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Đồ ăn và chăn nuôi",
+      "ten": "Ống hút",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "054"
+    },
+    {
+      "ma": "BDC-038",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Đồ ăn và chăn nuôi",
+      "ten": "Viên trân châu",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "054"
+    },
+    {
+      "ma": "BDC-039",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Đồ ăn và chăn nuôi",
+      "ten": "Đĩa bánh",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "060,064,074,084"
+    },
+    {
+      "ma": "BDC-040",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Đồ ăn và chăn nuôi",
+      "ten": "Que kem",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "094"
+    },
+    {
+      "ma": "BDC-041",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Đồ ăn và chăn nuôi",
+      "ten": "Cà rốt",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "055"
+    },
+    {
+      "ma": "BDC-042",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Đồ ăn và chăn nuôi",
+      "ten": "Quả trứng",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "075"
+    },
+    {
+      "ma": "BDC-043",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Đồ ăn và chăn nuôi",
+      "ten": "Con cá đồ chơi",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BDC-044",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Đồ ăn và chăn nuôi",
+      "ten": "Bó rau",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "017,021,037,096"
+    },
+    {
+      "ma": "BDC-045",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Đồ ăn và chăn nuôi",
+      "ten": "Miếng chanh",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "086"
+    },
+    {
+      "ma": "BDC-046",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Thể thao và đường phố",
+      "ten": "Quả bóng đá",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "008"
+    },
+    {
+      "ma": "BDC-047",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Thể thao và đường phố",
+      "ten": "Còi thể thao",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "048,065,077"
+    },
+    {
+      "ma": "BDC-048",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Thể thao và đường phố",
+      "ten": "Cờ cổ vũ",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "018,038"
+    },
+    {
+      "ma": "BDC-049",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Thể thao và đường phố",
+      "ten": "Ô che nắng",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "058,067"
+    },
+    {
+      "ma": "BDC-050",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Thể thao và đường phố",
+      "ten": "Dây kéo co",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "078"
+    },
+    {
+      "ma": "BDC-051",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Thể thao và đường phố",
+      "ten": "Vợt cầu lông",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "068"
+    },
+    {
+      "ma": "BDC-052",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Thể thao và đường phố",
+      "ten": "Quả cầu lông",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "068"
+    },
+    {
+      "ma": "BDC-053",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Thể thao và đường phố",
+      "ten": "Cúp khối",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "081,088"
+    },
+    {
+      "ma": "BDC-054",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Thể thao và đường phố",
+      "ten": "Quân cờ bộ",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "028"
+    },
+    {
+      "ma": "BDC-055",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Thể thao và đường phố",
+      "ten": "Đồng hồ bấm giờ",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "028"
+    },
+    {
+      "ma": "BDC-056",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Thể thao và đường phố",
+      "ten": "Xe đạp nhỏ",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "038"
+    },
+    {
+      "ma": "BDC-057",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Thể thao và đường phố",
+      "ten": "Xe đẩy ghế",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "018"
+    },
+    {
+      "ma": "BDC-058",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Thể thao và đường phố",
+      "ten": "Thẻ đặt chỗ",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "047"
+    },
+    {
+      "ma": "BDC-059",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Thể thao và đường phố",
+      "ten": "Thước dây",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "037,058"
+    },
+    {
+      "ma": "BDC-060",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Thể thao và đường phố",
+      "ten": "Cọc hiệu",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BDC-061",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Công nghệ và cổ tích",
+      "ten": "Điện thoại",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "016,026,036,066,072,080,096"
+    },
+    {
+      "ma": "BDC-062",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Công nghệ và cổ tích",
+      "ten": "Máy ảnh",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "041,046,052,057"
+    },
+    {
+      "ma": "BDC-063",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Công nghệ và cổ tích",
+      "ten": "Chuột máy tính",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "006,056"
+    },
+    {
+      "ma": "BDC-064",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Công nghệ và cổ tích",
+      "ten": "Dây sạc",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "100"
+    },
+    {
+      "ma": "BDC-065",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Công nghệ và cổ tích",
+      "ten": "Thẻ pin",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "016"
+    },
+    {
+      "ma": "BDC-066",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Công nghệ và cổ tích",
+      "ten": "Hộp kiện hàng",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "006,020,030,032,090"
+    },
+    {
+      "ma": "BDC-067",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Công nghệ và cổ tích",
+      "ten": "Vali",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "020"
+    },
+    {
+      "ma": "BDC-068",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Công nghệ và cổ tích",
+      "ten": "Thẻ mũi tên",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "020,045"
+    },
+    {
+      "ma": "BDC-069",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Công nghệ và cổ tích",
+      "ten": "Bút phép",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "019,069"
+    },
+    {
+      "ma": "BDC-070",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Công nghệ và cổ tích",
+      "ten": "Vương miện",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "099"
+    },
+    {
+      "ma": "BDC-071",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Công nghệ và cổ tích",
+      "ten": "Bi màu",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "070"
+    },
+    {
+      "ma": "BDC-072",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Công nghệ và cổ tích",
+      "ten": "Nồi canh",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "069"
+    },
+    {
+      "ma": "BDC-073",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Công nghệ và cổ tích",
+      "ten": "Mảnh gương",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "083"
+    },
+    {
+      "ma": "BDC-074",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Công nghệ và cổ tích",
+      "ten": "Giỏ hạt",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "055,099"
+    },
+    {
+      "ma": "BDC-075",
+      "nhom": "Đạo cụ cầm tay",
+      "phan_nhom": "Công nghệ và cổ tích",
+      "ten": "Bưu thiếp",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "090"
+    },
+    {
+      "ma": "BLU-001",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Rig dính lưng nam châm và tách khi đổi phụ kiện",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "001"
+    },
+    {
+      "ma": "BLU-002",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Lớp phụ đề giọng ông do bà nhập",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "002"
+    },
+    {
+      "ma": "BLU-003",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Điểm danh kích hoạt bàn ghế đứng và người đông cứng",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "003"
+    },
+    {
+      "ma": "BLU-004",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Sợi phở kéo xuyên nhiều bàn co giãn",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "004"
+    },
+    {
+      "ma": "BLU-005",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Bàn ký hợp đồng tuyển người cho mèo",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "005"
+    },
+    {
+      "ma": "BLU-006",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Căn nhà ZIP bung bản sao từ hộp",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "006"
+    },
+    {
+      "ma": "BLU-007",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Thang máy chạy ngang bám nút gọi",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "007"
+    },
+    {
+      "ma": "BLU-008",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Quả bóng nhân đôi khi sút trượt",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "008"
+    },
+    {
+      "ma": "BLU-009",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Ma chia đôi tỷ lệ theo giật mình và lớn theo vỗ tay",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "009"
+    },
+    {
+      "ma": "BLU-010",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Huy hiệu nhận nhầm chức vụ trên áo",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "010"
+    },
+    {
+      "ma": "BLU-011",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Nơ tóc đổi hướng luồng gió lá",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "011"
+    },
+    {
+      "ma": "BLU-012",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Điều khiển bỏ qua đoạn và jump-cut hậu quả",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "012"
+    },
+    {
+      "ma": "BLU-013",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Đề thi cuộn dài theo số tờ xin",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "013"
+    },
+    {
+      "ma": "BLU-014",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Vòng lặp bữa sáng khi gõ lòng đỏ",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "014"
+    },
+    {
+      "ma": "BLU-015",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Đàn vịt rẽ theo xi nhan mắt",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "015"
+    },
+    {
+      "ma": "BLU-016",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Cơ thể khóa chuyển động theo pin",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "016"
+    },
+    {
+      "ma": "BLU-017",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Hàng người xếp ngang biến thành vòng tròn",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "017"
+    },
+    {
+      "ma": "BLU-018",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Ghế tính thành tích bằng ván nghiêng",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "018"
+    },
+    {
+      "ma": "BLU-019",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Đũa thần kiểm tra chữ cái đầu",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "019"
+    },
+    {
+      "ma": "BLU-020",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Kiện hàng chuyển trọng lực theo mũi tên",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "020"
+    },
+    {
+      "ma": "BLU-021",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Cặp túi nối hai không gian trao tay",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "021"
+    },
+    {
+      "ma": "BLU-022",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Nhà lật trái đảo tường và nội thất",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "022"
+    },
+    {
+      "ma": "BLU-023",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Bục giảng trượt giữa các tiết học",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "023"
+    },
+    {
+      "ma": "BLU-024",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Bánh mì kẹp cả phòng họp",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "024"
+    },
+    {
+      "ma": "BLU-025",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Chữ không bay khỏi miệng vào miệng chó",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "025"
+    },
+    {
+      "ma": "BLU-026",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Bộ gõ dấu biến hình gà và món ăn",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "026"
+    },
+    {
+      "ma": "BLU-027",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Ô gạch tách khỏi vạch đi theo người",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "027"
+    },
+    {
+      "ma": "BLU-028",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Quân cờ ngáp và tự nhảy ô nghỉ",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "028"
+    },
+    {
+      "ma": "BLU-029",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Rồng nhận màu và ôm nhầm đồ",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "029"
+    },
+    {
+      "ma": "BLU-030",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Khối không gian làm phòng dài thêm",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "030"
+    },
+    {
+      "ma": "BLU-031",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Khóa kéo thay phông đường chân trời",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "031"
+    },
+    {
+      "ma": "BLU-032",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Phòng ngủ hóa toa tàu nối ga bàn ăn",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "032"
+    },
+    {
+      "ma": "BLU-033",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Mùi bài văn hiện hình qua làn hương",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "033"
+    },
+    {
+      "ma": "BLU-034",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Bún thắt nút khi gọi món vòng vo",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "034"
+    },
+    {
+      "ma": "BLU-035",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Bể cá ngược vai bán vé xem người",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "035"
+    },
+    {
+      "ma": "BLU-036",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Robot hút bụi xóa vùng rồi hoàn nguyên",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "036"
+    },
+    {
+      "ma": "BLU-037",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Thực phẩm dài theo thước rồi cuộn",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "037"
+    },
+    {
+      "ma": "BLU-038",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Đường đua nở vòng khi reo",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "038"
+    },
+    {
+      "ma": "BLU-039",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Chữ vương điều khiển hình ngai",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "039"
+    },
+    {
+      "ma": "BLU-040",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Máy in hai phía nhầm toàn bộ đồ trái",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "040"
+    },
+    {
+      "ma": "BLU-041",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Họa tiết áo rời vải hóa nhân vật",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "041"
+    },
+    {
+      "ma": "BLU-042",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Máy bán vé đếm lượt hỏi",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "042"
+    },
+    {
+      "ma": "BLU-043",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Tổ kiến có sơ đồ phân công",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "043"
+    },
+    {
+      "ma": "BLU-044",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Nồi cơm họp và biểu quyết hạt",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "044"
+    },
+    {
+      "ma": "BLU-045",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Sân bay chim sẻ thu nhỏ có vạch",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "045"
+    },
+    {
+      "ma": "BLU-046",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Bộ lọc thay mặt bằng chi tiết nổi trội",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "046"
+    },
+    {
+      "ma": "BLU-047",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Ghế đặt chỗ tự nở theo bóng",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "047"
+    },
+    {
+      "ma": "BLU-048",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Ba còi điều khiển đối tượng đông cứng",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "048"
+    },
+    {
+      "ma": "BLU-049",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Quầy số thứ tự điều ước của thần đèn",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "049"
+    },
+    {
+      "ma": "BLU-050",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Mặt đất đổi hướng bản đồ",
+      "phuong_an": "Thiết kế mới",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "050"
+    },
+    {
+      "ma": "BLU-051",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Tất sọc làm mất đoạn chân",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "051"
+    },
+    {
+      "ma": "BLU-052",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Ảnh khung hút người tới muộn",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "052"
+    },
+    {
+      "ma": "BLU-053",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Căn hộ tí hon lấp ô vở",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "053"
+    },
+    {
+      "ma": "BLU-054",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Trân châu phồng qua ống hút",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "054"
+    },
+    {
+      "ma": "BLU-055",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Tai thỏ đặt cà rốt theo số nhịp",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "055"
+    },
+    {
+      "ma": "BLU-056",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Con trỏ chọn và kéo vật khỏi màn hình",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "056"
+    },
+    {
+      "ma": "BLU-057",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Kéo phép cắt viền ảnh ảnh hưởng vật",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "057"
+    },
+    {
+      "ma": "BLU-058",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Khoảng nhảy đo phụ kiện rơi",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "058"
+    },
+    {
+      "ma": "BLU-059",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Cửa cung chỉ mở khi trả lời sai",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "059"
+    },
+    {
+      "ma": "BLU-060",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Món ăn biến hình theo biểu cảm",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "060"
+    },
+    {
+      "ma": "BLU-061",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Bãi biển xuất hiện dưới vành mũ",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "061"
+    },
+    {
+      "ma": "BLU-062",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Bà nhân bản theo tiếng gọi",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "062"
+    },
+    {
+      "ma": "BLU-063",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Dấu phẩy thành phút giải lao",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "063"
+    },
+    {
+      "ma": "BLU-064",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Đĩa bánh tự chia theo ánh mắt",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "064"
+    },
+    {
+      "ma": "BLU-065",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Đường nhớt ốc làm chậm cục bộ",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "065"
+    },
+    {
+      "ma": "BLU-066",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Vòng tải mạng khóa nét mặt",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "066"
+    },
+    {
+      "ma": "BLU-067",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Cổng thu và trả bóng theo dáng",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "067"
+    },
+    {
+      "ma": "BLU-068",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Vợt đánh chữ nổi sửa luật bóng",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "068"
+    },
+    {
+      "ma": "BLU-069",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Cánh tiên mọc ở vật được chỉ",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "069"
+    },
+    {
+      "ma": "BLU-070",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Máy giặt rút màu thành bi",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "070"
+    },
+    {
+      "ma": "BLU-071",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Khăn nơ viết lại kết cảnh",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "071"
+    },
+    {
+      "ma": "BLU-072",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Lưới cửa sổ video hút người",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "072"
+    },
+    {
+      "ma": "BLU-073",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Mảnh sơ đồ bị tẩy làm phòng mất",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "073"
+    },
+    {
+      "ma": "BLU-074",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Bánh tuổi chồng tầng rồi thành tàu",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "074"
+    },
+    {
+      "ma": "BLU-075",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Trứng có khóa nhận diện gà mẹ",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "075"
+    },
+    {
+      "ma": "BLU-076",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Máy in thiếu trục chiều cao",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "076"
+    },
+    {
+      "ma": "BLU-077",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Máy đổi âm thanh thành khối vật",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "077"
+    },
+    {
+      "ma": "BLU-078",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Dây kéo co hút vạch đỏ",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "078"
+    },
+    {
+      "ma": "BLU-079",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Biển đang sửa gọi vật thay thế",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "079"
+    },
+    {
+      "ma": "BLU-080",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Bảng icon phóng to đồ toàn hành tinh",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "080"
+    },
+    {
+      "ma": "BLU-081",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Túi xách chỉ mở sau biện luận",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "081"
+    },
+    {
+      "ma": "BLU-082",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Chăn kéo vách chia phòng",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "082"
+    },
+    {
+      "ma": "BLU-083",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Bảng đổi đề khi người quay lưng",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "083"
+    },
+    {
+      "ma": "BLU-084",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Bánh cuốn hút chữ thực đơn",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "084"
+    },
+    {
+      "ma": "BLU-085",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Cáo đổi hình theo tiếng bắt chước",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "085"
+    },
+    {
+      "ma": "BLU-086",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Tủ khóa khuôn mặt ngày hôm qua",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "086"
+    },
+    {
+      "ma": "BLU-087",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Cửa xe buýt mở bằng phiếu đồng thuận",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "087"
+    },
+    {
+      "ma": "BLU-088",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Khối xếp hình đổi mặt đất theo trống",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "088"
+    },
+    {
+      "ma": "BLU-089",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Tượng đá khóa pose theo tranh",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "089"
+    },
+    {
+      "ma": "BLU-090",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Thiệp mở cổng tới hình vẽ",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "090"
+    },
+    {
+      "ma": "BLU-091",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Nếp váy xòe hàng ghế",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "091"
+    },
+    {
+      "ma": "BLU-092",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Điều khiển biến người thành kênh truyền hình",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "092"
+    },
+    {
+      "ma": "BLU-093",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Vở điền từ gọi vật vào lớp lồng",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "093"
+    },
+    {
+      "ma": "BLU-094",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Bản đồ co mùa hè theo kem tan",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "094"
+    },
+    {
+      "ma": "BLU-095",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Muỗi nuốt và nhả nốt nhạc",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "095"
+    },
+    {
+      "ma": "BLU-096",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Ứng dụng vuốt kéo trời mây",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "096"
+    },
+    {
+      "ma": "BLU-097",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Biển đường xoay nhìn người lạc",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "097"
+    },
+    {
+      "ma": "BLU-098",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Bản sao lặp nhịp múa sai",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "098"
+    },
+    {
+      "ma": "BLU-099",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Vương miện điều khiển đàn ngỗng",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "099"
+    },
+    {
+      "ma": "BLU-100",
+      "nhom": "Cơ chế kỳ lạ riêng từng tập",
+      "phan_nhom": "Gói rig/biến hình/đồ phép (100 luật)",
+      "ten": "Sinh vật dây sạc tháo về đúng thiết bị",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "100"
+    },
+    {
+      "ma": "BFX-001",
+      "nhom": "Hiệu ứng hình dùng chung",
+      "phan_nhom": "Hiệu ứng hình 2D/3D",
+      "ten": "Viền sáng vật được chọn",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BFX-002",
+      "nhom": "Hiệu ứng hình dùng chung",
+      "phan_nhom": "Hiệu ứng hình 2D/3D",
+      "ten": "Bong bóng lời thoại",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BFX-003",
+      "nhom": "Hiệu ứng hình dùng chung",
+      "phan_nhom": "Hiệu ứng hình 2D/3D",
+      "ten": "Chữ 3D bật lên",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BFX-004",
+      "nhom": "Hiệu ứng hình dùng chung",
+      "phan_nhom": "Hiệu ứng hình 2D/3D",
+      "ten": "Dấu hỏi nảy",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BFX-005",
+      "nhom": "Hiệu ứng hình dùng chung",
+      "phan_nhom": "Hiệu ứng hình 2D/3D",
+      "ten": "Hạt sáng phép",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BFX-006",
+      "nhom": "Hiệu ứng hình dùng chung",
+      "phan_nhom": "Hiệu ứng hình 2D/3D",
+      "ten": "Vệt gió cong",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BFX-007",
+      "nhom": "Hiệu ứng hình dùng chung",
+      "phan_nhom": "Hiệu ứng hình 2D/3D",
+      "ten": "Lá bị cuốn",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BFX-008",
+      "nhom": "Hiệu ứng hình dùng chung",
+      "phan_nhom": "Hiệu ứng hình 2D/3D",
+      "ten": "Bụi phấn",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BFX-009",
+      "nhom": "Hiệu ứng hình dùng chung",
+      "phan_nhom": "Hiệu ứng hình 2D/3D",
+      "ten": "Sương nhẹ",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BFX-010",
+      "nhom": "Hiệu ứng hình dùng chung",
+      "phan_nhom": "Hiệu ứng hình 2D/3D",
+      "ten": "Chớp màu",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BFX-011",
+      "nhom": "Hiệu ứng hình dùng chung",
+      "phan_nhom": "Hiệu ứng hình 2D/3D",
+      "ten": "Mảnh giấy bay",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BFX-012",
+      "nhom": "Hiệu ứng hình dùng chung",
+      "phan_nhom": "Hiệu ứng hình 2D/3D",
+      "ten": "Vật rơi toon",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BFX-013",
+      "nhom": "Hiệu ứng hình dùng chung",
+      "phan_nhom": "Hiệu ứng hình 2D/3D",
+      "ten": "Sóng va chạm",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BFX-014",
+      "nhom": "Hiệu ứng hình dùng chung",
+      "phan_nhom": "Hiệu ứng hình 2D/3D",
+      "ten": "Mây bụi chân",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BFX-015",
+      "nhom": "Hiệu ứng hình dùng chung",
+      "phan_nhom": "Hiệu ứng hình 2D/3D",
+      "ten": "Sao quanh đầu",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BFX-016",
+      "nhom": "Hiệu ứng hình dùng chung",
+      "phan_nhom": "Hiệu ứng hình 2D/3D",
+      "ten": "Vết dính nam châm",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BFX-017",
+      "nhom": "Hiệu ứng hình dùng chung",
+      "phan_nhom": "Hiệu ứng hình 2D/3D",
+      "ten": "Bóng giãn",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BFX-018",
+      "nhom": "Hiệu ứng hình dùng chung",
+      "phan_nhom": "Hiệu ứng hình 2D/3D",
+      "ten": "Cổng tròn phát sáng",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BFX-019",
+      "nhom": "Hiệu ứng hình dùng chung",
+      "phan_nhom": "Hiệu ứng hình 2D/3D",
+      "ten": "Đường nối hai không gian",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BFX-020",
+      "nhom": "Hiệu ứng hình dùng chung",
+      "phan_nhom": "Hiệu ứng hình 2D/3D",
+      "ten": "Lưới chọn vật thể",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BFX-021",
+      "nhom": "Hiệu ứng hình dùng chung",
+      "phan_nhom": "Hiệu ứng hình 2D/3D",
+      "ten": "Vệt tốc độ",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BFX-022",
+      "nhom": "Hiệu ứng hình dùng chung",
+      "phan_nhom": "Hiệu ứng hình 2D/3D",
+      "ten": "Giọt nước khối",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BFX-023",
+      "nhom": "Hiệu ứng hình dùng chung",
+      "phan_nhom": "Hiệu ứng hình 2D/3D",
+      "ten": "Bọt đồ uống",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BFX-024",
+      "nhom": "Hiệu ứng hình dùng chung",
+      "phan_nhom": "Hiệu ứng hình 2D/3D",
+      "ten": "Hơi món nóng",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BFX-025",
+      "nhom": "Hiệu ứng hình dùng chung",
+      "phan_nhom": "Hiệu ứng hình 2D/3D",
+      "ten": "Vệt hương",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BFX-026",
+      "nhom": "Hiệu ứng hình dùng chung",
+      "phan_nhom": "Hiệu ứng hình 2D/3D",
+      "ten": "Vết cầu vồng",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BFX-027",
+      "nhom": "Hiệu ứng hình dùng chung",
+      "phan_nhom": "Hiệu ứng hình 2D/3D",
+      "ten": "Kính mờ",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BFX-028",
+      "nhom": "Hiệu ứng hình dùng chung",
+      "phan_nhom": "Hiệu ứng hình 2D/3D",
+      "ten": "Phản chiếu lật",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BFX-029",
+      "nhom": "Hiệu ứng hình dùng chung",
+      "phan_nhom": "Hiệu ứng hình 2D/3D",
+      "ten": "Nhấp nháy mất sóng",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BFX-030",
+      "nhom": "Hiệu ứng hình dùng chung",
+      "phan_nhom": "Hiệu ứng hình 2D/3D",
+      "ten": "Vòng tải dữ liệu",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BFX-031",
+      "nhom": "Hiệu ứng hình dùng chung",
+      "phan_nhom": "Hiệu ứng hình 2D/3D",
+      "ten": "Icon pin",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BFX-032",
+      "nhom": "Hiệu ứng hình dùng chung",
+      "phan_nhom": "Hiệu ứng hình 2D/3D",
+      "ten": "Vạch đếm",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BFX-033",
+      "nhom": "Hiệu ứng hình dùng chung",
+      "phan_nhom": "Hiệu ứng hình 2D/3D",
+      "ten": "Lưới không gian",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BFX-034",
+      "nhom": "Hiệu ứng hình dùng chung",
+      "phan_nhom": "Hiệu ứng hình 2D/3D",
+      "ten": "Quầng trọng lực",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BFX-035",
+      "nhom": "Hiệu ứng hình dùng chung",
+      "phan_nhom": "Hiệu ứng hình 2D/3D",
+      "ten": "Ánh đèn sân khấu quét",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BFX-036",
+      "nhom": "Hiệu ứng hình dùng chung",
+      "phan_nhom": "Hiệu ứng hình 2D/3D",
+      "ten": "Pháo giấy kết cảnh",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-001",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Khung rig",
+      "ten": "Khung trẻ nữ",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-002",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Khung rig",
+      "ten": "Khung trẻ nam",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-003",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Khung rig",
+      "ten": "Khung người trưởng thành",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-004",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Khung rig",
+      "ten": "Khung người cao tuổi",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-005",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Khung rig",
+      "ten": "Khung sinh vật hai chân và bốn chân",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-006",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Biểu cảm",
+      "ten": "Trung tính",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-007",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Biểu cảm",
+      "ten": "Cười nhẹ",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-008",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Biểu cảm",
+      "ten": "Cười hết cỡ",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-009",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Biểu cảm",
+      "ten": "Cười ngượng",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-010",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Biểu cảm",
+      "ten": "Há hốc",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-011",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Biểu cảm",
+      "ten": "Giận dỗi",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-012",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Biểu cảm",
+      "ten": "Sợ nhẹ",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-013",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Biểu cảm",
+      "ten": "Nheo mắt nghi ngờ",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-014",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Biểu cảm",
+      "ten": "Nhíu mày suy nghĩ",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-015",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Biểu cảm",
+      "ten": "Khóc toon",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-016",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Biểu cảm",
+      "ten": "Mếu",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-017",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Biểu cảm",
+      "ten": "Chán nản",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-018",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Biểu cảm",
+      "ten": "Tự hào",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-019",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Biểu cảm",
+      "ten": "Bối rối",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-020",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Biểu cảm",
+      "ten": "Nháy mắt",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-021",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Biểu cảm",
+      "ten": "Mắt long lanh",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-022",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Tóc module",
+      "ten": "Bob ngang",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-023",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Tóc module",
+      "ten": "Tóc mái lệch",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-024",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Tóc module",
+      "ten": "Tóc đuôi ngựa",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-025",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Tóc module",
+      "ten": "Tóc búi",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-026",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Tóc module",
+      "ten": "Tóc tết hai bên",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-027",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Tóc module",
+      "ten": "Tóc dài thẳng",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-028",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Tóc module",
+      "ten": "Tóc ngắn dựng",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-029",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Tóc module",
+      "ten": "Tóc xoăn",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-030",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Tóc module",
+      "ten": "Tóc bạc búi",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-031",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Tóc module",
+      "ten": "Tóc bạc ngắn",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-032",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Tóc module",
+      "ten": "Tóc trọc bo",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-033",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Tóc module",
+      "ten": "Tóc mái ngố",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-034",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Quần áo quần chúng",
+      "ten": "Áo phông cổ tròn",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-035",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Quần áo quần chúng",
+      "ten": "Áo polo",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-036",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Quần áo quần chúng",
+      "ten": "Áo kẻ",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-037",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Quần áo quần chúng",
+      "ten": "Áo gile",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-038",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Quần áo quần chúng",
+      "ten": "Áo khoác nhẹ",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-039",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Quần áo quần chúng",
+      "ten": "Áo dài cách điệu",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-040",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Quần áo quần chúng",
+      "ten": "Áo sơ mi",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-041",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Quần áo quần chúng",
+      "ten": "Áo blouse",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-042",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Quần áo quần chúng",
+      "ten": "Áo hoodie",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-043",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Quần áo quần chúng",
+      "ten": "Quần dài",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-044",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Quần áo quần chúng",
+      "ten": "Quần short",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-045",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Quần áo quần chúng",
+      "ten": "Váy midi toon",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-046",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Quần áo quần chúng",
+      "ten": "Váy yếm",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-047",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Quần áo quần chúng",
+      "ten": "Tạp dề",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-048",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Quần áo quần chúng",
+      "ten": "Bộ thể thao",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-049",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Quần áo quần chúng",
+      "ten": "Áo choàng phép",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-050",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Quần áo quần chúng",
+      "ten": "Bộ kỹ thuật viên",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-051",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Quần áo quần chúng",
+      "ten": "Bộ đồng phục công cộng",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-052",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Phụ kiện module",
+      "ten": "Nơ cổ",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-053",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Phụ kiện module",
+      "ten": "Nơ tóc nhỏ",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-054",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Phụ kiện module",
+      "ten": "Kính tròn",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-055",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Phụ kiện module",
+      "ten": "Kính chữ nhật",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-056",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Phụ kiện module",
+      "ten": "Băng đô",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-057",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Phụ kiện module",
+      "ten": "Mũ lưỡi trai",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-058",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Phụ kiện module",
+      "ten": "Mũ đầu bếp",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-059",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Phụ kiện module",
+      "ten": "Mũ bảo vệ",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-060",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Phụ kiện module",
+      "ten": "Giày thể thao",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-061",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Phụ kiện module",
+      "ten": "Giày bệt",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-062",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Phụ kiện module",
+      "ten": "Dép",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-063",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Phụ kiện module",
+      "ten": "Túi đeo",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-064",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Chuyển động",
+      "ten": "Đi thường",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-065",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Chuyển động",
+      "ten": "Chạy",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-066",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Chuyển động",
+      "ten": "Chạy tại chỗ",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-067",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Chuyển động",
+      "ten": "Nhảy",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-068",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Chuyển động",
+      "ten": "Bật lui",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-069",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Chuyển động",
+      "ten": "Đứng dậy",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-070",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Chuyển động",
+      "ten": "Ngồi xuống",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-071",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Chuyển động",
+      "ten": "Leo cầu thang",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-072",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Chuyển động",
+      "ten": "Nghiêng đầu",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-073",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Chuyển động",
+      "ten": "Gật đầu",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-074",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Chuyển động",
+      "ten": "Lắc đầu",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-075",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Chuyển động",
+      "ten": "Cúi chào",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-076",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Chuyển động",
+      "ten": "Chỉ tay",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-077",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Chuyển động",
+      "ten": "Vẫy tay",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-078",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Chuyển động",
+      "ten": "Vỗ tay",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-079",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Chuyển động",
+      "ten": "Ôm đồ",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-080",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Chuyển động",
+      "ten": "Nâng đồ",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-081",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Chuyển động",
+      "ten": "Đưa nhận đồ",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-082",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Chuyển động",
+      "ten": "Kéo",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-083",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Chuyển động",
+      "ten": "Đẩy",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-084",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Chuyển động",
+      "ten": "Quay người",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-085",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Chuyển động",
+      "ten": "Ngã ngồi toon",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-086",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Chuyển động",
+      "ten": "Trượt chân toon",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-087",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Chuyển động",
+      "ten": "Gãi đầu",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-088",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Chuyển động",
+      "ten": "Chống nạnh",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-089",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Chuyển động",
+      "ten": "Che miệng cười",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-090",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Chuyển động",
+      "ten": "Giơ tay phát biểu",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-091",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Chuyển động",
+      "ten": "Thì thầm",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-092",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Chuyển động",
+      "ten": "Chớp mắt",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-093",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Chuyển động",
+      "ten": "Há miệng nói",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-094",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Chuyển động",
+      "ten": "Cầm bút viết",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-095",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Chuyển động",
+      "ten": "Gõ điện thoại",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-096",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Chuyển động",
+      "ten": "Tạo dáng catwalk",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-097",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Chuyển động",
+      "ten": "Múa nhịp đơn",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-098",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Chuyển động",
+      "ten": "Đá bóng",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-099",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Chuyển động",
+      "ten": "Đạp xe",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-100",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Chuyển động",
+      "ten": "Ném nhẹ",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-101",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Chuyển động",
+      "ten": "Thổi còi",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-102",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Chuyển động",
+      "ten": "Cúi nhặt",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-103",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Chuyển động",
+      "ten": "Phản ứng giật mình",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-104",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Vật liệu",
+      "ten": "Nhựa lì kem",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-105",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Vật liệu",
+      "ten": "Nhựa hồng phấn",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-106",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Vật liệu",
+      "ten": "Nhựa đen nhám",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-107",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Vật liệu",
+      "ten": "Vải dệt toon",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-108",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Vật liệu",
+      "ten": "Vải ly",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-109",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Vật liệu",
+      "ten": "Gỗ sáng",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-110",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Vật liệu",
+      "ten": "Gạch men",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-111",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Vật liệu",
+      "ten": "Đá mịn",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-112",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Vật liệu",
+      "ten": "Kính",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-113",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Vật liệu",
+      "ten": "Kim loại mờ",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-114",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Vật liệu",
+      "ten": "Nước toon",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-115",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Vật liệu",
+      "ten": "Phát sáng",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-116",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Trời và thời tiết",
+      "ten": "Trời sáng",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-117",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Trời và thời tiết",
+      "ten": "Trời chiều",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-118",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Trời và thời tiết",
+      "ten": "Đêm sao",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-119",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Trời và thời tiết",
+      "ten": "Mây thấp",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-120",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Trời và thời tiết",
+      "ten": "Mưa nhẹ",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-121",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Trời và thời tiết",
+      "ten": "Tuyết stylized",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-122",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Chiếu sáng",
+      "ten": "Cửa sổ sáng",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-123",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Chiếu sáng",
+      "ten": "Lớp học mềm",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-124",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Chiếu sáng",
+      "ten": "Bếp ấm",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-125",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Chiếu sáng",
+      "ten": "Đèn sân khấu",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-126",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Chiếu sáng",
+      "ten": "Trăng xanh",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-127",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Chiếu sáng",
+      "ten": "Vũ trụ tím ngọc",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-128",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Máy quay",
+      "ten": "Toàn 3/4",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-129",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Máy quay",
+      "ten": "Cận phản ứng",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-130",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Máy quay",
+      "ten": "Cận đạo cụ",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-131",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Máy quay",
+      "ten": "Góc từ trên",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-132",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Máy quay",
+      "ten": "Góc thấp hài",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-133",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Máy quay",
+      "ten": "Dolly vào",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-134",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Máy quay",
+      "ten": "Pan theo động tác",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-135",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Máy quay",
+      "ten": "Chuyển cảnh wipe",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-136",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Đồ họa",
+      "ten": "Nhãn hook dọc",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-137",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Đồ họa",
+      "ten": "Caption hai dòng",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BMD-138",
+      "nhom": "Module & diễn hoạt",
+      "phan_nhom": "Đồ họa",
+      "ten": "Biển kết và logo Bông",
+      "phuong_an": "Thiết kế mới",
+      "dot": 1,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-001",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Nền không gian",
+      "ten": "Lớp học trước giờ",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-002",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Nền không gian",
+      "ten": "Lớp giờ ra chơi",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-003",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Nền không gian",
+      "ten": "Sân trường",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-004",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Nền không gian",
+      "ten": "Hội trường có người",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-005",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Nền không gian",
+      "ten": "Căng tin",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-006",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Nền không gian",
+      "ten": "Phòng khách",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-007",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Nền không gian",
+      "ten": "Bếp gia đình",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-008",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Nền không gian",
+      "ten": "Vườn nhà",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-009",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Nền không gian",
+      "ten": "Ban công",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-010",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Nền không gian",
+      "ten": "Ngõ phố",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-011",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Nền không gian",
+      "ten": "Chợ rau",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-012",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Nền không gian",
+      "ten": "Quán ăn",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-013",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Nền không gian",
+      "ten": "Tiệm bánh",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-014",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Nền không gian",
+      "ten": "Sân thi đấu",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-015",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Nền không gian",
+      "ten": "Nhà thi đấu",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-016",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Nền không gian",
+      "ten": "Thư viện",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-017",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Nền không gian",
+      "ten": "Công viên",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-018",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Nền không gian",
+      "ten": "Bờ hồ",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-019",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Nền không gian",
+      "ten": "Xe buýt",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-020",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Nền không gian",
+      "ten": "Lâu đài yên",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-021",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Nền không gian",
+      "ten": "Trạm vũ trụ",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-022",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Nền không gian",
+      "ten": "Buồng hàng không gian",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-023",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Hiệu ứng hài và phép",
+      "ten": "Pop nhẹ",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-024",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Hiệu ứng hài và phép",
+      "ten": "Pop đôi",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-025",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Hiệu ứng hài và phép",
+      "ten": "Pop cụm",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-026",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Hiệu ứng hài và phép",
+      "ten": "Boing ngắn",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-027",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Hiệu ứng hài và phép",
+      "ten": "Boing dài",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-028",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Hiệu ứng hài và phép",
+      "ten": "Swoosh trái",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-029",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Hiệu ứng hài và phép",
+      "ten": "Swoosh phải",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-030",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Hiệu ứng hài và phép",
+      "ten": "Swoosh xoay",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-031",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Hiệu ứng hài và phép",
+      "ten": "Thud vật mềm",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-032",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Hiệu ứng hài và phép",
+      "ten": "Thud vật gỗ",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-033",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Hiệu ứng hài và phép",
+      "ten": "Clonk kim loại",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-034",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Hiệu ứng hài và phép",
+      "ten": "Rung hài",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-035",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Hiệu ứng hài và phép",
+      "ten": "Bật nam châm",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-036",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Hiệu ứng hài và phép",
+      "ten": "Tách nam châm",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-037",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Hiệu ứng hài và phép",
+      "ten": "Kéo khóa",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-038",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Hiệu ứng hài và phép",
+      "ten": "Búng ngón",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-039",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Hiệu ứng hài và phép",
+      "ten": "Chớp phép",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-040",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Hiệu ứng hài và phép",
+      "ten": "Tách bản sao",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-041",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Hiệu ứng hài và phép",
+      "ten": "Thu nhỏ",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-042",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Hiệu ứng hài và phép",
+      "ten": "Phóng to",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-043",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Hiệu ứng hài và phép",
+      "ten": "Một khối lăn",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-044",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Hiệu ứng hài và phép",
+      "ten": "Giấy xổ",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-045",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Hiệu ứng hài và phép",
+      "ten": "Xé giấy",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-046",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Hiệu ứng hài và phép",
+      "ten": "Tẩy phấn",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-047",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Hiệu ứng hài và phép",
+      "ten": "Cửa mở sai",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-048",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Hiệu ứng hài và phép",
+      "ten": "Cạch nút khóa",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-049",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Hiệu ứng hài và phép",
+      "ten": "Ping máy tính",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-050",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Hiệu ứng hài và phép",
+      "ten": "Beep pin yếu",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-051",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Hiệu ứng hài và phép",
+      "ten": "Tiếng báo lỗi",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-052",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Hiệu ứng hài và phép",
+      "ten": "Mất sóng",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-053",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Hiệu ứng hài và phép",
+      "ten": "Đang tải",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-054",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Hiệu ứng hài và phép",
+      "ten": "Chuyển cổng",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-055",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Hiệu ứng hài và phép",
+      "ten": "Quét vật",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-056",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Hiệu ứng hài và phép",
+      "ten": "Rơi bi",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-057",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Hiệu ứng hài và phép",
+      "ten": "Chữ bật",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-058",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Hiệu ứng hài và phép",
+      "ten": "Còi lỗi",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-059",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Hiệu ứng hài và phép",
+      "ten": "Kéo đồ",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-060",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Hiệu ứng hài và phép",
+      "ten": "Bong bóng nổ",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-061",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Hiệu ứng hài và phép",
+      "ten": "Giọt to",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-062",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Hiệu ứng hài và phép",
+      "ten": "Phun hơi",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-063",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Hiệu ứng hài và phép",
+      "ten": "Nốt hụt",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-064",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Hiệu ứng hài và phép",
+      "ten": "Nhịp thất bại",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-065",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Hiệu ứng hài và phép",
+      "ten": "Nhịp thành công",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-066",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Hiệu ứng hài và phép",
+      "ten": "Khoảnh khắc im",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-067",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Hiệu ứng hài và phép",
+      "ten": "Phản ứng khán giả",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-068",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Tiếng động và sinh vật",
+      "ten": "Bước trẻ",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-069",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Tiếng động và sinh vật",
+      "ten": "Bước người lớn",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-070",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Tiếng động và sinh vật",
+      "ten": "Bước chạy",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-071",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Tiếng động và sinh vật",
+      "ten": "Vỗ tay đơn",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-072",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Tiếng động và sinh vật",
+      "ten": "Vỗ tay nhóm",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-073",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Tiếng động và sinh vật",
+      "ten": "Cười nhóm",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-074",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Tiếng động và sinh vật",
+      "ten": "Áo sột soạt",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-075",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Tiếng động và sinh vật",
+      "ten": "Ghế kéo",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-076",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Tiếng động và sinh vật",
+      "ten": "Quạt quay",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-077",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Tiếng động và sinh vật",
+      "ten": "Chảo xèo",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-078",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Tiếng động và sinh vật",
+      "ten": "Nước rót",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-079",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Tiếng động và sinh vật",
+      "ten": "Bát chạm",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-080",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Tiếng động và sinh vật",
+      "ten": "Mèo meo",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-081",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Tiếng động và sinh vật",
+      "ten": "Chó sủa nhỏ",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-082",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Tiếng động và sinh vật",
+      "ten": "Vịt quạc",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-083",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Tiếng động và sinh vật",
+      "ten": "Chim sẻ",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-084",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Tiếng động và sinh vật",
+      "ten": "Gà cục tác",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-085",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Tiếng động và sinh vật",
+      "ten": "Ngỗng",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-086",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Tiếng động và sinh vật",
+      "ten": "Rồng hừ toon",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-087",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Nhạc nền nguyên bản theo vai trò",
+      "ten": "Mở luật vui",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-088",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Nhạc nền nguyên bản theo vai trò",
+      "ten": "Rắc rối tăng dần",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-089",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Nhạc nền nguyên bản theo vai trò",
+      "ten": "Chuyển cảnh trường",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-090",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Nhạc nền nguyên bản theo vai trò",
+      "ten": "Gia đình tinh nghịch",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-091",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Nhạc nền nguyên bản theo vai trò",
+      "ten": "Catwalk hài",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-092",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Nhạc nền nguyên bản theo vai trò",
+      "ten": "Ẩm thực vui",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-093",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Nhạc nền nguyên bản theo vai trò",
+      "ten": "Rượt đuổi thú cưng",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-094",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Nhạc nền nguyên bản theo vai trò",
+      "ten": "Thi đấu nhẹ",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-095",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Nhạc nền nguyên bản theo vai trò",
+      "ten": "Cổ tích ngộ nghĩnh",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BAT-096",
+      "nhom": "Âm thanh",
+      "phan_nhom": "Nhạc nền nguyên bản theo vai trò",
+      "ten": "Vũ trụ kết bất ngờ",
+      "phuong_an": "Tạo mới, nguồn được phép",
+      "dot": 2,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BGI-001",
+      "nhom": "Giọng nữ",
+      "phan_nhom": "Preset tiếng Việt",
+      "ten": "Vị trí preset nữ 001",
+      "phuong_an": "Chờ nhập và nghe thử riêng",
+      "dot": 1,
+      "trang_thai": "HOLD_IMPORT",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BGI-002",
+      "nhom": "Giọng nữ",
+      "phan_nhom": "Preset tiếng Việt",
+      "ten": "Vị trí preset nữ 002",
+      "phuong_an": "Chờ nhập và nghe thử riêng",
+      "dot": 1,
+      "trang_thai": "HOLD_IMPORT",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BGI-003",
+      "nhom": "Giọng nữ",
+      "phan_nhom": "Preset tiếng Việt",
+      "ten": "Vị trí preset nữ 003",
+      "phuong_an": "Chờ nhập và nghe thử riêng",
+      "dot": 1,
+      "trang_thai": "HOLD_IMPORT",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BGI-004",
+      "nhom": "Giọng nữ",
+      "phan_nhom": "Preset tiếng Việt",
+      "ten": "Vị trí preset nữ 004",
+      "phuong_an": "Chờ nhập và nghe thử riêng",
+      "dot": 1,
+      "trang_thai": "HOLD_IMPORT",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BGI-005",
+      "nhom": "Giọng nữ",
+      "phan_nhom": "Preset tiếng Việt",
+      "ten": "Vị trí preset nữ 005",
+      "phuong_an": "Chờ nhập và nghe thử riêng",
+      "dot": 1,
+      "trang_thai": "HOLD_IMPORT",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BGI-006",
+      "nhom": "Giọng nữ",
+      "phan_nhom": "Preset tiếng Việt",
+      "ten": "Vị trí preset nữ 006",
+      "phuong_an": "Chờ nhập và nghe thử riêng",
+      "dot": 1,
+      "trang_thai": "HOLD_IMPORT",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BGI-007",
+      "nhom": "Giọng nữ",
+      "phan_nhom": "Preset tiếng Việt",
+      "ten": "Vị trí preset nữ 007",
+      "phuong_an": "Chờ nhập và nghe thử riêng",
+      "dot": 1,
+      "trang_thai": "HOLD_IMPORT",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BGI-008",
+      "nhom": "Giọng nữ",
+      "phan_nhom": "Preset tiếng Việt",
+      "ten": "Vị trí preset nữ 008",
+      "phuong_an": "Chờ nhập và nghe thử riêng",
+      "dot": 1,
+      "trang_thai": "HOLD_IMPORT",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BGI-009",
+      "nhom": "Giọng nữ",
+      "phan_nhom": "Preset tiếng Việt",
+      "ten": "Vị trí preset nữ 009",
+      "phuong_an": "Chờ nhập và nghe thử riêng",
+      "dot": 1,
+      "trang_thai": "HOLD_IMPORT",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BGI-010",
+      "nhom": "Giọng nữ",
+      "phan_nhom": "Preset tiếng Việt",
+      "ten": "Vị trí preset nữ 010",
+      "phuong_an": "Chờ nhập và nghe thử riêng",
+      "dot": 1,
+      "trang_thai": "HOLD_IMPORT",
+      "tap_tham_chieu": ""
+    },
+    {
+      "ma": "BBC-047",
+      "nhom": "Bối cảnh",
+      "phan_nhom": "Bối cảnh dựng riêng theo tập",
+      "ten": "Cabin xe buýt · ghế và cửa biểu quyết",
+      "phuong_an": "Thiết kế mới",
+      "dot": 3,
+      "trang_thai": "PLANNED",
+      "tap_tham_chieu": "087"
+    }
+  ]
+}
