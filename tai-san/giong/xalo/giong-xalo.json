@@ -1,0 +1,406 @@
+{
+ "nguon": "thuexemayhanoi/xalo2097, tai-san/GIONG bản v2 và cong-cu/v2/am",
+ "giay_phep": "VieNeu-TTS v3 Turbo (Phạm Nguyễn Ngọc Bảo), Apache-2.0; giọng dựng sẵn, không nhân bản người thật",
+ "giong": [
+  {
+   "ma": "XALO-001",
+   "goc": "GIONG-001 · Khải",
+   "giong_goc": "Thiện Minh",
+   "gioi": "nam",
+   "hop_vai": "bố, anh lớn",
+   "cam_xuc": [
+    "bình tĩnh",
+    "căng thẳng",
+    "quyết đoán",
+    "mệt mỏi",
+    "ấm áp"
+   ],
+   "mau": "mau/XALO-001.mp3",
+   "may_nghe_sai": 0.074
+  },
+  {
+   "ma": "XALO-002",
+   "goc": "GIONG-002 · An",
+   "giong_goc": "Ngọc Huyền",
+   "gioi": "nữ",
+   "hop_vai": "Bông hoặc bạn thân lanh lợi",
+   "cam_xuc": [
+    "bình tĩnh",
+    "căng thẳng",
+    "quyết đoán",
+    "buồn",
+    "ấm áp"
+   ],
+   "mau": "mau/XALO-002.mp3",
+   "may_nghe_sai": 0.074
+  },
+  {
+   "ma": "XALO-003",
+   "goc": "GIONG-003 · Ông Bảy",
+   "giong_goc": "Thiền Tâm Đức",
+   "gioi": "nam",
+   "hop_vai": "ông ngoại hiền, hơi khàn",
+   "cam_xuc": [
+    "bình tĩnh",
+    "vui",
+    "căng thẳng",
+    "buồn",
+    "quyết đoán"
+   ],
+   "mau": "mau/XALO-003.mp3",
+   "may_nghe_sai": 0.075
+  },
+  {
+   "ma": "XALO-004",
+   "goc": "GIONG-004 · Linh",
+   "giong_goc": "Ngọc Linh",
+   "gioi": "nữ",
+   "hop_vai": "chị dịu dàng, bạn hay mơ",
+   "cam_xuc": [
+    "bình tĩnh",
+    "sợ hãi",
+    "căng thẳng",
+    "buồn",
+    "ấm áp"
+   ],
+   "mau": "mau/XALO-004.mp3",
+   "may_nghe_sai": 0.059
+  },
+  {
+   "ma": "XALO-005",
+   "goc": "GIONG-005 · Trâu Sắt",
+   "giong_goc": "Xuân Vĩnh",
+   "gioi": "nam",
+   "hop_vai": "xe buýt, máy móc biết nói",
+   "cam_xuc": [
+    "bình tĩnh",
+    "căng thẳng",
+    "quyết đoán",
+    "mệt mỏi",
+    "ấm áp"
+   ],
+   "mau": "mau/XALO-005.mp3",
+   "may_nghe_sai": 0.132
+  },
+  {
+   "ma": "XALO-006",
+   "goc": "GIONG-006 · Điều Phối",
+   "giong_goc": "Minh Đức",
+   "gioi": "nam",
+   "hop_vai": "loa trường, trợ lý máy",
+   "cam_xuc": [
+    "bình tĩnh",
+    "lạnh lùng",
+    "đe dọa",
+    "ấm áp",
+    "nhiễu lệnh"
+   ],
+   "mau": "mau/XALO-006.mp3",
+   "may_nghe_sai": 0.088
+  },
+  {
+   "ma": "XALO-007",
+   "goc": "GIONG-007 · Thầy Lâm",
+   "giong_goc": "Đức Trí",
+   "gioi": "nam",
+   "hop_vai": "ông nội, thầy giáo già",
+   "cam_xuc": [
+    "bình tĩnh",
+    "buồn",
+    "sợ hãi",
+    "quyết đoán",
+    "ấm áp"
+   ],
+   "mau": "mau/XALO-007.mp3",
+   "may_nghe_sai": 0.015
+  },
+  {
+   "ma": "XALO-008",
+   "goc": "GIONG-008 · Người gác đèo",
+   "giong_goc": "Quang Sơn",
+   "gioi": "nam",
+   "hop_vai": "bác bảo vệ, bác tài",
+   "cam_xuc": [
+    "bình tĩnh",
+    "căng thẳng",
+    "buồn",
+    "quyết đoán",
+    "ấm áp"
+   ],
+   "mau": "mau/XALO-008.mp3",
+   "may_nghe_sai": 0.162
+  },
+  {
+   "ma": "XALO-009",
+   "goc": "GIONG-009 · Kỹ sư ngủ đông",
+   "giong_goc": "Thục Đoan",
+   "gioi": "nữ",
+   "hop_vai": "cô y tá, bạn buồn ngủ",
+   "cam_xuc": [
+    "yếu ớt",
+    "sợ hãi",
+    "bình tĩnh",
+    "căng thẳng",
+    "quyết đoán"
+   ],
+   "mau": "mau/XALO-009.mp3",
+   "may_nghe_sai": 0.072
+  },
+  {
+   "ma": "XALO-010",
+   "goc": "GIONG-010 · Cha của Khải",
+   "giong_goc": "Thiện Minh",
+   "gioi": "nam",
+   "hop_vai": "người gọi qua bộ đàm",
+   "cam_xuc": [
+    "bình tĩnh",
+    "căng thẳng",
+    "buồn",
+    "quyết đoán",
+    "ấm áp"
+   ],
+   "mau": "mau/XALO-010.mp3",
+   "may_nghe_sai": 0.145
+  },
+  {
+   "ma": "XALO-011",
+   "goc": "GIONG-011 · Vị khách bí ẩn",
+   "giong_goc": "Thanh Bình",
+   "gioi": "nam",
+   "hop_vai": "khách lạ, ảo thuật gia",
+   "cam_xuc": [
+    "bình tĩnh",
+    "bí ẩn",
+    "ấm áp",
+    "buồn",
+    "căng thẳng"
+   ],
+   "mau": "mau/XALO-011.mp3",
+   "may_nghe_sai": 0.042
+  },
+  {
+   "ma": "XALO-012",
+   "goc": "GIONG-012 · Trưởng băng thu phí",
+   "giong_goc": "Minh Triết",
+   "gioi": "nam",
+   "hop_vai": "ông chủ khó tính, vai hài phản diện",
+   "cam_xuc": [
+    "mỉa mai",
+    "bình tĩnh",
+    "giận dữ",
+    "sợ hãi",
+    "quyết đoán"
+   ],
+   "mau": "mau/XALO-012.mp3",
+   "may_nghe_sai": 0.208
+  },
+  {
+   "ma": "XALO-013",
+   "goc": "GIONG-013 · Trưởng làng",
+   "giong_goc": "Kim Thanh",
+   "gioi": "nữ",
+   "hop_vai": "bà nội, cô hiệu trưởng",
+   "cam_xuc": [
+    "bình tĩnh",
+    "quyết đoán",
+    "căng thẳng",
+    "buồn",
+    "ấm áp"
+   ],
+   "mau": "mau/XALO-013.mp3",
+   "may_nghe_sai": 0.056
+  },
+  {
+   "ma": "XALO-014",
+   "goc": "GIONG-014 · Bác sĩ đoàn",
+   "giong_goc": "Mai Anh",
+   "gioi": "nữ",
+   "hop_vai": "mẹ, bác sĩ",
+   "cam_xuc": [
+    "bình tĩnh",
+    "căng thẳng",
+    "quyết đoán",
+    "buồn",
+    "ấm áp"
+   ],
+   "mau": "mau/XALO-014.mp3",
+   "may_nghe_sai": 0.042
+  },
+  {
+   "ma": "XALO-015",
+   "goc": "GIONG-015 · Nữ tài xế xe số 7",
+   "giong_goc": "Đoan Trang",
+   "gioi": "nữ",
+   "hop_vai": "cô bán hàng nói nhanh, chị đại",
+   "cam_xuc": [
+    "bình tĩnh",
+    "mỉa mai",
+    "căng thẳng",
+    "quyết đoán",
+    "ấm áp"
+   ],
+   "mau": "mau/XALO-015.mp3",
+   "may_nghe_sai": 0.069
+  },
+  {
+   "ma": "XALO-016",
+   "goc": "GIONG-016 · Tài xế xe số 9",
+   "giong_goc": "Hải Đăng",
+   "gioi": "nam",
+   "hop_vai": "anh trai cuống quýt",
+   "cam_xuc": [
+    "lo lắng",
+    "căng thẳng",
+    "bình tĩnh",
+    "quyết đoán",
+    "vui"
+   ],
+   "mau": "mau/XALO-016.mp3",
+   "may_nghe_sai": 0.083
+  },
+  {
+   "ma": "XALO-017",
+   "goc": "GIONG-017 · Con gái Robot Số 0",
+   "giong_goc": "Trúc Ly",
+   "gioi": "nữ",
+   "hop_vai": "Bông hoặc bạn nhỏ hiền",
+   "cam_xuc": [
+    "bình tĩnh",
+    "buồn",
+    "ấm áp",
+    "sợ hãi",
+    "quyết đoán"
+   ],
+   "mau": "mau/XALO-017.mp3",
+   "may_nghe_sai": 0.069
+  },
+  {
+   "ma": "XALO-018",
+   "goc": "GIONG-018 · Thị trưởng thị trấn",
+   "giong_goc": "Thái Sơn",
+   "gioi": "nam",
+   "hop_vai": "chú mệt mỏi, giám khảo",
+   "cam_xuc": [
+    "mệt mỏi",
+    "bình tĩnh",
+    "căng thẳng",
+    "buồn",
+    "quyết đoán"
+   ],
+   "mau": "mau/XALO-018.mp3",
+   "may_nghe_sai": 0.069
+  },
+  {
+   "ma": "XALO-019",
+   "goc": "GIONG-019 · Robot Số 0",
+   "giong_goc": "Quốc Tuấn",
+   "gioi": "nam",
+   "hop_vai": "người máy hiền",
+   "cam_xuc": [
+    "bình tĩnh",
+    "buồn",
+    "ấm áp",
+    "căng thẳng",
+    "quyết đoán"
+   ],
+   "mau": "mau/XALO-019.mp3",
+   "may_nghe_sai": 0.041
+  },
+  {
+   "ma": "XALO-020",
+   "goc": "GIONG-020 · Thống chế Drovik",
+   "giong_goc": "Adam",
+   "gioi": "nam",
+   "hop_vai": "rồng, quái vật vai to",
+   "cam_xuc": [
+    "lạnh lùng",
+    "đe dọa",
+    "giận dữ",
+    "bình tĩnh",
+    "buồn"
+   ],
+   "mau": "mau/XALO-020.mp3",
+   "may_nghe_sai": 0.097
+  },
+  {
+   "ma": "XALO-021",
+   "goc": "GIONG-021 · Thủ lĩnh Mặt Trăng",
+   "giong_goc": "Thùy Dung",
+   "gioi": "nữ",
+   "hop_vai": "phi hành gia, nữ hoàng",
+   "cam_xuc": [
+    "bình tĩnh",
+    "lạnh lùng",
+    "căng thẳng",
+    "quyết đoán",
+    "ấm áp"
+   ],
+   "mau": "mau/XALO-021.mp3",
+   "may_nghe_sai": 0.12
+  },
+  {
+   "ma": "XALO-022",
+   "goc": "GIONG-022 · Robot trẻ em",
+   "giong_goc": "Quỳnh Anh",
+   "gioi": "nữ",
+   "hop_vai": "người máy nhí, con vật nói được",
+   "cam_xuc": [
+    "tò mò",
+    "vui",
+    "sợ hãi",
+    "buồn",
+    "bình tĩnh"
+   ],
+   "mau": "mau/XALO-022.mp3",
+   "may_nghe_sai": 0.053
+  },
+  {
+   "ma": "XALO-023",
+   "goc": "GIONG-023 · Người hàng xóm",
+   "giong_goc": "Hải Đăng",
+   "gioi": "nam",
+   "hop_vai": "bác hàng xóm vui tính",
+   "cam_xuc": [
+    "vui",
+    "mỉa mai",
+    "bình tĩnh",
+    "buồn",
+    "mệt mỏi"
+   ],
+   "mau": "mau/XALO-023.mp3",
+   "may_nghe_sai": 0.068
+  },
+  {
+   "ma": "XALO-024",
+   "goc": "GIONG-024 · Người đòi đuổi bớt người",
+   "giong_goc": "Xuân Vĩnh",
+   "gioi": "nam",
+   "hop_vai": "chú nóng tính, trọng tài",
+   "cam_xuc": [
+    "lạnh lùng",
+    "căng thẳng",
+    "giận dữ",
+    "sợ hãi",
+    "quyết đoán"
+   ],
+   "mau": "mau/XALO-024.mp3",
+   "may_nghe_sai": 0.067
+  },
+  {
+   "ma": "XALO-025",
+   "goc": "GIONG-025 · Chỉ huy Đội Đất",
+   "giong_goc": "Quốc Tuấn",
+   "gioi": "nam",
+   "hop_vai": "huấn luyện viên nghiêm",
+   "cam_xuc": [
+    "quyết đoán",
+    "giận dữ",
+    "lạnh lùng",
+    "căng thẳng",
+    "ấm áp"
+   ],
+   "mau": "mau/XALO-025.mp3",
+   "may_nghe_sai": 0.067
+  }
+ ]
+}

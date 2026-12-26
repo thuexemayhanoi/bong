@@ -16,6 +16,8 @@ Xem nhanh: mở thư mục `bang/` (bảng ảnh có mã và tên), nghe thử �
 | BAT | 96 | âm thanh và nhạc | `am/tep/` |
 | BGI | 10 | giọng nữ dựng sẵn | `giong/giong.json` |
 
+Ngoài 700 mã còn có **25 giọng mang từ `xalo2097`** ở `giong/xalo/`: `giong-xalo.json` ghi từng giọng hợp vai nào, `mau/` là câu thử của Bông, `goc/` là 250 câu gốc. Máy đọc ở `cong-cu/giong_xalo/doc.py`.
+
 ## Khác kênh Bi ở đâu
 
 - Hình: khối gọt cạnh, tô ba bậc, bóng chấm bi, viền màu; Bi là nhựa bo tròn bóng mượt.

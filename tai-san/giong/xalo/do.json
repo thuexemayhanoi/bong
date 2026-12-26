@@ -1,0 +1,152 @@
+{
+ "XALO-001": {
+  "sai_loi": 0.074,
+  "luot": 2,
+  "f0_hz": 107,
+  "giay": 4.95
+ },
+ "XALO-002": {
+  "sai_loi": 0.074,
+  "luot": 0,
+  "f0_hz": 232,
+  "giay": 4.36
+ },
+ "XALO-003": {
+  "sai_loi": 0.075,
+  "luot": 2,
+  "f0_hz": 95,
+  "giay": 6.94
+ },
+ "XALO-004": {
+  "sai_loi": 0.059,
+  "luot": 0,
+  "f0_hz": 192,
+  "giay": 5.35
+ },
+ "XALO-005": {
+  "sai_loi": 0.132,
+  "luot": 2,
+  "f0_hz": 90,
+  "giay": 5.66
+ },
+ "XALO-006": {
+  "sai_loi": 0.088,
+  "luot": 0,
+  "f0_hz": 149,
+  "giay": 6.61
+ },
+ "XALO-007": {
+  "sai_loi": 0.015,
+  "luot": 0,
+  "f0_hz": 97,
+  "giay": 7.76
+ },
+ "XALO-008": {
+  "sai_loi": 0.162,
+  "luot": 2,
+  "f0_hz": 134,
+  "giay": 6.45
+ },
+ "XALO-009": {
+  "sai_loi": 0.072,
+  "luot": 2,
+  "f0_hz": 244,
+  "giay": 6.11
+ },
+ "XALO-010": {
+  "sai_loi": 0.145,
+  "luot": 1,
+  "f0_hz": 456,
+  "giay": 5.2
+ },
+ "XALO-011": {
+  "sai_loi": 0.042,
+  "luot": 1,
+  "f0_hz": 164,
+  "giay": 5.45
+ },
+ "XALO-012": {
+  "sai_loi": 0.208,
+  "luot": 2,
+  "f0_hz": 148,
+  "giay": 5.45
+ },
+ "XALO-013": {
+  "sai_loi": 0.056,
+  "luot": 2,
+  "f0_hz": 228,
+  "giay": 7.78
+ },
+ "XALO-014": {
+  "sai_loi": 0.042,
+  "luot": 1,
+  "f0_hz": 216,
+  "giay": 5.92
+ },
+ "XALO-015": {
+  "sai_loi": 0.069,
+  "luot": 0,
+  "f0_hz": 219,
+  "giay": 5.25
+ },
+ "XALO-016": {
+  "sai_loi": 0.083,
+  "luot": 2,
+  "f0_hz": 177,
+  "giay": 4.63
+ },
+ "XALO-017": {
+  "sai_loi": 0.069,
+  "luot": 1,
+  "f0_hz": 248,
+  "giay": 5.06
+ },
+ "XALO-018": {
+  "sai_loi": 0.069,
+  "luot": 1,
+  "f0_hz": 118,
+  "giay": 6.98
+ },
+ "XALO-019": {
+  "sai_loi": 0.041,
+  "luot": 0,
+  "f0_hz": 139,
+  "giay": 5.78
+ },
+ "XALO-020": {
+  "sai_loi": 0.097,
+  "luot": 0,
+  "f0_hz": 70,
+  "giay": 6.59
+ },
+ "XALO-021": {
+  "sai_loi": 0.12,
+  "luot": 1,
+  "f0_hz": 198,
+  "giay": 5.57
+ },
+ "XALO-022": {
+  "sai_loi": 0.053,
+  "luot": 2,
+  "f0_hz": 279,
+  "giay": 5.61
+ },
+ "XALO-023": {
+  "sai_loi": 0.068,
+  "luot": 1,
+  "f0_hz": 156,
+  "giay": 4.95
+ },
+ "XALO-024": {
+  "sai_loi": 0.067,
+  "luot": 1,
+  "f0_hz": 107,
+  "giay": 4.95
+ },
+ "XALO-025": {
+  "sai_loi": 0.067,
+  "luot": 1,
+  "f0_hz": 132,
+  "giay": 5.56
+ }
+}
