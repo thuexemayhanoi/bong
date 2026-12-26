@@ -1,701 +1,701 @@
 ﻿ma,nhom,phan_nhom,ten,phuong_an,dot,trang_thai,tap_tham_chieu
-BNV-001,Nhân vật,Tuyến chính và gia đình,"Bông 13 tuổi · mặt vuông bo tròn, tóc nơ đặc trưng",Thiết kế mới,1,PLANNED,"001,002,003,004,005,006,007,008,009,010,011,012,013,014,015,016,017,018,019,020,021,022,023,024,025,026,027,028,029,030,031,032,033,034,035,036,037,038,039,040,041,042,043,044,045,046,047,048,049,050,051,052,053,054,055,056,057,058,059,060,061,062,063,064,065,066,067,068,069,070,071,072,073,074,075,076,077,078,079,080,081,082,083,084,085,086,087,088,089,090,091,092,093,094,095,096,097,098,099,100"
-BNV-002,Nhân vật,Tuyến chính và gia đình,Bi em trai (phiên bản thiết kế Bông),Thiết kế mới,1,PLANNED,"001,005,009,010,012,014,015,018,019,020,022,025,026,027,028,030,032,035,036,038,040,042,044,045,047,050,054,055,058,060,061,062,064,068,070,072,074,076,078,080,082,085,086,087,088,089,090,092,094,097,100"
-BNV-003,Nhân vật,Tuyến chính và gia đình,Mẹ Bông,Thiết kế mới,1,PLANNED,"001,012,014,016,022,032,033,042,044,052,072,092"
-BNV-004,Nhân vật,Tuyến chính và gia đình,Bố Bông,Thiết kế mới,1,PLANNED,"001,004,005,006,007,010,012,014,017,020,022,026,027,030,032,034,036,037,040,042,044,047,050,052,056,057,060,061,066,070,072,074,080,084,086,087,090,092,097,100"
-BNV-005,Nhân vật,Tuyến chính và gia đình,Ông nội,Thiết kế mới,1,PLANNED,"002,074"
-BNV-006,Nhân vật,Tuyến chính và gia đình,Bà nội,Thiết kế mới,1,PLANNED,"002,006"
-BNV-007,Nhân vật,Tuyến chính và gia đình,Ông ngoại,Thiết kế mới,3,PLANNED,096
-BNV-008,Nhân vật,Tuyến chính và gia đình,Bà ngoại,Thiết kế mới,3,PLANNED,"062,075,096"
-BNV-009,Nhân vật,Bạn bè,Cốm · bạn mê múa,Thiết kế mới,1,PLANNED,"001,011,031,041,051,071,091,098"
-BNV-010,Nhân vật,Bạn bè,Tèo · bạn lắm trò,Thiết kế mới,1,PLANNED,"001,003,008,013,033,041,043,046,051,053,065,071,073,076,083,091,093,095,098"
-BNV-011,Nhân vật,Bạn bè,Duy · bạn mê toán,Thiết kế mới,1,PLANNED,003
-BNV-012,Nhân vật,Bạn bè,Mít · bạn nhỏ hiếu kỳ,Thiết kế mới,1,PLANNED,
-BNV-013,Nhân vật,Bạn bè,Bạn mới nhút nhát,Thiết kế mới,1,PLANNED,003
-BNV-014,Nhân vật,Bạn bè,Đội trưởng bóng đá,Thiết kế mới,1,PLANNED,"008,018,048,065"
-BNV-015,Nhân vật,Bạn bè,Bạn chơi cờ,Thiết kế mới,2,PLANNED,028
-BNV-016,Nhân vật,Bạn bè,Bạn dẫn chương trình học sinh,Thiết kế mới,3,PLANNED,"063,081,088,095"
-BNV-017,Nhân vật,Người lớn,Thầy Nghiêm,Thiết kế mới,1,PLANNED,"003,013,021,023,033,046,053,073,083,093"
-BNV-018,Nhân vật,Người lớn,Cô giáo chủ nhiệm,Thiết kế mới,2,PLANNED,"023,043"
-BNV-019,Nhân vật,Người lớn,Hiệu trưởng,Thiết kế mới,3,PLANNED,"063,077"
-BNV-020,Nhân vật,Người lớn,Bác bảo vệ,Thiết kế mới,1,PLANNED,"007,067"
-BNV-021,Nhân vật,Người lớn,Cô bán rau,Thiết kế mới,2,PLANNED,"017,021,037,066"
-BNV-022,Nhân vật,Người lớn,Bác bán phở,Thiết kế mới,1,PLANNED,"004,034,084"
-BNV-023,Nhân vật,Người lớn,Chú làm bánh,Thiết kế mới,2,PLANNED,024
-BNV-024,Nhân vật,Người lớn,Bác tài xe buýt,Thiết kế mới,3,PLANNED,087
-BNV-025,Nhân vật,Người lớn,Chú đầu bếp,Thiết kế mới,2,PLANNED,
-BNV-026,Nhân vật,Người lớn,Bác thợ cắt tóc,Thiết kế mới,3,PLANNED,057
-BNV-027,Nhân vật,Người lớn,Trọng tài,Thiết kế mới,1,PLANNED,"008,018,028,038,048,058,065,068,078,088"
-BNV-028,Nhân vật,Người lớn,Giám khảo hội diễn,Thiết kế mới,3,PLANNED,"077,081"
-BNV-029,Nhân vật,Người lớn,Cô bán kem,Thiết kế mới,3,PLANNED,094
-BNV-030,Nhân vật,Người lớn,Chú giao hàng,Thiết kế mới,3,PLANNED,090
-BNV-031,Nhân vật,Người lớn,Bác thợ sửa cầu,Thiết kế mới,3,PLANNED,079
-BNV-032,Nhân vật,Cổ tích · vũ trụ,Bà tiên hướng dẫn,Thiết kế mới,2,PLANNED,"019,069"
-BNV-033,Nhân vật,Cổ tích · vũ trụ,Thần đèn,Thiết kế mới,2,PLANNED,049
-BNV-034,Nhân vật,Cổ tích · vũ trụ,Vua vụng về,Thiết kế mới,2,PLANNED,"029,039,059,069,079,099"
-BNV-035,Nhân vật,Cổ tích · vũ trụ,Quan giữ cổng,Thiết kế mới,2,PLANNED,"039,059"
-BNV-036,Nhân vật,Cổ tích · vũ trụ,Lính nghi thức,Thiết kế mới,3,PLANNED,099
-BNV-037,Nhân vật,Cổ tích · vũ trụ,Họa sĩ tượng đá,Thiết kế mới,3,PLANNED,089
-BNV-038,Nhân vật,Cổ tích · vũ trụ,Cư dân sao Hỏa · quản trạm,Thiết kế mới,1,PLANNED,"010,020,040,060"
-BTR-001,Trang phục,Bông · bộ chính và biến thể,Kem đen nơ lớn (nhận diện chuẩn),Thiết kế mới,2,PLANNED,011
-BTR-002,Trang phục,Bông · bộ chính và biến thể,Đồng phục áo trắng váy xếp,Thiết kế mới,1,PLANNED,
-BTR-003,Trang phục,Bông · bộ chính và biến thể,Đồ ngủ mây,Thiết kế mới,1,PLANNED,
-BTR-004,Trang phục,Bông · bộ chính và biến thể,Áo khoác hai túi,Thiết kế mới,2,PLANNED,021
-BTR-005,Trang phục,Bông · bộ chính và biến thể,Bộ áo khóa kéo trời,Thiết kế mới,2,PLANNED,031
-BTR-006,Trang phục,Bông · bộ chính và biến thể,Áo in hình nghỉ trưa,Thiết kế mới,2,PLANNED,"041,064"
-BTR-007,Trang phục,Bông · bộ chính và biến thể,Tất sọc tàng hình,Thiết kế mới,3,PLANNED,051
-BTR-008,Trang phục,Bông · bộ chính và biến thể,Mũ đi biển phối xanh,Thiết kế mới,3,PLANNED,061
-BTR-009,Trang phục,Bông · bộ chính và biến thể,Khăn quàng đỏ,Thiết kế mới,3,PLANNED,071
-BTR-010,Trang phục,Bông · bộ chính và biến thể,Túi xách tiểu thư,Thiết kế mới,3,PLANNED,081
-BTR-011,Trang phục,Bông · bộ chính và biến thể,Váy ly mở khán đài,Thiết kế mới,3,PLANNED,091
-BTR-012,Trang phục,Bông · bộ chính và biến thể,Trang phục múa hội trường,Thiết kế mới,1,PLANNED,"001,098"
-BTR-013,Trang phục,Bông · bộ chính và biến thể,Bộ thể thao xanh ngọc,Thiết kế mới,2,PLANNED,048
-BTR-014,Trang phục,Bông · bộ chính và biến thể,Đồ bơi hoạt hình kín đáo,Thiết kế mới,3,PLANNED,094
-BTR-015,Trang phục,Bông · bộ chính và biến thể,Bộ tiên tập sự,Thiết kế mới,2,PLANNED,019
-BTR-016,Trang phục,Bông · bộ chính và biến thể,Váy cổ tích,Thiết kế mới,2,PLANNED,029
-BTR-017,Trang phục,Bông · bộ chính và biến thể,Bộ phi hành gia nơ hologram,Thiết kế mới,1,PLANNED,"010,040"
-BTR-018,Trang phục,Bông · bộ chính và biến thể,Áo lab công nghệ,Thiết kế mới,1,PLANNED,
-BTR-019,Trang phục,Biến thể diễn viên có vai,Bi · đồng phục,Thiết kế mới,2,PLANNED,
-BTR-020,Trang phục,Biến thể diễn viên có vai,Bi · ở nhà,Thiết kế mới,2,PLANNED,
-BTR-021,Trang phục,Biến thể diễn viên có vai,Cốm · đồ múa giống Bông,Thiết kế mới,1,PLANNED,"001,098"
-BTR-022,Trang phục,Biến thể diễn viên có vai,Tèo · đồ thi đấu,Thiết kế mới,2,PLANNED,
-BTR-023,Trang phục,Biến thể diễn viên có vai,Đội múa đồng phục,Thiết kế mới,1,PLANNED,"001,098"
-BTR-024,Trang phục,Biến thể diễn viên có vai,Ba ông bố áo kẻ,Thiết kế mới,1,PLANNED,001
-BTR-025,Trang phục,Biến thể diễn viên có vai,Bố · áo ngôi sao,Thiết kế mới,2,PLANNED,
-BTR-026,Trang phục,Biến thể diễn viên có vai,Bà · tạp dề vườn,Thiết kế mới,2,PLANNED,
-BTR-027,Trang phục,Biến thể diễn viên có vai,Vua · lễ phục,Thiết kế mới,2,PLANNED,
-BTR-028,Trang phục,Biến thể diễn viên có vai,Bác tài · áo nhận diện,Thiết kế mới,3,PLANNED,087
-BSV-001,Sinh vật,Thú cưng và muông thú,Mèo Mướp phiên bản Bông,Thiết kế mới,1,PLANNED,005
-BSV-002,Sinh vật,Thú cưng và muông thú,Chó Tương phiên bản Bông,Thiết kế mới,2,PLANNED,025
-BSV-003,Sinh vật,Thú cưng và muông thú,Vịt đầu đàn,Thiết kế mới,2,PLANNED,"015,093"
-BSV-004,Sinh vật,Thú cưng và muông thú,Vịt theo đàn,Thiết kế mới,2,PLANNED,015
-BSV-005,Sinh vật,Thú cưng và muông thú,Cá vàng,Thiết kế mới,2,PLANNED,035
-BSV-006,Sinh vật,Thú cưng và muông thú,Chim sẻ,Thiết kế mới,2,PLANNED,045
-BSV-007,Sinh vật,Thú cưng và muông thú,Thỏ tai lớn,Thiết kế mới,3,PLANNED,055
-BSV-008,Sinh vật,Thú cưng và muông thú,Ốc sên huấn luyện viên,Thiết kế mới,3,PLANNED,065
-BSV-009,Sinh vật,Thú cưng và muông thú,Gà mái,Thiết kế mới,3,PLANNED,075
-BSV-010,Sinh vật,Thú cưng và muông thú,Gà con,Thiết kế mới,3,PLANNED,075
-BSV-011,Sinh vật,Thú cưng và muông thú,Cáo ranh,Thiết kế mới,3,PLANNED,085
-BSV-012,Sinh vật,Thú cưng và muông thú,Muỗi nốt nhạc,Thiết kế mới,3,PLANNED,095
-BSV-013,Sinh vật,Thú cưng và muông thú,Kiến tổ trưởng,Thiết kế mới,2,PLANNED,043
-BSV-014,Sinh vật,Thú cưng và muông thú,Bồ câu,Thiết kế mới,3,PLANNED,097
-BSV-015,Sinh vật,Thú cưng và muông thú,Trâu cái bóng,Thiết kế mới,3,PLANNED,067
-BSV-016,Sinh vật,Thú cưng và muông thú,Ngỗng hộ vệ,Thiết kế mới,3,PLANNED,099
-BSV-017,Sinh vật,Cổ tích · khoa học viễn tưởng,Ma tí hon,Thiết kế mới,1,PLANNED,009
-BSV-018,Sinh vật,Cổ tích · khoa học viễn tưởng,Rồng đỏ canh váy,Thiết kế mới,2,PLANNED,029
-BSV-019,Sinh vật,Cổ tích · khoa học viễn tưởng,Dân hành tinh mắt ba đốm,Thiết kế mới,1,PLANNED,010
-BSV-020,Sinh vật,Cổ tích · khoa học viễn tưởng,Đầu bếp ngoài hành tinh,Thiết kế mới,3,PLANNED,060
-BSV-021,Sinh vật,Cổ tích · khoa học viễn tưởng,Sinh vật dây sạc,Thiết kế mới,3,PLANNED,100
-BSV-022,Sinh vật,Cổ tích · khoa học viễn tưởng,Người tí hon ô ly,Thiết kế mới,3,PLANNED,053
-BBC-001,Bối cảnh,Bối cảnh dựng riêng theo tập,Lớp 7A Bông,Thiết kế mới,1,PLANNED,"003,013,021,023,033,046,053,083,093"
-BBC-002,Bối cảnh,Bối cảnh dựng riêng theo tập,Phòng mỹ thuật kiêm lab in 3D,Thiết kế mới,3,PLANNED,"073,076"
-BBC-003,Bối cảnh,Bối cảnh dựng riêng theo tập,Phòng vẽ công nghệ tương lai,Thiết kế mới,3,PLANNED,"056,100"
-BBC-004,Bối cảnh,Bối cảnh dựng riêng theo tập,Sân trường có cổng mosaic,Thiết kế mới,2,PLANNED,"041,043,046"
-BBC-005,Bối cảnh,Bối cảnh dựng riêng theo tập,Hội trường trường học,Thiết kế mới,1,PLANNED,"001,051,063,081,091,095,098"
-BBC-006,Bối cảnh,Bối cảnh dựng riêng theo tập,Phòng thay đồ sau cánh gà,Thiết kế mới,1,PLANNED,"001,029,086"
-BBC-007,Bối cảnh,Bối cảnh dựng riêng theo tập,Hành lang và cầu thang trường,Thiết kế mới,2,PLANNED,013
-BBC-008,Bối cảnh,Bối cảnh dựng riêng theo tập,Sân bóng vạch cong,Thiết kế mới,1,PLANNED,"008,018,058,065,078"
-BBC-009,Bối cảnh,Bối cảnh dựng riêng theo tập,Nhà thi đấu cầu lông,Thiết kế mới,2,PLANNED,"048,068"
-BBC-010,Bối cảnh,Bối cảnh dựng riêng theo tập,Đường đua xe đạp vòng mở,Thiết kế mới,2,PLANNED,038
-BBC-011,Bối cảnh,Bối cảnh dựng riêng theo tập,Phòng thi cờ và xếp hình,Thiết kế mới,2,PLANNED,"028,088"
-BBC-012,Bối cảnh,Bối cảnh dựng riêng theo tập,Thư viện nhiều tầng,Thiết kế mới,1,PLANNED,007
-BBC-013,Bối cảnh,Bối cảnh dựng riêng theo tập,Hành lang thang máy dốc,Thiết kế mới,1,PLANNED,007
-BBC-014,Bối cảnh,Bối cảnh dựng riêng theo tập,Phòng khách nhà Bông,Thiết kế mới,1,PLANNED,"006,012,022,032,035,036,052,061,072,092"
-BBC-015,Bối cảnh,Bối cảnh dựng riêng theo tập,Bếp nhà Bông,Thiết kế mới,2,PLANNED,"014,026,044,064"
-BBC-016,Bối cảnh,Bối cảnh dựng riêng theo tập,Phòng ngủ Bông,Thiết kế mới,2,PLANNED,"016,030,032,042,082"
-BBC-017,Bối cảnh,Bối cảnh dựng riêng theo tập,Phòng Bi · vách chung,Thiết kế mới,2,PLANNED,"042,082"
-BBC-018,Bối cảnh,Bối cảnh dựng riêng theo tập,Sân nhà · giàn phơi,Thiết kế mới,2,PLANNED,"022,025,055"
-BBC-019,Bối cảnh,Bối cảnh dựng riêng theo tập,Nhà ông bà,Thiết kế mới,1,PLANNED,"002,006,062"
-BBC-020,Bối cảnh,Bối cảnh dựng riêng theo tập,Vườn rau ông bà,Thiết kế mới,3,PLANNED,"062,075,096"
-BBC-021,Bối cảnh,Bối cảnh dựng riêng theo tập,Ban công sân bay sẻ,Thiết kế mới,2,PLANNED,045
-BBC-022,Bối cảnh,Bối cảnh dựng riêng theo tập,Hành lang khu tập thể,Thiết kế mới,3,PLANNED,"066,072,074"
-BBC-023,Bối cảnh,Bối cảnh dựng riêng theo tập,Ngõ phố cổ màu pastel,Thiết kế mới,2,PLANNED,"021,027,097"
-BBC-024,Bối cảnh,Bối cảnh dựng riêng theo tập,Quầy hội chợ thú cưng,Thiết kế mới,1,PLANNED,005
-BBC-025,Bối cảnh,Bối cảnh dựng riêng theo tập,Chợ dân sinh có mái bạt,Thiết kế mới,2,PLANNED,"017,021,037"
-BBC-026,Bối cảnh,Bối cảnh dựng riêng theo tập,Quán phở mẹ,Thiết kế mới,1,PLANNED,"004,034,084"
-BBC-027,Bối cảnh,Bối cảnh dựng riêng theo tập,Lò bánh mì nhỏ,Thiết kế mới,2,PLANNED,024
-BBC-028,Bối cảnh,Bối cảnh dựng riêng theo tập,Quầy nước trân châu,Thiết kế mới,3,PLANNED,054
-BBC-029,Bối cảnh,Bối cảnh dựng riêng theo tập,Tiệm tóc,Thiết kế mới,3,PLANNED,057
-BBC-030,Bối cảnh,Bối cảnh dựng riêng theo tập,Công viên ven hồ,Thiết kế mới,2,PLANNED,"011,047"
-BBC-031,Bối cảnh,Bối cảnh dựng riêng theo tập,Hồ vịt,Thiết kế mới,2,PLANNED,"015,094"
-BBC-032,Bối cảnh,Bối cảnh dựng riêng theo tập,Bãi biển tí hon,Thiết kế mới,3,PLANNED,061
-BBC-033,Bối cảnh,Bối cảnh dựng riêng theo tập,Bể bơi giữa phố,Thiết kế mới,3,PLANNED,094
-BBC-034,Bối cảnh,Bối cảnh dựng riêng theo tập,Quảng trường hội làng,Thiết kế mới,3,PLANNED,"067,099"
-BBC-035,Bối cảnh,Bối cảnh dựng riêng theo tập,Sân khấu hội làng,Thiết kế mới,2,PLANNED,"031,071,077"
-BBC-036,Bối cảnh,Bối cảnh dựng riêng theo tập,Cầu gỗ làng,Thiết kế mới,3,PLANNED,079
-BBC-037,Bối cảnh,Bối cảnh dựng riêng theo tập,Lâu đài ma,Thiết kế mới,1,PLANNED,009
-BBC-038,Bối cảnh,Bối cảnh dựng riêng theo tập,Xưởng tiên trên mây,Thiết kế mới,2,PLANNED,"019,049"
-BBC-039,Bối cảnh,Bối cảnh dựng riêng theo tập,Cung vua,Thiết kế mới,2,PLANNED,"029,039,079,099"
-BBC-040,Bối cảnh,Bối cảnh dựng riêng theo tập,Cổng lâu đài,Thiết kế mới,3,PLANNED,059
-BBC-041,Bối cảnh,Bối cảnh dựng riêng theo tập,Bếp hoàng gia,Thiết kế mới,3,PLANNED,069
-BBC-042,Bối cảnh,Bối cảnh dựng riêng theo tập,Rừng tượng và cáo,Thiết kế mới,3,PLANNED,"085,089"
-BBC-043,Bối cảnh,Bối cảnh dựng riêng theo tập,Trạm thiết bị sao Hỏa,Thiết kế mới,1,PLANNED,"010,040,090"
-BBC-044,Bối cảnh,Bối cảnh dựng riêng theo tập,Kho hàng Mặt Trăng,Thiết kế mới,2,PLANNED,020
-BBC-045,Bối cảnh,Bối cảnh dựng riêng theo tập,Chợ vũ trụ kiêm nhà hàng,Thiết kế mới,2,PLANNED,"030,060"
-BBC-046,Bối cảnh,Bối cảnh dựng riêng theo tập,Phòng thí nghiệm trọng lực,Thiết kế mới,2,PLANNED,"050,070,080"
-BSC-001,Đồ nền và nội thất,Trường học,Bàn liền ghế bo,Thiết kế mới,1,PLANNED,"003,013,053"
-BSC-002,Đồ nền và nội thất,Trường học,Bàn giáo viên ngăn trượt,Thiết kế mới,2,PLANNED,"023,033"
-BSC-003,Đồ nền và nội thất,Trường học,Bảng phấn có viền màu,Thiết kế mới,3,PLANNED,083
-BSC-004,Đồ nền và nội thất,Trường học,Bảng thông báo nam châm,Thiết kế mới,1,PLANNED,
-BSC-005,Đồ nền và nội thất,Trường học,Quạt trần ba cánh,Thiết kế mới,1,PLANNED,003
-BSC-006,Đồ nền và nội thất,Trường học,Cổng trường gạch mosaic,Thiết kế mới,1,PLANNED,
-BSC-007,Đồ nền và nội thất,Trường học,Giá tranh học sinh,Thiết kế mới,2,PLANNED,011
-BSC-008,Đồ nền và nội thất,Trường học,Tủ hồ sơ điểm danh,Thiết kế mới,1,PLANNED,
-BSC-009,Đồ nền và nội thất,Trường học,Thềm cầu thang,Thiết kế mới,1,PLANNED,
-BSC-010,Đồ nền và nội thất,Trường học,Cửa lớp ô kính,Thiết kế mới,1,PLANNED,
-BSC-011,Đồ nền và nội thất,Trường học,Căng tin quầy thấp,Thiết kế mới,1,PLANNED,
-BSC-012,Đồ nền và nội thất,Nhà và gia đình,Sofa chân hộp,Thiết kế mới,2,PLANNED,"022,036,061"
-BSC-013,Đồ nền và nội thất,Nhà và gia đình,Bàn trà có ngăn,Thiết kế mới,2,PLANNED,"012,062"
-BSC-014,Đồ nền và nội thất,Nhà và gia đình,Kệ tivi,Thiết kế mới,2,PLANNED,"042,072,092"
-BSC-015,Đồ nền và nội thất,Nhà và gia đình,Bộ rèm hai lớp,Thiết kế mới,1,PLANNED,
-BSC-016,Đồ nền và nội thất,Nhà và gia đình,Kệ ảnh gia đình,Thiết kế mới,1,PLANNED,"002,052"
-BSC-017,Đồ nền và nội thất,Nhà và gia đình,Giường khối có đầu cong,Thiết kế mới,2,PLANNED,"032,082"
-BSC-018,Đồ nền và nội thất,Nhà và gia đình,Tủ áo hai ngăn,Thiết kế mới,2,PLANNED,030
-BSC-019,Đồ nền và nội thất,Nhà và gia đình,Bàn ăn bốn chỗ,Thiết kế mới,3,PLANNED,062
-BSC-020,Đồ nền và nội thất,Nhà và gia đình,Bếp và chạn liền,Thiết kế mới,2,PLANNED,044
-BSC-021,Đồ nền và nội thất,Nhà và gia đình,Giàn phơi chữ A,Thiết kế mới,2,PLANNED,022
-BSC-022,Đồ nền và nội thất,Nhà và gia đình,Chạn rau ngoài vườn,Thiết kế mới,3,PLANNED,096
-BSC-023,Đồ nền và nội thất,Thời trang và diễn,Gương toàn thân đèn tròn,Thiết kế mới,3,PLANNED,051
-BSC-024,Đồ nền và nội thất,Thời trang và diễn,Giá treo váy,Thiết kế mới,1,PLANNED,
-BSC-025,Đồ nền và nội thất,Thời trang và diễn,Manocanh khối,Thiết kế mới,1,PLANNED,
-BSC-026,Đồ nền và nội thất,Thời trang và diễn,Sàn catwalk ngắn,Thiết kế mới,1,PLANNED,
-BSC-027,Đồ nền và nội thất,Thời trang và diễn,Bàn phối phụ kiện,Thiết kế mới,1,PLANNED,
-BSC-028,Đồ nền và nội thất,Thời trang và diễn,Tủ hộp nơ,Thiết kế mới,1,PLANNED,
-BSC-029,Đồ nền và nội thất,Thời trang và diễn,Bục diễn thời trang,Thiết kế mới,3,PLANNED,067
-BSC-030,Đồ nền và nội thất,Thời trang và diễn,Rèm cánh gà,Thiết kế mới,2,PLANNED,"031,071"
-BSC-031,Đồ nền và nội thất,Thời trang và diễn,Hàng ghế khán giả,Thiết kế mới,1,PLANNED,"001,091"
-BSC-032,Đồ nền và nội thất,Thời trang và diễn,Giàn đèn phòng diễn,Thiết kế mới,3,PLANNED,"095,098"
-BSC-033,Đồ nền và nội thất,Thời trang và diễn,Bàn giám khảo,Thiết kế mới,1,PLANNED,
-BSC-034,Đồ nền và nội thất,Đồ ăn,Quầy phở khung gỗ,Thiết kế mới,1,PLANNED,004
-BSC-035,Đồ nền và nội thất,Đồ ăn,Nồi nước dùng thân lùn,Thiết kế mới,1,PLANNED,004
-BSC-036,Đồ nền và nội thất,Đồ ăn,Bếp hơi bảo ôn,Thiết kế mới,2,PLANNED,
-BSC-037,Đồ nền và nội thất,Đồ ăn,Bàn ghế quán dạng module,Thiết kế mới,2,PLANNED,
-BSC-038,Đồ nền và nội thất,Đồ ăn,Lò nướng bánh có mặt kính,Thiết kế mới,2,PLANNED,024
-BSC-039,Đồ nền và nội thất,Đồ ăn,Kệ bánh nóng,Thiết kế mới,2,PLANNED,024
-BSC-040,Đồ nền và nội thất,Đồ ăn,Tủ kem nắp trong,Thiết kế mới,3,PLANNED,074
-BSC-041,Đồ nền và nội thất,Đồ ăn,Máy ép ly,Thiết kế mới,3,PLANNED,054
-BSC-042,Đồ nền và nội thất,Đồ ăn,Khay gia vị ngăn màu,Thiết kế mới,2,PLANNED,
-BSC-043,Đồ nền và nội thất,Đồ ăn,Bảng thực đơn thay chữ,Thiết kế mới,2,PLANNED,"034,084"
-BSC-044,Đồ nền và nội thất,Đồ ăn,Xe đẩy đồ ăn,Thiết kế mới,2,PLANNED,
-BSC-045,Đồ nền và nội thất,Động vật và thiên nhiên,Chuồng gà lưới rộng,Thiết kế mới,2,PLANNED,
-BSC-046,Đồ nền và nội thất,Động vật và thiên nhiên,Nhà mèo khối hai tầng,Thiết kế mới,1,PLANNED,005
-BSC-047,Đồ nền và nội thất,Động vật và thiên nhiên,Khay thức ăn thú,Thiết kế mới,2,PLANNED,
-BSC-048,Đồ nền và nội thất,Động vật và thiên nhiên,Bể cá cong,Thiết kế mới,2,PLANNED,035
-BSC-049,Đồ nền và nội thất,Động vật và thiên nhiên,Hàng rào vườn thỏ,Thiết kế mới,2,PLANNED,
-BSC-050,Đồ nền và nội thất,Động vật và thiên nhiên,Tổ chim nhỏ,Thiết kế mới,2,PLANNED,045
-BSC-051,Đồ nền và nội thất,Động vật và thiên nhiên,Bờ ao khối thấp,Thiết kế mới,2,PLANNED,
-BSC-052,Đồ nền và nội thất,Động vật và thiên nhiên,Lối mòn đá,Thiết kế mới,2,PLANNED,
-BSC-053,Đồ nền và nội thất,Động vật và thiên nhiên,Gốc cây nhỏ,Thiết kế mới,2,PLANNED,
-BSC-054,Đồ nền và nội thất,Động vật và thiên nhiên,Bụi cỏ có tầng,Thiết kế mới,2,PLANNED,
-BSC-055,Đồ nền và nội thất,Động vật và thiên nhiên,Cây hoa vườn bo,Thiết kế mới,2,PLANNED,
-BSC-056,Đồ nền và nội thất,Thi đấu,Khung thành có lưới,Thiết kế mới,1,PLANNED,008
-BSC-057,Đồ nền và nội thất,Thi đấu,Khán đài bậc gọn,Thiết kế mới,2,PLANNED,
-BSC-058,Đồ nền và nội thất,Thi đấu,Bảng điểm xoay,Thiết kế mới,1,PLANNED,"008,048"
-BSC-059,Đồ nền và nội thất,Thi đấu,Hố nhảy xa,Thiết kế mới,3,PLANNED,058
-BSC-060,Đồ nền và nội thất,Thi đấu,Vạch đường đua module,Thiết kế mới,2,PLANNED,038
-BSC-061,Đồ nền và nội thất,Thi đấu,Băng ghế đội dự bị,Thiết kế mới,2,PLANNED,018
-BSC-062,Đồ nền và nội thất,Thi đấu,Lưới cầu lông,Thiết kế mới,3,PLANNED,068
-BSC-063,Đồ nền và nội thất,Thi đấu,Bàn cờ giải đấu,Thiết kế mới,2,PLANNED,028
-BSC-064,Đồ nền và nội thất,Thi đấu,Bục nhận giải,Thiết kế mới,3,PLANNED,088
-BSC-065,Đồ nền và nội thất,Thi đấu,Hai cọc kéo co,Thiết kế mới,3,PLANNED,078
-BSC-066,Đồ nền và nội thất,Thi đấu,Vạch xuất phát,Thiết kế mới,3,PLANNED,065
-BSC-067,Đồ nền và nội thất,Công nghệ,Bàn máy tính có mặt trượt,Thiết kế mới,1,PLANNED,"006,056"
-BSC-068,Đồ nền và nội thất,Công nghệ,Ghế xoay bánh thấp,Thiết kế mới,3,PLANNED,056
-BSC-069,Đồ nền và nội thất,Công nghệ,Tủ đồ thông minh,Thiết kế mới,3,PLANNED,086
-BSC-070,Đồ nền và nội thất,Công nghệ,Đế sạc,Thiết kế mới,2,PLANNED,016
-BSC-071,Đồ nền và nội thất,Công nghệ,Màn hình hiển thị lớn,Thiết kế mới,3,PLANNED,"072,092"
-BSC-072,Đồ nền và nội thất,Công nghệ,Kệ thiết bị,Thiết kế mới,2,PLANNED,
-BSC-073,Đồ nền và nội thất,Công nghệ,Router đèn nhấp nháy,Thiết kế mới,2,PLANNED,"036,066"
-BSC-074,Đồ nền và nội thất,Công nghệ,Camera lớp học,Thiết kế mới,2,PLANNED,046
-BSC-075,Đồ nền và nội thất,Công nghệ,Bàn in mô hình,Thiết kế mới,3,PLANNED,076
-BSC-076,Đồ nền và nội thất,Công nghệ,Loa hội nghị,Thiết kế mới,3,PLANNED,"066,077"
-BSC-077,Đồ nền và nội thất,Công nghệ,Giá dây điện,Thiết kế mới,3,PLANNED,100
-BSC-078,Đồ nền và nội thất,Phố xá,Sạp rau mái vải,Thiết kế mới,2,PLANNED,"017,037"
-BSC-079,Đồ nền và nội thất,Phố xá,Giỏ trưng quả,Thiết kế mới,2,PLANNED,017
-BSC-080,Đồ nền và nội thất,Phố xá,Sạp cá thùng thấp,Thiết kế mới,2,PLANNED,
-BSC-081,Đồ nền và nội thất,Phố xá,Ghế đá cong,Thiết kế mới,2,PLANNED,"047,085"
-BSC-082,Đồ nền và nội thất,Phố xá,Cột mốc xoay,Thiết kế mới,3,PLANNED,097
-BSC-083,Đồ nền và nội thất,Phố xá,Hộp đèn giao thông,Thiết kế mới,2,PLANNED,027
-BSC-084,Đồ nền và nội thất,Phố xá,Vạch qua phố module,Thiết kế mới,2,PLANNED,027
-BSC-085,Đồ nền và nội thất,Phố xá,Biển ga nhỏ,Thiết kế mới,1,PLANNED,007
-BSC-086,Đồ nền và nội thất,Phố xá,Trạm đón xe mái nhẹ,Thiết kế mới,3,PLANNED,087
-BSC-087,Đồ nền và nội thất,Phố xá,Ki-ốt tiệm tóc,Thiết kế mới,3,PLANNED,057
-BSC-088,Đồ nền và nội thất,Phố xá,Lối dốc công cộng,Thiết kế mới,1,PLANNED,007
-BSC-089,Đồ nền và nội thất,Cổ tích,Ngai vàng bo viền,Thiết kế mới,2,PLANNED,"039,079"
-BSC-090,Đồ nền và nội thất,Cổ tích,Cổng cung vua,Thiết kế mới,2,PLANNED,"039,059"
-BSC-091,Đồ nền và nội thất,Cổ tích,Cột cung vân khối,Thiết kế mới,2,PLANNED,
-BSC-092,Đồ nền và nội thất,Cổ tích,Lối đi lâu đài,Thiết kế mới,1,PLANNED,009
-BSC-093,Đồ nền và nội thất,Cổ tích,Giá kho váy,Thiết kế mới,2,PLANNED,029
-BSC-094,Đồ nền và nội thất,Cổ tích,Giàn đèn phép,Thiết kế mới,2,PLANNED,
-BSC-095,Đồ nền và nội thất,Cổ tích,Quầy phát số thần đèn,Thiết kế mới,2,PLANNED,049
-BSC-096,Đồ nền và nội thất,Cổ tích,Kệ cổ vật,Thiết kế mới,2,PLANNED,
-BSC-097,Đồ nền và nội thất,Cổ tích,Bệ tượng,Thiết kế mới,3,PLANNED,089
-BSC-098,Đồ nền và nội thất,Cổ tích,Cầu ghép khối,Thiết kế mới,3,PLANNED,079
-BSC-099,Đồ nền và nội thất,Cổ tích,Bếp cung kiểu gạch,Thiết kế mới,3,PLANNED,069
-BSC-100,Đồ nền và nội thất,Vũ trụ,Cửa trạm bát giác,Thiết kế mới,3,PLANNED,090
-BSC-101,Đồ nền và nội thất,Vũ trụ,Cụm console màu,Thiết kế mới,3,PLANNED,"070,080"
-BSC-102,Đồ nền và nội thất,Vũ trụ,Ghế trạm có đai,Thiết kế mới,2,PLANNED,
-BSC-103,Đồ nền và nội thất,Vũ trụ,Bàn chuyển hàng,Thiết kế mới,2,PLANNED,
-BSC-104,Đồ nền và nội thất,Vũ trụ,Kệ kiện từ tính,Thiết kế mới,2,PLANNED,
-BSC-105,Đồ nền và nội thất,Vũ trụ,Sàn lưới trọng lực,Thiết kế mới,2,PLANNED,050
-BSC-106,Đồ nền và nội thất,Vũ trụ,Cửa kho khí nén,Thiết kế mới,2,PLANNED,
-BSC-107,Đồ nền và nội thất,Vũ trụ,Vách kính hành tinh,Thiết kế mới,2,PLANNED,
-BSC-108,Đồ nền và nội thất,Vũ trụ,Quầy chợ ngoài hành tinh,Thiết kế mới,2,PLANNED,
-BSC-109,Đồ nền và nội thất,Vũ trụ,Bục điều khiển robot,Thiết kế mới,2,PLANNED,040
-BSC-110,Đồ nền và nội thất,Vũ trụ,Cổng kiểm tra thiết bị,Thiết kế mới,2,PLANNED,
-BDC-001,Đạo cụ cầm tay,Trường và thủ công,Tờ đề rời,Thiết kế mới,2,PLANNED,"013,033,063,083,093"
-BDC-002,Đạo cụ cầm tay,Trường và thủ công,Vở ô ly,Thiết kế mới,2,PLANNED,"033,053,093"
-BDC-003,Đạo cụ cầm tay,Trường và thủ công,Viên phấn,Thiết kế mới,2,PLANNED,"047,063"
-BDC-004,Đạo cụ cầm tay,Trường và thủ công,Bút chì,Thiết kế mới,3,PLANNED,089
-BDC-005,Đạo cụ cầm tay,Trường và thủ công,Cục tẩy,Thiết kế mới,3,PLANNED,073
-BDC-006,Đạo cụ cầm tay,Trường và thủ công,Hộp màu,Thiết kế mới,3,PLANNED,"070,089"
-BDC-007,Đạo cụ cầm tay,Trường và thủ công,Tờ sơ đồ giấy,Thiết kế mới,2,PLANNED,"027,043,050,073,094,097"
-BDC-008,Đạo cụ cầm tay,Trường và thủ công,Thẻ tên,Thiết kế mới,1,PLANNED,"003,010,025,039,041,085,095"
-BDC-009,Đạo cụ cầm tay,Trường và thủ công,Giấy in cuộn,Thiết kế mới,2,PLANNED,013
-BDC-010,Đạo cụ cầm tay,Trường và thủ công,Thước thẳng,Thiết kế mới,2,PLANNED,
-BDC-011,Đạo cụ cầm tay,Trường và thủ công,Bảng con,Thiết kế mới,2,PLANNED,"023,050,059,079"
-BDC-012,Đạo cụ cầm tay,Trường và thủ công,Bìa cứng gấp,Thiết kế mới,2,PLANNED,"030,073,076,082,088"
-BDC-013,Đạo cụ cầm tay,Trường và thủ công,Bút dạ,Thiết kế mới,2,PLANNED,"043,084"
-BDC-014,Đạo cụ cầm tay,Trường và thủ công,Kẹp giấy,Thiết kế mới,2,PLANNED,
-BDC-015,Đạo cụ cầm tay,Trường và thủ công,Thẻ số,Thiết kế mới,1,PLANNED,"007,019,023,042,044,049,059,063,074,077,087"
-BDC-016,Đạo cụ cầm tay,Nhà và thời trang,Kính lão,Thiết kế mới,1,PLANNED,002
-BDC-017,Đạo cụ cầm tay,Nhà và thời trang,Điều khiển tivi,Thiết kế mới,2,PLANNED,"012,092"
-BDC-018,Đạo cụ cầm tay,Nhà và thời trang,Thìa,Thiết kế mới,2,PLANNED,"014,064"
-BDC-019,Đạo cụ cầm tay,Nhà và thời trang,Chăn,Thiết kế mới,3,PLANNED,082
-BDC-020,Đạo cụ cầm tay,Nhà và thời trang,Mũ đi biển,Thiết kế mới,3,PLANNED,061
-BDC-021,Đạo cụ cầm tay,Nhà và thời trang,Nơ tóc lớn,Thiết kế mới,1,PLANNED,"010,011,046,080"
-BDC-022,Đạo cụ cầm tay,Nhà và thời trang,Ruy băng,Thiết kế mới,1,PLANNED,"001,078,091"
-BDC-023,Đạo cụ cầm tay,Nhà và thời trang,Khăn tay,Thiết kế mới,1,PLANNED,"009,071"
-BDC-024,Đạo cụ cầm tay,Nhà và thời trang,Túi xách mẫu,Thiết kế mới,3,PLANNED,081
-BDC-025,Đạo cụ cầm tay,Nhà và thời trang,Chiếc tất,Thiết kế mới,2,PLANNED,"040,051"
-BDC-026,Đạo cụ cầm tay,Nhà và thời trang,Áo khoác trơn,Thiết kế mới,2,PLANNED,"021,022"
-BDC-027,Đạo cụ cầm tay,Nhà và thời trang,Vé giấy,Thiết kế mới,1,PLANNED,"005,032,035,042"
-BDC-028,Đạo cụ cầm tay,Nhà và thời trang,Hộp quần áo,Thiết kế mới,3,PLANNED,086
-BDC-029,Đạo cụ cầm tay,Nhà và thời trang,Ảnh in,Thiết kế mới,3,PLANNED,"052,057"
-BDC-030,Đạo cụ cầm tay,Nhà và thời trang,Khay trà,Thiết kế mới,2,PLANNED,"049,062"
-BDC-031,Đạo cụ cầm tay,Đồ ăn và chăn nuôi,Tô phở,Thiết kế mới,1,PLANNED,"004,026"
-BDC-032,Đạo cụ cầm tay,Đồ ăn và chăn nuôi,Ổ bánh mì,Thiết kế mới,2,PLANNED,"024,060,076"
-BDC-033,Đạo cụ cầm tay,Đồ ăn và chăn nuôi,Lòng đỏ trứng,Thiết kế mới,2,PLANNED,014
-BDC-034,Đạo cụ cầm tay,Đồ ăn và chăn nuôi,Tô bún,Thiết kế mới,2,PLANNED,034
-BDC-035,Đạo cụ cầm tay,Đồ ăn và chăn nuôi,Hạt cơm,Thiết kế mới,2,PLANNED,044
-BDC-036,Đạo cụ cầm tay,Đồ ăn và chăn nuôi,Ly sữa,Thiết kế mới,2,PLANNED,014
-BDC-037,Đạo cụ cầm tay,Đồ ăn và chăn nuôi,Ống hút,Thiết kế mới,3,PLANNED,054
-BDC-038,Đạo cụ cầm tay,Đồ ăn và chăn nuôi,Viên trân châu,Thiết kế mới,3,PLANNED,054
-BDC-039,Đạo cụ cầm tay,Đồ ăn và chăn nuôi,Đĩa bánh,Thiết kế mới,3,PLANNED,"060,064,074,084"
-BDC-040,Đạo cụ cầm tay,Đồ ăn và chăn nuôi,Que kem,Thiết kế mới,3,PLANNED,094
-BDC-041,Đạo cụ cầm tay,Đồ ăn và chăn nuôi,Cà rốt,Thiết kế mới,3,PLANNED,055
-BDC-042,Đạo cụ cầm tay,Đồ ăn và chăn nuôi,Quả trứng,Thiết kế mới,3,PLANNED,075
-BDC-043,Đạo cụ cầm tay,Đồ ăn và chăn nuôi,Con cá đồ chơi,Thiết kế mới,2,PLANNED,
-BDC-044,Đạo cụ cầm tay,Đồ ăn và chăn nuôi,Bó rau,Thiết kế mới,2,PLANNED,"017,021,037,096"
-BDC-045,Đạo cụ cầm tay,Đồ ăn và chăn nuôi,Miếng chanh,Thiết kế mới,3,PLANNED,086
-BDC-046,Đạo cụ cầm tay,Thể thao và đường phố,Quả bóng đá,Thiết kế mới,1,PLANNED,008
-BDC-047,Đạo cụ cầm tay,Thể thao và đường phố,Còi thể thao,Thiết kế mới,2,PLANNED,"048,065,077"
-BDC-048,Đạo cụ cầm tay,Thể thao và đường phố,Cờ cổ vũ,Thiết kế mới,2,PLANNED,"018,038"
-BDC-049,Đạo cụ cầm tay,Thể thao và đường phố,Ô che nắng,Thiết kế mới,3,PLANNED,"058,067"
-BDC-050,Đạo cụ cầm tay,Thể thao và đường phố,Dây kéo co,Thiết kế mới,3,PLANNED,078
-BDC-051,Đạo cụ cầm tay,Thể thao và đường phố,Vợt cầu lông,Thiết kế mới,3,PLANNED,068
-BDC-052,Đạo cụ cầm tay,Thể thao và đường phố,Quả cầu lông,Thiết kế mới,3,PLANNED,068
-BDC-053,Đạo cụ cầm tay,Thể thao và đường phố,Cúp khối,Thiết kế mới,3,PLANNED,"081,088"
-BDC-054,Đạo cụ cầm tay,Thể thao và đường phố,Quân cờ bộ,Thiết kế mới,2,PLANNED,028
-BDC-055,Đạo cụ cầm tay,Thể thao và đường phố,Đồng hồ bấm giờ,Thiết kế mới,2,PLANNED,028
-BDC-056,Đạo cụ cầm tay,Thể thao và đường phố,Xe đạp nhỏ,Thiết kế mới,2,PLANNED,038
-BDC-057,Đạo cụ cầm tay,Thể thao và đường phố,Xe đẩy ghế,Thiết kế mới,2,PLANNED,018
-BDC-058,Đạo cụ cầm tay,Thể thao và đường phố,Thẻ đặt chỗ,Thiết kế mới,2,PLANNED,047
-BDC-059,Đạo cụ cầm tay,Thể thao và đường phố,Thước dây,Thiết kế mới,2,PLANNED,"037,058"
-BDC-060,Đạo cụ cầm tay,Thể thao và đường phố,Cọc hiệu,Thiết kế mới,2,PLANNED,
-BDC-061,Đạo cụ cầm tay,Công nghệ và cổ tích,Điện thoại,Thiết kế mới,2,PLANNED,"016,026,036,066,072,080,096"
-BDC-062,Đạo cụ cầm tay,Công nghệ và cổ tích,Máy ảnh,Thiết kế mới,2,PLANNED,"041,046,052,057"
-BDC-063,Đạo cụ cầm tay,Công nghệ và cổ tích,Chuột máy tính,Thiết kế mới,1,PLANNED,"006,056"
-BDC-064,Đạo cụ cầm tay,Công nghệ và cổ tích,Dây sạc,Thiết kế mới,3,PLANNED,100
-BDC-065,Đạo cụ cầm tay,Công nghệ và cổ tích,Thẻ pin,Thiết kế mới,2,PLANNED,016
-BDC-066,Đạo cụ cầm tay,Công nghệ và cổ tích,Hộp kiện hàng,Thiết kế mới,1,PLANNED,"006,020,030,032,090"
-BDC-067,Đạo cụ cầm tay,Công nghệ và cổ tích,Vali,Thiết kế mới,2,PLANNED,020
-BDC-068,Đạo cụ cầm tay,Công nghệ và cổ tích,Thẻ mũi tên,Thiết kế mới,2,PLANNED,"020,045"
-BDC-069,Đạo cụ cầm tay,Công nghệ và cổ tích,Bút phép,Thiết kế mới,2,PLANNED,"019,069"
-BDC-070,Đạo cụ cầm tay,Công nghệ và cổ tích,Vương miện,Thiết kế mới,3,PLANNED,099
-BDC-071,Đạo cụ cầm tay,Công nghệ và cổ tích,Bi màu,Thiết kế mới,3,PLANNED,070
-BDC-072,Đạo cụ cầm tay,Công nghệ và cổ tích,Nồi canh,Thiết kế mới,3,PLANNED,069
-BDC-073,Đạo cụ cầm tay,Công nghệ và cổ tích,Mảnh gương,Thiết kế mới,3,PLANNED,083
-BDC-074,Đạo cụ cầm tay,Công nghệ và cổ tích,Giỏ hạt,Thiết kế mới,3,PLANNED,"055,099"
-BDC-075,Đạo cụ cầm tay,Công nghệ và cổ tích,Bưu thiếp,Thiết kế mới,3,PLANNED,090
-BLU-001,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Rig dính lưng nam châm và tách khi đổi phụ kiện,Thiết kế mới,1,PLANNED,001
-BLU-002,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Lớp phụ đề giọng ông do bà nhập,Thiết kế mới,1,PLANNED,002
-BLU-003,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Điểm danh kích hoạt bàn ghế đứng và người đông cứng,Thiết kế mới,1,PLANNED,003
-BLU-004,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Sợi phở kéo xuyên nhiều bàn co giãn,Thiết kế mới,1,PLANNED,004
-BLU-005,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Bàn ký hợp đồng tuyển người cho mèo,Thiết kế mới,1,PLANNED,005
-BLU-006,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Căn nhà ZIP bung bản sao từ hộp,Thiết kế mới,1,PLANNED,006
-BLU-007,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Thang máy chạy ngang bám nút gọi,Thiết kế mới,1,PLANNED,007
-BLU-008,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Quả bóng nhân đôi khi sút trượt,Thiết kế mới,1,PLANNED,008
-BLU-009,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Ma chia đôi tỷ lệ theo giật mình và lớn theo vỗ tay,Thiết kế mới,1,PLANNED,009
-BLU-010,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Huy hiệu nhận nhầm chức vụ trên áo,Thiết kế mới,1,PLANNED,010
-BLU-011,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Nơ tóc đổi hướng luồng gió lá,Thiết kế mới,2,PLANNED,011
-BLU-012,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Điều khiển bỏ qua đoạn và jump-cut hậu quả,Thiết kế mới,2,PLANNED,012
-BLU-013,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Đề thi cuộn dài theo số tờ xin,Thiết kế mới,2,PLANNED,013
-BLU-014,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Vòng lặp bữa sáng khi gõ lòng đỏ,Thiết kế mới,2,PLANNED,014
-BLU-015,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Đàn vịt rẽ theo xi nhan mắt,Thiết kế mới,2,PLANNED,015
-BLU-016,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Cơ thể khóa chuyển động theo pin,Thiết kế mới,2,PLANNED,016
-BLU-017,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Hàng người xếp ngang biến thành vòng tròn,Thiết kế mới,2,PLANNED,017
-BLU-018,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Ghế tính thành tích bằng ván nghiêng,Thiết kế mới,2,PLANNED,018
-BLU-019,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Đũa thần kiểm tra chữ cái đầu,Thiết kế mới,2,PLANNED,019
-BLU-020,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Kiện hàng chuyển trọng lực theo mũi tên,Thiết kế mới,2,PLANNED,020
-BLU-021,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Cặp túi nối hai không gian trao tay,Thiết kế mới,2,PLANNED,021
-BLU-022,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Nhà lật trái đảo tường và nội thất,Thiết kế mới,2,PLANNED,022
-BLU-023,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Bục giảng trượt giữa các tiết học,Thiết kế mới,2,PLANNED,023
-BLU-024,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Bánh mì kẹp cả phòng họp,Thiết kế mới,2,PLANNED,024
-BLU-025,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Chữ không bay khỏi miệng vào miệng chó,Thiết kế mới,2,PLANNED,025
-BLU-026,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Bộ gõ dấu biến hình gà và món ăn,Thiết kế mới,2,PLANNED,026
-BLU-027,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Ô gạch tách khỏi vạch đi theo người,Thiết kế mới,2,PLANNED,027
-BLU-028,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Quân cờ ngáp và tự nhảy ô nghỉ,Thiết kế mới,2,PLANNED,028
-BLU-029,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Rồng nhận màu và ôm nhầm đồ,Thiết kế mới,2,PLANNED,029
-BLU-030,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Khối không gian làm phòng dài thêm,Thiết kế mới,2,PLANNED,030
-BLU-031,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Khóa kéo thay phông đường chân trời,Thiết kế mới,2,PLANNED,031
-BLU-032,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Phòng ngủ hóa toa tàu nối ga bàn ăn,Thiết kế mới,2,PLANNED,032
-BLU-033,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Mùi bài văn hiện hình qua làn hương,Thiết kế mới,2,PLANNED,033
-BLU-034,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Bún thắt nút khi gọi món vòng vo,Thiết kế mới,2,PLANNED,034
-BLU-035,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Bể cá ngược vai bán vé xem người,Thiết kế mới,2,PLANNED,035
-BLU-036,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Robot hút bụi xóa vùng rồi hoàn nguyên,Thiết kế mới,2,PLANNED,036
-BLU-037,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Thực phẩm dài theo thước rồi cuộn,Thiết kế mới,2,PLANNED,037
-BLU-038,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Đường đua nở vòng khi reo,Thiết kế mới,2,PLANNED,038
-BLU-039,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Chữ vương điều khiển hình ngai,Thiết kế mới,2,PLANNED,039
-BLU-040,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Máy in hai phía nhầm toàn bộ đồ trái,Thiết kế mới,2,PLANNED,040
-BLU-041,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Họa tiết áo rời vải hóa nhân vật,Thiết kế mới,2,PLANNED,041
-BLU-042,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Máy bán vé đếm lượt hỏi,Thiết kế mới,2,PLANNED,042
-BLU-043,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Tổ kiến có sơ đồ phân công,Thiết kế mới,2,PLANNED,043
-BLU-044,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Nồi cơm họp và biểu quyết hạt,Thiết kế mới,2,PLANNED,044
-BLU-045,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Sân bay chim sẻ thu nhỏ có vạch,Thiết kế mới,2,PLANNED,045
-BLU-046,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Bộ lọc thay mặt bằng chi tiết nổi trội,Thiết kế mới,2,PLANNED,046
-BLU-047,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Ghế đặt chỗ tự nở theo bóng,Thiết kế mới,2,PLANNED,047
-BLU-048,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Ba còi điều khiển đối tượng đông cứng,Thiết kế mới,2,PLANNED,048
-BLU-049,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Quầy số thứ tự điều ước của thần đèn,Thiết kế mới,2,PLANNED,049
-BLU-050,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Mặt đất đổi hướng bản đồ,Thiết kế mới,2,PLANNED,050
-BLU-051,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Tất sọc làm mất đoạn chân,Thiết kế mới,3,PLANNED,051
-BLU-052,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Ảnh khung hút người tới muộn,Thiết kế mới,3,PLANNED,052
-BLU-053,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Căn hộ tí hon lấp ô vở,Thiết kế mới,3,PLANNED,053
-BLU-054,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Trân châu phồng qua ống hút,Thiết kế mới,3,PLANNED,054
-BLU-055,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Tai thỏ đặt cà rốt theo số nhịp,Thiết kế mới,3,PLANNED,055
-BLU-056,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Con trỏ chọn và kéo vật khỏi màn hình,Thiết kế mới,3,PLANNED,056
-BLU-057,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Kéo phép cắt viền ảnh ảnh hưởng vật,Thiết kế mới,3,PLANNED,057
-BLU-058,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Khoảng nhảy đo phụ kiện rơi,Thiết kế mới,3,PLANNED,058
-BLU-059,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Cửa cung chỉ mở khi trả lời sai,Thiết kế mới,3,PLANNED,059
-BLU-060,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Món ăn biến hình theo biểu cảm,Thiết kế mới,3,PLANNED,060
-BLU-061,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Bãi biển xuất hiện dưới vành mũ,Thiết kế mới,3,PLANNED,061
-BLU-062,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Bà nhân bản theo tiếng gọi,Thiết kế mới,3,PLANNED,062
-BLU-063,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Dấu phẩy thành phút giải lao,Thiết kế mới,3,PLANNED,063
-BLU-064,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Đĩa bánh tự chia theo ánh mắt,Thiết kế mới,3,PLANNED,064
-BLU-065,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Đường nhớt ốc làm chậm cục bộ,Thiết kế mới,3,PLANNED,065
-BLU-066,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Vòng tải mạng khóa nét mặt,Thiết kế mới,3,PLANNED,066
-BLU-067,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Cổng thu và trả bóng theo dáng,Thiết kế mới,3,PLANNED,067
-BLU-068,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Vợt đánh chữ nổi sửa luật bóng,Thiết kế mới,3,PLANNED,068
-BLU-069,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Cánh tiên mọc ở vật được chỉ,Thiết kế mới,3,PLANNED,069
-BLU-070,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Máy giặt rút màu thành bi,Thiết kế mới,3,PLANNED,070
-BLU-071,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Khăn nơ viết lại kết cảnh,Thiết kế mới,3,PLANNED,071
-BLU-072,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Lưới cửa sổ video hút người,Thiết kế mới,3,PLANNED,072
-BLU-073,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Mảnh sơ đồ bị tẩy làm phòng mất,Thiết kế mới,3,PLANNED,073
-BLU-074,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Bánh tuổi chồng tầng rồi thành tàu,Thiết kế mới,3,PLANNED,074
-BLU-075,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Trứng có khóa nhận diện gà mẹ,Thiết kế mới,3,PLANNED,075
-BLU-076,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Máy in thiếu trục chiều cao,Thiết kế mới,3,PLANNED,076
-BLU-077,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Máy đổi âm thanh thành khối vật,Thiết kế mới,3,PLANNED,077
-BLU-078,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Dây kéo co hút vạch đỏ,Thiết kế mới,3,PLANNED,078
-BLU-079,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Biển đang sửa gọi vật thay thế,Thiết kế mới,3,PLANNED,079
-BLU-080,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Bảng icon phóng to đồ toàn hành tinh,Thiết kế mới,3,PLANNED,080
-BLU-081,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Túi xách chỉ mở sau biện luận,Thiết kế mới,3,PLANNED,081
-BLU-082,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Chăn kéo vách chia phòng,Thiết kế mới,3,PLANNED,082
-BLU-083,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Bảng đổi đề khi người quay lưng,Thiết kế mới,3,PLANNED,083
-BLU-084,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Bánh cuốn hút chữ thực đơn,Thiết kế mới,3,PLANNED,084
-BLU-085,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Cáo đổi hình theo tiếng bắt chước,Thiết kế mới,3,PLANNED,085
-BLU-086,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Tủ khóa khuôn mặt ngày hôm qua,Thiết kế mới,3,PLANNED,086
-BLU-087,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Cửa xe buýt mở bằng phiếu đồng thuận,Thiết kế mới,3,PLANNED,087
-BLU-088,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Khối xếp hình đổi mặt đất theo trống,Thiết kế mới,3,PLANNED,088
-BLU-089,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Tượng đá khóa pose theo tranh,Thiết kế mới,3,PLANNED,089
-BLU-090,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Thiệp mở cổng tới hình vẽ,Thiết kế mới,3,PLANNED,090
-BLU-091,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Nếp váy xòe hàng ghế,Thiết kế mới,3,PLANNED,091
-BLU-092,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Điều khiển biến người thành kênh truyền hình,Thiết kế mới,3,PLANNED,092
-BLU-093,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Vở điền từ gọi vật vào lớp lồng,Thiết kế mới,3,PLANNED,093
-BLU-094,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Bản đồ co mùa hè theo kem tan,Thiết kế mới,3,PLANNED,094
-BLU-095,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Muỗi nuốt và nhả nốt nhạc,Thiết kế mới,3,PLANNED,095
-BLU-096,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Ứng dụng vuốt kéo trời mây,Thiết kế mới,3,PLANNED,096
-BLU-097,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Biển đường xoay nhìn người lạc,Thiết kế mới,3,PLANNED,097
-BLU-098,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Bản sao lặp nhịp múa sai,Thiết kế mới,3,PLANNED,098
-BLU-099,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Vương miện điều khiển đàn ngỗng,Thiết kế mới,3,PLANNED,099
-BLU-100,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Sinh vật dây sạc tháo về đúng thiết bị,Thiết kế mới,3,PLANNED,100
-BFX-001,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Viền sáng vật được chọn,Thiết kế mới,1,PLANNED,
-BFX-002,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Bong bóng lời thoại,Thiết kế mới,1,PLANNED,
-BFX-003,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Chữ 3D bật lên,Thiết kế mới,1,PLANNED,
-BFX-004,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Dấu hỏi nảy,Thiết kế mới,1,PLANNED,
-BFX-005,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Hạt sáng phép,Thiết kế mới,1,PLANNED,
-BFX-006,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Vệt gió cong,Thiết kế mới,1,PLANNED,
-BFX-007,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Lá bị cuốn,Thiết kế mới,1,PLANNED,
-BFX-008,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Bụi phấn,Thiết kế mới,1,PLANNED,
-BFX-009,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Sương nhẹ,Thiết kế mới,1,PLANNED,
-BFX-010,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Chớp màu,Thiết kế mới,1,PLANNED,
-BFX-011,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Mảnh giấy bay,Thiết kế mới,1,PLANNED,
-BFX-012,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Vật rơi toon,Thiết kế mới,1,PLANNED,
-BFX-013,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Sóng va chạm,Thiết kế mới,1,PLANNED,
-BFX-014,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Mây bụi chân,Thiết kế mới,1,PLANNED,
-BFX-015,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Sao quanh đầu,Thiết kế mới,1,PLANNED,
-BFX-016,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Vết dính nam châm,Thiết kế mới,1,PLANNED,
-BFX-017,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Bóng giãn,Thiết kế mới,1,PLANNED,
-BFX-018,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Cổng tròn phát sáng,Thiết kế mới,1,PLANNED,
-BFX-019,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Đường nối hai không gian,Thiết kế mới,1,PLANNED,
-BFX-020,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Lưới chọn vật thể,Thiết kế mới,1,PLANNED,
-BFX-021,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Vệt tốc độ,Thiết kế mới,1,PLANNED,
-BFX-022,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Giọt nước khối,Thiết kế mới,1,PLANNED,
-BFX-023,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Bọt đồ uống,Thiết kế mới,1,PLANNED,
-BFX-024,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Hơi món nóng,Thiết kế mới,1,PLANNED,
-BFX-025,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Vệt hương,Thiết kế mới,1,PLANNED,
-BFX-026,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Vết cầu vồng,Thiết kế mới,1,PLANNED,
-BFX-027,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Kính mờ,Thiết kế mới,1,PLANNED,
-BFX-028,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Phản chiếu lật,Thiết kế mới,1,PLANNED,
-BFX-029,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Nhấp nháy mất sóng,Thiết kế mới,1,PLANNED,
-BFX-030,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Vòng tải dữ liệu,Thiết kế mới,1,PLANNED,
-BFX-031,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Icon pin,Thiết kế mới,1,PLANNED,
-BFX-032,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Vạch đếm,Thiết kế mới,1,PLANNED,
-BFX-033,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Lưới không gian,Thiết kế mới,1,PLANNED,
-BFX-034,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Quầng trọng lực,Thiết kế mới,1,PLANNED,
-BFX-035,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Ánh đèn sân khấu quét,Thiết kế mới,1,PLANNED,
-BFX-036,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Pháo giấy kết cảnh,Thiết kế mới,1,PLANNED,
-BMD-001,Module & diễn hoạt,Khung rig,Khung trẻ nữ,Thiết kế mới,1,PLANNED,
-BMD-002,Module & diễn hoạt,Khung rig,Khung trẻ nam,Thiết kế mới,1,PLANNED,
-BMD-003,Module & diễn hoạt,Khung rig,Khung người trưởng thành,Thiết kế mới,1,PLANNED,
-BMD-004,Module & diễn hoạt,Khung rig,Khung người cao tuổi,Thiết kế mới,1,PLANNED,
-BMD-005,Module & diễn hoạt,Khung rig,Khung sinh vật hai chân và bốn chân,Thiết kế mới,1,PLANNED,
-BMD-006,Module & diễn hoạt,Biểu cảm,Trung tính,Thiết kế mới,1,PLANNED,
-BMD-007,Module & diễn hoạt,Biểu cảm,Cười nhẹ,Thiết kế mới,1,PLANNED,
-BMD-008,Module & diễn hoạt,Biểu cảm,Cười hết cỡ,Thiết kế mới,1,PLANNED,
-BMD-009,Module & diễn hoạt,Biểu cảm,Cười ngượng,Thiết kế mới,1,PLANNED,
-BMD-010,Module & diễn hoạt,Biểu cảm,Há hốc,Thiết kế mới,1,PLANNED,
-BMD-011,Module & diễn hoạt,Biểu cảm,Giận dỗi,Thiết kế mới,1,PLANNED,
-BMD-012,Module & diễn hoạt,Biểu cảm,Sợ nhẹ,Thiết kế mới,1,PLANNED,
-BMD-013,Module & diễn hoạt,Biểu cảm,Nheo mắt nghi ngờ,Thiết kế mới,1,PLANNED,
-BMD-014,Module & diễn hoạt,Biểu cảm,Nhíu mày suy nghĩ,Thiết kế mới,1,PLANNED,
-BMD-015,Module & diễn hoạt,Biểu cảm,Khóc toon,Thiết kế mới,1,PLANNED,
-BMD-016,Module & diễn hoạt,Biểu cảm,Mếu,Thiết kế mới,1,PLANNED,
-BMD-017,Module & diễn hoạt,Biểu cảm,Chán nản,Thiết kế mới,1,PLANNED,
-BMD-018,Module & diễn hoạt,Biểu cảm,Tự hào,Thiết kế mới,1,PLANNED,
-BMD-019,Module & diễn hoạt,Biểu cảm,Bối rối,Thiết kế mới,1,PLANNED,
-BMD-020,Module & diễn hoạt,Biểu cảm,Nháy mắt,Thiết kế mới,1,PLANNED,
-BMD-021,Module & diễn hoạt,Biểu cảm,Mắt long lanh,Thiết kế mới,1,PLANNED,
-BMD-022,Module & diễn hoạt,Tóc module,Bob ngang,Thiết kế mới,1,PLANNED,
-BMD-023,Module & diễn hoạt,Tóc module,Tóc mái lệch,Thiết kế mới,1,PLANNED,
-BMD-024,Module & diễn hoạt,Tóc module,Tóc đuôi ngựa,Thiết kế mới,1,PLANNED,
-BMD-025,Module & diễn hoạt,Tóc module,Tóc búi,Thiết kế mới,1,PLANNED,
-BMD-026,Module & diễn hoạt,Tóc module,Tóc tết hai bên,Thiết kế mới,1,PLANNED,
-BMD-027,Module & diễn hoạt,Tóc module,Tóc dài thẳng,Thiết kế mới,1,PLANNED,
-BMD-028,Module & diễn hoạt,Tóc module,Tóc ngắn dựng,Thiết kế mới,1,PLANNED,
-BMD-029,Module & diễn hoạt,Tóc module,Tóc xoăn,Thiết kế mới,1,PLANNED,
-BMD-030,Module & diễn hoạt,Tóc module,Tóc bạc búi,Thiết kế mới,1,PLANNED,
-BMD-031,Module & diễn hoạt,Tóc module,Tóc bạc ngắn,Thiết kế mới,1,PLANNED,
-BMD-032,Module & diễn hoạt,Tóc module,Tóc trọc bo,Thiết kế mới,1,PLANNED,
-BMD-033,Module & diễn hoạt,Tóc module,Tóc mái ngố,Thiết kế mới,1,PLANNED,
-BMD-034,Module & diễn hoạt,Quần áo quần chúng,Áo phông cổ tròn,Thiết kế mới,1,PLANNED,
-BMD-035,Module & diễn hoạt,Quần áo quần chúng,Áo polo,Thiết kế mới,1,PLANNED,
-BMD-036,Module & diễn hoạt,Quần áo quần chúng,Áo kẻ,Thiết kế mới,1,PLANNED,
-BMD-037,Module & diễn hoạt,Quần áo quần chúng,Áo gile,Thiết kế mới,1,PLANNED,
-BMD-038,Module & diễn hoạt,Quần áo quần chúng,Áo khoác nhẹ,Thiết kế mới,1,PLANNED,
-BMD-039,Module & diễn hoạt,Quần áo quần chúng,Áo dài cách điệu,Thiết kế mới,1,PLANNED,
-BMD-040,Module & diễn hoạt,Quần áo quần chúng,Áo sơ mi,Thiết kế mới,1,PLANNED,
-BMD-041,Module & diễn hoạt,Quần áo quần chúng,Áo blouse,Thiết kế mới,1,PLANNED,
-BMD-042,Module & diễn hoạt,Quần áo quần chúng,Áo hoodie,Thiết kế mới,1,PLANNED,
-BMD-043,Module & diễn hoạt,Quần áo quần chúng,Quần dài,Thiết kế mới,1,PLANNED,
-BMD-044,Module & diễn hoạt,Quần áo quần chúng,Quần short,Thiết kế mới,1,PLANNED,
-BMD-045,Module & diễn hoạt,Quần áo quần chúng,Váy midi toon,Thiết kế mới,1,PLANNED,
-BMD-046,Module & diễn hoạt,Quần áo quần chúng,Váy yếm,Thiết kế mới,1,PLANNED,
-BMD-047,Module & diễn hoạt,Quần áo quần chúng,Tạp dề,Thiết kế mới,1,PLANNED,
-BMD-048,Module & diễn hoạt,Quần áo quần chúng,Bộ thể thao,Thiết kế mới,1,PLANNED,
-BMD-049,Module & diễn hoạt,Quần áo quần chúng,Áo choàng phép,Thiết kế mới,1,PLANNED,
-BMD-050,Module & diễn hoạt,Quần áo quần chúng,Bộ kỹ thuật viên,Thiết kế mới,1,PLANNED,
-BMD-051,Module & diễn hoạt,Quần áo quần chúng,Bộ đồng phục công cộng,Thiết kế mới,1,PLANNED,
-BMD-052,Module & diễn hoạt,Phụ kiện module,Nơ cổ,Thiết kế mới,1,PLANNED,
-BMD-053,Module & diễn hoạt,Phụ kiện module,Nơ tóc nhỏ,Thiết kế mới,1,PLANNED,
-BMD-054,Module & diễn hoạt,Phụ kiện module,Kính tròn,Thiết kế mới,1,PLANNED,
-BMD-055,Module & diễn hoạt,Phụ kiện module,Kính chữ nhật,Thiết kế mới,1,PLANNED,
-BMD-056,Module & diễn hoạt,Phụ kiện module,Băng đô,Thiết kế mới,1,PLANNED,
-BMD-057,Module & diễn hoạt,Phụ kiện module,Mũ lưỡi trai,Thiết kế mới,1,PLANNED,
-BMD-058,Module & diễn hoạt,Phụ kiện module,Mũ đầu bếp,Thiết kế mới,1,PLANNED,
-BMD-059,Module & diễn hoạt,Phụ kiện module,Mũ bảo vệ,Thiết kế mới,1,PLANNED,
-BMD-060,Module & diễn hoạt,Phụ kiện module,Giày thể thao,Thiết kế mới,1,PLANNED,
-BMD-061,Module & diễn hoạt,Phụ kiện module,Giày bệt,Thiết kế mới,1,PLANNED,
-BMD-062,Module & diễn hoạt,Phụ kiện module,Dép,Thiết kế mới,1,PLANNED,
-BMD-063,Module & diễn hoạt,Phụ kiện module,Túi đeo,Thiết kế mới,1,PLANNED,
-BMD-064,Module & diễn hoạt,Chuyển động,Đi thường,Thiết kế mới,1,PLANNED,
-BMD-065,Module & diễn hoạt,Chuyển động,Chạy,Thiết kế mới,1,PLANNED,
-BMD-066,Module & diễn hoạt,Chuyển động,Chạy tại chỗ,Thiết kế mới,1,PLANNED,
-BMD-067,Module & diễn hoạt,Chuyển động,Nhảy,Thiết kế mới,1,PLANNED,
-BMD-068,Module & diễn hoạt,Chuyển động,Bật lui,Thiết kế mới,1,PLANNED,
-BMD-069,Module & diễn hoạt,Chuyển động,Đứng dậy,Thiết kế mới,1,PLANNED,
-BMD-070,Module & diễn hoạt,Chuyển động,Ngồi xuống,Thiết kế mới,1,PLANNED,
-BMD-071,Module & diễn hoạt,Chuyển động,Leo cầu thang,Thiết kế mới,1,PLANNED,
-BMD-072,Module & diễn hoạt,Chuyển động,Nghiêng đầu,Thiết kế mới,1,PLANNED,
-BMD-073,Module & diễn hoạt,Chuyển động,Gật đầu,Thiết kế mới,1,PLANNED,
-BMD-074,Module & diễn hoạt,Chuyển động,Lắc đầu,Thiết kế mới,1,PLANNED,
-BMD-075,Module & diễn hoạt,Chuyển động,Cúi chào,Thiết kế mới,1,PLANNED,
-BMD-076,Module & diễn hoạt,Chuyển động,Chỉ tay,Thiết kế mới,1,PLANNED,
-BMD-077,Module & diễn hoạt,Chuyển động,Vẫy tay,Thiết kế mới,1,PLANNED,
-BMD-078,Module & diễn hoạt,Chuyển động,Vỗ tay,Thiết kế mới,1,PLANNED,
-BMD-079,Module & diễn hoạt,Chuyển động,Ôm đồ,Thiết kế mới,1,PLANNED,
-BMD-080,Module & diễn hoạt,Chuyển động,Nâng đồ,Thiết kế mới,1,PLANNED,
-BMD-081,Module & diễn hoạt,Chuyển động,Đưa nhận đồ,Thiết kế mới,1,PLANNED,
-BMD-082,Module & diễn hoạt,Chuyển động,Kéo,Thiết kế mới,1,PLANNED,
-BMD-083,Module & diễn hoạt,Chuyển động,Đẩy,Thiết kế mới,1,PLANNED,
-BMD-084,Module & diễn hoạt,Chuyển động,Quay người,Thiết kế mới,1,PLANNED,
-BMD-085,Module & diễn hoạt,Chuyển động,Ngã ngồi toon,Thiết kế mới,1,PLANNED,
-BMD-086,Module & diễn hoạt,Chuyển động,Trượt chân toon,Thiết kế mới,1,PLANNED,
-BMD-087,Module & diễn hoạt,Chuyển động,Gãi đầu,Thiết kế mới,1,PLANNED,
-BMD-088,Module & diễn hoạt,Chuyển động,Chống nạnh,Thiết kế mới,1,PLANNED,
-BMD-089,Module & diễn hoạt,Chuyển động,Che miệng cười,Thiết kế mới,1,PLANNED,
-BMD-090,Module & diễn hoạt,Chuyển động,Giơ tay phát biểu,Thiết kế mới,1,PLANNED,
-BMD-091,Module & diễn hoạt,Chuyển động,Thì thầm,Thiết kế mới,1,PLANNED,
-BMD-092,Module & diễn hoạt,Chuyển động,Chớp mắt,Thiết kế mới,1,PLANNED,
-BMD-093,Module & diễn hoạt,Chuyển động,Há miệng nói,Thiết kế mới,1,PLANNED,
-BMD-094,Module & diễn hoạt,Chuyển động,Cầm bút viết,Thiết kế mới,1,PLANNED,
-BMD-095,Module & diễn hoạt,Chuyển động,Gõ điện thoại,Thiết kế mới,1,PLANNED,
-BMD-096,Module & diễn hoạt,Chuyển động,Tạo dáng catwalk,Thiết kế mới,1,PLANNED,
-BMD-097,Module & diễn hoạt,Chuyển động,Múa nhịp đơn,Thiết kế mới,1,PLANNED,
-BMD-098,Module & diễn hoạt,Chuyển động,Đá bóng,Thiết kế mới,1,PLANNED,
-BMD-099,Module & diễn hoạt,Chuyển động,Đạp xe,Thiết kế mới,1,PLANNED,
-BMD-100,Module & diễn hoạt,Chuyển động,Ném nhẹ,Thiết kế mới,1,PLANNED,
-BMD-101,Module & diễn hoạt,Chuyển động,Thổi còi,Thiết kế mới,1,PLANNED,
-BMD-102,Module & diễn hoạt,Chuyển động,Cúi nhặt,Thiết kế mới,1,PLANNED,
-BMD-103,Module & diễn hoạt,Chuyển động,Phản ứng giật mình,Thiết kế mới,1,PLANNED,
-BMD-104,Module & diễn hoạt,Vật liệu,Nhựa lì kem,Thiết kế mới,1,PLANNED,
-BMD-105,Module & diễn hoạt,Vật liệu,Nhựa hồng phấn,Thiết kế mới,1,PLANNED,
-BMD-106,Module & diễn hoạt,Vật liệu,Nhựa đen nhám,Thiết kế mới,1,PLANNED,
-BMD-107,Module & diễn hoạt,Vật liệu,Vải dệt toon,Thiết kế mới,1,PLANNED,
-BMD-108,Module & diễn hoạt,Vật liệu,Vải ly,Thiết kế mới,1,PLANNED,
-BMD-109,Module & diễn hoạt,Vật liệu,Gỗ sáng,Thiết kế mới,1,PLANNED,
-BMD-110,Module & diễn hoạt,Vật liệu,Gạch men,Thiết kế mới,1,PLANNED,
-BMD-111,Module & diễn hoạt,Vật liệu,Đá mịn,Thiết kế mới,1,PLANNED,
-BMD-112,Module & diễn hoạt,Vật liệu,Kính,Thiết kế mới,1,PLANNED,
-BMD-113,Module & diễn hoạt,Vật liệu,Kim loại mờ,Thiết kế mới,1,PLANNED,
-BMD-114,Module & diễn hoạt,Vật liệu,Nước toon,Thiết kế mới,1,PLANNED,
-BMD-115,Module & diễn hoạt,Vật liệu,Phát sáng,Thiết kế mới,1,PLANNED,
-BMD-116,Module & diễn hoạt,Trời và thời tiết,Trời sáng,Thiết kế mới,1,PLANNED,
-BMD-117,Module & diễn hoạt,Trời và thời tiết,Trời chiều,Thiết kế mới,1,PLANNED,
-BMD-118,Module & diễn hoạt,Trời và thời tiết,Đêm sao,Thiết kế mới,1,PLANNED,
-BMD-119,Module & diễn hoạt,Trời và thời tiết,Mây thấp,Thiết kế mới,1,PLANNED,
-BMD-120,Module & diễn hoạt,Trời và thời tiết,Mưa nhẹ,Thiết kế mới,1,PLANNED,
-BMD-121,Module & diễn hoạt,Trời và thời tiết,Tuyết stylized,Thiết kế mới,1,PLANNED,
-BMD-122,Module & diễn hoạt,Chiếu sáng,Cửa sổ sáng,Thiết kế mới,1,PLANNED,
-BMD-123,Module & diễn hoạt,Chiếu sáng,Lớp học mềm,Thiết kế mới,1,PLANNED,
-BMD-124,Module & diễn hoạt,Chiếu sáng,Bếp ấm,Thiết kế mới,1,PLANNED,
-BMD-125,Module & diễn hoạt,Chiếu sáng,Đèn sân khấu,Thiết kế mới,1,PLANNED,
-BMD-126,Module & diễn hoạt,Chiếu sáng,Trăng xanh,Thiết kế mới,1,PLANNED,
-BMD-127,Module & diễn hoạt,Chiếu sáng,Vũ trụ tím ngọc,Thiết kế mới,1,PLANNED,
-BMD-128,Module & diễn hoạt,Máy quay,Toàn 3/4,Thiết kế mới,1,PLANNED,
-BMD-129,Module & diễn hoạt,Máy quay,Cận phản ứng,Thiết kế mới,1,PLANNED,
-BMD-130,Module & diễn hoạt,Máy quay,Cận đạo cụ,Thiết kế mới,1,PLANNED,
-BMD-131,Module & diễn hoạt,Máy quay,Góc từ trên,Thiết kế mới,1,PLANNED,
-BMD-132,Module & diễn hoạt,Máy quay,Góc thấp hài,Thiết kế mới,1,PLANNED,
-BMD-133,Module & diễn hoạt,Máy quay,Dolly vào,Thiết kế mới,1,PLANNED,
-BMD-134,Module & diễn hoạt,Máy quay,Pan theo động tác,Thiết kế mới,1,PLANNED,
-BMD-135,Module & diễn hoạt,Máy quay,Chuyển cảnh wipe,Thiết kế mới,1,PLANNED,
-BMD-136,Module & diễn hoạt,Đồ họa,Nhãn hook dọc,Thiết kế mới,1,PLANNED,
-BMD-137,Module & diễn hoạt,Đồ họa,Caption hai dòng,Thiết kế mới,1,PLANNED,
-BMD-138,Module & diễn hoạt,Đồ họa,Biển kết và logo Bông,Thiết kế mới,1,PLANNED,
-BAT-001,Âm thanh,Nền không gian,Lớp học trước giờ,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-002,Âm thanh,Nền không gian,Lớp giờ ra chơi,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-003,Âm thanh,Nền không gian,Sân trường,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-004,Âm thanh,Nền không gian,Hội trường có người,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-005,Âm thanh,Nền không gian,Căng tin,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-006,Âm thanh,Nền không gian,Phòng khách,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-007,Âm thanh,Nền không gian,Bếp gia đình,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-008,Âm thanh,Nền không gian,Vườn nhà,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-009,Âm thanh,Nền không gian,Ban công,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-010,Âm thanh,Nền không gian,Ngõ phố,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-011,Âm thanh,Nền không gian,Chợ rau,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-012,Âm thanh,Nền không gian,Quán ăn,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-013,Âm thanh,Nền không gian,Tiệm bánh,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-014,Âm thanh,Nền không gian,Sân thi đấu,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-015,Âm thanh,Nền không gian,Nhà thi đấu,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-016,Âm thanh,Nền không gian,Thư viện,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-017,Âm thanh,Nền không gian,Công viên,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-018,Âm thanh,Nền không gian,Bờ hồ,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-019,Âm thanh,Nền không gian,Xe buýt,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-020,Âm thanh,Nền không gian,Lâu đài yên,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-021,Âm thanh,Nền không gian,Trạm vũ trụ,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-022,Âm thanh,Nền không gian,Buồng hàng không gian,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-023,Âm thanh,Hiệu ứng hài và phép,Pop nhẹ,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-024,Âm thanh,Hiệu ứng hài và phép,Pop đôi,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-025,Âm thanh,Hiệu ứng hài và phép,Pop cụm,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-026,Âm thanh,Hiệu ứng hài và phép,Boing ngắn,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-027,Âm thanh,Hiệu ứng hài và phép,Boing dài,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-028,Âm thanh,Hiệu ứng hài và phép,Swoosh trái,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-029,Âm thanh,Hiệu ứng hài và phép,Swoosh phải,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-030,Âm thanh,Hiệu ứng hài và phép,Swoosh xoay,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-031,Âm thanh,Hiệu ứng hài và phép,Thud vật mềm,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-032,Âm thanh,Hiệu ứng hài và phép,Thud vật gỗ,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-033,Âm thanh,Hiệu ứng hài và phép,Clonk kim loại,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-034,Âm thanh,Hiệu ứng hài và phép,Rung hài,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-035,Âm thanh,Hiệu ứng hài và phép,Bật nam châm,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-036,Âm thanh,Hiệu ứng hài và phép,Tách nam châm,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-037,Âm thanh,Hiệu ứng hài và phép,Kéo khóa,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-038,Âm thanh,Hiệu ứng hài và phép,Búng ngón,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-039,Âm thanh,Hiệu ứng hài và phép,Chớp phép,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-040,Âm thanh,Hiệu ứng hài và phép,Tách bản sao,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-041,Âm thanh,Hiệu ứng hài và phép,Thu nhỏ,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-042,Âm thanh,Hiệu ứng hài và phép,Phóng to,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-043,Âm thanh,Hiệu ứng hài và phép,Một khối lăn,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-044,Âm thanh,Hiệu ứng hài và phép,Giấy xổ,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-045,Âm thanh,Hiệu ứng hài và phép,Xé giấy,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-046,Âm thanh,Hiệu ứng hài và phép,Tẩy phấn,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-047,Âm thanh,Hiệu ứng hài và phép,Cửa mở sai,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-048,Âm thanh,Hiệu ứng hài và phép,Cạch nút khóa,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-049,Âm thanh,Hiệu ứng hài và phép,Ping máy tính,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-050,Âm thanh,Hiệu ứng hài và phép,Beep pin yếu,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-051,Âm thanh,Hiệu ứng hài và phép,Tiếng báo lỗi,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-052,Âm thanh,Hiệu ứng hài và phép,Mất sóng,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-053,Âm thanh,Hiệu ứng hài và phép,Đang tải,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-054,Âm thanh,Hiệu ứng hài và phép,Chuyển cổng,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-055,Âm thanh,Hiệu ứng hài và phép,Quét vật,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-056,Âm thanh,Hiệu ứng hài và phép,Rơi bi,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-057,Âm thanh,Hiệu ứng hài và phép,Chữ bật,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-058,Âm thanh,Hiệu ứng hài và phép,Còi lỗi,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-059,Âm thanh,Hiệu ứng hài và phép,Kéo đồ,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-060,Âm thanh,Hiệu ứng hài và phép,Bong bóng nổ,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-061,Âm thanh,Hiệu ứng hài và phép,Giọt to,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-062,Âm thanh,Hiệu ứng hài và phép,Phun hơi,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-063,Âm thanh,Hiệu ứng hài và phép,Nốt hụt,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-064,Âm thanh,Hiệu ứng hài và phép,Nhịp thất bại,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-065,Âm thanh,Hiệu ứng hài và phép,Nhịp thành công,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-066,Âm thanh,Hiệu ứng hài và phép,Khoảnh khắc im,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-067,Âm thanh,Hiệu ứng hài và phép,Phản ứng khán giả,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-068,Âm thanh,Tiếng động và sinh vật,Bước trẻ,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-069,Âm thanh,Tiếng động và sinh vật,Bước người lớn,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-070,Âm thanh,Tiếng động và sinh vật,Bước chạy,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-071,Âm thanh,Tiếng động và sinh vật,Vỗ tay đơn,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-072,Âm thanh,Tiếng động và sinh vật,Vỗ tay nhóm,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-073,Âm thanh,Tiếng động và sinh vật,Cười nhóm,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-074,Âm thanh,Tiếng động và sinh vật,Áo sột soạt,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-075,Âm thanh,Tiếng động và sinh vật,Ghế kéo,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-076,Âm thanh,Tiếng động và sinh vật,Quạt quay,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-077,Âm thanh,Tiếng động và sinh vật,Chảo xèo,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-078,Âm thanh,Tiếng động và sinh vật,Nước rót,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-079,Âm thanh,Tiếng động và sinh vật,Bát chạm,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-080,Âm thanh,Tiếng động và sinh vật,Mèo meo,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-081,Âm thanh,Tiếng động và sinh vật,Chó sủa nhỏ,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-082,Âm thanh,Tiếng động và sinh vật,Vịt quạc,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-083,Âm thanh,Tiếng động và sinh vật,Chim sẻ,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-084,Âm thanh,Tiếng động và sinh vật,Gà cục tác,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-085,Âm thanh,Tiếng động và sinh vật,Ngỗng,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-086,Âm thanh,Tiếng động và sinh vật,Rồng hừ toon,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-087,Âm thanh,Nhạc nền nguyên bản theo vai trò,Mở luật vui,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-088,Âm thanh,Nhạc nền nguyên bản theo vai trò,Rắc rối tăng dần,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-089,Âm thanh,Nhạc nền nguyên bản theo vai trò,Chuyển cảnh trường,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-090,Âm thanh,Nhạc nền nguyên bản theo vai trò,Gia đình tinh nghịch,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-091,Âm thanh,Nhạc nền nguyên bản theo vai trò,Catwalk hài,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-092,Âm thanh,Nhạc nền nguyên bản theo vai trò,Ẩm thực vui,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-093,Âm thanh,Nhạc nền nguyên bản theo vai trò,Rượt đuổi thú cưng,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-094,Âm thanh,Nhạc nền nguyên bản theo vai trò,Thi đấu nhẹ,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-095,Âm thanh,Nhạc nền nguyên bản theo vai trò,Cổ tích ngộ nghĩnh,"Tạo mới, nguồn được phép",2,PLANNED,
-BAT-096,Âm thanh,Nhạc nền nguyên bản theo vai trò,Vũ trụ kết bất ngờ,"Tạo mới, nguồn được phép",2,PLANNED,
-BGI-001,Giọng nữ,Preset tiếng Việt,Vị trí preset nữ 001,Chờ nhập và nghe thử riêng,1,HOLD_IMPORT,
-BGI-002,Giọng nữ,Preset tiếng Việt,Vị trí preset nữ 002,Chờ nhập và nghe thử riêng,1,HOLD_IMPORT,
-BGI-003,Giọng nữ,Preset tiếng Việt,Vị trí preset nữ 003,Chờ nhập và nghe thử riêng,1,HOLD_IMPORT,
-BGI-004,Giọng nữ,Preset tiếng Việt,Vị trí preset nữ 004,Chờ nhập và nghe thử riêng,1,HOLD_IMPORT,
-BGI-005,Giọng nữ,Preset tiếng Việt,Vị trí preset nữ 005,Chờ nhập và nghe thử riêng,1,HOLD_IMPORT,
-BGI-006,Giọng nữ,Preset tiếng Việt,Vị trí preset nữ 006,Chờ nhập và nghe thử riêng,1,HOLD_IMPORT,
-BGI-007,Giọng nữ,Preset tiếng Việt,Vị trí preset nữ 007,Chờ nhập và nghe thử riêng,1,HOLD_IMPORT,
-BGI-008,Giọng nữ,Preset tiếng Việt,Vị trí preset nữ 008,Chờ nhập và nghe thử riêng,1,HOLD_IMPORT,
-BGI-009,Giọng nữ,Preset tiếng Việt,Vị trí preset nữ 009,Chờ nhập và nghe thử riêng,1,HOLD_IMPORT,
-BGI-010,Giọng nữ,Preset tiếng Việt,Vị trí preset nữ 010,Chờ nhập và nghe thử riêng,1,HOLD_IMPORT,
-BBC-047,Bối cảnh,Bối cảnh dựng riêng theo tập,Cabin xe buýt · ghế và cửa biểu quyết,Thiết kế mới,3,PLANNED,087
+BNV-001,Nhân vật,Tuyến chính và gia đình,"Bông 13 tuổi · mặt vuông bo tròn, tóc nơ đặc trưng",Thiết kế mới,1,DA_DUNG,"001,002,003,004,005,006,007,008,009,010,011,012,013,014,015,016,017,018,019,020,021,022,023,024,025,026,027,028,029,030,031,032,033,034,035,036,037,038,039,040,041,042,043,044,045,046,047,048,049,050,051,052,053,054,055,056,057,058,059,060,061,062,063,064,065,066,067,068,069,070,071,072,073,074,075,076,077,078,079,080,081,082,083,084,085,086,087,088,089,090,091,092,093,094,095,096,097,098,099,100"
+BNV-002,Nhân vật,Tuyến chính và gia đình,Bi em trai (phiên bản thiết kế Bông),Thiết kế mới,1,DA_DUNG,"001,005,009,010,012,014,015,018,019,020,022,025,026,027,028,030,032,035,036,038,040,042,044,045,047,050,054,055,058,060,061,062,064,068,070,072,074,076,078,080,082,085,086,087,088,089,090,092,094,097,100"
+BNV-003,Nhân vật,Tuyến chính và gia đình,Mẹ Bông,Thiết kế mới,1,DA_DUNG,"001,012,014,016,022,032,033,042,044,052,072,092"
+BNV-004,Nhân vật,Tuyến chính và gia đình,Bố Bông,Thiết kế mới,1,DA_DUNG,"001,004,005,006,007,010,012,014,017,020,022,026,027,030,032,034,036,037,040,042,044,047,050,052,056,057,060,061,066,070,072,074,080,084,086,087,090,092,097,100"
+BNV-005,Nhân vật,Tuyến chính và gia đình,Ông nội,Thiết kế mới,1,DA_DUNG,"002,074"
+BNV-006,Nhân vật,Tuyến chính và gia đình,Bà nội,Thiết kế mới,1,DA_DUNG,"002,006"
+BNV-007,Nhân vật,Tuyến chính và gia đình,Ông ngoại,Thiết kế mới,3,DA_DUNG,096
+BNV-008,Nhân vật,Tuyến chính và gia đình,Bà ngoại,Thiết kế mới,3,DA_DUNG,"062,075,096"
+BNV-009,Nhân vật,Bạn bè,Cốm · bạn mê múa,Thiết kế mới,1,DA_DUNG,"001,011,031,041,051,071,091,098"
+BNV-010,Nhân vật,Bạn bè,Tèo · bạn lắm trò,Thiết kế mới,1,DA_DUNG,"001,003,008,013,033,041,043,046,051,053,065,071,073,076,083,091,093,095,098"
+BNV-011,Nhân vật,Bạn bè,Duy · bạn mê toán,Thiết kế mới,1,DA_DUNG,003
+BNV-012,Nhân vật,Bạn bè,Mít · bạn nhỏ hiếu kỳ,Thiết kế mới,1,DA_DUNG,
+BNV-013,Nhân vật,Bạn bè,Bạn mới nhút nhát,Thiết kế mới,1,DA_DUNG,003
+BNV-014,Nhân vật,Bạn bè,Đội trưởng bóng đá,Thiết kế mới,1,DA_DUNG,"008,018,048,065"
+BNV-015,Nhân vật,Bạn bè,Bạn chơi cờ,Thiết kế mới,2,DA_DUNG,028
+BNV-016,Nhân vật,Bạn bè,Bạn dẫn chương trình học sinh,Thiết kế mới,3,DA_DUNG,"063,081,088,095"
+BNV-017,Nhân vật,Người lớn,Thầy Nghiêm,Thiết kế mới,1,DA_DUNG,"003,013,021,023,033,046,053,073,083,093"
+BNV-018,Nhân vật,Người lớn,Cô giáo chủ nhiệm,Thiết kế mới,2,DA_DUNG,"023,043"
+BNV-019,Nhân vật,Người lớn,Hiệu trưởng,Thiết kế mới,3,DA_DUNG,"063,077"
+BNV-020,Nhân vật,Người lớn,Bác bảo vệ,Thiết kế mới,1,DA_DUNG,"007,067"
+BNV-021,Nhân vật,Người lớn,Cô bán rau,Thiết kế mới,2,DA_DUNG,"017,021,037,066"
+BNV-022,Nhân vật,Người lớn,Bác bán phở,Thiết kế mới,1,DA_DUNG,"004,034,084"
+BNV-023,Nhân vật,Người lớn,Chú làm bánh,Thiết kế mới,2,DA_DUNG,024
+BNV-024,Nhân vật,Người lớn,Bác tài xe buýt,Thiết kế mới,3,DA_DUNG,087
+BNV-025,Nhân vật,Người lớn,Chú đầu bếp,Thiết kế mới,2,DA_DUNG,
+BNV-026,Nhân vật,Người lớn,Bác thợ cắt tóc,Thiết kế mới,3,DA_DUNG,057
+BNV-027,Nhân vật,Người lớn,Trọng tài,Thiết kế mới,1,DA_DUNG,"008,018,028,038,048,058,065,068,078,088"
+BNV-028,Nhân vật,Người lớn,Giám khảo hội diễn,Thiết kế mới,3,DA_DUNG,"077,081"
+BNV-029,Nhân vật,Người lớn,Cô bán kem,Thiết kế mới,3,DA_DUNG,094
+BNV-030,Nhân vật,Người lớn,Chú giao hàng,Thiết kế mới,3,DA_DUNG,090
+BNV-031,Nhân vật,Người lớn,Bác thợ sửa cầu,Thiết kế mới,3,DA_DUNG,079
+BNV-032,Nhân vật,Cổ tích · vũ trụ,Bà tiên hướng dẫn,Thiết kế mới,2,DA_DUNG,"019,069"
+BNV-033,Nhân vật,Cổ tích · vũ trụ,Thần đèn,Thiết kế mới,2,DA_DUNG,049
+BNV-034,Nhân vật,Cổ tích · vũ trụ,Vua vụng về,Thiết kế mới,2,DA_DUNG,"029,039,059,069,079,099"
+BNV-035,Nhân vật,Cổ tích · vũ trụ,Quan giữ cổng,Thiết kế mới,2,DA_DUNG,"039,059"
+BNV-036,Nhân vật,Cổ tích · vũ trụ,Lính nghi thức,Thiết kế mới,3,DA_DUNG,099
+BNV-037,Nhân vật,Cổ tích · vũ trụ,Họa sĩ tượng đá,Thiết kế mới,3,DA_DUNG,089
+BNV-038,Nhân vật,Cổ tích · vũ trụ,Cư dân sao Hỏa · quản trạm,Thiết kế mới,1,DA_DUNG,"010,020,040,060"
+BTR-001,Trang phục,Bông · bộ chính và biến thể,Kem đen nơ lớn (nhận diện chuẩn),Thiết kế mới,2,DA_DUNG,011
+BTR-002,Trang phục,Bông · bộ chính và biến thể,Đồng phục áo trắng váy xếp,Thiết kế mới,1,DA_DUNG,
+BTR-003,Trang phục,Bông · bộ chính và biến thể,Đồ ngủ mây,Thiết kế mới,1,DA_DUNG,
+BTR-004,Trang phục,Bông · bộ chính và biến thể,Áo khoác hai túi,Thiết kế mới,2,DA_DUNG,021
+BTR-005,Trang phục,Bông · bộ chính và biến thể,Bộ áo khóa kéo trời,Thiết kế mới,2,DA_DUNG,031
+BTR-006,Trang phục,Bông · bộ chính và biến thể,Áo in hình nghỉ trưa,Thiết kế mới,2,DA_DUNG,"041,064"
+BTR-007,Trang phục,Bông · bộ chính và biến thể,Tất sọc tàng hình,Thiết kế mới,3,DA_DUNG,051
+BTR-008,Trang phục,Bông · bộ chính và biến thể,Mũ đi biển phối xanh,Thiết kế mới,3,DA_DUNG,061
+BTR-009,Trang phục,Bông · bộ chính và biến thể,Khăn quàng đỏ,Thiết kế mới,3,DA_DUNG,071
+BTR-010,Trang phục,Bông · bộ chính và biến thể,Túi xách tiểu thư,Thiết kế mới,3,DA_DUNG,081
+BTR-011,Trang phục,Bông · bộ chính và biến thể,Váy ly mở khán đài,Thiết kế mới,3,DA_DUNG,091
+BTR-012,Trang phục,Bông · bộ chính và biến thể,Trang phục múa hội trường,Thiết kế mới,1,DA_DUNG,"001,098"
+BTR-013,Trang phục,Bông · bộ chính và biến thể,Bộ thể thao xanh ngọc,Thiết kế mới,2,DA_DUNG,048
+BTR-014,Trang phục,Bông · bộ chính và biến thể,Đồ bơi hoạt hình kín đáo,Thiết kế mới,3,DA_DUNG,094
+BTR-015,Trang phục,Bông · bộ chính và biến thể,Bộ tiên tập sự,Thiết kế mới,2,DA_DUNG,019
+BTR-016,Trang phục,Bông · bộ chính và biến thể,Váy cổ tích,Thiết kế mới,2,DA_DUNG,029
+BTR-017,Trang phục,Bông · bộ chính và biến thể,Bộ phi hành gia nơ hologram,Thiết kế mới,1,DA_DUNG,"010,040"
+BTR-018,Trang phục,Bông · bộ chính và biến thể,Áo lab công nghệ,Thiết kế mới,1,DA_DUNG,
+BTR-019,Trang phục,Biến thể diễn viên có vai,Bi · đồng phục,Thiết kế mới,2,DA_DUNG,
+BTR-020,Trang phục,Biến thể diễn viên có vai,Bi · ở nhà,Thiết kế mới,2,DA_DUNG,
+BTR-021,Trang phục,Biến thể diễn viên có vai,Cốm · đồ múa giống Bông,Thiết kế mới,1,DA_DUNG,"001,098"
+BTR-022,Trang phục,Biến thể diễn viên có vai,Tèo · đồ thi đấu,Thiết kế mới,2,DA_DUNG,
+BTR-023,Trang phục,Biến thể diễn viên có vai,Đội múa đồng phục,Thiết kế mới,1,DA_DUNG,"001,098"
+BTR-024,Trang phục,Biến thể diễn viên có vai,Ba ông bố áo kẻ,Thiết kế mới,1,DA_DUNG,001
+BTR-025,Trang phục,Biến thể diễn viên có vai,Bố · áo ngôi sao,Thiết kế mới,2,DA_DUNG,
+BTR-026,Trang phục,Biến thể diễn viên có vai,Bà · tạp dề vườn,Thiết kế mới,2,DA_DUNG,
+BTR-027,Trang phục,Biến thể diễn viên có vai,Vua · lễ phục,Thiết kế mới,2,DA_DUNG,
+BTR-028,Trang phục,Biến thể diễn viên có vai,Bác tài · áo nhận diện,Thiết kế mới,3,DA_DUNG,087
+BSV-001,Sinh vật,Thú cưng và muông thú,Mèo Mướp phiên bản Bông,Thiết kế mới,1,DA_DUNG,005
+BSV-002,Sinh vật,Thú cưng và muông thú,Chó Tương phiên bản Bông,Thiết kế mới,2,DA_DUNG,025
+BSV-003,Sinh vật,Thú cưng và muông thú,Vịt đầu đàn,Thiết kế mới,2,DA_DUNG,"015,093"
+BSV-004,Sinh vật,Thú cưng và muông thú,Vịt theo đàn,Thiết kế mới,2,DA_DUNG,015
+BSV-005,Sinh vật,Thú cưng và muông thú,Cá vàng,Thiết kế mới,2,DA_DUNG,035
+BSV-006,Sinh vật,Thú cưng và muông thú,Chim sẻ,Thiết kế mới,2,DA_DUNG,045
+BSV-007,Sinh vật,Thú cưng và muông thú,Thỏ tai lớn,Thiết kế mới,3,DA_DUNG,055
+BSV-008,Sinh vật,Thú cưng và muông thú,Ốc sên huấn luyện viên,Thiết kế mới,3,DA_DUNG,065
+BSV-009,Sinh vật,Thú cưng và muông thú,Gà mái,Thiết kế mới,3,DA_DUNG,075
+BSV-010,Sinh vật,Thú cưng và muông thú,Gà con,Thiết kế mới,3,DA_DUNG,075
+BSV-011,Sinh vật,Thú cưng và muông thú,Cáo ranh,Thiết kế mới,3,DA_DUNG,085
+BSV-012,Sinh vật,Thú cưng và muông thú,Muỗi nốt nhạc,Thiết kế mới,3,DA_DUNG,095
+BSV-013,Sinh vật,Thú cưng và muông thú,Kiến tổ trưởng,Thiết kế mới,2,DA_DUNG,043
+BSV-014,Sinh vật,Thú cưng và muông thú,Bồ câu,Thiết kế mới,3,DA_DUNG,097
+BSV-015,Sinh vật,Thú cưng và muông thú,Trâu cái bóng,Thiết kế mới,3,DA_DUNG,067
+BSV-016,Sinh vật,Thú cưng và muông thú,Ngỗng hộ vệ,Thiết kế mới,3,DA_DUNG,099
+BSV-017,Sinh vật,Cổ tích · khoa học viễn tưởng,Ma tí hon,Thiết kế mới,1,DA_DUNG,009
+BSV-018,Sinh vật,Cổ tích · khoa học viễn tưởng,Rồng đỏ canh váy,Thiết kế mới,2,DA_DUNG,029
+BSV-019,Sinh vật,Cổ tích · khoa học viễn tưởng,Dân hành tinh mắt ba đốm,Thiết kế mới,1,DA_DUNG,010
+BSV-020,Sinh vật,Cổ tích · khoa học viễn tưởng,Đầu bếp ngoài hành tinh,Thiết kế mới,3,DA_DUNG,060
+BSV-021,Sinh vật,Cổ tích · khoa học viễn tưởng,Sinh vật dây sạc,Thiết kế mới,3,DA_DUNG,100
+BSV-022,Sinh vật,Cổ tích · khoa học viễn tưởng,Người tí hon ô ly,Thiết kế mới,3,DA_DUNG,053
+BBC-001,Bối cảnh,Bối cảnh dựng riêng theo tập,Lớp 7A Bông,Thiết kế mới,1,DA_DUNG,"003,013,021,023,033,046,053,083,093"
+BBC-002,Bối cảnh,Bối cảnh dựng riêng theo tập,Phòng mỹ thuật kiêm lab in 3D,Thiết kế mới,3,DA_DUNG,"073,076"
+BBC-003,Bối cảnh,Bối cảnh dựng riêng theo tập,Phòng vẽ công nghệ tương lai,Thiết kế mới,3,DA_DUNG,"056,100"
+BBC-004,Bối cảnh,Bối cảnh dựng riêng theo tập,Sân trường có cổng mosaic,Thiết kế mới,2,DA_DUNG,"041,043,046"
+BBC-005,Bối cảnh,Bối cảnh dựng riêng theo tập,Hội trường trường học,Thiết kế mới,1,DA_DUNG,"001,051,063,081,091,095,098"
+BBC-006,Bối cảnh,Bối cảnh dựng riêng theo tập,Phòng thay đồ sau cánh gà,Thiết kế mới,1,DA_DUNG,"001,029,086"
+BBC-007,Bối cảnh,Bối cảnh dựng riêng theo tập,Hành lang và cầu thang trường,Thiết kế mới,2,DA_DUNG,013
+BBC-008,Bối cảnh,Bối cảnh dựng riêng theo tập,Sân bóng vạch cong,Thiết kế mới,1,DA_DUNG,"008,018,058,065,078"
+BBC-009,Bối cảnh,Bối cảnh dựng riêng theo tập,Nhà thi đấu cầu lông,Thiết kế mới,2,DA_DUNG,"048,068"
+BBC-010,Bối cảnh,Bối cảnh dựng riêng theo tập,Đường đua xe đạp vòng mở,Thiết kế mới,2,DA_DUNG,038
+BBC-011,Bối cảnh,Bối cảnh dựng riêng theo tập,Phòng thi cờ và xếp hình,Thiết kế mới,2,DA_DUNG,"028,088"
+BBC-012,Bối cảnh,Bối cảnh dựng riêng theo tập,Thư viện nhiều tầng,Thiết kế mới,1,DA_DUNG,007
+BBC-013,Bối cảnh,Bối cảnh dựng riêng theo tập,Hành lang thang máy dốc,Thiết kế mới,1,DA_DUNG,007
+BBC-014,Bối cảnh,Bối cảnh dựng riêng theo tập,Phòng khách nhà Bông,Thiết kế mới,1,DA_DUNG,"006,012,022,032,035,036,052,061,072,092"
+BBC-015,Bối cảnh,Bối cảnh dựng riêng theo tập,Bếp nhà Bông,Thiết kế mới,2,DA_DUNG,"014,026,044,064"
+BBC-016,Bối cảnh,Bối cảnh dựng riêng theo tập,Phòng ngủ Bông,Thiết kế mới,2,DA_DUNG,"016,030,032,042,082"
+BBC-017,Bối cảnh,Bối cảnh dựng riêng theo tập,Phòng Bi · vách chung,Thiết kế mới,2,DA_DUNG,"042,082"
+BBC-018,Bối cảnh,Bối cảnh dựng riêng theo tập,Sân nhà · giàn phơi,Thiết kế mới,2,DA_DUNG,"022,025,055"
+BBC-019,Bối cảnh,Bối cảnh dựng riêng theo tập,Nhà ông bà,Thiết kế mới,1,DA_DUNG,"002,006,062"
+BBC-020,Bối cảnh,Bối cảnh dựng riêng theo tập,Vườn rau ông bà,Thiết kế mới,3,DA_DUNG,"062,075,096"
+BBC-021,Bối cảnh,Bối cảnh dựng riêng theo tập,Ban công sân bay sẻ,Thiết kế mới,2,DA_DUNG,045
+BBC-022,Bối cảnh,Bối cảnh dựng riêng theo tập,Hành lang khu tập thể,Thiết kế mới,3,DA_DUNG,"066,072,074"
+BBC-023,Bối cảnh,Bối cảnh dựng riêng theo tập,Ngõ phố cổ màu pastel,Thiết kế mới,2,DA_DUNG,"021,027,097"
+BBC-024,Bối cảnh,Bối cảnh dựng riêng theo tập,Quầy hội chợ thú cưng,Thiết kế mới,1,DA_DUNG,005
+BBC-025,Bối cảnh,Bối cảnh dựng riêng theo tập,Chợ dân sinh có mái bạt,Thiết kế mới,2,DA_DUNG,"017,021,037"
+BBC-026,Bối cảnh,Bối cảnh dựng riêng theo tập,Quán phở mẹ,Thiết kế mới,1,DA_DUNG,"004,034,084"
+BBC-027,Bối cảnh,Bối cảnh dựng riêng theo tập,Lò bánh mì nhỏ,Thiết kế mới,2,DA_DUNG,024
+BBC-028,Bối cảnh,Bối cảnh dựng riêng theo tập,Quầy nước trân châu,Thiết kế mới,3,DA_DUNG,054
+BBC-029,Bối cảnh,Bối cảnh dựng riêng theo tập,Tiệm tóc,Thiết kế mới,3,DA_DUNG,057
+BBC-030,Bối cảnh,Bối cảnh dựng riêng theo tập,Công viên ven hồ,Thiết kế mới,2,DA_DUNG,"011,047"
+BBC-031,Bối cảnh,Bối cảnh dựng riêng theo tập,Hồ vịt,Thiết kế mới,2,DA_DUNG,"015,094"
+BBC-032,Bối cảnh,Bối cảnh dựng riêng theo tập,Bãi biển tí hon,Thiết kế mới,3,DA_DUNG,061
+BBC-033,Bối cảnh,Bối cảnh dựng riêng theo tập,Bể bơi giữa phố,Thiết kế mới,3,DA_DUNG,094
+BBC-034,Bối cảnh,Bối cảnh dựng riêng theo tập,Quảng trường hội làng,Thiết kế mới,3,DA_DUNG,"067,099"
+BBC-035,Bối cảnh,Bối cảnh dựng riêng theo tập,Sân khấu hội làng,Thiết kế mới,2,DA_DUNG,"031,071,077"
+BBC-036,Bối cảnh,Bối cảnh dựng riêng theo tập,Cầu gỗ làng,Thiết kế mới,3,DA_DUNG,079
+BBC-037,Bối cảnh,Bối cảnh dựng riêng theo tập,Lâu đài ma,Thiết kế mới,1,DA_DUNG,009
+BBC-038,Bối cảnh,Bối cảnh dựng riêng theo tập,Xưởng tiên trên mây,Thiết kế mới,2,DA_DUNG,"019,049"
+BBC-039,Bối cảnh,Bối cảnh dựng riêng theo tập,Cung vua,Thiết kế mới,2,DA_DUNG,"029,039,079,099"
+BBC-040,Bối cảnh,Bối cảnh dựng riêng theo tập,Cổng lâu đài,Thiết kế mới,3,DA_DUNG,059
+BBC-041,Bối cảnh,Bối cảnh dựng riêng theo tập,Bếp hoàng gia,Thiết kế mới,3,DA_DUNG,069
+BBC-042,Bối cảnh,Bối cảnh dựng riêng theo tập,Rừng tượng và cáo,Thiết kế mới,3,DA_DUNG,"085,089"
+BBC-043,Bối cảnh,Bối cảnh dựng riêng theo tập,Trạm thiết bị sao Hỏa,Thiết kế mới,1,DA_DUNG,"010,040,090"
+BBC-044,Bối cảnh,Bối cảnh dựng riêng theo tập,Kho hàng Mặt Trăng,Thiết kế mới,2,DA_DUNG,020
+BBC-045,Bối cảnh,Bối cảnh dựng riêng theo tập,Chợ vũ trụ kiêm nhà hàng,Thiết kế mới,2,DA_DUNG,"030,060"
+BBC-046,Bối cảnh,Bối cảnh dựng riêng theo tập,Phòng thí nghiệm trọng lực,Thiết kế mới,2,DA_DUNG,"050,070,080"
+BSC-001,Đồ nền và nội thất,Trường học,Bàn liền ghế bo,Thiết kế mới,1,DA_DUNG,"003,013,053"
+BSC-002,Đồ nền và nội thất,Trường học,Bàn giáo viên ngăn trượt,Thiết kế mới,2,DA_DUNG,"023,033"
+BSC-003,Đồ nền và nội thất,Trường học,Bảng phấn có viền màu,Thiết kế mới,3,DA_DUNG,083
+BSC-004,Đồ nền và nội thất,Trường học,Bảng thông báo nam châm,Thiết kế mới,1,DA_DUNG,
+BSC-005,Đồ nền và nội thất,Trường học,Quạt trần ba cánh,Thiết kế mới,1,DA_DUNG,003
+BSC-006,Đồ nền và nội thất,Trường học,Cổng trường gạch mosaic,Thiết kế mới,1,DA_DUNG,
+BSC-007,Đồ nền và nội thất,Trường học,Giá tranh học sinh,Thiết kế mới,2,DA_DUNG,011
+BSC-008,Đồ nền và nội thất,Trường học,Tủ hồ sơ điểm danh,Thiết kế mới,1,DA_DUNG,
+BSC-009,Đồ nền và nội thất,Trường học,Thềm cầu thang,Thiết kế mới,1,DA_DUNG,
+BSC-010,Đồ nền và nội thất,Trường học,Cửa lớp ô kính,Thiết kế mới,1,DA_DUNG,
+BSC-011,Đồ nền và nội thất,Trường học,Căng tin quầy thấp,Thiết kế mới,1,DA_DUNG,
+BSC-012,Đồ nền và nội thất,Nhà và gia đình,Sofa chân hộp,Thiết kế mới,2,DA_DUNG,"022,036,061"
+BSC-013,Đồ nền và nội thất,Nhà và gia đình,Bàn trà có ngăn,Thiết kế mới,2,DA_DUNG,"012,062"
+BSC-014,Đồ nền và nội thất,Nhà và gia đình,Kệ tivi,Thiết kế mới,2,DA_DUNG,"042,072,092"
+BSC-015,Đồ nền và nội thất,Nhà và gia đình,Bộ rèm hai lớp,Thiết kế mới,1,DA_DUNG,
+BSC-016,Đồ nền và nội thất,Nhà và gia đình,Kệ ảnh gia đình,Thiết kế mới,1,DA_DUNG,"002,052"
+BSC-017,Đồ nền và nội thất,Nhà và gia đình,Giường khối có đầu cong,Thiết kế mới,2,DA_DUNG,"032,082"
+BSC-018,Đồ nền và nội thất,Nhà và gia đình,Tủ áo hai ngăn,Thiết kế mới,2,DA_DUNG,030
+BSC-019,Đồ nền và nội thất,Nhà và gia đình,Bàn ăn bốn chỗ,Thiết kế mới,3,DA_DUNG,062
+BSC-020,Đồ nền và nội thất,Nhà và gia đình,Bếp và chạn liền,Thiết kế mới,2,DA_DUNG,044
+BSC-021,Đồ nền và nội thất,Nhà và gia đình,Giàn phơi chữ A,Thiết kế mới,2,DA_DUNG,022
+BSC-022,Đồ nền và nội thất,Nhà và gia đình,Chạn rau ngoài vườn,Thiết kế mới,3,DA_DUNG,096
+BSC-023,Đồ nền và nội thất,Thời trang và diễn,Gương toàn thân đèn tròn,Thiết kế mới,3,DA_DUNG,051
+BSC-024,Đồ nền và nội thất,Thời trang và diễn,Giá treo váy,Thiết kế mới,1,DA_DUNG,
+BSC-025,Đồ nền và nội thất,Thời trang và diễn,Manocanh khối,Thiết kế mới,1,DA_DUNG,
+BSC-026,Đồ nền và nội thất,Thời trang và diễn,Sàn catwalk ngắn,Thiết kế mới,1,DA_DUNG,
+BSC-027,Đồ nền và nội thất,Thời trang và diễn,Bàn phối phụ kiện,Thiết kế mới,1,DA_DUNG,
+BSC-028,Đồ nền và nội thất,Thời trang và diễn,Tủ hộp nơ,Thiết kế mới,1,DA_DUNG,
+BSC-029,Đồ nền và nội thất,Thời trang và diễn,Bục diễn thời trang,Thiết kế mới,3,DA_DUNG,067
+BSC-030,Đồ nền và nội thất,Thời trang và diễn,Rèm cánh gà,Thiết kế mới,2,DA_DUNG,"031,071"
+BSC-031,Đồ nền và nội thất,Thời trang và diễn,Hàng ghế khán giả,Thiết kế mới,1,DA_DUNG,"001,091"
+BSC-032,Đồ nền và nội thất,Thời trang và diễn,Giàn đèn phòng diễn,Thiết kế mới,3,DA_DUNG,"095,098"
+BSC-033,Đồ nền và nội thất,Thời trang và diễn,Bàn giám khảo,Thiết kế mới,1,DA_DUNG,
+BSC-034,Đồ nền và nội thất,Đồ ăn,Quầy phở khung gỗ,Thiết kế mới,1,DA_DUNG,004
+BSC-035,Đồ nền và nội thất,Đồ ăn,Nồi nước dùng thân lùn,Thiết kế mới,1,DA_DUNG,004
+BSC-036,Đồ nền và nội thất,Đồ ăn,Bếp hơi bảo ôn,Thiết kế mới,2,DA_DUNG,
+BSC-037,Đồ nền và nội thất,Đồ ăn,Bàn ghế quán dạng module,Thiết kế mới,2,DA_DUNG,
+BSC-038,Đồ nền và nội thất,Đồ ăn,Lò nướng bánh có mặt kính,Thiết kế mới,2,DA_DUNG,024
+BSC-039,Đồ nền và nội thất,Đồ ăn,Kệ bánh nóng,Thiết kế mới,2,DA_DUNG,024
+BSC-040,Đồ nền và nội thất,Đồ ăn,Tủ kem nắp trong,Thiết kế mới,3,DA_DUNG,074
+BSC-041,Đồ nền và nội thất,Đồ ăn,Máy ép ly,Thiết kế mới,3,DA_DUNG,054
+BSC-042,Đồ nền và nội thất,Đồ ăn,Khay gia vị ngăn màu,Thiết kế mới,2,DA_DUNG,
+BSC-043,Đồ nền và nội thất,Đồ ăn,Bảng thực đơn thay chữ,Thiết kế mới,2,DA_DUNG,"034,084"
+BSC-044,Đồ nền và nội thất,Đồ ăn,Xe đẩy đồ ăn,Thiết kế mới,2,DA_DUNG,
+BSC-045,Đồ nền và nội thất,Động vật và thiên nhiên,Chuồng gà lưới rộng,Thiết kế mới,2,DA_DUNG,
+BSC-046,Đồ nền và nội thất,Động vật và thiên nhiên,Nhà mèo khối hai tầng,Thiết kế mới,1,DA_DUNG,005
+BSC-047,Đồ nền và nội thất,Động vật và thiên nhiên,Khay thức ăn thú,Thiết kế mới,2,DA_DUNG,
+BSC-048,Đồ nền và nội thất,Động vật và thiên nhiên,Bể cá cong,Thiết kế mới,2,DA_DUNG,035
+BSC-049,Đồ nền và nội thất,Động vật và thiên nhiên,Hàng rào vườn thỏ,Thiết kế mới,2,DA_DUNG,
+BSC-050,Đồ nền và nội thất,Động vật và thiên nhiên,Tổ chim nhỏ,Thiết kế mới,2,DA_DUNG,045
+BSC-051,Đồ nền và nội thất,Động vật và thiên nhiên,Bờ ao khối thấp,Thiết kế mới,2,DA_DUNG,
+BSC-052,Đồ nền và nội thất,Động vật và thiên nhiên,Lối mòn đá,Thiết kế mới,2,DA_DUNG,
+BSC-053,Đồ nền và nội thất,Động vật và thiên nhiên,Gốc cây nhỏ,Thiết kế mới,2,DA_DUNG,
+BSC-054,Đồ nền và nội thất,Động vật và thiên nhiên,Bụi cỏ có tầng,Thiết kế mới,2,DA_DUNG,
+BSC-055,Đồ nền và nội thất,Động vật và thiên nhiên,Cây hoa vườn bo,Thiết kế mới,2,DA_DUNG,
+BSC-056,Đồ nền và nội thất,Thi đấu,Khung thành có lưới,Thiết kế mới,1,DA_DUNG,008
+BSC-057,Đồ nền và nội thất,Thi đấu,Khán đài bậc gọn,Thiết kế mới,2,DA_DUNG,
+BSC-058,Đồ nền và nội thất,Thi đấu,Bảng điểm xoay,Thiết kế mới,1,DA_DUNG,"008,048"
+BSC-059,Đồ nền và nội thất,Thi đấu,Hố nhảy xa,Thiết kế mới,3,DA_DUNG,058
+BSC-060,Đồ nền và nội thất,Thi đấu,Vạch đường đua module,Thiết kế mới,2,DA_DUNG,038
+BSC-061,Đồ nền và nội thất,Thi đấu,Băng ghế đội dự bị,Thiết kế mới,2,DA_DUNG,018
+BSC-062,Đồ nền và nội thất,Thi đấu,Lưới cầu lông,Thiết kế mới,3,DA_DUNG,068
+BSC-063,Đồ nền và nội thất,Thi đấu,Bàn cờ giải đấu,Thiết kế mới,2,DA_DUNG,028
+BSC-064,Đồ nền và nội thất,Thi đấu,Bục nhận giải,Thiết kế mới,3,DA_DUNG,088
+BSC-065,Đồ nền và nội thất,Thi đấu,Hai cọc kéo co,Thiết kế mới,3,DA_DUNG,078
+BSC-066,Đồ nền và nội thất,Thi đấu,Vạch xuất phát,Thiết kế mới,3,DA_DUNG,065
+BSC-067,Đồ nền và nội thất,Công nghệ,Bàn máy tính có mặt trượt,Thiết kế mới,1,DA_DUNG,"006,056"
+BSC-068,Đồ nền và nội thất,Công nghệ,Ghế xoay bánh thấp,Thiết kế mới,3,DA_DUNG,056
+BSC-069,Đồ nền và nội thất,Công nghệ,Tủ đồ thông minh,Thiết kế mới,3,DA_DUNG,086
+BSC-070,Đồ nền và nội thất,Công nghệ,Đế sạc,Thiết kế mới,2,DA_DUNG,016
+BSC-071,Đồ nền và nội thất,Công nghệ,Màn hình hiển thị lớn,Thiết kế mới,3,DA_DUNG,"072,092"
+BSC-072,Đồ nền và nội thất,Công nghệ,Kệ thiết bị,Thiết kế mới,2,DA_DUNG,
+BSC-073,Đồ nền và nội thất,Công nghệ,Router đèn nhấp nháy,Thiết kế mới,2,DA_DUNG,"036,066"
+BSC-074,Đồ nền và nội thất,Công nghệ,Camera lớp học,Thiết kế mới,2,DA_DUNG,046
+BSC-075,Đồ nền và nội thất,Công nghệ,Bàn in mô hình,Thiết kế mới,3,DA_DUNG,076
+BSC-076,Đồ nền và nội thất,Công nghệ,Loa hội nghị,Thiết kế mới,3,DA_DUNG,"066,077"
+BSC-077,Đồ nền và nội thất,Công nghệ,Giá dây điện,Thiết kế mới,3,DA_DUNG,100
+BSC-078,Đồ nền và nội thất,Phố xá,Sạp rau mái vải,Thiết kế mới,2,DA_DUNG,"017,037"
+BSC-079,Đồ nền và nội thất,Phố xá,Giỏ trưng quả,Thiết kế mới,2,DA_DUNG,017
+BSC-080,Đồ nền và nội thất,Phố xá,Sạp cá thùng thấp,Thiết kế mới,2,DA_DUNG,
+BSC-081,Đồ nền và nội thất,Phố xá,Ghế đá cong,Thiết kế mới,2,DA_DUNG,"047,085"
+BSC-082,Đồ nền và nội thất,Phố xá,Cột mốc xoay,Thiết kế mới,3,DA_DUNG,097
+BSC-083,Đồ nền và nội thất,Phố xá,Hộp đèn giao thông,Thiết kế mới,2,DA_DUNG,027
+BSC-084,Đồ nền và nội thất,Phố xá,Vạch qua phố module,Thiết kế mới,2,DA_DUNG,027
+BSC-085,Đồ nền và nội thất,Phố xá,Biển ga nhỏ,Thiết kế mới,1,DA_DUNG,007
+BSC-086,Đồ nền và nội thất,Phố xá,Trạm đón xe mái nhẹ,Thiết kế mới,3,DA_DUNG,087
+BSC-087,Đồ nền và nội thất,Phố xá,Ki-ốt tiệm tóc,Thiết kế mới,3,DA_DUNG,057
+BSC-088,Đồ nền và nội thất,Phố xá,Lối dốc công cộng,Thiết kế mới,1,DA_DUNG,007
+BSC-089,Đồ nền và nội thất,Cổ tích,Ngai vàng bo viền,Thiết kế mới,2,DA_DUNG,"039,079"
+BSC-090,Đồ nền và nội thất,Cổ tích,Cổng cung vua,Thiết kế mới,2,DA_DUNG,"039,059"
+BSC-091,Đồ nền và nội thất,Cổ tích,Cột cung vân khối,Thiết kế mới,2,DA_DUNG,
+BSC-092,Đồ nền và nội thất,Cổ tích,Lối đi lâu đài,Thiết kế mới,1,DA_DUNG,009
+BSC-093,Đồ nền và nội thất,Cổ tích,Giá kho váy,Thiết kế mới,2,DA_DUNG,029
+BSC-094,Đồ nền và nội thất,Cổ tích,Giàn đèn phép,Thiết kế mới,2,DA_DUNG,
+BSC-095,Đồ nền và nội thất,Cổ tích,Quầy phát số thần đèn,Thiết kế mới,2,DA_DUNG,049
+BSC-096,Đồ nền và nội thất,Cổ tích,Kệ cổ vật,Thiết kế mới,2,DA_DUNG,
+BSC-097,Đồ nền và nội thất,Cổ tích,Bệ tượng,Thiết kế mới,3,DA_DUNG,089
+BSC-098,Đồ nền và nội thất,Cổ tích,Cầu ghép khối,Thiết kế mới,3,DA_DUNG,079
+BSC-099,Đồ nền và nội thất,Cổ tích,Bếp cung kiểu gạch,Thiết kế mới,3,DA_DUNG,069
+BSC-100,Đồ nền và nội thất,Vũ trụ,Cửa trạm bát giác,Thiết kế mới,3,DA_DUNG,090
+BSC-101,Đồ nền và nội thất,Vũ trụ,Cụm console màu,Thiết kế mới,3,DA_DUNG,"070,080"
+BSC-102,Đồ nền và nội thất,Vũ trụ,Ghế trạm có đai,Thiết kế mới,2,DA_DUNG,
+BSC-103,Đồ nền và nội thất,Vũ trụ,Bàn chuyển hàng,Thiết kế mới,2,DA_DUNG,
+BSC-104,Đồ nền và nội thất,Vũ trụ,Kệ kiện từ tính,Thiết kế mới,2,DA_DUNG,
+BSC-105,Đồ nền và nội thất,Vũ trụ,Sàn lưới trọng lực,Thiết kế mới,2,DA_DUNG,050
+BSC-106,Đồ nền và nội thất,Vũ trụ,Cửa kho khí nén,Thiết kế mới,2,DA_DUNG,
+BSC-107,Đồ nền và nội thất,Vũ trụ,Vách kính hành tinh,Thiết kế mới,2,DA_DUNG,
+BSC-108,Đồ nền và nội thất,Vũ trụ,Quầy chợ ngoài hành tinh,Thiết kế mới,2,DA_DUNG,
+BSC-109,Đồ nền và nội thất,Vũ trụ,Bục điều khiển robot,Thiết kế mới,2,DA_DUNG,040
+BSC-110,Đồ nền và nội thất,Vũ trụ,Cổng kiểm tra thiết bị,Thiết kế mới,2,DA_DUNG,
+BDC-001,Đạo cụ cầm tay,Trường và thủ công,Tờ đề rời,Thiết kế mới,2,DA_DUNG,"013,033,063,083,093"
+BDC-002,Đạo cụ cầm tay,Trường và thủ công,Vở ô ly,Thiết kế mới,2,DA_DUNG,"033,053,093"
+BDC-003,Đạo cụ cầm tay,Trường và thủ công,Viên phấn,Thiết kế mới,2,DA_DUNG,"047,063"
+BDC-004,Đạo cụ cầm tay,Trường và thủ công,Bút chì,Thiết kế mới,3,DA_DUNG,089
+BDC-005,Đạo cụ cầm tay,Trường và thủ công,Cục tẩy,Thiết kế mới,3,DA_DUNG,073
+BDC-006,Đạo cụ cầm tay,Trường và thủ công,Hộp màu,Thiết kế mới,3,DA_DUNG,"070,089"
+BDC-007,Đạo cụ cầm tay,Trường và thủ công,Tờ sơ đồ giấy,Thiết kế mới,2,DA_DUNG,"027,043,050,073,094,097"
+BDC-008,Đạo cụ cầm tay,Trường và thủ công,Thẻ tên,Thiết kế mới,1,DA_DUNG,"003,010,025,039,041,085,095"
+BDC-009,Đạo cụ cầm tay,Trường và thủ công,Giấy in cuộn,Thiết kế mới,2,DA_DUNG,013
+BDC-010,Đạo cụ cầm tay,Trường và thủ công,Thước thẳng,Thiết kế mới,2,DA_DUNG,
+BDC-011,Đạo cụ cầm tay,Trường và thủ công,Bảng con,Thiết kế mới,2,DA_DUNG,"023,050,059,079"
+BDC-012,Đạo cụ cầm tay,Trường và thủ công,Bìa cứng gấp,Thiết kế mới,2,DA_DUNG,"030,073,076,082,088"
+BDC-013,Đạo cụ cầm tay,Trường và thủ công,Bút dạ,Thiết kế mới,2,DA_DUNG,"043,084"
+BDC-014,Đạo cụ cầm tay,Trường và thủ công,Kẹp giấy,Thiết kế mới,2,DA_DUNG,
+BDC-015,Đạo cụ cầm tay,Trường và thủ công,Thẻ số,Thiết kế mới,1,DA_DUNG,"007,019,023,042,044,049,059,063,074,077,087"
+BDC-016,Đạo cụ cầm tay,Nhà và thời trang,Kính lão,Thiết kế mới,1,DA_DUNG,002
+BDC-017,Đạo cụ cầm tay,Nhà và thời trang,Điều khiển tivi,Thiết kế mới,2,DA_DUNG,"012,092"
+BDC-018,Đạo cụ cầm tay,Nhà và thời trang,Thìa,Thiết kế mới,2,DA_DUNG,"014,064"
+BDC-019,Đạo cụ cầm tay,Nhà và thời trang,Chăn,Thiết kế mới,3,DA_DUNG,082
+BDC-020,Đạo cụ cầm tay,Nhà và thời trang,Mũ đi biển,Thiết kế mới,3,DA_DUNG,061
+BDC-021,Đạo cụ cầm tay,Nhà và thời trang,Nơ tóc lớn,Thiết kế mới,1,DA_DUNG,"010,011,046,080"
+BDC-022,Đạo cụ cầm tay,Nhà và thời trang,Ruy băng,Thiết kế mới,1,DA_DUNG,"001,078,091"
+BDC-023,Đạo cụ cầm tay,Nhà và thời trang,Khăn tay,Thiết kế mới,1,DA_DUNG,"009,071"
+BDC-024,Đạo cụ cầm tay,Nhà và thời trang,Túi xách mẫu,Thiết kế mới,3,DA_DUNG,081
+BDC-025,Đạo cụ cầm tay,Nhà và thời trang,Chiếc tất,Thiết kế mới,2,DA_DUNG,"040,051"
+BDC-026,Đạo cụ cầm tay,Nhà và thời trang,Áo khoác trơn,Thiết kế mới,2,DA_DUNG,"021,022"
+BDC-027,Đạo cụ cầm tay,Nhà và thời trang,Vé giấy,Thiết kế mới,1,DA_DUNG,"005,032,035,042"
+BDC-028,Đạo cụ cầm tay,Nhà và thời trang,Hộp quần áo,Thiết kế mới,3,DA_DUNG,086
+BDC-029,Đạo cụ cầm tay,Nhà và thời trang,Ảnh in,Thiết kế mới,3,DA_DUNG,"052,057"
+BDC-030,Đạo cụ cầm tay,Nhà và thời trang,Khay trà,Thiết kế mới,2,DA_DUNG,"049,062"
+BDC-031,Đạo cụ cầm tay,Đồ ăn và chăn nuôi,Tô phở,Thiết kế mới,1,DA_DUNG,"004,026"
+BDC-032,Đạo cụ cầm tay,Đồ ăn và chăn nuôi,Ổ bánh mì,Thiết kế mới,2,DA_DUNG,"024,060,076"
+BDC-033,Đạo cụ cầm tay,Đồ ăn và chăn nuôi,Lòng đỏ trứng,Thiết kế mới,2,DA_DUNG,014
+BDC-034,Đạo cụ cầm tay,Đồ ăn và chăn nuôi,Tô bún,Thiết kế mới,2,DA_DUNG,034
+BDC-035,Đạo cụ cầm tay,Đồ ăn và chăn nuôi,Hạt cơm,Thiết kế mới,2,DA_DUNG,044
+BDC-036,Đạo cụ cầm tay,Đồ ăn và chăn nuôi,Ly sữa,Thiết kế mới,2,DA_DUNG,014
+BDC-037,Đạo cụ cầm tay,Đồ ăn và chăn nuôi,Ống hút,Thiết kế mới,3,DA_DUNG,054
+BDC-038,Đạo cụ cầm tay,Đồ ăn và chăn nuôi,Viên trân châu,Thiết kế mới,3,DA_DUNG,054
+BDC-039,Đạo cụ cầm tay,Đồ ăn và chăn nuôi,Đĩa bánh,Thiết kế mới,3,DA_DUNG,"060,064,074,084"
+BDC-040,Đạo cụ cầm tay,Đồ ăn và chăn nuôi,Que kem,Thiết kế mới,3,DA_DUNG,094
+BDC-041,Đạo cụ cầm tay,Đồ ăn và chăn nuôi,Cà rốt,Thiết kế mới,3,DA_DUNG,055
+BDC-042,Đạo cụ cầm tay,Đồ ăn và chăn nuôi,Quả trứng,Thiết kế mới,3,DA_DUNG,075
+BDC-043,Đạo cụ cầm tay,Đồ ăn và chăn nuôi,Con cá đồ chơi,Thiết kế mới,2,DA_DUNG,
+BDC-044,Đạo cụ cầm tay,Đồ ăn và chăn nuôi,Bó rau,Thiết kế mới,2,DA_DUNG,"017,021,037,096"
+BDC-045,Đạo cụ cầm tay,Đồ ăn và chăn nuôi,Miếng chanh,Thiết kế mới,3,DA_DUNG,086
+BDC-046,Đạo cụ cầm tay,Thể thao và đường phố,Quả bóng đá,Thiết kế mới,1,DA_DUNG,008
+BDC-047,Đạo cụ cầm tay,Thể thao và đường phố,Còi thể thao,Thiết kế mới,2,DA_DUNG,"048,065,077"
+BDC-048,Đạo cụ cầm tay,Thể thao và đường phố,Cờ cổ vũ,Thiết kế mới,2,DA_DUNG,"018,038"
+BDC-049,Đạo cụ cầm tay,Thể thao và đường phố,Ô che nắng,Thiết kế mới,3,DA_DUNG,"058,067"
+BDC-050,Đạo cụ cầm tay,Thể thao và đường phố,Dây kéo co,Thiết kế mới,3,DA_DUNG,078
+BDC-051,Đạo cụ cầm tay,Thể thao và đường phố,Vợt cầu lông,Thiết kế mới,3,DA_DUNG,068
+BDC-052,Đạo cụ cầm tay,Thể thao và đường phố,Quả cầu lông,Thiết kế mới,3,DA_DUNG,068
+BDC-053,Đạo cụ cầm tay,Thể thao và đường phố,Cúp khối,Thiết kế mới,3,DA_DUNG,"081,088"
+BDC-054,Đạo cụ cầm tay,Thể thao và đường phố,Quân cờ bộ,Thiết kế mới,2,DA_DUNG,028
+BDC-055,Đạo cụ cầm tay,Thể thao và đường phố,Đồng hồ bấm giờ,Thiết kế mới,2,DA_DUNG,028
+BDC-056,Đạo cụ cầm tay,Thể thao và đường phố,Xe đạp nhỏ,Thiết kế mới,2,DA_DUNG,038
+BDC-057,Đạo cụ cầm tay,Thể thao và đường phố,Xe đẩy ghế,Thiết kế mới,2,DA_DUNG,018
+BDC-058,Đạo cụ cầm tay,Thể thao và đường phố,Thẻ đặt chỗ,Thiết kế mới,2,DA_DUNG,047
+BDC-059,Đạo cụ cầm tay,Thể thao và đường phố,Thước dây,Thiết kế mới,2,DA_DUNG,"037,058"
+BDC-060,Đạo cụ cầm tay,Thể thao và đường phố,Cọc hiệu,Thiết kế mới,2,DA_DUNG,
+BDC-061,Đạo cụ cầm tay,Công nghệ và cổ tích,Điện thoại,Thiết kế mới,2,DA_DUNG,"016,026,036,066,072,080,096"
+BDC-062,Đạo cụ cầm tay,Công nghệ và cổ tích,Máy ảnh,Thiết kế mới,2,DA_DUNG,"041,046,052,057"
+BDC-063,Đạo cụ cầm tay,Công nghệ và cổ tích,Chuột máy tính,Thiết kế mới,1,DA_DUNG,"006,056"
+BDC-064,Đạo cụ cầm tay,Công nghệ và cổ tích,Dây sạc,Thiết kế mới,3,DA_DUNG,100
+BDC-065,Đạo cụ cầm tay,Công nghệ và cổ tích,Thẻ pin,Thiết kế mới,2,DA_DUNG,016
+BDC-066,Đạo cụ cầm tay,Công nghệ và cổ tích,Hộp kiện hàng,Thiết kế mới,1,DA_DUNG,"006,020,030,032,090"
+BDC-067,Đạo cụ cầm tay,Công nghệ và cổ tích,Vali,Thiết kế mới,2,DA_DUNG,020
+BDC-068,Đạo cụ cầm tay,Công nghệ và cổ tích,Thẻ mũi tên,Thiết kế mới,2,DA_DUNG,"020,045"
+BDC-069,Đạo cụ cầm tay,Công nghệ và cổ tích,Bút phép,Thiết kế mới,2,DA_DUNG,"019,069"
+BDC-070,Đạo cụ cầm tay,Công nghệ và cổ tích,Vương miện,Thiết kế mới,3,DA_DUNG,099
+BDC-071,Đạo cụ cầm tay,Công nghệ và cổ tích,Bi màu,Thiết kế mới,3,DA_DUNG,070
+BDC-072,Đạo cụ cầm tay,Công nghệ và cổ tích,Nồi canh,Thiết kế mới,3,DA_DUNG,069
+BDC-073,Đạo cụ cầm tay,Công nghệ và cổ tích,Mảnh gương,Thiết kế mới,3,DA_DUNG,083
+BDC-074,Đạo cụ cầm tay,Công nghệ và cổ tích,Giỏ hạt,Thiết kế mới,3,DA_DUNG,"055,099"
+BDC-075,Đạo cụ cầm tay,Công nghệ và cổ tích,Bưu thiếp,Thiết kế mới,3,DA_DUNG,090
+BLU-001,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Rig dính lưng nam châm và tách khi đổi phụ kiện,Thiết kế mới,1,DA_DUNG,001
+BLU-002,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Lớp phụ đề giọng ông do bà nhập,Thiết kế mới,1,DA_DUNG,002
+BLU-003,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Điểm danh kích hoạt bàn ghế đứng và người đông cứng,Thiết kế mới,1,DA_DUNG,003
+BLU-004,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Sợi phở kéo xuyên nhiều bàn co giãn,Thiết kế mới,1,DA_DUNG,004
+BLU-005,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Bàn ký hợp đồng tuyển người cho mèo,Thiết kế mới,1,DA_DUNG,005
+BLU-006,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Căn nhà ZIP bung bản sao từ hộp,Thiết kế mới,1,DA_DUNG,006
+BLU-007,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Thang máy chạy ngang bám nút gọi,Thiết kế mới,1,DA_DUNG,007
+BLU-008,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Quả bóng nhân đôi khi sút trượt,Thiết kế mới,1,DA_DUNG,008
+BLU-009,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Ma chia đôi tỷ lệ theo giật mình và lớn theo vỗ tay,Thiết kế mới,1,DA_DUNG,009
+BLU-010,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Huy hiệu nhận nhầm chức vụ trên áo,Thiết kế mới,1,DA_DUNG,010
+BLU-011,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Nơ tóc đổi hướng luồng gió lá,Thiết kế mới,2,DA_DUNG,011
+BLU-012,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Điều khiển bỏ qua đoạn và jump-cut hậu quả,Thiết kế mới,2,DA_DUNG,012
+BLU-013,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Đề thi cuộn dài theo số tờ xin,Thiết kế mới,2,DA_DUNG,013
+BLU-014,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Vòng lặp bữa sáng khi gõ lòng đỏ,Thiết kế mới,2,DA_DUNG,014
+BLU-015,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Đàn vịt rẽ theo xi nhan mắt,Thiết kế mới,2,DA_DUNG,015
+BLU-016,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Cơ thể khóa chuyển động theo pin,Thiết kế mới,2,DA_DUNG,016
+BLU-017,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Hàng người xếp ngang biến thành vòng tròn,Thiết kế mới,2,DA_DUNG,017
+BLU-018,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Ghế tính thành tích bằng ván nghiêng,Thiết kế mới,2,DA_DUNG,018
+BLU-019,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Đũa thần kiểm tra chữ cái đầu,Thiết kế mới,2,DA_DUNG,019
+BLU-020,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Kiện hàng chuyển trọng lực theo mũi tên,Thiết kế mới,2,DA_DUNG,020
+BLU-021,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Cặp túi nối hai không gian trao tay,Thiết kế mới,2,DA_DUNG,021
+BLU-022,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Nhà lật trái đảo tường và nội thất,Thiết kế mới,2,DA_DUNG,022
+BLU-023,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Bục giảng trượt giữa các tiết học,Thiết kế mới,2,DA_DUNG,023
+BLU-024,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Bánh mì kẹp cả phòng họp,Thiết kế mới,2,DA_DUNG,024
+BLU-025,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Chữ không bay khỏi miệng vào miệng chó,Thiết kế mới,2,DA_DUNG,025
+BLU-026,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Bộ gõ dấu biến hình gà và món ăn,Thiết kế mới,2,DA_DUNG,026
+BLU-027,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Ô gạch tách khỏi vạch đi theo người,Thiết kế mới,2,DA_DUNG,027
+BLU-028,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Quân cờ ngáp và tự nhảy ô nghỉ,Thiết kế mới,2,DA_DUNG,028
+BLU-029,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Rồng nhận màu và ôm nhầm đồ,Thiết kế mới,2,DA_DUNG,029
+BLU-030,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Khối không gian làm phòng dài thêm,Thiết kế mới,2,DA_DUNG,030
+BLU-031,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Khóa kéo thay phông đường chân trời,Thiết kế mới,2,DA_DUNG,031
+BLU-032,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Phòng ngủ hóa toa tàu nối ga bàn ăn,Thiết kế mới,2,DA_DUNG,032
+BLU-033,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Mùi bài văn hiện hình qua làn hương,Thiết kế mới,2,DA_DUNG,033
+BLU-034,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Bún thắt nút khi gọi món vòng vo,Thiết kế mới,2,DA_DUNG,034
+BLU-035,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Bể cá ngược vai bán vé xem người,Thiết kế mới,2,DA_DUNG,035
+BLU-036,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Robot hút bụi xóa vùng rồi hoàn nguyên,Thiết kế mới,2,DA_DUNG,036
+BLU-037,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Thực phẩm dài theo thước rồi cuộn,Thiết kế mới,2,DA_DUNG,037
+BLU-038,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Đường đua nở vòng khi reo,Thiết kế mới,2,DA_DUNG,038
+BLU-039,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Chữ vương điều khiển hình ngai,Thiết kế mới,2,DA_DUNG,039
+BLU-040,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Máy in hai phía nhầm toàn bộ đồ trái,Thiết kế mới,2,DA_DUNG,040
+BLU-041,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Họa tiết áo rời vải hóa nhân vật,Thiết kế mới,2,DA_DUNG,041
+BLU-042,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Máy bán vé đếm lượt hỏi,Thiết kế mới,2,DA_DUNG,042
+BLU-043,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Tổ kiến có sơ đồ phân công,Thiết kế mới,2,DA_DUNG,043
+BLU-044,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Nồi cơm họp và biểu quyết hạt,Thiết kế mới,2,DA_DUNG,044
+BLU-045,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Sân bay chim sẻ thu nhỏ có vạch,Thiết kế mới,2,DA_DUNG,045
+BLU-046,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Bộ lọc thay mặt bằng chi tiết nổi trội,Thiết kế mới,2,DA_DUNG,046
+BLU-047,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Ghế đặt chỗ tự nở theo bóng,Thiết kế mới,2,DA_DUNG,047
+BLU-048,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Ba còi điều khiển đối tượng đông cứng,Thiết kế mới,2,DA_DUNG,048
+BLU-049,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Quầy số thứ tự điều ước của thần đèn,Thiết kế mới,2,DA_DUNG,049
+BLU-050,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Mặt đất đổi hướng bản đồ,Thiết kế mới,2,DA_DUNG,050
+BLU-051,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Tất sọc làm mất đoạn chân,Thiết kế mới,3,DA_DUNG,051
+BLU-052,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Ảnh khung hút người tới muộn,Thiết kế mới,3,DA_DUNG,052
+BLU-053,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Căn hộ tí hon lấp ô vở,Thiết kế mới,3,DA_DUNG,053
+BLU-054,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Trân châu phồng qua ống hút,Thiết kế mới,3,DA_DUNG,054
+BLU-055,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Tai thỏ đặt cà rốt theo số nhịp,Thiết kế mới,3,DA_DUNG,055
+BLU-056,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Con trỏ chọn và kéo vật khỏi màn hình,Thiết kế mới,3,DA_DUNG,056
+BLU-057,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Kéo phép cắt viền ảnh ảnh hưởng vật,Thiết kế mới,3,DA_DUNG,057
+BLU-058,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Khoảng nhảy đo phụ kiện rơi,Thiết kế mới,3,DA_DUNG,058
+BLU-059,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Cửa cung chỉ mở khi trả lời sai,Thiết kế mới,3,DA_DUNG,059
+BLU-060,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Món ăn biến hình theo biểu cảm,Thiết kế mới,3,DA_DUNG,060
+BLU-061,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Bãi biển xuất hiện dưới vành mũ,Thiết kế mới,3,DA_DUNG,061
+BLU-062,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Bà nhân bản theo tiếng gọi,Thiết kế mới,3,DA_DUNG,062
+BLU-063,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Dấu phẩy thành phút giải lao,Thiết kế mới,3,DA_DUNG,063
+BLU-064,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Đĩa bánh tự chia theo ánh mắt,Thiết kế mới,3,DA_DUNG,064
+BLU-065,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Đường nhớt ốc làm chậm cục bộ,Thiết kế mới,3,DA_DUNG,065
+BLU-066,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Vòng tải mạng khóa nét mặt,Thiết kế mới,3,DA_DUNG,066
+BLU-067,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Cổng thu và trả bóng theo dáng,Thiết kế mới,3,DA_DUNG,067
+BLU-068,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Vợt đánh chữ nổi sửa luật bóng,Thiết kế mới,3,DA_DUNG,068
+BLU-069,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Cánh tiên mọc ở vật được chỉ,Thiết kế mới,3,DA_DUNG,069
+BLU-070,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Máy giặt rút màu thành bi,Thiết kế mới,3,DA_DUNG,070
+BLU-071,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Khăn nơ viết lại kết cảnh,Thiết kế mới,3,DA_DUNG,071
+BLU-072,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Lưới cửa sổ video hút người,Thiết kế mới,3,DA_DUNG,072
+BLU-073,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Mảnh sơ đồ bị tẩy làm phòng mất,Thiết kế mới,3,DA_DUNG,073
+BLU-074,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Bánh tuổi chồng tầng rồi thành tàu,Thiết kế mới,3,DA_DUNG,074
+BLU-075,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Trứng có khóa nhận diện gà mẹ,Thiết kế mới,3,DA_DUNG,075
+BLU-076,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Máy in thiếu trục chiều cao,Thiết kế mới,3,DA_DUNG,076
+BLU-077,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Máy đổi âm thanh thành khối vật,Thiết kế mới,3,DA_DUNG,077
+BLU-078,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Dây kéo co hút vạch đỏ,Thiết kế mới,3,DA_DUNG,078
+BLU-079,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Biển đang sửa gọi vật thay thế,Thiết kế mới,3,DA_DUNG,079
+BLU-080,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Bảng icon phóng to đồ toàn hành tinh,Thiết kế mới,3,DA_DUNG,080
+BLU-081,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Túi xách chỉ mở sau biện luận,Thiết kế mới,3,DA_DUNG,081
+BLU-082,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Chăn kéo vách chia phòng,Thiết kế mới,3,DA_DUNG,082
+BLU-083,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Bảng đổi đề khi người quay lưng,Thiết kế mới,3,DA_DUNG,083
+BLU-084,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Bánh cuốn hút chữ thực đơn,Thiết kế mới,3,DA_DUNG,084
+BLU-085,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Cáo đổi hình theo tiếng bắt chước,Thiết kế mới,3,DA_DUNG,085
+BLU-086,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Tủ khóa khuôn mặt ngày hôm qua,Thiết kế mới,3,DA_DUNG,086
+BLU-087,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Cửa xe buýt mở bằng phiếu đồng thuận,Thiết kế mới,3,DA_DUNG,087
+BLU-088,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Khối xếp hình đổi mặt đất theo trống,Thiết kế mới,3,DA_DUNG,088
+BLU-089,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Tượng đá khóa pose theo tranh,Thiết kế mới,3,DA_DUNG,089
+BLU-090,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Thiệp mở cổng tới hình vẽ,Thiết kế mới,3,DA_DUNG,090
+BLU-091,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Nếp váy xòe hàng ghế,Thiết kế mới,3,DA_DUNG,091
+BLU-092,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Điều khiển biến người thành kênh truyền hình,Thiết kế mới,3,DA_DUNG,092
+BLU-093,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Vở điền từ gọi vật vào lớp lồng,Thiết kế mới,3,DA_DUNG,093
+BLU-094,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Bản đồ co mùa hè theo kem tan,Thiết kế mới,3,DA_DUNG,094
+BLU-095,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Muỗi nuốt và nhả nốt nhạc,Thiết kế mới,3,DA_DUNG,095
+BLU-096,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Ứng dụng vuốt kéo trời mây,Thiết kế mới,3,DA_DUNG,096
+BLU-097,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Biển đường xoay nhìn người lạc,Thiết kế mới,3,DA_DUNG,097
+BLU-098,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Bản sao lặp nhịp múa sai,Thiết kế mới,3,DA_DUNG,098
+BLU-099,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Vương miện điều khiển đàn ngỗng,Thiết kế mới,3,DA_DUNG,099
+BLU-100,Cơ chế kỳ lạ riêng từng tập,Gói rig/biến hình/đồ phép (100 luật),Sinh vật dây sạc tháo về đúng thiết bị,Thiết kế mới,3,DA_DUNG,100
+BFX-001,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Viền sáng vật được chọn,Thiết kế mới,1,DA_DUNG,
+BFX-002,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Bong bóng lời thoại,Thiết kế mới,1,DA_DUNG,
+BFX-003,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Chữ 3D bật lên,Thiết kế mới,1,DA_DUNG,
+BFX-004,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Dấu hỏi nảy,Thiết kế mới,1,DA_DUNG,
+BFX-005,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Hạt sáng phép,Thiết kế mới,1,DA_DUNG,
+BFX-006,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Vệt gió cong,Thiết kế mới,1,DA_DUNG,
+BFX-007,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Lá bị cuốn,Thiết kế mới,1,DA_DUNG,
+BFX-008,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Bụi phấn,Thiết kế mới,1,DA_DUNG,
+BFX-009,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Sương nhẹ,Thiết kế mới,1,DA_DUNG,
+BFX-010,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Chớp màu,Thiết kế mới,1,DA_DUNG,
+BFX-011,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Mảnh giấy bay,Thiết kế mới,1,DA_DUNG,
+BFX-012,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Vật rơi toon,Thiết kế mới,1,DA_DUNG,
+BFX-013,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Sóng va chạm,Thiết kế mới,1,DA_DUNG,
+BFX-014,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Mây bụi chân,Thiết kế mới,1,DA_DUNG,
+BFX-015,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Sao quanh đầu,Thiết kế mới,1,DA_DUNG,
+BFX-016,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Vết dính nam châm,Thiết kế mới,1,DA_DUNG,
+BFX-017,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Bóng giãn,Thiết kế mới,1,DA_DUNG,
+BFX-018,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Cổng tròn phát sáng,Thiết kế mới,1,DA_DUNG,
+BFX-019,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Đường nối hai không gian,Thiết kế mới,1,DA_DUNG,
+BFX-020,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Lưới chọn vật thể,Thiết kế mới,1,DA_DUNG,
+BFX-021,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Vệt tốc độ,Thiết kế mới,1,DA_DUNG,
+BFX-022,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Giọt nước khối,Thiết kế mới,1,DA_DUNG,
+BFX-023,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Bọt đồ uống,Thiết kế mới,1,DA_DUNG,
+BFX-024,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Hơi món nóng,Thiết kế mới,1,DA_DUNG,
+BFX-025,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Vệt hương,Thiết kế mới,1,DA_DUNG,
+BFX-026,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Vết cầu vồng,Thiết kế mới,1,DA_DUNG,
+BFX-027,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Kính mờ,Thiết kế mới,1,DA_DUNG,
+BFX-028,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Phản chiếu lật,Thiết kế mới,1,DA_DUNG,
+BFX-029,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Nhấp nháy mất sóng,Thiết kế mới,1,DA_DUNG,
+BFX-030,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Vòng tải dữ liệu,Thiết kế mới,1,DA_DUNG,
+BFX-031,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Icon pin,Thiết kế mới,1,DA_DUNG,
+BFX-032,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Vạch đếm,Thiết kế mới,1,DA_DUNG,
+BFX-033,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Lưới không gian,Thiết kế mới,1,DA_DUNG,
+BFX-034,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Quầng trọng lực,Thiết kế mới,1,DA_DUNG,
+BFX-035,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Ánh đèn sân khấu quét,Thiết kế mới,1,DA_DUNG,
+BFX-036,Hiệu ứng hình dùng chung,Hiệu ứng hình 2D/3D,Pháo giấy kết cảnh,Thiết kế mới,1,DA_DUNG,
+BMD-001,Module & diễn hoạt,Khung rig,Khung trẻ nữ,Thiết kế mới,1,DA_DUNG,
+BMD-002,Module & diễn hoạt,Khung rig,Khung trẻ nam,Thiết kế mới,1,DA_DUNG,
+BMD-003,Module & diễn hoạt,Khung rig,Khung người trưởng thành,Thiết kế mới,1,DA_DUNG,
+BMD-004,Module & diễn hoạt,Khung rig,Khung người cao tuổi,Thiết kế mới,1,DA_DUNG,
+BMD-005,Module & diễn hoạt,Khung rig,Khung sinh vật hai chân và bốn chân,Thiết kế mới,1,DA_DUNG,
+BMD-006,Module & diễn hoạt,Biểu cảm,Trung tính,Thiết kế mới,1,DA_DUNG,
+BMD-007,Module & diễn hoạt,Biểu cảm,Cười nhẹ,Thiết kế mới,1,DA_DUNG,
+BMD-008,Module & diễn hoạt,Biểu cảm,Cười hết cỡ,Thiết kế mới,1,DA_DUNG,
+BMD-009,Module & diễn hoạt,Biểu cảm,Cười ngượng,Thiết kế mới,1,DA_DUNG,
+BMD-010,Module & diễn hoạt,Biểu cảm,Há hốc,Thiết kế mới,1,DA_DUNG,
+BMD-011,Module & diễn hoạt,Biểu cảm,Giận dỗi,Thiết kế mới,1,DA_DUNG,
+BMD-012,Module & diễn hoạt,Biểu cảm,Sợ nhẹ,Thiết kế mới,1,DA_DUNG,
+BMD-013,Module & diễn hoạt,Biểu cảm,Nheo mắt nghi ngờ,Thiết kế mới,1,DA_DUNG,
+BMD-014,Module & diễn hoạt,Biểu cảm,Nhíu mày suy nghĩ,Thiết kế mới,1,DA_DUNG,
+BMD-015,Module & diễn hoạt,Biểu cảm,Khóc toon,Thiết kế mới,1,DA_DUNG,
+BMD-016,Module & diễn hoạt,Biểu cảm,Mếu,Thiết kế mới,1,DA_DUNG,
+BMD-017,Module & diễn hoạt,Biểu cảm,Chán nản,Thiết kế mới,1,DA_DUNG,
+BMD-018,Module & diễn hoạt,Biểu cảm,Tự hào,Thiết kế mới,1,DA_DUNG,
+BMD-019,Module & diễn hoạt,Biểu cảm,Bối rối,Thiết kế mới,1,DA_DUNG,
+BMD-020,Module & diễn hoạt,Biểu cảm,Nháy mắt,Thiết kế mới,1,DA_DUNG,
+BMD-021,Module & diễn hoạt,Biểu cảm,Mắt long lanh,Thiết kế mới,1,DA_DUNG,
+BMD-022,Module & diễn hoạt,Tóc module,Bob ngang,Thiết kế mới,1,DA_DUNG,
+BMD-023,Module & diễn hoạt,Tóc module,Tóc mái lệch,Thiết kế mới,1,DA_DUNG,
+BMD-024,Module & diễn hoạt,Tóc module,Tóc đuôi ngựa,Thiết kế mới,1,DA_DUNG,
+BMD-025,Module & diễn hoạt,Tóc module,Tóc búi,Thiết kế mới,1,DA_DUNG,
+BMD-026,Module & diễn hoạt,Tóc module,Tóc tết hai bên,Thiết kế mới,1,DA_DUNG,
+BMD-027,Module & diễn hoạt,Tóc module,Tóc dài thẳng,Thiết kế mới,1,DA_DUNG,
+BMD-028,Module & diễn hoạt,Tóc module,Tóc ngắn dựng,Thiết kế mới,1,DA_DUNG,
+BMD-029,Module & diễn hoạt,Tóc module,Tóc xoăn,Thiết kế mới,1,DA_DUNG,
+BMD-030,Module & diễn hoạt,Tóc module,Tóc bạc búi,Thiết kế mới,1,DA_DUNG,
+BMD-031,Module & diễn hoạt,Tóc module,Tóc bạc ngắn,Thiết kế mới,1,DA_DUNG,
+BMD-032,Module & diễn hoạt,Tóc module,Tóc trọc bo,Thiết kế mới,1,DA_DUNG,
+BMD-033,Module & diễn hoạt,Tóc module,Tóc mái ngố,Thiết kế mới,1,DA_DUNG,
+BMD-034,Module & diễn hoạt,Quần áo quần chúng,Áo phông cổ tròn,Thiết kế mới,1,DA_DUNG,
+BMD-035,Module & diễn hoạt,Quần áo quần chúng,Áo polo,Thiết kế mới,1,DA_DUNG,
+BMD-036,Module & diễn hoạt,Quần áo quần chúng,Áo kẻ,Thiết kế mới,1,DA_DUNG,
+BMD-037,Module & diễn hoạt,Quần áo quần chúng,Áo gile,Thiết kế mới,1,DA_DUNG,
+BMD-038,Module & diễn hoạt,Quần áo quần chúng,Áo khoác nhẹ,Thiết kế mới,1,DA_DUNG,
+BMD-039,Module & diễn hoạt,Quần áo quần chúng,Áo dài cách điệu,Thiết kế mới,1,DA_DUNG,
+BMD-040,Module & diễn hoạt,Quần áo quần chúng,Áo sơ mi,Thiết kế mới,1,DA_DUNG,
+BMD-041,Module & diễn hoạt,Quần áo quần chúng,Áo blouse,Thiết kế mới,1,DA_DUNG,
+BMD-042,Module & diễn hoạt,Quần áo quần chúng,Áo hoodie,Thiết kế mới,1,DA_DUNG,
+BMD-043,Module & diễn hoạt,Quần áo quần chúng,Quần dài,Thiết kế mới,1,DA_DUNG,
+BMD-044,Module & diễn hoạt,Quần áo quần chúng,Quần short,Thiết kế mới,1,DA_DUNG,
+BMD-045,Module & diễn hoạt,Quần áo quần chúng,Váy midi toon,Thiết kế mới,1,DA_DUNG,
+BMD-046,Module & diễn hoạt,Quần áo quần chúng,Váy yếm,Thiết kế mới,1,DA_DUNG,
+BMD-047,Module & diễn hoạt,Quần áo quần chúng,Tạp dề,Thiết kế mới,1,DA_DUNG,
+BMD-048,Module & diễn hoạt,Quần áo quần chúng,Bộ thể thao,Thiết kế mới,1,DA_DUNG,
+BMD-049,Module & diễn hoạt,Quần áo quần chúng,Áo choàng phép,Thiết kế mới,1,DA_DUNG,
+BMD-050,Module & diễn hoạt,Quần áo quần chúng,Bộ kỹ thuật viên,Thiết kế mới,1,DA_DUNG,
+BMD-051,Module & diễn hoạt,Quần áo quần chúng,Bộ đồng phục công cộng,Thiết kế mới,1,DA_DUNG,
+BMD-052,Module & diễn hoạt,Phụ kiện module,Nơ cổ,Thiết kế mới,1,DA_DUNG,
+BMD-053,Module & diễn hoạt,Phụ kiện module,Nơ tóc nhỏ,Thiết kế mới,1,DA_DUNG,
+BMD-054,Module & diễn hoạt,Phụ kiện module,Kính tròn,Thiết kế mới,1,DA_DUNG,
+BMD-055,Module & diễn hoạt,Phụ kiện module,Kính chữ nhật,Thiết kế mới,1,DA_DUNG,
+BMD-056,Module & diễn hoạt,Phụ kiện module,Băng đô,Thiết kế mới,1,DA_DUNG,
+BMD-057,Module & diễn hoạt,Phụ kiện module,Mũ lưỡi trai,Thiết kế mới,1,DA_DUNG,
+BMD-058,Module & diễn hoạt,Phụ kiện module,Mũ đầu bếp,Thiết kế mới,1,DA_DUNG,
+BMD-059,Module & diễn hoạt,Phụ kiện module,Mũ bảo vệ,Thiết kế mới,1,DA_DUNG,
+BMD-060,Module & diễn hoạt,Phụ kiện module,Giày thể thao,Thiết kế mới,1,DA_DUNG,
+BMD-061,Module & diễn hoạt,Phụ kiện module,Giày bệt,Thiết kế mới,1,DA_DUNG,
+BMD-062,Module & diễn hoạt,Phụ kiện module,Dép,Thiết kế mới,1,DA_DUNG,
+BMD-063,Module & diễn hoạt,Phụ kiện module,Túi đeo,Thiết kế mới,1,DA_DUNG,
+BMD-064,Module & diễn hoạt,Chuyển động,Đi thường,Thiết kế mới,1,DA_DUNG,
+BMD-065,Module & diễn hoạt,Chuyển động,Chạy,Thiết kế mới,1,DA_DUNG,
+BMD-066,Module & diễn hoạt,Chuyển động,Chạy tại chỗ,Thiết kế mới,1,DA_DUNG,
+BMD-067,Module & diễn hoạt,Chuyển động,Nhảy,Thiết kế mới,1,DA_DUNG,
+BMD-068,Module & diễn hoạt,Chuyển động,Bật lui,Thiết kế mới,1,DA_DUNG,
+BMD-069,Module & diễn hoạt,Chuyển động,Đứng dậy,Thiết kế mới,1,DA_DUNG,
+BMD-070,Module & diễn hoạt,Chuyển động,Ngồi xuống,Thiết kế mới,1,DA_DUNG,
+BMD-071,Module & diễn hoạt,Chuyển động,Leo cầu thang,Thiết kế mới,1,DA_DUNG,
+BMD-072,Module & diễn hoạt,Chuyển động,Nghiêng đầu,Thiết kế mới,1,DA_DUNG,
+BMD-073,Module & diễn hoạt,Chuyển động,Gật đầu,Thiết kế mới,1,DA_DUNG,
+BMD-074,Module & diễn hoạt,Chuyển động,Lắc đầu,Thiết kế mới,1,DA_DUNG,
+BMD-075,Module & diễn hoạt,Chuyển động,Cúi chào,Thiết kế mới,1,DA_DUNG,
+BMD-076,Module & diễn hoạt,Chuyển động,Chỉ tay,Thiết kế mới,1,DA_DUNG,
+BMD-077,Module & diễn hoạt,Chuyển động,Vẫy tay,Thiết kế mới,1,DA_DUNG,
+BMD-078,Module & diễn hoạt,Chuyển động,Vỗ tay,Thiết kế mới,1,DA_DUNG,
+BMD-079,Module & diễn hoạt,Chuyển động,Ôm đồ,Thiết kế mới,1,DA_DUNG,
+BMD-080,Module & diễn hoạt,Chuyển động,Nâng đồ,Thiết kế mới,1,DA_DUNG,
+BMD-081,Module & diễn hoạt,Chuyển động,Đưa nhận đồ,Thiết kế mới,1,DA_DUNG,
+BMD-082,Module & diễn hoạt,Chuyển động,Kéo,Thiết kế mới,1,DA_DUNG,
+BMD-083,Module & diễn hoạt,Chuyển động,Đẩy,Thiết kế mới,1,DA_DUNG,
+BMD-084,Module & diễn hoạt,Chuyển động,Quay người,Thiết kế mới,1,DA_DUNG,
+BMD-085,Module & diễn hoạt,Chuyển động,Ngã ngồi toon,Thiết kế mới,1,DA_DUNG,
+BMD-086,Module & diễn hoạt,Chuyển động,Trượt chân toon,Thiết kế mới,1,DA_DUNG,
+BMD-087,Module & diễn hoạt,Chuyển động,Gãi đầu,Thiết kế mới,1,DA_DUNG,
+BMD-088,Module & diễn hoạt,Chuyển động,Chống nạnh,Thiết kế mới,1,DA_DUNG,
+BMD-089,Module & diễn hoạt,Chuyển động,Che miệng cười,Thiết kế mới,1,DA_DUNG,
+BMD-090,Module & diễn hoạt,Chuyển động,Giơ tay phát biểu,Thiết kế mới,1,DA_DUNG,
+BMD-091,Module & diễn hoạt,Chuyển động,Thì thầm,Thiết kế mới,1,DA_DUNG,
+BMD-092,Module & diễn hoạt,Chuyển động,Chớp mắt,Thiết kế mới,1,DA_DUNG,
+BMD-093,Module & diễn hoạt,Chuyển động,Há miệng nói,Thiết kế mới,1,DA_DUNG,
+BMD-094,Module & diễn hoạt,Chuyển động,Cầm bút viết,Thiết kế mới,1,DA_DUNG,
+BMD-095,Module & diễn hoạt,Chuyển động,Gõ điện thoại,Thiết kế mới,1,DA_DUNG,
+BMD-096,Module & diễn hoạt,Chuyển động,Tạo dáng catwalk,Thiết kế mới,1,DA_DUNG,
+BMD-097,Module & diễn hoạt,Chuyển động,Múa nhịp đơn,Thiết kế mới,1,DA_DUNG,
+BMD-098,Module & diễn hoạt,Chuyển động,Đá bóng,Thiết kế mới,1,DA_DUNG,
+BMD-099,Module & diễn hoạt,Chuyển động,Đạp xe,Thiết kế mới,1,DA_DUNG,
+BMD-100,Module & diễn hoạt,Chuyển động,Ném nhẹ,Thiết kế mới,1,DA_DUNG,
+BMD-101,Module & diễn hoạt,Chuyển động,Thổi còi,Thiết kế mới,1,DA_DUNG,
+BMD-102,Module & diễn hoạt,Chuyển động,Cúi nhặt,Thiết kế mới,1,DA_DUNG,
+BMD-103,Module & diễn hoạt,Chuyển động,Phản ứng giật mình,Thiết kế mới,1,DA_DUNG,
+BMD-104,Module & diễn hoạt,Vật liệu,Nhựa lì kem,Thiết kế mới,1,DA_DUNG,
+BMD-105,Module & diễn hoạt,Vật liệu,Nhựa hồng phấn,Thiết kế mới,1,DA_DUNG,
+BMD-106,Module & diễn hoạt,Vật liệu,Nhựa đen nhám,Thiết kế mới,1,DA_DUNG,
+BMD-107,Module & diễn hoạt,Vật liệu,Vải dệt toon,Thiết kế mới,1,DA_DUNG,
+BMD-108,Module & diễn hoạt,Vật liệu,Vải ly,Thiết kế mới,1,DA_DUNG,
+BMD-109,Module & diễn hoạt,Vật liệu,Gỗ sáng,Thiết kế mới,1,DA_DUNG,
+BMD-110,Module & diễn hoạt,Vật liệu,Gạch men,Thiết kế mới,1,DA_DUNG,
+BMD-111,Module & diễn hoạt,Vật liệu,Đá mịn,Thiết kế mới,1,DA_DUNG,
+BMD-112,Module & diễn hoạt,Vật liệu,Kính,Thiết kế mới,1,DA_DUNG,
+BMD-113,Module & diễn hoạt,Vật liệu,Kim loại mờ,Thiết kế mới,1,DA_DUNG,
+BMD-114,Module & diễn hoạt,Vật liệu,Nước toon,Thiết kế mới,1,DA_DUNG,
+BMD-115,Module & diễn hoạt,Vật liệu,Phát sáng,Thiết kế mới,1,DA_DUNG,
+BMD-116,Module & diễn hoạt,Trời và thời tiết,Trời sáng,Thiết kế mới,1,DA_DUNG,
+BMD-117,Module & diễn hoạt,Trời và thời tiết,Trời chiều,Thiết kế mới,1,DA_DUNG,
+BMD-118,Module & diễn hoạt,Trời và thời tiết,Đêm sao,Thiết kế mới,1,DA_DUNG,
+BMD-119,Module & diễn hoạt,Trời và thời tiết,Mây thấp,Thiết kế mới,1,DA_DUNG,
+BMD-120,Module & diễn hoạt,Trời và thời tiết,Mưa nhẹ,Thiết kế mới,1,DA_DUNG,
+BMD-121,Module & diễn hoạt,Trời và thời tiết,Tuyết stylized,Thiết kế mới,1,DA_DUNG,
+BMD-122,Module & diễn hoạt,Chiếu sáng,Cửa sổ sáng,Thiết kế mới,1,DA_DUNG,
+BMD-123,Module & diễn hoạt,Chiếu sáng,Lớp học mềm,Thiết kế mới,1,DA_DUNG,
+BMD-124,Module & diễn hoạt,Chiếu sáng,Bếp ấm,Thiết kế mới,1,DA_DUNG,
+BMD-125,Module & diễn hoạt,Chiếu sáng,Đèn sân khấu,Thiết kế mới,1,DA_DUNG,
+BMD-126,Module & diễn hoạt,Chiếu sáng,Trăng xanh,Thiết kế mới,1,DA_DUNG,
+BMD-127,Module & diễn hoạt,Chiếu sáng,Vũ trụ tím ngọc,Thiết kế mới,1,DA_DUNG,
+BMD-128,Module & diễn hoạt,Máy quay,Toàn 3/4,Thiết kế mới,1,DA_DUNG,
+BMD-129,Module & diễn hoạt,Máy quay,Cận phản ứng,Thiết kế mới,1,DA_DUNG,
+BMD-130,Module & diễn hoạt,Máy quay,Cận đạo cụ,Thiết kế mới,1,DA_DUNG,
+BMD-131,Module & diễn hoạt,Máy quay,Góc từ trên,Thiết kế mới,1,DA_DUNG,
+BMD-132,Module & diễn hoạt,Máy quay,Góc thấp hài,Thiết kế mới,1,DA_DUNG,
+BMD-133,Module & diễn hoạt,Máy quay,Dolly vào,Thiết kế mới,1,DA_DUNG,
+BMD-134,Module & diễn hoạt,Máy quay,Pan theo động tác,Thiết kế mới,1,DA_DUNG,
+BMD-135,Module & diễn hoạt,Máy quay,Chuyển cảnh wipe,Thiết kế mới,1,DA_DUNG,
+BMD-136,Module & diễn hoạt,Đồ họa,Nhãn hook dọc,Thiết kế mới,1,DA_DUNG,
+BMD-137,Module & diễn hoạt,Đồ họa,Caption hai dòng,Thiết kế mới,1,DA_DUNG,
+BMD-138,Module & diễn hoạt,Đồ họa,Biển kết và logo Bông,Thiết kế mới,1,DA_DUNG,
+BAT-001,Âm thanh,Nền không gian,Lớp học trước giờ,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-002,Âm thanh,Nền không gian,Lớp giờ ra chơi,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-003,Âm thanh,Nền không gian,Sân trường,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-004,Âm thanh,Nền không gian,Hội trường có người,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-005,Âm thanh,Nền không gian,Căng tin,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-006,Âm thanh,Nền không gian,Phòng khách,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-007,Âm thanh,Nền không gian,Bếp gia đình,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-008,Âm thanh,Nền không gian,Vườn nhà,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-009,Âm thanh,Nền không gian,Ban công,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-010,Âm thanh,Nền không gian,Ngõ phố,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-011,Âm thanh,Nền không gian,Chợ rau,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-012,Âm thanh,Nền không gian,Quán ăn,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-013,Âm thanh,Nền không gian,Tiệm bánh,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-014,Âm thanh,Nền không gian,Sân thi đấu,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-015,Âm thanh,Nền không gian,Nhà thi đấu,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-016,Âm thanh,Nền không gian,Thư viện,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-017,Âm thanh,Nền không gian,Công viên,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-018,Âm thanh,Nền không gian,Bờ hồ,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-019,Âm thanh,Nền không gian,Xe buýt,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-020,Âm thanh,Nền không gian,Lâu đài yên,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-021,Âm thanh,Nền không gian,Trạm vũ trụ,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-022,Âm thanh,Nền không gian,Buồng hàng không gian,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-023,Âm thanh,Hiệu ứng hài và phép,Pop nhẹ,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-024,Âm thanh,Hiệu ứng hài và phép,Pop đôi,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-025,Âm thanh,Hiệu ứng hài và phép,Pop cụm,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-026,Âm thanh,Hiệu ứng hài và phép,Boing ngắn,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-027,Âm thanh,Hiệu ứng hài và phép,Boing dài,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-028,Âm thanh,Hiệu ứng hài và phép,Swoosh trái,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-029,Âm thanh,Hiệu ứng hài và phép,Swoosh phải,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-030,Âm thanh,Hiệu ứng hài và phép,Swoosh xoay,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-031,Âm thanh,Hiệu ứng hài và phép,Thud vật mềm,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-032,Âm thanh,Hiệu ứng hài và phép,Thud vật gỗ,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-033,Âm thanh,Hiệu ứng hài và phép,Clonk kim loại,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-034,Âm thanh,Hiệu ứng hài và phép,Rung hài,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-035,Âm thanh,Hiệu ứng hài và phép,Bật nam châm,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-036,Âm thanh,Hiệu ứng hài và phép,Tách nam châm,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-037,Âm thanh,Hiệu ứng hài và phép,Kéo khóa,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-038,Âm thanh,Hiệu ứng hài và phép,Búng ngón,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-039,Âm thanh,Hiệu ứng hài và phép,Chớp phép,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-040,Âm thanh,Hiệu ứng hài và phép,Tách bản sao,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-041,Âm thanh,Hiệu ứng hài và phép,Thu nhỏ,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-042,Âm thanh,Hiệu ứng hài và phép,Phóng to,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-043,Âm thanh,Hiệu ứng hài và phép,Một khối lăn,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-044,Âm thanh,Hiệu ứng hài và phép,Giấy xổ,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-045,Âm thanh,Hiệu ứng hài và phép,Xé giấy,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-046,Âm thanh,Hiệu ứng hài và phép,Tẩy phấn,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-047,Âm thanh,Hiệu ứng hài và phép,Cửa mở sai,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-048,Âm thanh,Hiệu ứng hài và phép,Cạch nút khóa,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-049,Âm thanh,Hiệu ứng hài và phép,Ping máy tính,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-050,Âm thanh,Hiệu ứng hài và phép,Beep pin yếu,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-051,Âm thanh,Hiệu ứng hài và phép,Tiếng báo lỗi,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-052,Âm thanh,Hiệu ứng hài và phép,Mất sóng,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-053,Âm thanh,Hiệu ứng hài và phép,Đang tải,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-054,Âm thanh,Hiệu ứng hài và phép,Chuyển cổng,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-055,Âm thanh,Hiệu ứng hài và phép,Quét vật,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-056,Âm thanh,Hiệu ứng hài và phép,Rơi bi,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-057,Âm thanh,Hiệu ứng hài và phép,Chữ bật,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-058,Âm thanh,Hiệu ứng hài và phép,Còi lỗi,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-059,Âm thanh,Hiệu ứng hài và phép,Kéo đồ,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-060,Âm thanh,Hiệu ứng hài và phép,Bong bóng nổ,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-061,Âm thanh,Hiệu ứng hài và phép,Giọt to,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-062,Âm thanh,Hiệu ứng hài và phép,Phun hơi,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-063,Âm thanh,Hiệu ứng hài và phép,Nốt hụt,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-064,Âm thanh,Hiệu ứng hài và phép,Nhịp thất bại,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-065,Âm thanh,Hiệu ứng hài và phép,Nhịp thành công,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-066,Âm thanh,Hiệu ứng hài và phép,Khoảnh khắc im,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-067,Âm thanh,Hiệu ứng hài và phép,Phản ứng khán giả,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-068,Âm thanh,Tiếng động và sinh vật,Bước trẻ,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-069,Âm thanh,Tiếng động và sinh vật,Bước người lớn,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-070,Âm thanh,Tiếng động và sinh vật,Bước chạy,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-071,Âm thanh,Tiếng động và sinh vật,Vỗ tay đơn,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-072,Âm thanh,Tiếng động và sinh vật,Vỗ tay nhóm,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-073,Âm thanh,Tiếng động và sinh vật,Cười nhóm,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-074,Âm thanh,Tiếng động và sinh vật,Áo sột soạt,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-075,Âm thanh,Tiếng động và sinh vật,Ghế kéo,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-076,Âm thanh,Tiếng động và sinh vật,Quạt quay,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-077,Âm thanh,Tiếng động và sinh vật,Chảo xèo,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-078,Âm thanh,Tiếng động và sinh vật,Nước rót,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-079,Âm thanh,Tiếng động và sinh vật,Bát chạm,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-080,Âm thanh,Tiếng động và sinh vật,Mèo meo,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-081,Âm thanh,Tiếng động và sinh vật,Chó sủa nhỏ,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-082,Âm thanh,Tiếng động và sinh vật,Vịt quạc,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-083,Âm thanh,Tiếng động và sinh vật,Chim sẻ,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-084,Âm thanh,Tiếng động và sinh vật,Gà cục tác,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-085,Âm thanh,Tiếng động và sinh vật,Ngỗng,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-086,Âm thanh,Tiếng động và sinh vật,Rồng hừ toon,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-087,Âm thanh,Nhạc nền nguyên bản theo vai trò,Mở luật vui,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-088,Âm thanh,Nhạc nền nguyên bản theo vai trò,Rắc rối tăng dần,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-089,Âm thanh,Nhạc nền nguyên bản theo vai trò,Chuyển cảnh trường,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-090,Âm thanh,Nhạc nền nguyên bản theo vai trò,Gia đình tinh nghịch,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-091,Âm thanh,Nhạc nền nguyên bản theo vai trò,Catwalk hài,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-092,Âm thanh,Nhạc nền nguyên bản theo vai trò,Ẩm thực vui,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-093,Âm thanh,Nhạc nền nguyên bản theo vai trò,Rượt đuổi thú cưng,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-094,Âm thanh,Nhạc nền nguyên bản theo vai trò,Thi đấu nhẹ,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-095,Âm thanh,Nhạc nền nguyên bản theo vai trò,Cổ tích ngộ nghĩnh,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BAT-096,Âm thanh,Nhạc nền nguyên bản theo vai trò,Vũ trụ kết bất ngờ,"Tạo mới, nguồn được phép",2,DA_DUNG_CHO_NGHE,
+BGI-001,Giọng nữ,Preset tiếng Việt,"Bông · Trúc Ly (MC CHÍNH, đã chốt 27/12/2026)",Giọng AI dựng sẵn,1,DA_DUYET,
+BGI-002,Giọng nữ,Preset tiếng Việt,"Bông · ngọt, tinh nghịch (phương án B)",Giọng AI dựng sẵn,1,DA_DUNG_CHO_NGHE,
+BGI-003,Giọng nữ,Preset tiếng Việt,"Bông · chắc, ra dáng đại tỷ (phương án C)",Giọng AI dựng sẵn,1,DA_DUNG_CHO_NGHE,
+BGI-004,Giọng nữ,Preset tiếng Việt,Cốm và các bạn gái,Giọng AI dựng sẵn,1,DA_DUNG_CHO_NGHE,
+BGI-005,Giọng nữ,Preset tiếng Việt,Mít · bé nhỏ tuổi,Giọng AI dựng sẵn,1,DA_DUNG_CHO_NGHE,
+BGI-006,Giọng nữ,Preset tiếng Việt,Mẹ Bông,Giọng AI dựng sẵn,1,DA_DUNG_CHO_NGHE,
+BGI-007,Giọng nữ,Preset tiếng Việt,Cô giáo và người dẫn chương trình,Giọng AI dựng sẵn,1,DA_DUNG_CHO_NGHE,
+BGI-008,Giọng nữ,Preset tiếng Việt,Bà nội (Bắc),Giọng AI dựng sẵn,1,DA_DUNG_CHO_NGHE,
+BGI-009,Giọng nữ,Preset tiếng Việt,Bà ngoại (Nam),Giọng AI dựng sẵn,1,DA_DUNG_CHO_NGHE,
+BGI-010,Giọng nữ,Preset tiếng Việt,Cô bán rau và bà tiên (Trung),Giọng AI dựng sẵn,1,DA_DUNG_CHO_NGHE,
+BBC-047,Bối cảnh,Bối cảnh dựng riêng theo tập,Cabin xe buýt · ghế và cửa biểu quyết,Thiết kế mới,3,DA_DUNG,087

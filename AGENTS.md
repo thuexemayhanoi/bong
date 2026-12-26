@@ -2,6 +2,13 @@
 
 Đọc file này trước khi làm bất cứ việc gì trong repo. Trả lời chủ kênh bằng tiếng Việt, ngắn gọn.
 
+## 0. Đang ở đâu (cập nhật 27/12/2026)
+
+- **Tài sản: đã dựng xong đủ 700/700 mã. Không làm lại từ đầu, không dựng thêm món trùng chức năng.** Trạng thái từng mã ở `tai-san/qa.csv`.
+- **Tập phim: chưa có tập nào.** Mới có một clip thử 22 giây ở `tai-san/clip/dinh-nhau/`, dùng giọng cũ.
+- **Còn thiếu:** xưởng dựng trọn tập 2:30–2:55, kịch bản 100 tập, phụ đề, ảnh bìa và SEO từng tập.
+- **Kênh YouTube: chưa lập, vì chưa có video.** Đây là chủ ý, không phải thiếu sót. Chưa có tên kênh chính thức, địa chỉ kênh, logo hay ảnh bìa kênh. "Bông Đại Tỷ" là tên dự án. Không tự bịa địa chỉ kênh hay ghi là kênh đã có; chủ kênh sẽ báo khi lập.
+
 ## 1. Giọng MC chính: Trúc Ly (đã chốt 27/12/2026)
 
 - Người kể duy nhất của kênh là **Bông, 13 tuổi, nữ**, xưng "tớ" hoặc "Bông".

@@ -1,6 +1,10 @@
 # Bông Đại Tỷ — kế hoạch tài sản V1
 
-**700 mã cho 100 tập · 47 bối cảnh · 100 cơ chế kỳ lạ riêng.** Đây là kế hoạch xây dựng asset, chưa phải thư viện 3D đã render. Nhân vật Bông là cô bé hư cấu 13 tuổi, giữ nơ lớn, mặt khối bo tròn, trang phục kem-đen đơn giản, tính cách lanh lợi. Cả thế giới mới dùng hình khối tự xây, tỷ lệ, màu sắc và thiết kế riêng. Không chép mesh, cảnh, trang phục, hiệu ứng, nhạc hay kịch bản từ Bi.
+> **TRẠNG THÁI: ĐÃ DỰNG XONG ĐỦ 700/700 MÃ (27/12/2026). KHÔNG LÀM LẠI TỪ ĐẦU.**
+> Kho nằm ở `tai-san/`, cách dùng ở `tai-san/README.md`, trạng thái từng mã ở `tai-san/qa.csv`. Chỉ sửa món nào chủ kênh chê hoặc `qa.csv` báo cần nghe lại.
+> File này giữ lại để tra mã nào thuộc nhóm, đợt và tập nào.
+
+**700 mã cho 100 tập · 47 bối cảnh · 100 cơ chế kỳ lạ riêng.** Cả 700 mã đã được dựng. Nhân vật Bông là cô bé hư cấu 13 tuổi, giữ nơ lớn, mặt khối bo tròn, trang phục kem-đen đơn giản, tính cách lanh lợi. Cả thế giới mới dùng hình khối tự xây, tỷ lệ, màu sắc và thiết kế riêng. Không chép mesh, cảnh, trang phục, hiệu ứng, nhạc hay kịch bản từ Bi.
 
 ## 1. Căn cứ
 
@@ -22,9 +26,9 @@
 | BLU — cơ chế riêng | 100 | Mỗi tập một gói rig/mesh biến đổi, FX và quy tắc hình ảnh; không đếm lại từng thành phần dùng chung |
 | BFX — hiệu ứng dùng chung | 36 | Hiệu ứng toon, UI, phép, khói, chữ |
 | BMD — module và diễn hoạt | 138 | 5 rig, 16 biểu cảm, 12 tóc, 18 đồ quần chúng, 12 phụ kiện, 40 động tác, 12 vật liệu, 6 trời, 6 ánh sáng, 8 camera, 3 đồ họa |
-| BAT — âm thanh | 96 | 22 nền, 45 SFX hài/phép, 19 tiếng động/sinh vật, 10 cue nhạc nguyên bản sẽ tạo mới |
-| BGI — giọng nữ | 10 | Vị trí dành cho preset nữ |
-| **Tổng** | **700** | **690 mã mới dự kiến + 10 vị trí dành cho giọng nữ** |
+| BAT — âm thanh | 96 | 22 nền, 45 SFX hài/phép, 19 tiếng động/sinh vật, 10 bài nhạc nguyên bản |
+| BGI — giọng nữ | 10 | Đã có đủ; Trúc Ly (BGI-001) là MC chính |
+| **Tổng** | **700** | **690 mã hình, tiếng + 10 giọng nữ, đã dựng đủ** |
 
 Không tính mỗi frame, ảnh QA, từng câu thoại, file xuất video hay soundtrack của từng tập thành asset gốc. Mỗi gói BLU có thể cần nhiều mesh hoặc animation phụ; chốt khi viết storyboard, tránh tính trùng module đã có.
 
@@ -35,9 +39,9 @@ Không tính mỗi frame, ảnh QA, từng câu thoại, file xuất video hay s
 | 1 | 271 | Nền tảng và 10 tập mở màn |
 | 2 | 280 | Mở rộng tới 50 tập, hoàn thiện nhóm dùng chung |
 | 3 | 149 | Phần còn lại đến 100 tập |
-| Tổng | 700 | Danh mục kế hoạch V1 |
+| Tổng | 700 | Đã dựng đủ cả 3 đợt |
 
-Đây là phân đợt dự kiến theo lần đầu xuất hiện và nhóm module. Các mã chưa gán tập cụ thể là thư viện hỗ trợ. Khi có phân cảnh đầy đủ, cập nhật liên kết chính xác; dùng lại chính asset Bông giữa nhiều tập. Không tự tạo thêm asset có chức năng giống mã đã có.
+Đây là phân đợt theo lần đầu xuất hiện và nhóm module. Các mã chưa gán tập cụ thể là thư viện hỗ trợ. Khi có phân cảnh đầy đủ, cập nhật liên kết chính xác; dùng lại chính asset Bông giữa nhiều tập. Không tự tạo thêm asset có chức năng giống mã đã có.
 
 ## 4. Tính sáng tạo và kiểm tra chất lượng
 
@@ -46,11 +50,11 @@ Không tính mỗi frame, ảnh QA, từng câu thoại, file xuất video hay s
 - Cơ chế BLU có trạng thái trước/sau và cách hoàn nguyên; đối chiếu storyboard, không vi phạm luật đã nêu.
 - QA từng asset: mã/đường dẫn, tạo hình và nhất quán phong cách, tỉ lệ, hình động không xuyên mesh, vật liệu/ánh sáng, khả năng chạy CPU và khả năng dùng trong nhiều tập. Preview dọc 720×1280 hoặc 1080×1920; ghi điểm và lỗi có thật.
 - 10 tập pilot: kiểm tra cảnh hook, chuyển động và nét mặt, tính dễ hiểu của punchline, lời thoại tự nhiên, thời lượng, đồng bộ âm thanh/hình/phụ đề. Không ghi PASS khi chưa render và xem thử.
-- Âm thanh: sản xuất SFX mới, chỉ dùng nhạc/cue có quyền hoặc nhạc nguyên bản. Mốc mix phim đề xuất −14 LUFS, peak không quá −1,5 dBTP; chưa tạo nhạc hay SFX.
+- Âm thanh: sản xuất SFX mới, chỉ dùng nhạc/cue có quyền hoặc nhạc nguyên bản. Mốc mix phim đề xuất −14 LUFS, peak không quá −1,5 dBTP. 96 âm đã tạo xong, còn chờ người nghe duyệt.
 
 ## 5. Giọng nữ
 
-Danh mục dành 10 vị trí cho preset nữ. Phần cấu hình giọng, hồ sơ xuất xứ và mẫu âm thanh được quản lý riêng, chưa nhập vào repo này. Điều chỉnh nhịp đọc khi chốt giọng pilot rồi đồng bộ lời đọc, hình và phụ đề.
+Đã có đủ 10 giọng nữ ở `tai-san/giong/giong.json`, thêm 25 giọng cho vai phụ ở `tai-san/giong/xalo/`. MC chính là Trúc Ly (BGI-001), giọng và tốc độ đã được chủ kênh duyệt. Quy định ở `AGENTS.md`.
 
 ## 6. File giao việc
 
