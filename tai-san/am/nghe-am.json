@@ -217,9 +217,9 @@
 },
 "BAT-037": {
 "mo_ta": "zipper",
-"hang": 32,
+"hang": 1,
 "trong": 64,
-"may_nghe_ra": "error buzzer"
+"may_nghe_ra": "zipper"
 },
 "BAT-038": {
 "mo_ta": "finger snap",
@@ -331,9 +331,9 @@
 },
 "BAT-056": {
 "mo_ta": "marble bouncing on floor",
-"hang": 38,
+"hang": 1,
 "trong": 64,
-"may_nghe_ra": "low battery beeps"
+"may_nghe_ra": "marble bouncing on floor"
 },
 "BAT-057": {
 "mo_ta": "cartoon pop with bell",
@@ -403,21 +403,21 @@
 },
 "BAT-068": {
 "mo_ta": "light footsteps",
-"hang": 52,
+"hang": 11,
 "trong": 64,
-"may_nghe_ra": "fast whoosh"
+"may_nghe_ra": "heavy footsteps"
 },
 "BAT-069": {
 "mo_ta": "heavy footsteps",
-"hang": 7,
+"hang": 1,
 "trong": 64,
-"may_nghe_ra": "whoosh"
+"may_nghe_ra": "heavy footsteps"
 },
 "BAT-070": {
 "mo_ta": "running footsteps",
-"hang": 30,
+"hang": 2,
 "trong": 64,
-"may_nghe_ra": "fast whoosh"
+"may_nghe_ra": "sparrow chirping"
 },
 "BAT-071": {
 "mo_ta": "single hand clap",
@@ -463,9 +463,9 @@
 },
 "BAT-078": {
 "mo_ta": "pouring water",
-"hang": 24,
+"hang": 1,
 "trong": 64,
-"may_nghe_ra": "comic wobble vibration"
+"may_nghe_ra": "pouring water"
 },
 "BAT-079": {
 "mo_ta": "bowls clinking",

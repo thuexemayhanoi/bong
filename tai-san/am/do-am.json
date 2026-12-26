@@ -141,13 +141,13 @@
 },
 "BAT-037": {
 "ten": "Kéo khóa",
-"giay": 0.62,
-"lufs": -15.7,
-"dinh": -5.3,
-"sang_hz": 4015,
+"giay": 0.82,
+"lufs": -16.0,
+"dinh": -5.7,
+"sang_hz": 1719,
 "vong": false,
 "noi": null,
-"dau_lang": 0.014
+"dau_lang": 0.01
 },
 "BAT-038": {
 "ten": "Búng ngón",
@@ -331,13 +331,13 @@
 },
 "BAT-056": {
 "ten": "Rơi bi",
-"giay": 1.5,
-"lufs": -19.4,
-"dinh": -1.9,
-"sang_hz": 2682,
+"giay": 1.4,
+"lufs": -20.4,
+"dinh": -1.6,
+"sang_hz": 7141,
 "vong": false,
 "noi": null,
-"dau_lang": 0.0
+"dau_lang": 0.008
 },
 "BAT-057": {
 "ten": "Chữ bật",
@@ -441,30 +441,30 @@
 },
 "BAT-068": {
 "ten": "Bước trẻ",
-"giay": 1.1,
-"lufs": -19.4,
-"dinh": -1.9,
-"sang_hz": 285,
+"giay": 1.6,
+"lufs": -20.1,
+"dinh": -1.5,
+"sang_hz": 2922,
 "vong": false,
 "noi": null,
-"dau_lang": 0.0
+"dau_lang": 0.008
 },
 "BAT-069": {
 "ten": "Bước người lớn",
-"giay": 1.7,
-"lufs": -20.8,
-"dinh": -1.9,
-"sang_hz": 135,
+"giay": 2.0,
+"lufs": -17.2,
+"dinh": -1.2,
+"sang_hz": 5341,
 "vong": false,
 "noi": null,
-"dau_lang": 0.0
+"dau_lang": 0.01
 },
 "BAT-070": {
 "ten": "Bước chạy",
-"giay": 1.5,
-"lufs": -17.7,
+"giay": 2.0,
+"lufs": -17.6,
 "dinh": -1.9,
-"sang_hz": 214,
+"sang_hz": 1362,
 "vong": false,
 "noi": null,
 "dau_lang": 0.0
@@ -531,13 +531,13 @@
 },
 "BAT-078": {
 "ten": "Nước rót",
-"giay": 2.0,
-"lufs": -16.0,
-"dinh": -5.0,
-"sang_hz": 1099,
+"giay": 2.6,
+"lufs": -17.2,
+"dinh": -1.8,
+"sang_hz": 1739,
 "vong": false,
 "noi": null,
-"dau_lang": 0.023
+"dau_lang": 0.009
 },
 "BAT-079": {
 "ten": "Bát chạm",

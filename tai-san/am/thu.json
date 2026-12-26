@@ -1,0 +1,2495 @@
+[
+ {
+  "ma": "TT-009",
+  "ten": "Còi hơi",
+  "vong": false,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "ban_thu": [
+   {
+    "ma": "freesound 164626",
+    "ten": "Car_horn_mid.wav",
+    "nguoi_thu": "Adam_N",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 164627",
+    "ten": "Car_horn_long.wav",
+    "nguoi_thu": "Adam_N",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 175842",
+    "ten": "110728_01 (13) car horn.wav",
+    "nguoi_thu": "toiletrolltube",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "a loud truck air horn",
+  "tep": [
+   {
+    "tep": "thu/TT-009-1.ogg",
+    "giay": 2.0
+   },
+   {
+    "tep": "thu/TT-009-2.ogg",
+    "giay": 1.24
+   },
+   {
+    "tep": "thu/TT-009-3.ogg",
+    "giay": 2.55
+   }
+  ]
+ },
+ {
+  "ma": "TT-028",
+  "ten": "Cửa xe mở",
+  "vong": false,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "ban_thu": [
+   {
+    "ma": "freesound 275471",
+    "ten": "creaky wooden door.ogg",
+    "nguoi_thu": "adharca",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 383816",
+    "ten": "Old Creaky Door 2",
+    "nguoi_thu": "deleted_user_7146007",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "an old truck door opening with a creak",
+  "tep": [
+   {
+    "tep": "thu/TT-028-1.ogg",
+    "giay": 1.79
+   },
+   {
+    "tep": "thu/TT-028-2.ogg",
+    "giay": 2.12
+   },
+   {
+    "tep": "thu/TT-028-3.ogg",
+    "giay": 1.83
+   }
+  ]
+ },
+ {
+  "ma": "TT-029",
+  "ten": "Cửa xe đóng",
+  "vong": false,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "ban_thu": [
+   {
+    "ma": "freesound 32415",
+    "ten": "car-door_slam.wav",
+    "nguoi_thu": "KRAFTWERK2K1",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 361823",
+    "ten": "Truck Door Open and Close",
+    "nguoi_thu": "josepharaoh99",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 387983",
+    "ten": "Car Door Open and Close 01.wav",
+    "nguoi_thu": "DCPoke",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "a truck door slamming shut",
+  "tep": [
+   {
+    "tep": "thu/TT-029-1.ogg",
+    "giay": 1.1
+   },
+   {
+    "tep": "thu/TT-029-2.ogg",
+    "giay": 0.82
+   },
+   {
+    "tep": "thu/TT-029-3.ogg",
+    "giay": 1.8
+   }
+  ]
+ },
+ {
+  "ma": "TT-061",
+  "ten": "Siết ốc bằng tay",
+  "vong": false,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "ban_thu": [
+   {
+    "ma": "freesound 147018",
+    "ten": "Socket Wrench",
+    "nguoi_thu": "xxqmanxx",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 386202",
+    "ten": "Ratchet - Vlc - Tighten 4",
+    "nguoi_thu": "ldezem",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 386208",
+    "ten": "Ratchet drill - Unbranded - Tighten",
+    "nguoi_thu": "ldezem",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "a ratchet wrench clicking",
+  "tep": [
+   {
+    "tep": "thu/TT-061-1.ogg",
+    "giay": 2.1
+   },
+   {
+    "tep": "thu/TT-061-2.ogg",
+    "giay": 2.16
+   },
+   {
+    "tep": "thu/TT-061-3.ogg",
+    "giay": 2.18
+   }
+  ]
+ },
+ {
+  "ma": "TT-062",
+  "ten": "Ốc nhỏ rơi xuống sàn",
+  "vong": false,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "ban_thu": [
+   {
+    "ma": "freesound 211447",
+    "ten": "Drop Coins 1",
+    "nguoi_thu": "FlatHill",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 346168",
+    "ten": "Coin Drop.wav",
+    "nguoi_thu": "VSokorelos",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 402935",
+    "ten": "Coin Drop",
+    "nguoi_thu": "jon.k.clancy",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "a metal bolt dropping and bouncing on a concrete floor",
+  "tep": [
+   {
+    "tep": "thu/TT-062-1.ogg",
+    "giay": 1.4
+   },
+   {
+    "tep": "thu/TT-062-2.ogg",
+    "giay": 1.59
+   },
+   {
+    "tep": "thu/TT-062-3.ogg",
+    "giay": 1.1
+   }
+  ]
+ },
+ {
+  "ma": "TT-063",
+  "ten": "Tấm thép rơi",
+  "vong": false,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "ban_thu": [
+   {
+    "ma": "freesound 340566",
+    "ten": "Metallic_Smash.wav",
+    "nguoi_thu": "mickyman5000",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 340632",
+    "ten": "Factory_Crane_Bang.wav",
+    "nguoi_thu": "mickyman5000",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 367624",
+    "ten": "Crash.wav",
+    "nguoi_thu": "FxKid2",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "a large sheet of metal falling on the floor, loud clang",
+  "tep": [
+   {
+    "tep": "thu/TT-063-1.ogg",
+    "giay": 2.51
+   },
+   {
+    "tep": "thu/TT-063-2.ogg",
+    "giay": 2.53
+   },
+   {
+    "tep": "thu/TT-063-3.ogg",
+    "giay": 2.58
+   }
+  ]
+ },
+ {
+  "ma": "TT-064",
+  "ten": "Kéo lê vật nặng",
+  "vong": false,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "ban_thu": [
+   {
+    "ma": "freesound 340522",
+    "ten": "Metallic_Scraping_Broad_Strokes.wav",
+    "nguoi_thu": "mickyman5000",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 391758",
+    "ten": "METAL SFX & FOLEY, Metal saw Sawing metal.wav",
+    "nguoi_thu": "Alexbuk",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "dragging a heavy metal sheet across a concrete floor, scraping",
+  "tep": [
+   {
+    "tep": "thu/TT-064-1.ogg",
+    "giay": 3.5
+   },
+   {
+    "tep": "thu/TT-064-2.ogg",
+    "giay": 3.5
+   },
+   {
+    "tep": "thu/TT-064-3.ogg",
+    "giay": 3.5
+   }
+  ]
+ },
+ {
+  "ma": "TT-065",
+  "ten": "Xích kéo căng",
+  "vong": false,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "ban_thu": [
+   {
+    "ma": "freesound 156193",
+    "ten": "bike-chain_1.wav",
+    "nguoi_thu": "Lau7",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 340534",
+    "ten": "Metallic_Chain_Dropping_Onto_Wood.wav",
+    "nguoi_thu": "mickyman5000",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 386213",
+    "ten": "Steel - Chain drop",
+    "nguoi_thu": "ldezem",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "a heavy chain rattling and pulled tight",
+  "tep": [
+   {
+    "tep": "thu/TT-065-1.ogg",
+    "giay": 2.48
+   },
+   {
+    "tep": "thu/TT-065-2.ogg",
+    "giay": 2.62
+   },
+   {
+    "tep": "thu/TT-065-3.ogg",
+    "giay": 2.7
+   }
+  ]
+ },
+ {
+  "ma": "TT-073",
+  "ten": "Nam châm hút sắt vụn",
+  "vong": false,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "ban_thu": [
+   {
+    "ma": "freesound 340579",
+    "ten": "Scrap_Metal_Rummaging_4.wav",
+    "nguoi_thu": "mickyman5000",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 351312",
+    "ten": "Sledgehammer Hitting Spike",
+    "nguoi_thu": "petebuchwald",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 391758",
+    "ten": "METAL SFX & FOLEY, Metal saw Sawing metal.wav",
+    "nguoi_thu": "Alexbuk",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "scrap metal pieces clanging together, pulled by an electromagnet",
+  "tep": [
+   {
+    "tep": "thu/TT-073-1.ogg",
+    "giay": 3.1
+   },
+   {
+    "tep": "thu/TT-073-2.ogg",
+    "giay": 3.1
+   },
+   {
+    "tep": "thu/TT-073-3.ogg",
+    "giay": 3.1
+   }
+  ]
+ },
+ {
+  "ma": "TT-081",
+  "ten": "Gió nhẹ đồng trống",
+  "vong": true,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "ban_thu": [
+   {
+    "ma": "freesound 165345",
+    "ten": "light wind blowing.WAV",
+    "nguoi_thu": "TaySwiftie13",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "gentle wind blowing over an open field",
+  "tep": [
+   {
+    "tep": "thu/TT-081-1.ogg",
+    "giay": 20.0
+   },
+   {
+    "tep": "thu/TT-081-2.ogg",
+    "giay": 20.0
+   }
+  ]
+ },
+ {
+  "ma": "TT-082",
+  "ten": "Gió rít qua khe",
+  "vong": true,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "ban_thu": [
+   {
+    "ma": "freesound 162252",
+    "ten": "High Seas Wind Ambient Noise",
+    "nguoi_thu": "qubodup",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 204347",
+    "ten": "Window Whoosh",
+    "nguoi_thu": "junkfood2121",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "wind whistling through a gap",
+  "tep": [
+   {
+    "tep": "thu/TT-082-1.ogg",
+    "giay": 20.0
+   },
+   {
+    "tep": "thu/TT-082-2.ogg",
+    "giay": 20.0
+   }
+  ]
+ },
+ {
+  "ma": "TT-083",
+  "ten": "Gió núi mạnh",
+  "vong": true,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "ban_thu": [
+   {
+    "ma": "freesound 162252",
+    "ten": "High Seas Wind Ambient Noise",
+    "nguoi_thu": "qubodup",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 382591",
+    "ten": "Strong wind directly on a microphone",
+    "nguoi_thu": "macdaddyno1",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "strong wind howling in the mountains",
+  "tep": [
+   {
+    "tep": "thu/TT-083-1.ogg",
+    "giay": 20.0
+   },
+   {
+    "tep": "thu/TT-083-2.ogg",
+    "giay": 20.0
+   }
+  ]
+ },
+ {
+  "ma": "TT-084",
+  "ten": "Bão",
+  "vong": true,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "ban_thu": [
+   {
+    "ma": "freesound 407010",
+    "ten": "Wind_Arctic_Storm_Breeze-004.wav",
+    "nguoi_thu": "erothebest",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 407013",
+    "ten": "Wind_Arctic_Storm_Breeze-001.wav",
+    "nguoi_thu": "erothebest",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "a blizzard, howling snow storm wind",
+  "tep": [
+   {
+    "tep": "thu/TT-084-1.ogg",
+    "giay": 20.0
+   },
+   {
+    "tep": "thu/TT-084-2.ogg",
+    "giay": 20.0
+   }
+  ]
+ },
+ {
+  "ma": "TT-085",
+  "ten": "Lạo xạo dưới chân",
+  "vong": false,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "ban_thu": [
+   {
+    "ma": "freesound 231852",
+    "ten": "Walk Snow",
+    "nguoi_thu": "alegemaate",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 379207",
+    "ten": "Walking in the snow",
+    "nguoi_thu": "13F_Panska_Petruzelova_Anna",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 379212",
+    "ten": "walking in the deep snow",
+    "nguoi_thu": "13F_Panska_Petruzelova_Anna",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "footsteps crunching in snow",
+  "tep": [
+   {
+    "tep": "thu/TT-085-1.ogg",
+    "giay": 3.36
+   },
+   {
+    "tep": "thu/TT-085-2.ogg",
+    "giay": 3.41
+   },
+   {
+    "tep": "thu/TT-085-3.ogg",
+    "giay": 3.38
+   }
+  ]
+ },
+ {
+  "ma": "TT-090",
+  "ten": "Mưa trên mái tôn",
+  "vong": true,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "ban_thu": [
+   {
+    "ma": "freesound 160999",
+    "ten": "rain.MP3",
+    "nguoi_thu": "Mafon2",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 415236",
+    "ten": "rain_tin_roof.flac",
+    "nguoi_thu": "Cheeseness",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "heavy rain falling on a tin roof",
+  "tep": [
+   {
+    "tep": "thu/TT-090-1.ogg",
+    "giay": 20.0
+   },
+   {
+    "tep": "thu/TT-090-2.ogg",
+    "giay": 20.0
+   }
+  ]
+ },
+ {
+  "ma": "TT-092",
+  "ten": "Sấm xa",
+  "vong": false,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "ban_thu": [
+   {
+    "ma": "freesound 161000",
+    "ten": "stormy weather 120612.WAV",
+    "nguoi_thu": "Mafon2",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 236996",
+    "ten": "02_08_2013_Thunder_Distant.WAV",
+    "nguoi_thu": "supercell10",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 396995",
+    "ten": "Rolling thunder.MP3",
+    "nguoi_thu": "macdaddyno1",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "distant thunder rumbling",
+  "tep": [
+   {
+    "tep": "thu/TT-092-1.ogg",
+    "giay": 4.3
+   },
+   {
+    "tep": "thu/TT-092-2.ogg",
+    "giay": 4.3
+   },
+   {
+    "tep": "thu/TT-092-3.ogg",
+    "giay": 4.3
+   }
+  ]
+ },
+ {
+  "ma": "TT-093",
+  "ten": "Sấm gần",
+  "vong": false,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "ban_thu": [
+   {
+    "ma": "freesound 2689",
+    "ten": "th_loud.wav",
+    "nguoi_thu": "Pingel",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 128343",
+    "ten": "big thunder.wav",
+    "nguoi_thu": "sdholmes",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 264826",
+    "ten": "Thunder (close up)",
+    "nguoi_thu": "Martineerok",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "a loud close thunder clap",
+  "tep": [
+   {
+    "tep": "thu/TT-093-1.ogg",
+    "giay": 4.3
+   },
+   {
+    "tep": "thu/TT-093-2.ogg",
+    "giay": 4.3
+   },
+   {
+    "tep": "thu/TT-093-3.ogg",
+    "giay": 4.3
+   }
+  ]
+ },
+ {
+  "ma": "TT-094",
+  "ten": "Phố ban ngày",
+  "vong": true,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "ban_thu": [
+   {
+    "ma": "freesound 319184",
+    "ten": "traffic.wav",
+    "nguoi_thu": "jjjeahh",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 341556",
+    "ten": "Busy Intersection.wav",
+    "nguoi_thu": "dggrunzweig",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "busy city street traffic during the day",
+  "tep": [
+   {
+    "tep": "thu/TT-094-1.ogg",
+    "giay": 20.0
+   },
+   {
+    "tep": "thu/TT-094-2.ogg",
+    "giay": 20.0
+   }
+  ]
+ },
+ {
+  "ma": "TT-095",
+  "ten": "Phố ban đêm",
+  "vong": true,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "ban_thu": [
+   {
+    "ma": "freesound 319184",
+    "ten": "traffic.wav",
+    "nguoi_thu": "jjjeahh",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 341556",
+    "ten": "Busy Intersection.wav",
+    "nguoi_thu": "dggrunzweig",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 344573",
+    "ten": "City_Ambience_Cars_Night.wav",
+    "nguoi_thu": "kmyers1316",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "a quiet city at night, distant traffic",
+  "tep": [
+   {
+    "tep": "thu/TT-095-1.ogg",
+    "giay": 20.0
+   },
+   {
+    "tep": "thu/TT-095-2.ogg",
+    "giay": 20.0
+   }
+  ]
+ },
+ {
+  "ma": "TT-097",
+  "ten": "Chợ đông người",
+  "vong": true,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "ban_thu": [
+   {
+    "ma": "freesound 153167",
+    "ten": "Metal fork and knife in a cafeteria.wav",
+    "nguoi_thu": "marcolo91",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 354057",
+    "ten": "Crowd5.wav",
+    "nguoi_thu": "eeease",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 354058",
+    "ten": "Crowd4.wav",
+    "nguoi_thu": "eeease",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "a crowded market with people talking and metal clanking",
+  "tep": [
+   {
+    "tep": "thu/TT-097-1.ogg",
+    "giay": 20.0
+   },
+   {
+    "tep": "thu/TT-097-2.ogg",
+    "giay": 20.0
+   }
+  ]
+ },
+ {
+  "ma": "TT-098",
+  "ten": "Làng quê buổi sáng",
+  "vong": true,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "ban_thu": [
+   {
+    "ma": "freesound 116135",
+    "ten": "Rooster and chicks.mp3",
+    "nguoi_thu": "Barbamiz",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 320323",
+    "ten": "_rooster crowing.mp3",
+    "nguoi_thu": "sielxm3d",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 414710",
+    "ten": "Morning birds",
+    "nguoi_thu": "fauzansensei",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "a farm village in the morning, birds chirping and a rooster crowing",
+  "tep": [
+   {
+    "tep": "thu/TT-098-1.ogg",
+    "giay": 20.0
+   },
+   {
+    "tep": "thu/TT-098-2.ogg",
+    "giay": 20.0
+   }
+  ]
+ },
+ {
+  "ma": "TT-099",
+  "ten": "Rừng ban ngày",
+  "vong": true,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "ban_thu": [
+   {
+    "ma": "freesound 223127",
+    "ten": "general birdsong.wav",
+    "nguoi_thu": "keweldog",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 348830",
+    "ten": "Quiet Forest Ambience from Underneath Overhang",
+    "nguoi_thu": "Yoyodaman234",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 427085",
+    "ten": "Forest Birds singing",
+    "nguoi_thu": "Maxyspb",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "forest birds singing in the daytime",
+  "tep": [
+   {
+    "tep": "thu/TT-099-1.ogg",
+    "giay": 20.0
+   },
+   {
+    "tep": "thu/TT-099-2.ogg",
+    "giay": 20.0
+   }
+  ]
+ },
+ {
+  "ma": "TT-100",
+  "ten": "Rừng ban đêm",
+  "vong": true,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "ban_thu": [
+   {
+    "ma": "freesound 238728",
+    "ten": "Night in a Minnesota Pond",
+    "nguoi_thu": "fkunze",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 396993",
+    "ten": "Frogs on a summer night.MP3",
+    "nguoi_thu": "macdaddyno1",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "crickets chirping in a forest at night with frogs",
+  "tep": [
+   {
+    "tep": "thu/TT-100-1.ogg",
+    "giay": 20.0
+   },
+   {
+    "tep": "thu/TT-100-2.ogg",
+    "giay": 20.0
+   }
+  ]
+ },
+ {
+  "ma": "TT-104",
+  "ten": "Sóng biển nhỏ",
+  "vong": true,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "ban_thu": [
+   {
+    "ma": "freesound 118999",
+    "ten": "greenkey-beach.mp3",
+    "nguoi_thu": "JoneagleX",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 347432",
+    "ten": "waves.ogg",
+    "nguoi_thu": "kyrika84",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "small waves lapping on a beach",
+  "tep": [
+   {
+    "tep": "thu/TT-104-1.ogg",
+    "giay": 20.0
+   },
+   {
+    "tep": "thu/TT-104-2.ogg",
+    "giay": 20.0
+   }
+  ]
+ },
+ {
+  "ma": "TT-105",
+  "ten": "Bình minh yên tĩnh",
+  "vong": true,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "ban_thu": [
+   {
+    "ma": "freesound 148155",
+    "ten": "Birdsong at Equity Road, Leicester 29.04.11.wav",
+    "nguoi_thu": "LeicesterSoundmap",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 165345",
+    "ten": "light wind blowing.WAV",
+    "nguoi_thu": "TaySwiftie13",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 323395",
+    "ten": "Plitvice lakes eraly morning birds with falls in background.WAV",
+    "nguoi_thu": "freesoundjon01",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "calm quiet dawn, soft breeze and a few birds",
+  "tep": [
+   {
+    "tep": "thu/TT-105-1.ogg",
+    "giay": 20.0
+   },
+   {
+    "tep": "thu/TT-105-2.ogg",
+    "giay": 20.0
+   }
+  ]
+ },
+ {
+  "ma": "TT-106",
+  "ten": "Cửa cuốn mở",
+  "vong": false,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "ban_thu": [
+   {
+    "ma": "freesound 154725",
+    "ten": "SLIDING_DOOR_OPENING_1-2.aif",
+    "nguoi_thu": "mistorcaveman",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 383828",
+    "ten": "Opening Old Garage Door",
+    "nguoi_thu": "deleted_user_7146007",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 386196",
+    "ten": "Leg vise - Clang",
+    "nguoi_thu": "ldezem",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "a metal garage roller shutter door opening, rattling",
+  "tep": [
+   {
+    "tep": "thu/TT-106-1.ogg",
+    "giay": 4.13
+   },
+   {
+    "tep": "thu/TT-106-2.ogg",
+    "giay": 3.75
+   },
+   {
+    "tep": "thu/TT-106-3.ogg",
+    "giay": 3.88
+   }
+  ]
+ },
+ {
+  "ma": "TT-107",
+  "ten": "Cửa cuốn đóng",
+  "vong": false,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "ban_thu": [
+   {
+    "ma": "freesound 234303",
+    "ten": "Slidingdoor open 3 times.WAV",
+    "nguoi_thu": "Sandermotions",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 315935",
+    "ten": "Door Bang 1.wav",
+    "nguoi_thu": "iamslenderman",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 341200",
+    "ten": "train door close 1a",
+    "nguoi_thu": "Yoyodaman234",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 349138",
+    "ten": "Tilt Train Door Close 2A",
+    "nguoi_thu": "Yoyodaman234",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "a metal garage door closing with a bang",
+  "tep": [
+   {
+    "tep": "thu/TT-107-1.ogg",
+    "giay": 4.2
+   },
+   {
+    "tep": "thu/TT-107-2.ogg",
+    "giay": 4.3
+   },
+   {
+    "tep": "thu/TT-107-3.ogg",
+    "giay": 4.3
+   }
+  ]
+ },
+ {
+  "ma": "TT-109",
+  "ten": "Gõ cửa",
+  "vong": false,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "ban_thu": [
+   {
+    "ma": "freesound 254981",
+    "ten": "Knocking on metal door",
+    "nguoi_thu": "dauser",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 412857",
+    "ten": "Banging on a door.MP3",
+    "nguoi_thu": "SoundsForHim",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "knocking on a heavy metal door",
+  "tep": [
+   {
+    "tep": "thu/TT-109-1.ogg",
+    "giay": 2.6
+   },
+   {
+    "tep": "thu/TT-109-2.ogg",
+    "giay": 2.7
+   },
+   {
+    "tep": "thu/TT-109-3.ogg",
+    "giay": 2.7
+   }
+  ]
+ },
+ {
+  "ma": "TT-110",
+  "ten": "Bước chân trên nền cứng",
+  "vong": false,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "ban_thu": [
+   {
+    "ma": "freesound 166305",
+    "ten": "mco_walk_h03.wav",
+    "nguoi_thu": "Fantozzi",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 351785",
+    "ten": "steps.wav",
+    "nguoi_thu": "mma_official",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 365509",
+    "ten": "Outdoor footsteps.mp3",
+    "nguoi_thu": "Caitlin_100",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "footsteps walking on concrete",
+  "tep": [
+   {
+    "tep": "thu/TT-110-1.ogg",
+    "giay": 2.14
+   },
+   {
+    "tep": "thu/TT-110-2.ogg",
+    "giay": 3.49
+   },
+   {
+    "tep": "thu/TT-110-3.ogg",
+    "giay": 3.5
+   }
+  ]
+ },
+ {
+  "ma": "TT-111",
+  "ten": "Bước chân trên sắt",
+  "vong": false,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "ban_thu": [
+   {
+    "ma": "freesound 55064",
+    "ten": "wharf_starway_steps.wav",
+    "nguoi_thu": "suonidigenova",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 258140",
+    "ten": "20141119_stairs_H2nextXY.wav",
+    "nguoi_thu": "SOUNDSCAPE_HUMFAK",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 422687",
+    "ten": "footsteps on metal floor.wav",
+    "nguoi_thu": "niamhd00145229",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "footsteps walking on a metal grate",
+  "tep": [
+   {
+    "tep": "thu/TT-111-1.ogg",
+    "giay": 3.5
+   },
+   {
+    "tep": "thu/TT-111-2.ogg",
+    "giay": 3.0
+   },
+   {
+    "tep": "thu/TT-111-3.ogg",
+    "giay": 2.05
+   }
+  ]
+ },
+ {
+  "ma": "TT-112",
+  "ten": "Bước chân trên cát",
+  "vong": false,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "ban_thu": [
+   {
+    "ma": "freesound 244591",
+    "ten": "Gravel/Sand Walking 2",
+    "nguoi_thu": "Cornwallis89",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "footsteps walking on sand",
+  "tep": [
+   {
+    "tep": "thu/TT-112-1.ogg",
+    "giay": 3.2
+   },
+   {
+    "tep": "thu/TT-112-2.ogg",
+    "giay": 2.89
+   },
+   {
+    "tep": "thu/TT-112-3.ogg",
+    "giay": 3.14
+   }
+  ]
+ },
+ {
+  "ma": "TT-113",
+  "ten": "Bước chân chạy",
+  "vong": true,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "ban_thu": [
+   {
+    "ma": "freesound 181572",
+    "ten": "Running 06.wav",
+    "nguoi_thu": "kingsrow",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "a person running, fast footsteps on pavement",
+  "tep": [
+   {
+    "tep": "thu/TT-113-1.ogg",
+    "giay": 20.0
+   },
+   {
+    "tep": "thu/TT-113-2.ogg",
+    "giay": 20.0
+   }
+  ]
+ },
+ {
+  "ma": "TT-114",
+  "ten": "Quần áo cọ nhau",
+  "vong": false,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "ban_thu": [
+   {
+    "ma": "freesound 60380",
+    "ten": "clothes into rucksack and zip up 001.WAV",
+    "nguoi_thu": "uwesoundboiz",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 208689",
+    "ten": "jacket zipping and rustling",
+    "nguoi_thu": "Ownederd",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 381656",
+    "ten": "oblékání a svlékání bundy - dressing and undressing jackets.wav",
+    "nguoi_thu": "13FPanska_Prochazkova_Lucie",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "cloth rustling, clothes fabric movement",
+  "tep": [
+   {
+    "tep": "thu/TT-114-1.ogg",
+    "giay": 2.3
+   },
+   {
+    "tep": "thu/TT-114-2.ogg",
+    "giay": 2.38
+   },
+   {
+    "tep": "thu/TT-114-3.ogg",
+    "giay": 2.31
+   }
+  ]
+ },
+ {
+  "ma": "TT-115",
+  "ten": "Kéo khóa ba lô",
+  "vong": false,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "ban_thu": [
+   {
+    "ma": "freesound 132241",
+    "ten": "zip1.mp3",
+    "nguoi_thu": "wrenshep098",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 134965",
+    "ten": "zipperdown.WAV",
+    "nguoi_thu": "jjastr1",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 175959",
+    "ten": "zip1.wav",
+    "nguoi_thu": "Snapper4298",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "a zipper being pulled",
+  "tep": [
+   {
+    "tep": "thu/TT-115-1.ogg",
+    "giay": 0.85
+   },
+   {
+    "tep": "thu/TT-115-2.ogg",
+    "giay": 1.59
+   },
+   {
+    "tep": "thu/TT-115-3.ogg",
+    "giay": 1.68
+   }
+  ]
+ },
+ {
+  "ma": "TT-116",
+  "ten": "Mở đồ hộp",
+  "vong": false,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "ban_thu": [
+   {
+    "ma": "freesound 119460",
+    "ten": "Aluminum Can 1.wav",
+    "nguoi_thu": "ingudios",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 119461",
+    "ten": "Aluminum Can 2.wav",
+    "nguoi_thu": "ingudios",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 119462",
+    "ten": "Aluminum Can 3.wav",
+    "nguoi_thu": "ingudios",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 386196",
+    "ten": "Leg vise - Clang",
+    "nguoi_thu": "ldezem",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 391752",
+    "ten": "METAL SFX & FOLEY, Metal scrapes on sand paper .wav",
+    "nguoi_thu": "Alexbuk",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "opening a tin can",
+  "tep": [
+   {
+    "tep": "thu/TT-116-1.ogg",
+    "giay": 1.79
+   },
+   {
+    "tep": "thu/TT-116-2.ogg",
+    "giay": 1.86
+   },
+   {
+    "tep": "thu/TT-116-3.ogg",
+    "giay": 1.85
+   }
+  ]
+ },
+ {
+  "ma": "TT-117",
+  "ten": "Rót nước",
+  "vong": false,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "ban_thu": [
+   {
+    "ma": "freesound 163733",
+    "ten": "pouring water 02.wav",
+    "nguoi_thu": "mrbriandesign",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 345984",
+    "ten": "Fill Porcelain Cup With Water",
+    "nguoi_thu": "PhilllChabbb",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 414077",
+    "ten": "Water To Glass",
+    "nguoi_thu": "Maxyspb",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "pouring water into a glass",
+  "tep": [
+   {
+    "tep": "thu/TT-117-1.ogg",
+    "giay": 3.17
+   },
+   {
+    "tep": "thu/TT-117-2.ogg",
+    "giay": 3.14
+   },
+   {
+    "tep": "thu/TT-117-3.ogg",
+    "giay": 3.18
+   }
+  ]
+ },
+ {
+  "ma": "TT-118",
+  "ten": "Châm lửa bếp",
+  "vong": false,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "ban_thu": [
+   {
+    "ma": "freesound 218840",
+    "ten": "ovenflameclick.mp3",
+    "nguoi_thu": "kellyconidi",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 262582",
+    "ten": "electric-gas-stove-ignite.wav",
+    "nguoi_thu": "Squidocto",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 367754",
+    "ten": "Gas Stove Fire Light.MP3",
+    "nguoi_thu": "FunWithSound",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "lighting a gas stove, clicking igniter and flame whoosh",
+  "tep": [
+   {
+    "tep": "thu/TT-118-1.ogg",
+    "giay": 2.69
+   },
+   {
+    "tep": "thu/TT-118-2.ogg",
+    "giay": 1.62
+   },
+   {
+    "tep": "thu/TT-118-3.ogg",
+    "giay": 2.72
+   }
+  ]
+ },
+ {
+  "ma": "TT-119",
+  "ten": "Lật tờ giấy",
+  "vong": false,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "ban_thu": [
+   {
+    "ma": "freesound 10420",
+    "ten": "rustle.paper_Tear_11.aif",
+    "nguoi_thu": "batchku",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 10426",
+    "ten": "rustle.paper_Tear_7.aif",
+    "nguoi_thu": "batchku",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "unfolding a paper map, paper rustling",
+  "tep": [
+   {
+    "tep": "thu/TT-119-1.ogg",
+    "giay": 1.79
+   },
+   {
+    "tep": "thu/TT-119-2.ogg",
+    "giay": 0.82
+   },
+   {
+    "tep": "thu/TT-119-3.ogg",
+    "giay": 1.78
+   }
+  ]
+ },
+ {
+  "ma": "TT-120",
+  "ten": "Viết lên giấy",
+  "vong": false,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "ban_thu": [
+   {
+    "ma": "freesound 134059",
+    "ten": "Signature Writing Pencil",
+    "nguoi_thu": "yzhamua",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 376706",
+    "ten": "Writing with pencil- energetic",
+    "nguoi_thu": "fthgurdy",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 387926",
+    "ten": "Pencil Drawing on Paper",
+    "nguoi_thu": "rylandbrooks",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "writing with a pencil on paper",
+  "tep": [
+   {
+    "tep": "thu/TT-120-1.ogg",
+    "giay": 2.98
+   },
+   {
+    "tep": "thu/TT-120-2.ogg",
+    "giay": 2.96
+   },
+   {
+    "tep": "thu/TT-120-3.ogg",
+    "giay": 2.95
+   }
+  ]
+ },
+ {
+  "ma": "TT-121",
+  "ten": "Viết phấn lên bảng",
+  "vong": false,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "ban_thu": [
+   {
+    "ma": "freesound 210319",
+    "ten": "20131209_writing on a blackboard_OlympusLS10_xy.wav",
+    "nguoi_thu": "Soundscape_Leuphana",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 378400",
+    "ten": "Writing by chalk on the blackboard.wav",
+    "nguoi_thu": "13FPanska_Stranska_Michaela",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 379893",
+    "ten": "10_psani_kridou.wav",
+    "nguoi_thu": "13GPanska_Markova_Lucie",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "writing with chalk on a blackboard",
+  "tep": [
+   {
+    "tep": "thu/TT-121-1.ogg",
+    "giay": 3.18
+   },
+   {
+    "tep": "thu/TT-121-2.ogg",
+    "giay": 2.92
+   },
+   {
+    "tep": "thu/TT-121-3.ogg",
+    "giay": 3.25
+   }
+  ]
+ },
+ {
+  "ma": "TT-122",
+  "ten": "Đám đông xì xào",
+  "vong": true,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "ban_thu": [
+   {
+    "ma": "freesound 266191",
+    "ten": "chattering crowd.wav",
+    "nguoi_thu": "cognito perceptu",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 354057",
+    "ten": "Crowd5.wav",
+    "nguoi_thu": "eeease",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "a crowd of people murmuring",
+  "tep": [
+   {
+    "tep": "thu/TT-122-1.ogg",
+    "giay": 20.0
+   },
+   {
+    "tep": "thu/TT-122-2.ogg",
+    "giay": 20.0
+   }
+  ]
+ },
+ {
+  "ma": "TT-123",
+  "ten": "Đám đông hoảng hốt",
+  "vong": true,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "ban_thu": [
+   {
+    "ma": "freesound 124022",
+    "ten": "Screaming_Crowd.wav",
+    "nguoi_thu": "magician5",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "a panicked crowd screaming and running",
+  "tep": [
+   {
+    "tep": "thu/TT-123-1.ogg",
+    "giay": 20.0
+   },
+   {
+    "tep": "thu/TT-123-2.ogg",
+    "giay": 20.0
+   }
+  ]
+ },
+ {
+  "ma": "TT-125",
+  "ten": "Bếp đông người",
+  "vong": true,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "ban_thu": [
+   {
+    "ma": "freesound 153167",
+    "ten": "Metal fork and knife in a cafeteria.wav",
+    "nguoi_thu": "marcolo91",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 217206",
+    "ten": "bubbles fast.wav",
+    "nguoi_thu": "13henand",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 364903",
+    "ten": "Cooking, boiling",
+    "nguoi_thu": "TiesWijnen",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "a big pot of soup boiling in a kitchen, bubbling, clinking dishes",
+  "tep": [
+   {
+    "tep": "thu/TT-125-1.ogg",
+    "giay": 20.0
+   },
+   {
+    "tep": "thu/TT-125-2.ogg",
+    "giay": 20.0
+   }
+  ]
+ },
+ {
+  "ma": "TT-126",
+  "ten": "Va nhẹ",
+  "vong": false,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "ban_thu": [
+   {
+    "ma": "freesound 361823",
+    "ten": "Truck Door Open and Close",
+    "nguoi_thu": "josepharaoh99",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 404300",
+    "ten": "car door outside.wav",
+    "nguoi_thu": "NicoTech",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "a minor car bump, light collision thud",
+  "tep": [
+   {
+    "tep": "thu/TT-126-1.ogg",
+    "giay": 2.3
+   },
+   {
+    "tep": "thu/TT-126-2.ogg",
+    "giay": 2.29
+   },
+   {
+    "tep": "thu/TT-126-3.ogg",
+    "giay": 2.3
+   }
+  ]
+ },
+ {
+  "ma": "TT-127",
+  "ten": "Va mạnh",
+  "vong": false,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "ban_thu": [
+   {
+    "ma": "freesound 136629",
+    "ten": "crashing.wav",
+    "nguoi_thu": "smmassuda",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 177959",
+    "ten": "CrashingMetalAndGlass.wav",
+    "nguoi_thu": "Sclolex",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 209996",
+    "ten": "Glass Crash",
+    "nguoi_thu": "creapersound",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 367624",
+    "ten": "Crash.wav",
+    "nguoi_thu": "FxKid2",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "a violent car crash with breaking glass",
+  "tep": [
+   {
+    "tep": "thu/TT-127-1.ogg",
+    "giay": 2.06
+   },
+   {
+    "tep": "thu/TT-127-2.ogg",
+    "giay": 3.82
+   },
+   {
+    "tep": "thu/TT-127-3.ogg",
+    "giay": 3.31
+   }
+  ]
+ },
+ {
+  "ma": "TT-128",
+  "ten": "Đổ lật ầm",
+  "vong": false,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "ban_thu": [
+   {
+    "ma": "freesound 136629",
+    "ten": "crashing.wav",
+    "nguoi_thu": "smmassuda",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 177959",
+    "ten": "CrashingMetalAndGlass.wav",
+    "nguoi_thu": "Sclolex",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 340579",
+    "ten": "Scrap_Metal_Rummaging_4.wav",
+    "nguoi_thu": "mickyman5000",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "a car rolling over, multiple metal crashes",
+  "tep": [
+   {
+    "tep": "thu/TT-128-1.ogg",
+    "giay": 4.15
+   },
+   {
+    "tep": "thu/TT-128-2.ogg",
+    "giay": 3.91
+   },
+   {
+    "tep": "thu/TT-128-3.ogg",
+    "giay": 3.79
+   }
+  ]
+ },
+ {
+  "ma": "TT-129",
+  "ten": "Kính vỡ",
+  "vong": false,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "ban_thu": [
+   {
+    "ma": "freesound 244238",
+    "ten": "Glass Smash.wav",
+    "nguoi_thu": "chewiesmissus",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 376463",
+    "ten": "throwing_out_glass.wav",
+    "nguoi_thu": "Mystikuum",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "glass shattering",
+  "tep": [
+   {
+    "tep": "thu/TT-129-1.ogg",
+    "giay": 1.58
+   },
+   {
+    "tep": "thu/TT-129-2.ogg",
+    "giay": 1.48
+   },
+   {
+    "tep": "thu/TT-129-3.ogg",
+    "giay": 1.55
+   }
+  ]
+ },
+ {
+  "ma": "TT-130",
+  "ten": "Mảnh kính rơi",
+  "vong": false,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "ban_thu": [
+   {
+    "ma": "freesound 209996",
+    "ten": "Glass Crash",
+    "nguoi_thu": "creapersound",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 376463",
+    "ten": "throwing_out_glass.wav",
+    "nguoi_thu": "Mystikuum",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "shards of broken glass falling on the floor, tinkling",
+  "tep": [
+   {
+    "tep": "thu/TT-130-1.ogg",
+    "giay": 1.25
+   },
+   {
+    "tep": "thu/TT-130-2.ogg",
+    "giay": 0.85
+   },
+   {
+    "tep": "thu/TT-130-3.ogg",
+    "giay": 1.07
+   }
+  ]
+ },
+ {
+  "ma": "TT-132",
+  "ten": "Sập đổ",
+  "vong": false,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "ban_thu": [
+   {
+    "ma": "freesound 136629",
+    "ten": "crashing.wav",
+    "nguoi_thu": "smmassuda",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 164747",
+    "ten": "stonecrushing",
+    "nguoi_thu": "rucisko",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 164764",
+    "ten": "rolling stones",
+    "nguoi_thu": "rucisko",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 401630",
+    "ten": "Booms.wav",
+    "nguoi_thu": "studiomandragore",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "a building collapsing, concrete rubble crashing down",
+  "tep": [
+   {
+    "tep": "thu/TT-132-1.ogg",
+    "giay": 7.39
+   },
+   {
+    "tep": "thu/TT-132-2.ogg",
+    "giay": 7.95
+   },
+   {
+    "tep": "thu/TT-132-3.ogg",
+    "giay": 7.42
+   }
+  ]
+ },
+ {
+  "ma": "TT-137",
+  "ten": "Rung trầm",
+  "vong": false,
+  "giay_phep": "Thuộc chủ dự án",
+  "nguon": "Tổng hợp nguyên bản của dự án",
+  "ban_thu": [],
+  "mo_ta": "a deep bass shockwave boom",
+  "tep": [
+   {
+    "tep": "thu/TT-137-1.ogg",
+    "giay": 3.21
+   },
+   {
+    "tep": "thu/TT-137-2.ogg",
+    "giay": 3.2
+   },
+   {
+    "tep": "thu/TT-137-3.ogg",
+    "giay": 3.21
+   }
+  ]
+ },
+ {
+  "ma": "TT-138",
+  "ten": "Mảnh vụn rơi",
+  "vong": false,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "ban_thu": [
+   {
+    "ma": "freesound 164764",
+    "ten": "rolling stones",
+    "nguoi_thu": "rucisko",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 245681",
+    "ten": "Pebbles On The Beach 02.aif",
+    "nguoi_thu": "TicAshfield",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "debris and small rocks falling on the ground",
+  "tep": [
+   {
+    "tep": "thu/TT-138-1.ogg",
+    "giay": 3.95
+   },
+   {
+    "tep": "thu/TT-138-2.ogg",
+    "giay": 3.47
+   },
+   {
+    "tep": "thu/TT-138-3.ogg",
+    "giay": 3.95
+   }
+  ]
+ },
+ {
+  "ma": "TT-142",
+  "ten": "Nước vỡ òa",
+  "vong": false,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "ban_thu": [
+   {
+    "ma": "freesound 237974",
+    "ten": "Large Rocket Engine",
+    "nguoi_thu": "Zovex",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 379905",
+    "ten": "NIAGARA WATERS ROARING.mp3",
+    "nguoi_thu": "KevinT1001",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 383775",
+    "ten": "Large River Rushing",
+    "nguoi_thu": "deleted_user_7146007",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "a dam breaking, rumble and a massive flood of rushing water",
+  "tep": [
+   {
+    "tep": "thu/TT-142-1.ogg",
+    "giay": 15.3
+   },
+   {
+    "tep": "thu/TT-142-2.ogg",
+    "giay": 15.3
+   }
+  ]
+ },
+ {
+  "ma": "TT-148",
+  "ten": "Đèn giao thông đổi màu",
+  "vong": false,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "ban_thu": [
+   {
+    "ma": "freesound 242866",
+    "ten": "click.wav",
+    "nguoi_thu": "Reitanna",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "a relay click, electric switch",
+  "tep": [
+   {
+    "tep": "thu/TT-148-1.ogg",
+    "giay": 0.5
+   },
+   {
+    "tep": "thu/TT-148-2.ogg",
+    "giay": 0.5
+   },
+   {
+    "tep": "thu/TT-148-3.ogg",
+    "giay": 0.5
+   }
+  ]
+ },
+ {
+  "ma": "TT-155",
+  "ten": "Đồng hồ đếm ngược",
+  "vong": true,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "ban_thu": [
+   {
+    "ma": "freesound 191327",
+    "ten": "TICKTOCK.wav",
+    "nguoi_thu": "needforsuv",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 253692",
+    "ten": "Ticking_Clock.mp3",
+    "nguoi_thu": "sjnewton",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "a countdown timer ticking and beeping",
+  "tep": [
+   {
+    "tep": "thu/TT-155-1.ogg",
+    "giay": 20.0
+   },
+   {
+    "tep": "thu/TT-155-2.ogg",
+    "giay": 20.0
+   }
+  ]
+ },
+ {
+  "ma": "TT-156",
+  "ten": "Dò sóng radio",
+  "vong": true,
+  "giay_phep": "Thuộc chủ dự án",
+  "nguon": "Tổng hợp nguyên bản của dự án",
+  "ban_thu": [],
+  "mo_ta": "tuning an old shortwave radio, static and whistles",
+  "tep": [
+   {
+    "tep": "thu/TT-156-1.ogg",
+    "giay": 20.0
+   },
+   {
+    "tep": "thu/TT-156-2.ogg",
+    "giay": 20.0
+   }
+  ]
+ },
+ {
+  "ma": "TT-157",
+  "ten": "Radio nhiễu",
+  "vong": true,
+  "giay_phep": "Thuộc chủ dự án",
+  "nguon": "Tổng hợp nguyên bản của dự án",
+  "ban_thu": [],
+  "mo_ta": "radio static noise",
+  "tep": [
+   {
+    "tep": "thu/TT-157-1.ogg",
+    "giay": 20.0
+   },
+   {
+    "tep": "thu/TT-157-2.ogg",
+    "giay": 20.0
+   }
+  ]
+ },
+ {
+  "ma": "TT-163",
+  "ten": "Chập điện",
+  "vong": false,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "ban_thu": [
+   {
+    "ma": "freesound 83695",
+    "ten": "Gas Stove Igniter.wav",
+    "nguoi_thu": "GallerShades",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 187344",
+    "ten": "Stove Range Igniting Clicking.wav",
+    "nguoi_thu": "baidonovan",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 218840",
+    "ten": "ovenflameclick.mp3",
+    "nguoi_thu": "kellyconidi",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "electric spark short circuit zap",
+  "tep": [
+   {
+    "tep": "thu/TT-163-1.ogg",
+    "giay": 1.73
+   },
+   {
+    "tep": "thu/TT-163-2.ogg",
+    "giay": 1.85
+   },
+   {
+    "tep": "thu/TT-163-3.ogg",
+    "giay": 2.1
+   }
+  ]
+ },
+ {
+  "ma": "TT-165",
+  "ten": "Mất điện đột ngột",
+  "vong": false,
+  "giay_phep": "Thuộc chủ dự án",
+  "nguon": "Tổng hợp nguyên bản của dự án",
+  "ban_thu": [],
+  "mo_ta": "sudden power outage, machines shutting down",
+  "tep": [
+   {
+    "tep": "thu/TT-165-1.ogg",
+    "giay": 3.13
+   },
+   {
+    "tep": "thu/TT-165-2.ogg",
+    "giay": 3.14
+   },
+   {
+    "tep": "thu/TT-165-3.ogg",
+    "giay": 3.16
+   }
+  ]
+ },
+ {
+  "ma": "TT-176",
+  "ten": "Tàu chạy đều",
+  "vong": true,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "ban_thu": [
+   {
+    "ma": "freesound 346957",
+    "ten": "Train In Motion Moving On Tracks Sound Effect SFX.wav",
+    "nguoi_thu": "gundamu",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 402074",
+    "ten": "Train on Railway Loop",
+    "nguoi_thu": "RensvdMeijs",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "a freight train running steadily on tracks",
+  "tep": [
+   {
+    "tep": "thu/TT-176-1.ogg",
+    "giay": 20.0
+   },
+   {
+    "tep": "thu/TT-176-2.ogg",
+    "giay": 20.0
+   }
+  ]
+ },
+ {
+  "ma": "TT-180",
+  "ten": "Tàu vút qua",
+  "vong": false,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "ban_thu": [
+   {
+    "ma": "freesound 174882",
+    "ten": "Train Flies by Station.",
+    "nguoi_thu": "animationIsaac",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 277368",
+    "ten": "Train is passing by",
+    "nguoi_thu": "jumpel",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 380670",
+    "ten": "ICE Train 1",
+    "nguoi_thu": "simgo",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "a high speed train passing by very fast",
+  "tep": [
+   {
+    "tep": "thu/TT-180-1.ogg",
+    "giay": 4.22
+   },
+   {
+    "tep": "thu/TT-180-2.ogg",
+    "giay": 4.23
+   },
+   {
+    "tep": "thu/TT-180-3.ogg",
+    "giay": 4.18
+   }
+  ]
+ },
+ {
+  "ma": "TT-184",
+  "ten": "Còi tàu",
+  "vong": false,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "ban_thu": [
+   {
+    "ma": "freesound 91558",
+    "ten": "rocky_mtns_train_horn.wav",
+    "nguoi_thu": "polymorpheva",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 154856",
+    "ten": "train in distance.wav",
+    "nguoi_thu": "pawsound",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "a train horn blowing",
+  "tep": [
+   {
+    "tep": "thu/TT-184-1.ogg",
+    "giay": 4.1
+   },
+   {
+    "tep": "thu/TT-184-2.ogg",
+    "giay": 4.1
+   },
+   {
+    "tep": "thu/TT-184-3.ogg",
+    "giay": 4.1
+   }
+  ]
+ },
+ {
+  "ma": "TT-186",
+  "ten": "Sóng êm",
+  "vong": true,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "ban_thu": [
+   {
+    "ma": "freesound 118999",
+    "ten": "greenkey-beach.mp3",
+    "nguoi_thu": "JoneagleX",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 391974",
+    "ten": "Waves and Rocks",
+    "nguoi_thu": "brentsimpson",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "calm sea waves",
+  "tep": [
+   {
+    "tep": "thu/TT-186-1.ogg",
+    "giay": 20.0
+   },
+   {
+    "tep": "thu/TT-186-2.ogg",
+    "giay": 20.0
+   }
+  ]
+ },
+ {
+  "ma": "TT-187",
+  "ten": "Sóng lớn",
+  "vong": true,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "ban_thu": [
+   {
+    "ma": "freesound 222468",
+    "ten": "Furious sea-waves hit coast's rocks",
+    "nguoi_thu": "theodoros_mix",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 418366",
+    "ten": "Ocean Waves Rough.mp3",
+    "nguoi_thu": "SomeoneCool14",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "huge stormy ocean waves crashing",
+  "tep": [
+   {
+    "tep": "thu/TT-187-1.ogg",
+    "giay": 20.0
+   },
+   {
+    "tep": "thu/TT-187-2.ogg",
+    "giay": 20.0
+   }
+  ]
+ },
+ {
+  "ma": "TT-189",
+  "ten": "Mũi thuyền rẽ nước",
+  "vong": true,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "ban_thu": [
+   {
+    "ma": "freesound 391974",
+    "ten": "Waves and Rocks",
+    "nguoi_thu": "brentsimpson",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "a ship's bow cutting through water",
+  "tep": [
+   {
+    "tep": "thu/TT-189-1.ogg",
+    "giay": 20.0
+   },
+   {
+    "tep": "thu/TT-189-2.ogg",
+    "giay": 20.0
+   }
+  ]
+ },
+ {
+  "ma": "TT-193",
+  "ten": "Lặn dưới nước",
+  "vong": true,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "ban_thu": [
+   {
+    "ma": "freesound 118999",
+    "ten": "greenkey-beach.mp3",
+    "nguoi_thu": "JoneagleX",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 190915",
+    "ten": "empty_sink_fill_with_water_washbasin_faucet_hydrophone.wav",
+    "nguoi_thu": "SwampCommand",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 190918",
+    "ten": "sink_washbasin_faucet_hydrophone05.wav",
+    "nguoi_thu": "SwampCommand",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "underwater ambience with bubbles",
+  "tep": [
+   {
+    "tep": "thu/TT-193-1.ogg",
+    "giay": 20.0
+   },
+   {
+    "tep": "thu/TT-193-2.ogg",
+    "giay": 20.0
+   }
+  ]
+ },
+ {
+  "ma": "TT-194",
+  "ten": "Còi tàu biển",
+  "vong": false,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "ban_thu": [
+   {
+    "ma": "freesound 37915",
+    "ten": "fog horn sample(wet).wav",
+    "nguoi_thu": "kathol",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 208891",
+    "ten": "P&O Arcadia Ships Horn - Evening Departure from Cozumel. Mexico.wav",
+    "nguoi_thu": "T David Pattison",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 317386",
+    "ten": "Ocean Cruise Liner Ship",
+    "nguoi_thu": "TiredHippo",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "a deep ship horn",
+  "tep": [
+   {
+    "tep": "thu/TT-194-1.ogg",
+    "giay": 4.3
+   },
+   {
+    "tep": "thu/TT-194-2.ogg",
+    "giay": 4.3
+   },
+   {
+    "tep": "thu/TT-194-3.ogg",
+    "giay": 4.3
+   }
+  ]
+ },
+ {
+  "ma": "TT-203",
+  "ten": "Khủng long gầm",
+  "vong": false,
+  "giay_phep": "Thuộc chủ dự án",
+  "nguon": "Tổng hợp nguyên bản của dự án",
+  "ban_thu": [],
+  "mo_ta": "a huge dinosaur roaring",
+  "tep": [
+   {
+    "tep": "thu/TT-203-1.ogg",
+    "giay": 5.5
+   },
+   {
+    "tep": "thu/TT-203-2.ogg",
+    "giay": 5.03
+   },
+   {
+    "tep": "thu/TT-203-3.ogg",
+    "giay": 5.5
+   }
+  ]
+ },
+ {
+  "ma": "TT-204",
+  "ten": "Khủng long nhỏ kêu",
+  "vong": false,
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "ban_thu": [
+   {
+    "ma": "freesound 154636",
+    "ten": "Velociraptor_Hiss.aif",
+    "nguoi_thu": "crcavol",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 340940",
+    "ten": "screech.wav",
+    "nguoi_thu": "Chesshunter",
+    "giay_phep": "CC0 1.0"
+   },
+   {
+    "ma": "freesound 413826",
+    "ten": "Chicken Scream - Roar",
+    "nguoi_thu": "Henlord",
+    "giay_phep": "CC0 1.0"
+   }
+  ],
+  "mo_ta": "small dinosaurs screeching in a pack",
+  "tep": [
+   {
+    "tep": "thu/TT-204-1.ogg",
+    "giay": 1.31
+   },
+   {
+    "tep": "thu/TT-204-2.ogg",
+    "giay": 2.2
+   },
+   {
+    "tep": "thu/TT-204-3.ogg",
+    "giay": 2.2
+   },
+   {
+    "tep": "thu/TT-204-4.ogg",
+    "giay": 1.93
+   }
+  ]
+ }
+]

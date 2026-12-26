@@ -1,6 +1,6 @@
 """96 âm thanh của Bông, tính bằng công thức: đàn tranh, t'rưng, sáo trúc, đàn môi, mõ, sênh tiền, đồ chơi gỗ, tiếng bật miệng.
   python3 lam-am.py            làm tất cả        python3 lam-am.py 023 087   làm vài mã
-Tiếng người trong đám đông là giọng AI dựng sẵn ở nguon/ (xem ../giong). Không dùng bản thu hay mẫu nhạc của ai."""
+Tiếng người trong đám đông là giọng AI dựng sẵn ở nguon/ (xem ../giong). Sáu tiếng 037 056 068 069 070 078 lấy từ bản thu thật CC0 ở thu/. Không dùng mẫu nhạc của ai."""
 import json, re, subprocess, sys
 from pathlib import Path
 import numpy as np
@@ -173,6 +173,14 @@ H[72] = lambda: vang(ghep(3.4, *[(loc(nhieu(.06, int(i)), a, a * 2.6) * np.exp(-
 H[78] = lambda: (nuoc(2., 53, 420, 380, 1300) * 1.4 + np.stack([loc(nhieu(2., 54 + c), 500, 3200) for c in (0, 1)], 1) * .22) * (np.minimum(1, T(2.) / .12) * np.minimum(1, (2. - T(2.)) / .25))[:, None]
 H[84] = lambda: ghep(1.5, *[(xung(d, fr, [(980, 1), (1900, .9), (3100, .5), (4300, .3)], .0035, 72 + i, .5) * np.hanning(int(d * SR)) ** .5, t, g) for i, (t, d, g, fr) in enumerate([(0, .1, .7, (330, 420, 300)), (.2, .1, .75, (330, 430, 300)), (.39, .1, .8, (340, 440, 310)), (.57, .1, .85, (350, 460, 320)), (.76, .6, 1.1, (430, 690, 820, 700, 460))])])
 H[85] = lambda: ghep(1.1, *[(xung(d, (300, 470, 520, 430, 350), [(820, .8), (1450, 1), (2700, .8), (3900, .4)], .004, 80 + i, .7) * np.minimum(1, T(d) / .015) * np.minimum(1, (d - T(d)) / .05), t) for i, (t, d) in enumerate([(0, .3), (.42, .42)])])
+def thuthat(ten, dai, cao=1., lap=None):  # tiếng thu thật CC0 ở thu/ (nguồn ghi trong thu.json)
+    r = subprocess.run(['ffmpeg', '-v', 'error', '-i', str(G / f'thu/{ten}.ogg'), '-af', f'asetrate={int(SR * cao)},aresample={SR}', '-f', 'f32le', '-ac', '2', '-ar', str(SR), '-'], capture_output=True, check=True).stdout; x = np.frombuffer(r, np.float32).reshape(-1, 2).astype(float); i = max(0, int(np.argmax(np.abs(x).max(1) > np.abs(x).max() * .08)) - 480); x = x[i:i + int(dai * SR)].copy(); m = min(len(x) // 3, int(.12 * SR)); x[-m:] *= np.linspace(1, 0, m)[:, None]; return x
+H[37] = lambda: thuthat('TT-115-1', 1.2)
+H[56] = lambda: thuthat('TT-062-1', 1.4, .8)
+H[68] = lambda: thuthat('TT-110-1', 1.6, 1.22)
+H[69] = lambda: thuthat('TT-110-2', 2.0, .95)
+H[70] = lambda: thuthat('TT-113-1', 2.0, 1.08)
+H[78] = lambda: thuthat('TT-117-1', 2.6)
 for k, f in H.items(): AM[k] = (f, 0, -16)
 AM[76] = (lambda: vongkin(st(sum(np.sin(2 * np.pi * f * T(6.5)) * a for f, a in [(98, .4), (196, .2)])) * .3 + nen(6.5, 180, 1600, 5, 0) * .35 * (1 + .45 * np.sin(2 * np.pi * 5 * T(6.5)))[:, None], .5), 1, -24)
 # ---------- 10 bản nhạc: ngũ cung, mỗi ô 1 số = bậc thang âm, '.' ngân, '-' nghỉ, mỗi ô là nửa phách ----------
