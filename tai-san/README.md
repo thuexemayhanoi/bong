@@ -1,0 +1,52 @@
+# Kho 700 tài sản của Bông
+
+Xem nhanh: mở thư mục `bang/` (bảng ảnh có mã và tên), nghe thử ở `giong/mau/` và `am/tep/`. Trạng thái từng mã ở `qa.csv`.
+
+| Mã | Số lượng | Là gì | Nằm ở |
+|---|---|---|---|
+| BNV | 38 | nhân vật | `kho/dan-vai.js` |
+| BTR | 28 | trang phục | `kho/dan-vai.js` |
+| BSV | 22 | con vật, sinh vật | `kho/con-vat.js` |
+| BSC | 110 | đồ trong cảnh | `kho/do-vat.js` |
+| BDC | 75 | đạo cụ | `kho/do-vat.js` |
+| BBC | 47 | bối cảnh | `kho/boi-canh.js` |
+| BFX | 36 | hiệu ứng | `kho/hieu-ung.js` |
+| BLU | 100 | cơ chế "luật kỳ lạ", mỗi tập một cái | `kho/co-che.js` |
+| BMD | 138 | mặt, tóc, áo, động tác, máy quay, chữ | `kho/nguoi.js`, `kho/dien.js`, `kho/hieu-ung.js` |
+| BAT | 96 | âm thanh và nhạc | `am/tep/` |
+| BGI | 10 | giọng nữ dựng sẵn | `giong/giong.json` |
+
+## Khác kênh Bi ở đâu
+
+- Hình: khối gọt cạnh, tô ba bậc, bóng chấm bi, viền màu; Bi là nhựa bo tròn bóng mượt.
+- Hiệu ứng: giấy cắt, ruy băng, nơ. Chuyển cảnh bằng cái nơ nở ra.
+- Tiếng: đàn tranh, t'rưng, sáo, đàn môi, mõ, nhịp nhanh; Bi dùng lofi.
+- Giọng: nữ, ba phương án cho Bông (BGI-001, 002, 003).
+
+Kho này không chép mã, hình hay tiếng nào từ kho Bi.
+
+## Chạy
+
+```
+cd tai-san/kho && npm install && cd ../..
+node cong-cu/chup.mjs tai-san/anh-mau            # chụp và đo cả kho, thêm BLU-052,BMD để chụp riêng
+python3 cong-cu/bang.py                          # ghép bảng ảnh
+python3 tai-san/am/lam-am.py 87 88               # làm lại âm theo số
+python3 cong-cu/giong.py doc loi.json <ra>       # đọc lời bằng giọng BGI
+node cong-cu/clip.mjs dinh-nhau <thư mục khung>  # quay clip mẫu
+python3 cong-cu/tron-am.py dinh-nhau clip.wav    # trộn tiếng
+python3 cong-cu/qa.py                            # lập lại qa.csv
+```
+
+Gọi một cơ chế trong tập mới: `const m = BLU[1](); scene.add(m.g); m.ve(u)` với `u` từ 0 (bình thường) đến 1 (hậu quả).
+
+## Đã kiểm và chưa kiểm
+
+- Hình: 594 mã chụp được, không lỗi, đã xem bảng ảnh; 100 cơ chế chạy xong về đúng trạng thái đầu.
+- Âm thanh và giọng: mới đo và cho máy nghe, **chưa có tai người nghe**. Các mã ghi "NÊN NGHE LẠI TRƯỚC" trong `qa.csv` là chỗ máy nghi ngờ.
+
+## Giấy phép và khi đăng
+
+- three.js (MIT); phông Mali và Paytone One (OFL); giọng VieNeu-TTS v3 Turbo (Apache-2.0), chỉ dùng giọng dựng sẵn pha lại, không nhân bản người thật.
+- Âm thanh tổng hợp bằng mã trong `am/lam-am.py`; tiếng đám đông dùng câu thoại từ các giọng trên.
+- Giọng là AI: khi đăng nhớ bật nhãn nội dung AI.

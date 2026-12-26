@@ -1,0 +1,962 @@
+{
+"BAT-023": {
+"ten": "Pop nhẹ",
+"giay": 0.09,
+"lufs": null,
+"dinh": -7.4,
+"sang_hz": 474,
+"vong": false,
+"noi": null,
+"dau_lang": 0.0
+},
+"BAT-024": {
+"ten": "Pop đôi",
+"giay": 0.3,
+"lufs": null,
+"dinh": -4.9,
+"sang_hz": 532,
+"vong": false,
+"noi": null,
+"dau_lang": 0.0
+},
+"BAT-025": {
+"ten": "Pop cụm",
+"giay": 0.7,
+"lufs": -15.6,
+"dinh": -4.4,
+"sang_hz": 755,
+"vong": false,
+"noi": null,
+"dau_lang": 0.02
+},
+"BAT-026": {
+"ten": "Boing ngắn",
+"giay": 0.4,
+"lufs": null,
+"dinh": -4.2,
+"sang_hz": 1181,
+"vong": false,
+"noi": null,
+"dau_lang": 0.005
+},
+"BAT-027": {
+"ten": "Boing dài",
+"giay": 1.5,
+"lufs": -16.0,
+"dinh": -4.2,
+"sang_hz": 1327,
+"vong": false,
+"noi": null,
+"dau_lang": 0.008
+},
+"BAT-028": {
+"ten": "Swoosh trái",
+"giay": 0.38,
+"lufs": null,
+"dinh": -5.5,
+"sang_hz": 1934,
+"vong": false,
+"noi": null,
+"dau_lang": 0.032
+},
+"BAT-029": {
+"ten": "Swoosh phải",
+"giay": 0.38,
+"lufs": null,
+"dinh": -2.6,
+"sang_hz": 2452,
+"vong": false,
+"noi": null,
+"dau_lang": 0.032
+},
+"BAT-030": {
+"ten": "Swoosh xoay",
+"giay": 0.85,
+"lufs": -15.8,
+"dinh": -1.9,
+"sang_hz": 1423,
+"vong": false,
+"noi": null,
+"dau_lang": 0.065
+},
+"BAT-031": {
+"ten": "Thud vật mềm",
+"giay": 0.3,
+"lufs": null,
+"dinh": -3.6,
+"sang_hz": 132,
+"vong": false,
+"noi": null,
+"dau_lang": 0.0
+},
+"BAT-032": {
+"ten": "Thud vật gỗ",
+"giay": 0.4,
+"lufs": null,
+"dinh": -1.9,
+"sang_hz": 232,
+"vong": false,
+"noi": null,
+"dau_lang": 0.0
+},
+"BAT-033": {
+"ten": "Clonk kim loại",
+"giay": 0.9,
+"lufs": -17.3,
+"dinh": -2.9,
+"sang_hz": 786,
+"vong": false,
+"noi": null,
+"dau_lang": 0.0
+},
+"BAT-034": {
+"ten": "Rung hài",
+"giay": 0.7,
+"lufs": -16.6,
+"dinh": -5.9,
+"sang_hz": 247,
+"vong": false,
+"noi": null,
+"dau_lang": 0.001
+},
+"BAT-035": {
+"ten": "Bật nam châm",
+"giay": 0.55,
+"lufs": -18.5,
+"dinh": -1.9,
+"sang_hz": 962,
+"vong": false,
+"noi": null,
+"dau_lang": 0.139
+},
+"BAT-036": {
+"ten": "Tách nam châm",
+"giay": 0.5,
+"lufs": -16.8,
+"dinh": -1.9,
+"sang_hz": 1021,
+"vong": false,
+"noi": null,
+"dau_lang": 0.001
+},
+"BAT-037": {
+"ten": "Kéo khóa",
+"giay": 0.62,
+"lufs": -15.7,
+"dinh": -5.3,
+"sang_hz": 4015,
+"vong": false,
+"noi": null,
+"dau_lang": 0.014
+},
+"BAT-038": {
+"ten": "Búng ngón",
+"giay": 0.47,
+"lufs": -21.2,
+"dinh": -1.9,
+"sang_hz": 2239,
+"vong": false,
+"noi": null,
+"dau_lang": 0.0
+},
+"BAT-039": {
+"ten": "Chớp phép",
+"giay": 2.1,
+"lufs": -16.0,
+"dinh": -5.5,
+"sang_hz": 1321,
+"vong": false,
+"noi": null,
+"dau_lang": 0.0
+},
+"BAT-040": {
+"ten": "Tách bản sao",
+"giay": 0.6,
+"lufs": -16.1,
+"dinh": -2.3,
+"sang_hz": 975,
+"vong": false,
+"noi": null,
+"dau_lang": 0.0
+},
+"BAT-041": {
+"ten": "Thu nhỏ",
+"giay": 0.5,
+"lufs": -15.8,
+"dinh": -14.0,
+"sang_hz": 1189,
+"vong": false,
+"noi": null,
+"dau_lang": 0.001
+},
+"BAT-042": {
+"ten": "Phóng to",
+"giay": 0.6,
+"lufs": -15.9,
+"dinh": -10.8,
+"sang_hz": 784,
+"vong": false,
+"noi": null,
+"dau_lang": 0.001
+},
+"BAT-043": {
+"ten": "Một khối lăn",
+"giay": 1.1,
+"lufs": -20.2,
+"dinh": -1.9,
+"sang_hz": 280,
+"vong": false,
+"noi": null,
+"dau_lang": 0.02
+},
+"BAT-044": {
+"ten": "Giấy xổ",
+"giay": 0.7,
+"lufs": -15.8,
+"dinh": -2.8,
+"sang_hz": 5165,
+"vong": false,
+"noi": null,
+"dau_lang": 0.005
+},
+"BAT-045": {
+"ten": "Xé giấy",
+"giay": 0.45,
+"lufs": -24.1,
+"dinh": -1.9,
+"sang_hz": 8482,
+"vong": false,
+"noi": null,
+"dau_lang": 0.002
+},
+"BAT-046": {
+"ten": "Tẩy phấn",
+"giay": 0.6,
+"lufs": -15.8,
+"dinh": -5.1,
+"sang_hz": 2688,
+"vong": false,
+"noi": null,
+"dau_lang": 0.01
+},
+"BAT-047": {
+"ten": "Cửa mở sai",
+"giay": 1.5,
+"lufs": -16.0,
+"dinh": -4.5,
+"sang_hz": 1107,
+"vong": false,
+"noi": null,
+"dau_lang": 0.028
+},
+"BAT-048": {
+"ten": "Cạch nút khóa",
+"giay": 0.25,
+"lufs": null,
+"dinh": -3.1,
+"sang_hz": 1151,
+"vong": false,
+"noi": null,
+"dau_lang": 0.0
+},
+"BAT-049": {
+"ten": "Ping máy tính",
+"giay": 0.9,
+"lufs": -17.0,
+"dinh": -5.5,
+"sang_hz": 1540,
+"vong": false,
+"noi": null,
+"dau_lang": 0.0
+},
+"BAT-050": {
+"ten": "Beep pin yếu",
+"giay": 0.95,
+"lufs": -16.1,
+"dinh": -7.7,
+"sang_hz": 1081,
+"vong": false,
+"noi": null,
+"dau_lang": 0.002
+},
+"BAT-051": {
+"ten": "Tiếng báo lỗi",
+"giay": 0.6,
+"lufs": -15.8,
+"dinh": -13.6,
+"sang_hz": 362,
+"vong": false,
+"noi": null,
+"dau_lang": 0.0
+},
+"BAT-052": {
+"ten": "Mất sóng",
+"giay": 0.8,
+"lufs": -15.9,
+"dinh": -8.0,
+"sang_hz": 3052,
+"vong": false,
+"noi": null,
+"dau_lang": 0.0
+},
+"BAT-053": {
+"ten": "Đang tải",
+"giay": 1.6,
+"lufs": -16.0,
+"dinh": -5.1,
+"sang_hz": 906,
+"vong": false,
+"noi": null,
+"dau_lang": 0.0
+},
+"BAT-054": {
+"ten": "Chuyển cổng",
+"giay": 2.3,
+"lufs": -16.0,
+"dinh": -4.8,
+"sang_hz": 1198,
+"vong": false,
+"noi": null,
+"dau_lang": 0.098
+},
+"BAT-055": {
+"ten": "Quét vật",
+"giay": 0.8,
+"lufs": -15.3,
+"dinh": -8.6,
+"sang_hz": 1258,
+"vong": false,
+"noi": null,
+"dau_lang": 0.067
+},
+"BAT-056": {
+"ten": "Rơi bi",
+"giay": 1.5,
+"lufs": -19.4,
+"dinh": -1.9,
+"sang_hz": 2682,
+"vong": false,
+"noi": null,
+"dau_lang": 0.0
+},
+"BAT-057": {
+"ten": "Chữ bật",
+"giay": 0.35,
+"lufs": null,
+"dinh": -3.7,
+"sang_hz": 2101,
+"vong": false,
+"noi": null,
+"dau_lang": 0.0
+},
+"BAT-058": {
+"ten": "Còi lỗi",
+"giay": 0.75,
+"lufs": -15.8,
+"dinh": -9.7,
+"sang_hz": 997,
+"vong": false,
+"noi": null,
+"dau_lang": 0.002
+},
+"BAT-059": {
+"ten": "Kéo đồ",
+"giay": 0.7,
+"lufs": -15.4,
+"dinh": -7.2,
+"sang_hz": 789,
+"vong": false,
+"noi": null,
+"dau_lang": 0.003
+},
+"BAT-060": {
+"ten": "Bong bóng nổ",
+"giay": 0.25,
+"lufs": null,
+"dinh": -2.6,
+"sang_hz": 1557,
+"vong": false,
+"noi": null,
+"dau_lang": 0.0
+},
+"BAT-061": {
+"ten": "Giọt to",
+"giay": 0.76,
+"lufs": -16.6,
+"dinh": -4.4,
+"sang_hz": 486,
+"vong": false,
+"noi": null,
+"dau_lang": 0.014
+},
+"BAT-062": {
+"ten": "Phun hơi",
+"giay": 0.7,
+"lufs": -17.1,
+"dinh": -2.5,
+"sang_hz": 6191,
+"vong": false,
+"noi": null,
+"dau_lang": 0.001
+},
+"BAT-063": {
+"ten": "Nốt hụt",
+"giay": 0.9,
+"lufs": -15.7,
+"dinh": -5.1,
+"sang_hz": 2346,
+"vong": false,
+"noi": null,
+"dau_lang": 0.0
+},
+"BAT-064": {
+"ten": "Nhịp thất bại",
+"giay": 2.0,
+"lufs": -19.5,
+"dinh": -1.9,
+"sang_hz": 718,
+"vong": false,
+"noi": null,
+"dau_lang": 0.0
+},
+"BAT-065": {
+"ten": "Nhịp thành công",
+"giay": 2.6,
+"lufs": -16.0,
+"dinh": -1.9,
+"sang_hz": 2419,
+"vong": false,
+"noi": null,
+"dau_lang": 0.0
+},
+"BAT-066": {
+"ten": "Khoảnh khắc im",
+"giay": 1.6,
+"lufs": -22.6,
+"dinh": -1.9,
+"sang_hz": 996,
+"vong": false,
+"noi": null,
+"dau_lang": 0.406
+},
+"BAT-068": {
+"ten": "Bước trẻ",
+"giay": 1.1,
+"lufs": -19.4,
+"dinh": -1.9,
+"sang_hz": 285,
+"vong": false,
+"noi": null,
+"dau_lang": 0.0
+},
+"BAT-069": {
+"ten": "Bước người lớn",
+"giay": 1.7,
+"lufs": -20.8,
+"dinh": -1.9,
+"sang_hz": 135,
+"vong": false,
+"noi": null,
+"dau_lang": 0.0
+},
+"BAT-070": {
+"ten": "Bước chạy",
+"giay": 1.5,
+"lufs": -17.7,
+"dinh": -1.9,
+"sang_hz": 214,
+"vong": false,
+"noi": null,
+"dau_lang": 0.0
+},
+"BAT-071": {
+"ten": "Vỗ tay đơn",
+"giay": 0.48,
+"lufs": -19.1,
+"dinh": -1.9,
+"sang_hz": 2278,
+"vong": false,
+"noi": null,
+"dau_lang": 0.0
+},
+"BAT-072": {
+"ten": "Vỗ tay nhóm",
+"giay": 4.1,
+"lufs": -16.0,
+"dinh": -2.8,
+"sang_hz": 3054,
+"vong": false,
+"noi": null,
+"dau_lang": 0.021
+},
+"BAT-074": {
+"ten": "Áo sột soạt",
+"giay": 0.45,
+"lufs": -15.6,
+"dinh": -6.9,
+"sang_hz": 4979,
+"vong": false,
+"noi": null,
+"dau_lang": 0.007
+},
+"BAT-075": {
+"ten": "Ghế kéo",
+"giay": 0.6,
+"lufs": -15.4,
+"dinh": -6.6,
+"sang_hz": 2054,
+"vong": false,
+"noi": null,
+"dau_lang": 0.003
+},
+"BAT-076": {
+"ten": "Quạt quay",
+"giay": 6.0,
+"lufs": -24.0,
+"dinh": -12.7,
+"sang_hz": 1012,
+"vong": true,
+"noi": 0.0057,
+"dau_lang": 0.0
+},
+"BAT-077": {
+"ten": "Chảo xèo",
+"giay": 2.4,
+"lufs": -21.0,
+"dinh": -1.9,
+"sang_hz": 7444,
+"vong": false,
+"noi": null,
+"dau_lang": 0.024
+},
+"BAT-078": {
+"ten": "Nước rót",
+"giay": 2.0,
+"lufs": -16.0,
+"dinh": -5.0,
+"sang_hz": 1099,
+"vong": false,
+"noi": null,
+"dau_lang": 0.023
+},
+"BAT-079": {
+"ten": "Bát chạm",
+"giay": 0.7,
+"lufs": -18.4,
+"dinh": -4.9,
+"sang_hz": 2849,
+"vong": false,
+"noi": null,
+"dau_lang": 0.0
+},
+"BAT-080": {
+"ten": "Mèo meo",
+"giay": 0.7,
+"lufs": -15.8,
+"dinh": -11.1,
+"sang_hz": 2539,
+"vong": false,
+"noi": null,
+"dau_lang": 0.003
+},
+"BAT-081": {
+"ten": "Chó sủa nhỏ",
+"giay": 0.55,
+"lufs": -15.8,
+"dinh": -2.2,
+"sang_hz": 2304,
+"vong": false,
+"noi": null,
+"dau_lang": 0.001
+},
+"BAT-082": {
+"ten": "Vịt quạc",
+"giay": 0.75,
+"lufs": -15.7,
+"dinh": -8.2,
+"sang_hz": 1602,
+"vong": false,
+"noi": null,
+"dau_lang": 0.002
+},
+"BAT-083": {
+"ten": "Chim sẻ",
+"giay": 0.9,
+"lufs": -15.9,
+"dinh": -8.5,
+"sang_hz": 4603,
+"vong": false,
+"noi": null,
+"dau_lang": 0.006
+},
+"BAT-084": {
+"ten": "Gà cục tác",
+"giay": 1.5,
+"lufs": -16.0,
+"dinh": -3.9,
+"sang_hz": 2280,
+"vong": false,
+"noi": null,
+"dau_lang": 0.004
+},
+"BAT-085": {
+"ten": "Ngỗng",
+"giay": 1.1,
+"lufs": -16.0,
+"dinh": -6.9,
+"sang_hz": 1968,
+"vong": false,
+"noi": null,
+"dau_lang": 0.003
+},
+"BAT-086": {
+"ten": "Rồng hừ toon",
+"giay": 1.7,
+"lufs": -16.0,
+"dinh": -5.8,
+"sang_hz": 1223,
+"vong": false,
+"noi": null,
+"dau_lang": 0.004
+},
+"BAT-006": {
+"ten": "Phòng khách",
+"giay": 20.0,
+"lufs": -27.0,
+"dinh": -14.2,
+"sang_hz": 312,
+"vong": true,
+"noi": 0.0009,
+"dau_lang": 0.0
+},
+"BAT-007": {
+"ten": "Bếp gia đình",
+"giay": 20.0,
+"lufs": -27.0,
+"dinh": -14.7,
+"sang_hz": 1825,
+"vong": true,
+"noi": 0.0117,
+"dau_lang": 0.0
+},
+"BAT-008": {
+"ten": "Vườn nhà",
+"giay": 20.0,
+"lufs": -27.0,
+"dinh": -13.4,
+"sang_hz": 3311,
+"vong": true,
+"noi": 0.0014,
+"dau_lang": 0.0
+},
+"BAT-009": {
+"ten": "Ban công",
+"giay": 20.0,
+"lufs": -27.0,
+"dinh": -13.5,
+"sang_hz": 2222,
+"vong": true,
+"noi": 0.0018,
+"dau_lang": 0.0
+},
+"BAT-016": {
+"ten": "Thư viện",
+"giay": 20.0,
+"lufs": -27.0,
+"dinh": -13.5,
+"sang_hz": 518,
+"vong": true,
+"noi": 0.0008,
+"dau_lang": 0.0
+},
+"BAT-018": {
+"ten": "Bờ hồ",
+"giay": 20.0,
+"lufs": -27.0,
+"dinh": -14.4,
+"sang_hz": 1252,
+"vong": true,
+"noi": 0.002,
+"dau_lang": 0.0
+},
+"BAT-020": {
+"ten": "Lâu đài yên",
+"giay": 20.0,
+"lufs": -27.0,
+"dinh": -14.3,
+"sang_hz": 335,
+"vong": true,
+"noi": 0.0015,
+"dau_lang": 0.0
+},
+"BAT-021": {
+"ten": "Trạm vũ trụ",
+"giay": 20.0,
+"lufs": -27.0,
+"dinh": -13.9,
+"sang_hz": 181,
+"vong": true,
+"noi": 0.0012,
+"dau_lang": 0.0
+},
+"BAT-022": {
+"ten": "Buồng hàng không gian",
+"giay": 20.0,
+"lufs": -27.0,
+"dinh": -13.4,
+"sang_hz": 140,
+"vong": true,
+"noi": 0.0014,
+"dau_lang": 0.0
+},
+"BAT-087": {
+"ten": "Mở luật vui",
+"giay": 32.54,
+"lufs": -18.0,
+"dinh": -2.7,
+"sang_hz": 1047,
+"vong": true,
+"noi": 0.1296,
+"dau_lang": 0.0
+},
+"BAT-088": {
+"ten": "Rắc rối tăng dần",
+"giay": 30.48,
+"lufs": -18.0,
+"dinh": -3.7,
+"sang_hz": 550,
+"vong": true,
+"noi": 0.0025,
+"dau_lang": 0.0
+},
+"BAT-089": {
+"ten": "Chuyển cảnh trường",
+"giay": 7.27,
+"lufs": -18.0,
+"dinh": -7.5,
+"sang_hz": 844,
+"vong": true,
+"noi": 0.0242,
+"dau_lang": 0.0
+},
+"BAT-090": {
+"ten": "Gia đình tinh nghịch",
+"giay": 34.91,
+"lufs": -18.0,
+"dinh": -3.9,
+"sang_hz": 677,
+"vong": true,
+"noi": 0.0025,
+"dau_lang": 0.0
+},
+"BAT-091": {
+"ten": "Catwalk hài",
+"giay": 34.29,
+"lufs": -18.0,
+"dinh": -2.5,
+"sang_hz": 492,
+"vong": true,
+"noi": 0.0917,
+"dau_lang": 0.0
+},
+"BAT-092": {
+"ten": "Ẩm thực vui",
+"giay": 31.48,
+"lufs": -18.0,
+"dinh": -4.4,
+"sang_hz": 676,
+"vong": true,
+"noi": 0.0037,
+"dau_lang": 0.0
+},
+"BAT-093": {
+"ten": "Rượt đuổi thú cưng",
+"giay": 22.33,
+"lufs": -18.0,
+"dinh": -5.2,
+"sang_hz": 801,
+"vong": true,
+"noi": 0.0105,
+"dau_lang": 0.0
+},
+"BAT-094": {
+"ten": "Thi đấu nhẹ",
+"giay": 28.66,
+"lufs": -18.0,
+"dinh": -2.7,
+"sang_hz": 1176,
+"vong": true,
+"noi": 0.032,
+"dau_lang": 0.0
+},
+"BAT-095": {
+"ten": "Cổ tích ngộ nghĩnh",
+"giay": 30.0,
+"lufs": -18.0,
+"dinh": -6.4,
+"sang_hz": 1240,
+"vong": true,
+"noi": 0.0004,
+"dau_lang": 0.0
+},
+"BAT-096": {
+"ten": "Vũ trụ kết bất ngờ",
+"giay": 43.64,
+"lufs": -18.0,
+"dinh": -8.2,
+"sang_hz": 536,
+"vong": true,
+"noi": 0.0018,
+"dau_lang": 0.0
+},
+"BAT-001": {
+"ten": "Lớp học trước giờ",
+"giay": 20.0,
+"lufs": -27.0,
+"dinh": -10.7,
+"sang_hz": 559,
+"vong": true,
+"noi": 0.0021,
+"dau_lang": 0.0
+},
+"BAT-002": {
+"ten": "Lớp giờ ra chơi",
+"giay": 20.0,
+"lufs": -27.0,
+"dinh": -12.2,
+"sang_hz": 628,
+"vong": true,
+"noi": 0.0076,
+"dau_lang": 0.0
+},
+"BAT-003": {
+"ten": "Sân trường",
+"giay": 20.0,
+"lufs": -27.0,
+"dinh": -10.4,
+"sang_hz": 790,
+"vong": true,
+"noi": 0.0017,
+"dau_lang": 0.0
+},
+"BAT-004": {
+"ten": "Hội trường có người",
+"giay": 20.0,
+"lufs": -27.0,
+"dinh": -12.7,
+"sang_hz": 544,
+"vong": true,
+"noi": 0.0021,
+"dau_lang": 0.0
+},
+"BAT-005": {
+"ten": "Căng tin",
+"giay": 20.0,
+"lufs": -27.0,
+"dinh": -12.5,
+"sang_hz": 644,
+"vong": true,
+"noi": 0.0054,
+"dau_lang": 0.0
+},
+"BAT-010": {
+"ten": "Ngõ phố",
+"giay": 20.0,
+"lufs": -27.0,
+"dinh": -11.3,
+"sang_hz": 678,
+"vong": true,
+"noi": 0.0018,
+"dau_lang": 0.0
+},
+"BAT-011": {
+"ten": "Chợ rau",
+"giay": 20.0,
+"lufs": -27.0,
+"dinh": -12.5,
+"sang_hz": 589,
+"vong": true,
+"noi": 0.0014,
+"dau_lang": 0.0
+},
+"BAT-012": {
+"ten": "Quán ăn",
+"giay": 20.0,
+"lufs": -27.0,
+"dinh": -12.5,
+"sang_hz": 707,
+"vong": true,
+"noi": 0.001,
+"dau_lang": 0.0
+},
+"BAT-013": {
+"ten": "Tiệm bánh",
+"giay": 20.0,
+"lufs": -27.0,
+"dinh": -13.2,
+"sang_hz": 820,
+"vong": true,
+"noi": 0.0018,
+"dau_lang": 0.0
+},
+"BAT-014": {
+"ten": "Sân thi đấu",
+"giay": 20.0,
+"lufs": -27.0,
+"dinh": -11.7,
+"sang_hz": 648,
+"vong": true,
+"noi": 0.0032,
+"dau_lang": 0.0
+},
+"BAT-015": {
+"ten": "Nhà thi đấu",
+"giay": 20.0,
+"lufs": -27.0,
+"dinh": -13.4,
+"sang_hz": 644,
+"vong": true,
+"noi": 0.0036,
+"dau_lang": 0.0
+},
+"BAT-017": {
+"ten": "Công viên",
+"giay": 20.0,
+"lufs": -27.0,
+"dinh": -13.7,
+"sang_hz": 2162,
+"vong": true,
+"noi": 0.0017,
+"dau_lang": 0.0
+},
+"BAT-019": {
+"ten": "Xe buýt",
+"giay": 20.0,
+"lufs": -27.0,
+"dinh": -13.8,
+"sang_hz": 228,
+"vong": true,
+"noi": 0.0014,
+"dau_lang": 0.0
+},
+"BAT-067": {
+"ten": "Phản ứng khán giả",
+"giay": 3.0,
+"lufs": -16.0,
+"dinh": -3.3,
+"sang_hz": 584,
+"vong": false,
+"noi": null,
+"dau_lang": 0.02
+},
+"BAT-073": {
+"ten": "Cười nhóm",
+"giay": 3.2,
+"lufs": -16.0,
+"dinh": -3.4,
+"sang_hz": 675,
+"vong": false,
+"noi": null,
+"dau_lang": 0.025
+}
+}

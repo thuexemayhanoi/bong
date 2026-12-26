@@ -1,0 +1,10 @@
+// Quay clip: node cong-cu/clip.mjs dinh-nhau <ra> [giây,giây,...]   (có danh sách giây = chỉ chụp vài khung để xem)
+import http from 'node:http';import fs from 'node:fs';import path from 'node:path';import {execFileSync} from 'node:child_process';
+const {chromium}=await import(process.env.PLAYWRIGHT||'/opt/npm-tools/node_modules/playwright/index.mjs');
+const goc=path.resolve(import.meta.dirname,'../tai-san');const [ten,ra,xem]=process.argv.slice(2);fs.mkdirSync(ra,{recursive:true});
+const ty={'.html':'text/html','.js':'text/javascript','.json':'application/json','.woff2':'font/woff2'};
+const srv=http.createServer((q,s)=>{const f=path.join(goc,decodeURIComponent(q.url.split('?')[0]));if(!f.startsWith(goc)){s.writeHead(403);return s.end();}fs.readFile(f,(e,d)=>{if(e){s.writeHead(404);return s.end();}s.writeHead(200,{'content-type':ty[path.extname(f)]||'application/octet-stream'});s.end(d);});});await new Promise(r=>srv.listen(0,r));
+const b=await chromium.launch({executablePath:process.env.CHROME||'/usr/bin/google-chrome',args:['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']});
+const TL=JSON.parse(fs.readFileSync(path.join(goc,'clip',ten,ten+'.json')));const ds=xem?xem.split(',').map((t,i)=>[+t,`xem-${String(i).padStart(2,'0')}`]):Array.from({length:Math.round(TL.dai*TL.fps)},(_,i)=>[i/TL.fps,String(i).padStart(5,'0')]);
+let i=0,loi=0;const t0=Date.now();async function tho(){const pg=await b.newPage();pg.on('pageerror',e=>{loi++;console.error('TRANG',e.message.slice(0,300));});pg.on('console',m=>{if(m.type()==='error'&&!/404/.test(m.text()))console.error(m.text().slice(0,200));});await pg.goto(`http://localhost:${srv.address().port}/kho/clip.html?c=${ten}`);await pg.waitForFunction('window.xong',{timeout:60000});while(i<ds.length){const[t,f]=ds[i++];const u=await pg.evaluate(t=>window.anh(t),t);fs.writeFileSync(path.join(ra,f+'.jpg'),Buffer.from(u.split(',')[1],'base64'));}}
+await Promise.all([tho(),tho()]);await b.close();srv.close();console.log(ds.length,'khung,',loi,'lỗi,',Math.round((Date.now()-t0)/1000),'giây');

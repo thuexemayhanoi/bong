@@ -1,0 +1,92 @@
+{
+ "BGI-001": {
+  "sai_loi": 0.022,
+  "chu_giay": 4.37,
+  "seed": 152,
+  "sai_sau_chinh": 0.043,
+  "f0_hz": 281,
+  "len_xuong_nua_cung": 3.47,
+  "giay": 5.92
+ },
+ "BGI-002": {
+  "sai_loi": 0.054,
+  "chu_giay": 4.24,
+  "seed": 118,
+  "sai_sau_chinh": 0.054,
+  "f0_hz": 244,
+  "len_xuong_nua_cung": 3.15,
+  "giay": 6.0
+ },
+ "BGI-003": {
+  "sai_loi": 0.076,
+  "chu_giay": 4.22,
+  "seed": 135,
+  "sai_sau_chinh": 0.098,
+  "f0_hz": 238,
+  "len_xuong_nua_cung": 2.94,
+  "giay": 6.01
+ },
+ "BGI-004": {
+  "sai_loi": 0.032,
+  "chu_giay": 3.84,
+  "seed": 152,
+  "sai_sau_chinh": 0.032,
+  "f0_hz": 276,
+  "len_xuong_nua_cung": 3.29,
+  "giay": 4.76
+ },
+ "BGI-005": {
+  "sai_loi": 0.044,
+  "chu_giay": 4.93,
+  "seed": 152,
+  "sai_sau_chinh": 0.044,
+  "f0_hz": 308,
+  "len_xuong_nua_cung": 2.82,
+  "giay": 3.03
+ },
+ "BGI-006": {
+  "sai_loi": 0.038,
+  "chu_giay": 4.21,
+  "seed": 118,
+  "sai_sau_chinh": 0.038,
+  "f0_hz": 207,
+  "len_xuong_nua_cung": 3.2,
+  "giay": 3.84
+ },
+ "BGI-007": {
+  "sai_loi": 0.061,
+  "chu_giay": 4.34,
+  "seed": 152,
+  "sai_sau_chinh": 0.015,
+  "f0_hz": 223,
+  "len_xuong_nua_cung": 3.82,
+  "giay": 4.51
+ },
+ "BGI-008": {
+  "sai_loi": 0.053,
+  "chu_giay": 4.28,
+  "seed": 101,
+  "sai_sau_chinh": 0.053,
+  "f0_hz": 193,
+  "len_xuong_nua_cung": 3.09,
+  "giay": 4.57
+ },
+ "BGI-009": {
+  "sai_loi": 0.0,
+  "chu_giay": 3.75,
+  "seed": 118,
+  "sai_sau_chinh": 0.07,
+  "f0_hz": 237,
+  "len_xuong_nua_cung": 4.07,
+  "giay": 5.89
+ },
+ "BGI-010": {
+  "sai_loi": 0.262,
+  "chu_giay": 3.65,
+  "seed": 118,
+  "sai_sau_chinh": 0.246,
+  "f0_hz": 214,
+  "len_xuong_nua_cung": 3.34,
+  "giay": 6.43
+ }
+}

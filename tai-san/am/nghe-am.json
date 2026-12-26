@@ -1,0 +1,578 @@
+{
+"BAT-001": {
+"mo_ta": "quiet classroom murmur of children",
+"hang": 5,
+"trong": 22,
+"may_nghe_ra": "park with birds and children"
+},
+"BAT-002": {
+"mo_ta": "noisy children playing at recess",
+"hang": 4,
+"trong": 22,
+"may_nghe_ra": "quiet classroom murmur of children"
+},
+"BAT-003": {
+"mo_ta": "school yard with children and birds",
+"hang": 2,
+"trong": 22,
+"may_nghe_ra": "park with birds and children"
+},
+"BAT-004": {
+"mo_ta": "crowd murmuring in a large hall",
+"hang": 2,
+"trong": 22,
+"may_nghe_ra": "quiet classroom murmur of children"
+},
+"BAT-005": {
+"mo_ta": "school cafeteria with dishes",
+"hang": 7,
+"trong": 22,
+"may_nghe_ra": "park with birds and children"
+},
+"BAT-006": {
+"mo_ta": "quiet living room with a clock ticking",
+"hang": 5,
+"trong": 22,
+"may_nghe_ra": "spaceship hum with beeps"
+},
+"BAT-007": {
+"mo_ta": "kitchen sizzling and dishes",
+"hang": 5,
+"trong": 22,
+"may_nghe_ra": "spooky castle wind"
+},
+"BAT-008": {
+"mo_ta": "garden with birds and wind",
+"hang": 2,
+"trong": 22,
+"may_nghe_ra": "balcony with birds and distant cars"
+},
+"BAT-009": {
+"mo_ta": "balcony with birds and distant cars",
+"hang": 1,
+"trong": 22,
+"may_nghe_ra": "balcony with birds and distant cars"
+},
+"BAT-010": {
+"mo_ta": "street with people talking and traffic",
+"hang": 2,
+"trong": 22,
+"may_nghe_ra": "quiet classroom murmur of children"
+},
+"BAT-011": {
+"mo_ta": "busy market crowd",
+"hang": 7,
+"trong": 22,
+"may_nghe_ra": "crowd murmuring in a large hall"
+},
+"BAT-012": {
+"mo_ta": "restaurant with cutlery and chatter",
+"hang": 4,
+"trong": 22,
+"may_nghe_ra": "spaceship hum with beeps"
+},
+"BAT-013": {
+"mo_ta": "bakery shop with bell",
+"hang": 4,
+"trong": 22,
+"may_nghe_ra": "spaceship hum with beeps"
+},
+"BAT-014": {
+"mo_ta": "sports field crowd cheering",
+"hang": 13,
+"trong": 22,
+"may_nghe_ra": "quiet classroom murmur of children"
+},
+"BAT-015": {
+"mo_ta": "indoor gym with echo",
+"hang": 2,
+"trong": 22,
+"may_nghe_ra": "quiet classroom murmur of children"
+},
+"BAT-016": {
+"mo_ta": "quiet library with page turning",
+"hang": 4,
+"trong": 22,
+"may_nghe_ra": "spaceship hum with beeps"
+},
+"BAT-017": {
+"mo_ta": "park with birds and children",
+"hang": 1,
+"trong": 22,
+"may_nghe_ra": "park with birds and children"
+},
+"BAT-018": {
+"mo_ta": "lake water and frogs",
+"hang": 1,
+"trong": 22,
+"may_nghe_ra": "lake water and frogs"
+},
+"BAT-019": {
+"mo_ta": "inside a bus engine",
+"hang": 6,
+"trong": 22,
+"may_nghe_ra": "spaceship hum with beeps"
+},
+"BAT-020": {
+"mo_ta": "spooky castle wind",
+"hang": 1,
+"trong": 22,
+"may_nghe_ra": "spooky castle wind"
+},
+"BAT-021": {
+"mo_ta": "spaceship hum with beeps",
+"hang": 1,
+"trong": 22,
+"may_nghe_ra": "spaceship hum with beeps"
+},
+"BAT-022": {
+"mo_ta": "low rumbling cargo bay",
+"hang": 1,
+"trong": 22,
+"may_nghe_ra": "low rumbling cargo bay"
+},
+"BAT-023": {
+"mo_ta": "cartoon pop",
+"hang": 3,
+"trong": 64,
+"may_nghe_ra": "cartoon duplicate pop"
+},
+"BAT-024": {
+"mo_ta": "two pops",
+"hang": 18,
+"trong": 64,
+"may_nghe_ra": "cartoon duplicate pop"
+},
+"BAT-025": {
+"mo_ta": "many bubbles popping",
+"hang": 2,
+"trong": 64,
+"may_nghe_ra": "cartoon duplicate pop"
+},
+"BAT-026": {
+"mo_ta": "jaw harp boing",
+"hang": 6,
+"trong": 64,
+"may_nghe_ra": "error buzzer"
+},
+"BAT-027": {
+"mo_ta": "long jaw harp boing",
+"hang": 1,
+"trong": 64,
+"may_nghe_ra": "long jaw harp boing"
+},
+"BAT-028": {
+"mo_ta": "whoosh",
+"hang": 2,
+"trong": 64,
+"may_nghe_ra": "fast whoosh"
+},
+"BAT-029": {
+"mo_ta": "fast whoosh",
+"hang": 1,
+"trong": 64,
+"may_nghe_ra": "fast whoosh"
+},
+"BAT-030": {
+"mo_ta": "spinning whoosh",
+"hang": 4,
+"trong": 64,
+"may_nghe_ra": "fast whoosh"
+},
+"BAT-031": {
+"mo_ta": "soft thud",
+"hang": 5,
+"trong": 64,
+"may_nghe_ra": "heavy footsteps"
+},
+"BAT-032": {
+"mo_ta": "wooden knock",
+"hang": 18,
+"trong": 64,
+"may_nghe_ra": "cartoon duplicate pop"
+},
+"BAT-033": {
+"mo_ta": "metal clank",
+"hang": 4,
+"trong": 64,
+"may_nghe_ra": "error buzzer"
+},
+"BAT-034": {
+"mo_ta": "comic wobble vibration",
+"hang": 7,
+"trong": 64,
+"may_nghe_ra": "cartoon duplicate pop"
+},
+"BAT-035": {
+"mo_ta": "magnet snapping click",
+"hang": 50,
+"trong": 64,
+"may_nghe_ra": "cartoon duplicate pop"
+},
+"BAT-036": {
+"mo_ta": "pop release",
+"hang": 13,
+"trong": 64,
+"may_nghe_ra": "cartoon duplicate pop"
+},
+"BAT-037": {
+"mo_ta": "zipper",
+"hang": 32,
+"trong": 64,
+"may_nghe_ra": "error buzzer"
+},
+"BAT-038": {
+"mo_ta": "finger snap",
+"hang": 3,
+"trong": 64,
+"may_nghe_ra": "two pops"
+},
+"BAT-039": {
+"mo_ta": "magic sparkle chime",
+"hang": 16,
+"trong": 64,
+"may_nghe_ra": "sad failure notes"
+},
+"BAT-040": {
+"mo_ta": "cartoon duplicate pop",
+"hang": 2,
+"trong": 64,
+"may_nghe_ra": "jaw harp boing"
+},
+"BAT-041": {
+"mo_ta": "rising slide whistle",
+"hang": 2,
+"trong": 64,
+"may_nghe_ra": "scanner sweep"
+},
+"BAT-042": {
+"mo_ta": "falling cartoon slide",
+"hang": 19,
+"trong": 64,
+"may_nghe_ra": "cartoon duplicate pop"
+},
+"BAT-043": {
+"mo_ta": "wooden block rolling",
+"hang": 29,
+"trong": 64,
+"may_nghe_ra": "cartoon duplicate pop"
+},
+"BAT-044": {
+"mo_ta": "paper rustling",
+"hang": 7,
+"trong": 64,
+"may_nghe_ra": "frying sizzle"
+},
+"BAT-045": {
+"mo_ta": "paper tearing",
+"hang": 11,
+"trong": 64,
+"may_nghe_ra": "radio static signal loss"
+},
+"BAT-046": {
+"mo_ta": "chalk eraser rubbing",
+"hang": 3,
+"trong": 64,
+"may_nghe_ra": "fast whoosh"
+},
+"BAT-047": {
+"mo_ta": "creaking door",
+"hang": 23,
+"trong": 64,
+"may_nghe_ra": "jaw harp boing"
+},
+"BAT-048": {
+"mo_ta": "lock click",
+"hang": 48,
+"trong": 64,
+"may_nghe_ra": "cartoon duplicate pop"
+},
+"BAT-049": {
+"mo_ta": "computer notification ping",
+"hang": 1,
+"trong": 64,
+"may_nghe_ra": "computer notification ping"
+},
+"BAT-050": {
+"mo_ta": "low battery beeps",
+"hang": 6,
+"trong": 64,
+"may_nghe_ra": "rising slide whistle"
+},
+"BAT-051": {
+"mo_ta": "error buzzer",
+"hang": 2,
+"trong": 64,
+"may_nghe_ra": "scanner sweep"
+},
+"BAT-052": {
+"mo_ta": "radio static signal loss",
+"hang": 1,
+"trong": 64,
+"may_nghe_ra": "radio static signal loss"
+},
+"BAT-053": {
+"mo_ta": "marimba loading melody",
+"hang": 10,
+"trong": 64,
+"may_nghe_ra": "computer notification ping"
+},
+"BAT-054": {
+"mo_ta": "portal whoosh",
+"hang": 1,
+"trong": 64,
+"may_nghe_ra": "portal whoosh"
+},
+"BAT-055": {
+"mo_ta": "scanner sweep",
+"hang": 1,
+"trong": 64,
+"may_nghe_ra": "scanner sweep"
+},
+"BAT-056": {
+"mo_ta": "marble bouncing on floor",
+"hang": 38,
+"trong": 64,
+"may_nghe_ra": "low battery beeps"
+},
+"BAT-057": {
+"mo_ta": "cartoon pop with bell",
+"hang": 3,
+"trong": 64,
+"may_nghe_ra": "cartoon duplicate pop"
+},
+"BAT-058": {
+"mo_ta": "sad horn",
+"hang": 1,
+"trong": 64,
+"may_nghe_ra": "sad horn"
+},
+"BAT-059": {
+"mo_ta": "dragging an object",
+"hang": 13,
+"trong": 64,
+"may_nghe_ra": "whoosh"
+},
+"BAT-060": {
+"mo_ta": "bubble burst",
+"hang": 21,
+"trong": 64,
+"may_nghe_ra": "cartoon duplicate pop"
+},
+"BAT-061": {
+"mo_ta": "water drop",
+"hang": 3,
+"trong": 64,
+"may_nghe_ra": "cartoon duplicate pop"
+},
+"BAT-062": {
+"mo_ta": "steam hiss",
+"hang": 1,
+"trong": 64,
+"may_nghe_ra": "steam hiss"
+},
+"BAT-063": {
+"mo_ta": "wrong note on zither",
+"hang": 7,
+"trong": 64,
+"may_nghe_ra": "sad horn"
+},
+"BAT-064": {
+"mo_ta": "sad failure notes",
+"hang": 4,
+"trong": 64,
+"may_nghe_ra": "jaw harp boing"
+},
+"BAT-065": {
+"mo_ta": "success fanfare on harp",
+"hang": 3,
+"trong": 64,
+"may_nghe_ra": "sad failure notes"
+},
+"BAT-066": {
+"mo_ta": "awkward silence with a clock tick",
+"hang": 43,
+"trong": 64,
+"may_nghe_ra": "cartoon duplicate pop"
+},
+"BAT-067": {
+"mo_ta": "audience gasping",
+"hang": 3,
+"trong": 64,
+"may_nghe_ra": "sad horn"
+},
+"BAT-068": {
+"mo_ta": "light footsteps",
+"hang": 52,
+"trong": 64,
+"may_nghe_ra": "fast whoosh"
+},
+"BAT-069": {
+"mo_ta": "heavy footsteps",
+"hang": 7,
+"trong": 64,
+"may_nghe_ra": "whoosh"
+},
+"BAT-070": {
+"mo_ta": "running footsteps",
+"hang": 30,
+"trong": 64,
+"may_nghe_ra": "fast whoosh"
+},
+"BAT-071": {
+"mo_ta": "single hand clap",
+"hang": 1,
+"trong": 64,
+"may_nghe_ra": "single hand clap"
+},
+"BAT-072": {
+"mo_ta": "applause",
+"hang": 8,
+"trong": 64,
+"may_nghe_ra": "radio static signal loss"
+},
+"BAT-073": {
+"mo_ta": "children laughing",
+"hang": 1,
+"trong": 64,
+"may_nghe_ra": "children laughing"
+},
+"BAT-074": {
+"mo_ta": "cloth rustling",
+"hang": 9,
+"trong": 64,
+"may_nghe_ra": "fast whoosh"
+},
+"BAT-075": {
+"mo_ta": "chair scraping",
+"hang": 10,
+"trong": 64,
+"may_nghe_ra": "comic wobble vibration"
+},
+"BAT-076": {
+"mo_ta": "fan whirring",
+"hang": 4,
+"trong": 64,
+"may_nghe_ra": "single hand clap"
+},
+"BAT-077": {
+"mo_ta": "frying sizzle",
+"hang": 2,
+"trong": 64,
+"may_nghe_ra": "steam hiss"
+},
+"BAT-078": {
+"mo_ta": "pouring water",
+"hang": 24,
+"trong": 64,
+"may_nghe_ra": "comic wobble vibration"
+},
+"BAT-079": {
+"mo_ta": "bowls clinking",
+"hang": 1,
+"trong": 64,
+"may_nghe_ra": "bowls clinking"
+},
+"BAT-080": {
+"mo_ta": "cat meowing",
+"hang": 4,
+"trong": 64,
+"may_nghe_ra": "comic wobble vibration"
+},
+"BAT-081": {
+"mo_ta": "small dog barking",
+"hang": 4,
+"trong": 64,
+"may_nghe_ra": "comic wobble vibration"
+},
+"BAT-082": {
+"mo_ta": "duck quacking",
+"hang": 6,
+"trong": 64,
+"may_nghe_ra": "error buzzer"
+},
+"BAT-083": {
+"mo_ta": "sparrow chirping",
+"hang": 1,
+"trong": 64,
+"may_nghe_ra": "sparrow chirping"
+},
+"BAT-084": {
+"mo_ta": "chicken clucking",
+"hang": 12,
+"trong": 64,
+"may_nghe_ra": "comic wobble vibration"
+},
+"BAT-085": {
+"mo_ta": "goose honking",
+"hang": 5,
+"trong": 64,
+"may_nghe_ra": "comic wobble vibration"
+},
+"BAT-086": {
+"mo_ta": "dragon growling",
+"hang": 5,
+"trong": 64,
+"may_nghe_ra": "fast whoosh"
+},
+"BAT-087": {
+"mo_ta": "cheerful asian plucked zither music",
+"hang": 2,
+"trong": 10,
+"may_nghe_ra": "funky sneaky catwalk music"
+},
+"BAT-088": {
+"mo_ta": "tense comic marimba music",
+"hang": 9,
+"trong": 10,
+"may_nghe_ra": "funky sneaky catwalk music"
+},
+"BAT-089": {
+"mo_ta": "short school flute jingle",
+"hang": 4,
+"trong": 10,
+"may_nghe_ra": "gentle flute family music"
+},
+"BAT-090": {
+"mo_ta": "gentle flute family music",
+"hang": 2,
+"trong": 10,
+"may_nghe_ra": "funky sneaky catwalk music"
+},
+"BAT-091": {
+"mo_ta": "funky sneaky catwalk music",
+"hang": 1,
+"trong": 10,
+"may_nghe_ra": "funky sneaky catwalk music"
+},
+"BAT-092": {
+"mo_ta": "lively marimba cooking music",
+"hang": 7,
+"trong": 10,
+"may_nghe_ra": "funky sneaky catwalk music"
+},
+"BAT-093": {
+"mo_ta": "fast chase xylophone music",
+"hang": 5,
+"trong": 10,
+"may_nghe_ra": "funky sneaky catwalk music"
+},
+"BAT-094": {
+"mo_ta": "energetic sports drum music",
+"hang": 8,
+"trong": 10,
+"may_nghe_ra": "funky sneaky catwalk music"
+},
+"BAT-095": {
+"mo_ta": "fairy tale music box waltz",
+"hang": 7,
+"trong": 10,
+"may_nghe_ra": "cheerful asian plucked zither music"
+},
+"BAT-096": {
+"mo_ta": "mysterious space theremin music",
+"hang": 4,
+"trong": 10,
+"may_nghe_ra": "funky sneaky catwalk music"
+}
+}

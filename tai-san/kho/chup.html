@@ -1,0 +1,4 @@
+<!DOCTYPE html><meta charset="utf-8"><script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script><script type="module">
+import * as K from './kho.js';window.K=K;window.L=K.L;await K.L.napChu();
+window.mon=m=>{const t=performance.now(),{c,ts}=K.anhMau(m);const z=document.createElement('canvas');z.width=z.height=64;const x=z.getContext('2d');x.drawImage(c,0,0,64,64);const p=x.getImageData(0,0,64,64).data,s=new Set();for(let i=0;i<p.length;i+=4)s.add((p[i]>>4)<<8|(p[i+1]>>4)<<4|p[i+2]>>4);return{anh:c.toDataURL('image/webp',.88),...ts,mau:s.size,ms:Math.round(performance.now()-t)};};window.xong=true;
+</script>

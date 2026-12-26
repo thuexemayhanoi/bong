@@ -1,0 +1,5602 @@
+[
+{
+"ma": "BNV-001",
+"nhom": "Nhân vật",
+"con": "Tuyến chính và gia đình",
+"ten": "Bông 13 tuổi · mặt vuông bo tròn, tóc nơ đặc trưng",
+"dot": 1,
+"tap": "001,002,003,004,005,006,007,008,009,010,011,012,013,014,015,016,017,018,019,020,021,022,023,024,025,026,027,028,029,030,031,032,033,034,035,036,037,038,039,040,041,042,043,044,045,046,047,048,049,050,051,052,053,054,055,056,057,058,059,060,061,062,063,064,065,066,067,068,069,070,071,072,073,074,075,076,077,078,079,080,081,082,083,084,085,086,087,088,089,090,091,092,093,094,095,096,097,098,099,100"
+},
+{
+"ma": "BNV-002",
+"nhom": "Nhân vật",
+"con": "Tuyến chính và gia đình",
+"ten": "Bi em trai (phiên bản thiết kế Bông)",
+"dot": 1,
+"tap": "001,005,009,010,012,014,015,018,019,020,022,025,026,027,028,030,032,035,036,038,040,042,044,045,047,050,054,055,058,060,061,062,064,068,070,072,074,076,078,080,082,085,086,087,088,089,090,092,094,097,100"
+},
+{
+"ma": "BNV-003",
+"nhom": "Nhân vật",
+"con": "Tuyến chính và gia đình",
+"ten": "Mẹ Bông",
+"dot": 1,
+"tap": "001,012,014,016,022,032,033,042,044,052,072,092"
+},
+{
+"ma": "BNV-004",
+"nhom": "Nhân vật",
+"con": "Tuyến chính và gia đình",
+"ten": "Bố Bông",
+"dot": 1,
+"tap": "001,004,005,006,007,010,012,014,017,020,022,026,027,030,032,034,036,037,040,042,044,047,050,052,056,057,060,061,066,070,072,074,080,084,086,087,090,092,097,100"
+},
+{
+"ma": "BNV-005",
+"nhom": "Nhân vật",
+"con": "Tuyến chính và gia đình",
+"ten": "Ông nội",
+"dot": 1,
+"tap": "002,074"
+},
+{
+"ma": "BNV-006",
+"nhom": "Nhân vật",
+"con": "Tuyến chính và gia đình",
+"ten": "Bà nội",
+"dot": 1,
+"tap": "002,006"
+},
+{
+"ma": "BNV-007",
+"nhom": "Nhân vật",
+"con": "Tuyến chính và gia đình",
+"ten": "Ông ngoại",
+"dot": 3,
+"tap": "096"
+},
+{
+"ma": "BNV-008",
+"nhom": "Nhân vật",
+"con": "Tuyến chính và gia đình",
+"ten": "Bà ngoại",
+"dot": 3,
+"tap": "062,075,096"
+},
+{
+"ma": "BNV-009",
+"nhom": "Nhân vật",
+"con": "Bạn bè",
+"ten": "Cốm · bạn mê múa",
+"dot": 1,
+"tap": "001,011,031,041,051,071,091,098"
+},
+{
+"ma": "BNV-010",
+"nhom": "Nhân vật",
+"con": "Bạn bè",
+"ten": "Tèo · bạn lắm trò",
+"dot": 1,
+"tap": "001,003,008,013,033,041,043,046,051,053,065,071,073,076,083,091,093,095,098"
+},
+{
+"ma": "BNV-011",
+"nhom": "Nhân vật",
+"con": "Bạn bè",
+"ten": "Duy · bạn mê toán",
+"dot": 1,
+"tap": "003"
+},
+{
+"ma": "BNV-012",
+"nhom": "Nhân vật",
+"con": "Bạn bè",
+"ten": "Mít · bạn nhỏ hiếu kỳ",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BNV-013",
+"nhom": "Nhân vật",
+"con": "Bạn bè",
+"ten": "Bạn mới nhút nhát",
+"dot": 1,
+"tap": "003"
+},
+{
+"ma": "BNV-014",
+"nhom": "Nhân vật",
+"con": "Bạn bè",
+"ten": "Đội trưởng bóng đá",
+"dot": 1,
+"tap": "008,018,048,065"
+},
+{
+"ma": "BNV-015",
+"nhom": "Nhân vật",
+"con": "Bạn bè",
+"ten": "Bạn chơi cờ",
+"dot": 2,
+"tap": "028"
+},
+{
+"ma": "BNV-016",
+"nhom": "Nhân vật",
+"con": "Bạn bè",
+"ten": "Bạn dẫn chương trình học sinh",
+"dot": 3,
+"tap": "063,081,088,095"
+},
+{
+"ma": "BNV-017",
+"nhom": "Nhân vật",
+"con": "Người lớn",
+"ten": "Thầy Nghiêm",
+"dot": 1,
+"tap": "003,013,021,023,033,046,053,073,083,093"
+},
+{
+"ma": "BNV-018",
+"nhom": "Nhân vật",
+"con": "Người lớn",
+"ten": "Cô giáo chủ nhiệm",
+"dot": 2,
+"tap": "023,043"
+},
+{
+"ma": "BNV-019",
+"nhom": "Nhân vật",
+"con": "Người lớn",
+"ten": "Hiệu trưởng",
+"dot": 3,
+"tap": "063,077"
+},
+{
+"ma": "BNV-020",
+"nhom": "Nhân vật",
+"con": "Người lớn",
+"ten": "Bác bảo vệ",
+"dot": 1,
+"tap": "007,067"
+},
+{
+"ma": "BNV-021",
+"nhom": "Nhân vật",
+"con": "Người lớn",
+"ten": "Cô bán rau",
+"dot": 2,
+"tap": "017,021,037,066"
+},
+{
+"ma": "BNV-022",
+"nhom": "Nhân vật",
+"con": "Người lớn",
+"ten": "Bác bán phở",
+"dot": 1,
+"tap": "004,034,084"
+},
+{
+"ma": "BNV-023",
+"nhom": "Nhân vật",
+"con": "Người lớn",
+"ten": "Chú làm bánh",
+"dot": 2,
+"tap": "024"
+},
+{
+"ma": "BNV-024",
+"nhom": "Nhân vật",
+"con": "Người lớn",
+"ten": "Bác tài xe buýt",
+"dot": 3,
+"tap": "087"
+},
+{
+"ma": "BNV-025",
+"nhom": "Nhân vật",
+"con": "Người lớn",
+"ten": "Chú đầu bếp",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BNV-026",
+"nhom": "Nhân vật",
+"con": "Người lớn",
+"ten": "Bác thợ cắt tóc",
+"dot": 3,
+"tap": "057"
+},
+{
+"ma": "BNV-027",
+"nhom": "Nhân vật",
+"con": "Người lớn",
+"ten": "Trọng tài",
+"dot": 1,
+"tap": "008,018,028,038,048,058,065,068,078,088"
+},
+{
+"ma": "BNV-028",
+"nhom": "Nhân vật",
+"con": "Người lớn",
+"ten": "Giám khảo hội diễn",
+"dot": 3,
+"tap": "077,081"
+},
+{
+"ma": "BNV-029",
+"nhom": "Nhân vật",
+"con": "Người lớn",
+"ten": "Cô bán kem",
+"dot": 3,
+"tap": "094"
+},
+{
+"ma": "BNV-030",
+"nhom": "Nhân vật",
+"con": "Người lớn",
+"ten": "Chú giao hàng",
+"dot": 3,
+"tap": "090"
+},
+{
+"ma": "BNV-031",
+"nhom": "Nhân vật",
+"con": "Người lớn",
+"ten": "Bác thợ sửa cầu",
+"dot": 3,
+"tap": "079"
+},
+{
+"ma": "BNV-032",
+"nhom": "Nhân vật",
+"con": "Cổ tích · vũ trụ",
+"ten": "Bà tiên hướng dẫn",
+"dot": 2,
+"tap": "019,069"
+},
+{
+"ma": "BNV-033",
+"nhom": "Nhân vật",
+"con": "Cổ tích · vũ trụ",
+"ten": "Thần đèn",
+"dot": 2,
+"tap": "049"
+},
+{
+"ma": "BNV-034",
+"nhom": "Nhân vật",
+"con": "Cổ tích · vũ trụ",
+"ten": "Vua vụng về",
+"dot": 2,
+"tap": "029,039,059,069,079,099"
+},
+{
+"ma": "BNV-035",
+"nhom": "Nhân vật",
+"con": "Cổ tích · vũ trụ",
+"ten": "Quan giữ cổng",
+"dot": 2,
+"tap": "039,059"
+},
+{
+"ma": "BNV-036",
+"nhom": "Nhân vật",
+"con": "Cổ tích · vũ trụ",
+"ten": "Lính nghi thức",
+"dot": 3,
+"tap": "099"
+},
+{
+"ma": "BNV-037",
+"nhom": "Nhân vật",
+"con": "Cổ tích · vũ trụ",
+"ten": "Họa sĩ tượng đá",
+"dot": 3,
+"tap": "089"
+},
+{
+"ma": "BNV-038",
+"nhom": "Nhân vật",
+"con": "Cổ tích · vũ trụ",
+"ten": "Cư dân sao Hỏa · quản trạm",
+"dot": 1,
+"tap": "010,020,040,060"
+},
+{
+"ma": "BTR-001",
+"nhom": "Trang phục",
+"con": "Bông · bộ chính và biến thể",
+"ten": "Kem đen nơ lớn (nhận diện chuẩn)",
+"dot": 2,
+"tap": "011"
+},
+{
+"ma": "BTR-002",
+"nhom": "Trang phục",
+"con": "Bông · bộ chính và biến thể",
+"ten": "Đồng phục áo trắng váy xếp",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BTR-003",
+"nhom": "Trang phục",
+"con": "Bông · bộ chính và biến thể",
+"ten": "Đồ ngủ mây",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BTR-004",
+"nhom": "Trang phục",
+"con": "Bông · bộ chính và biến thể",
+"ten": "Áo khoác hai túi",
+"dot": 2,
+"tap": "021"
+},
+{
+"ma": "BTR-005",
+"nhom": "Trang phục",
+"con": "Bông · bộ chính và biến thể",
+"ten": "Bộ áo khóa kéo trời",
+"dot": 2,
+"tap": "031"
+},
+{
+"ma": "BTR-006",
+"nhom": "Trang phục",
+"con": "Bông · bộ chính và biến thể",
+"ten": "Áo in hình nghỉ trưa",
+"dot": 2,
+"tap": "041,064"
+},
+{
+"ma": "BTR-007",
+"nhom": "Trang phục",
+"con": "Bông · bộ chính và biến thể",
+"ten": "Tất sọc tàng hình",
+"dot": 3,
+"tap": "051"
+},
+{
+"ma": "BTR-008",
+"nhom": "Trang phục",
+"con": "Bông · bộ chính và biến thể",
+"ten": "Mũ đi biển phối xanh",
+"dot": 3,
+"tap": "061"
+},
+{
+"ma": "BTR-009",
+"nhom": "Trang phục",
+"con": "Bông · bộ chính và biến thể",
+"ten": "Khăn quàng đỏ",
+"dot": 3,
+"tap": "071"
+},
+{
+"ma": "BTR-010",
+"nhom": "Trang phục",
+"con": "Bông · bộ chính và biến thể",
+"ten": "Túi xách tiểu thư",
+"dot": 3,
+"tap": "081"
+},
+{
+"ma": "BTR-011",
+"nhom": "Trang phục",
+"con": "Bông · bộ chính và biến thể",
+"ten": "Váy ly mở khán đài",
+"dot": 3,
+"tap": "091"
+},
+{
+"ma": "BTR-012",
+"nhom": "Trang phục",
+"con": "Bông · bộ chính và biến thể",
+"ten": "Trang phục múa hội trường",
+"dot": 1,
+"tap": "001,098"
+},
+{
+"ma": "BTR-013",
+"nhom": "Trang phục",
+"con": "Bông · bộ chính và biến thể",
+"ten": "Bộ thể thao xanh ngọc",
+"dot": 2,
+"tap": "048"
+},
+{
+"ma": "BTR-014",
+"nhom": "Trang phục",
+"con": "Bông · bộ chính và biến thể",
+"ten": "Đồ bơi hoạt hình kín đáo",
+"dot": 3,
+"tap": "094"
+},
+{
+"ma": "BTR-015",
+"nhom": "Trang phục",
+"con": "Bông · bộ chính và biến thể",
+"ten": "Bộ tiên tập sự",
+"dot": 2,
+"tap": "019"
+},
+{
+"ma": "BTR-016",
+"nhom": "Trang phục",
+"con": "Bông · bộ chính và biến thể",
+"ten": "Váy cổ tích",
+"dot": 2,
+"tap": "029"
+},
+{
+"ma": "BTR-017",
+"nhom": "Trang phục",
+"con": "Bông · bộ chính và biến thể",
+"ten": "Bộ phi hành gia nơ hologram",
+"dot": 1,
+"tap": "010,040"
+},
+{
+"ma": "BTR-018",
+"nhom": "Trang phục",
+"con": "Bông · bộ chính và biến thể",
+"ten": "Áo lab công nghệ",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BTR-019",
+"nhom": "Trang phục",
+"con": "Biến thể diễn viên có vai",
+"ten": "Bi · đồng phục",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BTR-020",
+"nhom": "Trang phục",
+"con": "Biến thể diễn viên có vai",
+"ten": "Bi · ở nhà",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BTR-021",
+"nhom": "Trang phục",
+"con": "Biến thể diễn viên có vai",
+"ten": "Cốm · đồ múa giống Bông",
+"dot": 1,
+"tap": "001,098"
+},
+{
+"ma": "BTR-022",
+"nhom": "Trang phục",
+"con": "Biến thể diễn viên có vai",
+"ten": "Tèo · đồ thi đấu",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BTR-023",
+"nhom": "Trang phục",
+"con": "Biến thể diễn viên có vai",
+"ten": "Đội múa đồng phục",
+"dot": 1,
+"tap": "001,098"
+},
+{
+"ma": "BTR-024",
+"nhom": "Trang phục",
+"con": "Biến thể diễn viên có vai",
+"ten": "Ba ông bố áo kẻ",
+"dot": 1,
+"tap": "001"
+},
+{
+"ma": "BTR-025",
+"nhom": "Trang phục",
+"con": "Biến thể diễn viên có vai",
+"ten": "Bố · áo ngôi sao",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BTR-026",
+"nhom": "Trang phục",
+"con": "Biến thể diễn viên có vai",
+"ten": "Bà · tạp dề vườn",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BTR-027",
+"nhom": "Trang phục",
+"con": "Biến thể diễn viên có vai",
+"ten": "Vua · lễ phục",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BTR-028",
+"nhom": "Trang phục",
+"con": "Biến thể diễn viên có vai",
+"ten": "Bác tài · áo nhận diện",
+"dot": 3,
+"tap": "087"
+},
+{
+"ma": "BSV-001",
+"nhom": "Sinh vật",
+"con": "Thú cưng và muông thú",
+"ten": "Mèo Mướp phiên bản Bông",
+"dot": 1,
+"tap": "005"
+},
+{
+"ma": "BSV-002",
+"nhom": "Sinh vật",
+"con": "Thú cưng và muông thú",
+"ten": "Chó Tương phiên bản Bông",
+"dot": 2,
+"tap": "025"
+},
+{
+"ma": "BSV-003",
+"nhom": "Sinh vật",
+"con": "Thú cưng và muông thú",
+"ten": "Vịt đầu đàn",
+"dot": 2,
+"tap": "015,093"
+},
+{
+"ma": "BSV-004",
+"nhom": "Sinh vật",
+"con": "Thú cưng và muông thú",
+"ten": "Vịt theo đàn",
+"dot": 2,
+"tap": "015"
+},
+{
+"ma": "BSV-005",
+"nhom": "Sinh vật",
+"con": "Thú cưng và muông thú",
+"ten": "Cá vàng",
+"dot": 2,
+"tap": "035"
+},
+{
+"ma": "BSV-006",
+"nhom": "Sinh vật",
+"con": "Thú cưng và muông thú",
+"ten": "Chim sẻ",
+"dot": 2,
+"tap": "045"
+},
+{
+"ma": "BSV-007",
+"nhom": "Sinh vật",
+"con": "Thú cưng và muông thú",
+"ten": "Thỏ tai lớn",
+"dot": 3,
+"tap": "055"
+},
+{
+"ma": "BSV-008",
+"nhom": "Sinh vật",
+"con": "Thú cưng và muông thú",
+"ten": "Ốc sên huấn luyện viên",
+"dot": 3,
+"tap": "065"
+},
+{
+"ma": "BSV-009",
+"nhom": "Sinh vật",
+"con": "Thú cưng và muông thú",
+"ten": "Gà mái",
+"dot": 3,
+"tap": "075"
+},
+{
+"ma": "BSV-010",
+"nhom": "Sinh vật",
+"con": "Thú cưng và muông thú",
+"ten": "Gà con",
+"dot": 3,
+"tap": "075"
+},
+{
+"ma": "BSV-011",
+"nhom": "Sinh vật",
+"con": "Thú cưng và muông thú",
+"ten": "Cáo ranh",
+"dot": 3,
+"tap": "085"
+},
+{
+"ma": "BSV-012",
+"nhom": "Sinh vật",
+"con": "Thú cưng và muông thú",
+"ten": "Muỗi nốt nhạc",
+"dot": 3,
+"tap": "095"
+},
+{
+"ma": "BSV-013",
+"nhom": "Sinh vật",
+"con": "Thú cưng và muông thú",
+"ten": "Kiến tổ trưởng",
+"dot": 2,
+"tap": "043"
+},
+{
+"ma": "BSV-014",
+"nhom": "Sinh vật",
+"con": "Thú cưng và muông thú",
+"ten": "Bồ câu",
+"dot": 3,
+"tap": "097"
+},
+{
+"ma": "BSV-015",
+"nhom": "Sinh vật",
+"con": "Thú cưng và muông thú",
+"ten": "Trâu cái bóng",
+"dot": 3,
+"tap": "067"
+},
+{
+"ma": "BSV-016",
+"nhom": "Sinh vật",
+"con": "Thú cưng và muông thú",
+"ten": "Ngỗng hộ vệ",
+"dot": 3,
+"tap": "099"
+},
+{
+"ma": "BSV-017",
+"nhom": "Sinh vật",
+"con": "Cổ tích · khoa học viễn tưởng",
+"ten": "Ma tí hon",
+"dot": 1,
+"tap": "009"
+},
+{
+"ma": "BSV-018",
+"nhom": "Sinh vật",
+"con": "Cổ tích · khoa học viễn tưởng",
+"ten": "Rồng đỏ canh váy",
+"dot": 2,
+"tap": "029"
+},
+{
+"ma": "BSV-019",
+"nhom": "Sinh vật",
+"con": "Cổ tích · khoa học viễn tưởng",
+"ten": "Dân hành tinh mắt ba đốm",
+"dot": 1,
+"tap": "010"
+},
+{
+"ma": "BSV-020",
+"nhom": "Sinh vật",
+"con": "Cổ tích · khoa học viễn tưởng",
+"ten": "Đầu bếp ngoài hành tinh",
+"dot": 3,
+"tap": "060"
+},
+{
+"ma": "BSV-021",
+"nhom": "Sinh vật",
+"con": "Cổ tích · khoa học viễn tưởng",
+"ten": "Sinh vật dây sạc",
+"dot": 3,
+"tap": "100"
+},
+{
+"ma": "BSV-022",
+"nhom": "Sinh vật",
+"con": "Cổ tích · khoa học viễn tưởng",
+"ten": "Người tí hon ô ly",
+"dot": 3,
+"tap": "053"
+},
+{
+"ma": "BBC-001",
+"nhom": "Bối cảnh",
+"con": "Bối cảnh dựng riêng theo tập",
+"ten": "Lớp 7A Bông",
+"dot": 1,
+"tap": "003,013,021,023,033,046,053,083,093"
+},
+{
+"ma": "BBC-002",
+"nhom": "Bối cảnh",
+"con": "Bối cảnh dựng riêng theo tập",
+"ten": "Phòng mỹ thuật kiêm lab in 3D",
+"dot": 3,
+"tap": "073,076"
+},
+{
+"ma": "BBC-003",
+"nhom": "Bối cảnh",
+"con": "Bối cảnh dựng riêng theo tập",
+"ten": "Phòng vẽ công nghệ tương lai",
+"dot": 3,
+"tap": "056,100"
+},
+{
+"ma": "BBC-004",
+"nhom": "Bối cảnh",
+"con": "Bối cảnh dựng riêng theo tập",
+"ten": "Sân trường có cổng mosaic",
+"dot": 2,
+"tap": "041,043,046"
+},
+{
+"ma": "BBC-005",
+"nhom": "Bối cảnh",
+"con": "Bối cảnh dựng riêng theo tập",
+"ten": "Hội trường trường học",
+"dot": 1,
+"tap": "001,051,063,081,091,095,098"
+},
+{
+"ma": "BBC-006",
+"nhom": "Bối cảnh",
+"con": "Bối cảnh dựng riêng theo tập",
+"ten": "Phòng thay đồ sau cánh gà",
+"dot": 1,
+"tap": "001,029,086"
+},
+{
+"ma": "BBC-007",
+"nhom": "Bối cảnh",
+"con": "Bối cảnh dựng riêng theo tập",
+"ten": "Hành lang và cầu thang trường",
+"dot": 2,
+"tap": "013"
+},
+{
+"ma": "BBC-008",
+"nhom": "Bối cảnh",
+"con": "Bối cảnh dựng riêng theo tập",
+"ten": "Sân bóng vạch cong",
+"dot": 1,
+"tap": "008,018,058,065,078"
+},
+{
+"ma": "BBC-009",
+"nhom": "Bối cảnh",
+"con": "Bối cảnh dựng riêng theo tập",
+"ten": "Nhà thi đấu cầu lông",
+"dot": 2,
+"tap": "048,068"
+},
+{
+"ma": "BBC-010",
+"nhom": "Bối cảnh",
+"con": "Bối cảnh dựng riêng theo tập",
+"ten": "Đường đua xe đạp vòng mở",
+"dot": 2,
+"tap": "038"
+},
+{
+"ma": "BBC-011",
+"nhom": "Bối cảnh",
+"con": "Bối cảnh dựng riêng theo tập",
+"ten": "Phòng thi cờ và xếp hình",
+"dot": 2,
+"tap": "028,088"
+},
+{
+"ma": "BBC-012",
+"nhom": "Bối cảnh",
+"con": "Bối cảnh dựng riêng theo tập",
+"ten": "Thư viện nhiều tầng",
+"dot": 1,
+"tap": "007"
+},
+{
+"ma": "BBC-013",
+"nhom": "Bối cảnh",
+"con": "Bối cảnh dựng riêng theo tập",
+"ten": "Hành lang thang máy dốc",
+"dot": 1,
+"tap": "007"
+},
+{
+"ma": "BBC-014",
+"nhom": "Bối cảnh",
+"con": "Bối cảnh dựng riêng theo tập",
+"ten": "Phòng khách nhà Bông",
+"dot": 1,
+"tap": "006,012,022,032,035,036,052,061,072,092"
+},
+{
+"ma": "BBC-015",
+"nhom": "Bối cảnh",
+"con": "Bối cảnh dựng riêng theo tập",
+"ten": "Bếp nhà Bông",
+"dot": 2,
+"tap": "014,026,044,064"
+},
+{
+"ma": "BBC-016",
+"nhom": "Bối cảnh",
+"con": "Bối cảnh dựng riêng theo tập",
+"ten": "Phòng ngủ Bông",
+"dot": 2,
+"tap": "016,030,032,042,082"
+},
+{
+"ma": "BBC-017",
+"nhom": "Bối cảnh",
+"con": "Bối cảnh dựng riêng theo tập",
+"ten": "Phòng Bi · vách chung",
+"dot": 2,
+"tap": "042,082"
+},
+{
+"ma": "BBC-018",
+"nhom": "Bối cảnh",
+"con": "Bối cảnh dựng riêng theo tập",
+"ten": "Sân nhà · giàn phơi",
+"dot": 2,
+"tap": "022,025,055"
+},
+{
+"ma": "BBC-019",
+"nhom": "Bối cảnh",
+"con": "Bối cảnh dựng riêng theo tập",
+"ten": "Nhà ông bà",
+"dot": 1,
+"tap": "002,006,062"
+},
+{
+"ma": "BBC-020",
+"nhom": "Bối cảnh",
+"con": "Bối cảnh dựng riêng theo tập",
+"ten": "Vườn rau ông bà",
+"dot": 3,
+"tap": "062,075,096"
+},
+{
+"ma": "BBC-021",
+"nhom": "Bối cảnh",
+"con": "Bối cảnh dựng riêng theo tập",
+"ten": "Ban công sân bay sẻ",
+"dot": 2,
+"tap": "045"
+},
+{
+"ma": "BBC-022",
+"nhom": "Bối cảnh",
+"con": "Bối cảnh dựng riêng theo tập",
+"ten": "Hành lang khu tập thể",
+"dot": 3,
+"tap": "066,072,074"
+},
+{
+"ma": "BBC-023",
+"nhom": "Bối cảnh",
+"con": "Bối cảnh dựng riêng theo tập",
+"ten": "Ngõ phố cổ màu pastel",
+"dot": 2,
+"tap": "021,027,097"
+},
+{
+"ma": "BBC-024",
+"nhom": "Bối cảnh",
+"con": "Bối cảnh dựng riêng theo tập",
+"ten": "Quầy hội chợ thú cưng",
+"dot": 1,
+"tap": "005"
+},
+{
+"ma": "BBC-025",
+"nhom": "Bối cảnh",
+"con": "Bối cảnh dựng riêng theo tập",
+"ten": "Chợ dân sinh có mái bạt",
+"dot": 2,
+"tap": "017,021,037"
+},
+{
+"ma": "BBC-026",
+"nhom": "Bối cảnh",
+"con": "Bối cảnh dựng riêng theo tập",
+"ten": "Quán phở mẹ",
+"dot": 1,
+"tap": "004,034,084"
+},
+{
+"ma": "BBC-027",
+"nhom": "Bối cảnh",
+"con": "Bối cảnh dựng riêng theo tập",
+"ten": "Lò bánh mì nhỏ",
+"dot": 2,
+"tap": "024"
+},
+{
+"ma": "BBC-028",
+"nhom": "Bối cảnh",
+"con": "Bối cảnh dựng riêng theo tập",
+"ten": "Quầy nước trân châu",
+"dot": 3,
+"tap": "054"
+},
+{
+"ma": "BBC-029",
+"nhom": "Bối cảnh",
+"con": "Bối cảnh dựng riêng theo tập",
+"ten": "Tiệm tóc",
+"dot": 3,
+"tap": "057"
+},
+{
+"ma": "BBC-030",
+"nhom": "Bối cảnh",
+"con": "Bối cảnh dựng riêng theo tập",
+"ten": "Công viên ven hồ",
+"dot": 2,
+"tap": "011,047"
+},
+{
+"ma": "BBC-031",
+"nhom": "Bối cảnh",
+"con": "Bối cảnh dựng riêng theo tập",
+"ten": "Hồ vịt",
+"dot": 2,
+"tap": "015,094"
+},
+{
+"ma": "BBC-032",
+"nhom": "Bối cảnh",
+"con": "Bối cảnh dựng riêng theo tập",
+"ten": "Bãi biển tí hon",
+"dot": 3,
+"tap": "061"
+},
+{
+"ma": "BBC-033",
+"nhom": "Bối cảnh",
+"con": "Bối cảnh dựng riêng theo tập",
+"ten": "Bể bơi giữa phố",
+"dot": 3,
+"tap": "094"
+},
+{
+"ma": "BBC-034",
+"nhom": "Bối cảnh",
+"con": "Bối cảnh dựng riêng theo tập",
+"ten": "Quảng trường hội làng",
+"dot": 3,
+"tap": "067,099"
+},
+{
+"ma": "BBC-035",
+"nhom": "Bối cảnh",
+"con": "Bối cảnh dựng riêng theo tập",
+"ten": "Sân khấu hội làng",
+"dot": 2,
+"tap": "031,071,077"
+},
+{
+"ma": "BBC-036",
+"nhom": "Bối cảnh",
+"con": "Bối cảnh dựng riêng theo tập",
+"ten": "Cầu gỗ làng",
+"dot": 3,
+"tap": "079"
+},
+{
+"ma": "BBC-037",
+"nhom": "Bối cảnh",
+"con": "Bối cảnh dựng riêng theo tập",
+"ten": "Lâu đài ma",
+"dot": 1,
+"tap": "009"
+},
+{
+"ma": "BBC-038",
+"nhom": "Bối cảnh",
+"con": "Bối cảnh dựng riêng theo tập",
+"ten": "Xưởng tiên trên mây",
+"dot": 2,
+"tap": "019,049"
+},
+{
+"ma": "BBC-039",
+"nhom": "Bối cảnh",
+"con": "Bối cảnh dựng riêng theo tập",
+"ten": "Cung vua",
+"dot": 2,
+"tap": "029,039,079,099"
+},
+{
+"ma": "BBC-040",
+"nhom": "Bối cảnh",
+"con": "Bối cảnh dựng riêng theo tập",
+"ten": "Cổng lâu đài",
+"dot": 3,
+"tap": "059"
+},
+{
+"ma": "BBC-041",
+"nhom": "Bối cảnh",
+"con": "Bối cảnh dựng riêng theo tập",
+"ten": "Bếp hoàng gia",
+"dot": 3,
+"tap": "069"
+},
+{
+"ma": "BBC-042",
+"nhom": "Bối cảnh",
+"con": "Bối cảnh dựng riêng theo tập",
+"ten": "Rừng tượng và cáo",
+"dot": 3,
+"tap": "085,089"
+},
+{
+"ma": "BBC-043",
+"nhom": "Bối cảnh",
+"con": "Bối cảnh dựng riêng theo tập",
+"ten": "Trạm thiết bị sao Hỏa",
+"dot": 1,
+"tap": "010,040,090"
+},
+{
+"ma": "BBC-044",
+"nhom": "Bối cảnh",
+"con": "Bối cảnh dựng riêng theo tập",
+"ten": "Kho hàng Mặt Trăng",
+"dot": 2,
+"tap": "020"
+},
+{
+"ma": "BBC-045",
+"nhom": "Bối cảnh",
+"con": "Bối cảnh dựng riêng theo tập",
+"ten": "Chợ vũ trụ kiêm nhà hàng",
+"dot": 2,
+"tap": "030,060"
+},
+{
+"ma": "BBC-046",
+"nhom": "Bối cảnh",
+"con": "Bối cảnh dựng riêng theo tập",
+"ten": "Phòng thí nghiệm trọng lực",
+"dot": 2,
+"tap": "050,070,080"
+},
+{
+"ma": "BSC-001",
+"nhom": "Đồ nền và nội thất",
+"con": "Trường học",
+"ten": "Bàn liền ghế bo",
+"dot": 1,
+"tap": "003,013,053"
+},
+{
+"ma": "BSC-002",
+"nhom": "Đồ nền và nội thất",
+"con": "Trường học",
+"ten": "Bàn giáo viên ngăn trượt",
+"dot": 2,
+"tap": "023,033"
+},
+{
+"ma": "BSC-003",
+"nhom": "Đồ nền và nội thất",
+"con": "Trường học",
+"ten": "Bảng phấn có viền màu",
+"dot": 3,
+"tap": "083"
+},
+{
+"ma": "BSC-004",
+"nhom": "Đồ nền và nội thất",
+"con": "Trường học",
+"ten": "Bảng thông báo nam châm",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BSC-005",
+"nhom": "Đồ nền và nội thất",
+"con": "Trường học",
+"ten": "Quạt trần ba cánh",
+"dot": 1,
+"tap": "003"
+},
+{
+"ma": "BSC-006",
+"nhom": "Đồ nền và nội thất",
+"con": "Trường học",
+"ten": "Cổng trường gạch mosaic",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BSC-007",
+"nhom": "Đồ nền và nội thất",
+"con": "Trường học",
+"ten": "Giá tranh học sinh",
+"dot": 2,
+"tap": "011"
+},
+{
+"ma": "BSC-008",
+"nhom": "Đồ nền và nội thất",
+"con": "Trường học",
+"ten": "Tủ hồ sơ điểm danh",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BSC-009",
+"nhom": "Đồ nền và nội thất",
+"con": "Trường học",
+"ten": "Thềm cầu thang",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BSC-010",
+"nhom": "Đồ nền và nội thất",
+"con": "Trường học",
+"ten": "Cửa lớp ô kính",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BSC-011",
+"nhom": "Đồ nền và nội thất",
+"con": "Trường học",
+"ten": "Căng tin quầy thấp",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BSC-012",
+"nhom": "Đồ nền và nội thất",
+"con": "Nhà và gia đình",
+"ten": "Sofa chân hộp",
+"dot": 2,
+"tap": "022,036,061"
+},
+{
+"ma": "BSC-013",
+"nhom": "Đồ nền và nội thất",
+"con": "Nhà và gia đình",
+"ten": "Bàn trà có ngăn",
+"dot": 2,
+"tap": "012,062"
+},
+{
+"ma": "BSC-014",
+"nhom": "Đồ nền và nội thất",
+"con": "Nhà và gia đình",
+"ten": "Kệ tivi",
+"dot": 2,
+"tap": "042,072,092"
+},
+{
+"ma": "BSC-015",
+"nhom": "Đồ nền và nội thất",
+"con": "Nhà và gia đình",
+"ten": "Bộ rèm hai lớp",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BSC-016",
+"nhom": "Đồ nền và nội thất",
+"con": "Nhà và gia đình",
+"ten": "Kệ ảnh gia đình",
+"dot": 1,
+"tap": "002,052"
+},
+{
+"ma": "BSC-017",
+"nhom": "Đồ nền và nội thất",
+"con": "Nhà và gia đình",
+"ten": "Giường khối có đầu cong",
+"dot": 2,
+"tap": "032,082"
+},
+{
+"ma": "BSC-018",
+"nhom": "Đồ nền và nội thất",
+"con": "Nhà và gia đình",
+"ten": "Tủ áo hai ngăn",
+"dot": 2,
+"tap": "030"
+},
+{
+"ma": "BSC-019",
+"nhom": "Đồ nền và nội thất",
+"con": "Nhà và gia đình",
+"ten": "Bàn ăn bốn chỗ",
+"dot": 3,
+"tap": "062"
+},
+{
+"ma": "BSC-020",
+"nhom": "Đồ nền và nội thất",
+"con": "Nhà và gia đình",
+"ten": "Bếp và chạn liền",
+"dot": 2,
+"tap": "044"
+},
+{
+"ma": "BSC-021",
+"nhom": "Đồ nền và nội thất",
+"con": "Nhà và gia đình",
+"ten": "Giàn phơi chữ A",
+"dot": 2,
+"tap": "022"
+},
+{
+"ma": "BSC-022",
+"nhom": "Đồ nền và nội thất",
+"con": "Nhà và gia đình",
+"ten": "Chạn rau ngoài vườn",
+"dot": 3,
+"tap": "096"
+},
+{
+"ma": "BSC-023",
+"nhom": "Đồ nền và nội thất",
+"con": "Thời trang và diễn",
+"ten": "Gương toàn thân đèn tròn",
+"dot": 3,
+"tap": "051"
+},
+{
+"ma": "BSC-024",
+"nhom": "Đồ nền và nội thất",
+"con": "Thời trang và diễn",
+"ten": "Giá treo váy",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BSC-025",
+"nhom": "Đồ nền và nội thất",
+"con": "Thời trang và diễn",
+"ten": "Manocanh khối",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BSC-026",
+"nhom": "Đồ nền và nội thất",
+"con": "Thời trang và diễn",
+"ten": "Sàn catwalk ngắn",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BSC-027",
+"nhom": "Đồ nền và nội thất",
+"con": "Thời trang và diễn",
+"ten": "Bàn phối phụ kiện",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BSC-028",
+"nhom": "Đồ nền và nội thất",
+"con": "Thời trang và diễn",
+"ten": "Tủ hộp nơ",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BSC-029",
+"nhom": "Đồ nền và nội thất",
+"con": "Thời trang và diễn",
+"ten": "Bục diễn thời trang",
+"dot": 3,
+"tap": "067"
+},
+{
+"ma": "BSC-030",
+"nhom": "Đồ nền và nội thất",
+"con": "Thời trang và diễn",
+"ten": "Rèm cánh gà",
+"dot": 2,
+"tap": "031,071"
+},
+{
+"ma": "BSC-031",
+"nhom": "Đồ nền và nội thất",
+"con": "Thời trang và diễn",
+"ten": "Hàng ghế khán giả",
+"dot": 1,
+"tap": "001,091"
+},
+{
+"ma": "BSC-032",
+"nhom": "Đồ nền và nội thất",
+"con": "Thời trang và diễn",
+"ten": "Giàn đèn phòng diễn",
+"dot": 3,
+"tap": "095,098"
+},
+{
+"ma": "BSC-033",
+"nhom": "Đồ nền và nội thất",
+"con": "Thời trang và diễn",
+"ten": "Bàn giám khảo",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BSC-034",
+"nhom": "Đồ nền và nội thất",
+"con": "Đồ ăn",
+"ten": "Quầy phở khung gỗ",
+"dot": 1,
+"tap": "004"
+},
+{
+"ma": "BSC-035",
+"nhom": "Đồ nền và nội thất",
+"con": "Đồ ăn",
+"ten": "Nồi nước dùng thân lùn",
+"dot": 1,
+"tap": "004"
+},
+{
+"ma": "BSC-036",
+"nhom": "Đồ nền và nội thất",
+"con": "Đồ ăn",
+"ten": "Bếp hơi bảo ôn",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BSC-037",
+"nhom": "Đồ nền và nội thất",
+"con": "Đồ ăn",
+"ten": "Bàn ghế quán dạng module",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BSC-038",
+"nhom": "Đồ nền và nội thất",
+"con": "Đồ ăn",
+"ten": "Lò nướng bánh có mặt kính",
+"dot": 2,
+"tap": "024"
+},
+{
+"ma": "BSC-039",
+"nhom": "Đồ nền và nội thất",
+"con": "Đồ ăn",
+"ten": "Kệ bánh nóng",
+"dot": 2,
+"tap": "024"
+},
+{
+"ma": "BSC-040",
+"nhom": "Đồ nền và nội thất",
+"con": "Đồ ăn",
+"ten": "Tủ kem nắp trong",
+"dot": 3,
+"tap": "074"
+},
+{
+"ma": "BSC-041",
+"nhom": "Đồ nền và nội thất",
+"con": "Đồ ăn",
+"ten": "Máy ép ly",
+"dot": 3,
+"tap": "054"
+},
+{
+"ma": "BSC-042",
+"nhom": "Đồ nền và nội thất",
+"con": "Đồ ăn",
+"ten": "Khay gia vị ngăn màu",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BSC-043",
+"nhom": "Đồ nền và nội thất",
+"con": "Đồ ăn",
+"ten": "Bảng thực đơn thay chữ",
+"dot": 2,
+"tap": "034,084"
+},
+{
+"ma": "BSC-044",
+"nhom": "Đồ nền và nội thất",
+"con": "Đồ ăn",
+"ten": "Xe đẩy đồ ăn",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BSC-045",
+"nhom": "Đồ nền và nội thất",
+"con": "Động vật và thiên nhiên",
+"ten": "Chuồng gà lưới rộng",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BSC-046",
+"nhom": "Đồ nền và nội thất",
+"con": "Động vật và thiên nhiên",
+"ten": "Nhà mèo khối hai tầng",
+"dot": 1,
+"tap": "005"
+},
+{
+"ma": "BSC-047",
+"nhom": "Đồ nền và nội thất",
+"con": "Động vật và thiên nhiên",
+"ten": "Khay thức ăn thú",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BSC-048",
+"nhom": "Đồ nền và nội thất",
+"con": "Động vật và thiên nhiên",
+"ten": "Bể cá cong",
+"dot": 2,
+"tap": "035"
+},
+{
+"ma": "BSC-049",
+"nhom": "Đồ nền và nội thất",
+"con": "Động vật và thiên nhiên",
+"ten": "Hàng rào vườn thỏ",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BSC-050",
+"nhom": "Đồ nền và nội thất",
+"con": "Động vật và thiên nhiên",
+"ten": "Tổ chim nhỏ",
+"dot": 2,
+"tap": "045"
+},
+{
+"ma": "BSC-051",
+"nhom": "Đồ nền và nội thất",
+"con": "Động vật và thiên nhiên",
+"ten": "Bờ ao khối thấp",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BSC-052",
+"nhom": "Đồ nền và nội thất",
+"con": "Động vật và thiên nhiên",
+"ten": "Lối mòn đá",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BSC-053",
+"nhom": "Đồ nền và nội thất",
+"con": "Động vật và thiên nhiên",
+"ten": "Gốc cây nhỏ",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BSC-054",
+"nhom": "Đồ nền và nội thất",
+"con": "Động vật và thiên nhiên",
+"ten": "Bụi cỏ có tầng",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BSC-055",
+"nhom": "Đồ nền và nội thất",
+"con": "Động vật và thiên nhiên",
+"ten": "Cây hoa vườn bo",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BSC-056",
+"nhom": "Đồ nền và nội thất",
+"con": "Thi đấu",
+"ten": "Khung thành có lưới",
+"dot": 1,
+"tap": "008"
+},
+{
+"ma": "BSC-057",
+"nhom": "Đồ nền và nội thất",
+"con": "Thi đấu",
+"ten": "Khán đài bậc gọn",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BSC-058",
+"nhom": "Đồ nền và nội thất",
+"con": "Thi đấu",
+"ten": "Bảng điểm xoay",
+"dot": 1,
+"tap": "008,048"
+},
+{
+"ma": "BSC-059",
+"nhom": "Đồ nền và nội thất",
+"con": "Thi đấu",
+"ten": "Hố nhảy xa",
+"dot": 3,
+"tap": "058"
+},
+{
+"ma": "BSC-060",
+"nhom": "Đồ nền và nội thất",
+"con": "Thi đấu",
+"ten": "Vạch đường đua module",
+"dot": 2,
+"tap": "038"
+},
+{
+"ma": "BSC-061",
+"nhom": "Đồ nền và nội thất",
+"con": "Thi đấu",
+"ten": "Băng ghế đội dự bị",
+"dot": 2,
+"tap": "018"
+},
+{
+"ma": "BSC-062",
+"nhom": "Đồ nền và nội thất",
+"con": "Thi đấu",
+"ten": "Lưới cầu lông",
+"dot": 3,
+"tap": "068"
+},
+{
+"ma": "BSC-063",
+"nhom": "Đồ nền và nội thất",
+"con": "Thi đấu",
+"ten": "Bàn cờ giải đấu",
+"dot": 2,
+"tap": "028"
+},
+{
+"ma": "BSC-064",
+"nhom": "Đồ nền và nội thất",
+"con": "Thi đấu",
+"ten": "Bục nhận giải",
+"dot": 3,
+"tap": "088"
+},
+{
+"ma": "BSC-065",
+"nhom": "Đồ nền và nội thất",
+"con": "Thi đấu",
+"ten": "Hai cọc kéo co",
+"dot": 3,
+"tap": "078"
+},
+{
+"ma": "BSC-066",
+"nhom": "Đồ nền và nội thất",
+"con": "Thi đấu",
+"ten": "Vạch xuất phát",
+"dot": 3,
+"tap": "065"
+},
+{
+"ma": "BSC-067",
+"nhom": "Đồ nền và nội thất",
+"con": "Công nghệ",
+"ten": "Bàn máy tính có mặt trượt",
+"dot": 1,
+"tap": "006,056"
+},
+{
+"ma": "BSC-068",
+"nhom": "Đồ nền và nội thất",
+"con": "Công nghệ",
+"ten": "Ghế xoay bánh thấp",
+"dot": 3,
+"tap": "056"
+},
+{
+"ma": "BSC-069",
+"nhom": "Đồ nền và nội thất",
+"con": "Công nghệ",
+"ten": "Tủ đồ thông minh",
+"dot": 3,
+"tap": "086"
+},
+{
+"ma": "BSC-070",
+"nhom": "Đồ nền và nội thất",
+"con": "Công nghệ",
+"ten": "Đế sạc",
+"dot": 2,
+"tap": "016"
+},
+{
+"ma": "BSC-071",
+"nhom": "Đồ nền và nội thất",
+"con": "Công nghệ",
+"ten": "Màn hình hiển thị lớn",
+"dot": 3,
+"tap": "072,092"
+},
+{
+"ma": "BSC-072",
+"nhom": "Đồ nền và nội thất",
+"con": "Công nghệ",
+"ten": "Kệ thiết bị",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BSC-073",
+"nhom": "Đồ nền và nội thất",
+"con": "Công nghệ",
+"ten": "Router đèn nhấp nháy",
+"dot": 2,
+"tap": "036,066"
+},
+{
+"ma": "BSC-074",
+"nhom": "Đồ nền và nội thất",
+"con": "Công nghệ",
+"ten": "Camera lớp học",
+"dot": 2,
+"tap": "046"
+},
+{
+"ma": "BSC-075",
+"nhom": "Đồ nền và nội thất",
+"con": "Công nghệ",
+"ten": "Bàn in mô hình",
+"dot": 3,
+"tap": "076"
+},
+{
+"ma": "BSC-076",
+"nhom": "Đồ nền và nội thất",
+"con": "Công nghệ",
+"ten": "Loa hội nghị",
+"dot": 3,
+"tap": "066,077"
+},
+{
+"ma": "BSC-077",
+"nhom": "Đồ nền và nội thất",
+"con": "Công nghệ",
+"ten": "Giá dây điện",
+"dot": 3,
+"tap": "100"
+},
+{
+"ma": "BSC-078",
+"nhom": "Đồ nền và nội thất",
+"con": "Phố xá",
+"ten": "Sạp rau mái vải",
+"dot": 2,
+"tap": "017,037"
+},
+{
+"ma": "BSC-079",
+"nhom": "Đồ nền và nội thất",
+"con": "Phố xá",
+"ten": "Giỏ trưng quả",
+"dot": 2,
+"tap": "017"
+},
+{
+"ma": "BSC-080",
+"nhom": "Đồ nền và nội thất",
+"con": "Phố xá",
+"ten": "Sạp cá thùng thấp",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BSC-081",
+"nhom": "Đồ nền và nội thất",
+"con": "Phố xá",
+"ten": "Ghế đá cong",
+"dot": 2,
+"tap": "047,085"
+},
+{
+"ma": "BSC-082",
+"nhom": "Đồ nền và nội thất",
+"con": "Phố xá",
+"ten": "Cột mốc xoay",
+"dot": 3,
+"tap": "097"
+},
+{
+"ma": "BSC-083",
+"nhom": "Đồ nền và nội thất",
+"con": "Phố xá",
+"ten": "Hộp đèn giao thông",
+"dot": 2,
+"tap": "027"
+},
+{
+"ma": "BSC-084",
+"nhom": "Đồ nền và nội thất",
+"con": "Phố xá",
+"ten": "Vạch qua phố module",
+"dot": 2,
+"tap": "027"
+},
+{
+"ma": "BSC-085",
+"nhom": "Đồ nền và nội thất",
+"con": "Phố xá",
+"ten": "Biển ga nhỏ",
+"dot": 1,
+"tap": "007"
+},
+{
+"ma": "BSC-086",
+"nhom": "Đồ nền và nội thất",
+"con": "Phố xá",
+"ten": "Trạm đón xe mái nhẹ",
+"dot": 3,
+"tap": "087"
+},
+{
+"ma": "BSC-087",
+"nhom": "Đồ nền và nội thất",
+"con": "Phố xá",
+"ten": "Ki-ốt tiệm tóc",
+"dot": 3,
+"tap": "057"
+},
+{
+"ma": "BSC-088",
+"nhom": "Đồ nền và nội thất",
+"con": "Phố xá",
+"ten": "Lối dốc công cộng",
+"dot": 1,
+"tap": "007"
+},
+{
+"ma": "BSC-089",
+"nhom": "Đồ nền và nội thất",
+"con": "Cổ tích",
+"ten": "Ngai vàng bo viền",
+"dot": 2,
+"tap": "039,079"
+},
+{
+"ma": "BSC-090",
+"nhom": "Đồ nền và nội thất",
+"con": "Cổ tích",
+"ten": "Cổng cung vua",
+"dot": 2,
+"tap": "039,059"
+},
+{
+"ma": "BSC-091",
+"nhom": "Đồ nền và nội thất",
+"con": "Cổ tích",
+"ten": "Cột cung vân khối",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BSC-092",
+"nhom": "Đồ nền và nội thất",
+"con": "Cổ tích",
+"ten": "Lối đi lâu đài",
+"dot": 1,
+"tap": "009"
+},
+{
+"ma": "BSC-093",
+"nhom": "Đồ nền và nội thất",
+"con": "Cổ tích",
+"ten": "Giá kho váy",
+"dot": 2,
+"tap": "029"
+},
+{
+"ma": "BSC-094",
+"nhom": "Đồ nền và nội thất",
+"con": "Cổ tích",
+"ten": "Giàn đèn phép",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BSC-095",
+"nhom": "Đồ nền và nội thất",
+"con": "Cổ tích",
+"ten": "Quầy phát số thần đèn",
+"dot": 2,
+"tap": "049"
+},
+{
+"ma": "BSC-096",
+"nhom": "Đồ nền và nội thất",
+"con": "Cổ tích",
+"ten": "Kệ cổ vật",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BSC-097",
+"nhom": "Đồ nền và nội thất",
+"con": "Cổ tích",
+"ten": "Bệ tượng",
+"dot": 3,
+"tap": "089"
+},
+{
+"ma": "BSC-098",
+"nhom": "Đồ nền và nội thất",
+"con": "Cổ tích",
+"ten": "Cầu ghép khối",
+"dot": 3,
+"tap": "079"
+},
+{
+"ma": "BSC-099",
+"nhom": "Đồ nền và nội thất",
+"con": "Cổ tích",
+"ten": "Bếp cung kiểu gạch",
+"dot": 3,
+"tap": "069"
+},
+{
+"ma": "BSC-100",
+"nhom": "Đồ nền và nội thất",
+"con": "Vũ trụ",
+"ten": "Cửa trạm bát giác",
+"dot": 3,
+"tap": "090"
+},
+{
+"ma": "BSC-101",
+"nhom": "Đồ nền và nội thất",
+"con": "Vũ trụ",
+"ten": "Cụm console màu",
+"dot": 3,
+"tap": "070,080"
+},
+{
+"ma": "BSC-102",
+"nhom": "Đồ nền và nội thất",
+"con": "Vũ trụ",
+"ten": "Ghế trạm có đai",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BSC-103",
+"nhom": "Đồ nền và nội thất",
+"con": "Vũ trụ",
+"ten": "Bàn chuyển hàng",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BSC-104",
+"nhom": "Đồ nền và nội thất",
+"con": "Vũ trụ",
+"ten": "Kệ kiện từ tính",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BSC-105",
+"nhom": "Đồ nền và nội thất",
+"con": "Vũ trụ",
+"ten": "Sàn lưới trọng lực",
+"dot": 2,
+"tap": "050"
+},
+{
+"ma": "BSC-106",
+"nhom": "Đồ nền và nội thất",
+"con": "Vũ trụ",
+"ten": "Cửa kho khí nén",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BSC-107",
+"nhom": "Đồ nền và nội thất",
+"con": "Vũ trụ",
+"ten": "Vách kính hành tinh",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BSC-108",
+"nhom": "Đồ nền và nội thất",
+"con": "Vũ trụ",
+"ten": "Quầy chợ ngoài hành tinh",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BSC-109",
+"nhom": "Đồ nền và nội thất",
+"con": "Vũ trụ",
+"ten": "Bục điều khiển robot",
+"dot": 2,
+"tap": "040"
+},
+{
+"ma": "BSC-110",
+"nhom": "Đồ nền và nội thất",
+"con": "Vũ trụ",
+"ten": "Cổng kiểm tra thiết bị",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BDC-001",
+"nhom": "Đạo cụ cầm tay",
+"con": "Trường và thủ công",
+"ten": "Tờ đề rời",
+"dot": 2,
+"tap": "013,033,063,083,093"
+},
+{
+"ma": "BDC-002",
+"nhom": "Đạo cụ cầm tay",
+"con": "Trường và thủ công",
+"ten": "Vở ô ly",
+"dot": 2,
+"tap": "033,053,093"
+},
+{
+"ma": "BDC-003",
+"nhom": "Đạo cụ cầm tay",
+"con": "Trường và thủ công",
+"ten": "Viên phấn",
+"dot": 2,
+"tap": "047,063"
+},
+{
+"ma": "BDC-004",
+"nhom": "Đạo cụ cầm tay",
+"con": "Trường và thủ công",
+"ten": "Bút chì",
+"dot": 3,
+"tap": "089"
+},
+{
+"ma": "BDC-005",
+"nhom": "Đạo cụ cầm tay",
+"con": "Trường và thủ công",
+"ten": "Cục tẩy",
+"dot": 3,
+"tap": "073"
+},
+{
+"ma": "BDC-006",
+"nhom": "Đạo cụ cầm tay",
+"con": "Trường và thủ công",
+"ten": "Hộp màu",
+"dot": 3,
+"tap": "070,089"
+},
+{
+"ma": "BDC-007",
+"nhom": "Đạo cụ cầm tay",
+"con": "Trường và thủ công",
+"ten": "Tờ sơ đồ giấy",
+"dot": 2,
+"tap": "027,043,050,073,094,097"
+},
+{
+"ma": "BDC-008",
+"nhom": "Đạo cụ cầm tay",
+"con": "Trường và thủ công",
+"ten": "Thẻ tên",
+"dot": 1,
+"tap": "003,010,025,039,041,085,095"
+},
+{
+"ma": "BDC-009",
+"nhom": "Đạo cụ cầm tay",
+"con": "Trường và thủ công",
+"ten": "Giấy in cuộn",
+"dot": 2,
+"tap": "013"
+},
+{
+"ma": "BDC-010",
+"nhom": "Đạo cụ cầm tay",
+"con": "Trường và thủ công",
+"ten": "Thước thẳng",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BDC-011",
+"nhom": "Đạo cụ cầm tay",
+"con": "Trường và thủ công",
+"ten": "Bảng con",
+"dot": 2,
+"tap": "023,050,059,079"
+},
+{
+"ma": "BDC-012",
+"nhom": "Đạo cụ cầm tay",
+"con": "Trường và thủ công",
+"ten": "Bìa cứng gấp",
+"dot": 2,
+"tap": "030,073,076,082,088"
+},
+{
+"ma": "BDC-013",
+"nhom": "Đạo cụ cầm tay",
+"con": "Trường và thủ công",
+"ten": "Bút dạ",
+"dot": 2,
+"tap": "043,084"
+},
+{
+"ma": "BDC-014",
+"nhom": "Đạo cụ cầm tay",
+"con": "Trường và thủ công",
+"ten": "Kẹp giấy",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BDC-015",
+"nhom": "Đạo cụ cầm tay",
+"con": "Trường và thủ công",
+"ten": "Thẻ số",
+"dot": 1,
+"tap": "007,019,023,042,044,049,059,063,074,077,087"
+},
+{
+"ma": "BDC-016",
+"nhom": "Đạo cụ cầm tay",
+"con": "Nhà và thời trang",
+"ten": "Kính lão",
+"dot": 1,
+"tap": "002"
+},
+{
+"ma": "BDC-017",
+"nhom": "Đạo cụ cầm tay",
+"con": "Nhà và thời trang",
+"ten": "Điều khiển tivi",
+"dot": 2,
+"tap": "012,092"
+},
+{
+"ma": "BDC-018",
+"nhom": "Đạo cụ cầm tay",
+"con": "Nhà và thời trang",
+"ten": "Thìa",
+"dot": 2,
+"tap": "014,064"
+},
+{
+"ma": "BDC-019",
+"nhom": "Đạo cụ cầm tay",
+"con": "Nhà và thời trang",
+"ten": "Chăn",
+"dot": 3,
+"tap": "082"
+},
+{
+"ma": "BDC-020",
+"nhom": "Đạo cụ cầm tay",
+"con": "Nhà và thời trang",
+"ten": "Mũ đi biển",
+"dot": 3,
+"tap": "061"
+},
+{
+"ma": "BDC-021",
+"nhom": "Đạo cụ cầm tay",
+"con": "Nhà và thời trang",
+"ten": "Nơ tóc lớn",
+"dot": 1,
+"tap": "010,011,046,080"
+},
+{
+"ma": "BDC-022",
+"nhom": "Đạo cụ cầm tay",
+"con": "Nhà và thời trang",
+"ten": "Ruy băng",
+"dot": 1,
+"tap": "001,078,091"
+},
+{
+"ma": "BDC-023",
+"nhom": "Đạo cụ cầm tay",
+"con": "Nhà và thời trang",
+"ten": "Khăn tay",
+"dot": 1,
+"tap": "009,071"
+},
+{
+"ma": "BDC-024",
+"nhom": "Đạo cụ cầm tay",
+"con": "Nhà và thời trang",
+"ten": "Túi xách mẫu",
+"dot": 3,
+"tap": "081"
+},
+{
+"ma": "BDC-025",
+"nhom": "Đạo cụ cầm tay",
+"con": "Nhà và thời trang",
+"ten": "Chiếc tất",
+"dot": 2,
+"tap": "040,051"
+},
+{
+"ma": "BDC-026",
+"nhom": "Đạo cụ cầm tay",
+"con": "Nhà và thời trang",
+"ten": "Áo khoác trơn",
+"dot": 2,
+"tap": "021,022"
+},
+{
+"ma": "BDC-027",
+"nhom": "Đạo cụ cầm tay",
+"con": "Nhà và thời trang",
+"ten": "Vé giấy",
+"dot": 1,
+"tap": "005,032,035,042"
+},
+{
+"ma": "BDC-028",
+"nhom": "Đạo cụ cầm tay",
+"con": "Nhà và thời trang",
+"ten": "Hộp quần áo",
+"dot": 3,
+"tap": "086"
+},
+{
+"ma": "BDC-029",
+"nhom": "Đạo cụ cầm tay",
+"con": "Nhà và thời trang",
+"ten": "Ảnh in",
+"dot": 3,
+"tap": "052,057"
+},
+{
+"ma": "BDC-030",
+"nhom": "Đạo cụ cầm tay",
+"con": "Nhà và thời trang",
+"ten": "Khay trà",
+"dot": 2,
+"tap": "049,062"
+},
+{
+"ma": "BDC-031",
+"nhom": "Đạo cụ cầm tay",
+"con": "Đồ ăn và chăn nuôi",
+"ten": "Tô phở",
+"dot": 1,
+"tap": "004,026"
+},
+{
+"ma": "BDC-032",
+"nhom": "Đạo cụ cầm tay",
+"con": "Đồ ăn và chăn nuôi",
+"ten": "Ổ bánh mì",
+"dot": 2,
+"tap": "024,060,076"
+},
+{
+"ma": "BDC-033",
+"nhom": "Đạo cụ cầm tay",
+"con": "Đồ ăn và chăn nuôi",
+"ten": "Lòng đỏ trứng",
+"dot": 2,
+"tap": "014"
+},
+{
+"ma": "BDC-034",
+"nhom": "Đạo cụ cầm tay",
+"con": "Đồ ăn và chăn nuôi",
+"ten": "Tô bún",
+"dot": 2,
+"tap": "034"
+},
+{
+"ma": "BDC-035",
+"nhom": "Đạo cụ cầm tay",
+"con": "Đồ ăn và chăn nuôi",
+"ten": "Hạt cơm",
+"dot": 2,
+"tap": "044"
+},
+{
+"ma": "BDC-036",
+"nhom": "Đạo cụ cầm tay",
+"con": "Đồ ăn và chăn nuôi",
+"ten": "Ly sữa",
+"dot": 2,
+"tap": "014"
+},
+{
+"ma": "BDC-037",
+"nhom": "Đạo cụ cầm tay",
+"con": "Đồ ăn và chăn nuôi",
+"ten": "Ống hút",
+"dot": 3,
+"tap": "054"
+},
+{
+"ma": "BDC-038",
+"nhom": "Đạo cụ cầm tay",
+"con": "Đồ ăn và chăn nuôi",
+"ten": "Viên trân châu",
+"dot": 3,
+"tap": "054"
+},
+{
+"ma": "BDC-039",
+"nhom": "Đạo cụ cầm tay",
+"con": "Đồ ăn và chăn nuôi",
+"ten": "Đĩa bánh",
+"dot": 3,
+"tap": "060,064,074,084"
+},
+{
+"ma": "BDC-040",
+"nhom": "Đạo cụ cầm tay",
+"con": "Đồ ăn và chăn nuôi",
+"ten": "Que kem",
+"dot": 3,
+"tap": "094"
+},
+{
+"ma": "BDC-041",
+"nhom": "Đạo cụ cầm tay",
+"con": "Đồ ăn và chăn nuôi",
+"ten": "Cà rốt",
+"dot": 3,
+"tap": "055"
+},
+{
+"ma": "BDC-042",
+"nhom": "Đạo cụ cầm tay",
+"con": "Đồ ăn và chăn nuôi",
+"ten": "Quả trứng",
+"dot": 3,
+"tap": "075"
+},
+{
+"ma": "BDC-043",
+"nhom": "Đạo cụ cầm tay",
+"con": "Đồ ăn và chăn nuôi",
+"ten": "Con cá đồ chơi",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BDC-044",
+"nhom": "Đạo cụ cầm tay",
+"con": "Đồ ăn và chăn nuôi",
+"ten": "Bó rau",
+"dot": 2,
+"tap": "017,021,037,096"
+},
+{
+"ma": "BDC-045",
+"nhom": "Đạo cụ cầm tay",
+"con": "Đồ ăn và chăn nuôi",
+"ten": "Miếng chanh",
+"dot": 3,
+"tap": "086"
+},
+{
+"ma": "BDC-046",
+"nhom": "Đạo cụ cầm tay",
+"con": "Thể thao và đường phố",
+"ten": "Quả bóng đá",
+"dot": 1,
+"tap": "008"
+},
+{
+"ma": "BDC-047",
+"nhom": "Đạo cụ cầm tay",
+"con": "Thể thao và đường phố",
+"ten": "Còi thể thao",
+"dot": 2,
+"tap": "048,065,077"
+},
+{
+"ma": "BDC-048",
+"nhom": "Đạo cụ cầm tay",
+"con": "Thể thao và đường phố",
+"ten": "Cờ cổ vũ",
+"dot": 2,
+"tap": "018,038"
+},
+{
+"ma": "BDC-049",
+"nhom": "Đạo cụ cầm tay",
+"con": "Thể thao và đường phố",
+"ten": "Ô che nắng",
+"dot": 3,
+"tap": "058,067"
+},
+{
+"ma": "BDC-050",
+"nhom": "Đạo cụ cầm tay",
+"con": "Thể thao và đường phố",
+"ten": "Dây kéo co",
+"dot": 3,
+"tap": "078"
+},
+{
+"ma": "BDC-051",
+"nhom": "Đạo cụ cầm tay",
+"con": "Thể thao và đường phố",
+"ten": "Vợt cầu lông",
+"dot": 3,
+"tap": "068"
+},
+{
+"ma": "BDC-052",
+"nhom": "Đạo cụ cầm tay",
+"con": "Thể thao và đường phố",
+"ten": "Quả cầu lông",
+"dot": 3,
+"tap": "068"
+},
+{
+"ma": "BDC-053",
+"nhom": "Đạo cụ cầm tay",
+"con": "Thể thao và đường phố",
+"ten": "Cúp khối",
+"dot": 3,
+"tap": "081,088"
+},
+{
+"ma": "BDC-054",
+"nhom": "Đạo cụ cầm tay",
+"con": "Thể thao và đường phố",
+"ten": "Quân cờ bộ",
+"dot": 2,
+"tap": "028"
+},
+{
+"ma": "BDC-055",
+"nhom": "Đạo cụ cầm tay",
+"con": "Thể thao và đường phố",
+"ten": "Đồng hồ bấm giờ",
+"dot": 2,
+"tap": "028"
+},
+{
+"ma": "BDC-056",
+"nhom": "Đạo cụ cầm tay",
+"con": "Thể thao và đường phố",
+"ten": "Xe đạp nhỏ",
+"dot": 2,
+"tap": "038"
+},
+{
+"ma": "BDC-057",
+"nhom": "Đạo cụ cầm tay",
+"con": "Thể thao và đường phố",
+"ten": "Xe đẩy ghế",
+"dot": 2,
+"tap": "018"
+},
+{
+"ma": "BDC-058",
+"nhom": "Đạo cụ cầm tay",
+"con": "Thể thao và đường phố",
+"ten": "Thẻ đặt chỗ",
+"dot": 2,
+"tap": "047"
+},
+{
+"ma": "BDC-059",
+"nhom": "Đạo cụ cầm tay",
+"con": "Thể thao và đường phố",
+"ten": "Thước dây",
+"dot": 2,
+"tap": "037,058"
+},
+{
+"ma": "BDC-060",
+"nhom": "Đạo cụ cầm tay",
+"con": "Thể thao và đường phố",
+"ten": "Cọc hiệu",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BDC-061",
+"nhom": "Đạo cụ cầm tay",
+"con": "Công nghệ và cổ tích",
+"ten": "Điện thoại",
+"dot": 2,
+"tap": "016,026,036,066,072,080,096"
+},
+{
+"ma": "BDC-062",
+"nhom": "Đạo cụ cầm tay",
+"con": "Công nghệ và cổ tích",
+"ten": "Máy ảnh",
+"dot": 2,
+"tap": "041,046,052,057"
+},
+{
+"ma": "BDC-063",
+"nhom": "Đạo cụ cầm tay",
+"con": "Công nghệ và cổ tích",
+"ten": "Chuột máy tính",
+"dot": 1,
+"tap": "006,056"
+},
+{
+"ma": "BDC-064",
+"nhom": "Đạo cụ cầm tay",
+"con": "Công nghệ và cổ tích",
+"ten": "Dây sạc",
+"dot": 3,
+"tap": "100"
+},
+{
+"ma": "BDC-065",
+"nhom": "Đạo cụ cầm tay",
+"con": "Công nghệ và cổ tích",
+"ten": "Thẻ pin",
+"dot": 2,
+"tap": "016"
+},
+{
+"ma": "BDC-066",
+"nhom": "Đạo cụ cầm tay",
+"con": "Công nghệ và cổ tích",
+"ten": "Hộp kiện hàng",
+"dot": 1,
+"tap": "006,020,030,032,090"
+},
+{
+"ma": "BDC-067",
+"nhom": "Đạo cụ cầm tay",
+"con": "Công nghệ và cổ tích",
+"ten": "Vali",
+"dot": 2,
+"tap": "020"
+},
+{
+"ma": "BDC-068",
+"nhom": "Đạo cụ cầm tay",
+"con": "Công nghệ và cổ tích",
+"ten": "Thẻ mũi tên",
+"dot": 2,
+"tap": "020,045"
+},
+{
+"ma": "BDC-069",
+"nhom": "Đạo cụ cầm tay",
+"con": "Công nghệ và cổ tích",
+"ten": "Bút phép",
+"dot": 2,
+"tap": "019,069"
+},
+{
+"ma": "BDC-070",
+"nhom": "Đạo cụ cầm tay",
+"con": "Công nghệ và cổ tích",
+"ten": "Vương miện",
+"dot": 3,
+"tap": "099"
+},
+{
+"ma": "BDC-071",
+"nhom": "Đạo cụ cầm tay",
+"con": "Công nghệ và cổ tích",
+"ten": "Bi màu",
+"dot": 3,
+"tap": "070"
+},
+{
+"ma": "BDC-072",
+"nhom": "Đạo cụ cầm tay",
+"con": "Công nghệ và cổ tích",
+"ten": "Nồi canh",
+"dot": 3,
+"tap": "069"
+},
+{
+"ma": "BDC-073",
+"nhom": "Đạo cụ cầm tay",
+"con": "Công nghệ và cổ tích",
+"ten": "Mảnh gương",
+"dot": 3,
+"tap": "083"
+},
+{
+"ma": "BDC-074",
+"nhom": "Đạo cụ cầm tay",
+"con": "Công nghệ và cổ tích",
+"ten": "Giỏ hạt",
+"dot": 3,
+"tap": "055,099"
+},
+{
+"ma": "BDC-075",
+"nhom": "Đạo cụ cầm tay",
+"con": "Công nghệ và cổ tích",
+"ten": "Bưu thiếp",
+"dot": 3,
+"tap": "090"
+},
+{
+"ma": "BLU-001",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Rig dính lưng nam châm và tách khi đổi phụ kiện",
+"dot": 1,
+"tap": "001"
+},
+{
+"ma": "BLU-002",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Lớp phụ đề giọng ông do bà nhập",
+"dot": 1,
+"tap": "002"
+},
+{
+"ma": "BLU-003",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Điểm danh kích hoạt bàn ghế đứng và người đông cứng",
+"dot": 1,
+"tap": "003"
+},
+{
+"ma": "BLU-004",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Sợi phở kéo xuyên nhiều bàn co giãn",
+"dot": 1,
+"tap": "004"
+},
+{
+"ma": "BLU-005",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Bàn ký hợp đồng tuyển người cho mèo",
+"dot": 1,
+"tap": "005"
+},
+{
+"ma": "BLU-006",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Căn nhà ZIP bung bản sao từ hộp",
+"dot": 1,
+"tap": "006"
+},
+{
+"ma": "BLU-007",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Thang máy chạy ngang bám nút gọi",
+"dot": 1,
+"tap": "007"
+},
+{
+"ma": "BLU-008",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Quả bóng nhân đôi khi sút trượt",
+"dot": 1,
+"tap": "008"
+},
+{
+"ma": "BLU-009",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Ma chia đôi tỷ lệ theo giật mình và lớn theo vỗ tay",
+"dot": 1,
+"tap": "009"
+},
+{
+"ma": "BLU-010",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Huy hiệu nhận nhầm chức vụ trên áo",
+"dot": 1,
+"tap": "010"
+},
+{
+"ma": "BLU-011",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Nơ tóc đổi hướng luồng gió lá",
+"dot": 2,
+"tap": "011"
+},
+{
+"ma": "BLU-012",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Điều khiển bỏ qua đoạn và jump-cut hậu quả",
+"dot": 2,
+"tap": "012"
+},
+{
+"ma": "BLU-013",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Đề thi cuộn dài theo số tờ xin",
+"dot": 2,
+"tap": "013"
+},
+{
+"ma": "BLU-014",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Vòng lặp bữa sáng khi gõ lòng đỏ",
+"dot": 2,
+"tap": "014"
+},
+{
+"ma": "BLU-015",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Đàn vịt rẽ theo xi nhan mắt",
+"dot": 2,
+"tap": "015"
+},
+{
+"ma": "BLU-016",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Cơ thể khóa chuyển động theo pin",
+"dot": 2,
+"tap": "016"
+},
+{
+"ma": "BLU-017",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Hàng người xếp ngang biến thành vòng tròn",
+"dot": 2,
+"tap": "017"
+},
+{
+"ma": "BLU-018",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Ghế tính thành tích bằng ván nghiêng",
+"dot": 2,
+"tap": "018"
+},
+{
+"ma": "BLU-019",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Đũa thần kiểm tra chữ cái đầu",
+"dot": 2,
+"tap": "019"
+},
+{
+"ma": "BLU-020",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Kiện hàng chuyển trọng lực theo mũi tên",
+"dot": 2,
+"tap": "020"
+},
+{
+"ma": "BLU-021",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Cặp túi nối hai không gian trao tay",
+"dot": 2,
+"tap": "021"
+},
+{
+"ma": "BLU-022",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Nhà lật trái đảo tường và nội thất",
+"dot": 2,
+"tap": "022"
+},
+{
+"ma": "BLU-023",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Bục giảng trượt giữa các tiết học",
+"dot": 2,
+"tap": "023"
+},
+{
+"ma": "BLU-024",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Bánh mì kẹp cả phòng họp",
+"dot": 2,
+"tap": "024"
+},
+{
+"ma": "BLU-025",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Chữ không bay khỏi miệng vào miệng chó",
+"dot": 2,
+"tap": "025"
+},
+{
+"ma": "BLU-026",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Bộ gõ dấu biến hình gà và món ăn",
+"dot": 2,
+"tap": "026"
+},
+{
+"ma": "BLU-027",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Ô gạch tách khỏi vạch đi theo người",
+"dot": 2,
+"tap": "027"
+},
+{
+"ma": "BLU-028",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Quân cờ ngáp và tự nhảy ô nghỉ",
+"dot": 2,
+"tap": "028"
+},
+{
+"ma": "BLU-029",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Rồng nhận màu và ôm nhầm đồ",
+"dot": 2,
+"tap": "029"
+},
+{
+"ma": "BLU-030",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Khối không gian làm phòng dài thêm",
+"dot": 2,
+"tap": "030"
+},
+{
+"ma": "BLU-031",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Khóa kéo thay phông đường chân trời",
+"dot": 2,
+"tap": "031"
+},
+{
+"ma": "BLU-032",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Phòng ngủ hóa toa tàu nối ga bàn ăn",
+"dot": 2,
+"tap": "032"
+},
+{
+"ma": "BLU-033",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Mùi bài văn hiện hình qua làn hương",
+"dot": 2,
+"tap": "033"
+},
+{
+"ma": "BLU-034",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Bún thắt nút khi gọi món vòng vo",
+"dot": 2,
+"tap": "034"
+},
+{
+"ma": "BLU-035",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Bể cá ngược vai bán vé xem người",
+"dot": 2,
+"tap": "035"
+},
+{
+"ma": "BLU-036",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Robot hút bụi xóa vùng rồi hoàn nguyên",
+"dot": 2,
+"tap": "036"
+},
+{
+"ma": "BLU-037",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Thực phẩm dài theo thước rồi cuộn",
+"dot": 2,
+"tap": "037"
+},
+{
+"ma": "BLU-038",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Đường đua nở vòng khi reo",
+"dot": 2,
+"tap": "038"
+},
+{
+"ma": "BLU-039",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Chữ vương điều khiển hình ngai",
+"dot": 2,
+"tap": "039"
+},
+{
+"ma": "BLU-040",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Máy in hai phía nhầm toàn bộ đồ trái",
+"dot": 2,
+"tap": "040"
+},
+{
+"ma": "BLU-041",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Họa tiết áo rời vải hóa nhân vật",
+"dot": 2,
+"tap": "041"
+},
+{
+"ma": "BLU-042",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Máy bán vé đếm lượt hỏi",
+"dot": 2,
+"tap": "042"
+},
+{
+"ma": "BLU-043",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Tổ kiến có sơ đồ phân công",
+"dot": 2,
+"tap": "043"
+},
+{
+"ma": "BLU-044",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Nồi cơm họp và biểu quyết hạt",
+"dot": 2,
+"tap": "044"
+},
+{
+"ma": "BLU-045",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Sân bay chim sẻ thu nhỏ có vạch",
+"dot": 2,
+"tap": "045"
+},
+{
+"ma": "BLU-046",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Bộ lọc thay mặt bằng chi tiết nổi trội",
+"dot": 2,
+"tap": "046"
+},
+{
+"ma": "BLU-047",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Ghế đặt chỗ tự nở theo bóng",
+"dot": 2,
+"tap": "047"
+},
+{
+"ma": "BLU-048",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Ba còi điều khiển đối tượng đông cứng",
+"dot": 2,
+"tap": "048"
+},
+{
+"ma": "BLU-049",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Quầy số thứ tự điều ước của thần đèn",
+"dot": 2,
+"tap": "049"
+},
+{
+"ma": "BLU-050",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Mặt đất đổi hướng bản đồ",
+"dot": 2,
+"tap": "050"
+},
+{
+"ma": "BLU-051",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Tất sọc làm mất đoạn chân",
+"dot": 3,
+"tap": "051"
+},
+{
+"ma": "BLU-052",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Ảnh khung hút người tới muộn",
+"dot": 3,
+"tap": "052"
+},
+{
+"ma": "BLU-053",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Căn hộ tí hon lấp ô vở",
+"dot": 3,
+"tap": "053"
+},
+{
+"ma": "BLU-054",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Trân châu phồng qua ống hút",
+"dot": 3,
+"tap": "054"
+},
+{
+"ma": "BLU-055",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Tai thỏ đặt cà rốt theo số nhịp",
+"dot": 3,
+"tap": "055"
+},
+{
+"ma": "BLU-056",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Con trỏ chọn và kéo vật khỏi màn hình",
+"dot": 3,
+"tap": "056"
+},
+{
+"ma": "BLU-057",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Kéo phép cắt viền ảnh ảnh hưởng vật",
+"dot": 3,
+"tap": "057"
+},
+{
+"ma": "BLU-058",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Khoảng nhảy đo phụ kiện rơi",
+"dot": 3,
+"tap": "058"
+},
+{
+"ma": "BLU-059",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Cửa cung chỉ mở khi trả lời sai",
+"dot": 3,
+"tap": "059"
+},
+{
+"ma": "BLU-060",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Món ăn biến hình theo biểu cảm",
+"dot": 3,
+"tap": "060"
+},
+{
+"ma": "BLU-061",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Bãi biển xuất hiện dưới vành mũ",
+"dot": 3,
+"tap": "061"
+},
+{
+"ma": "BLU-062",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Bà nhân bản theo tiếng gọi",
+"dot": 3,
+"tap": "062"
+},
+{
+"ma": "BLU-063",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Dấu phẩy thành phút giải lao",
+"dot": 3,
+"tap": "063"
+},
+{
+"ma": "BLU-064",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Đĩa bánh tự chia theo ánh mắt",
+"dot": 3,
+"tap": "064"
+},
+{
+"ma": "BLU-065",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Đường nhớt ốc làm chậm cục bộ",
+"dot": 3,
+"tap": "065"
+},
+{
+"ma": "BLU-066",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Vòng tải mạng khóa nét mặt",
+"dot": 3,
+"tap": "066"
+},
+{
+"ma": "BLU-067",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Cổng thu và trả bóng theo dáng",
+"dot": 3,
+"tap": "067"
+},
+{
+"ma": "BLU-068",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Vợt đánh chữ nổi sửa luật bóng",
+"dot": 3,
+"tap": "068"
+},
+{
+"ma": "BLU-069",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Cánh tiên mọc ở vật được chỉ",
+"dot": 3,
+"tap": "069"
+},
+{
+"ma": "BLU-070",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Máy giặt rút màu thành bi",
+"dot": 3,
+"tap": "070"
+},
+{
+"ma": "BLU-071",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Khăn nơ viết lại kết cảnh",
+"dot": 3,
+"tap": "071"
+},
+{
+"ma": "BLU-072",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Lưới cửa sổ video hút người",
+"dot": 3,
+"tap": "072"
+},
+{
+"ma": "BLU-073",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Mảnh sơ đồ bị tẩy làm phòng mất",
+"dot": 3,
+"tap": "073"
+},
+{
+"ma": "BLU-074",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Bánh tuổi chồng tầng rồi thành tàu",
+"dot": 3,
+"tap": "074"
+},
+{
+"ma": "BLU-075",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Trứng có khóa nhận diện gà mẹ",
+"dot": 3,
+"tap": "075"
+},
+{
+"ma": "BLU-076",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Máy in thiếu trục chiều cao",
+"dot": 3,
+"tap": "076"
+},
+{
+"ma": "BLU-077",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Máy đổi âm thanh thành khối vật",
+"dot": 3,
+"tap": "077"
+},
+{
+"ma": "BLU-078",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Dây kéo co hút vạch đỏ",
+"dot": 3,
+"tap": "078"
+},
+{
+"ma": "BLU-079",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Biển đang sửa gọi vật thay thế",
+"dot": 3,
+"tap": "079"
+},
+{
+"ma": "BLU-080",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Bảng icon phóng to đồ toàn hành tinh",
+"dot": 3,
+"tap": "080"
+},
+{
+"ma": "BLU-081",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Túi xách chỉ mở sau biện luận",
+"dot": 3,
+"tap": "081"
+},
+{
+"ma": "BLU-082",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Chăn kéo vách chia phòng",
+"dot": 3,
+"tap": "082"
+},
+{
+"ma": "BLU-083",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Bảng đổi đề khi người quay lưng",
+"dot": 3,
+"tap": "083"
+},
+{
+"ma": "BLU-084",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Bánh cuốn hút chữ thực đơn",
+"dot": 3,
+"tap": "084"
+},
+{
+"ma": "BLU-085",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Cáo đổi hình theo tiếng bắt chước",
+"dot": 3,
+"tap": "085"
+},
+{
+"ma": "BLU-086",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Tủ khóa khuôn mặt ngày hôm qua",
+"dot": 3,
+"tap": "086"
+},
+{
+"ma": "BLU-087",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Cửa xe buýt mở bằng phiếu đồng thuận",
+"dot": 3,
+"tap": "087"
+},
+{
+"ma": "BLU-088",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Khối xếp hình đổi mặt đất theo trống",
+"dot": 3,
+"tap": "088"
+},
+{
+"ma": "BLU-089",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Tượng đá khóa pose theo tranh",
+"dot": 3,
+"tap": "089"
+},
+{
+"ma": "BLU-090",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Thiệp mở cổng tới hình vẽ",
+"dot": 3,
+"tap": "090"
+},
+{
+"ma": "BLU-091",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Nếp váy xòe hàng ghế",
+"dot": 3,
+"tap": "091"
+},
+{
+"ma": "BLU-092",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Điều khiển biến người thành kênh truyền hình",
+"dot": 3,
+"tap": "092"
+},
+{
+"ma": "BLU-093",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Vở điền từ gọi vật vào lớp lồng",
+"dot": 3,
+"tap": "093"
+},
+{
+"ma": "BLU-094",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Bản đồ co mùa hè theo kem tan",
+"dot": 3,
+"tap": "094"
+},
+{
+"ma": "BLU-095",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Muỗi nuốt và nhả nốt nhạc",
+"dot": 3,
+"tap": "095"
+},
+{
+"ma": "BLU-096",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Ứng dụng vuốt kéo trời mây",
+"dot": 3,
+"tap": "096"
+},
+{
+"ma": "BLU-097",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Biển đường xoay nhìn người lạc",
+"dot": 3,
+"tap": "097"
+},
+{
+"ma": "BLU-098",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Bản sao lặp nhịp múa sai",
+"dot": 3,
+"tap": "098"
+},
+{
+"ma": "BLU-099",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Vương miện điều khiển đàn ngỗng",
+"dot": 3,
+"tap": "099"
+},
+{
+"ma": "BLU-100",
+"nhom": "Cơ chế kỳ lạ riêng từng tập",
+"con": "Gói rig/biến hình/đồ phép (100 luật)",
+"ten": "Sinh vật dây sạc tháo về đúng thiết bị",
+"dot": 3,
+"tap": "100"
+},
+{
+"ma": "BFX-001",
+"nhom": "Hiệu ứng hình dùng chung",
+"con": "Hiệu ứng hình 2D/3D",
+"ten": "Viền sáng vật được chọn",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BFX-002",
+"nhom": "Hiệu ứng hình dùng chung",
+"con": "Hiệu ứng hình 2D/3D",
+"ten": "Bong bóng lời thoại",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BFX-003",
+"nhom": "Hiệu ứng hình dùng chung",
+"con": "Hiệu ứng hình 2D/3D",
+"ten": "Chữ 3D bật lên",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BFX-004",
+"nhom": "Hiệu ứng hình dùng chung",
+"con": "Hiệu ứng hình 2D/3D",
+"ten": "Dấu hỏi nảy",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BFX-005",
+"nhom": "Hiệu ứng hình dùng chung",
+"con": "Hiệu ứng hình 2D/3D",
+"ten": "Hạt sáng phép",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BFX-006",
+"nhom": "Hiệu ứng hình dùng chung",
+"con": "Hiệu ứng hình 2D/3D",
+"ten": "Vệt gió cong",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BFX-007",
+"nhom": "Hiệu ứng hình dùng chung",
+"con": "Hiệu ứng hình 2D/3D",
+"ten": "Lá bị cuốn",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BFX-008",
+"nhom": "Hiệu ứng hình dùng chung",
+"con": "Hiệu ứng hình 2D/3D",
+"ten": "Bụi phấn",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BFX-009",
+"nhom": "Hiệu ứng hình dùng chung",
+"con": "Hiệu ứng hình 2D/3D",
+"ten": "Sương nhẹ",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BFX-010",
+"nhom": "Hiệu ứng hình dùng chung",
+"con": "Hiệu ứng hình 2D/3D",
+"ten": "Chớp màu",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BFX-011",
+"nhom": "Hiệu ứng hình dùng chung",
+"con": "Hiệu ứng hình 2D/3D",
+"ten": "Mảnh giấy bay",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BFX-012",
+"nhom": "Hiệu ứng hình dùng chung",
+"con": "Hiệu ứng hình 2D/3D",
+"ten": "Vật rơi toon",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BFX-013",
+"nhom": "Hiệu ứng hình dùng chung",
+"con": "Hiệu ứng hình 2D/3D",
+"ten": "Sóng va chạm",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BFX-014",
+"nhom": "Hiệu ứng hình dùng chung",
+"con": "Hiệu ứng hình 2D/3D",
+"ten": "Mây bụi chân",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BFX-015",
+"nhom": "Hiệu ứng hình dùng chung",
+"con": "Hiệu ứng hình 2D/3D",
+"ten": "Sao quanh đầu",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BFX-016",
+"nhom": "Hiệu ứng hình dùng chung",
+"con": "Hiệu ứng hình 2D/3D",
+"ten": "Vết dính nam châm",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BFX-017",
+"nhom": "Hiệu ứng hình dùng chung",
+"con": "Hiệu ứng hình 2D/3D",
+"ten": "Bóng giãn",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BFX-018",
+"nhom": "Hiệu ứng hình dùng chung",
+"con": "Hiệu ứng hình 2D/3D",
+"ten": "Cổng tròn phát sáng",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BFX-019",
+"nhom": "Hiệu ứng hình dùng chung",
+"con": "Hiệu ứng hình 2D/3D",
+"ten": "Đường nối hai không gian",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BFX-020",
+"nhom": "Hiệu ứng hình dùng chung",
+"con": "Hiệu ứng hình 2D/3D",
+"ten": "Lưới chọn vật thể",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BFX-021",
+"nhom": "Hiệu ứng hình dùng chung",
+"con": "Hiệu ứng hình 2D/3D",
+"ten": "Vệt tốc độ",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BFX-022",
+"nhom": "Hiệu ứng hình dùng chung",
+"con": "Hiệu ứng hình 2D/3D",
+"ten": "Giọt nước khối",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BFX-023",
+"nhom": "Hiệu ứng hình dùng chung",
+"con": "Hiệu ứng hình 2D/3D",
+"ten": "Bọt đồ uống",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BFX-024",
+"nhom": "Hiệu ứng hình dùng chung",
+"con": "Hiệu ứng hình 2D/3D",
+"ten": "Hơi món nóng",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BFX-025",
+"nhom": "Hiệu ứng hình dùng chung",
+"con": "Hiệu ứng hình 2D/3D",
+"ten": "Vệt hương",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BFX-026",
+"nhom": "Hiệu ứng hình dùng chung",
+"con": "Hiệu ứng hình 2D/3D",
+"ten": "Vết cầu vồng",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BFX-027",
+"nhom": "Hiệu ứng hình dùng chung",
+"con": "Hiệu ứng hình 2D/3D",
+"ten": "Kính mờ",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BFX-028",
+"nhom": "Hiệu ứng hình dùng chung",
+"con": "Hiệu ứng hình 2D/3D",
+"ten": "Phản chiếu lật",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BFX-029",
+"nhom": "Hiệu ứng hình dùng chung",
+"con": "Hiệu ứng hình 2D/3D",
+"ten": "Nhấp nháy mất sóng",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BFX-030",
+"nhom": "Hiệu ứng hình dùng chung",
+"con": "Hiệu ứng hình 2D/3D",
+"ten": "Vòng tải dữ liệu",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BFX-031",
+"nhom": "Hiệu ứng hình dùng chung",
+"con": "Hiệu ứng hình 2D/3D",
+"ten": "Icon pin",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BFX-032",
+"nhom": "Hiệu ứng hình dùng chung",
+"con": "Hiệu ứng hình 2D/3D",
+"ten": "Vạch đếm",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BFX-033",
+"nhom": "Hiệu ứng hình dùng chung",
+"con": "Hiệu ứng hình 2D/3D",
+"ten": "Lưới không gian",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BFX-034",
+"nhom": "Hiệu ứng hình dùng chung",
+"con": "Hiệu ứng hình 2D/3D",
+"ten": "Quầng trọng lực",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BFX-035",
+"nhom": "Hiệu ứng hình dùng chung",
+"con": "Hiệu ứng hình 2D/3D",
+"ten": "Ánh đèn sân khấu quét",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BFX-036",
+"nhom": "Hiệu ứng hình dùng chung",
+"con": "Hiệu ứng hình 2D/3D",
+"ten": "Pháo giấy kết cảnh",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-001",
+"nhom": "Module & diễn hoạt",
+"con": "Khung rig",
+"ten": "Khung trẻ nữ",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-002",
+"nhom": "Module & diễn hoạt",
+"con": "Khung rig",
+"ten": "Khung trẻ nam",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-003",
+"nhom": "Module & diễn hoạt",
+"con": "Khung rig",
+"ten": "Khung người trưởng thành",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-004",
+"nhom": "Module & diễn hoạt",
+"con": "Khung rig",
+"ten": "Khung người cao tuổi",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-005",
+"nhom": "Module & diễn hoạt",
+"con": "Khung rig",
+"ten": "Khung sinh vật hai chân và bốn chân",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-006",
+"nhom": "Module & diễn hoạt",
+"con": "Biểu cảm",
+"ten": "Trung tính",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-007",
+"nhom": "Module & diễn hoạt",
+"con": "Biểu cảm",
+"ten": "Cười nhẹ",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-008",
+"nhom": "Module & diễn hoạt",
+"con": "Biểu cảm",
+"ten": "Cười hết cỡ",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-009",
+"nhom": "Module & diễn hoạt",
+"con": "Biểu cảm",
+"ten": "Cười ngượng",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-010",
+"nhom": "Module & diễn hoạt",
+"con": "Biểu cảm",
+"ten": "Há hốc",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-011",
+"nhom": "Module & diễn hoạt",
+"con": "Biểu cảm",
+"ten": "Giận dỗi",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-012",
+"nhom": "Module & diễn hoạt",
+"con": "Biểu cảm",
+"ten": "Sợ nhẹ",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-013",
+"nhom": "Module & diễn hoạt",
+"con": "Biểu cảm",
+"ten": "Nheo mắt nghi ngờ",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-014",
+"nhom": "Module & diễn hoạt",
+"con": "Biểu cảm",
+"ten": "Nhíu mày suy nghĩ",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-015",
+"nhom": "Module & diễn hoạt",
+"con": "Biểu cảm",
+"ten": "Khóc toon",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-016",
+"nhom": "Module & diễn hoạt",
+"con": "Biểu cảm",
+"ten": "Mếu",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-017",
+"nhom": "Module & diễn hoạt",
+"con": "Biểu cảm",
+"ten": "Chán nản",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-018",
+"nhom": "Module & diễn hoạt",
+"con": "Biểu cảm",
+"ten": "Tự hào",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-019",
+"nhom": "Module & diễn hoạt",
+"con": "Biểu cảm",
+"ten": "Bối rối",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-020",
+"nhom": "Module & diễn hoạt",
+"con": "Biểu cảm",
+"ten": "Nháy mắt",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-021",
+"nhom": "Module & diễn hoạt",
+"con": "Biểu cảm",
+"ten": "Mắt long lanh",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-022",
+"nhom": "Module & diễn hoạt",
+"con": "Tóc module",
+"ten": "Bob ngang",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-023",
+"nhom": "Module & diễn hoạt",
+"con": "Tóc module",
+"ten": "Tóc mái lệch",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-024",
+"nhom": "Module & diễn hoạt",
+"con": "Tóc module",
+"ten": "Tóc đuôi ngựa",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-025",
+"nhom": "Module & diễn hoạt",
+"con": "Tóc module",
+"ten": "Tóc búi",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-026",
+"nhom": "Module & diễn hoạt",
+"con": "Tóc module",
+"ten": "Tóc tết hai bên",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-027",
+"nhom": "Module & diễn hoạt",
+"con": "Tóc module",
+"ten": "Tóc dài thẳng",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-028",
+"nhom": "Module & diễn hoạt",
+"con": "Tóc module",
+"ten": "Tóc ngắn dựng",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-029",
+"nhom": "Module & diễn hoạt",
+"con": "Tóc module",
+"ten": "Tóc xoăn",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-030",
+"nhom": "Module & diễn hoạt",
+"con": "Tóc module",
+"ten": "Tóc bạc búi",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-031",
+"nhom": "Module & diễn hoạt",
+"con": "Tóc module",
+"ten": "Tóc bạc ngắn",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-032",
+"nhom": "Module & diễn hoạt",
+"con": "Tóc module",
+"ten": "Tóc trọc bo",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-033",
+"nhom": "Module & diễn hoạt",
+"con": "Tóc module",
+"ten": "Tóc mái ngố",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-034",
+"nhom": "Module & diễn hoạt",
+"con": "Quần áo quần chúng",
+"ten": "Áo phông cổ tròn",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-035",
+"nhom": "Module & diễn hoạt",
+"con": "Quần áo quần chúng",
+"ten": "Áo polo",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-036",
+"nhom": "Module & diễn hoạt",
+"con": "Quần áo quần chúng",
+"ten": "Áo kẻ",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-037",
+"nhom": "Module & diễn hoạt",
+"con": "Quần áo quần chúng",
+"ten": "Áo gile",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-038",
+"nhom": "Module & diễn hoạt",
+"con": "Quần áo quần chúng",
+"ten": "Áo khoác nhẹ",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-039",
+"nhom": "Module & diễn hoạt",
+"con": "Quần áo quần chúng",
+"ten": "Áo dài cách điệu",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-040",
+"nhom": "Module & diễn hoạt",
+"con": "Quần áo quần chúng",
+"ten": "Áo sơ mi",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-041",
+"nhom": "Module & diễn hoạt",
+"con": "Quần áo quần chúng",
+"ten": "Áo blouse",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-042",
+"nhom": "Module & diễn hoạt",
+"con": "Quần áo quần chúng",
+"ten": "Áo hoodie",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-043",
+"nhom": "Module & diễn hoạt",
+"con": "Quần áo quần chúng",
+"ten": "Quần dài",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-044",
+"nhom": "Module & diễn hoạt",
+"con": "Quần áo quần chúng",
+"ten": "Quần short",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-045",
+"nhom": "Module & diễn hoạt",
+"con": "Quần áo quần chúng",
+"ten": "Váy midi toon",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-046",
+"nhom": "Module & diễn hoạt",
+"con": "Quần áo quần chúng",
+"ten": "Váy yếm",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-047",
+"nhom": "Module & diễn hoạt",
+"con": "Quần áo quần chúng",
+"ten": "Tạp dề",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-048",
+"nhom": "Module & diễn hoạt",
+"con": "Quần áo quần chúng",
+"ten": "Bộ thể thao",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-049",
+"nhom": "Module & diễn hoạt",
+"con": "Quần áo quần chúng",
+"ten": "Áo choàng phép",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-050",
+"nhom": "Module & diễn hoạt",
+"con": "Quần áo quần chúng",
+"ten": "Bộ kỹ thuật viên",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-051",
+"nhom": "Module & diễn hoạt",
+"con": "Quần áo quần chúng",
+"ten": "Bộ đồng phục công cộng",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-052",
+"nhom": "Module & diễn hoạt",
+"con": "Phụ kiện module",
+"ten": "Nơ cổ",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-053",
+"nhom": "Module & diễn hoạt",
+"con": "Phụ kiện module",
+"ten": "Nơ tóc nhỏ",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-054",
+"nhom": "Module & diễn hoạt",
+"con": "Phụ kiện module",
+"ten": "Kính tròn",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-055",
+"nhom": "Module & diễn hoạt",
+"con": "Phụ kiện module",
+"ten": "Kính chữ nhật",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-056",
+"nhom": "Module & diễn hoạt",
+"con": "Phụ kiện module",
+"ten": "Băng đô",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-057",
+"nhom": "Module & diễn hoạt",
+"con": "Phụ kiện module",
+"ten": "Mũ lưỡi trai",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-058",
+"nhom": "Module & diễn hoạt",
+"con": "Phụ kiện module",
+"ten": "Mũ đầu bếp",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-059",
+"nhom": "Module & diễn hoạt",
+"con": "Phụ kiện module",
+"ten": "Mũ bảo vệ",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-060",
+"nhom": "Module & diễn hoạt",
+"con": "Phụ kiện module",
+"ten": "Giày thể thao",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-061",
+"nhom": "Module & diễn hoạt",
+"con": "Phụ kiện module",
+"ten": "Giày bệt",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-062",
+"nhom": "Module & diễn hoạt",
+"con": "Phụ kiện module",
+"ten": "Dép",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-063",
+"nhom": "Module & diễn hoạt",
+"con": "Phụ kiện module",
+"ten": "Túi đeo",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-064",
+"nhom": "Module & diễn hoạt",
+"con": "Chuyển động",
+"ten": "Đi thường",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-065",
+"nhom": "Module & diễn hoạt",
+"con": "Chuyển động",
+"ten": "Chạy",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-066",
+"nhom": "Module & diễn hoạt",
+"con": "Chuyển động",
+"ten": "Chạy tại chỗ",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-067",
+"nhom": "Module & diễn hoạt",
+"con": "Chuyển động",
+"ten": "Nhảy",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-068",
+"nhom": "Module & diễn hoạt",
+"con": "Chuyển động",
+"ten": "Bật lui",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-069",
+"nhom": "Module & diễn hoạt",
+"con": "Chuyển động",
+"ten": "Đứng dậy",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-070",
+"nhom": "Module & diễn hoạt",
+"con": "Chuyển động",
+"ten": "Ngồi xuống",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-071",
+"nhom": "Module & diễn hoạt",
+"con": "Chuyển động",
+"ten": "Leo cầu thang",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-072",
+"nhom": "Module & diễn hoạt",
+"con": "Chuyển động",
+"ten": "Nghiêng đầu",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-073",
+"nhom": "Module & diễn hoạt",
+"con": "Chuyển động",
+"ten": "Gật đầu",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-074",
+"nhom": "Module & diễn hoạt",
+"con": "Chuyển động",
+"ten": "Lắc đầu",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-075",
+"nhom": "Module & diễn hoạt",
+"con": "Chuyển động",
+"ten": "Cúi chào",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-076",
+"nhom": "Module & diễn hoạt",
+"con": "Chuyển động",
+"ten": "Chỉ tay",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-077",
+"nhom": "Module & diễn hoạt",
+"con": "Chuyển động",
+"ten": "Vẫy tay",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-078",
+"nhom": "Module & diễn hoạt",
+"con": "Chuyển động",
+"ten": "Vỗ tay",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-079",
+"nhom": "Module & diễn hoạt",
+"con": "Chuyển động",
+"ten": "Ôm đồ",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-080",
+"nhom": "Module & diễn hoạt",
+"con": "Chuyển động",
+"ten": "Nâng đồ",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-081",
+"nhom": "Module & diễn hoạt",
+"con": "Chuyển động",
+"ten": "Đưa nhận đồ",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-082",
+"nhom": "Module & diễn hoạt",
+"con": "Chuyển động",
+"ten": "Kéo",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-083",
+"nhom": "Module & diễn hoạt",
+"con": "Chuyển động",
+"ten": "Đẩy",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-084",
+"nhom": "Module & diễn hoạt",
+"con": "Chuyển động",
+"ten": "Quay người",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-085",
+"nhom": "Module & diễn hoạt",
+"con": "Chuyển động",
+"ten": "Ngã ngồi toon",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-086",
+"nhom": "Module & diễn hoạt",
+"con": "Chuyển động",
+"ten": "Trượt chân toon",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-087",
+"nhom": "Module & diễn hoạt",
+"con": "Chuyển động",
+"ten": "Gãi đầu",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-088",
+"nhom": "Module & diễn hoạt",
+"con": "Chuyển động",
+"ten": "Chống nạnh",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-089",
+"nhom": "Module & diễn hoạt",
+"con": "Chuyển động",
+"ten": "Che miệng cười",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-090",
+"nhom": "Module & diễn hoạt",
+"con": "Chuyển động",
+"ten": "Giơ tay phát biểu",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-091",
+"nhom": "Module & diễn hoạt",
+"con": "Chuyển động",
+"ten": "Thì thầm",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-092",
+"nhom": "Module & diễn hoạt",
+"con": "Chuyển động",
+"ten": "Chớp mắt",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-093",
+"nhom": "Module & diễn hoạt",
+"con": "Chuyển động",
+"ten": "Há miệng nói",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-094",
+"nhom": "Module & diễn hoạt",
+"con": "Chuyển động",
+"ten": "Cầm bút viết",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-095",
+"nhom": "Module & diễn hoạt",
+"con": "Chuyển động",
+"ten": "Gõ điện thoại",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-096",
+"nhom": "Module & diễn hoạt",
+"con": "Chuyển động",
+"ten": "Tạo dáng catwalk",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-097",
+"nhom": "Module & diễn hoạt",
+"con": "Chuyển động",
+"ten": "Múa nhịp đơn",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-098",
+"nhom": "Module & diễn hoạt",
+"con": "Chuyển động",
+"ten": "Đá bóng",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-099",
+"nhom": "Module & diễn hoạt",
+"con": "Chuyển động",
+"ten": "Đạp xe",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-100",
+"nhom": "Module & diễn hoạt",
+"con": "Chuyển động",
+"ten": "Ném nhẹ",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-101",
+"nhom": "Module & diễn hoạt",
+"con": "Chuyển động",
+"ten": "Thổi còi",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-102",
+"nhom": "Module & diễn hoạt",
+"con": "Chuyển động",
+"ten": "Cúi nhặt",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-103",
+"nhom": "Module & diễn hoạt",
+"con": "Chuyển động",
+"ten": "Phản ứng giật mình",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-104",
+"nhom": "Module & diễn hoạt",
+"con": "Vật liệu",
+"ten": "Nhựa lì kem",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-105",
+"nhom": "Module & diễn hoạt",
+"con": "Vật liệu",
+"ten": "Nhựa hồng phấn",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-106",
+"nhom": "Module & diễn hoạt",
+"con": "Vật liệu",
+"ten": "Nhựa đen nhám",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-107",
+"nhom": "Module & diễn hoạt",
+"con": "Vật liệu",
+"ten": "Vải dệt toon",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-108",
+"nhom": "Module & diễn hoạt",
+"con": "Vật liệu",
+"ten": "Vải ly",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-109",
+"nhom": "Module & diễn hoạt",
+"con": "Vật liệu",
+"ten": "Gỗ sáng",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-110",
+"nhom": "Module & diễn hoạt",
+"con": "Vật liệu",
+"ten": "Gạch men",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-111",
+"nhom": "Module & diễn hoạt",
+"con": "Vật liệu",
+"ten": "Đá mịn",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-112",
+"nhom": "Module & diễn hoạt",
+"con": "Vật liệu",
+"ten": "Kính",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-113",
+"nhom": "Module & diễn hoạt",
+"con": "Vật liệu",
+"ten": "Kim loại mờ",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-114",
+"nhom": "Module & diễn hoạt",
+"con": "Vật liệu",
+"ten": "Nước toon",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-115",
+"nhom": "Module & diễn hoạt",
+"con": "Vật liệu",
+"ten": "Phát sáng",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-116",
+"nhom": "Module & diễn hoạt",
+"con": "Trời và thời tiết",
+"ten": "Trời sáng",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-117",
+"nhom": "Module & diễn hoạt",
+"con": "Trời và thời tiết",
+"ten": "Trời chiều",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-118",
+"nhom": "Module & diễn hoạt",
+"con": "Trời và thời tiết",
+"ten": "Đêm sao",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-119",
+"nhom": "Module & diễn hoạt",
+"con": "Trời và thời tiết",
+"ten": "Mây thấp",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-120",
+"nhom": "Module & diễn hoạt",
+"con": "Trời và thời tiết",
+"ten": "Mưa nhẹ",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-121",
+"nhom": "Module & diễn hoạt",
+"con": "Trời và thời tiết",
+"ten": "Tuyết stylized",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-122",
+"nhom": "Module & diễn hoạt",
+"con": "Chiếu sáng",
+"ten": "Cửa sổ sáng",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-123",
+"nhom": "Module & diễn hoạt",
+"con": "Chiếu sáng",
+"ten": "Lớp học mềm",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-124",
+"nhom": "Module & diễn hoạt",
+"con": "Chiếu sáng",
+"ten": "Bếp ấm",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-125",
+"nhom": "Module & diễn hoạt",
+"con": "Chiếu sáng",
+"ten": "Đèn sân khấu",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-126",
+"nhom": "Module & diễn hoạt",
+"con": "Chiếu sáng",
+"ten": "Trăng xanh",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-127",
+"nhom": "Module & diễn hoạt",
+"con": "Chiếu sáng",
+"ten": "Vũ trụ tím ngọc",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-128",
+"nhom": "Module & diễn hoạt",
+"con": "Máy quay",
+"ten": "Toàn 3/4",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-129",
+"nhom": "Module & diễn hoạt",
+"con": "Máy quay",
+"ten": "Cận phản ứng",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-130",
+"nhom": "Module & diễn hoạt",
+"con": "Máy quay",
+"ten": "Cận đạo cụ",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-131",
+"nhom": "Module & diễn hoạt",
+"con": "Máy quay",
+"ten": "Góc từ trên",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-132",
+"nhom": "Module & diễn hoạt",
+"con": "Máy quay",
+"ten": "Góc thấp hài",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-133",
+"nhom": "Module & diễn hoạt",
+"con": "Máy quay",
+"ten": "Dolly vào",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-134",
+"nhom": "Module & diễn hoạt",
+"con": "Máy quay",
+"ten": "Pan theo động tác",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-135",
+"nhom": "Module & diễn hoạt",
+"con": "Máy quay",
+"ten": "Chuyển cảnh wipe",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-136",
+"nhom": "Module & diễn hoạt",
+"con": "Đồ họa",
+"ten": "Nhãn hook dọc",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-137",
+"nhom": "Module & diễn hoạt",
+"con": "Đồ họa",
+"ten": "Caption hai dòng",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BMD-138",
+"nhom": "Module & diễn hoạt",
+"con": "Đồ họa",
+"ten": "Biển kết và logo Bông",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BAT-001",
+"nhom": "Âm thanh",
+"con": "Nền không gian",
+"ten": "Lớp học trước giờ",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-002",
+"nhom": "Âm thanh",
+"con": "Nền không gian",
+"ten": "Lớp giờ ra chơi",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-003",
+"nhom": "Âm thanh",
+"con": "Nền không gian",
+"ten": "Sân trường",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-004",
+"nhom": "Âm thanh",
+"con": "Nền không gian",
+"ten": "Hội trường có người",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-005",
+"nhom": "Âm thanh",
+"con": "Nền không gian",
+"ten": "Căng tin",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-006",
+"nhom": "Âm thanh",
+"con": "Nền không gian",
+"ten": "Phòng khách",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-007",
+"nhom": "Âm thanh",
+"con": "Nền không gian",
+"ten": "Bếp gia đình",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-008",
+"nhom": "Âm thanh",
+"con": "Nền không gian",
+"ten": "Vườn nhà",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-009",
+"nhom": "Âm thanh",
+"con": "Nền không gian",
+"ten": "Ban công",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-010",
+"nhom": "Âm thanh",
+"con": "Nền không gian",
+"ten": "Ngõ phố",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-011",
+"nhom": "Âm thanh",
+"con": "Nền không gian",
+"ten": "Chợ rau",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-012",
+"nhom": "Âm thanh",
+"con": "Nền không gian",
+"ten": "Quán ăn",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-013",
+"nhom": "Âm thanh",
+"con": "Nền không gian",
+"ten": "Tiệm bánh",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-014",
+"nhom": "Âm thanh",
+"con": "Nền không gian",
+"ten": "Sân thi đấu",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-015",
+"nhom": "Âm thanh",
+"con": "Nền không gian",
+"ten": "Nhà thi đấu",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-016",
+"nhom": "Âm thanh",
+"con": "Nền không gian",
+"ten": "Thư viện",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-017",
+"nhom": "Âm thanh",
+"con": "Nền không gian",
+"ten": "Công viên",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-018",
+"nhom": "Âm thanh",
+"con": "Nền không gian",
+"ten": "Bờ hồ",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-019",
+"nhom": "Âm thanh",
+"con": "Nền không gian",
+"ten": "Xe buýt",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-020",
+"nhom": "Âm thanh",
+"con": "Nền không gian",
+"ten": "Lâu đài yên",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-021",
+"nhom": "Âm thanh",
+"con": "Nền không gian",
+"ten": "Trạm vũ trụ",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-022",
+"nhom": "Âm thanh",
+"con": "Nền không gian",
+"ten": "Buồng hàng không gian",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-023",
+"nhom": "Âm thanh",
+"con": "Hiệu ứng hài và phép",
+"ten": "Pop nhẹ",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-024",
+"nhom": "Âm thanh",
+"con": "Hiệu ứng hài và phép",
+"ten": "Pop đôi",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-025",
+"nhom": "Âm thanh",
+"con": "Hiệu ứng hài và phép",
+"ten": "Pop cụm",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-026",
+"nhom": "Âm thanh",
+"con": "Hiệu ứng hài và phép",
+"ten": "Boing ngắn",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-027",
+"nhom": "Âm thanh",
+"con": "Hiệu ứng hài và phép",
+"ten": "Boing dài",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-028",
+"nhom": "Âm thanh",
+"con": "Hiệu ứng hài và phép",
+"ten": "Swoosh trái",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-029",
+"nhom": "Âm thanh",
+"con": "Hiệu ứng hài và phép",
+"ten": "Swoosh phải",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-030",
+"nhom": "Âm thanh",
+"con": "Hiệu ứng hài và phép",
+"ten": "Swoosh xoay",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-031",
+"nhom": "Âm thanh",
+"con": "Hiệu ứng hài và phép",
+"ten": "Thud vật mềm",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-032",
+"nhom": "Âm thanh",
+"con": "Hiệu ứng hài và phép",
+"ten": "Thud vật gỗ",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-033",
+"nhom": "Âm thanh",
+"con": "Hiệu ứng hài và phép",
+"ten": "Clonk kim loại",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-034",
+"nhom": "Âm thanh",
+"con": "Hiệu ứng hài và phép",
+"ten": "Rung hài",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-035",
+"nhom": "Âm thanh",
+"con": "Hiệu ứng hài và phép",
+"ten": "Bật nam châm",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-036",
+"nhom": "Âm thanh",
+"con": "Hiệu ứng hài và phép",
+"ten": "Tách nam châm",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-037",
+"nhom": "Âm thanh",
+"con": "Hiệu ứng hài và phép",
+"ten": "Kéo khóa",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-038",
+"nhom": "Âm thanh",
+"con": "Hiệu ứng hài và phép",
+"ten": "Búng ngón",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-039",
+"nhom": "Âm thanh",
+"con": "Hiệu ứng hài và phép",
+"ten": "Chớp phép",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-040",
+"nhom": "Âm thanh",
+"con": "Hiệu ứng hài và phép",
+"ten": "Tách bản sao",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-041",
+"nhom": "Âm thanh",
+"con": "Hiệu ứng hài và phép",
+"ten": "Thu nhỏ",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-042",
+"nhom": "Âm thanh",
+"con": "Hiệu ứng hài và phép",
+"ten": "Phóng to",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-043",
+"nhom": "Âm thanh",
+"con": "Hiệu ứng hài và phép",
+"ten": "Một khối lăn",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-044",
+"nhom": "Âm thanh",
+"con": "Hiệu ứng hài và phép",
+"ten": "Giấy xổ",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-045",
+"nhom": "Âm thanh",
+"con": "Hiệu ứng hài và phép",
+"ten": "Xé giấy",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-046",
+"nhom": "Âm thanh",
+"con": "Hiệu ứng hài và phép",
+"ten": "Tẩy phấn",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-047",
+"nhom": "Âm thanh",
+"con": "Hiệu ứng hài và phép",
+"ten": "Cửa mở sai",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-048",
+"nhom": "Âm thanh",
+"con": "Hiệu ứng hài và phép",
+"ten": "Cạch nút khóa",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-049",
+"nhom": "Âm thanh",
+"con": "Hiệu ứng hài và phép",
+"ten": "Ping máy tính",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-050",
+"nhom": "Âm thanh",
+"con": "Hiệu ứng hài và phép",
+"ten": "Beep pin yếu",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-051",
+"nhom": "Âm thanh",
+"con": "Hiệu ứng hài và phép",
+"ten": "Tiếng báo lỗi",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-052",
+"nhom": "Âm thanh",
+"con": "Hiệu ứng hài và phép",
+"ten": "Mất sóng",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-053",
+"nhom": "Âm thanh",
+"con": "Hiệu ứng hài và phép",
+"ten": "Đang tải",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-054",
+"nhom": "Âm thanh",
+"con": "Hiệu ứng hài và phép",
+"ten": "Chuyển cổng",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-055",
+"nhom": "Âm thanh",
+"con": "Hiệu ứng hài và phép",
+"ten": "Quét vật",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-056",
+"nhom": "Âm thanh",
+"con": "Hiệu ứng hài và phép",
+"ten": "Rơi bi",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-057",
+"nhom": "Âm thanh",
+"con": "Hiệu ứng hài và phép",
+"ten": "Chữ bật",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-058",
+"nhom": "Âm thanh",
+"con": "Hiệu ứng hài và phép",
+"ten": "Còi lỗi",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-059",
+"nhom": "Âm thanh",
+"con": "Hiệu ứng hài và phép",
+"ten": "Kéo đồ",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-060",
+"nhom": "Âm thanh",
+"con": "Hiệu ứng hài và phép",
+"ten": "Bong bóng nổ",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-061",
+"nhom": "Âm thanh",
+"con": "Hiệu ứng hài và phép",
+"ten": "Giọt to",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-062",
+"nhom": "Âm thanh",
+"con": "Hiệu ứng hài và phép",
+"ten": "Phun hơi",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-063",
+"nhom": "Âm thanh",
+"con": "Hiệu ứng hài và phép",
+"ten": "Nốt hụt",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-064",
+"nhom": "Âm thanh",
+"con": "Hiệu ứng hài và phép",
+"ten": "Nhịp thất bại",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-065",
+"nhom": "Âm thanh",
+"con": "Hiệu ứng hài và phép",
+"ten": "Nhịp thành công",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-066",
+"nhom": "Âm thanh",
+"con": "Hiệu ứng hài và phép",
+"ten": "Khoảnh khắc im",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-067",
+"nhom": "Âm thanh",
+"con": "Hiệu ứng hài và phép",
+"ten": "Phản ứng khán giả",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-068",
+"nhom": "Âm thanh",
+"con": "Tiếng động và sinh vật",
+"ten": "Bước trẻ",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-069",
+"nhom": "Âm thanh",
+"con": "Tiếng động và sinh vật",
+"ten": "Bước người lớn",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-070",
+"nhom": "Âm thanh",
+"con": "Tiếng động và sinh vật",
+"ten": "Bước chạy",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-071",
+"nhom": "Âm thanh",
+"con": "Tiếng động và sinh vật",
+"ten": "Vỗ tay đơn",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-072",
+"nhom": "Âm thanh",
+"con": "Tiếng động và sinh vật",
+"ten": "Vỗ tay nhóm",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-073",
+"nhom": "Âm thanh",
+"con": "Tiếng động và sinh vật",
+"ten": "Cười nhóm",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-074",
+"nhom": "Âm thanh",
+"con": "Tiếng động và sinh vật",
+"ten": "Áo sột soạt",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-075",
+"nhom": "Âm thanh",
+"con": "Tiếng động và sinh vật",
+"ten": "Ghế kéo",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-076",
+"nhom": "Âm thanh",
+"con": "Tiếng động và sinh vật",
+"ten": "Quạt quay",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-077",
+"nhom": "Âm thanh",
+"con": "Tiếng động và sinh vật",
+"ten": "Chảo xèo",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-078",
+"nhom": "Âm thanh",
+"con": "Tiếng động và sinh vật",
+"ten": "Nước rót",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-079",
+"nhom": "Âm thanh",
+"con": "Tiếng động và sinh vật",
+"ten": "Bát chạm",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-080",
+"nhom": "Âm thanh",
+"con": "Tiếng động và sinh vật",
+"ten": "Mèo meo",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-081",
+"nhom": "Âm thanh",
+"con": "Tiếng động và sinh vật",
+"ten": "Chó sủa nhỏ",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-082",
+"nhom": "Âm thanh",
+"con": "Tiếng động và sinh vật",
+"ten": "Vịt quạc",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-083",
+"nhom": "Âm thanh",
+"con": "Tiếng động và sinh vật",
+"ten": "Chim sẻ",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-084",
+"nhom": "Âm thanh",
+"con": "Tiếng động và sinh vật",
+"ten": "Gà cục tác",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-085",
+"nhom": "Âm thanh",
+"con": "Tiếng động và sinh vật",
+"ten": "Ngỗng",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-086",
+"nhom": "Âm thanh",
+"con": "Tiếng động và sinh vật",
+"ten": "Rồng hừ toon",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-087",
+"nhom": "Âm thanh",
+"con": "Nhạc nền nguyên bản theo vai trò",
+"ten": "Mở luật vui",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-088",
+"nhom": "Âm thanh",
+"con": "Nhạc nền nguyên bản theo vai trò",
+"ten": "Rắc rối tăng dần",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-089",
+"nhom": "Âm thanh",
+"con": "Nhạc nền nguyên bản theo vai trò",
+"ten": "Chuyển cảnh trường",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-090",
+"nhom": "Âm thanh",
+"con": "Nhạc nền nguyên bản theo vai trò",
+"ten": "Gia đình tinh nghịch",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-091",
+"nhom": "Âm thanh",
+"con": "Nhạc nền nguyên bản theo vai trò",
+"ten": "Catwalk hài",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-092",
+"nhom": "Âm thanh",
+"con": "Nhạc nền nguyên bản theo vai trò",
+"ten": "Ẩm thực vui",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-093",
+"nhom": "Âm thanh",
+"con": "Nhạc nền nguyên bản theo vai trò",
+"ten": "Rượt đuổi thú cưng",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-094",
+"nhom": "Âm thanh",
+"con": "Nhạc nền nguyên bản theo vai trò",
+"ten": "Thi đấu nhẹ",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-095",
+"nhom": "Âm thanh",
+"con": "Nhạc nền nguyên bản theo vai trò",
+"ten": "Cổ tích ngộ nghĩnh",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BAT-096",
+"nhom": "Âm thanh",
+"con": "Nhạc nền nguyên bản theo vai trò",
+"ten": "Vũ trụ kết bất ngờ",
+"dot": 2,
+"tap": ""
+},
+{
+"ma": "BGI-001",
+"nhom": "Giọng nữ",
+"con": "Preset tiếng Việt",
+"ten": "Vị trí preset nữ 001",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BGI-002",
+"nhom": "Giọng nữ",
+"con": "Preset tiếng Việt",
+"ten": "Vị trí preset nữ 002",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BGI-003",
+"nhom": "Giọng nữ",
+"con": "Preset tiếng Việt",
+"ten": "Vị trí preset nữ 003",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BGI-004",
+"nhom": "Giọng nữ",
+"con": "Preset tiếng Việt",
+"ten": "Vị trí preset nữ 004",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BGI-005",
+"nhom": "Giọng nữ",
+"con": "Preset tiếng Việt",
+"ten": "Vị trí preset nữ 005",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BGI-006",
+"nhom": "Giọng nữ",
+"con": "Preset tiếng Việt",
+"ten": "Vị trí preset nữ 006",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BGI-007",
+"nhom": "Giọng nữ",
+"con": "Preset tiếng Việt",
+"ten": "Vị trí preset nữ 007",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BGI-008",
+"nhom": "Giọng nữ",
+"con": "Preset tiếng Việt",
+"ten": "Vị trí preset nữ 008",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BGI-009",
+"nhom": "Giọng nữ",
+"con": "Preset tiếng Việt",
+"ten": "Vị trí preset nữ 009",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BGI-010",
+"nhom": "Giọng nữ",
+"con": "Preset tiếng Việt",
+"ten": "Vị trí preset nữ 010",
+"dot": 1,
+"tap": ""
+},
+{
+"ma": "BBC-047",
+"nhom": "Bối cảnh",
+"con": "Bối cảnh dựng riêng theo tập",
+"ten": "Cabin xe buýt · ghế và cửa biểu quyết",
+"dot": 3,
+"tap": "087"
+}
+]
