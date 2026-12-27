@@ -114,7 +114,7 @@ def canh_giong(C, R, d):
 def uoc(C):
     t = .12
     for q in C:
-        w = [z for z in q['loi'].split() if am(z)]; q['bd'] = t; q['tu'] = [(z, t + j * .2, t + j * .2 + .2) for j, z in enumerate(w)]; t += len(w) * .2 + q['giu'] + (.22 if re.search(r'[.!?…]$', q['loi']) else .05)
+        w = [z for z in q['loi'].split() if am(z)]; q['bd'] = t; q['tu'] = [(z, t + j * .175, t + j * .175 + .175) for j, z in enumerate(w)]; t += len(w) * .175 + q['giu'] + (.22 if re.search(r'[.!?…]$', q['loi']) else .05)
     return [], t
 def phu_de(C):
     R = []

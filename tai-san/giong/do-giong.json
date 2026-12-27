@@ -4,9 +4,9 @@
   "chu_giay": 4.57,
   "seed": 101,
   "sai_sau_chinh": 0.12,
-  "f0_hz": 255,
-  "len_xuong_nua_cung": 3.29,
-  "giay": 6.46
+  "f0_hz": 256,
+  "len_xuong_nua_cung": 3.27,
+  "giay": 5.89
  },
  "BGI-002": {
   "sai_loi": 0.054,

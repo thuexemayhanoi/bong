@@ -6,7 +6,7 @@ Viết một file kịch bản bằng chữ, máy tự đọc giọng Trúc Ly, 
 sh xuong/lam.sh phim/tap-001 /tmp/tap-001 tap-001.mp4
 ```
 
-Trong `phim/tap-001/` chỉ cần có `kich-ban.txt`. Máy ghi thêm vào đó `phu-de.srt`, `anh-bia.jpg`, `seo.json`. Xem mẫu chạy được ở `phim/thu/` (phim thử 16 giây, không phải tập 1).
+Trong `phim/tap-001/` chỉ cần có `kich-ban.txt`. Máy ghi thêm vào đó `phu-de.srt`, `anh-bia.jpg`, `seo.json`. Xem mẫu chạy được ở `phim/thu/` (phim thử 15 giây, không phải tập 1).
 
 Cần: Node, Playwright và Chrome (đặt `PLAYWRIGHT`, `CHROME` nếu ở chỗ khác), ffmpeg, bộ giọng VieNeu-TTS (`VIENEU_DIR`, tự tìm nếu cài bằng skill). Máy 2 nhân không GPU quay khoảng 2,5 khung mỗi giây, tức một tập 2:45 mất chừng 25–30 phút (ước tính từ phim thử). Đang quay mà dừng thì chạy lại `quay.mjs`, máy quay tiếp khung còn thiếu.
 
