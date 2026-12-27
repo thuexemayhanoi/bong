@@ -15,7 +15,7 @@ def nghe(f):
     m = 10 * np.log10(np.maximum(1e-10, MEL @ np.abs(librosa.stft(x, n_fft=1024, hop_length=480, window='hann', pad_mode='reflect')) ** 2)).T.astype(np.float32)[None, None]
     v = {i.name: m if i.name == 'input_features' else np.zeros((1, 1), bool) for i in A.get_inputs()}; return n(A.run(None, v)[0])[0]
 def chu(L): r = tk(['This is a sound of ' + t for t in L], padding=True, return_tensors='np'); return n(X.run(None, {i.name: r[i.name].astype(np.int64) for i in X.get_inputs()})[0])
-MT = json.loads((G / 'am/mo-ta.json').read_text('utf8')); K = sorted(MT); E = np.stack([nghe(G / f'am/tep/{k}.ogg') for k in K]); NH = {}
+MT = json.loads((G / 'am/mo-ta.json').read_text('utf8')); K = sorted(k for k in MT if int(k[4:]) < 97); E = np.stack([nghe(G / f'am/tep/{k}.ogg') for k in K]); NH = {}
 for i, k in enumerate(K): NH.setdefault('nền' if int(k[4:]) <= 22 else 'nhạc' if int(k[4:]) >= 87 else 'hiệu ứng', []).append(i)
 kq = {}
 for nh, I in NH.items():
@@ -27,4 +27,4 @@ for nh, I in NH.items():
         if q['hang'] > 8: print('  ', K[i], q['mo_ta'], '| hạng', q['hang'], '| máy nghe ra:', q['may_nghe_ra'])
 if len(sys.argv) > 1:
     F = sorted(f for d in sys.argv[1:] for f in Path(d).glob('*.ogg')); O = np.stack([nghe(f) for f in F]); S = E @ O.T; m = S.max(1); print('giống nhất với kho kia: trung vị', round(float(np.median(m)), 2)); [print('  ', K[i], round(float(m[i]), 2), F[int(S[i].argmax())].name) for i in np.argsort(-m)[:8]]
-(G / 'am/nghe-am.json').write_text(json.dumps(kq, ensure_ascii=False, indent=0), 'utf8')
+f = G / 'am/nghe-am.json'; f.write_text(json.dumps({**(json.loads(f.read_text('utf8')) if f.exists() else {}), **kq}, ensure_ascii=False, indent=0), 'utf8')

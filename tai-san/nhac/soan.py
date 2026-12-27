@@ -188,6 +188,7 @@ def chuan(y, l):
     y = y - y.mean(0); f = np.fft.rfft(y, axis=0); w = np.fft.rfftfreq(len(y), 1 / SR); f *= (1 / (1 + (38 / np.maximum(w, 1)) ** 4))[:, None]; y = np.fft.irfft(f, len(y), axis=0); y /= np.abs(y).max() * 1.25; I, _ = A.do(y); y = y * db(l - I); a = np.abs(y); return np.where(a > .5, np.sign(y) * (.5 + .32 * np.tanh((a - .5) / .32)), y)
 def ghi(y, ra, q='4'): subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(SR), '-ac', '2', '-i', '-', *(['-c:a', 'libvorbis', '-q:a', q] if str(ra).endswith('ogg') else []), str(ra)], input=y.astype(np.float32).tobytes(), check=True)
 from bai import BAI, NGAN
+import bai_phim  # thêm NBG-061 đến 110 vào BAI
 def lam(k, nhe=False): q = {**BAI, **NGAN}[k]; return chuan(cao(q) if k in NGAN else soan(q, nhe), -18)
 if __name__ == '__main__':
     if sys.argv[1:2] == ['nen']: ghi(lam(int(sys.argv[2]), True), sys.argv[3]); sys.exit()
