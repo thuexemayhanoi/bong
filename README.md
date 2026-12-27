@@ -2,7 +2,7 @@
 
 Dự án Shorts hoạt hình: mỗi tập một luật kỳ lạ, dài 2:30–2:55.
 
-**Hiện tại:** đủ 100 kịch bản, đã dựng xong 100 tập, xem [`phim/README.md`](phim/README.md). Kênh YouTube: [Bống Đến Đây](https://www.youtube.com/@bongdenday), hồ sơ kênh ở [`kenh/README.md`](kenh/README.md).
+**Hiện tại:** đủ 100 kịch bản, đã dựng xong 100 tập, xem [`phim/README.md`](phim/README.md), đã hẹn giờ đủ 100 tập trên YouTube, xem [`kenh/lich-dang.csv`](kenh/lich-dang.csv). Kênh YouTube: [Bống Đến Đây](https://www.youtube.com/@bongdenday), hồ sơ kênh ở [`kenh/README.md`](kenh/README.md).
 
 - Hướng dẫn cho agent (giọng, nhịp, luật làm việc): [`AGENTS.md`](AGENTS.md)
 - 100 ý tưởng: `BONG_DAI_TY_100_Y_TUONG.xlsx`

@@ -43,7 +43,8 @@
 ## 4. Khi giao việc
 
 - Làm trên nhánh riêng, không đẩy thẳng vào `main`.
-- Không tự đăng YouTube.
+- Tập 1–100 **đã tải lên và hẹn giờ** trên YouTube theo yêu cầu chủ kênh, xem `kenh/lich-dang.csv`. Không tải lại, không đổi ngày giờ, không xóa. Video mới chỉ đăng khi chủ kênh bảo; cách làm ở `cong-cu/dang-youtube/`.
+- Kênh **không** dành cho trẻ em (chủ kênh chốt 28/12/2026).
 - Khi đăng phải bật nhãn nội dung AI, vì giọng đọc là AI.
 
 ## 5. Dựng hoặc dựng lại tập trên GitHub
