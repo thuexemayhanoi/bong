@@ -1,0 +1,48 @@
+tieude: Con Trỏ Chuột Rơi Ra Ngoài, Bố Bị "Đã Chọn"! | Bông Đại Tỷ
+tap: 56
+mota: Mũi tên chuột to bằng cái chổi rơi khỏi màn hình, chạm vào cái gì là kéo luôn cái đó. Ghế bay, cửa bay, rồi cả bố cũng bị quét xanh từ đầu đến chân. Lỡ bấm nút xóa thì sao?
+tukhoa: con trỏ chuột, máy tính, học tin học, bố và con gái, công nghệ hài hước
+ghim: Nếu có con trỏ ngoài đời, bạn kéo cái gì đi đầu tiên? 🖱️
+bia: ĐÃ CHỌN/CẢ BỐ!
+# mo
+BBC-016 trung | BONG.so.lui BO.ha.lac | Bố tớ đang bị... *bôi xanh từ đầu đến chân*! Trên đầu bố hiện dòng chữ: "Đã chọn: một ông bố." !!ĐÃ CHỌN BỐ!
+ | &56(0>.6) | Cái mũi tên trắng này rơi ra khỏi màn hình, *dài bằng cây chổi*, chạm vào đâu là kéo luôn chỗ đó!
+ can | BONG.hong.nguong^cam=063 | Chào cả nhà, tớ là Bông! Máy tính nhà tớ bị lỗi rất lạ: con trỏ chuột chui được ra ngoài, và *kéo thả đồ thật*!
+# vd
+BBC-016 trung | BONG.nghi.viet BI.nghieng | Chuyện là tớ đang làm bài tin học. Tớ rê chuột sang mép màn hình. Rê nữa. Rê nữa. *Phụt!* Mũi tên thò hẳn ra ngoài, rơi xuống bàn. ~BAT-023@6
+ can | BONG.long.gio^cam=063 | Tớ nhích chuột một tí. Mũi tên quệt vào cái ghế xoay. Cái ghế *nhấc lên, bay theo tay tớ* như con diều!
+ trung | BI.cuoi.nhao BONG.vui | Bi reo: "Kéo thùng rác đi chị!" Kéo. "Kéo cái gối!" Kéo. "Kéo *cái cửa*!" Kéo luôn. Phòng tớ giờ không có cửa, còn cửa thì ở trên nóc tủ.
+ can! | BONG.ha.giat | Rồi tớ lỡ tay bấm chuột phải. Giữa không trung hiện ra cái bảng: "*Sao chép. Dán. Đổi tên. Xóa.*" !!CÓ NÚT XÓA?!
+# rac
+BBC-016 trung | BI.long.gio BONG.lac | Bi nhanh tay bấm "Đổi tên" cho cái gối. Bi đặt là "Gà". Cái gối *kêu cục tác* một tiếng, rồi đẻ ra cái vỏ gối. ~BAT-084@6
+ trung | ME.gian.gio BONG.so | Mẹ gọi từ bếp: "Bông! Sao *cái chảo của mẹ* bay ra cửa sổ?" Dạ... con đang sắp xếp theo tên ạ. Chảo thì đứng trước chăn.
+ | BI.cuoi.gio | Bi thì thích quá, bấm "Sao chép" lên cái kẹo. *Hai cái kẹo.* Bốn cái. Tám cái. Bi không kêu ca gì về cái máy này nữa.
+ trung | %1@.5*1.4 BONG.nguong@-.6 | Mèo Mướp thấy mũi tên thì *vồ luôn*. Mướp ôm chặt, cắn, đạp hai chân sau. Mũi tên chạy, Mướp bay theo khắp phòng. ~BAT-080@4
+ can | %1^lo | Trên đầu Mướp hiện chữ: "Thư mục này *đang được sử dụng*." Đúng là đang dùng thật.
+ trung | BO.hao.gio BONG.so | Bố nghe ồn, chạy vào: "Đâu, để bố! Hồi xưa bố *học tin học văn phòng* rồi!" Bố chộp lấy con chuột... mà tớ cũng đang cầm.
+ can! | BO.ha.giat | Xoẹt! Mũi tên quét một đường chéo. Quét trúng ngay bố! Bố *xanh lè*, đứng đơ, hai tay dang ra như cái biểu tượng! ~BAT-029@.1 !!BỐ BỊ QUÉT!
+ can | BO.nghi.gio | Bố vẫn nói được: "Bông này, sao bố thấy người... *nhẹ nhẹ*, như sắp được chuyển sang ổ khác?"
+ trung | BI.so.gio BONG.lac | Bi chỉ vào bảng: "Chị ơi! Mũi tên đang đứng ngay trên *chữ Xóa*!" Tớ nín thở. Không ai được hắt xì!
+# nguy
+BBC-016 can! | BONG.so.giat | Mà con chuột thì hết pin. Nó *run bần bật*, mũi tên nhích từng tí, nháy nháy trên chữ Xóa! ~BAT-050@4 !!ĐỪNG RUNG!
+ trung | ME.so.om BI.khoc | Mẹ chạy vào, thấy bố xanh lè. Mẹ hét: "Bông! *Hoàn tác* cho mẹ! Mẹ mới cưới có mười lăm năm thôi!"
+ can | BONG.meu | Tớ bấm thử hoàn tác. Cái cửa quay về. Cái gối thôi làm gà. Nhưng bố thì... *vẫn được chọn*. Bố còn mờ mờ đi nữa chứ!
+# nghi
+ can+ | BONG.suy | Bình tĩnh nào Bông. Cô dạy rồi. Lỡ chọn nhầm thì làm sao? Chỉ cần bấm vào... *chỗ trống*! Chỗ nào không có gì hết!
+ can | BONG.nghi.gai | Mà phòng này làm gì có chỗ trống? Tường dán đầy tranh, sàn đầy đồ, trần thì *có cả cái dép của Bi*.
+ can | BONG.long.gio "BẦU_TRỜI!"@0,-.2/2.35 | Chỗ trống to nhất thế giới... là *bầu trời*!
+# giai
+ trung | BONG.hao.keo BI.vui.keo | "Bi, mở rèm ra!" Hai chị em kéo rèm. Bên ngoài trời xanh thăm thẳm, *không một gợn mây*. ~BAT-037@4
+ can | BONG.nghi.dt^cam=063 | Tớ nâng mũi tên lên. Nhẹ thôi... Qua đầu bố. Qua cái đèn. Qua khung cửa. *Đừng chạm vào cái gì hết*...
+ | &56(.6>.05) | *Tách!* Tớ bấm vào khoảng trời! Vệt xanh tuột khỏi người bố, trôi xuống sàn như nước! ~BAT-048@.1 ~BAT-065@2
+ can! | BO.cuoi.nga | Bịch! Bố rơi xuống ghế, sờ mũi, sờ tai: "*Còn nguyên!* Còn cả cái bụng!" ~BAT-031@.1 !!CÒN NGUYÊN!
+ trung | ME.long.om BO.cuoi | Mẹ ôm bố một cái thật chặt. Bố cười hì hì: "Biết thế bố cho chọn *từ sáng sớm*."
+ rong | BI.nhao.cuoi@-.8 BONG.hao.hong@0,-.2 BO.vo.cuoi@.8 *36@0,-.6/.9*1.4 | Cả nhà thở phào! Tớ kéo thả mọi thứ về đúng chỗ. *Phòng gọn chưa từng thấy.* Dọn phòng kiểu này thì ngày nào tớ cũng dọn!
+ can | BONG.vui.gio | Bài học hôm nay: trước khi bấm cái gì, *nhìn xem mình đang chọn cái gì* đã nhé!
+# ket
+BBC-016 trung | BO.vui.gio BONG.cuoi | Bố đi ra cửa sổ, vươn vai đón nắng: "Hôm nay trời đẹp quá con nhỉ? Sao ông mặt trời lại có... *cái viền xanh* thế kia?"
+ can | BONG.ha.nghieng | Viền xanh? Tớ thò đầu ra nhìn. Trên trời, ngay cạnh mặt trời, hiện một dòng chữ nhỏ: "*Đã chọn: mặt trời.*" !!THÔI CHẾT!
+ trung | BO.vui.nhat^cam=063 BONG.so.lac | Còn bố thì vừa nhặt con chuột lên: "Cái bảng này còn mở này. Để bố *tắt hộ* cho."
+ can | BONG.so.thi | "Bố ơi... con xin bố... *đừng bấm xóa*!"
+# chao
+ can | BONG.vay.cuoi | Ngày mai nếu trời vẫn sáng thì bạn biết là *Bông đã kịp* rồi đấy nhé! Tạm biệt!

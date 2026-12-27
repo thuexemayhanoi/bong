@@ -1,0 +1,48 @@
+tieude: Bố Bị Kẹt Trong Ảnh Gia Đình! | Bông Đại Tỷ
+tap: 52
+mota: Chụp ảnh hẹn giờ mà chạy vào muộn là bị kẹt luôn trong ảnh. Bố Bông thành người tí hon sau tấm kính, gõ cộc cộc đòi ra. Làm sao đưa bố ra khỏi khung trước giờ cơm tối?
+tukhoa: ảnh gia đình, chụp ảnh hẹn giờ, bố và con, khung ảnh, tình cảm gia đình
+ghim: Nhà bạn ai hay chạy vào ảnh muộn nhất? 📷
+bia: BỐ KẸT/TRONG ẢNH!
+# mo
+BBC-014 can | BONG.ha.chi^cam=029 | Cộc cộc cộc! Tiếng gõ phát ra từ... *tấm ảnh gia đình*! Mà người đang gõ là... bố tớ?! ~BAT-032@.1 ~BAT-032@.4 ~BAT-032@.7 !!BỐ ƠI?!
+ | &52(0>.6) | Bố đang ở *trong khung ảnh*! Bé bằng ngón tay, đứng sau tấm kính, vẫy lia lịa!
+ can | BONG.hong.meu | Chào cả nhà, tớ là Bông! Nhà tớ có cái máy ảnh cũ của ông, luật rất lạ: chụp hẹn giờ xong, ai *tới muộn nhất* sẽ bị kẹt trong ảnh.
+# vd
+BBC-014 trung | BO.hao.gio^cam=062 ME.vui BI.vui@.9,-.2 | Sáng nay cả nhà mặc đẹp chụp ảnh. Bố đặt máy lên tủ, bấm nút hẹn giờ mười giây: "Cả nhà *đứng yên nhé*, bố chạy vào ngay!"
+ trung> | BO.roi.chay@-.9^di=.1 BONG.vui@.8 | Mười, chín, tám... Bố vấp cái dép. Bảy, sáu... Bố nhặt cái dép. Ba, hai... Bố chạy! *Tách!* ~BAT-031@4 ~BAT-049@8
+ can | BI.nghi.gai | Bi nhìn quanh: "Ơ, *bố đâu rồi*?" Phòng khách còn bốn người. Dưới sàn còn mỗi chiếc dép.
+ can! | BONG.ha.nhat^cam=029 | Tấm ảnh từ từ hiện lên. Bố ở trong đó, một chân co, một chân duỗi, mồm há hốc. Rồi bố... *hạ chân xuống*, gãi đầu! !!BỐ CỬ ĐỘNG!
+# rac
+BBC-014 trung | ME.nghi.gio BONG.nguong | Mẹ cầm khung ảnh lên, ngắm một lúc: "Trông cũng *gọn nhà* đấy chứ." Bố trong ảnh nghe thấy, chống nạnh, lắc đầu quầy quậy.
+ can | BI.vui.dua^cam=039 | Bi thương bố, bày đĩa bánh ra trước khung: "Bố ăn đi ạ!" Bố thò tay ra, *cộp vào kính*. Bi tưởng bố chê, Bi ăn luôn giúp bố.
+ trung | BI.nguong.gai BONG.lac | Bố *quay lưng lại*, ngồi xổm xuống góc ảnh, dỗi. Từ hôm đó tới tối, ảnh gia đình nhà tớ có một cái lưng.
+ can | ME.vui.gio | Mẹ thì tiện tay treo khung lên tường bếp: "Anh đứng đó *trông nồi cơm* giúp em nhé." Bố giơ tay chào kiểu bộ đội.
+ trung | ONG.nghi.gio BA.vui | Ông nội tới xem: "Hồi năm bảy lăm ông cũng bị kẹt một lần. Ba ngày. *Yên tĩnh lắm*." Bà lườm ông: "Hèn gì ông ra trễ thế!"
+ trung | N30.vui.dua BONG.nguong | Chú giao hàng bấm chuông: "Có người nhận không cháu?" "Dạ có, mà bố cháu *đang ở trong khung* ạ." Chú đưa khung ảnh ra, bố ký tên lên kính.
+ can | BONG.long.nghieng | Mà bố cũng biết tận dụng lắm. Bố lấy *cái bình hoa trong ảnh* làm ghế, lấy cái gáy của tớ trong ảnh làm gối ngủ trưa.
+ trung | DUY.nghi.gio COM.vui.vay | Duy với Cốm sang chơi, chào rất lễ phép: "Cháu chào bác *khung ảnh* ạ!" Duy còn đo: "Bác cao đúng bốn phân rưỡi."
+ can! | BI.so.gio | Rồi Bi hét lên: "Chị ơi! *Bố đang mờ đi!*" !!BỐ MỜ DẦN!
+# nguy
+BBC-014 trung! | BONG.so.nhat ME.so | Đúng thế thật! Ảnh cũ nên màu bay nhanh. Cái áo của bố từ xanh thành *xanh nhạt*, rồi gần như trắng! ~BAT-055@.2
+ can | ME.meu.om^cam=029 | Mẹ hết đùa rồi. Mẹ ôm khung ảnh vào lòng: "Anh ơi... tối nay em nấu *món cá anh thích* mà."
+ can | BI.khoc | Bi nức nở: "Từ nay con không cười bố chạy chậm nữa đâu..."
+# nghi
+BBC-014 can+ | BONG.suy | Máy hút người tới *muộn nhất*. Bố vào sau cùng nên bố kẹt. Vậy nếu lần này bố là người *tới sớm nhất* thì sao?
+ can | BONG.long.gio^cam=062 "CHỤP_LẠI!"@0,-.2/2.35 | Phải chụp thêm một tấm nữa! Và cho bố *vào trước cả nhà*!
+# giai
+ trung | BONG.hao.gio^cam=029 ME.gat | Tớ đặt khung ảnh đứng ngay giữa phòng, *hàng đầu tiên*, chỗ đẹp nhất. Tớ nói vào kính: "Bố ơi, bố đứng sẵn, đừng chạy đi đâu nhé!"
+ can | BONG.nghi.suy | Nhưng máy vẫn cần *một người tới muộn*. Ai bây giờ? Mẹ thì không được. Bi thì không được. Tớ thì... còn phải làm bài kiểm tra.
+ | ONG.vui.gio BA.nhay | Ông nội giơ tay xung phong: "Để ông! Ông thích *ba ngày yên tĩnh*!" Bà kéo tay ông xuống ngay.
+ trung | BI.long.om BONG.vui | Bi chạy vào phòng, bế ra *con gấu bông*: "Bạn ấy nói bạn ấy đi được ạ!" Mười, chín, tám... cả nhà đứng sẵn. Hai, một, Bi kéo gấu vào sau cùng!
+ | &52(.6>.02) | *Tách!* Tấm kính sáng lên! Bố lao ra khỏi khung, lộn một vòng, to dần, to dần, *to đúng bằng bố*! ~BAT-049@.1 ~BAT-042@2
+ can! | BO.cuoi.nhao | "BỐ RA RỒI!" Bố ôm cả nhà, *ôm luôn cái dép*! !!BỐ RA RỒI!
+ rong | ME.om.cuoi@-.8 BO.cuoi.om@0,-.2 BI.nhao.cuoi@.8 *36@0,-.6/.9*1.4 | Cả nhà xoay vòng vòng! Bố hứa: "Từ giờ, *việc gì của nhà mình* bố cũng tới sớm nhất!"
+ can | ME.vui.dua | Mẹ dọn cá ra. Bố ngồi vào bàn trước tiên, ngồi từ lúc *cá còn chưa vào chảo*.
+# ket
+BBC-014 trung | BONG.nghi.nhat^cam=029 BI.nghieng | Tấm ảnh mới hiện lên rồi. Ông, bà, bố, mẹ, tớ, Bi. *Đủ cả nhà!* Ai cũng cười. Đẹp ghê!
+ can | BI.suy.gio | Bi chỉ vào góc dưới: "Thế còn bạn gấu của em *có buồn không* hả chị?" Hai chị em ghé sát vào nhìn.
+ can! | BONG.cuoi.gio | Con gấu bông ngồi vắt chân, đeo kính râm, *giơ hai ngón tay* tạo dáng! !!TẠO DÁNG!
+ trung | BI.cuoi.nhao BONG.nhay | Nhìn mặt là biết ngay: bạn ấy đã *chờ cái ngày này* từ lâu lắm rồi.
+# chao
+ can | BONG.vay.cuoi | Tối nay rủ cả nhà chụp một tấm nhé! Nhưng nhớ, ai bấm máy thì... *chạy nhanh lên*! Tạm biệt cả nhà!

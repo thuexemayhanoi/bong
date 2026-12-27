@@ -1,0 +1,47 @@
+tieude: Thi Nhảy Xa Mà Tính Cả Cái Nơ! | Bông Đại Tỷ
+tap: 58
+mota: Trọng tài đo từ món đồ rơi xa nhất của người nhảy. Bông nhảy một mét, nơ bay ba mét. Đối thủ thả khăn dài tới cuối hố cát, còn Bi cầm ô bay luôn qua khán đài. Ai mới là người thắng?
+tukhoa: nhảy xa, hội thao, thi đấu thể thao, trọng tài, công bằng
+ghim: Món đồ nào của bạn sẽ bay xa nhất khi bạn nhảy? 🏅
+bia: NHẢY XA/TÍNH CẢ NƠ!
+# mo
+BBC-008 trung! | BONG:013.ha.nhao N27.hao.gio | Tớ nhảy được có *một mét tám*. Trọng tài chạy qua mặt tớ, cắm cờ: "Kết quả: *năm mét hai*!" Ơ?! !!5 MÉT 2?!
+ | &58(0>.6) | Ông không đo chân tớ. Ông đo... *cái nơ*! Nó tuột ra, bay vèo tới tận cuối hố cát!
+ can | BONG:013.hong.cuoi | Chào cả nhà, tớ là Bông! Hội thao phố tớ thi nhảy xa có luật rất lạ: đo tới *món đồ xa nhất* thuộc về người nhảy.
+# vd
+BBC-008 trung | N27.vui.gio BONG:013.hao | Trọng tài đọc luật: "Của ai người nấy nhận. *Rơi ở đâu, tính ở đó*!" Cả sân im lặng ba giây. Rồi ai cũng bắt đầu lục túi.
+ trung | N14.hao.gio COM:thao.nghi | Đội trưởng đội bạn quàng thêm *cái khăn dài sáu mét*. Bạn ấy nhảy một cái bằng con ếch, rồi quăng khăn. Khăn trải ra: bảy mét rưỡi!
+ can! | N14.cuoi.hong | "Kỷ lục mới!" Khán giả vỗ tay. Bạn ấy cúi chào, *vấp luôn vào khăn*, lăn thêm một mét. Tính là tám mét rưỡi! !!8 MÉT RƯỠI!
+ trung | TEO:22.long.gio DUY:thao.lac | Tèo thấy thế, cởi giày, nhảy, rồi ném giày. Giày bay qua hố cát, qua hàng rào, trúng *nồi nước chấm của cô bán bánh*. ~BAT-029@5 ~BAT-061@7
+# rac
+BBC-008 trung | N21.gian.gio TEO:22.nguong | Cô bán bánh cầm chiếc giày đi vào: "Của đứa nào đây?" Trọng tài mừng quá: "Của Tèo! *Ba mươi hai mét*! Cô đứng yên để tôi đo!"
+ trung | DUY:thao.suy.viet BONG:013.nguong | Duy tính: "Nếu tớ gửi *một bức thư* cho bà ngoại ở quê, rồi tớ nhảy... thì tớ được một trăm hai mươi cây số."
+ can | COM:thao.roi.chay | Cốm mang cái vali đồ múa. Cốm chạy đà, nhảy, vali mở ra. Váy bay, nơ bay, vớ bay, *cả con lật đật cũng bay*. Trọng tài đo tới chiều.
+ | THAY.nghi.gio | Thầy Nghiêm đứng xem, lặng lẽ *buộc chặt lại cà vạt*. Thầy bảo thầy không thi đâu, thầy chỉ cẩn thận thôi.
+ trung | ONG.hao.gio BA.lac | Ông nội cũng xin thi. Ông bước nhẹ một bước, rồi... *hắt xì*. Hàm răng giả bay bốn mét. Ông giơ hai tay ăn mừng, cười móm mém.
+ | BA.nhay.nhat | Bà nội xách cái xô đi nhặt: "Ông mà thi nữa thì tối nay *ăn cháo* nhé."
+ trung | BI.hao.gio^cam=049 BONG:013.nghi | Rồi tới em Bi. Bi nhỏ nhất, chân ngắn nhất. Bi *mang theo cái ô che nắng* to gấp đôi người.
+ rong! | BI.ha.nang@-.7^di=.7^nang | Bi nhún, nhảy... gió thổi! Vèo! Cái ô xách Bi *bay lên*! Bay qua hố cát! Bay qua khán đài! ~TT-092@1:-8 !!BI BAY RỒI!
+ can | BONG:013.so.chay | "Bi ơi! *Bỏ tay ra!*" "Không được! Bỏ ra là em rơi!" "Thế đừng bỏ tay ra!" Tớ chạy theo ở dưới, giang hai tay.
+# nguy
+BBC-008 trung! | BI.khoc.nga BONG:013.so.om | Bi rơi tõm xuống *tấm đệm nhảy cao*, may quá. Còn cái ô thì cứ bay tiếp, bay tiếp, thành chấm nhỏ trên trời. ~BAT-031@1
+ can | BI.meu | Bi phủi cát, hỏi nhỏ: "Chị ơi, em có nhảy xa không? *Em nhảy thật mà*. Em tập một tuần..."
+ trung | N27.roi.gai N14.gian | Trọng tài thì đang cãi nhau với ba đội: khăn có tính không, răng có tính không, giày *đang ở trong nồi* có tính không! !!CÃI NHAU TO!
+ can | BONG:013.chan.lac | Từ sáng tới giờ, thi nhảy xa mà *chẳng ai nhìn chân ai* cả.
+# nghi
+BBC-008 can+ | BONG:013.suy | Đồ bay xa thì vui thật. Mà nhảy xa bằng chân thì cũng cần được khen. Hai chuyện *khác nhau* mà lại đo chung một cái thước...
+ can | BONG:013.long.gio^cam=059 "HAI_CÁI_THƯỚC!"@0,-.2/2.35 | Thì *tách ra*! Hai cái thước, hai loại giải!
+# giai
+ trung | BONG:013.hao.gio N27.gat | Tớ thưa trọng tài: "Giải chính, mình đo *dấu gót giày trên cát*. Còn đồ bay thì mình gắn thẻ số, chấm giải phụ, cho vui ạ!"
+ can | N27.long.gio | Ông ngẫm nghĩ, rồi vỗ trán: "Trời đất! Hai mươi năm nay sao tôi *không nhìn xuống đất* nhỉ?"
+ | &58(.6>.1) | San phẳng cát! Thi lại từ đầu! Chỉ có *đôi chân và hơi thở*. Phập! Phập! Từng dấu giày in rõ mồn một! ~TT-193@2:-8
+ trung | BI.nhao.cuoi BONG:013.vo.cuoi | Bi chạy đà bằng hết sức. Bi nhảy. Một mét mốt! Không nhất, không nhì. Mà hơn hôm qua *đúng hai gang tay*!
+ can! | BI.cuoi.nhao | "Em *tự nhảy* đấy! Không có ô luôn!" !!TỰ NHẢY ĐẤY!
+ rong | N14.vo.cuoi@-.8 BONG:013.hao.vo@0,-.2 COM:thao.nhao.cuoi@.8 *36@0,-.5/.9*1.4 | Cả sân vỗ tay! Giải nhất thuộc về bạn có dấu chân xa nhất. Ông nội tớ thì được giải "*Nụ cười bay xa*". Ông đeo răng vào nhận.
+# ket
+BBC-008 trung | N27.vui.gio BI.vui | Trọng tài cầm tờ giấy cuối cùng: "Và giải đặc biệt hôm nay, dành cho *một vận động viên rất kiên cường*..." Bi đứng thẳng lưng, hồi hộp.
+ can | N27.hao.gio | "Tự bay, tự lái, *tự tìm chỗ hạ cánh*. Từ sáng tới giờ chưa hề cãi trọng tài một câu..."
+ trung! | =BDC-049@.1,.1/.2*2.2 BI.ha.gai@-.7 | "Giải Vận động viên tự lập thuộc về... *cái ô của Bi*!" Cái ô vừa về tới nơi, đậu ngay ngắn trên bục! !!CÁI Ô?!
+ can | BI.nguong.vo | Bi vỗ tay thật to: "Em *huấn luyện* bạn ấy đấy ạ!"
+# chao
+ can | BONG:013.vay.cuoi | Bạn nhảy xa được mấy gang tay? Nhớ đo ở gót chân nhé, đừng đo... *cái dép văng*! Tạm biệt!

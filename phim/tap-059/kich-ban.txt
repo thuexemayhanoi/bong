@@ -1,0 +1,49 @@
+tieude: Cửa Lâu Đài Chỉ Mở Khi Trả Lời SAI! | Bông Đại Tỷ
+tap: 59
+mota: Một cộng một bằng mấy? Trả lời bằng hai là cửa khóa chặt. Bông nói "bằng con cá", cửa hé ra một khe! Cả vua lẫn quan phải thi nhau trả lời ngớ ngẩn để được vào nhà.
+tukhoa: câu đố, lâu đài, nhà vua, trả lời sai, đố vui hài hước
+ghim: Một cộng một bằng gì? Trả lời thật SAI cho cửa mở nào! 🚪
+bia: TRẢ LỜI SAI/MỚI MỞ!
+# mo
+BBC-040 can | BONG.gian.gio | Một cộng một bằng mấy? *Bằng hai!* Đúng rồi còn gì nữa! Thế sao cái cửa này... không chịu mở? !!ĐÚNG MÀ!
+ | &59(0>.35) | Cả đoàn khách đứng chờ, mà cửa lâu đài *im như thóc*. Ai trả lời đúng, nó còn khóa thêm một ổ!
+ can | BONG.hong.nguong | Chào cả nhà, tớ là Bông! Lâu đài này có cái cửa rất lạ: nó chỉ mở khi mình *trả lời sai*.
+# vd
+BBC-040 trung | N34.vui.gio N35.hao | Hôm nay đức vua mời khách về dự tiệc. Tới cổng, cửa hỏi: "Một cộng một bằng mấy?" Vua cười ha hả: "Dễ thế! *Hai!*" Cạch. Khóa. ~BAT-033@8
+ trung | N35.hao.gio N34.nghi | Quan giữ cổng vuốt râu: "Để thần! Chắc nó muốn câu khó." Cửa hỏi: "Con gì có bốn chân?" Quan đáp: "Con *mèo, chó, trâu, ngựa, hươu*." Cạch cạch cạch cạch cạch!
+ can! | N35.ha.giat | *Năm câu đúng, năm cái khóa!* !!THÊM 5 KHÓA!
+ trung | DUY.hao.gio BONG.lac | Duy bước lên, tự tin: "Một cộng một bằng hai, vì tập hợp số tự nhiên..." Duy chứng minh *hai trang giấy*. Cửa khóa xong còn kéo thêm cái tủ chèn vào trong.
+ | MIT.nghi.gio | Em Mít hỏi một câu rất hay: "Thế mình *gõ cửa* được không ạ?" Gõ. Cửa đáp: "Không có nhà!"
+# rac
+BBC-040 trung | TEO.meu.om COM.chan | Tèo ngửi thấy mùi gà quay bay qua khe cửa. Tèo đói lắm rồi. Cửa hỏi Tèo: "Một cộng một?" Tèo mếu: "Bằng... *một con gà*..."
+ can! | TEO.long.gio | Kẹt... Cửa *hé ra một khe*! Đủ cho mùi gà thơm hơn! ~TT-028@.1:-6 !!HÉ RỒI!
+ trung | BONG.long.gio TEO.ha | Tớ thử ngay: "Bằng *con cá*!" Kẹt! Hé thêm một tí. "Bằng thứ Năm!" Kẹt! Thêm tí nữa! Trời ơi, nó thích trả lời sai!
+ trung | N34.hao.gio N35.lac | Nhà vua xua tay: "Trẫm là vua, trẫm *không bao giờ nói sai*!" Cửa nghe thấy, tưởng là câu trả lời. Mà câu này sai thật. Cửa mở thêm một gang.
+ can | N34.nguong.gai | Vua hỏi nhỏ: "Ơ, thế *trẫm có sai bao giờ* à?" Cả đoàn nhìn đi chỗ khác. Có người huýt sáo.
+ trung | DUY.roi.gai BONG.vui | Khổ nhất là Duy. Duy cố lắm: "Bằng... bằng... *hai phẩy không*." Cạch! Khóa. Duy khóc: "Tớ không biết sai kiểu gì!"
+ can | COM.vui.gio | Cốm dỗ: "Cậu cứ nghĩ tới *bài hát của Tèo* ấy." Duy nhắm mắt: "Bằng... cái quạt?" Kẹt! Duy sướng quá, ngã ngửa.
+ | ONG.vui.gio BA.nghi | Ông nội tớ thì có năng khiếu: "Một cộng một bằng *cái hồi năm bảy lăm*!" Kẹt! Kẹt! Một câu mà mở được hai nấc.
+ can | BI.cuoi.gio | Em Bi nói: "Bằng *chị Bông xinh nhất*!" Kẹt! Ơ kìa. Sao câu này... cửa lại mở?
+ trung | %11@.6*1.4 BONG.nghi@-.6 | Có bạn cáo đứng xem, mách: "Phải sai *cho có duyên* cơ. Sai nhạt quá nó không chịu đâu." Cửa gật đầu cái rụp.
+# nguy
+BBC-040 trung! | N36.so.gio N34.so | Lính trên tường hô: "Tâu, *mưa đá đang tới*! Một phút nữa thôi!" Mà khe cửa mới to bằng... cái bánh đa! ~TT-083@.2:-6 !!MƯA ĐÁ!
+ rong | N34.roi.gio@-.8 N35.so.lac@0,-.3 TEO.meu.day@.8 | Ai cũng cuống lên. Mà cuống lên thì toàn *nói thật*! "Trời sắp mưa!" Cạch! "Mở ra đi!" Cạch! "Ướt hết bây giờ!" Cạch cạch!
+ can | BONG.meu.om | Cứ đà này thì khe cửa sắp đóng kín! Mà mọi người càng sợ thì càng *không nghĩ ra cái gì ngớ ngẩn* được.
+# nghi
+BBC-040 can+ | BONG.suy | Lúc nào thì người ta nói linh tinh nhất, mà lại vui nhất nhỉ? Lớp tớ có một lúc: *giờ ra chơi*!
+ can | BONG.long.gio "THI_NÓI_SAI!"@0,-.2/2.35 | Đừng sợ nữa! Mình *chơi trò chơi* đi! Thi xem ai nói sai buồn cười nhất!
+# giai
+ trung | BONG.hao.gio N34.long | "Câu một! Con gì kêu gâu gâu?" Vua giơ tay: "*Cái ấm nước!*" Cả đoàn phá lên cười. Kẹt! ~TT-028@6:-6
+ trung | N35.cuoi.gio COM.cuoi.gio | "Mặt trời mọc ở đâu?" Quan hô: "*Trong tủ lạnh!*" Cốm hô: "Ở tai trái ông em!" Kẹt! Kẹt! Rộng hơn nữa rồi!
+ can | DUY.cuoi.nhao | Rồi Duy hét lên, to nhất từ đầu tới giờ: "Một cộng một bằng... *TÌNH YÊU*!" !!TÌNH YÊU?!
+ | &59(.35>1) | Cửa cười rung cả bản lề! *Ầm!* Mở toang cả hai cánh! ~BAT-032@3 ~BAT-065@4
+ rong> | N34.cuoi.chay@-.9^di=.4 TEO.cuoi.chay@-1.2,-.3^di=0 COM.cuoi.chay@-.5,-.3^di=.8 *36@0,-.6/.9*1.4 | Cả đoàn ùa vào! Người cuối cùng vừa bước qua thì mưa đá rơi *lộp bộp* sau lưng! ~BAT-032@5 ~BAT-032@5.3 ~BAT-032@5.6
+ can | N34.long.gio | Vua lau nước mắt vì cười: "Lâu lắm rồi trẫm mới *được nói sai* mà không ai run! Sướng quá!"
+ | N35.nguong.gat | Quan ghi vào sổ: "Từ nay mỗi tuần, cả triều *được nói sai một buổi*."
+# ket
+BBC-040 trung | N34.hao.hong N35.vui | Tiệc tan, vua tiễn khách ra cổng, rồi quay vào. Cửa đóng lại, hỏi một câu cuối cùng: "*Ai là vua?*"
+ can | N34.hao.chi | Vua ưỡn ngực, chỉ vào mình: "Tất nhiên là *trẫm*!" Cạch! Khóa. ~BAT-033@5 !!KHÓA RỒI!
+ trung | N34.meu.suy N36.nghi | Vua đứng ngoài cửa nhà mình. Vua nhìn trái, nhìn phải. Rồi vua thở dài, chỉ đại vào... *cái ghế gỗ* cạnh cổng.
+ can! | N36.hao.gat | Kẹt! Cửa mở toang. Và hai hàng lính đồng loạt giơ tay chào cái ghế: "*Bệ hạ vạn tuế!*" !!GHẾ VẠN TUẾ!
+# chao
+ can | BONG.vay.cuoi | Đố bạn: Bông đang vẫy tay phải hay tay trái? Trả lời thật *sai và thật có duyên* cho cửa mở nhé! Xin chào... à, tạm biệt!

@@ -1,0 +1,47 @@
+tieude: Tiệm Cắt Tóc Cắt Luôn... Cái Hàng Rào! | Bông Đại Tỷ
+tap: 57
+mota: Kéo phép của tiệm này cắt trên ảnh thế nào thì ngoài đời thành y như thế. Thợ xén nhầm tay ghế bố đang ngồi, cắt mất hàng rào nhà hàng xóm. Đến lượt ảnh của Bông thì sao?
+tukhoa: tiệm cắt tóc, cắt ảnh, chỉnh ảnh, kéo phép thuật, hàng xóm
+ghim: Bạn từng bị cắt tóc hỏng bao giờ chưa? Kể Bông nghe! 💇
+bia: KÉO PHÉP/CẮT NHẦM!
+# mo
+BBC-029 can | BONG.ha.gai | Tớ chỉ nhờ bác thợ *tỉa có một tí tóc xù trên ảnh* thôi. Thế mà ngoài đời, đầu tớ... mát lạnh! !!TÓC ĐÂU?!
+ | &57(0>.6) | Cái kéo này nè! Nó cắt trên ảnh, mà ngoài đời *mất đúng chỗ đó*! Xoẹt một cái là xong!
+ can | BONG.hong.nguong | Chào cả nhà, tớ là Bông! Tiệm tóc phố tớ có cây kéo rất lạ: cắt được *đường viền của mọi thứ*, miễn là có ảnh.
+# vd
+BBC-029 trung | N26.vui.gio BONG.vui | Bác thợ khoe: "Bác mới mua kéo đời mới! Khách *khỏi cần ngồi ghế*, đưa ảnh là được." Tiện ghê! Tớ đưa ngay tấm ảnh thẻ.
+ can | BONG.nghi.gio^cam=029 | "Bác tỉa giúp cháu *chỗ xù xù* này ạ." Bác nheo mắt, lưỡi thè ra, xoẹt... Bác hắt xì! Xoẹt xoẹt xoẹt!
+ can! | N26.ha.nhat | Trong ảnh, tớ còn đúng *một cọng tóc*. Ngoài đời, may quá, bác vẽ lại kịp bằng bút dạ. Nên hôm nay tóc tớ hơi... đen quá mức. !!1 CỌNG TÓC!
+ trung | BO.hao.dua^cam=029 N26.vui | Tới lượt bố. Bố đưa ảnh *chiếc ghế bành* yêu quý: "Bác cắt giúp tôi cái chỉ thừa ở tay ghế." Dễ quá! Xoẹt!
+# rac
+BBC-014 trung | BO.vui.ngoi BONG.nghi | Ở nhà, bố đang tựa tay vào ghế, uống trà. Phụt! *Tay ghế biến mất.* Bố nghiêng, nghiêng, nghiêng... rồi biến khỏi khung hình. ~BAT-031@8
+ can | BO.nguong.gai | Bố nói vọng lên từ dưới sàn: "Bác ấy cắt *khéo thật*. Cắt gọn cả bố."
+BBC-029 trung | N20.vui.dua^cam=029 N26.gat | Bác hàng xóm mang ảnh khu vườn: "Tỉa giùm tôi *bụi cây lấn sang*." Xoẹt! Bụi cây còn nguyên. Hàng rào thì đi mất.
+BBC-020 rong | %9@-.7*1.5 %10@0,.2*1.5 %10@.4*1.5 | Không có hàng rào, gà nhà bác *sang nhà ông tớ ăn sáng*, ăn trưa, rồi xin ngủ lại. Ông tớ thì rất vui. Ông được sáu quả trứng. ~BAT-084@2
+BBC-029 trung | COM.vui.dua^cam=029 N26.long | Cốm mang ảnh cái váy, nhờ cắt *cái nơ hơi to*. Kéo trượt tay, cắt luôn chữ "váy". Từ đó cả lớp gọi nó là "cái... ấy".
+ trung | TEO.cuoi.gio DUY.nghi | Tèo thì mang ảnh bài kiểm tra: "Bác cắt giúp cháu *con số bốn*!" Bác cắt thật. Bài không có điểm, nên phải làm lại từ đầu.
+ trung | BI.vui.dua^cam=029 N26.nghi | Em Bi đưa ảnh đĩa rau luộc: "Bác *cắt hết rau* giúp cháu với ạ!" Bác nháy mắt. Tối ấy mẹ dọn cơm, ngó mãi cái đĩa trắng tinh.
+ can! | DUY.ha.chi | Duy nhìn qua cửa kính, mặt tái mét: "Mọi người ơi... *cái cột đèn* ngoài kia chỉ còn một nửa!" !!NỬA CỘT ĐÈN!
+# nguy
+BBC-023 rong | N24.ha.gio@-.8 N22.gian.gio@0,-.3 N21.so.gio@.8 | Cả phố kéo tới! Người mất quai nồi, người mất bánh xe, bác bán phở *mất chữ phở* trên biển, khách tưởng bác bán không khí!
+BBC-029 can! | N26.so.lac | Bác thợ run cầm cập, tay vẫn cầm kéo. Mà bác càng run thì kéo càng... *xoẹt xoẹt xoẹt*! ~BAT-055@.2 !!BÁC ƠI, DỪNG!
+ can | N26.khoc | Bác ngồi thụp xuống: "Bác chỉ muốn làm *nhanh cho khách khỏi chờ* thôi mà..."
+ can | BONG.meu | Thương bác ghê. Cái kéo thì sắc, còn mắt bác thì... *quên kính ở nhà* từ hôm thứ Hai.
+ | BO.cuoi.gio | Bố tớ an ủi: "Không sao đâu bác, ngồi ghế không tay... *lưng tôi tự nhiên thẳng ra*!"
+# nghi
+BBC-029 can+ | BONG.suy | Kéo cắt tất cả những gì nó thấy. Vậy cái gì *không muốn bị cắt*, thì đừng cho nó thấy! Giống lúc mẹ tô móng tay ấy...
+ can | BONG.long.gio^cam=012 "CHE_LẠI_ĐÃ!"@0,-.2/2.35 | Mẹ dán băng dính quanh móng! *Che lại trước, rồi mới làm!*
+# giai
+ trung | BONG.hao.cat DUY.vui.viet | Tớ với Duy cắt bìa cứng thành từng miếng. Muốn tỉa cái gì thì khoét đúng chỗ đó, còn lại *che kín mít*. Bác thợ đeo kính vào.
+ can | N26.nghi.viet^cam=013 | Còn những thứ lỡ cắt mất thì sao? Bác cầm bút dạ, *vẽ lại từng đường viền*. Chậm rãi. Không hắt xì.
+ | &57(.6>.05) | Nét bút khép lại tới đâu, ngoài đời hiện ra tới đó! Tay ghế! *Hàng rào!* Nửa cái cột đèn! Chữ phở! ~BAT-039@3 ~BAT-065@6
+ can! | N22.long.nhao | "Phở về rồi!" Bác bán phở ôm cái biển. Chữ mới còn được bác thợ vẽ thêm... *một cọng hành*! !!PHỞ VỀ RỒI!
+ rong | BO.vo.cuoi@-.8 BONG.hao.hong@0,-.2 N26.cuoi.cui@.8 *36@0,-.6/.9*1.4 | Cả phố vỗ tay! Bác thợ cúi đầu: "Từ nay bác làm *chậm một chút, mà chắc*!" Ai cũng gật. Chờ thêm năm phút thì có sao đâu!
+ trung | ONG.meu.vay %9@.5*1.5 | Chỉ có ông tớ là hơi buồn. Đàn gà *về nhà rồi*. Ông đứng bên hàng rào vẫy tay, mắt rưng rưng.
+# ket
+BBC-029 trung | N26.hao.gio BONG.vui | Để cảm ơn, bác thợ treo lên tường tấm ảnh cửa tiệm, bác vừa tự tay chỉnh: "Cháu xem, *đẹp chưa*! Gọn gàng, không thừa một nét!"
+ can | BONG.nghi.nghieng | Đẹp thật ạ. Sáng sủa, thoáng đãng. Mà sao tớ thấy nó... *thoáng quá* thì phải?
+ can! | BONG.ha.lac | Tớ quay ra định về. Trước mặt là bức tường. Bên trái là tường. Bên phải cũng là tường! !!LỐI RA ĐÂU?
+ trung | N26.nguong.gai BONG.meu | "Bác ơi! Bác *quên vẽ lại cái cửa* rồi!"
+# chao
+ can | BONG.vay.cuoi | Trong lúc chờ bác vẽ cửa, bạn kể Bông nghe xem kiểu tóc nào *buồn cười nhất* bạn từng để nhé!

@@ -1,0 +1,48 @@
+tieude: Viên Trân Châu Phồng To Bằng Quả Bóng! | Hoạt Hình Hài
+tap: 54
+mota: Trân châu ở quán này cứ lọt qua ống hút là phồng thành quả bóng khổng lồ. Tèo hút thử một cái, bật tung nắp cốc, che kín màn chiếu phim ngoài sân. Còn cả phường đang chờ xem!
+tukhoa: trà sữa trân châu, chiếu phim ngoài trời, quả bóng khổng lồ, bạn bè, đồ uống
+ghim: Bạn thích topping gì nhất? Đừng để nó phồng lên nhé! 🧋
+bia: TRÂN CHÂU/KHỔNG LỒ!
+# mo
+BBC-028 can | BONG.ha.lui^cam=036 | Tớ gọi cốc *cỡ nhỏ*. Nhỏ nhất quán. Mà viên trân châu vừa chui ra khỏi ống hút thì nó... to bằng *cái đầu tớ*! !!TO THẾ?!
+ | &54(0>.6) | Phụt! Phụt! Viên nào lọt qua ống hút cũng *phồng thành quả bóng*, đen bóng, núng na núng nính!
+ can | BONG.hong.cuoi | Chào cả nhà, tớ là Bông! Quán trà sữa phố tớ có loại trân châu rất lạ: nằm trong cốc thì bé, *chui qua ống hút* là khổng lồ.
+# vd
+BBC-028 trung | N29.vui.dua BONG.vui | Cô chủ quán dặn: "Cháu *uống trà thôi*, đừng hút mạnh nhé." Tớ gật đầu. Tớ thì ngoan. Nhưng bên cạnh tớ là... Tèo.
+ trung | TEO.hao.gio BONG.lac | Tèo xắn tay áo: "Chuyện nhỏ! Để tớ *hút thử một cái*!" Tèo chu môi, hóp má, lấy hơi từ tận gót chân...
+ can! | TEO.ha.nga | *BÙM!* Nắp cốc bay lên trời! Một quả trân châu to như quả bóng tập thể dục đẩy Tèo ngồi phịch xuống đất! ~BAT-042@.1 ~BAT-031@4 !!BÙM!
+ can | TEO.nghi.gai | Tèo ngồi trên quả trân châu, nhún nhún, rồi gật gù: "Ừm. *Hơi dai*."
+# rac
+BBC-028 trung | DUY.nghi.gio COM.vui.gio | Duy hút rất khẽ, tính toán từng ly. Quả của Duy ra *vuông*. Cốm hút theo nhịp nhạc, ra ba quả xếp thành hình chuột... à không, hình con gấu.
+ can | MIT.vui.om^cam=036 | Em Mít hút bé tí ti, ra một quả nhỏ bằng quả cam. Mít đặt tên cho nó là *Đen*, rồi dắt Đen đi dạo.
+ trung | BI.cuoi.nhao BONG.so | Em Bi ôm một quả, tưởng bóng, sút một cái. Nó nảy vào tường, nảy lên mái, *nảy qua đầu bác bảo vệ*, rồi dính chặt vào nón bác. ~BAT-026@4 ~BAT-026@5
+ can | N20.nghi.gio | Bác sờ sờ lên đầu: "Ai cho bác *đội cái nồi* thế này?" Dạ, đó là topping ạ.
+ trung | N22.nghi.gio BONG.nguong | Bác bán phở bên cạnh thò đầu ra: "Cháu ơi, có *một viên* vừa lăn vào nồi nước dùng của bác. Giờ bác bán... phở trân châu à?"
+ trung | ONG.vui.ngoi BA.nghi | Ông nội đi qua, tưởng ghế mới của quán. Ông ngồi xuống. Quả trân châu lún xuống, rồi *bắn ông sang ghế bên kia*. Ông bảo: "Làm lại phát nữa!"
+BBC-034 rong | TEO.roi.day@-.7 BONG.so.keo@.6 | Mà tối nay ở sân có *chiếu phim* cho cả phường! Ba quả trân châu của Tèo lăn ra đó, chen chúc nhau, chắn kín mít chỗ treo màn.
+ can! | N19.gian.gio | Thầy hiệu trưởng giơ đèn pin: "Ai để *ba quả đồi* ở đây?" !!BA QUẢ ĐỒI!
+ trung | TEO.meu.day DUY.roi.keo | Bọn tớ đẩy. Nó lún. Bọn tớ kéo. Nó giãn. Tèo thử *cắn cho xẹp*. Cắn một miếng, miếng ấy cũng phồng lên nốt.
+ | TEO.so.om | Bây giờ trong miệng Tèo có một quả trân châu *to bằng quả cam*. Tèo nói câu nào cũng chỉ nghe thấy: "Ưm ưm ưm!"
+# nguy
+BBC-034 trung! | N16.so.gio BONG.so | Bạn dẫn chương trình chạy tới: "Còn *năm phút nữa* là chiếu! Hai trăm người đang trải chiếu rồi!" Mà cái màn thì không còn chỗ treo! ~BAT-055@.2 !!CÒN 5 PHÚT!
+ can | COM.meu.om | Có mấy em bé ôm gối ngồi hàng đầu, ngước lên hỏi: "Chị ơi, *phim là ba cục đen này* hả chị?"
+ can | TEO.khoc.nguong | Tèo cúi gằm: "Tại tớ. Tớ chỉ muốn uống cho *nhanh hơn mọi người*..."
+# nghi
+BBC-034 can+ | BONG.suy | Đẩy không đi, kéo không nhúc nhích. Nó đứng *chắc như cây cột*. Khoan. Cột à? Màn chiếu phim thì cần cái gì nhỉ?
+ can | BONG.long.gio^cam=019 "HAI_CÁI_CỘT!"@0,-.2/2.35 | Cần *hai cái cột*! Mình đang có sẵn rồi!
+# giai
+ trung | BONG.hao.keo TEO.long.day | Tớ chạy về lấy tấm khăn trải giường trắng của mẹ. Tèo với Duy lăn trân châu ra hai bên. Dính thế này thì *khỏi cần đóng đinh*!
+ | DUY.vui.gio^cam=010 | Duy ngắm nghía: "Trái cao hơn phải *hai phân*!" Tèo hút thêm một hơi nhẹ. Cân luôn!
+ can | TEO.vui.nhao | Tèo trèo lên quả cao nhất, dán góc khăn vào. Dính cái bẹp! Tèo bảo: "*Lần đầu tiên* trân châu nghe lời tớ!"
+ | &54(.6>1) | Hai chùm trân châu đứng hiên ngang, tấm màn trắng căng phẳng ở giữa. Đèn tắt. *Phim bắt đầu!* ~BAT-065@4
+ rong | BI.cuoi.vo@-.8 BONG.hao.ngoi@0,-.2 COM.vo.cuoi@.8 *36@0,-.6/.9*1.4 | Hai trăm người ồ lên! Các em bé *tựa lưng vào trân châu* mà xem, vừa êm vừa thơm mùi đường nâu! !!ĐÃ QUÁ!
+ trung | N29.cuoi.dua TEO.nguong | Cô chủ quán mang trà ra mời cả sân, *không ống hút*, chỉ có thìa. Tèo múc từng viên, nhai chậm rãi, lần đầu biết trân châu có vị gì.
+ can | TEO.long.gio | Tèo ngạc nhiên lắm: "Ơ! *Uống chậm* thì... ngon hơn hả?"
+# ket
+BBC-034 trung | COM.vui.ngoi BONG.vui.ngoi | Phim tới đoạn hay nhất. Hoàng tử cúi xuống, sắp nói điều quan trọng. Cả sân *nín thở*...
+ can | BONG.nghi.nghieng | Ơ, sao hoàng tử cứ *cao dần* lên thế nhỉ? Cao nữa. Cao hơn cả mái nhà. Cả sân ngửa cổ theo.
+ can! | BONG.ha.chi | Không phải hoàng tử! Là *cái màn*! Hai cái cột đang phồng to, từ từ *bay lên trời*! !!BAY MẤT PHIM!
+ trung | N29.gian.gio TEO.so.nguong | Từ xa, tiếng cô chủ quán vọng tới: "Đứa nào vừa *gọi thêm topping* đấy hả?" Cả sân quay lại nhìn Tèo. Miệng Tèo... đang ngậm ống hút.
+# chao
+ can | BONG.vay.cuoi | Uống trà sữa thì *từ từ thôi* bạn nhé! Còn bây giờ, ai có cái thang dài dài cho Bông mượn với!

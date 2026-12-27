@@ -1,0 +1,46 @@
+tieude: Đầu Bếp Ngoài Hành Tinh Nấu Theo Nét Mặt! | Hoạt Hình Hài
+tap: 60
+mota: Nhà hàng vũ trụ không có thực đơn. Đầu bếp nhìn mặt khách mà nấu: Bông cười thì bánh có hai má, Bi há miệng thì súp có lỗ, bố nhăn mày vì giá tiền thì bánh mì gãy đôi!
+tukhoa: nhà hàng vũ trụ, đầu bếp, nét mặt, món ăn vui nhộn, người ngoài hành tinh
+ghim: Nhìn mặt bạn lúc này thì đầu bếp sẽ nấu món gì? 😆
+bia: NHÌN MẶT/NẤU ĂN!
+# mo
+BBC-045 can | BONG:017.ha.chi^cam=039 | Cái bánh này có *hai cái má*. Có mắt. Có cả nốt ruồi. Nó giống hệt... *mặt tớ* lúc nãy! !!BÁNH MẶT TỚ!
+ | &60(0>.5) | Đầu bếp ở đây không đưa thực đơn. Ông nhìn *nét mặt của mình*, rồi nấu y như thế!
+ can | BONG:017.hong.cuoi | Chào cả nhà, tớ là Bông! Tớ đang ở nhà hàng ngoài hành tinh. Luật ở đây rất lạ: mặt khách thế nào, *món ăn ra thế ấy*.
+# vd
+BBC-045 trung | %20@.6*1.3 BONG:017.vui@-.6 | Đầu bếp có hai con mắt to tướng, đứng nhìn tớ chằm chằm. Tớ ngại quá, *cười trừ một cái*. Ông gật gù, vào bếp, xoảng xoảng! ~BAT-077@8
+ can | BONG:017.cuoi.nhat^cam=039 | Ra ngay một cái bánh bao phúng phính, hai má hồng hồng. Tớ cắn một miếng má. *Tự nhiên má tớ cũng thấy nhột.*
+ trung | BI:vutru.ha.gai %20@.7*1.3 | Em Bi thấy hai con mắt to như hai cái bát thì *há hốc mồm*. Ông gật đầu: "À, món này!" Ông bưng ra bát súp, ở giữa có một cái lỗ tròn vo.
+ can! | BI:vutru.nghi.nghieng | Bi thò thìa vào lỗ. Thìa *đi mất*. Bi thò cái thứ hai. Đi luôn. Bi hỏi: "Súp này nó ăn em, hay em ăn nó?" !!MẤT THÌA!
+# rac
+BBC-045 trung | BO:vutru.nhay.nhat^cam=009 ME:vutru.nghi | Bố xem tờ giá. Bố xem lại lần nữa. Lông mày bố từ từ *chụm vào nhau thành chữ vê*. Đừng bố ơi! Muộn rồi!
+ can! | BO:vutru.ha | Rắc! Cái bánh mì của bố *gãy gập làm đôi*, cũng nhăn nhó, cũng cau có. Bố cắn nó, nó cắn lại. ~BAT-032@.1 !!BÁNH CẮN LẠI!
+ trung | ME:vutru.chan.hong %20@.7*1.3 | Mẹ thì mệt sau chuyến bay, mẹ ngáp. Ra một đĩa mì *dài tám mét*, uể oải, nằm vắt qua ba cái bàn. Bàn bên cạnh đang ăn giúp.
+ trung | TEO:vutru.long.gio COM:vutru.cuoi | Tèo phát hiện ra: "Cứ làm mặt *thèm thèm* là có đồ ăn!" Tèo thèm liên tục. Mười hai đĩa. Đĩa nào cũng đang chảy nước dãi.
+ can | COM:vutru.nhay.gio | Cốm nháy mắt một cái cho xinh. Ra cái bánh rán *chỉ có một nửa*. Nửa kia đang nhắm.
+ trung | DUY:vutru.suy.gai BONG:017.nghi | Duy thì ngồi suy nghĩ xem nên làm mặt gì. Đầu bếp nhìn mặt suy nghĩ ấy, bưng ra... *một cái đĩa không*, trên có dấu chấm hỏi bằng nước sốt.
+ trung | %19@.5*1.3 BONG:017.nguong@-.6 | Bàn bên có bạn người ngoài hành tinh *không có mặt*, chỉ có ba cái đốm. Bạn ấy ngồi chờ món từ năm ngoái.
+# nguy
+BBC-045 trung! | BI:vutru.khoc BONG:017.so | Rồi Bi tủi thân vì mất hết thìa. Bi *khóc òa*! Đầu bếp nhìn thấy, hốt hoảng, nấu ngay một nồi... canh nước mắt! ~TT-104@7:-8 !!CANH NƯỚC MẮT!
+ can | BI:vutru.khoc.om | Canh mặn quá! Bi ăn vào lại khóc. Khóc lại ra canh. *Ba nồi, bốn nồi, mười nồi!* Nước canh dâng tới mắt cá chân!
+ trung | BO:vutru.roi.nhao ME:vutru.so | Bố hoảng thì ra đĩa trứng *chạy vòng quanh bàn*. Mẹ sợ thì ra bát thạch run lẩy bẩy. Cả nhà hàng loạn xị ngậu!
+ can | BONG:017.meu | Đầu bếp thì toát mồ hôi cả hai mắt. Ông làm việc giỏi lắm, chỉ là... *không ai nói cho ông biết* mình muốn ăn gì.
+# nghi
+BBC-045 can+ | BONG:017.suy | Mặt mình lúc nào cũng lung tung. Vừa vui đã lo, vừa lo đã đói. Phải có cách nói cho rõ, rồi *giữ cái mặt cho khớp*!
+ can | BONG:017.long.gio^cam=008 "THẺ_GỌI_MÓN!"@0,-.2/2.35 | Vẽ ra thẻ! *Mỗi thẻ một món, một khuôn mặt!*
+# giai
+ trung | BONG:017.hao.viet COM:vutru.vui.viet | Tớ với Cốm vẽ lia lịa. Thẻ phở: mặt *hít hà*. Thẻ cơm rang: mặt cười tít. Thẻ kem: mặt buốt răng. Vẽ to, tô màu đàng hoàng!
+ can | BONG:017.nghi.gio^cam=008 | "Nào cả nhà! Giơ thẻ lên. Giữ mặt ba giây! *Ai buồn cười thì cũng phải nhịn!*" Một... hai...
+ trung | BO:vutru.so.gio BI:vutru.nghi.gio | Bố hít hà mà cánh mũi phập phồng như cái quạt. Bi nhìn bố, *môi run run*, suýt nữa thì hỏng món kem.
+ | &60(.5>1) | Ba! Đầu bếp sáng cả hai mắt! Tay ông múa vù vù! *Phở ra phở, cơm ra cơm, kem ra kem*, đĩa nào cũng cười! ~BAT-077@3 ~BAT-065@6
+ can! | BI:vutru.cuoi.nhao | "Kem của em có *ba viên má lúm*!" Lần này súp trả lại luôn mười một cái thìa! !!ĐÚNG MÓN!
+ rong | TEO:vutru.cuoi.vo@-.8 BONG:017.hao.vo@0,-.2 BO:vutru.cuoi.vo@.8 *36@0,-.6/.9*1.4 | Cả nhà hàng nâng cốc! Bạn không mặt cũng giơ thẻ, và lần đầu tiên sau một năm, *bạn ấy được ăn*!
+ can | %20*1.5 | Đầu bếp lau nước mắt: "Trước giờ tôi toàn *phải đoán*. Có người nói ra cho mình biết, nhẹ cả đầu!"
+# ket
+BBC-045 trung | %20@.6*1.3 BONG:017.vui@-.6 | Ăn no rồi, cả nhà xoa bụng ra về. Đầu bếp chạy theo, cầm cái máy ảnh: "Cho tôi xin *một tấm kỷ niệm* nhé!"
+ trung | BO:vutru.cuoi.gio@-.7 ME:vutru.cuoi.gio@0,-.2 BI:vutru.cuoi.gio@.7 | Cả nhà khoác vai nhau, đứng thẳng hàng. Một, hai, ba... *cười nào*! Sáu khuôn mặt cười tươi rói! Tách! ~BAT-049@8
+ can! | BONG:017.ha.lac | Khoan. Sáu khuôn mặt cười. *Trước mặt đầu bếp.* Thôi chết rồi! !!SÁU MẶT CƯỜI!
+ trung | BO:vutru.so.nang BONG:017.so.lui | Xoảng xoảng xoảng! Từ trong bếp chạy ra *sáu đĩa bánh cười*, to bằng cái mâm, miễn phí! Bụng thì hết chỗ rồi! ~BAT-077@.1 ~BAT-077@.6
+# chao
+ can | BONG:017.vay.cuoi | Đưa mặt bạn lại gần đây Bông xem nào... À, mặt này là món... *bánh cười hai má*! Chúc ngon miệng!

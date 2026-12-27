@@ -1,0 +1,47 @@
+tieude: Thỏ Dựng Tai Lên Là Đặt Hai Củ Cà Rốt! | Hoạt Hình Hài
+tap: 55
+mota: Cứ dựng đôi tai lên là thỏ đặt mua thêm hai củ cà rốt. Bông kể chuyện hay quá, tai thỏ bật liên tục, xe giao hàng tới nườm nượp. Kể tới con sói thì cả trại thỏ cùng dựng tai!
+tukhoa: thỏ và cà rốt, đặt hàng, kể chuyện, giao hàng, trại thỏ
+ghim: Nghe tới đoạn nào thì tai bạn dựng lên? 🐰
+bia: TAI THỎ/ĐẶT HÀNG!
+# mo
+BBC-020 can | BONG.ha.nhat^cam=041 | Kính coong! "Cà rốt của ai đây ạ?" Kính coong! "Hai củ nữa ạ!" Trời ơi, sáng giờ là *chuyến thứ mười chín* rồi! !!CHUYẾN 19!
+ | &55(0>.6) | Thủ phạm là *đôi tai này*! Dựng lên một cái, tính tong, đơn hàng bay đi!
+ can | BONG.hong.nguong | Chào cả nhà, tớ là Bông! Nhà ông bà tớ nuôi bạn thỏ có luật rất lạ: cứ dựng hai tai lên là *đặt thêm hai củ cà rốt*.
+# vd
+BBC-020 trung | BA.vui.gio BONG.vui | Bà đi chợ, dặn tớ: "Cháu trông thỏ giúp bà, *kể chuyện cho nó ngủ* là được." Kể chuyện á? Nghề của tớ rồi!
+ trung | BONG.hao.gio %7@.6*1.5 | Tớ hắng giọng: "Ngày xửa ngày xưa, có *một kho báu*..." Vút! Tai thỏ bật dậy! Kính coong! Hai củ cà rốt! ~BAT-029@7 ~BAT-049@8
+ can | N30.vui.dua | Chú giao hàng cười: "Ký tên giúp chú." Tớ ký. Tớ đâu biết đó mới là *chữ ký đầu tiên* trong ngày.
+ trung | BONG.nghi.gio %7@.6*1.5 | Tớ kể tiếp: "Rồi cánh cửa *từ từ mở ra*..." Vút! Kính coong! "Có tiếng bước chân..." Vút! Kính coong! Kể càng hay, xe tới càng nhanh! ~BAT-049@7
+# rac
+BBC-020 can! | BONG.roi.om | Tớ thử kể dở đi: "Ngày xưa có một... *cục gạch*. Hết." Thỏ nghiêng đầu. Rồi tai nó dựng đứng lên, chờ phần hai! !!PHẦN HAI?!
+ trung | BI.cuoi.gio BONG.lac | Em Bi còn thêm vào: "Cục gạch ấy *biết bay* đấy!" Vút vút vút! Bốn bạn thỏ hàng xóm nhảy sang nghe ké. Tám củ một lượt!
+ trung | N30.roi.day ONG.nghi | Chú giao hàng hết đi xe máy, chuyển sang xe tải. Ông nội ra vườn, *không thấy vườn đâu*. Chỉ thấy một ngọn núi màu cam.
+ | %15@.3*1.2 | Đến cả bạn trâu cũng ra xem, ăn thử một góc núi, rồi lắc đầu bỏ đi: "*No đến tháng sau* rồi."
+ can | ONG.suy.gio | Ông nhìn ngọn núi, thở dài: "Năm ngoái ông trồng cà rốt, *không ra củ nào*. Ra là nó để dành năm nay."
+ trung | TEO.vui.om COM.nguong | Tèo sang giúp ăn bớt. Củ thứ nhất ngon. Củ thứ mười, Tèo *nhìn thấy trong bóng tối*. Củ thứ hai mươi, mặt Tèo chuyển sang màu cam.
+ can | COM.vui.gio^cam=041 | Cốm lấy cà rốt cắm tóc, làm hoa tai, làm micro, rồi làm luôn *đũa ăn cơm*. Vẫn còn ba nghìn củ.
+ can | DUY.nghi.viet | Duy lập bảng: "Trung bình mỗi câu chuyện tốn *mười bốn củ*. Truyện ma tốn ba mươi. Còn đọc bảng cửu chương thì... thỏ ngủ." À há, nhớ lấy cái này nhé!
+ | MIT.vui.nhao | Em Mít xin tập kể: "Có một con cá. *Con cá ấy là bác sĩ*!" Vút vút! Kính coong! Bốn củ. Mít có năng khiếu ghê!
+ trung! | BONG.hao.gio %7@.5*1.5 | Nhưng tớ mải kể quá, tới đoạn cao trào mất rồi: "Và từ trong bụi cây, nhảy ra... *CON SÓI*!" ~TT-090@5:-10 !!CON SÓI!
+# nguy
+BBC-020 rong! | %7@-.8*1.4 %7@0,-.3*1.4 %7@.8*1.4 | Vút vút vút vút! Cả trại *hai trăm con thỏ* cùng dựng tai một lúc! Bốn trăm củ cà rốt! Điện thoại chú giao hàng nóng đỏ! ~BAT-029@.1 ~BAT-029@1 !!400 CỦ!
+ can | N30.so.dt | Chú hét qua điện thoại: "Mười hai xe tải đang tới! *Mười lăm phút nữa* đổ hàng!" ~BAT-055@.1
+ can | BONG.meu.hong | Bà mà về, thấy nhà mình *chìm trong cà rốt*, thì tối nay ăn canh cà rốt, tráng miệng cà rốt, tới Tết năm sau!
+# nghi
+BBC-020 can+ | BONG.suy^cam=001 | Tớ vồ lấy tờ đơn, đọc hết mấy dòng *chữ nhỏ xíu* ở dưới cùng. Người lớn hay bảo phải đọc chỗ này mà. Đây rồi, điều mười bảy...
+ can | BONG.long.gio "CỤP_TAI_LÀ_HỦY!"@0,-.2/2.35 | "*Cụp một tai xuống*, để hủy một củ!" Cụp tai! Khi nào thì thỏ cụp tai nhỉ? Khi nó... buồn ngủ!
+# giai
+ trung | BONG.hao.gio %7@.5*1.5 | Tớ kể ngay: "Con sói tiến lại gần, và nó mở miệng ra đọc... *thời khóa biểu thứ Hai*! Tiết một Toán. Tiết hai Toán."
+ | &55(.6>.05) | Tai thỏ từ từ... cụp. Cụp một bên. *Cụp cả hai bên.* Mười hai xe tải lần lượt quay đầu! ~BAT-050@4
+ can | BONG.nhay.thi | Nhưng cụp hết thì tối các bạn ấy đói mất. Nên tớ xen vào *một tí kho báu*. Tai dựng. Rồi "tiết ba, Toán". Tai cụp. Vừa đủ bữa tối!
+ can! | DUY.long.viet | Duy đếm: "Dừng! *Hai trăm thỏ, hai trăm củ!* Mỗi bạn đúng một củ!" !!VỪA ĐỦ!
+ rong | COM.vo.cuoi@-.8 BONG.hao.cui@0,-.2 BI.nhao.cuoi@.8 *36@0,-.5/.9*1.4 | Cả trại thỏ ăn no, xếp hàng gối đầu lên nhau ngủ. Hóa ra kể chuyện giỏi là phải biết *lúc nào nên dừng*!
+ trung | BA.vui.om^cam=041 BONG.cuoi | Bà về tới nơi, khen: "Ngoan quá! Mà sao... *Tèo màu cam* thế kia?" Dạ, tại nắng ạ bà.
+# ket
+BBC-020 trung | N30.vui.gio %7@.6*1.5 | Trời tối. Chú giao hàng kiểm đơn lần cuối, cúi xuống xoa đầu bạn thỏ. Chú *ghé sát vào tai* nó, thì thầm...
+ can | N30.gian.thi | "Nói nhỏ cho em nghe nhé. Thật ra... bác là *sói cải trang* đấy."
+ can! | %7*1.7 | *VÚT!* Hai cái tai bật thẳng tưng! Kính coong! ~BAT-029@.1 ~BAT-049@2 !!KÍNH COONG!
+ trung | N30.meu.di@-.2^di=.8 BONG.cuoi.vay@-.7 | Chú đứng im. Chú thở dài. Rồi chú lủi thủi *quay lại kho lấy hàng*.
+# chao
+ can | BONG.vay.cuoi | Nghe tới đây tai bạn có dựng lên không? Nếu có thì... *hai củ cà rốt* đang trên đường tới nhà bạn đấy!

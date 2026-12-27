@@ -1,0 +1,48 @@
+tieude: Đi Tất Sọc, Mất Luôn Đôi Chân! | Bông Đại Tỷ
+tap: 51
+mota: Tất có sọc ở đâu thì chân tàng hình ở đó. Bông đi mà đầu gối lơ lửng trên giày, Bi đi tất chấm bi nhìn như miếng phô mai. Tối nay đội múa diễn rồi, ai nhìn thấy chân ai đâu!
+tukhoa: tất sọc, tàng hình, đội múa, biểu diễn, thời trang học sinh
+ghim: Nếu được tàng hình một bộ phận, bạn chọn chỗ nào? 🧦
+bia: MẤT ĐÔI/CHÂN!
+# mo
+BBC-016 can | BONG.ha.chi | Bạn thấy đôi giày tớ không? Thấy đầu gối tớ không? Thế... *ở giữa đâu mất rồi*? !!CHÂN ĐÂU?!
+ | &51(0>.6) | Tớ vừa xỏ đôi tất sọc vào, thế là *hai cái ống chân tắt luôn*, như ai tắt đèn!
+ can | BONG.hong.cuoi^cam=025 | Chào cả nhà, tớ là Bông! Cửa hàng đầu phố bán đôi tất rất lạ: sọc nằm ở đâu, chân *tàng hình ngay ở đó*.
+# vd
+BBC-014 trung | BONG.nguong.di BO.ha | Tớ đi ra phòng khách. Bố đang đọc báo, thấy một đôi giày đi trước, tớ thì *bay theo sau*. Bố đặt tờ báo xuống, dụi mắt ba lần.
+ can | BO.nghi.gai | Bố hỏi rất nhỏ: "Bông này, con có thấy con... *hơi ngắn đi* không?"
+ trung | BI.vui.nhao BONG.cuoi | Em Bi đòi thử. Bi chọn đôi *chấm bi*. Chấm nào là thủng chỗ ấy! Hai cái chân nhìn y như hai miếng phô mai biết chạy.
+ can! | BI.ha.gio | Bi thò ngón tay vào một cái lỗ, ngó sang bên kia: "Chị ơi! *Em nhìn thấy cái tivi* qua chân em này!" !!THỦNG CHÂN!
+ | MIT.nghi.gio BONG.cuoi | Em Mít sang chơi thì chọn đôi tất *hình trái tim*. Bây giờ chân Mít có mười lỗ trái tim. Mít bảo: "Để *gió vào cho mát*."
+# rac
+BBC-035 trung | COM:021.vui.gio BONG.hao | Chiều nay đội múa của Cốm tổng duyệt. Cả đội mới mua *mười hai đôi tất sọc*, đồng phục, đẹp mê ly. Tớ vừa định nói thì... xỏ hết rồi.
+ can! | COM:021.ha.gai | Mười hai bạn đứng xếp hàng. Mười hai cái váy lơ lửng. *Không có một cái chân nào!* !!0 CÁI CHÂN!
+ trung | N28.gio.nghi COM:021.roi | Cô dạy múa đập tay: "Chân trái!" Bạn nào biết chân nào của ai? Cả đội *nhìn xuống chân nhau để bắt nhịp*, mà nhìn thấy toàn sàn nhà.
+ rong | COM:021.roi.vo@-.8 MIT.roi.vo@0,-.3 BONG.roi.vo@.8 | Người bước trái, người bước phải, người đá trúng người. Ba phút sau, đội múa *rối thành một mớ len*. Cô gỡ mãi mới ra được bạn đầu tiên.
+ can | MIT.meu.gat | Em Mít mếu máo: "Có ai *đang đứng trên chân em* không ạ?" Mười hai bạn cùng trả lời: "Hình như là... tớ!"
+ trung | TEO.cuoi.gio COM:021.gian | Tèo xem mà lăn ra cười: "Đội *ma không chân*!" Cốm giận, đá Tèo một cái. Tèo không thấy cái đá từ đâu tới.
+ can | TEO.ha.gai | Tèo bảo: "Ơ! *Gió đá tớ*!"
+ | COM:021.nguong.cuoi | Cốm nín cười, đá thêm cái nữa. "Ơ! *Gió đá hai chân!*"
+ trung | DUY.nghi.gio BONG.chan | Duy đi quanh, đo đạc: "Thật ra chân vẫn còn đủ. Chỉ là ánh sáng *quên không ghé vào* thôi." Nghe hay ghê, mà chẳng giúp được gì.
+ can | THAY.hao.gio | Thầy Nghiêm đi ngang, hỏi vọng vào: "Sao thầy chỉ thấy *nửa đội múa* thế này? Nửa kia nghỉ có phép không?"
+# nguy
+BBC-035 trung! | N16.so.gio COM:021.so | Bạn dẫn chương trình chạy vào: "*Đến lượt đội múa rồi*! Khán giả ngồi kín ghế!" Mà tất thì chật quá, tuột mãi không ra! ~BAT-055@.1 !!ĐẾN LƯỢT!
+ can | COM:021.khoc | Cốm rưng rưng: "Bọn tớ tập *hai tháng* rồi. Bà tớ còn đi xe khách lên xem nữa..."
+ can | BONG.meu.om | Tớ nhìn ra cánh gà. Bà của Cốm ngồi hàng đầu, tay cầm cái quạt nan, *ngóng mãi lên sân khấu*.
+# nghi
+BBC-035 can+ | BONG.suy | Chân không nhìn thấy được thì phải buộc vào chân một thứ *nhìn thấy được*. Nhỏ thôi, sáng thôi, để bạn này biết bạn kia đang ở đâu...
+ can | BONG.long.gio^cam=022 "BUỘC_NƠ_VÀO!"@0,-.2/2.35 | Dây giày màu cam! *Buộc nơ vào cổ chân!*
+# giai
+ trung | BONG.hao.cui COM:021.long | Tớ với Duy với Tèo bò ra sàn, buộc lia lịa. Mỗi cổ chân một cái nơ. Hai mươi bốn cái nơ, *Tèo buộc nhầm hai cái vào chân ghế*.
+ can | BONG.long.thi | Rồi tớ ghé tai chú ánh sáng: "Chú ơi, chú *tắt hết đèn* giúp cháu nhé!" Chú tròn mắt: "Tắt á?" Dạ, tắt ạ!
+ | &51(.6>1) | Tối om. Nhạc nổi lên. Rồi trong bóng tối, *hai mươi bốn chiếc nơ sáng lên*, nhún, xoay, nhảy đều tăm tắp như đom đóm! ~BAT-039@5
+ can! | N28.long.vo | Cô dạy múa ôm mặt: "Trời ơi, *đều hơn cả lúc có chân*!" !!ĐỀU QUÁ!
+ rong | COM:021.nhao.cuoi@-.8 BONG.hao.vo@0,-.2 MIT.nhao.cuoi@.8 *36@0,-.5/.9*1.4 | Khán giả đứng cả dậy! Bà của Cốm vỗ tay to nhất. Cuối bài, có *hai chiếc nơ đứng im*. À, đó là cái ghế của Tèo.
+ can | COM:021.cuoi.gio | Cốm thở hổn hển, cười toe: "Hóa ra múa đẹp không phải để *người ta nhìn chân*. Mà để cả đội nghe thấy nhau!"
+# ket
+BBC-014 trung | BO.long.gio BONG.vui | Về nhà, bố thích quá: "Đôi tất này hay đấy! Cho bố thử!" Bố đi vào, *kéo cao lên tận đầu gối*, đứng khoe giữa phòng khách.
+ can | BO.hao.hong | "Thấy bố có gọn hơn không?" Cả nhà im lặng. Mà không ai nhìn bố. Ai cũng đang nhìn... *xuyên qua bố*.
+ trung | BA.long.chi ONG.long | Sau hai cái chân bố là cái tivi. Đang chiếu bóng đá. *Tỷ số hiện rõ mồn một!*
+ can! | BA.gian.gio | Bà nội xua tay: "Đứng yên! Không được nhúc nhích! *Sắp đá phạt!*" !!ĐỨNG YÊN!
+# chao
+ can | BONG.vay.cuoi | Hôm nay bạn đi tất màu gì? Kiểm tra xem *chân còn đủ không* nhé! Bông còn đủ... để Bông tháo tất đã!

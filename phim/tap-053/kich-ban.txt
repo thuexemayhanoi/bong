@@ -1,0 +1,45 @@
+tieude: Chung Cư Tí Hon Trong Vở Ô Ly! | Bông Đại Tỷ
+tap: 53
+mota: Mỗi ô trống trong vở của Bông đều có một gia đình tí hon dọn vào ở. Viết dấu cộng là họ treo quần áo lên phơi, viết dấu bằng là thành giường tầng. Vậy làm Toán kiểu gì bây giờ?
+tukhoa: vở ô ly, bài tập toán, người tí hon, chung cư, học sinh
+ghim: Nếu ở trong vở ô ly, bạn chọn tầng mấy? 📒
+bia: CHUNG CƯ/TRONG VỞ!
+# mo
+BBC-016 can | BONG.ha.ngoi | Tớ vừa đặt bút xuống làm Toán, thì từ trong vở có tiếng hét: "*Nhẹ tay thôi! Nhà tôi đang ăn cỗ!*" !!AI Ở TRONG VỞ?
+ | &53(0>.6) | Mỗi ô ly là *một căn hộ*! Có cửa sổ, có đèn, có cả nhà đang nấu canh chua!
+ can | BONG.hong.nguong^cam=002 | Chào cả nhà, tớ là Bông! Cuốn vở mới của tớ có luật rất lạ: ô nào *để trống*, là có một gia đình tí hon dọn vào ở.
+# vd
+BBC-016 trung | BONG.nghi.viet %22@.7,.1/.6*1.6 | Bài một: hai trăm mười hai cộng ba mươi tám. Tớ viết dấu cộng. Lập tức một bác tí hon chạy ra: "Ôi *cây sào*! Cảm ơn cháu nhé!" Bác vắt quần lên phơi.
+ can! | BONG.ha.nghieng | Dấu cộng của tớ giờ có *hai cái quần đùi* với một cái khăn mặt. Bài toán thành: hai trăm mười hai, quần đùi, ba mươi tám. !!CỘNG QUẦN ĐÙI?
+ trung | BONG.nguong.viet BI.cuoi.nghieng | Tớ viết dấu bằng. Hai anh em tí hon reo: "*Giường tầng*!" Rồi leo lên nằm, giành nhau tầng trên. Bi thì ngồi xem như xem phim.
+ can | BI.long.gio | Bi đọc giúp: "Chị ơi, tầng ba ăn cỗ, tầng bốn cãi nhau, tầng năm *đang nuôi một con voi*." Voi á? "Dạ, voi bằng hạt mè."
+# rac
+BBC-016 trung | BONG.meu.gai %22@.7,.1/.6*1.6 | Tớ viết số không. Một bà chạy ra: "*Bể bơi* đấy hả cháu?" Chưa kịp trả lời, sáu bạn nhỏ đã nhảy ùm vào. Mực bắn lên mũi tớ. ~BAT-061@6
+ can | BONG.chan.cui | Tớ lấy cục tẩy, định xóa. Cả khu ùa ra cửa sổ, giơ biểu ngữ: "*Phản đối giải tỏa!*" Có người còn khóc. Tớ cất cục tẩy đi.
+ | %22@0*2 | Bác tổ trưởng tí hon còn gửi tớ một lá thư: "Đề nghị cháu viết *chữ nhỏ thôi*, con trai tôi mới học đọc."
+BBC-001 trung | DUY.nghi.gio BONG.meu | Hôm sau tớ mang vở tới lớp hỏi Duy. Duy soi kính lúp: "Mật độ dân số *cao hơn thành phố*. Mà sao không có thang máy?"
+ trung | TEO.cuoi.gio COM.ha | Tèo thì làm rơi *một hạt vụn bánh mì* vào trang mười hai. Cả chung cư mở tiệc ba ngày, bắn cả pháo hoa. Tèo thành anh hùng của trang mười hai.
+ can | COM.vui.nghieng | Cốm mê nhất cái căn góc: "Nhà này *trồng hoa ở lề đỏ* kìa! Còn sơn cửa màu hồng nữa!"
+BBC-016 trung | BONG.gian.gio %22@.7,.1/.6*1.6 | Tối đến còn khổ hơn. Mười một giờ đêm, vở vẫn *sáng đèn*, hát karaoke. Tớ gõ gõ vào bìa. Họ gõ lại, đúng nhịp.
+ can! | BONG.roi.viet | Tớ đành làm bài *ra ngoài lề*. Rồi ra bìa. Rồi viết sang cả mặt bàn. Mẹ thấy mặt bàn. Thôi rồi... !!VIẾT RA BÀN!
+# nguy
+BBC-016 can! | BONG.so.dt | Tám giờ sáng mai *nộp vở*! Mà mười hai bài Toán, tớ mới làm được một dấu cộng, hiện đang phơi quần! ~BAT-055@.1 !!MAI NỘP VỞ!
+ trung | ME.gian.hong BONG.meu | Mẹ đứng ở cửa: "Mẹ hỏi thật, sao vở con *có mùi canh chua*?"
+ can | BONG.meu.nghieng | Tớ thì thầm vào trang giấy: "Các bác ơi, cháu cần chỗ làm bài..." Cả khu im lặng. Một em bé tí hon hỏi: "*Bọn em phải ra đường* hả chị?"
+# nghi
+BBC-016 can+ | BONG.suy | Không. Không ai phải ra đường cả. Họ cần nhà, tớ cần ô trống. Mà vở của tớ thì dày *chín mươi sáu trang*...
+ can | BONG.long.gio^cam=004 "XÂY_NHÀ_MỚI!"@0,-.2/2.35 | Mình *xây cho họ một khu nhà mới*! Đẹp hơn! Ở trang cuối!
+# giai
+ trung | BONG.hao.viet BI.vui.gio | Tớ mở trang cuối, vẽ. Nhà có *ban công*, có công viên, có bể bơi hình số tám, có cả sào phơi đồ riêng cho bác quần đùi.
+ can | BONG.vui.viet^cam=010 | Rồi tớ đặt cây thước kẻ bắc từ trang bốn sang trang cuối, làm *cái cầu*. Tớ hô nhỏ: "Mời cả khu lên đường!"
+ | &53(.6>.1) | Rồng rắn lên mây! Người vác tủ, người bế gà, người dắt *con voi hạt mè*. Từng ô, từng ô tắt đèn, trống trơn, trắng tinh! ~BAT-044@5
+ can! | BONG.cuoi.gio | Ô trống! *Ô trống khắp nơi!* Tớ cắm cúi viết. Mười hai bài, đáp số nào cũng nằm gọn trong ô! !!XONG RỒI!
+ rong | BI.nhao.cuoi@-.8 BONG.hao.vo@0,-.2 %22@.8,.1/.4*1.8 *36@0,-.6/.9*1.4 | Từ trang cuối vọng ra tiếng vỗ tay bé xíu. Cả khu *khánh thành nhà mới*, mời tớ ăn cỗ. Cái bánh to bằng dấu chấm. Ngon lắm!
+ can | BONG.long.nghieng | Em bé tí hon vẫy tay từ ban công: "Chị Bông ơi, ở đây *nhìn thấy cả bầu trời*!" Là cái bìa màu xanh đấy.
+# ket
+BBC-001 trung | N18.nghi.viet BONG.vui | Sáng hôm sau, cô giáo chấm vở. Đúng hết! Cô gật gù, rồi cô viết một dòng nhận xét bằng *mực đỏ*.
+ can | N18.vui.gio | "Bài làm tốt. Lần sau *cần trình bày thoáng hơn*."
+ trung | BONG.cuoi.nghieng %22@.7,.1/.6*1.8 | Tớ vừa mang vở về chỗ, thì một ông tí hon bắc ghế trèo lên, khoanh tròn đúng chữ "*thoáng*", hí hoáy đục đục.
+ can! | %22^lo "MỞ_CỬA_SỔ!"@0,-.1/2 | Rồi ông mở hai cánh ra, hít một hơi thật sâu: "Cô nói đúng! *Có cửa sổ, thoáng hẳn!*" !!THOÁNG HẲN!
+# chao
+BBC-001 can | BONG.vay.cuoi | Mở vở của bạn ra xem có ô nào *sáng đèn* không nhé! Nếu có thì viết nhẹ tay thôi, người ta đang ăn cỗ!
