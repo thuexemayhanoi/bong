@@ -184,7 +184,7 @@ def tieng(C):
         R.append([round(max(0, t), 3), m, d]); cu.setdefault(m, []).append(t)
     return sorted(R)
 def srt(C, dai):
-    S, cu = [], []; W = [(w.replace('*', ''), a, b) for q in C for w, a, b in q['tu']]; g = lambda t: '{:02d}:{:02d}:{:02d},{:03d}'.format(int(t // 3600), int(t // 60 % 60), int(t % 60), int(round(t % 1 * 1000)) % 1000)
+    S, cu = [], []; W = [(w.replace('*', ''), a, b) for q in C for w, a, b in q['tu']]; g = lambda t: (lambda m: '{:02d}:{:02d}:{:02d},{:03d}'.format(m // 3600000, m // 60000 % 60, m // 1000 % 60, m % 1000))(round(t * 1000))  # làm tròn cả mốc rồi mới tách, không thì 29,9996 giây thành 29,000
     for i, w in enumerate(W):
         cu.append(w); s = ' '.join(x[0] for x in cu)
         if i + 1 == len(W) or re.search(r'[.!?…]["”]?$', w[0]) and len(s) > 14 or re.search(r'[,;:]$', w[0]) and len(s) > 34 or len(s) > 66: S.append([cu[0][1], w[2] + .25, s]); cu = []

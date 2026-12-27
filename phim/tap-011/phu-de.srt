@@ -96,7 +96,7 @@ Em Bi mang diều ra: "Chị
 Tớ ngửa cổ. Diều bay vút.
 
 23
-00:00:37,521 --> 00:00:38,000
+00:00:37,521 --> 00:00:39,000
 Bi buộc dây diều vào
 hàng rào rồi đi ăn kem,
 
@@ -251,7 +251,7 @@ Duy ơi, lúc này tớ không cần đáp số!
 Tớ làm bay thì tớ phải làm bay về!
 
 58
-00:01:41,420 --> 00:01:42,000
+00:01:41,420 --> 00:01:43,000
 Nhưng gió mà mạnh quá thì rách giấy,
 
 59

@@ -213,7 +213,7 @@ Cục tẩy của Tèo xung phong làm tượng.
 Nó đi được hai ô thì cũng ngáp nốt.
 
 52
-00:01:15,000 --> 00:01:17,983
+00:01:16,000 --> 00:01:17,983
 Thầy hiệu trưởng chạy vào: "Các em ơi!
 
 53
@@ -265,7 +265,7 @@ Người ta chán thì người
 ta ngủ, cờ cũng vậy thôi.
 
 64
-00:01:35,000 --> 00:01:37,510
+00:01:36,000 --> 00:01:37,510
 Vậy thì phải làm cho ván cờ vui lên,
 
 65

@@ -44,7 +44,7 @@ Trẫm ngủ, chúng nó đứng quanh giường.
 Trẫm lật người, chúng nó quác một tiếng,
 
 12
-00:00:17,390 --> 00:00:18,000
+00:00:17,390 --> 00:00:19,000
 báo cáo!" Quan với lính cũng khổ.
 
 13
@@ -100,7 +100,7 @@ dài quay phắt sang tớ.
 Tớ bước một bước.
 
 25
-00:00:38,000 --> 00:00:40,930
+00:00:39,000 --> 00:00:40,930
 Bộp bộp bộp! Tớ đi kiểu
 sàn diễn thời trang.
 
