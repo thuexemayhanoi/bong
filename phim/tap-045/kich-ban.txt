@@ -1,0 +1,44 @@
+tieude: Ban Công Hóa Sân Bay Cho Chim Sẻ! | Bông Đại Tỷ
+tap: 45
+mota: Ban công nào có vạch kẻ là chim sẻ được phép hạ cánh. Bông phơi có mỗi cái khăn sọc, thế là một con đáp xuống, rồi mười con, rồi cả một chuyến bay chở hành lý hạt kê!
+tukhoa: chim sẻ, sân bay, máy bay, ban công, phơi quần áo
+ghim: Nếu được bay một chuyến với chim sẻ, bạn muốn đi đâu? ✈️
+bia: BAN CÔNG/SÂN BAY!
+# mo
+BBC-021 can | BONG.ha.chi | "Chuyến bay Chim Sẻ hai linh bảy, *xin phép hạ cánh*!" Ơ... hạ cánh xuống đâu cơ? Đây là chỗ nhà tớ phơi quần mà! !!HẠ CÁNH?!
+ | &45(0>.6) | Nó hạ thật! Lượn một vòng, thả chân, *đáp êm ru*, rồi chạy dọc cái khăn tắm của bố tớ!
+ can | BONG.hong.cuoi | Chào cả nhà, tớ là Bông! Khu tớ ở có luật rất lạ: ban công nào có *vạch kẻ*, thì chim sẻ được quyền hạ cánh.
+# vd
+BBC-021 trung | ME.vui.gio BONG.vui | Sáng nay mẹ nhờ tớ phơi đồ. Tớ phơi áo, phơi tất, rồi vắt ngang lan can một cái *khăn kẻ sọc* trắng đen. Tớ có biết gì đâu!
+ trung | %6@.4,.1/.3*1.6 BONG.long@-.6 | Con đầu tiên đáp xuống, gật đầu chào: "*Đường băng tốt đấy!*" Tớ thấy hay hay, chạy vào lấy cho nó ít vụn bánh mì. ~BAT-083@3
+ rong | %6@-.6,.1/.3*1.5 %6@0,-.1/.35*1.5 %6@.6,.1/.3*1.5 | Sai lầm! Tin đồn bay xa. Hai phút sau: *mười con*. Năm phút sau: ba mươi con. Con nào cũng xếp hàng trên trời, bay vòng vòng chờ tới lượt. ~BAT-083@2 ~BAT-083@4
+ can | BONG.cuoi.gio | Có cả *tiếp viên*! Một cô chim sẻ quàng khăn: "Quý khách vui lòng xếp cánh gọn gàng, dựng thẳng mỏ, và không ị trong lúc hạ cánh ạ."
+# rac
+BBC-021 trung! | %6@.1,.1/.3*2 BONG.ha@-.7 | Rồi tới chuyến bay chở hàng! Một con sẻ béo kéo theo *nguyên một vali hạt kê*! Bịch! Vali bung ra, hạt kê lăn khắp đường băng! ~BAT-056@5 !!TRÀN HÀNG!
+ can | %6*1.6 | Thế là chẳng con nào chịu đi nữa. Con mổ trái, con mổ phải. Cơ trưởng dừng giữa đường băng: "Tôi *ăn nốt đã*, năm phút."
+ trung | BI.long.nhao BONG.so | Phía trên, hai mươi chuyến bay vẫn đang chờ, kêu chiêm chiếp: "Chúng tôi *sắp hết xăng*!" Bi hỏi: "Chim uống xăng hả chị?" ~BAT-083@1:-4
+ can | ME.gian.hong | Mẹ mở cửa ra lấy áo. Mẹ nhìn thấy trên áo bố có dòng chữ: "*Phòng chờ hạng thương gia*." Và trên đó có... dấu vết của hạng thương gia.
+ trung | BO.nguong.gai ME.gian | Bố định lấy cái quần đùi. Một con sẻ chặn lại: "Xin lỗi, đây là *đài kiểm soát không lưu*." Bố đành mặc quần ngủ đi làm.
+BBC-022 trung | N20.gian.gio BONG.nguong | Hàng xóm kêu ca. Bác bảo vệ tầng dưới gõ cửa: "Nhà cháu mở sân bay mà *không xin phép* à? Vụn bánh rơi trúng cốc trà của bác!"
+BBC-021 can | BONG.roi.chay | Tớ xua: "Xùy xùy!" Chúng nó cất cánh, lượn một vòng rồi... *hạ cánh tiếp*. Tớ vừa tạo thêm bốn mươi chuyến bay nữa!
+ can | DUY.long.gio^cam=047 | Duy mang ống nhòm sang, ngồi ghi giờ bay: "Chuyến hai mốt trễ bốn phút, lý do: *mải ngắm con sâu*."
+# nguy
+BBC-021 trung! | %6@.6,.1/1.4*1.6^lo BONG.so@-.6 | Trời nổi gió. Mây đen kéo tới! Hai mươi chuyến trên trời chao đảo, cánh ướt sũng. Có *mấy bạn sẻ con* mới tập bay hôm qua! ~TT-083@.2:-6 !!THỜI TIẾT XẤU!
+ can | BONG.meu | Đường băng thì *tắc cứng*, đầy hạt kê với cơ trưởng béo. Không hạ cánh được thì các bạn ấy ngã mất!
+# nghi
+ can+ | BONG.suy | Có đường băng mà không có *chỗ đỗ*. Đáp xuống xong không biết đi đâu, nên mới đứng ì ra đó. Sân bay thật thì phải có...
+ can | BONG.long.gio^cam=019 "BẾN_ĐỖ!"@0,-.2/2.35 | *Bến đỗ!* Và người *vẫy cờ*!
+# giai
+ trung | BONG.hao.vay^cam=019 BI.vui.om | Tớ trải thêm tấm chăn kẻ ô ngay bên cạnh. *Mỗi ô một chỗ đỗ!* Bi hốt hết hạt kê, chia đều vào từng ô.
+ can | BONG.cuoi.gio^cam=025 | Tớ xỏ *hai chiếc tất* vào tay, một đỏ một xanh, đứng dang tay giữa ban công. Tất đỏ: chờ! Tất xanh: xuống!
+ | &45(.6>1) | "Hai linh tám, xuống! *Rẽ phải, ô số ba!* Hai linh chín, chờ! Được, xuống!" Từng bạn, từng bạn đáp êm ru, đi thẳng vào bến! ~BAT-083@4 ~BAT-083@6
+ trung | %6@.3,.1/.3*1.1 BONG.long.gio@-.6 | Bạn sẻ con cuối cùng bay loạng choạng quá. Tớ đưa hẳn *hai bàn tay* ra làm đường băng. Bạn ấy rơi tõm vào, run run, rồi ngủ luôn. !!AN TOÀN RỒI!
+ rong | BI.nhao.cuoi@-.8 BONG.hao.vo@0,-.2 N20.vo.cuoi@.8 *36@0,-.5/.9*1.4 | Mưa đổ xuống ào ào. Dưới mái hiên, bốn mươi hành khách *khô ráo*, ăn hạt kê, kể chuyện bay. Bác bảo vệ còn mang thêm gạo lên! ~TT-090@.3:-8
+ can | ME.vui.vay^cam=026 | Mẹ thở dài, rồi mỉm cười, phơi lại đồ *vào trong nhà*. Riêng cái áo hạng thương gia thì mẹ... giặt hai lần.
+# ket
+BBC-021 trung | BONG.vui.vay %6@.6,.1/1.3^nang | Sáng hôm sau trời tạnh. Các chuyến bay lần lượt cất cánh. Cô tiếp viên cúi chào: "Cảm ơn Sân Bay Bông. *Hẹn gặp lại*!" Ban công yên tĩnh trở lại.
+ can | BA.vui.vay^cam=019 | Đúng lúc ấy, bà tớ đi ra, vui vẻ: "Trời nắng đẹp quá, để bà phơi cái *chăn kẻ ô loại đại* này!"
+ can! | BONG.ha.lac | Loại đại? Kẻ ô? "Bà ơi! *Khoan đã bà ơi!*" !!ĐỪNG PHƠI!
+ trung! | %16@.5,0/.1*1.4^roi BONG.ha.lui@-.7 | Bóng đen phủ kín ban công. Từ trên cao vọng xuống một giọng trầm hùng: "Chuyến bay chở *đoàn ngỗng*... xin phép hạ cánh!" ~BAT-085@4 ~BAT-085@5
+# chao
+ can | BONG.vay.so | Mời quý khách thắt dây an toàn và nhớ xem chuyến bay tiếp theo của Bông! Còn ai có *cái tất to* thì cho tớ mượn gấp!

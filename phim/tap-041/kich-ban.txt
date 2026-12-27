@@ -1,0 +1,45 @@
+tieude: Hình In Trên Áo Bỏ Đi Ăn Trưa! | Bông Đại Tỷ
+tap: 41
+mota: Cứ đến trưa, hình in trên áo được nghỉ giải lao mười lăm phút. Con cá nhảy khỏi áo Bi vào bể, con hổ trên áo Bông cắp hộp cơm đi mất, mà cả lớp thì sắp chụp ảnh kỷ yếu!
+tukhoa: áo in hình, nghỉ trưa, chụp ảnh lớp, con hổ, thời trang học sinh
+ghim: Hình trên áo bạn mà đi ăn trưa thì nó ăn món gì? 🐯
+bia: HÌNH TRÊN ÁO/ĐI ĂN TRƯA!
+# mo
+BBC-016 can | BONG:006.ha.chi | Bạn có thấy con hổ trên áo tớ đâu không? Mới một phút trước nó còn ở đây. Giờ chỉ còn tờ giấy: "*Đi ăn trưa, lát về*." !!HỔ ĐÂU?
+ | &41(0>.7) | Nó tụt ra khỏi vải, vươn vai, vẫy đuôi, rồi *đi thẳng*! Không thèm chào tớ một câu!
+ can | BONG:006.hong.chan | Chào cả nhà, tớ là Bông! Phố tớ có một luật kỳ lạ: cứ đúng mười một rưỡi trưa, hình in trên áo được *nghỉ giải lao mười lăm phút*.
+# vd
+BBC-014 trung | BI.long.gio BONG:006.vui | Em Bi mặc áo in *con cá*. Tính tong, mười một rưỡi! Con cá quẫy một phát, nhảy tõm vào bể, bơi với cá thật, còn khoe: "Tớ là cá *cotton*!" ~BAT-061@5
+ can | %5^lo | Cá thật hỏi: "Cotton là vùng biển nào?" Cá in đáp: "Xa lắm, *giặt máy được*."
+BBC-028 trung | COM.meu.gai N25.ha | Áo Cốm in *mười quả dâu*. Dâu kéo nhau ra quầy sinh tố chơi. Mới tới cửa, thấy cái máy xay, chúng nó hét toáng lên, chui xuống gầm bàn trốn!
+ can! | N25.roi.nhat | Chú pha chế cúi xuống nhặt: "Ơ, dâu nhà mình hôm nay *có chân*?" !!CÓ CHÂN!
+# rac
+BBC-004 trung | THAY.nghi.hong BO:ke.nguong | Thầy Nghiêm mặc áo kẻ ca rô. Tới trưa, các ô vuông xếp hàng đi *chơi cờ*. Áo thầy trắng trơn. Thầy cứ khoanh tay che bụng, ngại lắm.
+ trung | TEO.cuoi.gio BI.nhao.cuoi | Tèo mặc áo in *cái bánh hamburger*. Trưa nào Tèo cũng đuổi theo cái bánh của mình, định cắn một miếng. Cái bánh chạy nhanh khủng khiếp.
+ can | TEO.nga.meu | Có hôm Tèo đuổi kịp. Tèo cắn. *Toàn vị xà phòng.*
+BBC-029 trung | N26.ha.lui BA.vui | Bà tớ mặc áo hoa. Trưa đến, hoa mọc luôn ra ghế tiệm cắt tóc. Bác thợ đang cắt tóc, tự nhiên thấy mình *đang tỉa vườn*.
+ can | DUY.nghi.gai^cam=007 | Duy lập hẳn một bảng theo dõi: "Áo nào càng *nhiều màu* thì hình càng ăn khỏe. Áo in chữ thì chỉ uống nước."
+BBC-004 can | BONG:006.nghi.chi | Còn con hổ của tớ là *khó chiều nhất*. Nó đi đâu cũng cắp hộp cơm, bữa nào cũng phải đủ ba món, và nhất định không ăn hành.
+ | %2@-.5 %1@.5 | Chó Tương với mèo Mướp gặp nó ngoài ngõ. Hai đứa *nín thở, đứng im như tượng*. Con hổ gật đầu: "Chào hai em." Rồi đi tiếp.
+# nguy
+BBC-004 trung! | N18.vui.gio BONG:006.so | Và hôm nay thì gay rồi. Cô giáo thông báo: "Cả lớp ra sân *chụp ảnh kỷ yếu* nào! Thợ ảnh chỉ rảnh đúng mười một rưỡi thôi!" !!11 GIỜ RƯỠI?!
+ can | BONG:006.meu | Đúng giờ nghỉ trưa của hình in! Tính tong! Cả lớp ba mươi chín cái áo, *trống trơn* cùng một lúc! ~BAT-049@5
+ rong | COM.meu@-.8 DUY.nguong@0,-.3 TEO.chan@.8 | Hổ đi, cá đi, dâu đi, siêu nhân đi. Áo Duy in *bảng cửu chương*, cũng cuốn gói đi ăn phở nốt. Duy nhìn ngực mình: "Tớ quên mất bảy nhân tám rồi!"
+ can | N37.gian.hong^cam=062 | Chú thợ ảnh giậm chân: "Còn *năm phút*! Áo gì mà nhạt thế này? Chụp xong ai cũng tưởng lớp đi khám bệnh!"
+# nghi
+BBC-004 can+ | BONG:006.suy | Gọi chúng nó về ư? Giờ nghỉ trưa thì là giờ nghỉ trưa, *ép sao được*. Bố tớ mà bị gọi đi làm lúc đang ăn cơm, bố cũng cáu.
+ can | BONG:006.long.gio "RA_CHỖ_CHÚNG_NÓ!"@0,-.2/2.35 | Vậy thì mình đừng gọi chúng nó về. Mình *ra ăn trưa cùng*!
+# giai
+BBC-030 trung | BONG:006.hao.vay^cam=019 COM.long | Tớ mượn tấm khăn kẻ thật to của bà, chạy ra bờ hồ, trải ra bãi cỏ. Tớ hô: "Mời tất cả các hình *về đây ăn chung cho vui*!"
+ rong> | %7@-.9^di=-.2 %2@-1.3,-.3^di=-.6 %1@.9^di=.3 | Dâu tới. Cá tới, ngồi trong cái bát. Siêu nhân tới, mang theo *trứng luộc*. Rồi con hổ khệ nệ bước tới, đặt hộp cơm xuống.
+ can | N37.long.gio^cam=062 | Tớ chạy đi gọi chú thợ ảnh: "Chú ơi, chú *trèo lên cây*, chụp từ trên xuống ạ!" Chú ngó xuống. Mắt chú sáng rực lên!
+ trung | BONG:006.vui.ngoi TEO.cuoi.ngoi | Người với hình ngồi *xen kẽ nhau*. Tèo làm hòa với cái hamburger, chia cho nó nửa quả chuối. Con hổ gắp trứng cho em Mít.
+ trung! | COM.cuoi.gio@-.7 BONG:006.cuoi.gio@0,-.2 DUY.cuoi.gio@.7 *36@0,-.6/.9*1.3 | "Một, hai, ba... *cười*!" Tách! Tấm ảnh đẹp nhất đời học sinh của tớ! ~BAT-049@4 !!TÁCH!
+ can | N37.cuoi.vo | Chú thợ ảnh khen: "Lớp này *đông vui nhất* chú từng chụp! Sĩ số bao nhiêu thế?" Duy đếm: "Dạ... ba mươi chín bạn, một hổ, mười dâu."
+# ket
+BBC-001 trung | N18.vui.dua BONG:006.long | Một tuần sau, *ảnh rửa xong*! Cả lớp xúm lại, chen nhau xem. Cô giáo mở phong bì ra, hồi hộp quá!
+ can! | BONG:006.ha.giat | Ơ... trong ảnh... *sao thiếu thiếu thế này*? !!Ơ KÌA?
+ trung | TEO.ha.gai COM.ha | Tại vì hết mười lăm phút, đám hình in đã *về áo hết* rồi. Cả trong ảnh cũng về! Trên tấm khăn kẻ chỉ còn mỗi bọn tớ...
+ can | BONG:006.nguong.gai | Tèo thì đang bón chuối cho... không khí. Mít há miệng chờ... không khí. Còn tớ thì đang *khoác vai không khí*, cười rất tươi.
+# chao
+ can | BONG:006.vay.cuoi | Trưa nay bạn thử nhìn xuống áo xem hình còn ở đó không nhé! Nếu nó đi rồi thì... nhớ *để phần cơm* cho nó!

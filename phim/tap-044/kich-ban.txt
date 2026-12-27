@@ -1,0 +1,46 @@
+tieude: Nồi Cơm Họp Quốc Hội! Hơn Nửa Số Hạt Mới Được Ăn | Hoạt Hình Hài
+tap: 44
+mota: Trong nồi cơm nhà Bông, việc gì cũng phải được hơn nửa số hạt đồng ý. Cơm trắng đòi ăn với cá, cơm cháy đòi kho quẹt, còn một hạt bỏ phiếu trắng làm cả nhà đói meo!
+tukhoa: nồi cơm, hạt cơm biết nói, bữa cơm gia đình, cơm cháy, kho quẹt
+ghim: Bạn theo phe cơm trắng hay phe cơm cháy? 🍚
+bia: NỒI CƠM/BIỂU QUYẾT!
+# mo
+BBC-015 can | BONG.ha.nghieng | Mẹ vừa mở vung ra để xới cơm. Và từ trong nồi có tiếng nói: "*Yêu cầu trật tự! Hội nghị đang họp!*" !!AI NÓI ĐẤY?
+ | &44(0>.55) | Cả nghìn hạt cơm ngồi chật kín. Hạt nào cũng có *phiếu xanh, phiếu đỏ*. Và chúng nó đang cãi nhau!
+ can | BONG.hong.chan | Chào cả nhà, tớ là Bông! Nồi cơm nhà tớ có một luật kỳ lạ: muốn ăn thì phải được *hơn nửa số hạt đồng ý*.
+# vd
+BBC-015 trung | ME.vui.gio BO.long | Mẹ hỏi rất lễ phép: "Thưa các hạt, tối nay nhà tôi ăn cơm với *cá kho* nhé?" Phe cơm trắng giơ phiếu xanh rào rào.
+ can! | BONG.nghi.nghieng | Nhưng từ đáy nồi, một giọng khàn khàn, giòn giòn vang lên: "*Phản đối!* Cơm cháy chúng tôi chỉ ăn với kho quẹt!" ~BAT-034@5:-8 !!PHẢN ĐỐI!
+ trung | ONG.gat.cuoi BA.nghi.lac | Ông nội vỗ đùi: "Cơm cháy nói đúng!" Bà lắc đầu: "Cá kho chứ!" Thế là *ngoài nồi cũng chia hai phe*, y như trong nồi.
+ can | BI.meu.om | Còn em Bi thì ôm bụng: "Con phe nào *ăn được ngay* cũng được ạ."
+# rac
+BBC-015 trung | DUY.suy.gio BONG.vui | Duy sang chơi, xin làm ban kiểm phiếu. Duy đếm từng hạt: "Năm trăm mười hai phiếu xanh. Năm trăm mười hai phiếu đỏ." *Bằng nhau chằn chặn!*
+ can | DUY.nghi.gio | "Và... *một phiếu trắng*." Cả nhà nhìn vào nồi. Ở giữa có một hạt cơm nhỏ, ngồi khoanh tay, nhìn lên trời, nói: "Em đang suy nghĩ."
+ can | BO.long.gio | Bố năn nỉ: "Em hạt ơi, em chọn đi. *Bên nào cũng ngon* mà!" Hạt cơm đáp: "Dạ, chính vì bên nào cũng ngon ạ."
+ trung | DUY.roi.viet BONG.chan | Theo luật, có phiếu trắng thì phải *kiểm lại từ đầu*. Duy đếm lại. Lần hai. Lần ba. Có hạt đi vệ sinh, có hạt ngồi nhầm chỗ, lại đếm lần bốn.
+ trung! | ONG.gian.chi BA.gian.hong | Trong lúc chờ, hai phe tranh cử. Cơm trắng hứa: "Bầu chúng tôi, cơm sẽ *dẻo hơn*!" Cơm cháy hứa: "Giòn hơn! Và không ai phải rửa nồi!"
+ can | BO.ha | Mẹ nghe thấy câu "*không phải rửa nồi*", suýt nữa thì đổi phe. !!HẤP DẪN!
+ trung | N20.nghi.gio BO.nguong | Bác hàng xóm sang mượn chai mắm, nghe ồn, hỏi: "Nhà chú có khách à?" Bố đáp nhỏ: "Dạ, *một nghìn hai mươi lăm vị*, đang ở trong nồi ạ."
+ | %1 | Mèo Mướp nhảy lên bàn, nhìn vào nồi, liếm mép. Cả nghìn hạt *im phăng phắc*, rồi đồng loạt giơ phiếu đỏ. Lần đầu tiên hai phe đoàn kết. ~BAT-080@1
+# nguy
+BBC-015 trung! | ME.so.gio BI.khoc | Tám giờ tối. Cơm nguội dần. Cá kho cạn nước. Kho quẹt thì *sắp cháy*! Bụng cả nhà kêu ầm ầm, nghe rõ hơn cả tiếng họp! ~BAT-034@6 !!8 GIỜ TỐI!
+ can | BI.khoc.nga | Bi gục xuống bàn, thều thào: "Chị ơi, hay mình ăn... *cái phiếu* được không?"
+ can | BONG.meu | Mà các hạt cũng mệt rồi. Có hạt bắt đầu khô, có hạt ngủ gật. Họp nữa thì sáng mai thành... *cơm rang* mất!
+ can | ONG.suy.gai | Ông nội thở dài: "Hồi xưa nhà ông cũng vậy. Họp tới sáng, cuối cùng cả nhà *ăn khoai*."
+# nghi
+ can+ | BONG.suy | Năm trăm mười hai, năm trăm mười hai. Hỏi "cá hay kho quẹt", thì mãi mãi bằng nhau. Hay là mình... *hỏi sai câu* rồi?
+ can | BONG.long.gio "HAI_ĐĨA!"@0,-.2/2.35 | Ai bảo chỉ được chọn một? Nhà mình có *hai cái đĩa* cơ mà!
+# giai
+ trung | BONG.hao.gio ME.vui | Tớ gõ thìa vào thành nồi, keng keng: "Thưa hội nghị! Tôi xin hỏi câu mới: *ai đồng ý chia ra làm hai đĩa*?" ~BAT-079@3 ~BAT-079@3.4
+ | &44(.55>1) | Im lặng một giây. Rồi... rào rào rào! Phiếu xanh! *Phiếu xanh! Toàn phiếu xanh!* Cả hạt cơm hay suy nghĩ cũng giơ cả hai tay! ~BAT-072@4
+ can! | BONG.cuoi.vay^cam=030 | Tớ úp nồi cái *phập*! Đĩa bên trái: cơm trắng dẻo thơm, với cá kho. Đĩa bên phải: cơm cháy vàng ruộm, với kho quẹt! !!THÔNG QUA!
+ trung | ONG.cuoi.vo BA.cuoi.vo | Ông cắn cơm cháy rôm rốp. Bà chan nước cá. Được một lúc, bà liếc sang: "Cho tôi *thử một miếng* xem nào." Ông đẩy cả đĩa sang.
+ rong | BI.nhao.cuoi@-.8 BO.vo.cuoi@0,-.2 DUY.vo.cuoi@.8 *36@0,-.6/.9*1.4 | Bi ăn cả hai phe. Bố ăn cả hai phe. Hóa ra *cá kho ăn với cơm cháy* mới là ngon nhất! Sao không ai nghĩ ra từ đầu nhỉ?
+ can | DUY.hao.viet | Duy ghi biên bản: "Hội nghị kết thúc lúc tám giờ mười lăm. Kết quả: *no*."
+# ket
+BBC-015 trung | ME.vui.om BONG.cuoi | Mẹ xới tới hạt cuối cùng, xếp đũa, tráng nồi. Cả nhà tựa lưng ra ghế, xoa bụng. Yên bình quá...
+ can! | BONG.ha.nghieng | Bỗng có một giọng bé xíu, vang lên từ đâu đó: "*Tôi phản đối!*" !!AI NỮA?!
+ can | BONG.nghi.nhat | Cả nhà tìm quanh. Không ở trong nồi. Không ở trên đĩa. Tớ lật *cái vung* lên...
+ trung | BO.ha BONG.nguong | Một hạt cơm dính trên vung, tay chống nạnh: "Tôi họp *từ xa*! Phiếu của tôi chưa được đếm! Đề nghị kiểm lại từ đầu!"
+# chao
+ can | BONG.vay.cuoi | Bữa tối nay nhà bạn ăn gì? Nhớ ăn hết, đừng để *hạt nào phải họp từ xa* nhé! Bông xin bế mạc!

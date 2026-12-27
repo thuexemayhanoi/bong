@@ -1,0 +1,45 @@
+tieude: Muốn Hỏi Chị Phải Mua Vé! Em Trai Mở Quầy Bán Vé | Hoạt Hình Hài
+tap: 42
+mota: Ai gõ cửa phòng Bông cũng phải mua vé theo số câu định hỏi. Bi thu tiền lẻ, bố mua vé tháng, còn mẹ đứng ngoài cửa với rổ quần áo và nhất quyết không mua...
+tukhoa: chị em, phòng riêng, làm việc nhà, bán vé, gia đình vui nhộn
+ghim: Mỗi ngày bạn hỏi bố mẹ bao nhiêu câu? Đếm thử xem! 🎟️
+bia: MUỐN HỎI/MUA VÉ!
+# mo
+BBC-016 can | BI.hao.vay^cam=027 | "Chị Bông ơi, có khách muốn hỏi *ba câu*! Vé ba câu, giá hai cái kẹo!" Vâng, từ hôm nay ai vào phòng tớ cũng phải... mua vé! !!MUA VÉ!
+ | &42(0>.6) | Em Bi ngồi ngoài cửa, có quầy, có vé, có cả *máy đóng dấu*. Làm ăn rất đàng hoàng!
+ can | BONG.hong.cuoi | Chào cả nhà, tớ là Bông! Phòng tớ có một luật mới: ai muốn hỏi gì, phải *mua đủ số vé cho số câu*. Hết vé thì hết hỏi!
+# vd
+BBC-016 trung | BONG.gian.viet BO.vui.gio | Tại sao phải thế à? Vì hôm qua, đang làm bài mà tớ bị hỏi *bốn mươi bảy câu*. Con ăn chưa, con học chưa, con thấy cái kéo đâu, con mèo có buồn không.
+ trung | BI.long.gio BONG.hao | Bi xung phong gác cửa. Bi bảo: "Chị trả lương em *một phần ba số kẹo*." Đúng là em trai Bông Đại Tỷ, biết tính toán ghê.
+ trung | BI.gio.nghi BONG.gat | Khách đầu tiên chính là... Bi. Bi tự bán cho mình một vé, rồi hỏi: "Chị ơi, chị *có bận không*?" "Có." Thế là hết lượt!
+ can! | BI.ha.meu | Bi đứng hình. Bi nhìn cái vé đã bấm lỗ. Bi lẩm bẩm: "Mình vừa *lãng phí* cả một cái kẹo." !!HẾT LƯỢT!
+# rac
+BBC-016 trung | BO.hao.dua BI.long.gio | Bố thì sành lắm. Bố mua luôn *vé tháng*: "Hỏi không giới hạn!" Bi đóng dấu cái cộp. Bố bước vào, ngồi xuống giường, xoa hai tay.
+ can | BO.gio.vui | "Con ăn cam không? Con ăn quýt không? Thế con ăn *cam gọt sẵn* không? Con biết sao quả cam lại gọi là cam không?"
+ can | BONG.chan.nghieng | Mười phút sau, tớ xin Bi *hoàn tiền vé tháng* cho bố. Bi lật nội quy: "Vé tháng đã bán, miễn trả lại ạ."
+BBC-014 trung | ONG.nghi.vay^cam=027 BI.vui | Ông nội mua một vé, mà ông hỏi một câu dài *mười hai phút*: "Bông này, hồi ông bằng tuổi cháu, à không, nhỏ hơn, cái năm mà nước lên ấy..."
+ trung | BA.vui.gio BI.suy | Bà thì hỏi: "Bà hỏi cháu một câu được không?" Bi giơ tay: "Dạ được, mà bà *vừa hỏi xong rồi* ạ. Mời khách tiếp theo!"
+ can | %1 | Mèo Mướp cũng xếp hàng. Nó đưa cho Bi một con cá khô. Bi bán cho một vé. Mướp vào, nhìn tớ, *meo* một tiếng, rồi đi ra. Chẳng ai biết nó hỏi gì. ~BAT-080@6
+ trung | TEO.cuoi.dua COM.cuoi | Tới lượt bạn bè. Tèo mua *vé nhóm*. Cốm mua vé khứ hồi, tức là hỏi xong, được nghe tớ hỏi lại. Quầy của Bi hết sạch cả giấy.
+# nguy
+BBC-016 trung | ME.nghi.hong BI.so | Rồi mẹ tới. Mẹ bê *một rổ quần áo* to đùng. Bi nuốt nước bọt: "Dạ... mẹ mua mấy câu ạ?" Mẹ không trả lời. Mẹ đứng yên đó, nhìn. !!MẸ TỚI!
+ can | BI.so.thi | Bi chạy vào thì thầm: "Chị ơi, mẹ *không mua vé*. Mẹ cũng không đi. Mẹ chỉ đứng." Lưng tớ tự nhiên lạnh toát.
+ can | BONG.so.nghieng | Tớ ghé mắt nhìn qua khe cửa. Mẹ vẫn đứng. Tích tắc. Tích tắc. Tay mẹ từ từ giơ lên... *một tờ giấy*. ~TT-155@3:-12
+ can! | ME.hong.vay^cam=007 | Trên giấy viết hai chữ to tướng: "*ĂN CƠM!*" Không phải câu hỏi! Không cần vé! !!ĂN CƠM!
+# nghi
+BBC-016 can+ | BONG.suy | Tớ thua rồi. Mẹ *không hỏi*, mẹ thông báo. Tớ nhìn cái rổ quần áo. Nhìn đống kẹo. Hình như tớ bán vé thì vui, mà chẳng ai trong nhà bớt việc cả...
+ can | BONG.long.gio "ĐỔI_VÉ!"@0,-.2/2.35 | Hay là mình *đổi*! Vé không mua bằng kẹo nữa. Vé mua bằng... việc nhà!
+# giai
+BBC-014 trung | BONG.hao.viet BI.long | Tớ treo bảng giá mới. Gấp năm cái áo: *một câu hỏi*. Lau bàn: hai câu. Rửa bát: hỏi thoải mái, tặng kèm một cái ôm.
+ trung | BI.vui.om BO.vui.nhat | Bi nhào vào gấp áo để hỏi về cá heo. Bố lau bàn bóng loáng để được hỏi *tiếp chuyện quả cam*. Ông quét sân, bà nhặt rau.
+ can | BONG.cuoi.nghieng | Còn tớ, tớ cũng phải làm. Tớ có một câu muốn hỏi bố từ lâu lắm rồi: "Bố ơi, hồi nhỏ bố *có sợ bóng tối* không?"
+ can | BO.long.nghieng | Bố dừng tay lau bàn, nghĩ một lúc, rồi cười: "Có chứ. Mà bà nội con để *đèn ngủ hình con vịt*. Con muốn không, bố vẫn còn giữ."
+ rong | BO.vo.cuoi@-.8 BI.nhao.cuoi@0,-.2 ONG.vo.cuoi@.8 *36@0,-.6/.9*1.4 | Chưa đầy nửa tiếng, *cả nhà sạch bong*! Mà ai cũng hỏi được câu mình muốn hỏi. Hóa ra hỏi vừa vừa thôi thì vui lắm! !!SẠCH BONG!
+ can | ME.cuoi.vo | Mẹ nhìn rổ quần áo trống trơn, không nói gì, chỉ xoa đầu hai chị em. Xoa đầu thì *miễn phí*, không cần vé.
+# ket
+BBC-015 trung | ME.vui.dua BONG.cuoi BI.vui@.9,-.2 | Bữa tối dọn ra, khói bốc nghi ngút. Tớ đói quá, ngồi vào bàn, xoa tay, hít một hơi: "Mẹ ơi, hôm nay *ăn gì thế ạ*?"
+ can! | BI.so.lac | Bi giật tay áo tớ. "Chị ơi! *Chị vừa hỏi* đấy!" !!THÔI CHẾT!
+ trung | ME.nhay.vay^cam=026 BONG.ha | Mẹ mỉm cười, đẩy sang tớ một cái rổ mới, đầy ắp: "*Ba cái áo.* Câu vừa rồi tính luôn nhé con."
+ can | BONG.meu | "Ơ, sao lại tính..." Tớ kịp bịt miệng lại. Suýt nữa thì thành *sáu cái áo*!
+# chao
+ can | BONG.vay.cuoi | Bạn có câu nào muốn hỏi Bông không? Viết ra đây nhé! Mà nhớ, mỗi câu hỏi là *gấp một cái áo* giúp mẹ đấy!

@@ -1,0 +1,44 @@
+tieude: Bông Làm Tổ Trưởng... Của Cả Tổ Kiến! | Bông Đại Tỷ
+tap: 43
+mota: Ở trường này, ai làm tổ trưởng thì phải quản tất cả các tổ: tổ học tập, tổ kiến, tổ chim, cả tổ ong! Bông vừa nhận chức, đàn kiến đã trình đơn xin đổi đường đi, còn tổ ong thì mang cả nhà tới họp phụ huynh.
+tukhoa: tổ trưởng, tổ kiến, chơi chữ, lớp học, động vật tí hon
+ghim: Bạn đang ở tổ mấy? Tổ bạn có con kiến nào không? 🐜
+bia: TỔ TRƯỞNG/TỔ KIẾN!
+# mo
+BBC-004 can | BONG.ha.ngoi | "Báo cáo tổ trưởng! *Tổ kiến* có mặt đầy đủ, một nghìn hai trăm bạn!" Khoan... tớ là tổ trưởng tổ Hai cơ mà! !!TỔ KIẾN?
+ | &43(0>.5) | Chúng nó xếp hàng thẳng tắp, chào nghiêm trang, còn có cả *sơ đồ phân công*. Kỷ luật hơn lớp tớ nhiều!
+ can | BONG.hong.nguong | Chào cả nhà, tớ là Bông! Trường tớ có một luật rất lạ: ai được bầu làm tổ trưởng, thì phải quản *tất cả các tổ có trong trường*.
+# vd
+BBC-001 trung | N18.vui.gio BONG.hao | Sáng nay cô giáo công bố: "Bạn Bông làm *tổ trưởng* nhé!" Tớ sướng rơn, đứng thẳng lưng, đeo phù hiệu lên ngực. Oai chưa!
+ can | BONG.hao.cat | Tớ nghĩ làm tổ trưởng thì có gì đâu. Nhắc bạn xếp hàng, thu vở, *đi trước một bước*. Ai ngờ mới bước ra sân...
+BBC-004 trung | BONG.nghieng %13@.6*1.4 | Có ai *kéo dây giày* tớ. Tớ cúi xuống. Một bác kiến đeo kính, tay cầm tờ đơn: "Kính gửi tổ trưởng, chúng tôi xin đổi đường đi làm ạ."
+ can! | %13*1.4 | "Lý do: bạn Tèo ngày nào cũng *đánh rơi vụn bánh* bên trái, mà đường của chúng tôi lại ở bên phải." !!LÝ DO CHÍNH ĐÁNG
+# rac
+BBC-004 trung | BONG.roi.viet %6@.7,.1/.6 | Tớ chưa ký xong thì *tổ chim sẻ* sà xuống: "Thưa tổ trưởng, mái nhà chúng em dột, xin cấp cho ba cọng rơm!" ~BAT-083@4
+ trung | BONG.so.lui %12@.6,.1/1.2*1.2^lo | Rồi vo ve, vo ve... *Tổ ong!* Cả tổ bay vào lớp: "Nghe nói hôm nay họp phụ huynh. Chúng tôi là phụ huynh. Tám nghìn phụ huynh." ~BAT-012@1:-8
+BBC-001 can | N18.ha.lui | Cô giáo đứng hình. Cô mời tám nghìn vị ngồi. Các vị ngồi luôn lên... *lọ hoa của cô*. Cô run run đọc bảng điểm, không dám khua tay.
+BBC-004 trung | TEO.cuoi.gio BONG.gian | Tổ Hai của tớ thì đứa đi chơi, đứa đi ăn. Tèo bảo: "Cậu bận với kiến mà, *bọn tớ tự lo*!" Tự lo của Tèo là ngủ.
+ can | BONG.roi.chay | Tớ chạy từ gốc cây lên mái nhà, từ mái nhà xuống tổ mối. *Tổ trưởng ơi! Tổ trưởng ơi!* Tới giờ ra chơi tớ còn chưa kịp uống ngụm nước.
+ can | COM.cuoi.dua BONG.chan | Cốm thương tớ, đưa cho chai nước: "Tổ trưởng uống đi!" Tớ vừa mở nắp thì *tổ muỗi* giơ tay: "Cho bọn em xin một ngụm!"
+ can! | DUY.ha.chi | Rồi Duy hớt hải báo tin: "Bông ơi, ngoài cổng có *tổ sửa xe* với *tổ dân phố* cũng đang tìm cậu!" !!CÒN NỮA?!
+ trung | N20.nghi.gio BONG.meu | Bác tổ trưởng dân phố đưa cho tớ chồng giấy: "Cháu mới lên chức hả? Đây, *ký giúp bác* mấy cái biên bản mất gà."
+# nguy
+BBC-004 trung | N19.vui.gio BONG.so | Tùng tùng tùng! *Giờ chào cờ!* Thầy hiệu trưởng ra sân. Mà giữa sân, một nghìn hai trăm bạn kiến vẫn đang... điểm danh! ~BAT-055@.2 !!GIỜ CHÀO CỜ!
+ can | %13*1.4 | "Kiến Một có. Kiến Hai có. Kiến Ba có." Mới tới *Kiến Bốn Mươi*. Mà bốn trăm đôi giày học sinh thì sắp bước ra sân! ~BAT-070@5
+ can | BONG.so.giat | Giẫm lên các bạn ấy mất! Tớ giang hai tay ra chắn: "Dừng lại! Có *tổ của em* ở đây!" Cả trường nhìn xuống đất, rồi nhìn tớ.
+# nghi
+BBC-004 can+ | BONG.suy | Tớ không thể chạy theo một vạn bạn được. Bác kiến kia mang *sơ đồ phân công*... Kiến giỏi thế là vì ai cũng tự biết việc của mình!
+ can | BONG.long.gio^cam=007 "TỰ_QUẢN!"@0,-.2/2.35 | Đúng rồi! Tổ trưởng giỏi không phải là làm hết. Mà là *chia việc*!
+# giai
+ trung | BONG.hao.viet^cam=007 DUY.vui.gio | Tớ trải tờ giấy to, vẽ cả sân trường. Kiến phụ trách *chân tường và vụn bánh*. Chim sẻ phụ trách mái nhà. Ong phụ trách vườn hoa.
+ | &43(.5>1) | "Tổ kiến, *vào đường mới*, bước!" Rào rào rào! Một nghìn hai trăm bạn rẽ thành một mũi tên, chạy vào chân tường, đẹp như duyệt binh!
+ can | BONG.gio.vui | "Mỗi tổ tự bầu một bạn báo cáo. *Mỗi tuần một lần thôi* nhé!" Cả đàn ong gật đầu, bay ra vườn, trả lại cô cái lọ hoa.
+ trung | TEO.nguong.gio BONG.hong.vui | Tớ quay sang tổ Hai: "Tèo, cậu phụ trách *quét vụn bánh của chính cậu*, mang ra chân tường, đúng ba giờ chiều." Tèo ngẫm nghĩ: "Ăn bánh là việc của tớ? Tớ nhận!"
+ rong | N19.vo.cuoi@-.8 BONG.hao.cui@0,-.2 COM.vo.cuoi@.8 *36@0,-.5/.9*1.4 | Lễ chào cờ hôm ấy *ngay ngắn nhất từ trước tới nay*. Trên mái, chim sẻ xếp hàng. Dưới chân tường, kiến đứng nghiêm! !!NGAY NGẮN!
+# ket
+BBC-004 trung | %13@.5*1.4 BONG.vui.ngoi | Chào cờ xong, bác kiến trưởng quay lại, lau kính, vẻ mặt hơi lo: "Thưa tổ trưởng, tổ tôi điểm danh lại... *vắng một bạn* ạ."
+ can | BONG.so.nghieng | Vắng một bạn? Ai? Ở đâu? Tớ hoảng hốt nhìn quanh, nhìn trái, nhìn phải, rồi *nhìn xuống chân mình*...
+ can! | %13*1 "LẠC_TỔ"@0,.1/.8 | Trên mũi giày tớ, một bạn kiến bé xíu đang đứng, giơ tấm biển to hơn cả người: "*Lạc tổ!*" !!ĐÂY RỒI!
+ can | BONG.cuoi.ngoi | Bạn ấy ngước lên hỏi: "Chị ơi... chị có phải là *tổ* của em không?"
+# chao
+ can | BONG.vay.cuoi | Ra sân chơi, bạn nhớ nhìn xuống chân một chút nhé, kẻo giẫm phải tổ của Bông! Tổ trưởng Bông xin *báo cáo hết*!
