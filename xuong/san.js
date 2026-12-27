@@ -3,7 +3,7 @@ import * as K from '../tai-san/kho/kho.js';import {PX} from '../tai-san/kho/pho-
 const {L,vai,NG,BC,SV,BLU,H,dien,mon}=K,{THREE,gop,kep,tron,em,nay}=L,s=Math.sin,P=Math.PI,D=P/180;
 const TENPX={'PX-1':'Phố nhà ống','PX-2':'Phố nhà ống ban đêm','PX-3':'Phố nhà ống dãy khác','PX-4':'Làng quê mái ngói'};
 // chỗ đứng [x,y,z] và phần che trước mặt cần ẩn, cho bối cảnh mà chỗ tự tính không hợp
-export const NEO={'BBC-005':[0,0,.75],'PX-1':[0,0,3.6],'PX-2':[0,0,3.6],'PX-3':[0,0,3.6],'PX-4':[1.25,0,2.2],'BBC-001':[.35,0,2.6],'BBC-017':[-1.1,0,1.3],'BBC-047':[.15,0,2.2],'BBC-035':[0,0,2.9]};
+export const NEO={'BBC-005':[0,0,.75],'BBC-039':[0,0,1.6],'PX-1':[0,0,3.6],'PX-2':[0,0,3.6],'PX-3':[0,0,3.6],'PX-4':[1.25,0,2.2],'BBC-001':[.35,0,2.6],'BBC-017':[-1.1,0,1.3],'BBC-047':[.15,0,2.2],'BBC-035':[0,0,2.9]};
 const AN={'BBC-005':g=>{g.children.at(-1).visible=false;}};// ẩn hàng ghế trước sân khấu
 // cảnh tối: thêm đèn ấm phía trước cho rõ mặt
 const TOI={'BBC-037':1.7,'BBC-003':1.6,'PX-2':1.1,'BBC-044':1.3,'BBC-045':1.2};

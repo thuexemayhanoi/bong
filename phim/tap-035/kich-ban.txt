@@ -1,0 +1,44 @@
+tieude: Cá Vàng Bán Vé Xem... Người! | Bông Đại Tỷ
+tap: 35
+mota: Đàn cá vàng nhà Bông mở thủy cung, nhưng là thủy cung ngược: cá ngồi trong bể mua vé, còn nhà Bông là chuồng thú. Bố quên chìa khóa đi qua đi lại, cá hướng dẫn viên giới thiệu: "Loài này bơi theo đường thẳng!"
+tukhoa: cá vàng, bể cá, thủy cung, cá biết nói, thú cưng hài hước
+ghim: Nếu cá nhà bạn đang xem bạn, nó thấy bạn làm gì nhiều nhất? 🐠
+bia: CÁ VÀNG/XEM NGƯỜI!
+# mo
+BBC-014 can | BONG.ha.nghieng | Suỵt! Tớ vừa nghe trong bể cá có tiếng nói: "Mời quý khách nhìn sang bên phải. Đây là một con *Người con*, giống cái, có nơ." !!NÓI TỚ À?
+ | &35(0>.6) | Cá ngồi xem. Còn *tớ là con vật* trong chuồng! Có cả biển ghi: "Vé người lớn: hai hạt cám".
+ can | BONG.hong.nguong | Chào cả nhà, tớ là Bông! Mình cứ tưởng mình nuôi cá. Nhưng cá vàng nhà tớ thì nghĩ khác. Chúng nó *mở thủy cung*, bán vé xem nhà tớ!
+# vd
+BBC-014 trung | %5@0,0/.9*1.5^lo %5@-.5,-.2/1.1^lo %5@.5,-.2/1.1^lo | Cá hướng dẫn viên tên là Phồng, đeo micro, nói rất hay: "Thưa quý khách, loài Người *không biết bơi*, nên suốt đời phải đi bằng hai cái que."
+ trung> | BO.roi.di@-.9^di=.9 | Đúng lúc ấy bố tớ đi tìm chìa khóa. Đi sang trái, đi sang phải, đi sang trái. Phồng giới thiệu: "Đây là con Người đực. Nó *bơi theo đường thẳng*."
+ can | BO.suy.gai | "Nó đang tìm thức ăn. Lát nữa nó sẽ *vỗ vào mông* ba cái. Quý khách chuẩn bị máy ảnh." Bố vỗ túi quần sau ba cái. Cả bể ồ lên! ~BAT-049@6
+ trung | ME.vui.gio %5@.6,.1/.9*1.4^lo | "Còn đây là con đầu đàn. Khi nó *chống nạnh*, tất cả những con khác sẽ chạy tán loạn." Mẹ chống nạnh. Bố với Bi chạy tán loạn. Vỗ tay rào rào! ~BAT-072@7
+ can! | BI.cuoi.nghieng | Bi úp mặt vào kính xem cá, mũi *bẹp dí* như miếng khoai. Cả đàn cá hét lên sung sướng: "Nó lại gần kìa! Chụp đi, chụp đi!" !!TÁCH TÁCH!
+# rac
+BBC-014 trung | BONG.gian.hong %5@.6,.1/.9*1.4^lo | Tớ tức lắm! Tớ kéo rèm che bể lại. Năm phút sau, có tiếng gõ kính: "Xin lỗi, chuồng này đang sửa à? Chúng tôi *mua vé rồi* đấy nhé!" ~BAT-032@5
+ can | BONG.chan | Tớ mở rèm ra. Chúng nó còn dán thêm nội quy: "*Không gõ vào kính*. Không cho Người ăn linh tinh. Người đang ngủ thì đừng đánh thức."
+ trung | ONG.ngoi.vui %5@.6,.1/.9*1.4^lo | Ông nội ngồi đọc báo cả buổi, không nhúc nhích. Khách phàn nàn: "Con này là *đồ giả* à?" Phồng thì thầm: "Suỵt, nó đang ngụy trang."
+ can | ONG.ha.giat | Ông hắt xì một cái. Cả bể *nhào xuống đáy trốn*! Hai phút sau mới có một con rón rén bơi lên: "Đáng đồng tiền thật!" ~BAT-062@.8
+ | %5@0,0/.9*1.6^lo | Tiếng lành đồn xa. Cá chợ, cá hồ, cả một *con cá chép* già từ công viên cũng xin tới. Bể nhà tớ chật như xe buýt giờ tan tầm.
+# nguy
+BBC-014 trung! | %5@.4,.1/.9*1.4^lo BONG.ha@-.6 | Rồi tối thứ Bảy, Phồng thông báo: "Tám giờ có *tiết mục đặc biệt: Giờ Ăn*! Nếu không hay, chúng tôi hoàn tiền!" Hoàn tiền thì cả đàn hết cám! !!TIẾT MỤC ĐẶC BIỆT!
+ can | BONG.so | Mà tối ấy thì... cả nhà tớ đi vắng! Bố mẹ sang nhà bác, ông bà đi xem chèo, Bi thì ngủ quên. Trong chuồng *không có con nào*!
+ | %5@0,0/.9*1.5^lo BONG.meu@-.8 | Hai trăm con cá dán mắt vào kính, chờ. Tám giờ đúng. Im lìm. Có tiếng một con cá con *mếu máo*: "Mẹ ơi, Người đâu hết rồi?" ~TT-155@2:-10
+ can | BONG.long.nghieng | Phồng cúi gằm mặt, vây rũ xuống. Tự nhiên tớ thấy *thương thương*. Nó cũng chỉ muốn khách vui thôi mà.
+# nghi
+ can+ | BONG.suy | Mình ngắm cá suốt ngày, cá có kêu ca gì đâu. Nó bơi qua bơi lại cho mình vui. Vậy hôm nay... *tới lượt mình*!
+ can | BONG.long.gio "BIỂU_DIỄN!"@0,-.2/2.35 | Được! Bông Đại Tỷ sẽ *biểu diễn*!
+# giai
+ trung | BONG.hao.vay^cam=012 | Tớ viết một tấm biển, dí vào kính: "*Hôm nay biểu diễn theo yêu cầu!*" Cả bể nổi bong bóng sùng sục vì phấn khích. ~BAT-060@5 ~BAT-060@5.4 ~BAT-060@5.8
+ can | BONG.cuoi.mua | Tiết mục một: ăn mì. Tớ húp sợi dài nhất, *rột rột rột*. Khách há hốc mồm. Mà cá thì lúc nào chẳng há mồm.
+ trung! | BONG.cat.cuoi %5@.7,.1/.9*1.4^lo | Tiết mục hai: *bắt chước từng khách*! Tớ phồng má giống Phồng. Tớ lắc mông giống cá chép. Tớ trợn mắt giống con cá ba đuôi góc trái!
+ can | BONG.nhao.cuoi | Tiết mục ba: Bi tỉnh dậy, đói, bò ra bếp. Hai chị em cùng diễn màn "*Ăn vụng bánh quy, mẹ về bất ngờ*". Mà mẹ về bất ngờ thật!
+ rong | BONG.cui.cuoi@-.5 BI:ngu.cui.cuoi@.5 *36@0,-.6/.9*1.4 | Hai trăm con cá đứng dậy vỗ vây! *Vỗ tới tràn cả nước ra sàn!* Đêm ấy Phồng bán hết vé tới tận Tết. !!HẾT VÉ!
+ can | %5@0,0/.9*2^lo | Phồng ghé sát kính, nói nhỏ, không dùng micro: "Cảm ơn nhé, *Người Có Nơ*. Mai tôi bơi kiểu mới cho cô xem."
+# ket
+BBC-014 trung | %5@-.3,0/.9*1.5^lo %5@.4,.1/.8^lo | Khách về gần hết. Còn mỗi một bạn cá con, nhất định không chịu đi. Nó níu vây mẹ, *mắt long lanh* nhìn tớ.
+ can! | %5@0,.1/.85*1.4^lo | "Mẹ ơi! Nhà mình mua *bạn đeo nơ* về nuôi được không?" !!MUA VỀ?!
+ can | BONG.ha.lac | Tớ lùi lại. Cá mẹ nghiêm giọng: "Con lại nói thế. Lần trước con cũng xin nuôi con mèo, rồi *ai phải chăm*?"
+ | %5@0,.1/.85*1.4^lo^run | Cá con giơ vây thề: "Lần này con chăm thật! Con hứa cuối tuần nào cũng... *thay không khí* cho bạn ấy!"
+# chao
+ can | BONG.vay.nguong | Bạn ơi, đi ngang bể cá nhớ *cười thật tươi* nhé, biết đâu có khách đang mua vé! Còn tớ, tớ đi trốn đây!

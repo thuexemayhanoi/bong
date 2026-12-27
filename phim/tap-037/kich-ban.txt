@@ -1,0 +1,44 @@
+tieude: Mua Một Mét Rau, Hai Mét Hành! Chợ Bán Theo Chiều Dài | Hoạt Hình
+tap: 37
+mota: Ở chợ này cái gì cũng bán theo chiều dài. Bông mua một mét rau, cọng rau dài tới tận hàng cá. Bố mua nửa mét nước mắm, chai cao như cột đèn. Làm sao nhét được vào giỏ mang về?
+tukhoa: đi chợ, đo chiều dài, một mét, chợ quê, toán học vui
+ghim: Bạn muốn mua một mét... món gì? 📏
+bia: MUA 1 MÉT/RAU!
+# mo
+BBC-025 can | BONG.ha.keo | Giúp tớ một tay với! Tớ mua có một mớ rau, mà cái ngọn thì ở đây, còn cái gốc thì ở... *tận hàng cá*! !!DÀI QUÁ!
+ | &37(0>.5) | Cô bán hàng cứ đọc con số nào, món đồ *dài ra đúng chừng ấy*!
+ can | BONG.hong.cuoi^cam=059 | Chào cả nhà, tớ là Bông! Chợ phố tớ có luật rất lạ: không bán theo cân, không bán theo mớ. Tất cả đều *bán theo mét*!
+# vd
+BBC-025 trung | N21.vui.gio BONG.vui | Tớ hỏi: "Cô ơi, bán cháu một mớ rau." Cô cầm cây thước: "*Một mét rau* nhé!" Cô vừa dứt lời, cọng rau vươn vai. Vút! ~BAT-029@7
+ can | BONG.nguong.om | Đi chợ về mà tớ như *vác sào nhảy cao*. Quay sang trái thì quét bay ba cái nón. Quay sang phải thì gõ trúng đầu bác bảo vệ. ~BAT-032@5
+ trung | BO.hao.gio N21.vui | Bố tớ bảo: "Để đấy bố! Cho anh *nửa mét nước mắm*!" Cái chai nghe thấy, bắt đầu cao lên, cao lên, cao bằng... cột đèn!
+ can! | BO.ha.nhao | Bố ngửa cổ nhìn cái nắp chai trên tít mây: "Thế... anh *rót kiểu gì*?" !!RÓT KIỂU GÌ?
+# rac
+BBC-025 trung | N22.cuoi.dua BONG.ha | Bác bán bưởi thì đưa quả bưởi: "Sáu mươi phân!" Phụt! Quả bưởi dài ngoằng như *quả dưa chuột khổng lồ*. Bổ ra, múi nào cũng mặc vừa... áo dài.
+ | ONG.gio.vui N25.nghi | Ông nội đi mua giò: "Cho tôi *ba mét* thôi." Cây giò lăn ra khỏi sạp, lăn qua cầu, ba con chó chạy theo hai bên như hộ tống.
+ can | BI.long.gio | Em Bi thì phát hiện ra bí mật vui nhất. Bi bảo cô bán kẹo: "Cho cháu *một cây số* kẹo kéo ạ!" Cô chưa kịp nghĩ, cô đọc theo luôn.
+ rong! | BI.cuoi.chay@.1^di=.9 N21.ha@-.8 | *Vèo!* Kẹo kéo phóng ra khỏi chợ, quấn quanh cột cờ, chui qua trường học, dính luôn vào tóc thầy Nghiêm! ~BAT-029@.1 !!1 CÂY SỐ!
+ trung | THAY.gian.keo TEO.cuoi | Thầy đang giảng bài, thấy trên đầu có sợi gì vàng óng. Tèo đứng dậy: "Để em giúp thầy!" rồi Tèo... *ăn từ đầu này sang đầu kia*.
+BBC-025 trung | COM.roi.om BONG.chan | Cốm mua hai mươi phân hoa, thì được cái *cành bằng que tăm*. Mua hai mét hoa, thì không chui lọt cổng nhà. Khó ghê cơ!
+ can | DUY.suy.gio^cam=010 | Duy thì mê mẩn, đi đâu cũng đo: "Một mét rau có *hai mươi bảy lá*!" Cô bán rau hỏi: "Thế có mua không?" Duy đáp: "Dạ, cháu chỉ đo thôi ạ."
+# nguy
+BBC-025 trung! | N24.gian.hong@-.6 N20.so.coi@.6 | Cả chợ toàn đồ dài! Rau vắt ngang đường, mía chống lên trời, đòn chả *chắn hết lối đi*. Xe buýt không qua được, bóp còi inh ỏi! ~TT-009@5:-6 !!TẮC CHỢ!
+ can | BONG.meu | Trời thì đã trưa. Mẹ đang chờ ở nhà. Mà cái giỏ của tớ thì chỉ to bằng... *cái giỏ*. Làm sao nhét vừa một mét rau?
+ can | BO.meu.om | Bố thử gập cọng rau lại. *Rắc!* Nó gãy đôi, dập hết lá. Cô bán hàng kêu: "Gãy thì không đủ mét, không được trả lại đâu nhé!" ~BAT-032@2
+# nghi
+BBC-025 can+ | BONG.suy | Phải đủ một mét, mà không được gập, lại phải *bỏ lọt cái giỏ*. Tớ nhìn sang con ốc sên đang bò trên lá. Nó cũng dài lắm chứ, mà nó mang được hết...
+ can | BONG.long.gio "CUỘN_TRÒN!"@0,-.2/2.35 | Vì nó *cuộn lại*! Đo theo vòng tròn!
+# giai
+ trung | BONG.hao.chi N21.nghi =BDC-059@.8,.1*1.6 | Tớ xin cô cái vành rổ. "Cô ơi, cô đo *quanh cái vành này* giúp cháu, vẫn đủ một mét phải không ạ?" Cô đo thử. Đủ! Không thiếu một phân!
+ | &37(.5>1) | Cô đọc: "Một mét... *vòng tròn*!" Cọng rau nghe lời, cong lại, cuộn vào, cuộn vào... thành một *cái bánh xe xanh mướt*! ~BAT-065@5
+ can | BONG.cuoi.gio | Bỏ vào giỏ cái *thụp*! Vừa khít! Còn thừa chỗ cho hai quả trứng! !!VỪA KHÍT!
+ trung | N22.cuoi.vo BO.cuoi.vo | Bác bán bưởi học theo. Bưởi cuộn lại, tròn vo, thành... *quả bưởi*. Bác nhìn mãi: "Ơ, hóa ra ngày xưa nó tròn là vì thế à!"
+ rong | N21.vo.cuoi@-.8 BONG.nhao.cuoi@0,-.2 N20.vo.cuoi@.8 *36@0,-.5/.9*1.4 | Cả chợ cuộn! Giò cuộn, mía cuộn, nước mắm cuộn thành *cái lò xo*. Đường thông, xe buýt chạy qua, bác tài vẫy tay chào.
+ can | THAY.nguong.gat | Riêng kẹo kéo thì khỏi cần cuộn. Tèo đã giải quyết xong *cả cây số*. Tối ấy Tèo xin phép không ăn cơm.
+# ket
+BBC-015 trung | ME.vui.gio BONG.hao | Về tới nhà, mẹ khen: "Con giỏi quá! Thế có mua cho mẹ *hai mét hành* không?" Có chứ ạ! Con mua đúng kiểu mới luôn!
+ can! | BONG.cuoi.vay^cam=044 | Tớ lăn vào nhà một *búi hành cuộn tròn*, to bằng cái bánh xe đạp! !!HÀNH CUỘN!
+ trung | BO.suy.nhat BONG.nghi | Bố đi quanh búi hành một vòng. Bố lấy tay ấn ấn. Bố gõ gõ. Mặt bố rất nghiêm trọng.
+ can | BO.nghi.gai | Rồi bố quay sang hỏi tớ: "Con này, cái này có cần *bơm hơi* không?"
+# chao
+ can | BONG.vay.cuoi | Đố bạn đo thử xem vòng eo cái nồi cơm nhà bạn dài mấy phân? Đo xong ghi ra cho Bông nhé! *Tạm biệt một mét yêu thương!*

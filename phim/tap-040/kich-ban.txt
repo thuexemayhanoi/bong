@@ -1,0 +1,44 @@
+tieude: Cả Trạm Vũ Trụ Chỉ Có Giày Trái! | Bông Đại Tỷ
+tap: 40
+mota: Máy phát đồ phi hành gia chỉ nghe đúng chữ đầu tiên. Xin "giày trái phải" thì nó in một trăm chiếc giày trái. Xin găng thì toàn găng tay trái. Ngày mai diễu hành mà cả đội đi vòng tròn!
+tukhoa: phi hành gia, giày trái giày phải, trạm vũ trụ, máy in 3D, diễu hành
+ghim: Đố bạn nhìn xuống chân xem có đi nhầm giày không? 👟
+bia: TOÀN GIÀY/TRÁI!
+# mo
+BBC-044 can | BONG:017.ha.chi | Bạn nhìn xuống chân tớ này. Chân trái: *giày trái*. Chân phải: cũng *giày trái*! Tớ đi thẳng mà nó cứ... rẽ! !!HAI GIÀY TRÁI!
+ | &40(0>.6) | Cái máy này nè! Nó in ra một chiếc giày trái. Rồi một chiếc nữa, cũng trái. Rồi *một trăm chiếc trái*!
+ can | BONG:017.hong.nguong | Chào cả nhà, tớ là Bông! Trạm vũ trụ có cái máy phát đồ rất lạ: nó chỉ in đúng cái bên mà nó *nghe thấy đầu tiên*.
+# vd
+BBC-044 trung | N38.vui.gio BONG:017.vui | Mai là lễ diễu hành lớn nhất vũ trụ! Đội trưởng nói vào máy: "Cho một trăm đôi giày, *trái phải* đầy đủ!" Máy nghe tới chữ "trái", bíp, đi làm luôn. ~BAT-049@8
+ trung | BI:vutru.cuoi.chay | Em Bi xỏ vào, chạy thử. Bi chạy một vòng, hai vòng, ba vòng. Bi hỏi: "Sao em chạy hoài mà *vẫn ở đây* hả chị?"
+ can | BO:vutru.hao.gio | Bố bảo: "Để bố nói cho! Phải nói *cả đôi* nó mới hiểu." Bố ghé vào máy: "Găng tay! Hai bên! Trái và..." Bíp! ~BAT-049@6
+ can! | BO:vutru.ha | Hai trăm chiếc găng, *toàn tay trái*! Bố đeo vào tay phải. Ngón cái chỉ xuống đất. Bố khen ai cũng thành chê người ta. !!CHÊ À?
+# rac
+BBC-044 trung | ME:vutru.gian.hong BO:vutru.nguong | Mẹ nấu ăn xong, hỏi: "Ngon không?" Bố giơ ngón tay cái lên... mà nó *chỉ xuống*. Mẹ im lặng. Tối ấy bố ăn bánh quy.
+ rong | TEO:vutru.roi.di@-.8^di=0 COM:vutru.roi.di@.8^di=.1 DUY:vutru.roi.di@0,-.5^di=.6 | Buổi tập diễu hành là thảm họa. Đội trưởng hô: "Đều bước!" Cả trăm người bước đều, và *đều... rẽ trái*. Đi thành vòng xoáy trôn ốc!
+ can | DUY:vutru.suy.gio | Duy tính: "Cứ thế này, sau hai mươi phút, một trăm người sẽ *đứng chung một chỗ*." Hai mươi phút sau, Duy đúng. Tiếng Duy vọng ra từ giữa đám đông.
+ trung! | N38.so.lac BONG:017.ha | Đội trưởng thử nói ngược: "*Phải trái*!" Bíp! Máy in một trăm chiếc... tay áo phải. Không có áo. Chỉ có tay áo. ~BAT-049@4
+ can | BI:vutru.cuoi.vay^cam=025 | Bi xin đôi tất. Ra *chiếc trái*. Xin cái kính. Ra một mắt trái. Xin cái kéo. Ra... nửa cái kéo. Bi gọi nó là "con dao buồn".
+ trung | N33.vui TEO:vutru.nguong.om | Tèo xin *đôi đũa*. Máy đưa một chiếc. Tèo ăn mì bằng một chiếc đũa, từ sáng tới giờ mới được ba sợi. Mà Tèo không bỏ cuộc.
+ can | COM:vutru.nguong.gio | Cốm thì bảo: "Hay cả đội *nhảy lò cò* đi, chân nào cũng là chân trái!" Tập thử được năm bước. Rồi cả đội nằm.
+# nguy
+BBC-044 trung! | N38.so.gio BONG:017.so | Còn ba tiếng nữa là *truyền hình trực tiếp* cho cả hệ Mặt Trời! Mà đội mình đi được đúng hai kiểu: rẽ trái, và ngã! ~BAT-055@.2 !!3 TIẾNG NỮA!
+ can | BONG:017.meu.dt | Tớ mở bảng điều khiển của máy. Trong đó chỉ có *một cái khuôn*: khuôn bên trái. Khuôn bên phải thì ai đó cho mượn từ năm ngoái, chưa trả.
+ can | N38.khoc | Đội trưởng gục đầu: "Hành tinh bên cạnh đã cười chúng tôi từ hồi *thiếu dây giày*. Lần này nữa thì..."
+# nghi
+ can+ | BONG:017.suy^cam=073 | Tớ ngồi trước cái gương, buộc lại nơ. Tớ giơ tay trái lên. Bạn trong gương giơ... *tay phải*. Khoan. Trái mà ra phải?
+ can | BONG:017.long.gio^cam=073 "SOI_GƯƠNG!"@0,-.2/2.35 | Trong gương, trái *thành phải*! Mình không cần khuôn mới. Mình cần *cái gương*!
+# giai
+ trung | BONG:017.hao.day =BSC-023@.7,-.2 N38.nghieng@-.9,-.3 | Tớ với đội trưởng khiêng cái gương to nhất trạm, đặt *ngay trước mắt* cái máy. Nó nhìn vào gương, thấy cái khuôn của nó bị lộn ngược.
+ can | BONG:017.gio.vui | Tớ nói thật rõ, từng việc một: "*Lượt một*: một trăm giày trái." Bíp! Xong. Kéo gương vào. "*Lượt hai*: một trăm chiếc nữa." ~BAT-049@5
+ | &40(.6>.05) | Máy nhìn gương mà in. Ra rồi! *Giày phải!* Một trăm chiếc phải! Trái ghép với phải, thành đôi thành cặp, đứng ngay ngắn! ~BAT-065@3
+ trung | BI:vutru.nhao.cuoi TEO:vutru.cuoi | Bi xỏ vào, chạy một mạch *thẳng băng* tới cuối trạm, đâm vào đống gối. Tèo thì nhận được chiếc đũa thứ hai, khóc òa vì hạnh phúc.
+BBC-043 rong> | TEO:vutru.di.cuoi@-.9^di=.4 BI:vutru.di.cuoi@-1.3,-.3^di=0 COM:vutru.di.cuoi@-.5,-.3^di=.8 *36@0,-.6/.9*1.4 | Lễ diễu hành bắt đầu! Một, hai! Một, hai! Trăm người *đều như một*, thẳng như thước kẻ! Cả hệ Mặt Trời đứng dậy vỗ tay! !!ĐỀU TĂM TẮP!
+ can | BO:vutru.long.gio | Bố giơ *hai ngón tay cái*, lần này cả hai đều chỉ lên trời. Mẹ nhìn thấy trên tivi, mỉm cười. Tối nay bố lại có cơm.
+# ket
+BBC-043 trung | N38.vui.gio BONG:017.vui | Đội trưởng mừng lắm: "Giờ chỉ thiếu cái loa cho người dẫn chương trình. Bông nói với máy giúp nhé, *hai cái đối xứng* hai bên sân!"
+ can | BONG:017.hao.gio | Dễ ợt! Tớ hắng giọng: "Cho hai bên sân, *mỗi bên một cái loa, có người nói*!" Bíp! ~BAT-049@7
+ trung! | N16.cuoi.gio@-.7 N16.cuoi.gio@.7 BONG:017.ha.giat@0,-.5 | Phụt! Phụt! Nó in luôn... *hai người dẫn chương trình* giống hệt nhau! Một bạn đứng bên trái, một bạn đứng bên phải. !!2 MC?!
+ can | N16.cuoi.vay@-.4 N16.cuoi.vay@.4 | "Xin chào..." "...chào xin!" "Quý vị..." "...vị quý!" Trời ơi, một bạn thì nói xuôi, một bạn thì *nói ngược như trong gương*!
+# chao
+BBC-044 can | BONG:017.vay.cuoi | Bạn nhìn xuống chân đi: có đúng một chiếc trái, một chiếc phải không? Đúng thì ghi "*Đủ đôi*" cho Bông nhé!

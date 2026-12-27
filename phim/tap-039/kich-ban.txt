@@ -1,0 +1,44 @@
+tieude: Vua Mất Chữ VƯƠNG, Ngai Vàng Hóa Ghế Đẩu! | Bông Đại Tỷ
+tap: 39
+mota: Ngai vàng chỉ là ngai vàng khi trên đó có chữ "vương". Chữ rơi mất là ngai co lại thành ghế con. Quan viết chữ to thì ngai to kín cửa, vua phải bắc thang mới trèo lên ngồi được!
+tukhoa: nhà vua, ngai vàng, cung điện, chữ vương, cổ tích hài hước
+ghim: Nếu dán chữ VƯƠNG lên đồ vật trong nhà, bạn dán vào cái gì? 👑
+bia: NGAI VÀNG/HÓA GHẾ!
+# mo
+BBC-039 trung! | N34.ha.nga BONG.ha | Đức vua vừa ngồi xuống ngai vàng. Phụt! Ngai vàng biến thành... *cái ghế đẩu bán trà đá*! ~BAT-041@4 !!BỊCH!
+ | &39(0>.55) | Trên ngai có chữ "*vương*". Chữ còn thì ngai còn. Chữ rơi, ngai xẹp!
+ can | BONG.hong.cuoi | Chào cả nhà, tớ là Bông! Hôm nay tớ vào cung làm thợ sửa đồ. Cung này có luật rất lạ: cái ghế nào *mang chữ "vương"* thì mới thành ngai vua.
+# vd
+BBC-039 trung | N34.meu.gio N35.so | Vua kêu lên: "Khanh ơi! *Ngai của trẫm* đâu?" Quan giữ cổng run lẩy bẩy: "Tâu bệ hạ, chữ bị bong keo, rơi mất rồi ạ!"
+ can | N34.nguong | Vua ngồi trên cái ghế đẩu, đầu gối cao tới cằm. Sứ thần nước bạn bước vào, nhìn quanh: "Xin hỏi, bác *bán nước* ơi, vua ở đâu?"
+ trung | N34.gian.gio N35.viet.so | Vua giận lắm: "Viết lại chữ! *Viết cho to vào*!" Quan sợ quá, lấy cái chổi quét vôi, chấm mực, viết một chữ to bằng cái chiếu.
+ can! | N35.ha.giat | Bùm! Cái ngai *phình lên*! To bằng cái nhà! Chạm trần! Đẩy bay hai cái cột! ~BAT-042@.2 !!TO QUÁ!
+# rac
+BBC-039 rong | N34.gian.nhao@0 N35.so@-.9 BONG.nguong@.9 | Vua đứng dưới chân ngai, nhảy lên. Không tới. Nhảy nữa. Không tới. *Nhà vua bé như hạt đậu* đứng cạnh cái tủ lạnh.
+ can | N34.meu.keo | Người ta phải bắc thang. Vua trèo lên, ngồi xuống, hai chân đung đưa. Từ trên ấy vua ban chiếu chỉ, ở dưới *không ai nghe thấy gì*.
+ trung | N35.nghieng.gio N36.nghi | Vua hô: "Cho sứ thần ăn *cơm*!" Quan ngửa cổ lên nghe: "Dạ, cho sứ thần... ăn đòn ạ?" Sứ thần xanh mặt. "Dạ không, ăn cơm!"
+ trung | N35.viet.roi BI.cuoi.gio | Quan viết lại, chữ nhỏ bằng con kiến. Phụt! Cái ngai bé bằng *bao diêm*. Em Bi nhặt lên: "Chị ơi, cho em cái này để búp bê ngồi nhé!"
+ can | N35.meu.viet | Quan toát mồ hôi. Viết nghiêng thì *ngai nghiêng*, vua trượt xuống như chơi cầu trượt. Viết run thì ngai run, vua ngồi mà răng va lập cập. ~BAT-034@5
+ trung! | N34.ha.giat N35.ha | Có lần quan viết vội, *thiếu mất cái râu* của chữ ư. Vương thành "vuông". Cái ngai biến thành hình hộp. Vua ngồi vào, đóng nắp lại luôn. ~BAT-032@7 !!VUÔNG?!
+ | COM.nghi.gio BONG.nguong | Cốm đứng cạnh góp ý: "Hay mình dán chữ ấy lên *cái sofa* nhà tớ? Êm hơn nhiều!" Vua ngồi trong hộp nói vọng ra: "Sofa có gác chân không cháu?"
+# nguy
+BBC-039 trung | N36.so.gio BONG.so | Lính chạy vào báo: "Tâu, *tám nước láng giềng* tới dự tiệc! Còn mười phút nữa!" Mà vua thì đang ngồi trong cái hộp vuông! ~BAT-058@.2 !!10 PHÚT!
+ can | N34.meu | Vua mếu máo thò đầu ra: "Hay trẫm tiếp khách... *đứng* vậy? Trẫm bảo là trẫm đang tập thể dục."
+ can | N35.khoc.lac | Quan khóc: "Thần viết hai trăm chữ rồi. Lúc to, lúc bé, *chưa lần nào vừa* cả!"
+# nghi
+ can+ | BONG.suy | Viết thẳng lên ngai thì sai một cái là hỏng cả ngai. Mà đo thì chẳng ai đo. Mẹ tớ mua quần cho tớ, mẹ cũng phải cho tớ *thử* đã chứ!
+ | BONG.nhay.gio BI.gat | Mà quần tớ thử toàn *rộng ba phân để dành sang năm mặc*. Nhưng vua thì hết lớn rồi, vua cần vừa ngay hôm nay cơ!
+ can | BONG.long.gio^cam=008 "THẺ_THÁO_RỜI!"@0,-.2/2.35 | Phải *thử*! Vậy thì đừng viết lên ngai. Viết lên *thẻ*, tháo ra lắp vào!
+# giai
+ trung | BONG.hao.viet N35.long.gat | Tớ cắt năm tấm thẻ, từ bé tới lớn, chữ nào cũng *nắn nót, đủ dấu đủ râu*. Rồi tớ mời vua đứng cạnh, đo từ gót tới đầu gối.
+ | &39(.55>.85) | Thẻ số một: chật. Thẻ số hai: hơi cao. *Thẻ số ba*... Phùuu! Cái ngai nở ra, vàng óng, đỏ tươi, vừa y như may đo! ~BAT-042@4
+ can | N34.long.ngoi | Vua ngồi xuống. Lưng thẳng, chân chạm đất, tay đặt đúng chỗ. Vua nhún nhún thử: "*Êm quá!* Từ hồi lên ngôi, trẫm chưa bao giờ được ngồi thoải mái thế này!" !!VỪA KHÍT!
+ trung | N34.hao.hong BONG.vui | Hóa ra ngai cũ của vua cha để lại, *to hơn vua hai cỡ*. Vua ngồi đau lưng mười năm nay mà không dám nói với ai.
+ rong | N34.hao.vay@0,.1 N36.vo.cuoi@-.9 N35.nhao.cuoi@.9 *36@0,-.6/.9*1.4 | Tám nước láng giềng bước vào, trầm trồ: "Ngai đẹp quá!" Có ông vua ghé tai tớ hỏi nhỏ: "Cháu có *nhận đo ở nhà* không?"
+# ket
+BBC-039 trung | N34.cuoi.vay^cam=072 BONG.vui | Tiệc bắt đầu. Vua vui quá, vừa húp cháo vừa cười. Vua *ngả người ra sau* một cái thật thoải mái. Tạch! Tấm thẻ tuột ra. ~BAT-048@7
+ can! | N34.ha.nhat | Tấm thẻ bay lên, lượn một vòng, rồi rơi... *tõm vào bát cháo*! ~BAT-061@4 !!TÕM!
+ | N34.ha.lui =BDC-072@.5,.1*2.2^to | Bát cháo rung lên. Nó mọc ra *hai cái tay vịn vàng*, một cái lưng tựa, và một chiếc vương miện bằng hành lá. ~BAT-042@.4
+ can | N34.nghi.cui^cam=018 | Cả phòng tiệc im phăng phắc. Vua đứng dậy, cầm cái thìa, cúi đầu thật thấp: "*Kính chào... Bệ Hạ Cháo.*"
+# chao
+ can | BONG.vay.cuoi | Bạn thử viết chữ thật đẹp, *đủ dấu đủ râu* rồi dán lên ghế của mình xem nhé! Biết đâu tối nay bạn thành vua đấy!

@@ -1,0 +1,47 @@
+tieude: Robot Hút Bụi Hút Mất Cả Cánh Cửa! | Bông Đại Tỷ
+tap: 36
+mota: Robot hút bụi nhà Bông hút sạch mọi thứ được khoanh tròn trên bản đồ. Bông khoanh vết bẩn cạnh cửa, cửa biến mất. Rồi mèo Mướp đặt mông lên màn hình, và cả phòng khách trắng xóa!
+tukhoa: robot hút bụi, dọn nhà, công nghệ gia đình, mèo và robot, nhà thông minh
+ghim: Bạn muốn robot hút mất thứ gì trong phòng mình? 🤖
+bia: ROBOT HÚT/CẢ NHÀ!
+# mo
+BBC-014 can | BONG.ha.chi | Nhà tớ hôm nay sạch lắm. Sạch bụi, sạch rác, và... *sạch luôn cả cái cửa*! !!CỬA ĐÂU?
+ | &36(0>.5) | Con robot này *hút tất*! Khoanh cái gì là nó hút cái đó, không hỏi lại một câu!
+ can | BONG.hong.nguong^cam=061 | Chào cả nhà, tớ là Bông! Bố mới mua robot hút bụi đời mới. Tớ chỉ việc *khoanh tròn trên bản đồ*, nó sẽ dọn sạch thứ nằm trong vòng.
+# vd
+BBC-014 trung | BONG.vui.dt BI.long | Thử nhé! Có vết bẩn tí xíu ngay cạnh cửa. Tớ khoanh một vòng. Mà ngón tay tớ thì hơi mập, vòng thì hơi to. Rè rè rè... *phụp*! ~BAT-062@7
+ can! | BONG.ha.gai | Hết vết bẩn. *Hết luôn cái cửa.* Chỗ ấy giờ là một mảng trắng tinh, sờ vào thì... trơn trơn như giấy.
+ can | BO.nghi.gio | Bố ở ngoài sân gọi vào: "Bông ơi! *Mở cửa cho bố*!" Dạ... bố chờ con một tí. Cửa đi vắng rồi ạ.
+ trung | BI.cuoi.dt BONG.lac | Em Bi giật lấy: "Cho em chơi!" Bi khoanh một vòng quanh *cái ghế*. Bố vừa trèo qua cửa sổ vào, ngồi phịch xuống nghỉ.
+ can! | BO.thuong.ngoi | Phụp! Ghế biến mất. Mà bố thì vẫn ngồi nguyên. Bố *ngồi trên không khí*, vắt chân, chưa phát hiện ra gì. ~BAT-062@.1 !!ĐỪNG NHÌN XUỐNG!
+ can | BO.ha.nga | Bi bảo: "Bố ơi, bố ngồi lên cái gì thế?" Bố nhìn xuống. Đừng mà! *Bịch!* ~BAT-031@4.6
+# rac
+BBC-014 trung | ME.gian.gio BONG.nguong | Mẹ đi chợ về, đi một vòng quanh nhà tìm cửa: "Sao nhà mình như *cái hộp* thế này?" Tớ dán tạm tờ giấy: "Cửa sắp về".
+ trung | %1@0 =BDC-061@.3,.3*1.8 | Tớ đặt cái máy xuống bàn, định đi tìm cách sửa. Và rồi... mèo Mướp nhảy lên. Mướp rất thích *những thứ phẳng phẳng, âm ấm*.
+ can! | %1 | Mướp xoay một vòng, hai vòng, rồi đặt *nguyên cái mông* lên màn hình. ~BAT-080@4 !!MƯỚP, ĐỪNG!
+ | &36(.3>.6) | Tít! Bản đồ hiện: "Đã chọn *toàn bộ phòng khách*." Phụp phụp phụp! Tủ biến! Tivi biến! Bức tường biến! ~BAT-062@4 ~BAT-062@5 ~BAT-062@6
+ can | BONG.so.giat | Xung quanh tớ bây giờ chỉ còn *màu trắng*. Trên trắng, dưới trắng, bốn bên đều trắng. Tớ có cảm giác như đang đứng giữa tờ giấy kiểm tra.
+ trung | BI.long.nhao BO.roi | Bi thì reo lên: "Rộng quá!" rồi chạy đi chạy lại. Bố thì đi tìm *cái điều khiển tivi*, dù tivi cũng đã mất. Thói quen mà.
+ | N20.nghi.gai | Bác hàng xóm ngó qua chỗ từng là cửa sổ: "Nhà cháu mới *sơn lại* à? Màu trắng đẹp đấy, mà hơi nhiều."
+ | ME.gian.hong ONG.nghi | Tiếng mẹ vọng tới: "Ai cho hút *nồi cơm đang nấu* của tôi?" Tiếng ông nội: "Ai hút chỗ ông đang nằm? Ông đang nằm mơ dở!"
+# nguy
+BBC-014 can! | BONG.so.dt | Máy báo: "Túi bụi đã đầy chín mươi phần trăm. Khi đầy, robot sẽ *tự mang đi đổ*!" Đổ? Đổ đi đâu? Đổ cả nhà tớ à? ~BAT-051@.1 !!SẮP ĐỔ RÁC!
+ trung | BONG.chay.meu | Tớ bấm "Hoàn lại". Máy hỏi: "Bạn muốn hoàn lại *từ cửa hàng*?" Không phải! Tớ bấm "Trợ giúp". Máy đáp: "Hãy khởi động lại căn nhà."
+ can | BI.khoc | Bi hết vui rồi. Bi thút thít: "Chị ơi, con gấu bông của em cũng *ở trong đó*..."
+# nghi
+ can+ | BONG.suy | Tớ nhìn quanh. Trắng, trắng, trắng. Giữa chỗ trắng ấy chỉ còn lại đúng một thứ: *con robot*. Nó đứng im, chờ lệnh.
+ can | BONG.long.gio "KHOANH_CHÍNH_NÓ!"@0,-.2/2.35 | Khoan nhé... Nó hút tất cả những gì mình khoanh. Vậy nếu mình khoanh... *chính nó* thì sao?
+# giai
+ trung | BONG.hao.dt BI.nghieng | Tớ vẽ một vòng tròn quanh con robot. Nó đọc lệnh. Nó đứng im ba giây. Hình như nó *đang suy nghĩ về cuộc đời*.
+ can! | BONG.long | Rồi nó thò cái vòi ra, quay ngược lại, và... *tự hút lưng mình*! Rè rè! Nó quay tít! Nó phồng lên! Nó lộn trái như chiếc tất! ~BAT-030@4 !!TỰ HÚT!
+ | &36(.6>1) | *Bùm!* Túi bụi bung ra! Tường, tủ, tivi, nồi cơm, cái cửa, tuôn ra ào ào, bay về đúng chỗ cũ! ~BAT-040@.1 ~BAT-032@2 ~BAT-032@3
+ trung | ONG.vui.ngoi@-.5 BI.cuoi.om@.5 | Ông nội rơi trúng cái giường, *mơ tiếp* đúng đoạn đang dở. Gấu bông rơi vào tay Bi. Nồi cơm rơi xuống bếp, cơm vừa chín tới.
+ rong | BO.vo.cuoi@-.8 BONG.hao.hong@0,-.2 ME.vo.vui@.8 *36@0,-.6/.9*1.4 | Cả nhà vỗ tay! Con robot nằm ngửa, thở hổn hển, đèn nhấp nháy, như vừa *chạy ma-ra-tông*.
+ can | BONG.vui.dt | Từ giờ, trước khi khoanh cái gì, tớ sẽ *phóng to lên cho kỹ*. Và quan trọng nhất: cất máy xa chỗ con mèo.
+# ket
+BBC-014 trung | BONG.nghieng.nghi =BDC-025@.5,.1*1.8 | Đang dọn dẹp thì từ trong túi bụi rơi ra thêm một thứ nữa. Nhỏ nhỏ, kẻ sọc, hơi bụi. *Một chiếc tất!* ~BAT-023@6
+ can! | BO.khoc.om | Bố đứng sững. Tay bố run run. Bố ôm chiếc tất vào ngực, nghẹn ngào... !!BỐ KHÓC?!
+ can | BO.khoc | "Bố tìm con... từ *trước khi có robot* cơ mà! Ba năm rồi con ơi!"
+ trung | ME.long.che BONG.meu | Mẹ lấy trong ngăn kéo ra chiếc còn lại. Hai chiếc tất *gặp nhau* sau ba năm. Cả nhà không ai cầm được nước mắt.
+# chao
+ can | BONG.vay.cuoi | Nhà bạn có chiếc tất nào đang *mất tích* không? Viết mô tả ra đây, Bông tìm giúp trong túi robot nhé!

@@ -1,0 +1,45 @@
+tieude: Kéo Khóa Áo, Kéo Luôn Cả Bầu Trời! | Bông Đại Tỷ
+tap: 31
+mota: Mỗi lần Bông kéo khóa áo là đường chân trời chạy theo. Kéo lên cổ thì trời tối, kéo xuống một gang thì nắng tràn vào bàn học. Đúng giờ biểu diễn, khóa kẹt giữa chừng: nửa sân khấu là trưa, nửa kia là đêm!
+tukhoa: khóa kéo, ngày và đêm, bầu trời, mặt trời mặt trăng, biểu diễn thời trang
+ghim: Bạn thích ban ngày hay ban đêm hơn? ☀️🌙
+bia: KÉO KHÓA/BẦU TRỜI!
+# mo
+PX-4 can | BONG:005.ha.gio | Tớ vừa kéo khóa áo lên tới cổ. Roẹt! Và trời... *tối om*! Mới có mười giờ sáng! !!TỐI RỒI?
+ | &31(0>.7) | Khóa kéo tới đâu, *đường chân trời chạy tới đó*. Ban ngày cuộn xuống, ban đêm trồi lên, y như kéo rèm!
+ can | BONG:005.hong.cuoi | Chào cả nhà, tớ là Bông! Mẹ mới mua cho tớ cái áo khoác xanh. Mà cái khóa của nó thì *dính liền với bầu trời*.
+# vd
+PX-4 trung | BONG:005.vui.gio BI.long | Tớ kéo xuống một gang. Roẹt! *Nắng lên*. Kéo lên một gang. Roẹt! *Trăng lên*. Em Bi vỗ tay: "Chị ơi, chị là cái công tắc!" ~BAT-037@2 ~BAT-037@5
+ can | %9 | Tội nhất là con gà. Nó gáy sáng, chui vào chuồng, rồi lại ra gáy sáng. Một buổi mà nó *gáy chín lần*, giọng khàn như bố hát karaoke. ~BAT-084@2
+ trung | BO.roi.gai ME.nghi | Bố ngủ trưa dậy, thấy trăng, hoảng hốt: "Chết, anh *ngủ mười tiếng*!" Bố mặc đồ đi làm. Ra tới cổng thì trời lại trưa. Bố quay vào ngủ tiếp.
+ can | BA.vui.vo | Bà thì khen: "Tiện quá! Phơi áo xong cháu *kéo nắng* xuống cho bà nhé." Tớ kéo nắng xuống sát sân, áo khô trong hai phút, có mùi hơi khét.
+# rac
+BBC-016 trung | BONG:005.vui.viet | Tớ kéo khóa sao cho nắng rọi *đúng vào bàn học*. Đẹp ơi là đẹp. Rồi tớ ngồi thẳng lưng... roẹt, khóa tụt. Mặt trời tụt theo, *mắc trên nóc nhà*!
+ can! | BONG:005.ha.chi | Mái ngói bốc khói xì xì. Có con mèo đang nằm đó, bật dậy, *phồng như quả bóng*. Tớ vội kéo khóa lên! ~BAT-080@4 !!NÓNG QUÁ!
+ trung | N20.nghi.gio N24.ngoi.roi | Bác bảo vệ bật đèn, tắt đèn, bật đèn, tắt đèn. Bác tài xe buýt thì ăn liền *bốn bữa sáng*, vì cứ thấy mặt trời mọc là bác đói.
+ can | THAY.chan.gio | Thầy Nghiêm gọi điện: "Bông à, hôm nay thầy đã dạy ba *thứ Hai* rồi. Em mặc áo khác giúp thầy được không?"
+ | BONG:005.nguong.lac | Dạ vâng thưa thầy! Nhưng mà cởi ra thì cũng phải... *kéo khóa* ạ. Mà kéo khóa thì lại hết ngày.
+BBC-005 trung | COM:do.vui.gio BONG:005.vui | Tối nay trường tớ có *cuộc thi thời trang*. Tớ với Cốm đăng ký chung một tiết mục. Tớ định mặc chiếc áo này, cho nổi bật.
+# nguy
+BBC-005 trung! | BONG:005.so.keo COM:do.ha | Vừa bước ra sân khấu, tớ kéo khóa một cái cho oách. Roẹt... *kịch*! Kẹt! Khóa kẹt cứng đúng giữa bụng! ~BAT-037@3 ~BAT-033@4.4 !!KẸT RỒI!
+ can | COM:do.ha.giat | Cốm chỉ tay, lắp bắp. Nửa sân khấu bên trái, *nắng trưa chói chang*. Nửa bên phải, *đêm đen đầy sao*. Ở giữa có một đường thẳng tắp!
+ rong | N28.roi@-.8 N19.nghi@.8 =BSC-031@0,-.8 | Khán giả ngồi bên trái thì đội mũ, quạt phành phạch. Khán giả bên phải thì *đắp chăn*. Có bác ngồi đúng giữa, nửa người toát mồ hôi, nửa người nổi da gà.
+ | BI.cuoi.nhao | Em Bi thì chạy qua chạy lại vạch giữa: "Chào buổi trưa! *Chúc ngủ ngon!* Chào buổi trưa! Chúc ngủ ngon!"
+ can | BONG:005.meu.keo | Tớ kéo lên, không được. Kéo xuống, không được. Nhạc thì *đã nổi lên* rồi! Làm sao bây giờ? ~BAT-091@4:-10
+# nghi
+ can+ | BONG:005.suy | Tớ nhìn sang trái, nắng. Nhìn sang phải, trăng. Ơ... *cùng một lúc có cả hai*. Trên đời này đã có sân khấu nào như thế chưa?
+ can | BONG:005.long.gio "NGÀY_VÀ_ĐÊM!"@0,-.2/2.35 | Chưa! Vậy thì đâu phải hỏng! Đây là *tiết mục hay nhất*!
+# giai
+ trung | BONG:005.hao.gio COM:do.long | Tớ thì thầm với Cốm: "Đổi tiết mục! Tên mới là: *Mặc gì ban ngày, mặc gì ban đêm*!" Cốm hiểu liền. Bạn thân có khác.
+ rong> | COM:vang.cat.cuoi@-.9^di=.2 BONG:005.cat.hao@.9^di=.3 | Cốm bước bên phía nắng, váy vàng, mũ rộng vành. Tớ bước bên phía trăng, áo xanh thẫm. Hai đứa *gặp nhau ngay vạch giữa*!
+ trung! | COM:xanh.cat.cuoi BONG:vang.cat.cuoi | Tách! Hai đứa lật áo hai mặt, *đổi chỗ cho nhau*! Bên nắng thành tớ, bên trăng thành Cốm. Cả hội trường ồ lên! ~BAT-074@1 !!ĐỔI!
+ can | N28.long.vo | Cô giám khảo vừa tháo khăn len, vừa đeo kính râm, xúc động: "Tôi chưa từng xem tiết mục nào mà phải mang theo *cả hai mùa quần áo*!"
+ rong | COM:xanh.nhao.cuoi@-.6 BONG:vang.nhao.cuoi@.6 *36@0,-.6/.9*1.5 | Hai đứa tớ được giải Nhất! Pháo giấy bay lên bên nắng, rơi xuống bên trăng, *lấp lánh như sao*. !!GIẢI NHẤT!
+ can | ONG.cuoi.gio | Ông nội cầm chai dầu ăn chạy lên: "Bôi tí này vào khóa là *trơn ngay* cháu ạ!" Roẹt! Trời đất trở lại bình thường. Cảm ơn ông!
+# ket
+BBC-005 trung | N16.cuoi.gio BONG:005.hao | Khán giả chưa chịu về, vỗ tay rào rào: "*Diễn lại! Diễn lại!*" Bạn dẫn chương trình đưa micro cho tớ. ~BAT-072@2
+ can | BONG:005.vay.nguong | Tớ cúi chào, lễ phép đáp: "Dạ, xin hẹn cả nhà *tối mai* ạ. Tối nay thì không được..."
+ can! | ME.vui.vay^cam=028 | "...vì tối nay mẹ em còn phải *giặt trời*." !!GIẶT TRỜI?!
+BBC-018 rong! | ME.vui.keo@-.6 BONG.ha@.6 =BDC-026@0,-.2/1*2.4^xoay | Mẹ bỏ cái áo vào máy giặt. Và trên cao, mặt trời với mặt trăng bắt đầu *quay vòng vòng, sủi bọt xà phòng*. ~BAT-043@4:-6 ~BAT-060@6
+# chao
+ can | BONG.vay.cuoi | Hôm nay ngoài cửa sổ nhà bạn trời thế nào? Nếu thấy có *bong bóng xà phòng* bay ngang, thì là nhà tớ đấy nhé!

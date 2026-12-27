@@ -1,0 +1,43 @@
+tieude: Bài Văn Có Mùi Hành Phi! Chấm Văn Phải Ngửi | Hoạt Hình Hài
+tap: 33
+mota: Ở trường Bông, chấm văn là phải mở vở ra ngửi. Bài tả mùa hè thơm mùi xoài, bài tả sân bóng thì cô phải mở cửa sổ. Còn bài Bông tả mẹ lại thơm nức mùi hành phi...
+tukhoa: bài văn tả mẹ, văn học trò, cô giáo chấm bài, mùi hành phi, cảm động về mẹ
+ghim: Mẹ bạn có mùi gì? Kể cho Bông nghe nhé! 🧅
+bia: BÀI VĂN/MÙI HÀNH!
+# mo
+BBC-001 trung | N18.long.nghieng BONG.nguong | Cô giáo vừa mở vở của tớ ra, và cả lớp... *đói bụng*! Ai mang chảo hành phi vào lớp thế này? !!THƠM QUÁ!
+ | &33(0>.6) | Không phải chảo đâu. Đó là *bài văn* của tớ! Chữ viết ra tới đâu, mùi bay lên tới đó!
+ can | BONG.hong.nguong | Chào cả nhà, tớ là Bông! Trường tớ có luật rất lạ: chấm văn thì không chỉ đọc. Cô phải mở vở ra... *hít một hơi*.
+# vd
+BBC-001 trung | N18.vui.hong MIT.long | Hôm nay cô trả bài. Cô mở vở của Mít trước, đề là *tả mùa hè*. Cô hít một hơi: "Ôi! Mùi xoài chín! Có cả mùi nắng nữa!" Mít được tám điểm.
+ can | DUY.hao | Duy tả *cái đồng hồ*. Bài của Duy không có mùi gì hết, chỉ kêu tích tắc. Cô bảo: "Chính xác, nhưng hơi khô." Rồi cô nhấp ngụm nước.
+ trung | TEO.cuoi.gio N18.vui | Tới lượt Tèo. Tèo tả *sân bóng sau trận đấu*. Tèo hãnh diện lắm: "Em viết thật lắm cô ạ, thật tới từng chiếc tất!"
+ can! | N18.ha.giat | Cô mở vở... rồi đóng lại ngay! Cô chạy ra *mở hết cửa sổ*. Hai con ruồi bay vào, ngửi một cái, quay đầu bay ra. ~BAT-032@2 !!MÙI TẤT!
+ trung | COM.so.che DUY.roi | Cả hai bàn đầu xin đổi chỗ. Cô lấy khăn bịt mũi, ghi vào vở Tèo: "Tả *quá chân thật*. Bảy điểm. Lần sau em tả sân bóng trước trận đấu."
+# rac
+BBC-001 can | BONG.so | Rồi cô cầm tới vở của tớ. Đề của tớ là *tả mẹ*. Tớ hồi hộp lắm. Tớ đã viết hết hai trang rưỡi, không xin thêm tờ nào.
+ trung! | N18.long.nghieng TEO.long.giat | Cô mở ra. Xèo! *Hành phi!* Thơm nức! Rồi mùi nước mắm, mùi cà chua, mùi trứng rán! Cả lớp nuốt nước bọt cái ực. ~BAT-077@1.4:-6
+ can | TEO.cuoi.vay^cam=031 | Tèo lôi đâu ra cái bát: "Cô ơi, *đọc tiếp đi cô*!" Đứa nào cũng rướn cổ lên hít. Có bạn còn hít xong rồi... nhai.
+BBC-007 trung | THAY.vui.di@.9^di=.2 N20.long.di@1.2,-.3^di=.6 | Mùi bay ra hành lang. Thầy Nghiêm bỏ dở tiết Toán, đi theo mùi. Bác bảo vệ cũng tới, trên tay cầm sẵn *đôi đũa*.
+BBC-001 rong | THAY.long@-.8 N20.long.vay@0,-.3 N25.nghi.hong@.8 | Cả chú đầu bếp căng tin cũng chạy lên, giận dỗi: "Ai *mở quán cạnh tranh* với tôi thế?" Cửa lớp chật ních người bưng bát.
+# nguy
+BBC-001 can | BONG.meu.gai | Mọi người vui lắm. Nhưng tớ thì... buồn. Cả lớp bảo: "Bông tả *quán cơm* hay quá!" Tớ có tả quán cơm đâu. Tớ tả mẹ tớ mà!
+ trung | N18.nghi.gio BONG.meu | Cô giáo cũng phân vân: "Bông này, thơm thì thơm lắm. Nhưng cô ngửi mãi, chỉ thấy *cái bếp*. Mẹ em đâu nhỉ?" !!MẸ ĐÂU?
+ can | BONG.chan | Tớ cầm lại quyển vở. Cô cho thêm mười phút để sửa. Tớ nhìn hai trang rưỡi. Đúng là tớ toàn viết *mẹ nấu món gì*, mà quên mất viết về mẹ.
+# nghi
+ can+ | BONG.suy | Tớ nhắm mắt lại. Mẹ tớ... có mùi gì nhỉ? Không phải lúc nấu cơm. Mà là lúc *tối muộn*, khi cả nhà đã ngủ rồi...
+BBC-016 trung | ME.vui.viet =BDC-026@.7,.1*1.4 | Tớ nhớ ra rồi. Đêm hôm trước, tớ dậy uống nước. Mẹ đi làm về muộn, người còn mệt, mà mẹ vẫn ngồi *khâu lại cái cúc áo* cho tớ, dưới cái đèn bé xíu.
+ can | ME.vui.nghieng | Mẹ khâu rất khẽ, sợ tớ thức. Cái áo mẹ phơi cả ngày ngoài nắng. Mẹ áp nó vào má thử xem đã khô chưa, rồi *gấp lại, đặt cạnh gối tớ*.
+# giai
+BBC-001 trung | BONG.viet.long | Tớ cúi xuống, viết thêm *một đoạn ngắn thôi*. Sáu dòng. Vừa viết, sống mũi tớ vừa cay cay. Mà không phải tại hành.
+ | N18.vui.nghieng BONG.long | Cô mở vở ra lần nữa. Cả lớp cầm bát sẵn sàng. Cô nhắm mắt, *hít một hơi thật chậm*...
+ can | N18.long | Vẫn có hành phi. Nhưng lẫn trong đó là *mùi vải phơi nắng*. Mùi xà phòng. Mùi ấm ấm, như lúc mình áp má vào vai mẹ.
+ rong | TEO.long@-.8 COM.meu@0,-.3 DUY.long@.8 | Cả lớp im phăng phắc. Tèo từ từ *hạ cái bát xuống*. Cốm quay mặt đi. Bác bảo vệ thì lấy ống tay áo chấm mắt: "Tôi... tôi về gọi điện cho mẹ tôi cái đã."
+ trung | N18.long.vo BONG.khoc.om | Cô giáo bảo: "Lần này thì cô thấy *mẹ em* rồi. Cô thấy rõ lắm." Cô ghi một con chín thật to, bên cạnh có một vệt nước nhòe. !!9 ĐIỂM!
+BBC-015 trung | ME.long.om BONG.cuoi | Tối ấy, tớ đưa vở cho mẹ. Mẹ mở ra, ngửi một cái, rồi *ôm tớ thật lâu*. Lâu đến mức... nồi cá kho cháy luôn. Mà chẳng ai kêu cả.
+# ket
+BBC-001 trung | N18.vui.gio BONG.vui | Hôm sau, cô mang bài của tớ ra đọc mẫu cho cả trường. Vừa đọc xong câu cuối, ở dưới có một *cánh tay giơ lên*.
+ can! | TEO.long.gio^cam=031 | Lại là Tèo. Tèo đứng dậy, chìa cái bát ra, mặt rất thành khẩn: "Thưa cô, cho em xin *ít văn mẫu mang về* ạ!" !!MANG VỀ?
+ can | N18.cuoi.che | Cô bật cười: "Thế em muốn lấy *phần nào*?" Tèo nghĩ một lúc: "Dạ... cho em nhiều phần trứng rán, với một tí phần áo phơi nắng ạ."
+# chao
+ can | BONG.vay.vui | Hôm nay đi học về, bạn thử *ôm mẹ một cái* xem mẹ có mùi gì nhé! Rồi kể cho Bông nghe. Bông chờ đấy!

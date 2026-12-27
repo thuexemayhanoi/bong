@@ -1,0 +1,46 @@
+tieude: Càng Reo Hò, Đường Đua Càng Dài! Cuộc Đua Không Có Đích | Hoạt Hình
+tap: 38
+mota: Đường đua xe đạp này cứ nghe tiếng reo mừng là nở thêm một vòng. Bi giơ tay ăn mừng sớm, khán giả hô cố lên, thế là đích cứ lùi xa mãi. Phải làm sao để về đích khi không ai được reo?
+tukhoa: đua xe đạp, cổ vũ, cố lên, đường đua, thi đấu thể thao
+ghim: Thử cổ vũ Bông mà không phát ra tiếng nào xem? 🤫
+bia: CÀNG REO/CÀNG XA!
+# mo
+BBC-010 trung! | BONG:013.dap.ha | Đích kia rồi! Mười mét! Năm mét! Khán giả hét lên: "CỐ LÊN!" Và cái đích... *chạy mất*! ~BAT-067@4 !!ĐÍCH ƠI!
+ | &38(0>.6) | Cứ có ai reo mừng, đường đua lại *nở thêm một vòng*. Như gợn sóng trên mặt ao!
+ can | BONG:013.hong.chan | Chào cả nhà, tớ là Bông! Đường đua xe đạp phố tớ có luật rất lạ: nghe tiếng *reo chiến thắng*, nó vui quá, nó dài ra.
+# vd
+BBC-010 trung | N27.coi.vui BONG:013.dap.vui@.6 | Sáng nay giải đua xe đạp thiếu nhi khai mạc. Đường đua có đúng *một vòng*. Trọng tài bảo: "Năm phút là xong, còn kịp về ăn sáng."
+ trung> | BI.dap.cuoi@-.8^di=.8 | Tuýt! Xuất phát! Em Bi có cái xe nhỏ nhất, mà đạp hăng nhất. Bi *vượt lên dẫn đầu*! ~BAT-058@.1
+ can! | BI.cuoi.nhao | Còn mười mét nữa là tới đích. Bi sướng quá, *buông cả hai tay*, hét: "EM THẮNG RỒI!" !!CHƯA MÀ!
+ can | BI.ha.giat | Rùng rùng! Cái đích lùi lại, đường đua *mọc thêm vòng hai*. Bi đạp qua chỗ hồi nãy là đích, giờ chỉ còn là... một bụi cỏ. ~TT-137@.3:-6
+# rac
+BBC-010 trung | ONG.cuoi.gio@-.6 BA.cuoi.vo@.5 | Khán giả thương quá, đồng thanh cổ vũ: "Cố lên! Cố lên!" Mà cổ vũ thì cũng là reo! Vòng ba. Vòng bốn. *Vòng năm*! ~BAT-067@3
+ can | TEO:22.roi.dap | Tèo đạp đến vòng thứ sáu, mặt đỏ như quả gấc: "Ai *vặn dài* cái đường thế hả?" Tèo chưa ăn sáng. Tèo đếm cỏ bên đường mà tưởng là mì.
+ trung | DUY:thao.suy.gio COM:thao.chan.dap | Duy vừa đạp vừa tính: "Mỗi tiếng reo thêm bốn trăm mét. Khán giả có hai trăm người. Vậy tối nay mình sẽ ngủ ở... *tỉnh bên cạnh*."
+ can! | N16.cuoi.gio | Bạn bình luận viên còn hô vào loa: "Thưa quý vị, *một pha bứt phá tuyệt vời*!" Cái loa thì to. Mười vòng cùng lúc! !!+10 VÒNG!
+ rong | COM:thao.dap.meu@-.8^di=.2 TEO:22.dap.meu@-.3^di=.6 | Đường đua bây giờ chạy qua chợ, qua *phòng khách nhà bác bảo vệ*, vòng quanh cái giếng, rồi lại chạy về chợ.
+ trung | N20.nghi.ngoi^cam=030 BONG:013.nguong.dap | Tớ đạp ngang qua phòng khách nhà bác. Bác đang uống trà: "Vòng thứ mấy rồi cháu?" "Dạ mười chín." "Ừ, vòng sau *nhớ lau bánh xe* nhé."
+ can | N25.vui.dua | Tới vòng hai mươi, chú đầu bếp phải đứng bên đường phát cơm nắm. Đua xe đạp mà có cả *bữa trưa*, lần đầu tớ thấy.
+ | MIT.vui.vay BONG:013.chan | Em Mít đứng xem từ sáng, giờ đã *đổi ba bộ quần áo*: áo sáng, áo trưa, và áo chiều. Mít còn mang theo cả gối, phòng khi đua qua đêm.
+# nguy
+BBC-010 trung! | N27.so.gio BONG:013.so | Trời bắt đầu nhá nhem tối. Trọng tài hốt hoảng: "Luật ghi, mặt trời lặn mà *chưa ai về đích*, thì... đua lại từ đầu!" ~BAT-051@6 !!ĐUA LẠI?!
+ can | BI.khoc.nga | Bi ngồi phịch xuống đường, tháo mũ ra: "Em *không reo nữa* đâu, em về với mẹ..." Bi mếu, mà mếu khẽ, sợ đường nó lại dài.
+ trung | ONG.nguong.lac BA.meu | Khán giả thấy vậy thì thương, mà càng thương lại càng muốn hô. Ông nội phải lấy *hai tay tự bịt miệng mình*.
+# nghi
+BBC-010 can+ | BONG:013.suy | Đường nó nghe bằng tai. Reo to thì nó dài. Vậy nếu cổ vũ mà *nó không nghe thấy*, thì sao nhỉ?
+ can | BONG:013.long.gio^cam=048 "CỔ_VŨ_IM_LẶNG!"@0,-.2/2.35 | Có cách rồi! Cổ vũ... *bằng tay*! Bằng cờ! Bằng nụ cười!
+# giai
+ trung | BONG:013.hao.vay^cam=048 ONG.gat | Tớ dựng xe, chạy đi thì thầm vào tai từng người: "Muốn cổ vũ thì *vẫy cờ, giơ ngón cái, cười thật tươi*. Đừng phát ra tiếng nào nhé!"
+ can | BA.cuoi.vay^cam=023 | Hai trăm người gật đầu. Bà tớ vẫy khăn. Ông tớ *múa võ cổ vũ*. Có bác không nói được thì đỏ hết cả mặt, mà vẫn cười.
+ | &38(.6>.1) | Đường đua dỏng tai lên. Im lặng. Nó ngẩn ra một lúc, rồi *từ từ co lại*. Vòng hai mươi, vòng mười, vòng hai...
+ trung> | BI.dap.vui@-.6^di=.7 BONG:013.dap.vui@-.9,-.3^di=.4 | Bi lau nước mắt, leo lên xe. Bọn tớ đạp cạnh nhau. *Không ai vượt ai*. Đích ở ngay trước mặt, lần này nó đứng yên.
+ can | BI.long | Ba mét. Hai mét. Một mét. Bi mím chặt môi. *Đừng reo, đừng reo, đừng reo*...
+ rong! | BI.nhao.cuoi@-.7 BONG:013.nhao.cuoi@0,-.2 TEO:22.nhao.cuoi@.8 *36@0,-.5/.9*1.4 | *Xoẹt!* Cả bọn chạm vạch cùng một lúc! Hai trăm người nhảy cẫng lên... trong im lặng tuyệt đối. Buồn cười không chịu được! !!(IM LẶNG)
+ can | BONG:013.cuoi.che | Hóa ra được người ta mừng cho mình, *nhìn thôi cũng thấy ấm* rồi. Chẳng cần to tiếng.
+# ket
+BBC-010 trung | N27.long.vui BI.vui.hao | Trọng tài đeo huy chương cho cả bọn. Ông đã nhịn từ sáng tới giờ. Ông nhìn đồng hồ, nhìn cái đích, *mừng đến run cả người*.
+ can! | N27.cuoi.nhao | Và ông không nhịn được nữa: "*XONG RỒIIII!*" !!ÔI ÔNG ƠI!
+ can | N27.ha.giat | Rùng rùng... Ai cũng nín thở nhìn đường đua. Nó cũng mệt rồi. Nó chỉ mọc thêm *đúng một vòng tí hon*... quanh chân ông. ~TT-137@.2:-6
+ trung | N27.nguong.di@-.4^di=.4 BI.gio.cuoi@.9 | Thế là ông phải đi *lạch bạch vòng quanh chính mình*, bảy vòng, mới về được tới nhà.
+# chao
+ can | BONG:013.vay.cuoi | Bạn cổ vũ Bông đi! Mà nhớ là *không phát ra tiếng* nhé: giơ ngón cái lên, vẫy vẫy cái tay! Bông thấy rồi, cảm ơn bạn!

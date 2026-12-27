@@ -1,0 +1,44 @@
+tieude: Xin Phòng Riêng, Được Hẳn Một Toa Tàu! | Bông Đại Tỷ
+tap: 32
+mota: Phòng nào đóng cửa quá ba lần sẽ tự tách ra thành một toa tàu. Bông chỉ muốn yên tĩnh làm bài, thế là phòng ngủ lăn bánh ra sân, còn cái bếp thì hú còi đuổi theo!
+tukhoa: phòng riêng, tàu hỏa, đoàn tàu gia đình, đóng cửa, bữa cơm gia đình
+ghim: Nếu phòng bạn là toa tàu, ga đầu tiên bạn muốn dừng là ở đâu? 🚂
+bia: PHÒNG NGỦ/HÓA TÀU!
+# mo
+BBC-016 can! | BONG.ha.truot | Khoan! Sao cái phòng ngủ của tớ... nó đang *chạy*? Ngoài cửa sổ, cây cối đang lùi lại kìa! ~TT-176@2:-8 !!PHÒNG CHẠY!
+ | &32(0>.6) | Xình xịch, xình xịch! Nó mọc bánh xe, nó nhả khói, nó *lăn ra khỏi nhà* rồi!
+ can | BONG.hong.nguong | Chào cả nhà, tớ là Bông! Nhà tớ có một luật kỳ lạ: phòng nào *đóng cửa quá ba lần*, thì sẽ tự tách ra làm một toa tàu.
+# vd
+BBC-016 trung | BONG.viet.chan BI.vui.di@.9^di=.5 | Chuyện là tớ đang làm bài. Em Bi vào hỏi: "Chị ơi, con cá *có ngủ không*?" Tớ bảo có. Bi ra. Tớ đóng cửa. Lần một! ~BAT-032@7
+ trung | BONG.viet.gian ONG.vui.gio | Ông nội vào: "Cháu có thấy *kính của ông* đâu không?" Kính đang ở trên trán ông ạ. Ông ra. Tớ đóng cửa. Lần hai! ~BAT-032@7
+ can | BONG.viet.nghi | Yên rồi. Tớ vừa viết được chữ "Bài làm" thì cửa lại mở. Bố thò đầu vào: "*Con ăn cam không?*"
+ can! | BONG.gian.day | "Con đang *cần yên tĩnh*!" Rầm! Tớ đóng cửa lần thứ ba. Sàn nhà rung lên. Tu tu tu tu! ~TT-184@4:-6 !!LẦN THỨ BA!
+# rac
+BBC-018 rong> | =BSC-017@-.9^di=1 BONG.ha.vay@-.9,-.3/.2^di=1 | Phòng tớ lăn qua vườn, qua luống cải, *ra thẳng ngoài ngõ*. Bác hàng xóm đang tưới cây, giơ tay vẫy, tưởng xe khách.
+ | COM.vui.vay BONG.nguong | Cốm đứng ở đầu ngõ, giơ tay: "Bông ơi, cho tớ *đi nhờ tới lớp* với!" Tớ mở cửa sổ kéo Cốm lên. Thế là phòng tớ có hành khách đầu tiên.
+BBC-014 trung | BO.so.chay ME.ha | Trong nhà, bố hốt hoảng chạy đi tìm tớ. Bố mở cửa bếp, đóng lại. Mở cửa bếp, đóng lại. Mở lần nữa... *Bố ơi, đừng!* ~BAT-032@7
+BBC-015 can! | ME.ha.giat | Tu tu! *Cái bếp đi luôn!* Mẹ đang rán cá trong đó. Mẹ cầm cái chảo, đứng tấn, mặt vẫn rất bình tĩnh: "Cá sắp chín rồi, để yên!" ~TT-184@.2:-6 !!BẾP CHẠY!
+PX-1 rong> | =BSC-020@-1^di=.7 =BSC-012@-1.8^di=0 | Rồi tới phòng khách. Rồi tới phòng tắm, trong đó *ông nội đang gội đầu*. Cả nhà tớ chạy thành hàng dọc trên phố, bốc khói nghi ngút.
+ can | N20.coi.roi | Bác bảo vệ thổi còi, giơ gậy: "Ai cho nhà tắm *chạy quá tốc độ*?" Ông nội thò đầu ra, tóc đầy bọt: "Dạ, tôi xin lỗi!" ~BAT-058@.4
+ trung | N24.ha.chi N22.cuoi.gio | Bác tài xe buýt phải nhường đường cho cái tủ lạnh. Bác bán phở thì chạy theo toa bếp: "Chị ơi, bán cho *hai con cá rán* mang về!"
+BBC-016 can | BONG.vui.viet | Còn tớ, trong toa của tớ, thì yên tĩnh *tuyệt đối*. Không ai hỏi cá ngủ hay thức. Không ai hỏi cam. Tớ làm xong hết bài. Sướng!
+# nguy
+BBC-016 can | BONG.meu.ngoi | Nhưng rồi trời tối. Bụng tớ réo. Mùi cá rán ở *cách đây ba toa*. Tớ nghe tiếng Bi ở đâu đó, xa xa: "Chị ơi... con cá có mơ không?" ~BAT-034@3:-8
+ trung! | BI.khoc BONG.so | Rồi các toa bắt đầu *đi mỗi toa một ngả*! Bếp rẽ trái, phòng khách rẽ phải! Bi đứng một mình ở phòng khách, mếu máo vẫy tay! !!TÁCH RỜI!
+ can | BONG.so.chi | Không được! Cứ thế này, sáng mai mẹ ở Hải Phòng, bố ở Lào Cai, còn ông nội thì... *vẫn chưa xả nước*!
+# nghi
+ can+ | BONG.suy | Tớ cần có lúc *ở một mình*. Nhưng tớ cũng cần cả nhà. Tàu thì chạy khắp nơi, vậy mà các toa tàu đâu có lạc nhau. Vì sao nhỉ?
+ can | BONG.long.gio "CÁI_GA!"@0,-.2/2.35 | Vì chúng có *cái ga*! Tới giờ là phải về ga!
+# giai
+ trung | BONG.hao.viet^cam=013 | Tớ vớ tờ lịch, vẽ một cái bảng: sáu giờ sáng, mười hai giờ trưa, bảy giờ tối. Đó là *giờ tàu về*. Ghi to: "Ga Bàn Ăn".
+BBC-015 | BONG.gio.cuoi =BSC-019@.7,-.2 | Tớ kéo cái bàn ăn ra giữa sân, cắm lá cờ lên, rồi gõ nồi: "Keng keng keng! *Tàu về ga ăn cơm!*" ~BAT-033@4 ~BAT-033@4.5 ~BAT-033@5
+ | &32(.4>1) | Tu tu! Toa bếp về trước, mang theo cá. Toa phòng khách về, mang theo Bi. *Kịch, kịch, kịch!* Đỗ khít quanh bàn ăn! ~TT-184@.1:-8
+ can | ONG.cuoi.vay | Toa phòng tắm về cuối cùng. Ông nội bước ra, đầu tóc khô cong, thơm phức: "Gió thổi *sấy luôn cho ông* rồi!"
+ rong | BO.vui.vo@-.9 BI.nhao.cuoi@-.3 ME.vui.vo@.3,-.2 BONG.vo.cuoi@.9 *36@0,-.6/.9*1.4 | Từ đó, ai cần yên tĩnh thì cứ đóng cửa, *lăn đi một vòng*. Cứ bảy giờ tối, keng một cái, cả nhà lại đủ mặt. !!ĐỦ MẶT!
+ can | BONG.vui.nghieng | Bố bóc cam, đưa cho tớ một múi. Lần này tớ bảo: "*Con ăn ạ!*" Cam ngọt ghê. Tớ còn kể cho Bi nghe: cá có ngủ, mà ngủ không nhắm mắt.
+# ket
+BBC-015 trung | BI.suy.gio^cam=027 BONG.nghi | Ăn gần xong, Bi biến đi đâu một lúc. Rồi Bi quay lại, tay ôm gối, tay cầm một tấm vé tự vẽ.
+ can! | BI.long.dua | Bi đặt cái gối lên bàn, chìa vé ra, rất nghiêm túc: "Cho em một *vé nằm*, từ bát cơm... sang bát canh." !!VÉ NẰM?
+ trung | BONG.cuoi.che ME.cuoi.gat | Mẹ bấm lỗ vé cái tách: "Mời hành khách lên tàu. Nhớ *đánh răng trước khi khởi hành*!"
+# chao
+ can | BONG.vay.cuoi | Tối nay mấy giờ nhà bạn ăn cơm? Tới giờ thì nhớ *về ga* nhé! Tu tu, Bông chào các bạn!

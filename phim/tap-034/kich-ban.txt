@@ -1,0 +1,44 @@
+tieude: Tô Bún Tự Thắt Nơ! Gọi Món Vòng Vo Là Bún Rối | Hoạt Hình Hài
+tap: 34
+mota: Khách gọi món càng vòng vo thì bún càng thắt nhiều nút. Bông gọi "ít bún nhưng đừng ít quá", bố dặn "rau để riêng mà chung bát", thế là cả rổ bún rối thành quả cầu!
+tukhoa: tô bún, gọi món, quán bún, ẩm thực Việt, ăn uống hài hước
+ghim: Bạn hay dặn gì khi gọi món? Ít hành, nhiều nước béo, hay...? 🍜
+bia: TÔ BÚN/THẮT NƠ!
+# mo
+BBC-026 can | BONG.ha.vay^cam=034 | Cô ơi! Sao trong tô bún của cháu lại có... một *cái nơ*? Mà nó thắt đẹp hơn cả nơ của cháu! !!CÁI NƠ?
+ | &34(0>.5) | Bún tự thắt đấy! Khách nói *càng lòng vòng*, bún càng thắt nhiều nút!
+ can | BONG.hong.nguong | Chào cả nhà, tớ là Bông! Quán bún đầu ngõ nhà tớ có luật rất lạ: gọi món mà *nói vòng vo*, thì bún nó rối theo lời mình.
+# vd
+BBC-026 trung | N28.vui.gio BONG.vui | Cô chủ hỏi: "Con ăn gì?" Tớ đáp: "Dạ cho con *ít bún*, nhưng mà đừng ít quá, kiểu nhiều hơn ít một tí, mà ít hơn nhiều một tí ạ."
+ can | N28.roi | Cô chủ chớp mắt ba cái. Trong rổ, sợi bún cũng *chớp ba cái*. Rồi nó cuộn lại, luồn qua, kéo một phát. Thành cái nơ! ~BAT-023@6
+ trung | BI.gio.cuoi N28.vui | Em Bi thì gọi gọn lỏn: "Cho cháu *một bát*!" Bún của Bi thẳng tắp như kẻ thước. Bi húp cái rột, xong trong nửa phút.
+ trung | BO.suy.gio N28.nghi | Tới lượt bố. Bố hắng giọng: "Cho tôi rau *để riêng*, nhưng mà chung bát. Nước thì nóng, nhưng mà đừng nóng. Còn ớt thì..." Bố nghĩ. "...để tôi nghĩ."
+ can! | BO.ha | Sợi bún nghe tới đâu, xoắn tới đó. Xoắn, luồn, vặn, thắt! Trong bát bố bây giờ là... *một quả cầu*! Gõ vào kêu cốc cốc. ~BAT-032@6 ~BAT-032@6.4 !!CỐC CỐC!
+# rac
+BBC-026 trung | BO.gian.keo BONG.che.cuoi | Bố gắp một sợi. Cả quả cầu *nhấc lên theo*. Bố cắn một miếng. Quả cầu lăn xuống đất, nảy hai cái, Bi đá luôn vào gầm tủ. Vào!
+ trung | ONG.vui.gio N28.so | Ông nội gọi: "Cho tôi bát như *hồi năm tám mươi hai* ấy cô nhỉ!" Sợi bún đứng hình. Nó đâu có biết năm tám mươi hai thế nào. Nó thắt thành dấu hỏi.
+ can | BA.nghi.gio | Bà thì: "Tôi ăn gì cũng được." Trời ơi, đấy là câu *khó nhất trên đời*! Bún rối đến mức kêu lên một tiếng "eng éc". ~BAT-034@6
+ rong | N20.vui@-.8 N18.gio@0,-.3 N24.vui.gio@.8 | Rồi một *đoàn khách du lịch* bốn mươi người kéo vào! Ai cũng đói, ai cũng dặn: "Không hành nhưng có mùi hành!" "Cay nhưng không thấy cay!"
+ can! | N28.khoc.lac | Cô chủ kêu trời! Cả *ba chục cân bún* trong rổ đứng phắt dậy, xoắn vào nhau, đan qua đan lại... thành một tấm lưới đánh cá! !!LƯỚI BÚN!
+ | N22.ha.keo COM.ha | Bác phụ bếp thò tay vào gỡ. Lưới bún *túm luôn cả bác*. Cốm đi ngang, ghé vào xem, cũng bị túm nốt. Hai người ngồi trong lưới, vẫy tay chào khách.
+# nguy
+BBC-026 trung! | N20.gian.hong N24.meu | Bốn mươi cái bụng cùng réo một lúc, nghe như *dàn trống hội*! Khách bắt đầu gõ đũa xuống bàn. Nồi nước dùng thì đang cạn dần! ~BAT-034@2 !!ĐÓI RỒI!
+ can | BONG.meu.gio | Tớ xin: "Mọi người ơi, nói *ngắn thôi* ạ!" Khách bảo: "Ừ thì ngắn, nhưng mà cũng phải đủ ý, tức là, ý bác là..." Bún thắt thêm chín nút nữa!
+# nghi
+BBC-026 can+ | BONG.suy | Người ta không cố tình đâu. Người ta chỉ *không biết nói sao cho đúng*. Mình cũng thế mà. Vậy có cách nào gọi món mà... khỏi cần nói?
+ trung | BONG.nghi BI.chi.cuoi | Em Bi kéo áo tớ, *chỉ tay* vào bát của khách bên cạnh. Chẳng nói câu nào. Mà ai cũng hiểu là Bi muốn ăn trứng.
+ can | BONG.long.gio "CHỈ_TAY!"@0,-.2/2.35 | Bi giỏi quá! *Chỉ tay* là xong!
+# giai
+ trung | BONG.hao.viet^cam=013 | Tớ xin mấy tờ lịch cũ, vẽ thật to: bún, trứng, chả, rau, ớt, hành. Mỗi thứ một bức, *treo lên thành hàng* như phơi quần áo.
+ can | N18.vui.chi | "Mời cả nhà *chỉ tay* vào thứ mình thích ạ!" Cô giáo chỉ bún, chỉ chả, chỉ rau. Ba giây. Trong rổ, một sợi bún duỗi thẳng ra. ~BAT-023@5
+ | &34(.8>.05) | Tách, tách, tách! *Từng nút bung ra*! Lưới tan, dấu hỏi duỗi, quả cầu thở phào. Bún trắng tinh, mềm mại, đổ xuống như suối. ~BAT-036@.2 ~BAT-036@1.2 ~BAT-036@2.2
+ trung | N28.cuoi.vo N22.cuoi.vay | Bác phụ bếp với Cốm được thả ra. Cốm còn tiếc: "Trong ấy *êm lắm* cậu ạ." Cô chủ múc bún thoăn thoắt, bốn mươi bát, không nhầm bát nào!
+ rong | N20.vo.cuoi@-.8 BONG.hao.hong@0,-.2 N24.vo.cuoi@.8 *36@0,-.5/.9*1.4 | Khách ăn sạch bong, khen nức nở: "Quán này *phục vụ nhanh nhất phố*!" Cô chủ tặng tớ bát bún đầy có ngọn. !!40 BÁT!
+ can | BONG.vui.vay^cam=021 | Riêng *cái nơ bún* đầu tiên thì tớ không ăn. Tớ xin cô để lại, đặt trong tủ kính, làm mẫu trang trí cho đẹp.
+# ket
+BBC-026 trung | N19.long.nghieng N28.vui | Chiều ấy, có một bác khách lạ bước vào. Bác không nhìn thực đơn. Bác đứng trước tủ kính, *ngắm cái nơ* rất lâu, rất lâu.
+ can | N19.vui.chi | Bác chỉ tay. Đúng luật, chỉ tay! Cả quán gật gù. Rồi bác mở miệng: "Cho bác một bát *y hệt thế này*..."
+ can! | N28.ha.lac | "...*nhưng đừng giống quá*." !!ĐỪNG GIỐNG QUÁ?!
+ rong! | N28.ha.giat@-.6 BONG.ha@.6 =BDC-022@0,-.1/.9*3^xoay | Rột rột rột! Cả rổ bún bay lên, xoắn, móc, đan! Năm giây sau, nó rơi xuống vai bác khách, thành một chiếc... *áo len*. Vừa in! ~BAT-030@.2
+# chao
+ can | BONG.vay.cuoi | Đố bạn gọi một bát bún mà *chỉ dùng ba chữ* đấy! Viết ra cho Bông xem bún có thẳng không nhé!
