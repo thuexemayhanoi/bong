@@ -1,6 +1,6 @@
 # 100 tập Bông Đại Tỷ
 
-Đã dựng xong **66/100** tập. Mỗi thư mục `tap-xxx/` có `kich-ban.txt` (kịch bản), `phu-de.srt` (phụ đề), `anh-bia.jpg` (ảnh bìa), `seo.json` (tiêu đề, mô tả, từ khóa, hashtag, bình luận ghim).
+Đã dựng xong **83/100** tập. Mỗi thư mục `tap-xxx/` có `kich-ban.txt` (kịch bản), `phu-de.srt` (phụ đề), `anh-bia.jpg` (ảnh bìa), `seo.json` (tiêu đề, mô tả, từ khóa, hashtag, bình luận ghim).
 
 File MP4 không nằm trong repo vì nặng (mỗi tập khoảng 45–60 MB); chủ kênh nhận trực tiếp. Mất thì dựng lại từ kịch bản, xem `xuong/README.md`.
 
@@ -67,31 +67,31 @@ Giọng, nhạc và tiếng mới chỉ được máy kiểm (đo độ to, đ�
 | [57](tap-057/) | Tiệm Cắt Tóc Cắt Luôn... Cái Hàng Rào! · Bông Đại Tỷ | 2:31 | ✓ |
 | [58](tap-058/) | Thi Nhảy Xa Mà Tính Cả Cái Nơ! · Bông Đại Tỷ | 2:30 | ✓ |
 | [59](tap-059/) | Cửa Lâu Đài Chỉ Mở Khi Trả Lời SAI! · Bông Đại Tỷ | 2:32 | ✓ |
-| [60](tap-060/) | Đầu Bếp Ngoài Hành Tinh Nấu Theo Nét Mặt! · Hoạt Hình Hài |  |  |
+| [60](tap-060/) | Đầu Bếp Ngoài Hành Tinh Nấu Theo Nét Mặt! · Hoạt Hình Hài | 2:30 | ✓ |
 | [61](tap-061/) | Đội Mũ Trong Nhà, Bãi Biển Hiện Ra! · Bông Đại Tỷ | 2:32 | ✓ |
 | [62](tap-062/) | Gọi "Bà Ơi" Một Tiếng, Thêm Một Bà! · Bông Đại Tỷ | 2:31 | ✓ |
 | [63](tap-063/) | Mỗi Dấu Phẩy, Cả Lớp Nghỉ Một Phút! · Bông Đại Tỷ | 2:32 | ✓ |
-| [64](tap-064/) | Ai Nhìn Bánh Là Được Chia Bánh! · Bông Đại Tỷ |  |  |
-| [65](tap-065/) | Giẫm Vào Vệt Ốc Sên, Chạy Mà Như Bò! · Hoạt Hình Hài |  |  |
+| [64](tap-064/) | Ai Nhìn Bánh Là Được Chia Bánh! · Bông Đại Tỷ | 2:30 | ✓ |
+| [65](tap-065/) | Giẫm Vào Vệt Ốc Sên, Chạy Mà Như Bò! · Hoạt Hình Hài | 2:31 | ✓ |
 | [66](tap-066/) | Mất Mạng Một Cái, Cả Xóm Đứng Hình! · Bông Đại Tỷ | 2:30 | ✓ |
-| [67](tap-067/) | Bác Bảo Vệ Giữ Hộ... Cái Bóng Của Bạn! · Bông Đại Tỷ |  |  |
-| [68](tap-068/) | Đánh Trúng Chữ Nào, Cầu Lông Bay Theo Chữ Ấy! · Hoạt Hình |  |  |
+| [67](tap-067/) | Bác Bảo Vệ Giữ Hộ... Cái Bóng Của Bạn! · Bông Đại Tỷ | 2:30 | ✓ |
+| [68](tap-068/) | Đánh Trúng Chữ Nào, Cầu Lông Bay Theo Chữ Ấy! · Hoạt Hình | 2:30 | ✓ |
 | [69](tap-069/) | Mượn Cánh Tiên, Chỉ Vào Đâu Cánh Mọc Ở Đó! · Bông Đại Tỷ | 2:30 | ✓ |
-| [70](tap-070/) | Máy Giặt Vũ Trụ Giặt Mất Màu Bầu Trời! · Bông Đại Tỷ |  |  |
-| [71](tap-071/) | Thắt Nơ Một Cái, Truyện Đổi Kết! · Bông Đại Tỷ |  |  |
-| [72](tap-072/) | Cả Nhà Bị Hút Vào Cuộc Gọi Video! · Bông Đại Tỷ |  |  |
+| [70](tap-070/) | Máy Giặt Vũ Trụ Giặt Mất Màu Bầu Trời! · Bông Đại Tỷ | 2:32 | ✓ |
+| [71](tap-071/) | Thắt Nơ Một Cái, Truyện Đổi Kết! · Bông Đại Tỷ | 2:30 | ✓ |
+| [72](tap-072/) | Cả Nhà Bị Hút Vào Cuộc Gọi Video! · Bông Đại Tỷ | 2:32 | ✓ |
 | [73](tap-073/) | Tẩy Một Nét, Mất Luôn Phòng Học! · Bông Đại Tỷ |  |  |
-| [74](tap-074/) | Bánh Sinh Nhật 80 Tầng Đâm Thủng Mái Nhà! · Bông Đại Tỷ |  |  |
+| [74](tap-074/) | Bánh Sinh Nhật 80 Tầng Đâm Thủng Mái Nhà! · Bông Đại Tỷ | 2:30 | ✓ |
 | [75](tap-075/) | Gà Đẻ Trứng Phải Có Mật Khẩu Mới Mở Được! · Hoạt Hình Hài |  |  |
-| [76](tap-076/) | Máy In 3D Hết Mực... Chiều Cao! · Bông Đại Tỷ |  |  |
+| [76](tap-076/) | Máy In 3D Hết Mực... Chiều Cao! · Bông Đại Tỷ | 2:31 | ✓ |
 | [77](tap-077/) | Máy Đổi Tiếng Động Thành Đồ Vật! · Bông Đại Tỷ |  |  |
 | [78](tap-078/) | Kéo Co Mà Kéo Mất Luôn Vạch Giữa! · Bông Đại Tỷ |  |  |
-| [79](tap-079/) | Treo Biển "Đang Sửa", Ngai Vàng Bay Tới! · Hoạt Hình Hài |  |  |
-| [80](tap-080/) | Bấm Nút Nào, Cả Hành Tinh Có Đồ Khổng Lồ! · Bông Đại Tỷ |  |  |
+| [79](tap-079/) | Treo Biển "Đang Sửa", Ngai Vàng Bay Tới! · Hoạt Hình Hài | 2:31 | ✓ |
+| [80](tap-080/) | Bấm Nút Nào, Cả Hành Tinh Có Đồ Khổng Lồ! · Bông Đại Tỷ | 2:30 | ✓ |
 | [81](tap-081/) | Muốn Mở Túi Phải Tranh Luận Với Nó! · Bông Đại Tỷ |  |  |
 | [82](tap-082/) | Kéo Chăn Về Bên Nào, Phòng Rộng Bên Đó! · Bông Đại Tỷ |  |  |
 | [83](tap-083/) | Quay Lưng Một Cái, Bảng Đổi Đề Kiểm Tra! · Bông Đại Tỷ |  |  |
-| [84](tap-084/) | Bánh Cuốn Cuốn Luôn Cả Thực Đơn! · Bông Đại Tỷ |  |  |
+| [84](tap-084/) | Bánh Cuốn Cuốn Luôn Cả Thực Đơn! · Bông Đại Tỷ | 2:30 | ✓ |
 | [85](tap-085/) | Kêu Giống Cái Gì, Hóa Thành Cái Đó! · Hoạt Hình Hài |  |  |
 | [86](tap-086/) | Mở Khóa Bằng Khuôn Mặt Hôm Qua! · Bông Đại Tỷ |  |  |
 | [87](tap-087/) | Xe Buýt Chỉ Mở Cửa Khi Cả Xe Đồng Ý! · Bông Đại Tỷ |  |  |
@@ -101,10 +101,10 @@ Giọng, nhạc và tiếng mới chỉ được máy kiểm (đo độ to, đ�
 | [91](tap-091/) | Váy Xếp Ly Xòe Ra Cả Khán Đài! · Bông Đại Tỷ |  |  |
 | [92](tap-092/) | Ai Giành Được Điều Khiển, Người Đó Lên Tivi! · Bông Đại Tỷ |  |  |
 | [93](tap-093/) | Điền Vào Chỗ Trống, Nó Ngồi Luôn Bàn Cuối! · Bông Đại Tỷ |  |  |
-| [94](tap-094/) | Kem Chảy Tới Đâu, Hết Mùa Hè Tới Đó! · Bông Đại Tỷ |  |  |
-| [95](tap-095/) | Muỗi Ăn Mất Nốt Nhạc Của Đội Hát! · Bông Đại Tỷ |  |  |
-| [96](tap-096/) | Bà Vuốt Điện Thoại, Kéo Cả Bầu Trời Xuống! · Bông Đại Tỷ |  |  |
-| [97](tap-097/) | Biển Chỉ Đường Quay Mặt Nhìn Người Lạc! · Bông Đại Tỷ |  |  |
+| [94](tap-094/) | Kem Chảy Tới Đâu, Hết Mùa Hè Tới Đó! · Bông Đại Tỷ | 2:30 | ✓ |
+| [95](tap-095/) | Muỗi Ăn Mất Nốt Nhạc Của Đội Hát! · Bông Đại Tỷ | 2:32 | ✓ |
+| [96](tap-096/) | Bà Vuốt Điện Thoại, Kéo Cả Bầu Trời Xuống! · Bông Đại Tỷ | 2:31 | ✓ |
+| [97](tap-097/) | Biển Chỉ Đường Quay Mặt Nhìn Người Lạc! · Bông Đại Tỷ | 2:31 | ✓ |
 | [98](tap-098/) | Múa Sai Một Nhịp, Mọc Thêm Một Bông! · Bông Đại Tỷ | 2:31 | ✓ |
 | [99](tap-099/) | Đội Vương Miện Là Cả Đàn Ngỗng Theo Sau! · Bông Đại Tỷ | 2:35 | ✓ |
 | [100](tap-100/) | Trạm Cứu Hộ Dây Sạc Đi Lạc! · Bông Đại Tỷ Tập 100 | 2:30 | ✓ |
