@@ -1,0 +1,43 @@
+tieude: Trống Vang Lên, Tòa Tháp Lật Ngược! | Hoạt Hình Hài
+tap: 88
+mota: Khối xếp hình ở giải này cứ nghe tiếng trống là đổi mặt tiếp đất. Bông xây tháp, trống vang, tháp nằm lăn. Bi xếp con vịt, vịt đứng bằng mỏ. Làm sao xây được thứ không bao giờ đổ?
+tukhoa: xếp hình, xây tháp, tiếng trống, thi lắp ráp, sáng tạo
+ghim: Bạn xếp được cái tháp cao mấy tầng? 🧱
+bia: TRỐNG VANG/THÁP LẬT!
+# mo
+BBC-011 trung! | BONG.ha.lui BI.ha.lui | Tùng! Cái tháp tớ xây hai tiếng đồng hồ vừa... *nằm lăn ra ngủ*! Mái nhà ở dưới, móng nhà ở trên! ~BAT-070@.1 !!THÁP LẬT RỒI!
+ | &88(0>.6) | Mấy khối này nghe *tiếng trống* là lật! Cứ tùng một cái, mặt khác lại thành mặt đất!
+ can | BONG.hong.cuoi | Chào cả nhà, tớ là Bông! Giải xếp hình phố tớ có mấy khối gỗ rất lạ: trống vang lên, nó *đổi mặt tiếp đất*.
+# vd
+BBC-011 trung | N28.vui.gio BONG.hao | Đề bài hôm nay: xây *một ngôi nhà đẹp nhất*. Tớ xây hẳn tháp bốn tầng, có ban công, có cả cờ. Giám khảo gật gù: "Đẹp lắm!"
+ can | N28.hao.gio | "Để cô *gõ trống chấm điểm* nhé!" Khoan đã cô ơi! Tùng! ~BAT-070@5
+ trung | BI.vui.gio BONG.meu | Bên cạnh, Bi xếp con vịt. Tùng! Con vịt lộn đầu, *đứng bằng mỏ*, chân chổng lên trời. Bi vỗ tay: "Vịt em biết làm xiếc!" ~BAT-070@5
+ trung! | TEO.hao.gio DUY.ha | Tèo xếp cái bánh mì khổng lồ. Tùng! Nó dựng đứng lên, *cao như cột đèn*! Tèo: "Thế này thì cắn từ đâu?" ~BAT-070@5 !!BÁNH MÌ ĐỨNG!
+# rac
+BBC-011 trung | DUY.suy.viet BONG.nghi | Duy tính toán: "Mỗi khối có sáu mặt. Một trăm khối là... *sáu trăm kiểu đổ*." Duy bỏ xếp hình, chuyển sang xếp hàng.
+ trung | COM.vui.nang MIT.long | Cốm xếp cái sân khấu. Tùng! Sân khấu thành *cầu trượt*. Mít ngồi lên trượt một vòng, xin trượt lại. Cốm mở bán vé.
+ trung | ONG.vui.gio BA.nghi | Ông nội đi qua, thấy trống, ngứa tay: "Cho ông *thử một hồi trống hội* nào!" Đừng ông ơi! Tùng tùng tùng tùng tùng! ~BAT-070@6 ~BAT-070@6.4 ~BAT-070@6.8
+ rong! | BONG.ha.nga@-.8 BI.ha.nga@0,-.3 TEO.ha.nga@.8 | Cả bàn thi *quay như chong chóng*! Nhà bay, vịt bay, bánh mì bay! Bọn tớ chui xuống gầm bàn, đội rổ lên đầu! ~BAT-056@.2 ~BAT-032@2 !!QUAY MÒNG MÒNG!
+ can | ONG.nguong.gai | Ông đặt dùi trống xuống, ho khẽ: "Trống này... *kêu to nhỉ*?"
+ trung | THAY.nghi.gio BONG.nguong | Thầy Nghiêm xếp đúng một khối. *Một khối vuông.* Tùng! Lật mặt nào cũng y như cũ. Thầy khoanh tay, không nói gì. Nhưng thầy hơi mỉm cười.
+# nguy
+BBC-011 trung! | N28.vui.gio BONG.so | "Vòng cuối! Ai còn công trình *đứng vững sau ba tiếng trống* thì thắng!" Mà của tớ giờ là một đống củi! ~BAT-055@.3 !!3 TIẾNG TRỐNG!
+ can | BONG.roi.day | Tớ xây lại. Dán băng keo. Buộc dây. Tùng! *Nó lật cả băng keo lẫn dây.* Tớ ngồi thụp xuống.
+ can | BI.meu.om | Bi ôm mấy khối gỗ lại gần: "Chị ơi, nó thích lăn thì *cho nó lăn* đi. Đừng mắng nó."
+# nghi
+BBC-011 can+ | BONG.suy | Cho nó lăn? Cái gì mà lăn kiểu nào cũng không hỏng nhỉ? Quả bóng! *Quả bóng làm gì có mặt nào là mặt dưới!*
+ can | BONG.long.gio "KHÔNG_CÓ_MẶT_DƯỚI!"@0,-.2/2.35 | Vậy mình xây một cái *đẹp ở mọi phía*!
+# giai
+ trung | BONG.hao.viet BI.vui.nhat | Tớ với Bi ghép thành một *khối cầu*. Mỗi phía một cảnh: phía này cửa chính, phía kia vườn hoa, trên là mái, dưới... cũng là mái!
+ trung | COM.vui.viet DUY.vui.gio | Cả hội xúm vào. Cốm vẽ cửa sổ, Duy canh cho tròn, Tèo ngồi thử. *Vì Tèo cũng tròn.*
+ | &88(.6>1) | *Tùng!* Lăn một vòng, lộ ra căn bếp có khói! Tùng! Lộ ra phòng ngủ có trăng! Tùng! Lộ ra cả nhà đang vẫy tay! ~BAT-070@.1 ~BAT-070@3 ~BAT-070@5.5
+ can! | N28.long.vo | "Trời ơi! *Gõ kiểu nào cũng ra nhà!*" !!KIỂU NÀO CŨNG ĐẸP!
+ rong | TEO.nhao.cuoi@-.8 BONG.hao.vo@0,-.2 BI.nhao.cuoi@.8 *36@0,-.6/.9*1.4 | Cả phòng vỗ tay! Mọi người xin gõ thêm. Mỗi tiếng trống là một *câu chuyện mới*!
+ can | BONG.vui.gat | Bị xoay mãi mà vẫn đẹp, thì chẳng còn sợ *bị xoay* nữa rồi!
+# ket
+BBC-011 trung | N28.hao.dua BONG.vui | Giám khảo trân trọng bưng ra *chiếc cúp vàng*. Chiếc cúp bóng loáng, xếp từ... ơ, sao nhìn nó ghép từng khối thế nhỉ?
+ can | BONG.nghi.nghieng | "Thưa cô... cái cúp này *làm bằng gì* ạ?" "À, làm bằng mấy khối còn thừa đấy em!"
+ trung! | ONG.vui.gio N28.ha | Và ông nội tớ, vui quá, gõ một tiếng chúc mừng thật to: "*TÙNG!*" ~BAT-070@5 !!ÔNG ƠI!!!
+ trung | N28.nguong.gai =BDC-053@0,-.1/1.75*1.6^lat BONG.cuoi@-.9 | Chiếc cúp lộn một vòng trên không, rồi *úp gọn lên đầu giám khảo*. Vừa khít. Như cái mũ.
+# chao
+ can | BONG.vay.cuoi | Bạn thử xếp một thứ *lật kiểu nào cũng đẹp* xem! Rồi kể cho Bông nhé! Tùng tùng, hết phim!

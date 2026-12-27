@@ -1,0 +1,44 @@
+tieude: Xe Buýt Chỉ Mở Cửa Khi Cả Xe Đồng Ý! | Bông Đại Tỷ
+tap: 87
+mota: Cửa xe buýt chỉ mở khi mọi hành khách cùng chọn một điểm xuống. Bông muốn tới trường, bố muốn ra chợ, bà muốn đi công viên, còn con mèo ngồi ghế cuối thì liên tục bấm quán cá!
+tukhoa: xe buýt, bỏ phiếu, đồng thuận, đi học, nhường nhịn
+ghim: Cả xe đang chờ phiếu của bạn: trường, chợ hay công viên? 🚌
+bia: CẢ XE ĐỒNG Ý/MỚI MỞ!
+# mo
+BBC-047 can | BONG.gian.gio | Bác tài ơi, đây là lần thứ chín xe đi qua *cổng trường cháu* rồi! Cho cháu xuống! !!QUA 9 LẦN!
+ | &87(0>.45) | Nhưng cửa không mở! Muốn mở thì *cả xe phải cùng giơ một phiếu*!
+ can | BONG.hong.nguong^cam=027 | Chào cả nhà, tớ là Bông! Phố tớ có chiếc xe buýt rất lạ: cửa chỉ mở khi *tất cả hành khách đồng ý* cùng một điểm xuống.
+# vd
+BBC-047 trung | N24.vui.gio BONG.vui | Sáng nay tớ lên xe, bác tài phát mỗi người một xấp phiếu: "Tới đâu thì giơ lên. *Đủ phiếu là mở.*" Nghe dân chủ ghê!
+ trung | BONG.hao.gio^cam=027 BO.vui.gio | Tới cổng trường, tớ giơ phiếu "Trường". Bố giơ phiếu "*Chợ*". Bà giơ phiếu "Công viên". Xe chạy tiếp. ~BAT-055@7
+ can | BONG.ha.nghieng | Tới chợ. Bố giơ chợ. Tớ giơ trường. Tới công viên. Bà giơ công viên. Bố giơ chợ. *Xe lại chạy tiếp.*
+ trung! | %1@.5*1.5 BONG.gian.gio@-.6 | Rồi ở ghế cuối, có một cái chân đầy lông giơ lên. Mèo Mướp! Phiếu của nó ghi: "*Quán cá*"! ~BAT-080@5 !!QUÁN CÁ?!
+# rac
+BBC-047 trung | BA.vui.gio BO.nghi | Bà vận động tranh cử: "Công viên *mát lắm*! Ai đi với bà, bà cho kẹo lạc!" Ba phiếu ngả sang bà. Bố thì hứa mua cho mỗi người một mớ rau.
+ can | BO.nguong.gai | Không ai theo bố. *Rau thì không cạnh tranh được với kẹo.*
+ trung | TEO.long.gio COM.chan | Tèo lên xe ở bến thứ tư, bầu luôn "*Quán xôi*". Cốm bầu "Phòng múa". Duy bầu "Thư viện", kèm một bản phân tích dài hai mặt giấy.
+ trung | THAY.nghi.gio BONG.nguong | Thầy Nghiêm ngồi hàng đầu, giơ phiếu trắng: "Tôi *đi dạy*. Nhưng giờ này thì chắc tôi đi... làm quen." Vì đã trễ hai tiết rồi.
+ trung | N20.chan.ngoi N21.chan.ngoi | Có hai bác lên xe từ hôm qua. Hai bác *mang theo nồi*, nấu cơm luôn ở ghế số bảy. Bác gái còn trồng được chậu hành.
+ can | BI.vui.gio^cam=027 | Em Bi thì bầu "*Đi tiếp*". Bi bảo: "Đang vui mà!" Đúng là phiếu của Bi lần nào cũng thắng.
+ rong! | BO.gian.gio@-.8 BA.gian.gio@0,-.3 TEO.gian.gio@.8 | "Chợ!" "Công viên!" "Xôi!" "Meo!" Cả xe *cãi nhau ầm ĩ*, phiếu bay như tuyết! ~BAT-080@3 !!CÃI NHAU TO!
+# nguy
+BBC-047 trung! | N24.so.gio BONG.so | Bác tài quay lại, mặt tái: "Các bác ơi, *sắp hết xăng* rồi! Hết là đứng giữa cầu, cửa vẫn khóa đấy!" ~BAT-050@.3 !!SẮP HẾT XĂNG!
+ can | BA.nguong.om | Bà xoa đầu gối: "Bà cũng *mỏi chân* rồi cháu. Bà chỉ muốn ngồi dưới bóng cây một lúc thôi."
+ can | BONG.meu.nghieng^cam=027 | Tớ nhìn xấp phiếu. Ai cũng đúng. Bố đúng, bà đúng, Tèo cũng... hơi đúng. Mà *ai cũng đúng thì chẳng ai được xuống*.
+# nghi
+BBC-047 can+ | BONG.suy^cam=007 | Trường ở đây. Chợ ở đây. Công viên ở đây. Khoan... mấy chỗ này *quây quanh một cái quảng trường*! Từ đó đi bộ tới đâu cũng ba phút!
+ can | BONG.long.gio "ĐIỂM_CHUNG!"@0,-.2/2.35 | Không ai phải thua cả! Chỉ cần *một điểm chung*!
+# giai
+ trung | BONG.hao.gio^cam=007 BO.long | "Cả nhà ơi! Mình *cùng xuống quảng trường* nhé! Rồi con đi học, bố đi chợ, con dắt bà qua công viên!" Mọi người ngẩn ra. Rồi gật gù.
+ trung | %1@.5*1.5 BONG.vui.dua@-.6 | Còn một cử tri khó tính. Tớ vẽ lên phiếu một *con cá*, cạnh chữ quảng trường. Vì ở đó có hàng cá nướng mà! Mướp nheo mắt... giơ chân lên! ~BAT-080@7
+ | &87(.45>1) | Từng phiếu, từng phiếu giơ lên. *Cùng một chữ!* Cạch... xì... Cửa mở toang! Gió mát ùa vào! ~BAT-062@4 ~BAT-065@6
+ can! | N20.long.nhao | "*Mặt đất!* Mặt đất kìa bà nó ơi!" Hai bác ôm nhau, quên cả nồi cơm. !!CỬA MỞ RỒI!
+PX-1 rong | BO.cuoi.vay@-.8 BONG.hao.vay@0,-.2 BA.cuoi.vay@.8 *36@0,-.6/.9*1.4 | Cả xe xuống quảng trường, chào nhau, rồi tỏa đi. Tớ dắt bà ngồi dưới gốc cây, *mới chạy đi học*. Vẫn kịp tiết ba!
+ can | TEO.vui.gio^cam=031 | Tèo thì phát hiện ra hàng cá nướng có bán cả *xôi*. Tèo bảo: dân chủ thật là tuyệt vời.
+# ket
+BBC-047 trung | N24.vui.vay BONG.vui.vay | Tan học, tớ lại lên xe. Lần này cả xe đã biết cách: *bàn nhau trước rồi mới giơ phiếu*. Tới bến, cửa mở cái xoạch! ~BAT-062@7
+ can | BONG.nghi.nghieng | Nhưng người đầu tiên bước xuống lại không phải hành khách. Mà là... *bác tài*?!
+ trung! | N24.hao.di@-.2^di=.8 BONG.ha.gio@-.8 | "Bác ơi! *Bác đi đâu đấy?!*" !!BÁC TÀI ƠI!
+ can | N24.vui.vay | Bác vẫy tay, không quay đầu lại: "Mấy cô chú đi đâu thì đi! *Tới giờ tôi ăn sáng rồi!*" Lúc ấy là... năm giờ chiều.
+# chao
+ can | BONG.vay.cuoi^cam=027 | Nhà bạn cuối tuần này đi đâu? Cho cả nhà *bỏ phiếu* đi nhé! Tạm biệt, xe chạy đây!

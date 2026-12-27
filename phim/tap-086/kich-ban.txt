@@ -1,0 +1,45 @@
+tieude: Mở Khóa Bằng Khuôn Mặt Hôm Qua! | Bông Đại Tỷ
+tap: 86
+mota: Tủ đồ của Bông chỉ mở nếu làm lại đúng nét mặt lúc khóa hôm qua. Cười mỏi cả má vẫn báo giống ba phần trăm. Còn hai phút nữa lên sân khấu, mà hôm qua Bông đã làm mặt gì cơ chứ?
+tukhoa: mở khóa khuôn mặt, tủ đồ, biểu diễn, quả chanh, nét mặt hài
+ghim: Mặt bạn lúc ăn chanh trông thế nào? 🍋
+bia: MỞ KHÓA BẰNG/MẶT HÔM QUA!
+# mo
+BBC-006 can | BONG.gian.gio | Bạn thấy tớ đang phồng má, chun mũi, lè lưỡi đúng không? Tớ không bị sao đâu. Tớ đang... *mở khóa cái tủ*! !!MỞ KHÓA KIỂU GÌ?
+ | &86(0>.6) | "Giống ba phần trăm. *Mời làm lại.*" Trời ơi, tớ làm lại lần thứ bốn mươi rồi!
+ can | BONG.hong.nguong | Chào cả nhà, tớ là Bông! Tủ đồ diễn trường tớ có khóa rất lạ: nó chỉ mở khi mình làm lại *đúng nét mặt lúc khóa tủ*.
+# vd
+BBC-006 trung | COM:mua.vui.gio BONG.hao | Chiều nay trường diễn văn nghệ. Tối qua tập xong, tớ *khóa hết đồ diễn* vào tủ cho chắc ăn. Chắc quá. Giờ không ai mở được, kể cả tớ.
+ trung | BONG.vui.dt BI.nghieng | Dễ mà! Hôm qua tớ vui, chắc là cười. Tớ đứng trước máy, *cười tươi như hoa*. Tít! "Giống ba phần trăm." ~BAT-051@7
+ can | BONG.nghi.gai | Cười mỉm? Hai phần trăm. Cười hở lợi? Bốn phần trăm. Cười duyên? Máy im lặng một lúc: "*Xin đừng dọa máy.*"
+ can! | BONG.gian.hong | Dọa á?! *Người ta cười duyên cơ mà!* !!CƯỜI DUYÊN ĐẤY!
+# rac
+BBC-006 trung | COM:mua.nghi.gio BONG.roi | Cốm nhớ lại: "Hôm qua cậu có vẻ hơi mệt." Tớ làm mặt mệt. Tít! Sáu phần trăm. "Hay cậu hơi buồn?" Tớ làm mặt buồn. Tít! *Một phần trăm.* ~BAT-051@6
+ trung | TEO.hao.gio BONG.chan | Tèo xung phong: "Để tớ *mở hộ*! Mặt nào tớ cũng làm được!" Tèo làm mười hai kiểu mặt. Máy chụp lại hết, cài làm hình nền.
+ trung | DUY.suy.viet BONG.nghi | Duy thống kê: "Mặt người có bốn mươi hai cơ. Vậy có... *bốn nghìn tỉ* kiểu mặt. Mỗi giây một kiểu thì cậu cần sống thêm..." Thôi Duy ơi!
+ trung | MIT.vui.nghieng BONG.roi | Em Mít đi qua, đứng xem một lúc, rồi mở cặp đưa cho tớ viên thuốc ho: "Chị *đau ở đâu* ạ?"
+ can | THAY.nghi.gio | Thầy Nghiêm nhìn vào máy thử. Tít! "Mặt này *không có trạng thái*. Xin chọn mặt khác." Thầy gật đầu: "Máy tốt đấy."
+ trung! | N28.so.gio COM:mua.so | Cô dạy múa chạy vào: "Các em! Còn *hai phút nữa* là tới tiết mục của lớp mình! Sao chưa ai mặc đồ?" ~BAT-055@.2 !!CÒN 2 PHÚT!
+# nguy
+BBC-006 can | BONG.so.gai | Má tớ mỏi rã rời. Môi tớ tê cứng. Tớ không còn biết *mặt thật của mình* ở đâu nữa rồi.
+ can | COM:mua.khoc.om | Cốm rơm rớm: "Trong đó có *cái váy bà tớ khâu tay*. Bà tớ khâu ba tuần..."
+ trung | BI.so.day TEO.roi.day | Bi với Tèo ra đẩy tủ. Kéo tủ. *Cù lét cái tủ.* Tủ đứng trơ, còn báo: "Phát hiện ba khuôn mặt khả nghi."
+# nghi
+BBC-006 can+ | BONG.suy | Bình tĩnh. Đừng đoán nữa. Muốn biết hôm qua mình làm mặt gì thì phải... *xem lại hôm qua*! Mà hôm qua ai cầm máy quay nhỉ?
+ can | BONG.long.gio^cam=061 "VIDEO_HẬU_TRƯỜNG!"@0,-.2/2.35 | *Bi!* Bi quay hậu trường suốt cả buổi!
+# giai
+ trung | BI.vui.dua^cam=061 BONG.nghi.nghieng | Bi mở điện thoại. Đây rồi! Tớ đang đóng tủ. Trên tay tớ có... *một miếng gì vàng vàng*. Tớ cắn. Tớ quay sang cái máy...
+ can | BONG.ha.gio^cam=045 | Là *miếng chanh*! Hôm qua khát quá, tớ xin bác bán nước miếng chanh, cắn một phát rồi mới bấm khóa!
+ trung | N22.vui.dua BONG.so.nhat^cam=045 | Chạy ra cổng! "Bác ơi, cho cháu *một miếng chanh chua nhất* quán!" Bác lựa quả xanh lè. Tớ nhắm mắt, há miệng...
+ can! | BONG.khoc.giat^cam=045 | *CHUAAAAA!* Mắt tớ díp lại, môi tớ xoắn vào, tai tớ như muốn vẫy! !!CHUAAA!
+ | &86(.6>.05) | Tít tít tít! "*Giống một trăm phần trăm!* Chào mừng chủ nhân!" Tủ bật mở! ~BAT-065@4
+BBC-005 rong | COM:mua.cuoi.vay@-.8 BONG.hao.vo@0,-.2 MIT:mua.cuoi.vay@.8 *36@0,-.6/.9*1.4 | Cả đội mặc đồ trong một phút mười giây! Váy của bà Cốm xòe ra *đẹp nhất sân khấu*! Khán giả vỗ tay không ngớt!
+ can | COM:mua.long.om | Cốm nhìn xuống hàng ghế đầu. Bà đang lau nước mắt. *Bà nhận ra từng đường chỉ.*
+ can | BONG.vui.gat | Hóa ra mặt xấu nhất của tớ lại *cứu cả buổi diễn*! Xấu mà được việc, tớ chịu!
+# ket
+BBC-006 trung | BONG.vui BI.nghieng | Diễn xong, tớ quay lại cất đồ. Trong góc tủ còn một thứ tớ quên mất: *một cái hộp nhỏ*. Trên nắp hộp cũng có... ống kính.
+ can | BONG.ha.nghieng | Ơ... hộp này tớ khóa hôm kia. Hôm kia tớ làm mặt gì nhỉ? *Hôm kia cũng khát nước...* ~BAT-051@7
+ trung! | BI.cuoi.dua BONG.so.lui | Bi lon ton chạy tới, tay bưng *nguyên một rổ chanh* đầy có ngọn! !!CẢ RỔ CHANH!
+ can | BI.nguong.gio | "Em xem video rồi. Lần này chị đặt *mật khẩu dài lắm*. Chị ăn bảy miếng cơ."
+# chao
+ can | BONG.vay.khoc^cam=045 | Bạn thử làm mặt ăn chanh xem nào! Ha ha! *Giống trăm phần trăm!* Tạm biệt... chua quá!

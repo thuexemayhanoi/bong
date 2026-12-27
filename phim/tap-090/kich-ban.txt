@@ -1,0 +1,44 @@
+tieude: Bưu Thiếp Bay Tới Đúng Nơi Mình Vẽ! | Bông Đại Tỷ
+tap: 90
+mota: Vẽ nơi nào lên mặt sau bưu thiếp, nó dịch chuyển tới đúng nơi đó. Bi vẽ hồ cá, thiếp rơi tõm vào bể. Bố vẽ quán trà cẩu thả quá, thiếp chui xuống dưới cái ấm nhà mình!
+tukhoa: bưu thiếp, vẽ tranh, gửi thư, vũ trụ, giao hàng
+ghim: Bạn muốn gửi bưu thiếp cho ai nhất? ✉️
+bia: VẼ ĐÂU/GỬI ĐÓ!
+# mo
+BBC-044 can | BONG:017.ha.gio^cam=075 | Tớ gửi bưu thiếp cho bà ngoại ở quê. Và nó vừa rơi ra từ... *trong nồi cơm*! !!TRONG NỒI CƠM?!
+ | &90(0>.6) | Mặt sau vẽ chỗ nào, nó *chui qua lỗ sâu* tới đúng chỗ đó! Vẽ lệch một tí là... đi lạc!
+ can | BONG:017.hong.nguong^cam=075 | Chào cả nhà, tớ là Bông! Bưu điện vũ trụ có loại thiếp rất lạ: không cần địa chỉ, chỉ cần *vẽ nơi muốn gửi tới*.
+# vd
+BBC-044 trung | N38.vui.dua BONG:017.long | Bác quản trạm đưa cho mỗi người một xấp thiếp: "Vẽ xong thổi một cái là đi. *Nhớ vẽ cho kỹ nhé!*" Cái gì cứ có chữ nhớ là y như rằng...
+ trung | BONG:017.vui.viet BI:vutru.nghieng | Tớ thử trước. Tớ vẽ ngôi nhà nhỏ có ống khói. Phù! Vèo! Tấm thiếp biến mất, rồi hiện ra *trên bàn phòng khách nhà tớ*. Trúng phóc! ~BAT-029@7
+ trung | BI:vutru.cuoi.viet BONG:017.vui | Em Bi vẽ hồ cá nhà mình. Phù! Tõm! Con cá vàng nhận thư, đọc xong, *khóc*. Vì chữ nhòe hết rồi. ~BAT-061@6
+ can! | %5*1.8 | "Bi ơi... *lần sau viết bút chì* nhé!" !!THƯ ƯỚT RỒI!
+# rac
+BBC-044 trung | BO:vutru.hao.viet ME:vutru.nghi | Tới lượt bố. Bố muốn mời ông bạn ở quán trà. Bố vẽ nhanh hai nét: "Đây, *quán trà*!" Mẹ nhìn: "Em tưởng... cái ấm."
+ can | BO:vutru.nguong.gai | Tấm thiếp cũng tưởng thế. Nó bay về nhà, chui xuống *dưới đáy ấm trà*, nằm im trong đó ba ngày.
+ trung | TEO:vutru.long.viet COM:vutru.nghi | Tèo vẽ tiệm bánh mì. Vẽ đẹp cực kỳ, có cả khói. Thiếp đi trúng phóc, và *quay về kèm một ổ bánh*. Tèo vẽ tiếp. Cả chiều Tèo chỉ vẽ tiệm bánh.
+ trung | COM:vutru.vui.viet DUY:vutru.nghi | Cốm vẽ sân khấu có rèm đỏ. Thiếp bay tới *phòng thay đồ của ông xiếc*. Ông viết trả lời: "Cảm ơn cháu, nhưng lần sau gõ cửa giúp chú."
+ trung | DUY:vutru.suy.viet BONG:017.chan | Duy thì vẽ bằng thước kẻ, ghi rõ kinh độ, vĩ độ. Thiếp đứng im: "*Bản vẽ này khô quá*, tôi không thấy nhà ai ở đó cả."
+ trung! | MIT:vutru.vui.viet BONG:017.so | Em Mít vẽ một hình tròn, chấm hai cái mắt, một cái miệng: "Em gửi *ông mặt trăng*!" Vèo! Mà hình tròn có mắt miệng thì... ~BAT-029@7 !!ĐI ĐÂU THẾ?!
+ can | THAY.nghi.nhat^cam=075 | Ở trường, thầy Nghiêm đang giảng bài thì có tấm thiếp *dính vào mặt*. Thầy bóc ra, đọc: "Con yêu ông. Ông tròn quá."
+# nguy
+BBC-044 trung! | N38.so.gio BONG:017.so | Bác quản trạm hớt hải ôm một thùng hàng: "Cháu ơi! *Thuốc cho em bé ở trạm số chín*! Tàu hỏng rồi, chỉ còn cách gửi bằng thiếp!" ~BAT-055@.2 !!HÀNG KHẨN!
+ can | BONG:017.meu.nghieng | Trạm số chín trông y hệt trạm số tám. Trạm số tám trông y hệt *cái nồi*. Vẽ sai là thuốc đi lạc mất!
+ can | BO:vutru.meu.gio | Bố lắc đầu: "Bố thì thôi. Bố vẽ, *thuốc nó vào ấm trà* đấy."
+# nghi
+BBC-044 can+ | BONG:017.suy^cam=075 | Sao tấm vẽ nhà mình thì đi đúng nhỉ? À! Vì tớ có vẽ cái *ống khói méo* với chậu hoa sứt miệng. Cả vũ trụ chỉ nhà tớ có!
+ can | BONG:017.long.gio^cam=004 "CHI_TIẾT_RIÊNG!"@0,-.2/2.35 | Phải vẽ *cái chỉ nơi đó mới có*!
+# giai
+ trung | BONG:017.nghi.gio N38.vui.gio | "Bác ơi, trạm số chín *có gì khác* không ạ?" Bác nhớ ra: "Có! Trước cửa có đôi ủng đỏ, với một cái diều mắc trên cột!"
+ trung | BONG:017.hao.viet COM:vutru.vui.nghieng | Tớ vẽ cẩn thận. Ủng đỏ. Diều xanh. Rồi gửi *một tấm thiếp trống* đi thử trước. Vèo... Một lát sau nó quay về: "Đúng nhà rồi ạ!"
+ | &90(.6>1) | Phù! Thùng thuốc chui qua lỗ sâu, vút đi, *đáp êm ru ngay cạnh đôi ủng*! ~BAT-029@2 ~BAT-065@5
+ can! | N38.long.nhao | "*Tới rồi!* Em bé uống thuốc rồi! Em bé cười rồi!" !!TỚI NƠI RỒI!
+ rong | TEO:vutru.nhao.cuoi@-.8 BONG:017.hao.vo@0,-.2 COM:vutru.nhao.cuoi@.8 *36@0,-.6/.9*1.4 | Từ hôm ấy, bưu điện vũ trụ có quy định mới: *nhìn thật kỹ* một nơi rồi hãy vẽ. Tự nhiên ai cũng thấy nhà mình đẹp hơn!
+BBC-019 trung | N8.long.nhat^cam=075 | Còn tấm thiếp gửi bà ngoại? Tớ vẽ lại, có cái rổ xoài trên hiên. Bà cầm lên, *áp vào má*.
+# ket
+BBC-014 trung | BO.hao.viet BONG.nghi | Về nhà, bố quyết tâm: "Lần này bố vẽ *thật kỹ*!" Bố muốn đặt trà sữa. Bố ngồi trên ghế bành, vẽ đúng cái ghế bành, không sót một sợi chỉ.
+ can | BONG.ha.nghieng | "Bố ơi, bố vẽ cái ghế... mà bố thì đang *ngồi ở đâu* ạ?" Phù! Bố lỡ thổi rồi.
+ trung! | N30.vui.dua@.7 BO.ha.giat@-.4 | Vèo! Chú giao hàng hiện ra ngay sau lưng ghế, tay cầm hóa đơn: "Giao đến đúng địa chỉ!" ~BAT-029@.1 !!ĐÚNG ĐỊA CHỈ!
+ can | N30.nguong.gai | "Có điều... bác *đang ngồi lên đơn* rồi ạ." ~BAT-062@4
+# chao
+ can | BONG.vay.cuoi^cam=075 | Bạn vẽ nhà mình đi, nhớ thêm *một chi tiết chỉ nhà bạn có*! Biết đâu Bông gửi thiếp tới! Tạm biệt!

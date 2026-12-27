@@ -1,0 +1,43 @@
+tieude: Vẽ Tượng Kiểu Gì, Tượng Đứng Kiểu Đó! | Bông Đại Tỷ
+tap: 89
+mota: Mỗi khi có người vẽ một bức tượng đá, bức tượng phải giữ đúng tư thế trong tranh. Bi vẽ thêm cái bụng phồng, tượng ôm bụng kêu đói. Có bác họa sĩ vẽ cả dãy tượng đứng một chân!
+tukhoa: tượng đá, vẽ tranh, tạo dáng, tập thể dục, họa sĩ
+ghim: Bạn muốn vẽ cho tượng tư thế gì? 🗿
+bia: VẼ KIỂU GÌ/ĐỨNG KIỂU ĐÓ!
+# mo
+BBC-042 trung | N37.meu.vay BONG.ha | Bức tượng đá này đang vẫy tay với tớ. Vẫy từ sáng tới giờ. Nó thì thào: "Cháu ơi... *vẽ bác bỏ tay xuống với*..." !!TƯỢNG BIẾT NÓI!
+ | &89(0>.6) | Ai vẽ nó thế nào, nó *phải đứng y thế ấy*! Mỏi cũng không được bỏ xuống!
+ can | BONG.hong.nguong^cam=004 | Chào cả nhà, tớ là Bông! Khu rừng tượng này có luật rất lạ: vẽ tượng *dáng nào*, tượng phải giữ dáng đó.
+# vd
+BBC-042 trung | N18.vui.gio BONG.vui | Hôm nay lớp tớ đi *vẽ ngoài trời*. Cô dặn: "Các em cứ sáng tạo thoải mái nhé!" Thoải mái là chữ mà cô nên suy nghĩ lại.
+ trung | BONG.vui.viet N37.vui.vay | Tớ vẽ bác tượng *đang vẫy tay chào*. Cách! Bác giơ tay lên. Dễ thương quá! Tớ ký tên, tô màu, rồi quên mất.
+ trung | BI.cuoi.viet^cam=004 N37.ha.om | Em Bi vẽ thêm cho bác *cái bụng tròn vo*. Phụt! Bụng bác phồng lên thật. Bác ôm bụng: "Sao tự nhiên... no thế này?" ~BAT-042@7
+ can! | TEO.long.viet | Tèo thấy thế, vẽ ngay cho bác *cái bánh mì trên tay*. Bằng đá. Tèo cắn thử. Cốp! ~BAT-032@7 !!CỐP!
+# rac
+BBC-042 trung | COM.vui.viet N37.roi.gio | Cốm vẽ tượng đang múa, một chân đá lên cao, *hai tay vòng qua đầu*. Bác tượng ba trăm tuổi run run: "Cháu ơi, hông bác bằng đá đấy."
+ trung | DUY.suy.viet N37.nghi | Duy vẽ tượng đúng tỉ lệ, kèm *trục tọa độ*. Thế là bác tượng cứ phải giữ tay phải ở góc bốn mươi lăm độ, không được lệch.
+ trung | N26:xanh.hao.gio BONG.nghi | Rồi một bác họa sĩ nổi tiếng đi ngang, mắt sáng rực: "*Cảm hứng!* Ta thấy cảm hứng!" Bác trải tờ giấy dài mười mét.
+ rong! | N37.so@-.8 N37.meu@0,-.3 N37.ha@.8 | Bác vẽ *cả dãy tượng đứng một chân*! Cách cách cách! Hai mươi pho tượng cùng co chân lên như bầy cò! ~BAT-033@3 ~BAT-033@3.5 ~BAT-033@4 !!CẢ BẦY CÒ!
+ can | N37.meu.gio | "Các bác *ráng nhé*, tranh này treo... ba tháng." Hai mươi pho tượng cùng nuốt nước bọt. Nghe rõ tiếng đá lạo xạo.
+ trung | %14@.4,.1/1.7*1.2 N37.chan@-.1 BI.cuoi@-.9 | Bồ câu đậu lên đầu một bác. Bác *không đuổi được*. Bồ câu gọi thêm ba bạn nữa, làm tổ luôn.
+# nguy
+BBC-042 trung! | N37.so.nghieng BONG.so | Gió nổi lên! Hai mươi pho tượng một chân bắt đầu... *lảo đảo*! Đổ là đổ cả dãy, như đô mi nô! ~TT-092@.2:-6 !!SẮP ĐỔ!
+ can | N37.khoc | Bác tượng già nhất thì thầm: "Ba trăm năm nay, ai cũng vẽ bác *cho đẹp*. Chưa ai hỏi bác... có mỏi không."
+ can | BONG.meu.om^cam=004 | Nghe mà thương. Lúc nãy tớ cũng chỉ vẽ cho vui, rồi *bỏ quên bác* giơ tay cả buổi.
+# nghi
+BBC-042 can+ | BONG.suy | Không xóa tranh của người ta được. Nhưng luật là tượng theo *bức tranh mới nhất*. Vậy tớ chỉ cần vẽ thêm! Vẽ một dáng dễ chịu!
+ can | BONG.long.gio^cam=004 "THỂ_DỤC_CHO_TƯỢNG!"@0,-.2/2.35 | Mà vẽ một dáng thôi thì lại mỏi. Phải vẽ *cả một bài thể dục*!
+# giai
+ trung | BONG.hao.viet COM.vui.viet | Cả lớp ngồi xuống. Tờ một: hạ chân. Tờ hai: *vươn vai*. Tờ ba: xoay cổ. Tờ bốn: đấm lưng cho nhau. Nối lại thành một dãy dài!
+ can | BONG.vui.gio | Tớ hỏi từng bác: "Bác *mỏi chỗ nào nhất* ạ?" Bác thì vai, bác thì gót chân, có bác bảo: "Mỏi... cười."
+ | &89(.6>1) | Một, hai! Hạ chân! Ba, bốn! Vươn vai! *Rắc rắc rắc!* Tiếng đá kêu sướng cả rừng! ~BAT-032@3 ~BAT-032@3.6 ~BAT-065@6
+ can! | N37.cuoi.nhao | "Ôi trời ơi! *Ba trăm năm mới được vươn vai!*" !!SƯỚNG QUÁ!
+ rong | TEO.nhao.cuoi@-.9 N37.cuoi.nhao@0,-.2 COM.nhao.cuoi@.9 *36@0,-.6/.9*1.4 | Cả lớp tập chung với tượng! Bác họa sĩ nổi tiếng cũng bỏ bút, ra tập: "*Dáng này đẹp hơn dáng cò!*"
+ can | N18.vui.gat | Cô giáo bảo: "Vẽ ai thì nhớ *nghĩ cho người đó* một chút, các em nhé."
+# ket
+BBC-042 trung | N37.nguong.gio BONG.vui | Chiều xuống, lớp tớ dọn đồ ra về. Bác tượng già kéo nhẹ áo tớ: "Cháu này... cháu vẽ cho bác *một dáng nghỉ* được không?"
+ can | BONG.long.viet | Được chứ ạ! Tớ vẽ bác *ngồi xuống*, tựa lưng vào gốc cây, hai chân duỗi dài. Bác thở ra một hơi dài... ba trăm năm.
+ can! | BONG.ha.nghieng | Ơ. Trên đùi bác hiện ra *một dòng chữ* khắc vào đá! Tớ có vẽ cái này đâu nhỉ? !!CHỮ GÌ KIA?
+ can | N37.nhay.vui^cam=008 | "*Xin đừng vẽ thêm việc.*"
+# chao
+ can | BONG.vay.cuoi | Bạn đứng dậy, *vươn vai một cái* với Bông nào! Một, hai, ba... rắc! Sướng chưa? Tạm biệt!

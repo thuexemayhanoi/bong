@@ -10,7 +10,7 @@ BBC-038 can | BONG.chan.ngoi^cam=027 | Tớ gặp được thần đèn thật r
  can | BONG.hong.nguong | Chào cả nhà, tớ là Bông! Vương quốc cổ tích có luật mới: thần đèn chỉ thực hiện điều ước *theo đúng số ghi trên phiếu*.
 # vd
 BBC-038 trung | N33.nghi.gio N32.vui | "Mời khách số hai!" Bà tiên bước lên, đấm lưng: "Ta đứng mỏi chân quá, ước có *một cái ghế*." Phụt! Có ghế. Bà ngồi xuống, thở phào. ~BAT-039@8
- trung | N33.nghi.gio N34.gio.hao | "Mời số ba!" Nhà vua thấy bà có ghế, liền ước: "Trẫm muốn ghế *dài hơn*!" Phụt! Một cái ghế dài ba mét, đẩy tớ sát vào tường. ~BAT-039@7
+ trung | N33.nghi.gio N34.hao.gio | "Mời số ba!" Nhà vua thấy bà có ghế, liền ước: "Trẫm muốn ghế *dài hơn*!" Phụt! Một cái ghế dài ba mét, đẩy tớ sát vào tường. ~BAT-039@7
  can! | N35.vui.gio | "Số bốn!" Ông quan thấy vua có ghế dài, bèn ước *cả bộ phòng khách*! Sofa, bàn trà, tivi, thêm cái thảm hình con hổ! !!CẢ BỘ?!
  can | BONG.ha.nghieng | Tớ bây giờ ngồi giữa cái tủ và cái đèn cây, đầu gối đụng vào cằm. Mà tớ thì *chỉ muốn ước được về nhà*, trước giờ cơm tối.
 # rac
