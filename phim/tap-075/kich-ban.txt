@@ -1,0 +1,47 @@
+tieude: Gà Đẻ Trứng Phải Có Mật Khẩu Mới Mở Được! | Hoạt Hình Hài
+tap: 75
+mota: Con gà nhà bà nghe ai đặt mật khẩu là đẻ ngay một quả trứng có khóa. Quả đòi đăng nhập, quả đòi nhận diện cái mỏ. Bà cần trứng đi chợ mà không quả nào chịu mở!
+tukhoa: gà mái, mật khẩu, trứng gà, an toàn mạng, nhà bà nội
+ghim: Đừng viết mật khẩu ra đây nhé! Kể tên con gà nhà bạn thôi! 🐔
+bia: TRỨNG CÓ/MẬT KHẨU!
+# mo
+BBC-019 can | BA.gian.nhat^cam=042 | "Bông ơi! Bà định luộc trứng mà quả trứng nó bảo: *Sai mật khẩu, còn hai lần thử*!" !!SAI MẬT KHẨU?!
+ | &75(0>.6) | Quả trứng nào cũng có *ổ khóa*! Có quả đòi mã số, có quả đòi quét mặt, mà phải là mặt... có mỏ!
+ can | BONG.hong.nguong^cam=042 | Chào cả nhà, tớ là Bông! Nhà bà tớ có con gà mái rất lạ: hễ nghe thấy ai *đặt mật khẩu*, nó đẻ ngay một quả trứng có khóa.
+# vd
+BBC-020 trung | BONG.nghi.viet %9@.6*1.5 | Chuyện là tớ ngồi ngoài vườn viết nhật ký. Nhật ký thì phải bí mật. Tớ lẩm bẩm: "Mật khẩu là..." Cục ta cục tác! *Một quả!* ~BAT-084@7
+ trung | BI.vui.gio %9@.6*1.5 | Em Bi chạy ra khoe: "Hộp đồ chơi của em cũng có mật khẩu! Là *một hai ba bốn*!" Bi hét to cho cả xóm biết. Cục tác! Quả thứ hai! ~BAT-084@8
+ can | BI.nghi.gai | "Ơ, thế là *lộ rồi* hả chị? Thôi, em đổi thành bốn ba hai một!" Cục tác! Quả thứ ba. ~BAT-084@6
+ trung! | BA.vui.nhat^cam=042 BONG.nghi | Bà ra nhặt trứng, mừng rỡ: "Hôm nay gà *chăm quá*!" Bà gõ quả trứng vào thành bát. Keng! Trứng không vỡ. Cái bát vỡ! ~BAT-033@7 !!BÁT VỠ!
+# rac
+BBC-019 can | BA.nghi.nghieng^cam=042 | Quả trứng nói rành rọt: "Mật khẩu phải có chữ hoa, chữ số, và *ít nhất một hạt thóc*."
+ trung | ONG.nghi.gio BA.gian | Ông nội đeo kính, gõ thử ngày cưới. *Sai.* Bà liếc: "Ông gõ ngày nào đấy?" Ông gõ lại. Vẫn sai. Bà không nấu cơm nữa.
+ trung | BO.hao.dt BONG.lac | Bố gọi về: "Mẹ ơi, đọc giúp con *mật khẩu wifi* với!" Bà đọc to từng chữ ra vườn. Con gà nghe xong, đẻ liền một lúc sáu quả! ~BAT-084@7 ~BAT-084@7.6
+ trung | DUY.suy.gio^cam=042 TEO.long | Duy cầm một quả, trầm trồ: "*Bảo mật hai lớp!* Vỏ ngoài với vỏ trong!" Tèo thì chỉ hỏi: "Thế lòng đỏ đăng nhập kiểu gì?"
+ | MIT.vui.nghieng^cam=042 | Em Mít hát ru cho quả trứng nghe. Trứng im một lúc, rồi nói nhỏ: "*Hay đấy. Nhưng không.*"
+ trung | TEO.meu.gio COM.vui.nghieng | Tèo thử nói ngọt: "Trứng ơi, anh đói..." Trứng đáp: "*Quên mật khẩu? Vui lòng liên hệ mẹ.*"
+ trung | COM.nguong.gio %9@.6*1.5 | Cốm thử quét mặt. Quả trứng chiếu đèn: "Không nhận ra. *Mời bạn chu mỏ.*" Cốm chu. "Chu nữa." Cốm chu nữa. "Vẫn chưa đủ nhọn."
+ | N30.nghi.dua BONG.nguong | Chú giao hàng ghé qua, tưởng đơn của mình, quả trứng hỏi: "Xin chào, *bạn có phải là gà không*?" Chú suy nghĩ mất một lúc.
+ can! | BONG.roi.om | Tới trưa, cả nhà ngập trong trứng: bốn mươi hai quả, bốn mươi hai ổ khóa, *mỗi quả một câu hỏi bí mật*! !!42 Ổ KHÓA!
+# nguy
+BBC-019 trung! | BA.so.gio BONG.so | Bà nhìn đồng hồ: "Chết! Bà hẹn mang trứng ra chợ cho cô bán bánh *lúc ba giờ*! Hôm nay người ta làm bánh cho cả trường!" ~BAT-055@.3 !!3 GIỜ RỒI!
+ can | BONG.so.nghieng^cam=042 | Một quả trứng bỗng nháy đèn đỏ: "Bạn đã nhập sai *quá nhiều lần*. Trứng sẽ bị khóa... trong hai mươi mốt ngày."
+ can | BA.meu.ngoi | Bà ngồi xuống bậc thềm: "Hồi xưa trứng là trứng. Giờ bà *không theo kịp* nữa rồi cháu ạ."
+# nghi
+BBC-020 can+ | BONG.suy | Hai mươi mốt ngày à? Số này nghe quen quen. Mà "liên hệ mẹ" là mẹ nào nhỉ? *Mẹ của quả trứng* thì là...
+ can | BONG.long.gio "GÀ_MẸ!"@0,-.2/2.35 | Trời ơi! Người có quyền mở khóa đang *đứng ngoài vườn mổ thóc* kia kìa!
+# giai
+ trung | BONG.hao.vay %9@.6*1.6 BI.vui@-1.1,-.2 | Tớ bưng cả rổ ra, đặt trước mặt gà mẹ. Nó nghiêng đầu, *soi từng quả một* bằng con mắt bên trái, rồi bên phải.
+ can | %9*1.8 | Rồi nó áp ngực xuống, ấp nhẹ một cái, kêu "*cục, cục*" thật khẽ. Trứng đổi đèn xanh: "Đã nhận ra mẹ." ~BAT-084@1:-6
+ | &75(.6>.05) | Tách tách tách tách! Bốn mươi hai ổ khóa *cùng bật mở*! ~BAT-048@.1 ~BAT-048@.5 ~BAT-048@.9 ~BAT-065@4
+ rong! | %10@-.8*1.5 %10@-.3,.2*1.5 %10@.3*1.5 %10@.8,.1*1.5 | Và từ trong vỏ... chiếp chiếp chiếp! *Một lũ gà con lon ton* chạy ra, lông vàng ươm như bông! !!GÀ CON!
+ can | BA.long.om | Bà quên luôn cả chợ. Bà ngồi thụp xuống, gà con chạy lên đùi, lên vai, *lên cả nón* của bà.
+ rong | BI.nhao.cuoi@-.8 BONG.hao.vo@0,-.2 BA.cuoi.vo@.8 *36@0,-.5/.9*1.4 | Còn cô bán bánh thì ra tận nơi, nhìn đàn gà, cười: "Thôi, hôm nay làm *bánh không trứng*! Để dành cho các cháu lớn!"
+ trung | BI.nghi.thi BONG.cuoi | Bi ghé tai tớ, thì thầm thật nhỏ: "Từ giờ em chỉ nói mật khẩu cho *chị với mẹ* thôi nhé." Đúng rồi! Giỏi!
+# ket
+BBC-020 trung | BA.vui.gio =BDC-042@.6,.1*2.2 | Bà đếm lại: "Bốn mươi mốt con. Ơ, *còn một quả* chưa chịu mở này." Gà mẹ kêu. Bọn tớ kêu. Quả trứng vẫn im.
+ can | BONG.nghi.nghieng | Tớ áp tai vào vỏ. Bên trong có tiếng thở. *Bạn ấy cẩn thận quá*, không chịu tin ai cả.
+ trung! | =BDC-042@0,.2*3.2 | Bỗng trên vỏ hiện lên một bảng ô vuông, và dòng chữ: "Vui lòng chọn *tất cả hình có gà mẹ*." !!CHỌN HÌNH?!
+ can | %9*1.7 | Gà mẹ tiến lại. Nó nhìn chín ô hình. Nó suy nghĩ rất lâu. Rồi nó mổ một phát... *trúng hình con vịt*.
+# chao
+ can | BONG.vay.cuoi | Nhớ giữ mật khẩu cho kỹ, *đừng nói to* như em Bi nhé! Tạm biệt cả nhà! Cục tác!

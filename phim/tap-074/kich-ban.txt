@@ -1,0 +1,47 @@
+tieude: Bánh Sinh Nhật 80 Tầng Đâm Thủng Mái Nhà! | Bông Đại Tỷ
+tap: 74
+mota: Mỗi tuổi thêm một tầng bánh, mà hôm nay ông tròn tám mươi. Tầng mười chạm quạt trần, tầng hai mươi chọc qua mái, cô bán bánh mới tới tầng ba mươi đã hỏi: nhà còn mấy tầng nữa?
+tukhoa: sinh nhật ông, bánh sinh nhật, mừng thọ, gia đình, hàng xóm
+ghim: Ông bà bạn năm nay bao nhiêu tuổi? Gửi lời chúc nhé! 🎂
+bia: BÁNH 80/TẦNG!
+# mo
+BBC-014 trung! | BONG.ha.gio BO.ha.lui | Rắc! Cái bánh sinh nhật vừa *đâm thủng trần nhà*! Mà mới có... tầng thứ mười một thôi! ~BAT-032@.1 !!THỦNG TRẦN!
+ | &74(0>.6) | Mỗi tuổi *thêm một tầng*! Ông tớ thì năm nay... tròn tám mươi!
+ can | BONG.hong.cuoi | Chào cả nhà, tớ là Bông! Tiệm bánh phố tớ có luật rất lạ: người được mừng bao nhiêu tuổi, bánh phải có *đúng bấy nhiêu tầng*.
+# vd
+BBC-014 trung | N29.vui.dua BI.vui.nhao | Sinh nhật Bi thì dễ. Bảy tuổi, bảy tầng, *vừa tầm mũi Bi*. Sinh nhật Mít còn dễ hơn. Còn hôm nay, cô bán bánh nhìn giấy đặt hàng, nuốt nước bọt.
+ | MIT.vui.gio | Em Mít năm tuổi, năm tầng, *tầng nào cũng màu hồng*. Mít bảo năm sau Mít sẽ lên sáu tầng cho oai.
+ trung | N29.nghi.nang ONG.vui | "Tám mươi hả bác? Dạ... *nhà bác trần cao mấy mét* ạ?" Ông cười: "Cứ làm đi cháu, ông ngồi chờ được."
+ can | ONG.vui.ngoi^cam=030 | Ông ngồi xuống ghế, tay cầm *một cái đĩa con con*, thìa để ngay ngắn. Ông sẵn sàng rồi.
+ trung! | N29.roi.nang BONG.so.gio | Tầng tám! Tầng chín! Tầng mười! *Quạt trần chém ngang*, kem bay tứ tung! Bố có thêm bộ râu kem, trông oai hẳn! ~BAT-029@6 !!KEM BAY!
+# rac
+BBC-018 trung | BO.nghi.gio DUY.suy | Tầng hai mươi chọc qua mái. Cả nhà ra sân ngửa cổ lên nhìn. Duy lấy thước đo: "*Mới được một phần tư* ạ."
+ trung | %14@.5,.1/1*1.4 BI.cuoi@-.6 | Bồ câu bay tới, đậu trên tầng hai mốt, tưởng *chung cư mới mở*. Có đôi còn hỏi giá thuê, nhìn thẳng ra công viên cơ mà.
+ | BA.nghi.gio | Bà nội đứng dưới gọi với lên: "Ai ở trên đấy thì nhớ *bỏ dép ra* nhé! Bánh để ăn đấy!"
+ trung | N29.roi.gio N30.roi.nang | Cô bán bánh lau mồ hôi: "Tầng ba mươi rồi! *Nhà còn mấy tầng nữa hả bác?*" Dạ, còn năm mươi thôi cô ơi! Cô ngồi phịch xuống.
+ trung | N20.nghi.gio BONG.nguong | Bác bảo vệ gõ cửa: "Nhà cháu *xây trái phép* hả? Công trình này sao thơm mùi va ni thế?" Bác nếm thử một góc móng. Rồi bác im lặng.
+ can | ME.so.gio | Mẹ gọi điện cho sân bay: "Alô, dạ... làm ơn cho máy bay *bay vòng qua nhà em* một chút ạ. Dạ không, bánh ga tô ạ."
+ trung | TEO.long.gio COM.vui.gio | Tèo xung phong đứng ở dưới, há miệng: "Tớ *canh chừng*, lỡ có gì rơi!" Có rơi thật. Rơi quả dâu. Rơi lên trán Cốm.
+ | COM.nguong.gai | Cốm phủi trán: "*Dâu này của mây* tặng tớ." Tèo nhìn quả dâu, nuốt nước bọt, không dám xin.
+ can! | BONG.ha.chi | Gió nổi lên. Cái bánh cao ba mươi tầng bắt đầu... *đung đưa*! Trái. Phải. Trái! ~TT-092@2:-6 !!ĐUNG ĐƯA!
+# nguy
+BBC-018 rong | BO.so.day@-.8 ME.so.gio@0,-.3 N29.khoc@.8 | "Giữ lấy! Giữ lấy!" Bố đẩy bên này, chú giao hàng đẩy bên kia. Cô bán bánh mếu: "Đổ là *đổ sang tận chợ* đấy bác ơi!"
+ trung | ONG.nguong.gio BONG.meu | Ông đặt cái đĩa xuống, nói khẽ: "Thôi các cháu ạ... *ông già quá*, làm phiền mọi người. Ông ăn một miếng là được rồi."
+ can | BONG.meu.lac | Không đâu ông ơi! Tám mươi tầng là tám mươi năm. *Không được bỏ tầng nào hết!*
+# nghi
+BBC-018 can+ | BONG.suy | Cao thì đổ. Mà không cao thì bày vào đâu? Tớ nhìn ra ngõ. *Cái ngõ nhà mình dài lắm*, từ đây ra tận đầu phố...
+ can | BONG.long.gio "BÁNH_ĐOÀN_TÀU!"@0,-.2/2.35 | Có rồi! Đừng xếp lên trời! *Xếp nằm ra đất!* Như một đoàn tàu!
+# giai
+ trung | BONG.hao.gio N29.long | "Mỗi tầng *một toa*, cô nhé! Cháu viết số lên bằng kem!" Cô bán bánh bật dậy. Cả ngõ xắn tay áo, chuyền bánh như chuyền gạch.
+ trung | N22.vui.dua N20.vui.dua | Hàng xóm mở cửa, mỗi nhà đón một toa, cắm vào đó *một que nến và một câu chúc*. Toa số bảy, toa số hai mươi, toa số bốn lăm...
+ | &74(.6>1) | *Tu tu!* Đoàn tàu tám mươi toa thắp nến sáng trưng cả con ngõ! ~BAT-055@.2 ~BAT-065@5
+BBC-023 trung> | ONG.long.di@-.7^di=.3 BONG.vui.di@-1.1,-.2^di=-.1 | Tớ dắt ông đi dọc đoàn tàu. Toa số sáu: ông *đi học buổi đầu*. Toa hai lăm: ông gặp bà. Toa ba mốt: ông bế bố tớ trên tay.
+ can! | ONG.khoc.cuoi | Tới toa sáu bảy, ông dừng lại: "*Năm này có cháu Bông.*" Ông lau mắt. Kem dính lên má ông. !!NĂM CÓ BÔNG!
+ rong | BA.cuoi.vo@-.8 ONG.cuoi.om@0,-.2 BONG.cuoi.om@.7 *36@0,-.5/.9*1.4 | Ông thổi nến, cả ngõ thổi cùng! *Tám mươi năm*, mà ông bảo: đi bộ một vòng là thấy vừa đủ ngọt.
+# ket
+BBC-023 trung | ONG.vui.nhat^cam=018 BONG.vui | Ông ăn đúng một thìa ở mỗi toa. Đi tới toa cuối cùng, ông đứng ngắm, đếm lại, rồi *nhíu mày*.
+ can | ONG.nghi.gio | "Này, ông hỏi thật. Lúc đặt bánh, đứa nào khai cho ông *tuổi mụ* đấy?" Bố tớ nhìn lên trời. Mẹ tớ nhìn xuống đất.
+ can! | BONG.ha.nghieng | Lọc cọc, lọc cọc, lọc cọc... Từ đầu ngõ, có tiếng gì đang chạy tới! ~BAT-043@.2 !!CÒN NỮA?!
+ trung | =BDC-039@.4,.1*2.2 ONG.cuoi.vay@-.6 | Một *toa bánh bé xíu*, toa số tám mốt, vừa chạy vừa thở: "Chờ... chờ cháu với!"
+# chao
+ can | BONG.vay.cuoi | Bạn gửi một câu chúc cho ông bà của bạn ngay hôm nay nhé! *Chúc mừng sinh nhật ông nội của Bông!*

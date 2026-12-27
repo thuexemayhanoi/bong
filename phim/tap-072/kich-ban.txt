@@ -1,0 +1,49 @@
+tieude: Cả Nhà Bị Hút Vào Cuộc Gọi Video! | Bông Đại Tỷ
+tap: 72
+mota: Cuộc gọi nhóm hút cả nhà Bông vào từng ô bé tí. Bố đánh rơi kính xuống bát canh của bà ở ô dưới, Bi xoay điện thoại là cả nhà trượt dồn một góc, còn mèo Mướp thì giẫm nút tắt tiếng!
+tukhoa: gọi video, cuộc gọi nhóm, gia đình, điện thoại, mèo
+ghim: Nhà bạn ai hay để camera quay trần nhà nhất? 📱
+bia: KẸT TRONG/CUỘC GỌI!
+# mo
+BBC-014 can | BONG.ha.gio | Cứu với! Tớ đang ở *trong điện thoại*! Bố tớ ở ô bên trên. Bà tớ ở ô bên dưới. Tớ thì bị kẹp ở giữa! !!KẸT RỒI!
+ | &72(0>.6) | Cả nhà mỗi người *một ô vuông*! Chật như hộp trứng! Giơ tay lên là đụng trần!
+ can | BONG.hong.nguong^cam=061 | Chào cả nhà, tớ là Bông! Nhà tớ có luật rất lạ: ai bấm nghe *cuộc gọi nhóm*, là bị hút luôn cả người vào màn hình.
+# vd
+BBC-014 trung | BO.vui.dt BONG.vui | Hôm nay bố bày trò: "Cả nhà mỗi người một phòng, *gọi video cho vui*!" Tính tong. Bố nghe. Mẹ nghe. Ông nghe. Bà nghe. Phụt phụt phụt phụt! ~BAT-049@7
+ can | BO.long.gio | Bố nhìn quanh cái ô của mình: "Ủa, phòng mình *nhỏ đi* hay mình to ra?" Bố gõ vào vách. Bên kia mẹ gõ lại.
+ | ME.nghi.gio | Mẹ nói vọng sang: "Anh ở đấy thì *lau giúp em cái vách* luôn nhé, sao bẩn thế!"
+ trung | BO.nghi.nghieng BA.vui.nhat^cam=031 | Bố cúi xuống xem ô bên dưới có ai. Kính bố tuột, rơi qua vạch kẻ, *tõm* vào đúng bát canh của bà! ~BAT-061@7
+ can! | BA.nghi.nhat | Bà múc lên, nheo mắt: "Canh hôm nay có... *miến to thế*?" !!KÍNH TRONG CANH!
+# rac
+BBC-014 trung | BO.roi.gai ME.gian | Bố không có kính, sờ soạng, bấm nhầm nút *đổi phông nền*. Sau lưng bố hiện ra bãi biển. Sau lưng mẹ hiện ra... cái chuồng gà.
+ can | ME.gian.hong | Mẹ khoanh tay giữa đàn gà: "*Anh giỏi lắm.*" Một con gà ảo mổ vào vai mẹ. ~BAT-084@4
+ trung | ONG.vui.gio BA.nhay | Ông nội thì để máy *dí sát vào mũi*. Cả ô của ông chỉ có đúng một cái lỗ mũi. Ông hỏi: "Có ai nhìn thấy ông không?" Thấy ạ. Thấy rõ lắm ạ.
+ trung | TEO.cuoi.gio BONG.ha | Rồi Tèo gọi xin vào nhóm. Phụt! Tèo có luôn một ô, đang ngậm *nửa cái bánh mì*. Tèo hỏi: "Ở đây có gì ăn không?"
+ trung! | BI.cuoi.gio^cam=061 BONG.lac | Em Bi là người duy nhất ở bên ngoài. Bi cầm điện thoại lên: "Ơ, cả nhà bé tí! Để em *xoay ngang* xem cho rõ!" ~BAT-029@7 !!ĐỪNG XOAY!
+ rong | BO.ha.nga^xoay=.5@-.8 ME.ha.nga^xoay=-.4@0,-.3 ONG.ha.nga^xoay=.6@.8 | Ầm! Cả nhà *trượt dồn vào một góc*! Bố đè lên ông, ông đè lên nồi canh, mẹ đè lên... đàn gà! ~BAT-056@.2
+ trung | %1@.3*1.6 BI.nghi@-.6 | Rồi mèo Mướp nhảy lên, giẫm một bàn chân lên màn hình. Tít! *Tắt tiếng.* Cả nhà há miệng gào mà không ra tiếng nào. ~BAT-048@6
+ can | BI.nghi.nghieng | Bi nhìn cả nhà múa may quay cuồng, gật gù: "Ừ, ừ. Em cũng *thương cả nhà lắm*." Rồi Bi đi lấy sữa.
+ | ONG.roi.gio | Ông chụm hai tay lên miệng, hét kiểu *ban công ngày xưa*. Lần đầu tiên trong đời, ông hét mà không ai nghe.
+# nguy
+BBC-014 can! | BONG.so.chi | Trên góc màn hình, cục pin nhấp nháy đỏ. *Còn ba phần trăm!* Máy tắt là cả nhà mình tắt theo mất! ~BAT-050@4 !!PIN CÒN 3%!
+ trung | BO.so.gio ME.so | Bố hét. Mẹ hét. Ông làm điệu bộ *cắm sạc*. Bi ở ngoài vỗ tay: "A! Ông múa rối nước!"
+ | TEO.so.nhat^cam=032 | Tèo ngồi co ro: "Nếu tắt máy thì bánh mì của tớ *có tắt theo không*?"
+ can | BONG.meu | Không ai nghe thấy bọn tớ. Mà các ô thì *ngăn cách nhau bằng vạch trắng*, dày như bức tường. Tớ đẩy, không nhúc nhích.
+# nghi
+BBC-014 can+ | BONG.suy | Khoan. Lúc nãy kính của bố *rơi qua được* vạch cơ mà? Vì hai ô lúc ấy nằm sát vào nhau! Sát thì có khe!
+ can | BONG.long.gio "GHÉP_CÁC_Ô_LẠI!"@0,-.2/2.35 | Vậy thì mình *kéo khung* lại gần nhau!
+# giai
+ trung | BONG.hao.keo BA.vui.keo | Tớ bám vào mép khung của mình, kéo về phía bà. Bà hiểu ý, *kéo lại phía tớ*. Khục! Hai khung dính vào nhau! ~BAT-036@7
+ can | BA.cuoi.dua | Bà thò tay qua khe, đưa cho tớ cặp kính còn dính cọng hành: "*Chuyền cho bố mày!*" Tớ chuyền lên. Bố đeo vào, thấy đường rồi!
+ | ME.vui.keo | Mẹ kéo từ bên trái. Ông kéo từ bên phải. Tèo thì đẩy bằng lưng, *miệng vẫn nhai*.
+ | &72(.6>.02) | Khục! Khục! Khục! Bốn ô ghép thành *một cánh cửa thật to*! Cả nhà nắm tay nhau, một hai ba, nhảy! ~BAT-036@.1 ~BAT-036@.8 ~BAT-065@5
+ rong! | BO.ha.nga@-.8 BONG.cuoi.nhao@0,-.2 ONG.cuoi.nga@.8 | *Bịch bịch bịch bịch!* Cả nhà lăn ra thảm phòng khách, đúng lúc màn hình... tắt ngóm! ~BAT-031@.1 ~BAT-031@.5 ~BAT-031@.9 !!THOÁT RỒI!
+ trung | BI.vui.om ME.cuoi.om | Bi ôm hộp sữa chạy vào: "Ủa, *to lại rồi* hả?" Mẹ ôm Bi, cười chảy nước mắt.
+ rong | BO.vo.cuoi@-.8 BONG.hao.hong@0,-.2 BA.vo.cuoi@.8 *36@0,-.6/.9*1.4 | Từ hôm ấy, muốn nói chuyện với nhau, cả nhà tớ *ra phòng khách ngồi*. Rộng hơn hẳn, mà lại nghe rõ tiếng cười!
+# ket
+BBC-014 trung | BO.nghi.gio BONG.vui | Bố đếm lại: "Ông, bà, mẹ, Bông, Bi, bố... *đủ cả!*" Khoan. Hình như trên thảm thiếu một đứa bốn chân.
+ can | BONG.nghi.gio^cam=061 | Tớ cắm sạc, mở máy lên. *Cuộc gọi vẫn chưa kết thúc.* Màn hình chỉ còn đúng một ô, to đùng.
+ can! | %1*1.8 | Mướp ngồi chễm chệ ở giữa, nhìn thẳng vào ống kính, mặt rất nghiêm! ~BAT-080@4 !!MƯỚP?!
+ can | BONG.cuoi.gio^cam=061 | Bên dưới hiện dòng chữ nhỏ: "*Người chủ trì cuộc họp.*"
+# chao
+ can | BONG.vay.cuoi | Tối nay cất điện thoại đi, ngồi cạnh cả nhà một lúc nhé! Mà nhớ... *xin phép chủ trì* đã!

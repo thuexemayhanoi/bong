@@ -1,0 +1,49 @@
+tieude: Thắt Nơ Một Cái, Truyện Đổi Kết! | Bông Đại Tỷ
+tap: 71
+mota: Khăn quàng của Bông biết biên tập: thắt nơ là cảnh vừa quay có cái kết khác. Hoàng tử bay mất, hai phù thủy đòi chia tiền công, mà hạn nộp bài thi kể chuyện chỉ còn đúng một phút!
+tukhoa: khăn quàng, kể chuyện, quay phim, phù thủy, kết thúc truyện
+ghim: Nếu được đổi kết một câu chuyện, bạn đổi truyện nào? 🧣
+bia: THẮT NƠ/ĐỔI KẾT!
+# mo
+BBC-035 trung | N34.ha.nang^nang@.6 BONG:009.ha.gio@-.6 | Hoàng tử đang cầu hôn công chúa, quỳ xuống, nói: "Nàng có đồng ý..." Vèo! *Hoàng tử bay mất lên trời*! ~BAT-029@6 !!BAY MẤT RỒI!
+ | &71(0>.6) | Tại cái khăn này! Tớ chỉ *thắt cái nơ cho xinh*, thế mà nó đổi luôn đoạn kết!
+ can | BONG:009.hong.cuoi | Chào cả nhà, tớ là Bông! Tớ có chiếc khăn quàng rất lạ: cứ thắt nơ một cái, cảnh vừa quay sẽ có *cái kết khác*.
+# vd
+BBC-035 trung | N18.vui.gio BONG:009.hao | Trường tớ thi *quay phim kể chuyện*. Tớ làm đạo diễn. Có chú diễn viên đóng hoàng tử, Cốm đóng công chúa, Tèo đóng... cái cây.
+ trung | TEO.nghi.gio COM:mua.vui.vay | Tèo hỏi: "Cái cây có thoại không?" Không. "Cái cây *có được ăn* không?" Cũng không. Tèo đứng rất buồn, trông rất giống cây.
+ | N34.hao.gio BI.long | Chú đóng hoàng tử thì tập rất kỹ, tập *quỳ xuống* mười tám lần. Tới lần thứ mười chín, chú nhờ người đỡ dậy.
+ trung | BONG:009.vui.gio^cam=062 COM:mua.long | Cảnh một, quay ngon lành! Tớ mừng quá, sửa lại khăn, thắt *một cái nơ bướm*. Xem lại phim thì... hoàng tử mọc cánh bướm, bay đi mất!
+ can! | COM:mua.gian.hong | Công chúa đứng chờ, tay chống nạnh: "Thế *ai cưới tôi*?" !!AI CƯỚI TÔI?
+# rac
+BBC-035 trung | BONG:009.nguong.keo N32.gian.gio | Tớ tháo ra, thắt lại kiểu *nút kép* cho chắc. Bùm! Trong phim hiện ra hai bà phù thủy, đứng chống chổi: "Vai của chúng tôi, *trả bao nhiêu*?" ~BAT-039@6
+ trung | N32.gian.gio@-.5 N32:tien.gian.hong@.5 | Bà thứ nhất đòi hai mươi nghìn. Bà thứ hai đòi hai mươi hai, vì bà *có cái mụn cóc thật*. Hai bà cãi nhau, quên cả đọc thần chú.
+ trung | BONG:009.roi.keo DUY.nghi.viet | Tớ thử *nút thòng lọng*: con ngựa ôm luôn hoàng tử chạy về nhà ngựa. Duy ghi vào sổ: "Kết số ba: ngựa thắng."
+ trung | BI.vui.gio BONG:009.lac | Bi mách: "Chị thắt kiểu *dây giày* đi!" Tớ thắt. Cả lâu đài mọc ra hai cái quai, bị một người khổng lồ xỏ chân vào, đi mất.
+ can | BI.nguong.gai | Bi nói nhỏ: "Chắc bác ấy *cỡ bốn nghìn*."
+ | MIT.meu.gio BONG:009.nguong | Em Mít xem thử, mếu: "Chị ơi, em chỉ muốn hai người *cưới nhau* thôi mà. Sao khó thế ạ?"
+ trung | TEO.long.gio COM:mua.chan | Còn thắt kiểu cà vạt thì tất cả nhân vật mặc com lê, ngồi họp. Họp về việc *có nên cưới không*. Biểu quyết. Hoãn sang quý sau.
+ | DUY.hao.gio | Duy gật gù: "Cái kết này *có biên bản*, tớ thích."
+ can! | TEO.cuoi.nhao | Riêng Tèo thích nhất cái kết số bảy: cái cây *cưới công chúa*, mở tiệm bánh mì! !!CÁI CÂY THẮNG!
+# nguy
+BBC-035 trung! | N16.so.gio BONG:009.so | "Còn *một phút* nữa là hết giờ nộp bài!" Một phút! Mà phim của tớ đang có bảy cái kết, cái nào cũng dở dang! ~BAT-055@.1 !!CÒN 1 PHÚT!
+ trung | N32.gian.gio BONG:009.meu | Hai bà phù thủy thì vẫn *chưa chịu về*. Bà bảo chưa nhận đủ tiền thì bà còn đứng trong phim. Đứng che hết cả lâu đài!
+ can | BONG:009.meu.om | Tớ cầm hai đầu khăn, tay run run. Thắt nữa thì lỡ ra cái gì còn *tệ hơn* thì sao?
+# nghi
+BBC-035 can+ | BONG:009.suy | Tớ cứ cố đổi cái kết. Mà hai bà kia đang làm gì ấy nhỉ? *Đếm tiền xu, cãi nhau, chia nhau cái bánh*. Ơ, buồn cười đấy chứ!
+ can | BONG:009.long.gio^cam=062 "QUAY_LUÔN_ĐOẠN_NÀY!"@0,-.2/2.35 | Đừng thắt nữa! *Thả lỏng khăn ra!* Có gì quay nấy!
+# giai
+ trung | BONG:009.hao.gio^cam=062 N32.nghi.gio | Tớ rón rén quay hậu trường. "Một xu cho bà, một xu cho tôi. *Ơ, còn một xu lẻ*." Hai bà nhìn đồng xu. Nhìn nhau. Nhìn cái cây.
+ trung | N32.long.dua TEO.ha | Rồi hai bà... đưa đồng xu cho Tèo: "Cho *cái cây* này. Nó đứng im từ sáng tới giờ, tội quá." Tèo ứa nước mắt. Cây mà khóc!
+ | BI.cuoi.vo | Bi đứng sau máy quay, vỗ tay khe khẽ. Hoàng tử cũng vừa bay về, thở hổn hển, đứng vào *cuối hàng*, vẫy vẫy.
+ | &71(.6>.05) | Đúng lúc ấy tớ thắt *một cái nút thật bé, thật nhẹ*. Màn khép lại, chữ "Hết" hiện ra, ấm ơi là ấm! ~BAT-065@5
+ can! | N16.cuoi.gio | "*Đã nhận bài!* Vừa kịp giây cuối cùng!" !!KỊP RỒI!
+ rong | COM:mua.vo.cuoi@-.8 BONG:009.hao.cui@0,-.2 TEO.nhao.cuoi@.8 *36@0,-.6/.9*1.4 | Phim tớ được giải "*Cái kết thật nhất*"! Mọi người bảo cười xong thấy thương. Còn Tèo được giải vai phụ. Cây phụ.
+ can | BONG:009.vui.gat | Đôi khi câu chuyện hay lại nằm ở chỗ *mình không định quay*.
+ | N18.cuoi.vo | Cô giáo xem phim tới ba lần. Lần nào tới *đoạn đồng xu*, cô cũng lấy khăn ra.
+# ket
+BBC-016 trung | BONG:009.vui.nhat BI.vui | Về nhà, tớ gấp khăn cất vào tủ. Bỗng trong túi áo có cái gì *cựa quậy*. Bi lùi lại ba bước.
+ can | BONG:009.nghi.nghieng | Tớ mở túi ra, ghé mắt nhìn vào. Bên trong có hai chấm sáng, đang *nhìn lại tớ*.
+ trung! | N32^nho@.5,.2/.3 BONG:009.ha.lui@-.5 | Một bà phù thủy *bé bằng ngón tay* ló đầu ra, đội cái nón tí hon! !!AI ĐẤY?!
+ can | BONG:009.nguong.gai | Bà chìa tay: "Vai phụ đây! Đến *lấy nốt hai nghìn*."
+# chao
+ can | BONG:009.vay.cuoi | Bạn kể cho Bông một câu chuyện có *cái kết của riêng bạn* nhé! Còn tớ đi đập lợn đất đã!

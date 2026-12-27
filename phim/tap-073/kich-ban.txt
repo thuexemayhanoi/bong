@@ -1,0 +1,48 @@
+tieude: Tẩy Một Nét, Mất Luôn Phòng Học! | Bông Đại Tỷ
+tap: 73
+mota: Sơ đồ trường vẽ bằng bút chì, tẩy chỗ nào là chỗ ấy ngoài đời biến mất. Bông tẩy vết lem ở cổng, bác bảo vệ ngồi trơ giữa sân. Tèo tẩy phòng nhạc, dàn đồng ca hát giữa trời!
+tukhoa: cục tẩy, sơ đồ trường học, bút chì, phòng học, học sinh nghịch
+ghim: Nếu có cục tẩy này, bạn KHÔNG dám tẩy cái gì nhất? ✏️
+bia: TẨY MẤT/PHÒNG HỌC!
+# mo
+BBC-004 trung | N20.ha.ngoi BONG.ha | Bác bảo vệ đang ngồi trong phòng trực, uống trà. Xoẹt xoẹt. Bác vẫn ngồi, vẫn uống trà. *Còn cái phòng thì đi đâu mất rồi!* !!PHÒNG ĐÂU?!
+ | &73(0>.6) | Đây là sơ đồ trường tớ, vẽ bằng *bút chì*. Tẩy nét nào, ngoài kia mất đúng chỗ ấy!
+ can | BONG.hong.nguong^cam=005 | Chào cả nhà, tớ là Bông! Trường tớ có tấm sơ đồ cũ rất lạ: *tẩy cái gì trên giấy*, cái đó ngoài đời biến mất.
+# vd
+BBC-007 trung | N19.vui.dua^cam=007 BONG.vui | Thầy hiệu trưởng nhờ lớp tớ trực nhật: "Các em lau tấm sơ đồ này giúp thầy, *nhẹ tay thôi nhé*." Tớ thấy có vết lem ở cổng. Lem thì phải tẩy chứ!
+ can | BONG.nghi.viet^cam=005 | Xoẹt xoẹt. Sạch bong! Tớ thổi vụn tẩy, phù! Ngoài sân có tiếng bác bảo vệ: "Ơ hay, *trời hôm nay thoáng thế*?"
+BBC-004 trung | N20.nghi.gio BONG.nguong | Cái cổng trường biến mất. Bác bảo vệ đứng canh... khoảng không: "Dừng lại! *Xuất trình thẻ!*" Mấy bạn đi vòng qua bên cạnh.
+ | COM.cuoi.di | Cốm thì vẫn lịch sự *gõ cửa vào không khí*: "Cháu chào bác ạ!" Bác gật đầu: "Mời cháu vào."
+BBC-007 trung | TEO.long.gio^cam=005 DUY.lac | Tèo thấy hay quá, giật lấy cục tẩy: "Cho tớ thử một nét thôi!" Tèo chọn ngay *phòng nhạc*. Xoẹt!
+# rac
+BBC-004 rong! | N18.ha@0 COM.ha.gio@-.8 MIT.ha.gio@.8 | Dàn đồng ca ba mươi bạn đang hát, bỗng *đứng giữa trời*! Gió thổi bay hết bản nhạc! Mà nốt cao đang dở, không ai dám dừng! ~TT-092@.2:-6 !!MẤT PHÒNG NHẠC!
+ can | N18.nguong.gio | Cô giáo vẫn vẫy đũa: "Các em... cứ coi như *biểu diễn ngoài trời* đi!"
+BBC-007 trung | DUY.so.gio TEO.nguong | Duy can: "Đừng tẩy nữa! Cậu vừa quệt tay áo vào *cầu thang* kìa!" Trên tầng hai, bốn lớp mở cửa ra, nhìn xuống, rồi đóng cửa lại.
+ trung | THAY.nghi.gio BONG.so | Thầy Nghiêm gọi vọng xuống: "Ai cho tôi mượn *cái dây thừng*?" Giọng thầy bình tĩnh lắm. Thầy còn vắt sẵn cà vạt ra lan can rồi.
+ | MIT.nghi.nghieng | Em Mít đứng dưới hỏi: "Thầy ơi, thầy *tập làm người nhện* ạ?" Thầy im lặng một lúc: "Ừ. Thầy tập."
+ trung | BI.meu.gio BONG.lac | Em Bi hớt hải: "Chị ơi! *Nhà vệ sinh* đâu rồi chị?" Tớ nhìn sơ đồ. Có một vết tròn tròn, hình cái khuỷu tay Tèo. Trời ơi!
+ can! | BI.so.nhao | "Em *không đợi được đâu*!" !!KHẨN CẤP!
+ trung | N22.nghi.gio TEO.ha | Căng tin thì mới mất một nửa. Bác bán phở đứng đúng chỗ còn lại, bán *nửa bát*. Tèo tái mặt. Giờ thì Tèo mới thấy sợ thật.
+ | N22.nguong.gio | Bác bảo: "Nửa kia có *thịt bò*, bác đang tìm. Cháu ăn tạm nửa có hành nhé."
+# nguy
+BBC-007 trung! | N19.vui.gio BONG.so | Bộp bộp bộp! Tiếng giày thầy hiệu trưởng: "Mười phút nữa có *đoàn khách tới tham quan* trường mình đấy!" ~BAT-055@.2 !!10 PHÚT NỮA!
+ can | BONG.roi.viet^cam=004 | Tớ vội lấy bút chì vẽ lại cái cổng. Tay run, nét méo. Ngoài kia mọc lên một cái cổng... *hình củ khoai*. Không được rồi!
+ can | TEO.khoc.cui | Tèo ngồi bệt xuống: "Tại tớ... Tớ tưởng *xóa đi thì vẽ lại* là xong."
+# nghi
+BBC-007 can+ | BONG.suy | Tớ cúi xuống an ủi Tèo thì thấy trong đống *vụn tẩy* có cái gì lấp lánh. Bé xíu. Một cái... tay nắm cửa?
+ can | BONG.long.gio "KHÔNG_MẤT_ĐI_ĐÂU!"@0,-.2/2.35 | Tất cả vẫn còn đây! *Nằm hết trong vụn tẩy!*
+# giai
+ trung | BONG.hao.nhat DUY.vui.nhat | Cả hội bò ra sàn, nhặt từng mẩu. Đây là cái cửa sổ. Đây là *bậc cầu thang thứ bảy*. Đây là cây đàn. Ai hắt xì là hỏng hết đấy!
+ | BONG.nghi.nhat | Có mẩu nhỏ quá, phải dùng *kính lúp của Duy*. Nhìn kỹ thấy trong đó còn cả cái chậu cây, vẫn đang nở hoa.
+ trung | COM.vui.viet TEO.nghi.nhat | Bọn tớ xếp vụn về đúng chỗ trên sơ đồ, như chơi ghép hình. Tèo xếp *cẩn thận nhất*, lưỡi thè cả ra ngoài.
+ | &73(.6>.05) | Rồi đặt quyển từ điển dày nhất lên, *ép xuống thật chặt*! Rầm! Phòng nhạc bật dậy! Cầu thang bật dậy! ~BAT-056@4 ~BAT-065@6
+ can! | BI.long.nhao | "*Nhà vệ sinh về rồi!*" Bi chạy như bay. Cả trường vỗ tay cho Bi. !!KỊP RỒI!
+BBC-004 rong | N20.vo.cuoi@-.8 BONG.hao.hong@0,-.2 COM.nhao.cuoi@.8 *36@0,-.5/.9*1.4 | Đoàn khách bước vào, khen: "Trường *ngăn nắp quá*!" Thầy hiệu trưởng cười rất tươi. Thầy đâu biết cái cổng còn ấm!
+ can | TEO.nguong.gat | Tèo giơ tay thề: "Từ nay, *cái gì của chung* thì tớ hỏi trước khi động vào."
+# ket
+BBC-001 trung | DUY.nghi.viet BONG.vui | Duy cầm danh sách, kiểm tra lần cuối: "Phòng nhạc, có. Cầu thang, có. Căng tin, có. *Phòng giám thị*... ơ?"
+ can | DUY.nghi.nghieng | "Phòng giám thị thì *không thấy vụn đâu* cả." Bọn tớ lật từng cái bàn. Không có. Tèo thì cứ kêu dép hôm nay... cộm cộm.
+ trung! | TEO.ha.nhat THAY.nghi.hong@.8 | Tèo nhấc dép lên. Dưới đế dép dính *một mẩu tẩy bé xíu*. Và ngay sau lưng Tèo, đứng sừng sững... là thầy Nghiêm! !!DÍNH Ở DÉP!
+ trung> | TEO.meu.di@-.6^di=.3 THAY.nghi.di@-1.1,-.3^di=-.1 | Từ hôm ấy, Tèo đi tới đâu, *phòng giám thị đi theo tới đó*.
+# chao
+ can | BONG.vay.cuoi | Trước khi tẩy cái gì, bạn nhớ *nghĩ một chút* nhé! Và nhớ xem đế dép nữa! Tạm biệt!
