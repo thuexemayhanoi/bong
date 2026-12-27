@@ -1,0 +1,45 @@
+tieude: Lỡ Tay Nén Cả Nhà Thành Một Tệp! Nhà To Bằng Hộp Diêm | Hoạt Hình Hài
+tap: 6
+mota: Bông chỉ định gửi ảnh nhà cho bà xem, ai ngờ bấm nhầm "Nén cả thư mục Nhà". Căn nhà co lại bằng hộp diêm, bà mở tệp hai lần, thế là có tới hai ngôi nhà và hai ông bố!
+tukhoa: nén file, giải nén, máy tính hài hước, hai ông bố, bấm nhầm nút
+ghim: Bạn từng bấm nhầm nút nào mà nhớ mãi không? 💾
+bia: NÉN NHẦM/CẢ NHÀ!
+# mo
+BBC-018 can! | BONG.ha.giat | Chết rồi! Tớ vừa bấm một cái, và cả ngôi nhà của tớ... *bé bằng hộp diêm*! !!BẤM NHẦM!
+ | &6(0>.5) | Rẹt rẹt rẹt! Mái nhà gấp lại, tường gấp lại, *kéo khóa cái roẹt*. Xong! Một cái hộp ghi chữ "Nhà chấm zíp". ~BAT-037@.3
+ | BONG.nguong.gai | Chào cả nhà, tớ là Bông! Tớ xin thề, tớ chỉ định *gửi ảnh nhà* cho bà ngoại xem thôi mà!
+BBC-003 | BONG.nguong.dt | Trên màn hình có hai nút nằm sát nhau. Một nút là "Gửi ảnh". Nút kia là "*Nén cả thư mục Nhà*". Và ngón tay tớ thì... hơi mập. ~BAT-049@6
+# vd
+BBC-018 can | BONG.ha^cam=028 | Tớ cầm ngôi nhà lên, áp vào tai. Bên trong có tiếng mẹ, nhỏ như tiếng muỗi: "*Đứa nào tắt điện đấy?*"
+ | BONG.so.lac | Rồi tiếng bố vọng ra: "Sao cái sofa nó nằm *trên đầu anh* thế này?" Tớ nói nhỏ: "Bố mẹ chờ con tí, con mở ra liền!"
+ can! | BONG.meu.dt | Nhưng mà khổ quá, máy tính của tớ lại *nằm trong nhà*. Mà nhà thì nằm trong hộp. Hộp thì nằm trên tay tớ!
+ | BONG.suy.gai | Chỉ còn một cách. Tớ gửi cái hộp cho người duy nhất có máy tính mà tớ biết. Đó là... *bà ngoại*.
+BBC-020 rong | N8.nghi.dt | Bà ngoại ở quê, mới học máy tính được hai tuần. Bà đeo kính, bấm chuột mạnh như *giã cua*. Cạch! Cạch! ~BAT-049@4 ~BAT-049@4.6
+ can | N8.long.gio | Bà gọi điện: "Bà nhận được rồi! Bà mở nhé! Người ta dặn muốn mở thì *bấm đúp*, bà bấm hai lần cho chắc!"
+# rac
+ can! | BONG.ha.lac | "Bà ơi, bấm đúp *là hai lần rồi* ạ!" Muộn rồi. Bà bấm đúp... hai lần. !!4 CÁI BẤM!
+ | &6(.5>1) | Bùm! Một ngôi nhà bung ra giữa vườn rau. Bùm! *Thêm một ngôi nhà nữa*, y hệt, bung ngay bên cạnh! ~BAT-040@.4 ~BAT-040@2.6
+BBC-020 trung | BO.ha.gio@-.5 BO.ha.gio@.5 | Từ cửa sổ nhà bên trái, bố tớ thò đầu ra: "Ai gọi đấy?" Từ cửa sổ nhà bên phải, bố tớ *cũng thò đầu ra*: "Ai gọi đấy?"
+ can | BO.nghi.chi@-.45 BO.nghi.chi@.45 | Hai ông bố nhìn nhau. Hai ông cùng chỉ: "Ơ, ông kia *mặc áo của tôi*!" !!HAI BỐ!
+ | ME.gian.hong@-.5 ME.gian.hong@.5 | Hai mẹ cùng chống nạnh, cùng hỏi: "Bát đĩa hôm qua *ai chưa rửa*?" Hai bố cùng chỉ sang nhau: "Ông kia!"
+ rong | BI.cuoi.chay@-.9^di=.5 BI.cuoi.chay@.9^di=-.5 | Hai thằng Bi thì khoái lắm. Chúng nó chơi *oẳn tù tì*. Ra búa, búa. Ra kéo, kéo. Ra bao, bao. Hòa tám mươi sáu lần liên tiếp!
+ | N8.cuoi.vo | Bà ngoại thì mừng ra mặt: "Ôi, đông vui quá! Để bà luộc *hai nồi khoai*!" Cả hai bố cùng hô: "Nhiều muối nhé mẹ!"
+# nguy
+ trung! | BONG.so.giat | Đúng lúc ấy, điện thoại tớ rung lên: "Cảnh báo! Có *hai bản trùng nhau*. Sau năm phút, máy sẽ tự xóa một bản!" ~BAT-051@.2 !!XÓA MỘT BẢN?
+ can | BONG.meu | Xóa một bản? Lỡ nó xóa *nhầm bản thật* thì sao? Tớ phải tìm ra nhà thật, mà hai nhà giống nhau đến từng vết nứt!
+ | BO.gio.vui@-.5 BO.gio.vui@.5 | Tớ hỏi: "Ai là bố thật?" Hai bố cùng giơ tay. Tớ hỏi: "Ai hứa mua xe đạp cho con?" Hai bố cùng *bỏ tay xuống*.
+# nghi
+BBC-020 can+ | BONG.suy | Tớ nghĩ đi. Có thứ gì trong nhà tớ mà máy tính *không chép nổi* không nhỉ? Một thứ thật là lộn xộn...
+ can | BONG.long.gio "ĐÔI_DÉP!"@0,-.2/2.35 | Đôi dép! Sáng nay tớ đi vội, xỏ *dép cọc cạch*. Một chiếc đang dưới chân tớ, thì trong nhà thật phải thiếu đúng chiếc ấy!
+# giai
+ trung> | BONG.chay@-1^di=.8 | Tớ chạy vào nhà bên trái. Kệ dép ngay ngắn, đủ đôi đủ cặp, thơm phức. *Giả!* Nhà tớ làm gì gọn thế!
+ can | BONG.cuoi.gio | Tớ chạy sang nhà bên phải. Dép chất như núi, thiếu một chiếc xanh, thừa một chiếc tất. *Đúng nhà mình rồi!* !!NHÀ THẬT!
+ | BONG.hao.dt N8.vui | Tớ nhờ bà kéo khóa nhà bên trái lại, gửi trả về máy. Roẹt! Ông bố thừa còn kịp vẫy tay: "Nhớ *rửa bát* nhé!" ~BAT-037@4
+ rong | BO.om.cuoi@-.7 ME.vui.vo@.1,-.2 BI.nhao.cuoi@.8 *36@0,-.6/.9*1.5 | Cả nhà thật ôm nhau, một bố, một mẹ, một Bi. Bố bảo: "May quá, suýt nữa bố phải *chia đôi tiền lương*."
+# ket
+BBC-020 | N8.nghi.dt BONG.vui | Tớ thở phào, dặn bà: "Bà ơi, từ giờ bà đừng bấm gì nữa nhé!" Bà gật đầu: "Ừ. Mà còn *một cái tệp bé tí* này là gì thế cháu?"
+ can! | BONG.ha.lac | Khoan, bà ơi, đừng... Cạch! Cạch! ~BAT-049@2 ~BAT-049@2.5
+ trung | %1@0 BONG.ha@-.8,-.2 | Phụt! Một con mèo Mướp *ngồi chễm chệ* trên bàn. À, thì ra lúc nãy mình quên mất con mèo. Thôi, thế là đủ cả nhà. ~BAT-080@4
+ rong! | %1@-.9,-.1 %1@-.3,-.4 %1@.3,0 %1@.9,-.3 | Nhưng rồi từ trong máy tính, một giọng nói vang lên: "*Đang giải nén bốn mươi bảy con còn lại.*" !!47 CON?
+# chao
+ can | BONG.vay.cuoi^cam=061 | Nếu có hai bản của bạn, bạn sẽ bắt bản kia làm việc gì? Tớ thì bắt nó đi *rửa bát*! Kể cho Bông nghe nhé!

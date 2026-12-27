@@ -1,0 +1,44 @@
+tieude: Con Ma Nhát Gan Nhất Lâu Đài! Càng Dọa Càng Bé | Hoạt Hình Hài
+tap: 9
+mota: Ma ở lâu đài này cứ làm ai giật mình là lại nhỏ đi một nửa, phải có người vỗ tay thì mới lớn lại. Nó dọa Bông, dọa Bi, dọa cả con mèo, và giờ chỉ còn bằng hạt đậu!
+tukhoa: con ma dễ thương, lâu đài ma, ma tập dọa, ảo thuật vui, cổ tích hài hước
+ghim: Bạn sợ ma, hay ma sợ bạn? 👻
+bia: MA TẬP DỌA/BÉ TÍ!
+# mo
+BBC-037 trung! | %17@.5^to BONG.ha.giat@-.5 | "HÙ!" Á! Một con ma nhảy ra dọa tớ! Nhưng mà... khoan đã. Sao nó *bé lại* thế kia? !!HÙ!
+ | &9(0>.5) | Tớ hét một tiếng, con ma nhỏ đi một nửa. Từ to bằng cái tủ, giờ chỉ còn *bằng cái ghế*!
+ | BONG.hong.cuoi | Chào cả nhà, tớ là Bông! Lâu đài này có một luật rất lạ: con ma nào làm người khác *giật mình* thì sẽ nhỏ đi một nửa. Còn được *vỗ tay* thì lớn lại.
+ can | %17 | Con ma ấy tên là Hù. Hù mới đi làm được ba ngày, đang *thử việc*. Mục tiêu của Hù là dọa đủ mười người thì được nhận chính thức.
+# vd
+BBC-037 trung | %17@.5^lo BONG.nguong.gai@-.4 | Hù mếu máo: "Tại bạn hét to quá! Bạn *giật mình khẽ khẽ* thôi có được không?" Tớ áy náy ghê, tớ bảo: "Xin lỗi, để tớ tập."
+ | BI.vui.di@-.9^di=-.2 | Đúng lúc ấy em Bi đi tới, tay cầm cây kem, miệng hát nghêu ngao. Mắt Hù *sáng rực lên*. Cơ hội đây rồi!
+ trung! | %17@.6*.6^to BI.ha.giat@-.4 | "HÙ!" Bi giật bắn, cây kem bay lên trời, rơi *úp lên đầu tượng đá*. Phụt! Hù nhỏ còn bằng cái cốc. ~BAT-041@4.2 !!BÉ NỮA!
+ can | BI.khoc | Bi không khóc vì ma. Bi khóc vì *cây kem*. Hù nghe thế tự ái lắm.
+# rac
+BBC-037 trung | %17@0*.35^lo BONG.nghi.nghieng@-.8,-.2 | Giờ thì Hù bé đến mức phải *trèo lên hộp diêm* mới nhìn thấy mặt tớ. Nó chống nạnh: "Tôi vẫn đáng sợ lắm nhé!"
+ | %17@.5*.35^lo %1@-.4 | Con mèo Mướp đi ngang. Hù lấy hết sức, bay vòng ra sau lưng, hét to nhất có thể: "*hù*..." Nghe như *tiếng muỗi*. ~BAT-012@5:-12
+ can! | %1^run | Thế mà Mướp cũng giật mình! Tại vì nó đang định hắt xì. Hắt... *XÌ!* Hù bay vèo qua cửa sổ, vòng một vòng rồi quay về. ~BAT-062@4.5 !!HẮT XÌ!
+ can | BONG.ha.nhat | Tớ bò ra sàn tìm. Đâu rồi? Hù đâu rồi? À đây, ngay cạnh *hạt đậu xanh*. Khoan... cái nào là Hù, cái nào là đậu?
+ | N32.nghi.hong BONG.nguong | Bà tiên quản lý lâu đài bước ra, cầm sổ chấm công: "Ma tập sự Hù đâu? Hôm nay dọa được mấy người?" Tớ xòe tay: "Dạ... *ba người*, một mèo ạ."
+ can | N32.chan.lac | Bà đeo kính lúp, nhìn hạt đậu biết khóc: "Trời ơi, ma gì mà *bỏ vừa lọ tăm*! Tối nay khách tới đầy sân, lấy ai mà dọa?"
+# nguy
+BBC-040 rong | N20.vui.di@-.9^di=.2 N18.vui.di@.9^di=.3 N24.vui@0,-.5 | Khách đã xếp hàng ngoài cổng rồi! Ai cũng mua vé xem *con ma khổng lồ* in trên áp phích, cao bốn mét!
+BBC-037 can! | BONG.so.giat | Nếu Hù dọa thêm một người nữa thôi, nó sẽ nhỏ bằng hạt bụi, rồi *biến mất luôn*! Không được! !!NGUY RỒI!
+ | %17@0*.3^lo BONG.meu@-.8,-.2 | Hù sụt sịt: "Hay tôi đi làm nghề khác. Làm *cúc áo* chẳng hạn." Nghe mà thương đứt ruột.
+# nghi
+ can+ | BONG.suy | Khoan nào. Giật mình thì nhỏ đi. Vỗ tay thì lớn lên. Vậy ai bắt con ma cứ phải *đi dọa người ta* nhỉ?
+ can | BONG.long.gio "ẢO_THUẬT!"@0,-.2/2.35 | Muốn người ta vỗ tay, thì phải làm cho người ta *vui* chứ! Hù ơi, cậu có biết *làm ảo thuật* không?
+# giai
+ trung | %17@.4*.45^lo BONG.hao.vay^cam=023@-.5 | Tớ đưa Hù cái khăn tay. Mà Hù thì bẩm sinh đã biết *tàng hình*, biết bay, biết đi xuyên tường. Trời ơi, ảo thuật gia trời sinh còn gì!
+BBC-035 rong | %17@0*.5^lo N20.vui@-.9,.3 N18.vui@.9,.3 | Màn kéo lên. Khách nín thở. Hù bé xíu bay ra, trùm khăn lên người. Một, hai, ba... *khăn rơi xuống*, Hù biến đâu mất! ~BAT-039@5
+ can | N20.ha.lac %17@.7,.1*.4^nang | Bác bảo vệ gãi đầu, sờ lên mũ. Hù đang *ngồi trên mũ* bác, vẫy tay chào khán giả!
+ rong! | N20.vo.cuoi@-.8 N18.vo.cuoi@.8 %17@0,.1^to *36@0,-.6/.9*1.4 | Cả hội trường vỗ tay rầm rầm! Phụt! Hù to bằng cái cốc. Vỗ tay nữa! Bằng cái ghế. Vỗ nữa! *Bằng cái tủ*! !!LỚN RỒI!
+ | &9(.5>1) | Hù rút từ tai em Bi ra một *cây kem mới tinh*. Bi vỗ tay to nhất, vỗ đến đỏ cả hai bàn tay.
+ can | N32.long.vo | Bà tiên lau nước mắt, đóng dấu cái bộp vào sổ: "*Nhận chính thức!* Chức vụ: Ma... giải trí!"
+# ket
+BBC-035 trung | %17@0*1.2^lo BONG.vo.cuoi@-.9 BI.vo.cuoi@.9 | Hù xúc động lắm. Bây giờ nó to gần bốn mét, y như trên áp phích. Nó bay ra giữa sân khấu, *cúi chào thật sâu*.
+ can! | MIT.ha.giat | Đúng lúc ấy, em Mít đi vệ sinh, vừa mới quay lại. Mít nhìn lên, hét toáng: "*MA KÌA!*" ~BAT-067@3.6 !!MA KÌA!
+ rong! | N20.ha.giat@-.8 N18.ha.giat@.8 BONG.ha@0,-.4 | Cả hội trường giật mình cùng một lúc! Hai trăm người! *Phụt phụt phụt phụt phụt!* ~BAT-041@2.5 ~BAT-041@3 ~BAT-041@3.5
+ can | %17@0*.25^lo =BDC-020@0,-.15*1.6 | Trong chiếc mũ ảo thuật, có tiếng ai bé xíu: "Cho tôi xin... *một tràng pháo tay nữa* ạ."
+# chao
+BBC-037 can | BONG.vo.cuoi | Nào, bạn ơi, vỗ tay giúp Hù với! Vỗ thật to vào nhé! Ai vỗ rồi thì ghi chữ "*Bộp bộp*" ở dưới cho Bông biết!

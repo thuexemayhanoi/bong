@@ -1,0 +1,43 @@
+tieude: Thang Máy Chỉ Biết Đi Ngang! Bấm Lên Tầng, Trượt Sang Tiệm Bánh | Hoạt Hình
+tap: 7
+mota: Thang máy phố Bông chỉ chạy ngang và dừng đúng bên cạnh thứ gì gọi nó. Bông muốn lên thư viện trả sách mà thang cứ chở sang tiệm bánh mì. Làm sao để một cái thang đi ngang biết leo tầng?
+tukhoa: thang máy, tòa nhà kỳ lạ, thư viện, bánh mì, phố kỳ quặc
+ghim: Nếu thang máy nhà bạn đi ngang, bạn muốn nó dừng ở đâu đầu tiên? 🥖
+bia: THANG MÁY/ĐI NGANG!
+# mo
+BBC-013 can | BONG.vui.chi | Tớ bấm nút *lên tầng ba*. Cửa đóng lại. Ting! Cửa mở ra. Và tớ đang đứng... giữa *tiệm bánh mì*! ~BAT-049@2 !!ỦA?
+ | &7(0>.6) | Vâng, thang máy ở phố tớ không đi lên, cũng chẳng đi xuống. Nó *đi ngang*! Vèo một cái, qua ba cái cửa!
+ | BONG.hong.cuoi | Chào cả nhà, tớ là Bông! Tòa nhà phố tớ có luật rất lạ: thang máy chỉ chạy ngang, rồi dừng lại *ngay bên cạnh thứ gì vừa gọi nó*.
+# vd
+BBC-027 | N23.cuoi.vay^cam=032 BONG.nguong | Chú bánh mì chìa ra ổ bánh nóng hổi: "Cháu ăn pa-tê không?" "Dạ không, cháu lên *thư viện trả sách* ạ." Chú gật gù: "Thế thêm trứng nhé!"
+ can | BONG.nguong.lac^cam=032 | Năm phút sau, tớ quay lại thang máy, tay ôm chồng sách, miệng ngậm *ổ bánh mì hai trứng*.
+BBC-013 trung | BONG.gian.chi | Tớ bấm lại, thật mạnh: "Thư viện! Tầng ba! *Đi lên*!" Thang máy kêu ro ro, nghĩ ngợi một lúc. ~BAT-034@3
+BBC-022 trung> | =BSC-055@0,0*1.6 BONG.roi@-.8 | Ting! Cửa mở. Trước mặt tớ là... một *chậu cây*. Cái cây có một chiếc lá đung đưa, chạm đúng vào nút gọi. Nó gọi thang!
+ can | BONG.chan | Tớ hỏi cái cây: "Bạn lên tầng mấy?" Nó *không trả lời*. Đúng là đồ cây cối!
+# rac
+BBC-022 trung | BO.hong.vui BONG.ha | Bố tớ ở tầng hai cũng đang đợi thang. Bố bấm nút, thang chạy *ngang qua mặt bố*, vèo, rồi dừng ở nhà bên cạnh.
+ can | BO.ha.giat | Bố đuổi theo. Thang chạy tiếp. Bố chạy sang trái, nó sang phải. Bố nấp sau cột, nó *thò cửa ra ngó*! !!Ú ÒA!
+BBC-004 rong! | N20.coi.hong@.6 | Dưới sân, bác bảo vệ thổi còi gọi khách để xe cho gọn. Tuýt! Thang máy nghe có người gọi, liền *phóng thẳng ra sân*! ~BAT-058@3 !!TUÝT!
+ | &7(.2>.9) | Nó dừng ngay trước mặt bác, ting, *mở cửa mời*. Bác bảo vệ giật mình rơi cả còi: "Tôi gọi cái xe đạp cơ mà!" ~BAT-049@2
+ trung | BA.nghi.om@-.5 BONG.nguong@.5 | Rồi bà bán rau rao: "Ai mua rau không?" Thang tưởng gọi mình, *chạy ra chợ*. Con chó sủa, thang chạy tới chuồng chó. Có đứa bé khóc nhè, thang chạy tới... *đưa cái khăn*.
+ can | BONG.roi.nga | Tớ ngồi trong thang, đi hết *mười bốn chỗ*. Tớ biết cả nhà ai đang luộc trứng. Chỉ có thư viện là chưa thấy đâu!
+# nguy
+BBC-013 can! | BONG.so.giat^cam=002 | Tớ nhìn đồng hồ. Còn *mười phút* nữa là thư viện đóng cửa! Trả sách muộn là cô thủ thư phạt đọc... *từ điển*. Cả quyển! ~TT-155@.3:-10
+ trung | BONG.meu ONG.chan | Đi thang bộ à? Cầu thang bộ tòa nhà này đang *đi vắng*. Nó sang phố bên thăm cầu thang cuốn từ hôm qua rồi.
+ can | BONG.gian.gio | Tớ đứng dưới sân, ngửa cổ nhìn lên tầng ba mà tức. Nó ở ngay kia! *Ngay trên đầu* tớ kia kìa!
+# nghi
+BBC-013 can+ | BONG.suy | Bình tĩnh. Thang này không biết lên. Nhưng nó luôn chạy tới *bên cạnh thứ gọi nó*. Vậy nếu thứ gọi nó cứ... cao dần, cao dần lên thì sao?
+ can | BONG.long.gio "XE_ĐẨY!"@0,-.2/2.35 | À! Tớ không cần lên tầng. Tớ chỉ cần *cái nút lên tầng*!
+# giai
+BBC-004 trung | BONG.hao.day =BSC-044@.6,.1 | Tớ mượn chiếc xe đẩy của chú bánh mì, tháo cái chuông gọi thang, *buộc chặt lên xe*. Rồi tớ nhìn ra con dốc dành cho xe lăn, chạy vòng quanh tòa nhà.
+ rong> | =BSC-044@-.8^di=.8 BONG.day@-1.2,-.1^di=.4 | Tớ đẩy xe lên dốc một đoạn. Kính coong! Thang máy *bám theo*. Đẩy một đoạn nữa. Kính coong! Thang lại bám theo! ~BAT-049@3 ~BAT-049@6
+ can | BONG.cuoi.gio | Tầng một. Tầng hai. Nó đi ngang thôi, nhưng mà là *đi ngang... chéo chéo lên*! !!LÊN RỒI!
+ | BO.cuoi.vo@-.5 N20.cuoi.vo@.5 | Bố với bác bảo vệ chạy ra đẩy phụ. Cả phố ngó qua cửa sổ, hô: "Hai ba, *đẩy*! Hai ba, *đẩy*!"
+BBC-012 rong | BONG.nhao.cuoi *36@0,-.5/.9*1.4 | Ting! Cửa mở. Sách, sách, toàn là sách. *Thư viện đây rồi!* Còn đúng một phút! ~BAT-049@.1
+ | N18.vui.gat BONG.dua.hao | Tớ đặt chồng sách lên bàn, thở hổn hển. Cô thủ thư mỉm cười: "Đúng giờ lắm! Em đi *bằng gì* mà mồ hôi nhễ nhại thế?" "Dạ, bằng thang máy ạ!"
+# ket
+ can | BONG.vui.vo | Mọi chuyện thế là êm đẹp. Tớ ngồi xuống, mở quyển truyện mới, thở một cái thật dài. Yên tĩnh quá, *thích quá*.
+ trung! | N23.cuoi.vay^cam=032 BONG.ha.giat | Ting! Cửa thang lại mở. Chú bánh mì thò đầu vào, gọi oang oang: "Bông ơi! Cháu đặt bánh *giao tận kệ sách* à?" ~BAT-049@.1 !!BÁNH MÌ ĐÂY!
+ can | N18.nghi.hong BONG.nguong.lui | Cả thư viện quay lại. Cô thủ thư đẩy kính, rút ra một quyển sách dày bằng *viên gạch*. Trời ơi... từ điển!
+# chao
+ can | BONG.vay.cuoi | Đố bạn biết trong từ điển chữ gì dài nhất? Trả lời giúp Bông với, tớ mới đọc tới *chữ A* thôi! Hẹn gặp bạn ở tập sau!

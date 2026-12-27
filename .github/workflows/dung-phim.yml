@@ -23,7 +23,7 @@ jobs:
           P
       - id: giong
         uses: actions/cache@v4
-        with: {path: ~/.vieneu-tts, key: "giong-${{ hashFiles('cong-cu/vieneu/scripts/requirements.lock', 'cong-cu/vieneu/scripts/fetch_models.py') }}"}
+        with: {path: "~/.vieneu-tts\n~/.local/share/uv", key: "giong2-${{ hashFiles('cong-cu/vieneu/scripts/requirements.lock', 'cong-cu/vieneu/scripts/fetch_models.py') }}"}
       - if: steps.giong.outputs.cache-hit != 'true'
         run: sudo apt-get update -q && sudo apt-get install -yq ffmpeg >/dev/null && pip install -q uv && sh cong-cu/vieneu/scripts/install.sh --precision both --with-asr --asr-model small
   dung:
@@ -36,7 +36,7 @@ jobs:
       - uses: actions/setup-node@v4
         with: {node-version: 22}
       - uses: actions/cache/restore@v4
-        with: {path: ~/.vieneu-tts, key: "giong-${{ hashFiles('cong-cu/vieneu/scripts/requirements.lock', 'cong-cu/vieneu/scripts/fetch_models.py') }}", fail-on-cache-miss: true}
+        with: {path: "~/.vieneu-tts\n~/.local/share/uv", key: "giong2-${{ hashFiles('cong-cu/vieneu/scripts/requirements.lock', 'cong-cu/vieneu/scripts/fetch_models.py') }}", fail-on-cache-miss: true}
       - run: sudo apt-get update -q && sudo apt-get install -yq ffmpeg >/dev/null && (cd tai-san/kho && npm ci --silent) && mkdir -p ~/pw && cd ~/pw && npm init -y >/dev/null && PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 npm i --silent playwright
       - name: Dựng tập ${{ matrix.tap }}
         env: {PHIM: 'phim/tap-${{ matrix.tap }}', TAP: '${{ matrix.tap }}'}

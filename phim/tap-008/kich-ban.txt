@@ -1,0 +1,44 @@
+tieude: Sút Trượt Là Bóng Nhân Đôi! Trận Cầu Loạn Nhất Phố | Hoạt Hình Hài
+tap: 8
+mota: Ở sân bóng này, mỗi cú sút trượt khung thành sẽ làm quả bóng tách ra làm hai. Một thành hai, hai thành bốn, bốn thành tám... Thủ môn chỉ có hai tay, Bông phải làm sao để dọn hết bóng?
+tukhoa: bóng đá hài hước, sút trượt, thủ môn, trận bóng học sinh, đá bóng
+ghim: Đội bạn có ai chuyên sút lên trời không? Gắn tên bạn ấy vào đây! ⚽
+bia: SÚT TRƯỢT/X2 BÓNG!
+# mo
+BBC-008 trung! | TEO:22.da.ha | Tèo chạy đà. Tèo vung chân. Tèo sút! Và... *trượt*! Bụp! Quả bóng tách làm hai! ~BAT-040@4 !!X2!
+ | &8(0>.7) | Hai quả. Bốn quả. *Tám quả*! Khoan, dừng lại, đừng sút nữa!
+ | BONG:013.hong.cuoi | Chào cả nhà, tớ là Bông! Sân bóng phố tớ có một luật rất lạ: cứ mỗi cú sút *trượt khỏi khung thành*, quả bóng sẽ tách thành hai.
+ | TEO:22.hao.hong BONG:013.nguong | Bình thường thì không sao. Nhưng hôm nay, tiền đạo của đội tớ là Tèo. Mà Tèo thì... nói sao nhỉ... *sút rất nhiệt tình*.
+# vd
+BBC-008 trung | N27.coi.vui | Trọng tài thổi còi. Trận chung kết giữa đội Ngõ Trên và đội *Ngõ Dưới* bắt đầu! Một quả bóng, hai mươi hai cái chân. ~BAT-058@.2
+ can | TEO:22.chay.cuoi | Tèo có bóng! Tèo lừa qua một người, lừa qua hai người, lừa qua... *cột cờ góc*. Đẹp quá!
+ trung! | TEO:22.da =BDC-046@.6,.2*1.4^nang | Tèo sút! Bóng bay lên trời, chạm con chim sẻ, *quay về hỏi đường*. Trượt! Một thành hai. ~BAT-040@4
+ | N14.ha.lac TEO:22.nguong | Đội trưởng ôm đầu: "Tèo ơi, khung thành ở *đằng kia* cơ mà!" Tèo gãi đầu: "Tại gió!" Trời hôm ấy lặng như tờ.
+# rac
+BBC-008 rong | TEO:22.da@-.7 DUY:thao.da@.1,-.3 N14.da@.8 | Hai quả thì hai người cùng sút. Trượt cả hai! Thành bốn. Bốn người cùng sút. *Trượt sạch*! Thành tám! ~BAT-040@2 ~BAT-040@5
+ can | DUY:thao.suy.gio | Duy mê toán, đứng giữa sân tính nhẩm: "Cứ đà này, trượt mười lần nữa là được... *tám nghìn một trăm chín mươi hai quả*!" !!8192 QUẢ!
+ trung | N15.so.om | Tội nhất là thủ môn. Hai tay ôm được hai quả, cằm kẹp một quả, *nách kẹp một quả*. Còn bốn quả lăn lông lốc giữa hai chân.
+ can! | MIT.cuoi.vo | Khán giả thì loạn hết cả lên. Người giơ bảng ba không. Người giơ bảng *bảy tám phần*. Em Mít giơ luôn cái đĩa.
+ | N27.roi.coi | Trọng tài chạy theo quả này, quay lại đuổi quả kia, chóng mặt quá, *rút thẻ vàng* phạt... chính quả bóng. ~BAT-058@4
+ rong! | BONG:013.chay.so@-.6 COM:thao.chay.ha@.6 =BDC-046@0,.4^nhay =BDC-046@.4,.7^nhay =BDC-046@-.4,.6^nhay | Bóng lăn vào lều nước. Bóng chui vào *nồi chè* của cô bán nước. Bóng tranh ghế với ban giám khảo! Đi một bước là vấp một quả!
+ can | TEO:22.nguong.gio | Tèo vẫn hăng: "Để tớ sút lại! Lần này *chắc ăn*!" Cả hai đội cùng hét: "ĐỪNG!" !!ĐỪNG!!!
+# nguy
+BBC-008 trung! | N14.so.chi BONG:013.so | Nhưng luật là luật. Trận chỉ kết thúc khi *trên sân không còn quả bóng nào*! Mà bây giờ đã có ba mươi hai quả rồi!
+ can | BONG:013.meu | Trời bắt đầu tối. Mẹ tớ đứng ngoài rào gọi: "Bông ơi, về ăn cơm!" Không xong trận này thì cả ngõ *ngủ ngoài sân* mất!
+# nghi
+ can+ | BONG:013.suy | Tớ ngồi lên một quả bóng mà nghĩ. Sút xa thì trượt. Trượt thì nhân đôi. Vậy còn bóng *vào lưới* thì sao nhỉ?
+ | BONG:013.nghi.chi =BDC-046@.7,.2*1.3 | Tớ lấy tay đẩy nhẹ một quả qua vạch vôi. Bóng chạm lưới. Bụp! Nó *biến mất*! ~BAT-023@4
+ can | BONG:013.long.gio "ĐỪNG_SÚT!"@0,-.2/2.35 | Ra rồi! Mình *đừng sút* nữa. Mình *chuyền*!
+# giai
+ trung | BONG:013.chi.hao N14.gat TEO:22.nghieng | Tớ gọi cả hai đội lại: "Đứng thành từng cặp! Chuyền thật ngắn, thật nhẹ, tới sát khung thành rồi *đẩy vào như ru em bé*!"
+ rong> | COM:thao.da.vui@-.7 DUY:thao.da.vui@.7 =BDC-046@-.5,.2^di=.5 | Cốm chuyền cho Duy. Duy chuyền cho Cốm. Nhẹ nào, nhẹ nào. *Vào!* Bụp, mất một quả! ~BAT-023@5
+ | N14.da.cuoi N15.vo.cuoi | Ngõ Trên chuyền cho Ngõ Dưới. Ngõ Dưới chuyền cho Ngõ Trên. Giờ thì chẳng ai nhớ mình *đội nào* nữa. Ba mươi. Hai mươi. Mười. Năm!
+ can | TEO:22.long.gat | Còn hai quả cuối. Ai cũng nhìn Tèo. Tèo nuốt nước bọt, nhắm mắt, *đẩy bằng mũi giày*, khẽ như gõ cửa.
+ trung! | TEO:22.nhao.cuoi *36@0,-.4/.9*1.5 | Vào! Bụp! Tèo ghi bàn rồi! *Bàn thắng đầu tiên trong đời Tèo!* Còn đúng một quả! !!VÀO!!!
+ rong | BONG:013.vo.cuoi@-.8 N14.nhao.cuoi@0,-.3 COM:thao.nhao.cuoi@.8 | Cả hai đội khiêng Tèo lên vai, hò hét ầm ĩ. Mẹ tớ ngoài rào cũng vỗ tay, tay kia vẫn *cầm cái muôi*.
+# ket
+BBC-008 | N27.coi.cuoi BONG:013.vui | Tớ đẩy nhẹ quả cuối cùng tới sát vạch. Trọng tài đưa còi lên miệng: "Chuẩn bị... *hết trận*!" ~BAT-058@4
+ can! | N24.cuoi.da | Đúng lúc ấy, một bác dự bị ngồi từ đầu trận tới giờ, chưa được đá phút nào, chạy vụt vào: "*Cho tôi sút một quả!*" !!KHÔNGGG!
+ rong! | =BDC-046@-.8,.2^nhay =BDC-046@-.3,-.2^nhay =BDC-046@.2,.3^nhay =BDC-046@.7,0^nhay BONG:013.nga.meu@0,-.7 | Trượt! Bụp! Bụp! Bụp! Quả bóng bay ra tận ao, dội vào cây dừa, rồi quay lại sân... *cả một đàn*! ~BAT-040@.4 ~BAT-040@1 ~BAT-040@1.6
+# chao
+ can | BONG:013.vay.nguong | Thôi, tối nay tớ xin phép mang cơm ra sân ăn. Bạn nào sút chuẩn thì *ra giúp Bông một tay* nhé! À quên, một chân!
