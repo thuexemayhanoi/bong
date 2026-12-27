@@ -1,6 +1,8 @@
 // Sân khấu một cảnh: dựng bối cảnh, người, đồ, cơ chế, hiệu ứng theo phim.json rồi vẽ khung tại giây t.
 import * as K from '../tai-san/kho/kho.js';import {PX} from '../tai-san/kho/pho-xa.js';import {TRANGPHUC,vaiMac} from '../tai-san/kho/dan-vai.js';
 const {L,vai,NG,BC,SV,BLU,H,dien,mon}=K,{THREE,gop,kep,tron,em,nay}=L,s=Math.sin,P=Math.PI,D=P/180;
+// đồ thêm riêng cho phim, ngoài 75 đạo cụ gốc
+import {DO} from '../tai-san/kho/do-vat.js';DO['BDC-901']='t .022,1,.022,8 @0,.3,0 #go;k .2,.34,12,.05 @0,0,0 #nghe;t .07,.09,.06,10 @0,.3,0 #gach;b .06:no:.16 @0,.42,.07 #gach';
 const TENPX={'PX-1':'Phố nhà ống','PX-2':'Phố nhà ống ban đêm','PX-3':'Phố nhà ống dãy khác','PX-4':'Làng quê mái ngói'};
 // chỗ đứng [x,y,z] và phần che trước mặt cần ẩn, cho bối cảnh mà chỗ tự tính không hợp
 export const NEO={'BBC-005':[0,0,.75],'BBC-039':[0,0,1.6],'PX-1':[0,0,3.6],'PX-2':[0,0,3.6],'PX-3':[0,0,3.6],'PX-4':[1.25,0,2.2],'BBC-001':[.35,0,2.6],'BBC-017':[-1.1,0,1.3],'BBC-047':[.15,0,2.2],'BBC-035':[0,0,2.9]};

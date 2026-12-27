@@ -1,0 +1,47 @@
+tieude: Cầm Bản Đồ Dựng Đứng, Mặt Đất Chạy Lên Tường! | Bông Đại Tỷ
+tap: 50
+mota: Trên hành tinh này, mặt đất luôn chạy theo người cầm bản đồ. Bông cầm dựng đứng là cả nhà đi trên tường, Bi lật ngược là ghế treo lên trời, còn bố đặt bản đồ cạnh nồi canh!
+tukhoa: bản đồ, trọng lực, hành tinh lạ, phi hành gia nhí, khám phá vũ trụ
+ghim: Bạn thích đi trên tường hay đi trên trần nhà hơn? 🗺️
+bia: MẶT ĐẤT/CHẠY LÊN TƯỜNG!
+# mo
+BBC-043 can | BONG:017.ha.chi | Bạn đang thấy tớ đứng thẳng đúng không? Không phải đâu! Tớ đang *đứng trên tường*! Cái sàn vừa chạy lên đây! !!ĐỨNG TRÊN TƯỜNG!
+ | &50(0>.6) | Tớ chỉ mới cầm tấm bản đồ *dựng đứng* lên xem cho rõ, thế là cả mặt đất dựng theo!
+ can | BONG:017.hong.nguong^cam=007 | Chào cả nhà, tớ là Bông! Hành tinh này có luật rất lạ: mặt đất nằm ở đâu là do *người cầm bản đồ* quyết định.
+# vd
+BBC-043 trung | N38.vui.dua BONG:017.vui | Bác hướng dẫn viên sao Hỏa đưa bản đồ cho tớ, dặn rất kỹ: "Cầm *nằm ngang* nhé cháu, như bưng bát canh." Tớ gật đầu. Dễ mà!
+ can | BONG:017.nghi.nghieng^cam=007 | Nhưng chữ thì nhỏ xíu. Tớ đưa lên sát mắt đọc. Ầm! Cả nhà tớ *trượt sang một bên*, đáp lên vách núi! ~BAT-056@5
+ trung | BO:vutru.ha.nga ME:vutru.gian.hong | Bố nằm dài trên vách: "Bông ơi, bố đang *ngắm hoàng hôn*, hay hoàng hôn đang ngắm bố?" Mẹ thì hỏi: "Cái giỏ cơm của tôi đâu?"
+ trung! | BI:vutru.cuoi.nhao BONG:017.so | Em Bi giật lấy: "Cho em xem với!" Bi *lật ngược* bản đồ lại. Ầm ầm! Trời xuống dưới, đất lên trên! ~BAT-056@6 !!LỘN NGƯỢC!
+# rac
+BBC-043 can | BONG:017.ha.vo | Tớ treo lủng lẳng trên trần thế giới. Tóc tớ chổng ngược. Từ trên... à không, từ dưới này nhìn lên, *mây ở ngay chân tớ*.
+ trung | TEO:vutru.roi =BDC-036@.8,.1*1.2 | Tèo thì đang uống sữa. Sữa *chảy ngược lên mũi*. Tèo hắt xì một cái, thành trận mưa trân châu.
+ trung | ONG:vutru.vui.di BA:vutru.nghi | Ông nội thì thích: "Tốt cho lưng lắm!" Ông đi tới đi lui trên trần. Bà nhìn lên: "Ông ơi, *ông đánh rơi hàm răng giả* kìa." Nó rơi... lên trời.
+ can | DUY:vutru.suy.gio | Duy tính: "Nếu xoay bản đồ *bốn mươi lăm độ* thì mình sẽ sống trong một cái cầu trượt." Đừng ai cho Duy mượn bản đồ nhé.
+ can | COM:vutru.nguong.gio | Cốm thì đang chải tóc. Bên trái chải xuống, bên phải *chải lên*. Cốm soi gương, thấy mình thành hai bạn khác nhau.
+ trung | ME:vutru.vui.gio BO:vutru.long | Tới giờ cơm. Mẹ giữ bản đồ thật phẳng. Bình yên rồi! Bố múc bát canh, rồi tiện tay đặt tấm bản đồ... *dựa vào nồi*.
+ can! | BO:vutru.so.lui =BDC-072@.5,.4*1.8 | Nước canh *đứng thẳng lên như bức tường*! Bố nhìn canh. Canh nhìn bố. Rồi canh ngả về phía bố. ~BAT-061@6 !!CANH ĐỨNG!
+ can | BO:vutru.chan | Mẹ hỏi: "Canh có vừa không anh?" Bố vuốt mặt: "Dạ... *vừa hết cả người* ạ."
+ | BI:vutru.nghi.gio | Bi giơ bát ra trước mặt bố hứng: "Bố đứng yên, con *xin thêm tí nước canh*."
+# nguy
+BBC-043 trung! | BI:vutru.so.vay BONG:017.so | Rồi gió nổi lên! Tấm bản đồ *bay khỏi tay Bi*, xoay tít trên không! Mặt đất cũng xoay tít theo! ~TT-092@.1:-6 !!BẢN ĐỒ BAY!
+ rong | BO:vutru.ha^xoay=1@-.8 ME:vutru.so@0,-.3^nang TEO:vutru.roi@.8^xoay=-1 | Trên thành dưới, trái thành phải! Cả nhà lăn lông lốc như *quần áo trong máy giặt*! Tàu vũ trụ cũng bắt đầu trượt về phía vực!
+ | N38.so.gio | Bác hướng dẫn viên trôi ngang qua, vẫn lịch sự: "Bên tay trái quý khách là... à không, *bên tay trên*..."
+ can | BI:vutru.khoc.om | Bi bám chặt lấy chân tớ, mếu máo: "Chị ơi, em chỉ muốn *đất nằm yên ở dưới* thôi..."
+# nghi
+BBC-043 can+ | BONG:017.suy | Phải bắt cho nó nằm yên. Mà tay người thì lúc nào cũng lắc. Bà tớ bưng nước đầy cốc mà không sánh, vì bà đặt nó lên...
+ can | BONG:017.long.gio "ĐẶT_LÊN_KHAY!"@0,-.2/2.35 | *Cái khay!* Một cái giá đỡ, có vạch ngang!
+# giai
+ trung | BONG:017.hao.nhao ME:vutru.gio | Mẹ ném cho tớ cái khay cơm. Tớ nhảy lên, tóm được tấm bản đồ, úp nó xuống khay, *ép thật phẳng*! ~BAT-055@6
+ can | BONG:017.nghi.cat^cam=010 | Tớ lấy thước kẻ, buộc sợi dây có hòn sỏi ở dưới. Sỏi chỉ thẳng xuống thì *khay đang ngang*. Lệch một tí là thấy ngay!
+ | &50(.6>.05) | Từ từ thôi... Đừng xoay nhanh... *Chậm như rót nước sôi*... Mặt đất hạ xuống, hạ xuống, rồi nằm êm dưới chân cả nhà! ~BAT-065@8
+ can! | BI:vutru.long.gio | Bi thử giậm chân một cái. Cứng! Giậm hai cái. *Vẫn ở dưới!* Bi ôm chầm lấy mặt đất, hôn một cái. !!ĐẤT Ở DƯỚI!
+ rong | N38.vo.cuoi@-.8 BONG:017.hao.hong@0,-.2 BO:vutru.nhao.cuoi@.8 *36@0,-.6/.9*1.4 | Bác hướng dẫn viên vỗ tay rầm rầm! "Từ trước tới giờ, *chưa ai nghĩ ra cái khay*! Khách nào về cũng bị sưng trán!"
+ can | BONG:017.cuoi.gat | Hóa ra người dẫn đường không cần đi nhanh. Chỉ cần *vững tay*, là cả nhà yên tâm.
+# ket
+BBC-043 trung | BO:vutru.vui.nhat BONG:017.vui | Cả nhà lên tàu, thắt dây an toàn. Bố khen: "Tấm bản đồ này hay thật, để bố *gấp lại, cất vào túi quần* làm kỷ niệm nhé."
+ can! | BONG:017.ha.lac | Gấp lại? Bỏ vào túi quần? Rồi bố *ngồi lên nó*?! !!BỐ, KHOAN!
+ trung | BONG:017.nghi.dua BO:vutru.nguong | Tớ vội đẩy cái khay về phía bố: "*Để yên đây, bố ạ!* Bố cứ bưng như thế này tới khi về nhà!"
+ can | BO:vutru.meu^cam=030 | Thế là bố bưng cái khay suốt *bốn mươi triệu cây số*. Không dám hắt xì.
+# chao
+ can | BONG:017.vay.cuoi | Bạn thử bưng một cốc nước đi quanh nhà mà *không đổ giọt nào* xem! Làm được thì xin làm người cầm bản đồ cho Bông nhé!

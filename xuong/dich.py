@@ -2,7 +2,7 @@
 Chưa có giọng: ra loi.txt và phim.json với giờ ước lượng. Có giong.flac + giong.json: canh từng cảnh theo giọng thật, ra thêm phu-de.srt, seo.json.
 Cú pháp: xuong/README.md. Cách gộp cụm đọc và canh chữ theo quãng lặng lấy từ xưởng của kênh Bi (cùng chủ), phần còn lại viết riêng cho Bông."""
 import json, math, pathlib, re, sys
-G = pathlib.Path(__file__).resolve().parent.parent; K = G / 'tai-san'; DM = {d['ma']: d['ten'] for d in json.loads((K / 'danh-muc.json').read_text('utf8'))}; FPS = 24
+G = pathlib.Path(__file__).resolve().parent.parent; K = G / 'tai-san'; DM = {d['ma']: d['ten'] for d in json.loads((K / 'danh-muc.json').read_text('utf8'))} | {'BDC-901': 'Cái chổi'}; FPS = 24
 js = lambda f, a: (lambda s: set(re.findall(r"(?:^|[,{]\s*)'([^']+)':", s[s.index(a):s.index('\n};', s.index(a)) if '\n};' in s[s.index(a):] and a != 'BIEUCAM={' else s.index('};', s.index(a))], re.M)))((K / 'kho' / f).read_text('utf8'))
 DIEN, MAT = js('dien.js', 'DONGTAC={'), js('nguoi.js', 'BIEUCAM={')
 VAI = dict(BONG=1, BI=2, ME=3, BO=4, ONG=5, BA=6, ONGN=7, BAN=8, COM=9, TEO=10, DUY=11, MIT=12, THAY=17, CO=18, HT=19, BV=20)

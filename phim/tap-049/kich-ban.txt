@@ -1,0 +1,46 @@
+tieude: Xin Thần Đèn Điều Ước Phải Lấy Số Thứ Tự! | Hoạt Hình Hài
+tap: 49
+mota: Thần đèn giờ làm việc theo phiếu. Bông cầm số 8 mà thần mới phục vụ số 2. Người ước cái ghế, người ước cả phòng khách, sảnh chờ chật kín ghế! Bao giờ mới tới lượt Bông?
+tukhoa: thần đèn, điều ước, xếp hàng, lấy số thứ tự, cổ tích hài hước
+ghim: Nếu tới lượt bạn, bạn ước điều gì? Lấy số đi nào! 🧞
+bia: ƯỚC PHẢI/LẤY SỐ!
+# mo
+BBC-038 can | BONG.chan.ngoi^cam=027 | Tớ gặp được thần đèn thật rồi! Thần bảo tớ có một điều ước... *mời lấy số, ngồi chờ*. Tớ số tám. Thần mới tới số hai! !!SỐ 8?!
+ | &49(0>.5) | Cái đèn thần nhả ra phiếu, kêu tính tong, còn có cả *bảng điện tử*. Y như phòng khám răng!
+ can | BONG.hong.nguong | Chào cả nhà, tớ là Bông! Vương quốc cổ tích có luật mới: thần đèn chỉ thực hiện điều ước *theo đúng số ghi trên phiếu*.
+# vd
+BBC-038 trung | N33.nghi.gio N32.vui | "Mời khách số hai!" Bà tiên bước lên, đấm lưng: "Ta đứng mỏi chân quá, ước có *một cái ghế*." Phụt! Có ghế. Bà ngồi xuống, thở phào. ~BAT-039@8
+ trung | N33.nghi.gio N34.gio.hao | "Mời số ba!" Nhà vua thấy bà có ghế, liền ước: "Trẫm muốn ghế *dài hơn*!" Phụt! Một cái ghế dài ba mét, đẩy tớ sát vào tường. ~BAT-039@7
+ can! | N35.vui.gio | "Số bốn!" Ông quan thấy vua có ghế dài, bèn ước *cả bộ phòng khách*! Sofa, bàn trà, tivi, thêm cái thảm hình con hổ! !!CẢ BỘ?!
+ can | BONG.ha.nghieng | Tớ bây giờ ngồi giữa cái tủ và cái đèn cây, đầu gối đụng vào cằm. Mà tớ thì *chỉ muốn ước được về nhà*, trước giờ cơm tối.
+# rac
+BBC-038 trung | N36.vui.dua N33.chan | "Số năm!" Anh lính ước có một cái *bánh mì*. Cả phòng nhìn anh ghen tị. "Sao mình không nghĩ ra nhỉ?" Ai cũng đòi đổi điều ước.
+ trung | N34.gian.gio N35.lac.hong | Vua đòi đổi. Quan đòi đổi. Thần lắc đầu, chỉ lên tấm biển: "Điều ước đã dùng, *miễn đổi trả*. Cần hóa đơn mời sang cửa số hai."
+ can | N33.chan.dt | Đúng lúc ấy, thần nhìn đồng hồ, treo biển: "*Nghỉ trưa*." Rồi thần chui tọt vào đèn, đóng nắp. Trong đèn vọng ra tiếng ngáy.
+ can! | BONG.meu.gai | Tớ gõ gõ vào đèn. Bên trong nói ra: "Nếu quý khách muốn đánh thức thần, *xin bấm phím một*." Đèn này có phím nào đâu! ~BAT-032@1 !!PHÍM NÀO?
+ | N32.nhay.gio | Bà tiên rỉ tai: "Cháu nói nhỏ là có *mùi phở* xem." Trong đèn ngừng ngáy ngay lập tức. Rồi lại ngáy tiếp.
+ trung | %11@.5*1.3 BONG.nghi@-.6 | Có bạn cáo mon men lại gần: "Em ơi, anh có phiếu số sáu, đổi lấy *cái nơ* nhé?" Tớ nhìn kỹ. Số sáu... vẽ bằng bút chì, lại còn viết ngược.
+ can | BONG.gian.hong | "Đây là *số chín* mà anh cầm lộn!" Cáo nhìn lại phiếu, đỏ mặt: "Ờ nhỉ, hèn gì chờ từ hôm qua."
+ | N34.meu.gio BONG.nguong | Vua ngồi xuống cạnh tớ, thì thầm: "Cháu này, trẫm ở nhà *có ba mươi cái ghế rồi*. Trẫm cũng không hiểu sao trẫm lại ước thêm."
+ trung | N33.nghi.gio N32.meu | Hết giờ nghỉ. Thần gọi: "Số sáu!" Lại ước ghế. "Số bảy!" Cũng *ước ghế*! Vì chỗ này nhiều ghế quá, không ai còn chỗ mà ngồi! ~BAT-049@1
+# nguy
+BBC-038 trung! | N33.so.gio BONG.so | Sảnh chật cứng! Ghế chất lên ghế, *cao tới trần*! Đống ghế nghiêng đi, kẽo kẹt, kẽo kẹt! ~BAT-034@5 !!SẮP ĐỔ!
+ can | N33.meu | Thần nấp sau quầy: "Tôi *bảy trăm năm* nay toàn làm theo số. Ai ước gì tôi làm nấy, tôi có được ý kiến gì đâu!"
+ can | N32.nguong | Có một bạn thỏ con đứng nép ở góc, tay cầm số hai mươi mốt, *chân băng bó*. Vậy mà cái ghế nào cũng đã có người giữ.
+# nghi
+BBC-038 can+ | BONG.suy | Bảy người ước, bảy lần ra ghế. Thật ra cả phòng cần có *một thứ giống nhau*. Vậy sao phải làm bảy lần?
+ can | BONG.long.gio^cam=027 "GOM_LẠI!"@0,-.2/2.35 | Phải *gom lại*! Hỏi trước rồi hãy ước!
+# giai
+ trung | BONG.hao.viet N33.long | Tớ trèo lên quầy, vỗ tay: "Mọi người ơi! Ai cần *chỗ ngồi* giơ tay trái. Ai *đói* giơ tay phải. Ai cần gấp thì bước lên đây!"
+ trung | %7@.5*1.4 BONG.vui.gio@-.6 | Bạn thỏ đau chân *được lên đầu tiên*. Không ai cằn nhằn. Nhà vua còn bế bạn ấy lên ghế của mình.
+ | &49(.5>1) | Thần gộp phiếu lại, đóng dấu một cái: "Một điều ước *dùng chung*!" Đống ghế tan ra, xếp thành một bàn tiệc tròn, ai cũng có chỗ! ~BAT-040@6
+ can! | N33.cuoi.nhao | "Trời ơi, *một lần là xong*!" Thần reo lên. "Bảy trăm năm qua sao không ai nói với tôi!" !!MỘT LẦN XONG!
+ rong | N34.cuoi.vo@-.8 BONG.hao.cui@0,-.2 N36.vo.cuoi@.8 *36@0,-.6/.9*1.4 | Vua, quan, lính, cáo, thỏ ngồi chung mâm. Bánh mì của anh lính *chia làm tám*. Ngon nhất vương quốc!
+# ket
+BBC-038 trung | N33.vui.gio BONG.long.nhao | "Và bây giờ, mời khách... *số tám*!" Đến lượt tớ rồi! Tớ chạy lên, đưa phiếu bằng cả hai tay. ~BAT-049@2
+ | N35.cuoi.vay N32.vay | Cả phòng vẫy tay: "Tạm biệt Bông nhé! *Về mạnh giỏi*!" Vua còn gói cho tớ nửa ổ bánh mì.
+ can | BONG.long.gio | "Thưa thần, con ước được *về nhà ăn cơm tối* ạ!" Thần gật gù, đóng dấu cộp một cái, rồi rút ra... một tờ phiếu khác.
+ can! | BONG.ha.nhat^cam=027 | *Số chín*?! !!SỐ 9?!
+ trung | N33.nguong.gai BONG.nghi | Thần gãi đầu: "Điều ước xong rồi. Cái này là số để *xếp hàng chờ chuyến về*. Phòng chờ bên kia nhé. Có... rất nhiều ghế."
+# chao
+ can | BONG.vay.cuoi^cam=027 | Trong lúc Bông chờ, bạn viết điều ước của mình ra đây đi! Nhớ *lấy số* trước nhé! Tính tong!

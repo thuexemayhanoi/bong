@@ -1,0 +1,45 @@
+tieude: Ảnh Lớp Hiện Ra 42 Chiếc Nơ Có Răng! | Bông Đại Tỷ
+tap: 46
+mota: Bộ lọc làm đẹp chọn món nổi bật nhất làm gương mặt cho cả nhóm. Bông đeo nơ, thế là cả lớp thành 42 chiếc nơ biết cười. Tháo nơ ra thì lại thành 42 cái răng khểnh của Tèo!
+tukhoa: ảnh lớp, bộ lọc làm đẹp, chụp ảnh kỷ yếu, máy ảnh, bạn cùng lớp
+ghim: Nếu cả lớp mang gương mặt bạn, chuyện gì sẽ xảy ra? 📸
+bia: 42 CHIẾC NƠ/CÓ RĂNG!
+# mo
+BBC-001 can | BONG.ha.chi | Đây là ảnh lớp tớ. Bạn nhìn kỹ nhé: bốn mươi hai người, mà không có *cái mặt* nào. Chỉ có bốn mươi hai chiếc nơ... có răng! !!NƠ CÓ RĂNG?
+ | &46(0>.6) | Chiếc nào cũng *cười tươi rói*, xếp hàng ngay ngắn. Nhìn vừa dễ thương, vừa muốn chạy!
+ can | BONG.hong.nguong | Chào cả nhà, tớ là Bông! Trường tớ mua máy ảnh mới, có bộ lọc làm đẹp rất lạ: nó lấy *món nổi bật nhất* làm gương mặt cho cả nhóm.
+# vd
+BBC-004 trung | N30:xanh.vui.gio^cam=062 BONG.hao | Hôm nay chụp ảnh lớp. Chú thợ ảnh hô: "Cười lên nào!" Tớ chỉnh lại cái nơ cho thật thẳng. Tách! Và *cái nơ của tớ* được máy chọn. ~BAT-049@7
+ can | N18.ha.lui | Cô giáo cầm ảnh lên, tìm xem ai là ai. Cô chỉ vào một chiếc nơ: "Đây là em Cốm?" Cốm lắc đầu: "Dạ không, em là *chiếc nơ bên cạnh* ạ."
+ trung | BONG.nghi.gio TEO.cuoi | Tớ bảo: "Dễ mà, để tớ *tháo nơ ra*!" Tớ cất nơ vào túi. Chụp lại nhé. Một, hai, ba... Tách! ~BAT-049@6
+ can! | TEO.ha.gai | Bây giờ thì cả lớp có chung... *cái răng khểnh của Tèo*! Bốn mươi hai cái răng, to bằng cánh cửa, đứng khoác vai nhau! !!RĂNG KHỂNH!
+# rac
+BBC-004 trung | TEO.hao.hong COM.meu | Tèo thì sướng lắm: "Thế là tớ thành *người mẫu* rồi!" Cốm thì suýt khóc: "Mẹ tớ mà thấy ảnh này, mẹ cho tớ đi nha sĩ mất!"
+ trung | DUY.suy.gio BONG.chan | Duy đề nghị Tèo ngậm miệng lại. Tèo ngậm. Tách! Máy chọn ngay *cặp kính của Duy*. Cả lớp thành bốn mươi hai cặp kính, nhìn chằm chằm.
+ can | DUY.nguong.gai | Duy cất kính đi. Tách! Lần này ảnh nhòe hết. Không phải tại máy. Tại vì bấm máy là *Duy*, mà Duy không đeo kính.
+ trung | MIT.vui.nhao BI.cuoi | Em Mít chạy ngang qua, tay cầm *cây kem*. Tách! Bốn mươi hai cây kem, đang chảy. Ai xem ảnh cũng tự nhiên đói bụng.
+ trung! | THAY.gian.gio N30:xanh.so | Thầy Nghiêm ra: "Dừng lại! Không chụp nữa!" Thầy giơ tay che ống kính. Mà chú thợ ảnh thì lỡ... *bấm rồi*. Tách! ~BAT-049@7
+ can | THAY.ha.gai | Cả lớp thành bốn mươi hai cái *ngón tay cái*, cái nào cũng đeo kính, mặt nghiêm nghị. Thầy nhìn ảnh, thầy nhìn ngón tay thầy, thầy không nói gì. !!NGÓN CÁI!
+ | COM.cuoi.gio DUY.nghi | Cốm thì thào với Duy: "Thầy giơ tay mà trông *đẹp trai hơn ngày thường* cậu nhỉ?"
+BBC-014 trung | ME.nghi.gio BONG.nguong | Tối về, mẹ xem thử: "Con đứng chỗ nào?" Dạ, con là ngón cái *hàng thứ hai, từ trái sang*. Mẹ gật gù: "Ừ, trông cũng ngoan."
+# nguy
+BBC-004 trung! | N19.vui.gio N30:xanh.so | Sáng hôm sau, thầy hiệu trưởng báo: "Trưa nay ảnh *in lên tấm bảng to* trước cổng trường, cho cả phường xem!" Còn đúng một tiếng! !!CÒN 1 TIẾNG!
+ can | N30:xanh.khoc | Chú thợ ảnh ôm máy: "Chú chụp *tám mươi kiểu* rồi! Có kiểu cả lớp thành cái quạt trần. Có kiểu cả lớp thành con ruồi bay ngang!"
+ can | COM.meu.om | Cốm nói nhỏ: "Tớ cũng muốn được *thấy mặt mình* một lần..." Nghe thương ghê. Bốn mươi hai bạn, mà máy thì chỉ thấy có một thứ.
+# nghi
+BBC-004 can+ | BONG.suy | Máy nhìn cả nhóm thì chọn một món nổi nhất. Vậy nếu nó *không nhìn thấy cả nhóm*, mà nhìn từng người một thì sao?
+ can | BONG.long.gio^cam=008 "MỖI_BẠN_MỘT_Ô!"@0,-.2/2.35 | Giống tờ giấy ô ly! *Mỗi bạn một ô!*
+# giai
+ trung | BONG.hao.cat DUY.vui.viet | Tớ lấy tờ giấy to, cắt thành *bốn mươi hai cái cửa sổ* nhỏ. Duy đo, Cốm dán, Tèo... Tèo giữ giấy bằng bụng.
+ trung | BONG.vui.keo N30:xanh.nghi^cam=062 | Tớ che tờ giấy trước ống kính, cả lớp đứng vào, *mỗi mặt một ô*. Ai cũng thò đầu ra như búp bê trong hộp.
+ | &46(.6>.05) | Máy ngẩn ra. Nó lấy nét ô thứ nhất. Rồi ô thứ hai. Rồi ô thứ ba... Từng chiếc nơ, *từng chiếc một, biến lại thành mặt người*! ~BAT-065@6
+ can! | COM.long.gio | "Mặt tớ kìa!" Cốm chỉ vào ảnh, mắt long lanh. Bên cạnh là Tèo cười hở răng khểnh, Duy đeo kính lệch. *Không ai giống ai cả!* !!MẶT TỚ KÌA!
+ rong | TEO.nhao.cuoi@-.8 BONG.hao.vo@0,-.2 COM.vo.cuoi@.8 *36@0,-.6/.9*1.4 | Cả sân trường reo hò! Đẹp nhất là vì *mỗi người một kiểu*. Có ai cần phải giống cái nơ của tớ đâu!
+ can | N30:xanh.cuoi.vo | Chú thợ ảnh thở phào, lau mồ hôi: "Từ giờ chú đi đâu cũng mang theo *tờ giấy thủng* này!"
+# ket
+BBC-004 trung | N19.cuoi.gio BONG.nghi | Ảnh treo lên bảng. Mọi người trầm trồ. Bỗng thầy hiệu trưởng nheo mắt: "Sao *góc dưới bên phải* có một ô lạ thế?"
+ can | BONG.suy.nghieng | Ừ nhỉ? Lớp có bốn mươi mốt bạn đi học, *một bạn nghỉ ốm*. Vậy ô thứ bốn mươi hai... ai đứng vào?
+ trung | BONG.ha.chi@-.5 =BDC-901@.35,.1*1.3 | Là *cái chổi*! Cái chổi dựng ở góc lớp! Nó được chụp rất nét, rất nghiêm trang! !!CÁI CHỔI!
+ can | BONG.cuoi.nhat^cam=008 | Bên dưới, máy còn tự in một dòng chữ nhỏ: "Thành viên *có mặt đầy đủ nhất lớp*."
+# chao
+ can | BONG.vay.cuoi | Trong ảnh lớp bạn, ai là người cười tươi nhất? Kể cho Bông nghe nhé! Còn lớp tớ thì... *chổi* đang dẫn đầu!

@@ -1,0 +1,45 @@
+tieude: Ghế Công Viên Ôm Vừa Khít Cái Bụng Của Bố! | Hoạt Hình Hài
+tap: 47
+mota: Ghế đá công viên biết giữ chỗ bằng cách nở ra đúng hình người đặt. Bố đặt ghế có hốc ôm bụng, Bi đặt chỗ nằm chắn hết lối đi, còn chim sẻ có hốc bé bằng quả trứng!
+tukhoa: công viên, ghế đá, giữ chỗ, nhường chỗ, đi chơi cuối tuần
+ghim: Dáng ngồi của bạn trông như thế nào, tả cho Bông với! 🪑
+bia: GHẾ ÔM/BỤNG BỐ!
+# mo
+BBC-030 can | BONG.ha.chi | Cái ghế đá này có một cái hốc. Tròn. Sâu. Vừa đúng bằng... *cái bụng của bố tớ*! !!VỪA KHÍT!
+ | &47(0>.6) | Bố vừa đặt chỗ xong, ghế liền *nở ra đúng hình bố*. Không ai ngồi vừa chỗ ấy nữa!
+ can | BONG.hong.cuoi | Chào cả nhà, tớ là Bông! Công viên nhà tớ có cái ghế rất lạ: ai đặt chỗ trước, nó sẽ nở ra *đúng hình bóng người ấy*.
+# vd
+BBC-030 trung | BO.hao.ngoi^cam=030 BONG.vui | Bố tớ thích lắm. Bố rót chén trà, thả người xuống, cái bụng lọt tõm vào hốc. Bố thở ra một hơi: "*Ghế này hiểu bố nhất nhà*."
+ can | ME.nhay.hong | Mẹ đứng bên cạnh hỏi: "Thế còn tôi?" Bố ngồi thẳng dậy ngay: "À, ý anh là... *nhất công viên*."
+ trung | BI.vui.nhao BONG.nguong | Em Bi chạy tới: "Cho em đặt chỗ *nằm* nhé!" Bi nằm dài ra, tay chân dang như ngôi sao. Ghế cũng nở ra... như ngôi sao!
+ rong! | N20.gian.gio@-.8 BI.cuoi.nga@.2 | Ghế dài *chắn ngang cả lối đi*! Bác bảo vệ đi bộ thể dục, đi tới cái chân của ghế thì hết đường! !!HẾT ĐƯỜNG!
+# rac
+BBC-030 trung | %6@.4,.1/.5*1.5 BONG.long@-.6 | Rồi một bạn chim sẻ đậu xuống. Ghế suy nghĩ một chút, rồi nặn ra một cái hốc *bé bằng quả trứng*. Chim sẻ ngồi vào, lim dim mắt. ~BAT-083@2
+ trung | BA.vui.gio ONG.nghi | Bà nội đặt chỗ cho bà, cho cái làn đi chợ, cho con gà, cho *cả bà hàng xóm sắp tới*. Ghế nặn mãi, nặn tới toát mồ hôi.
+ can | ONG.suy.ngoi | Ông nội thì đặt chỗ kiểu đang ngồi *đánh cờ, tay chống cằm*. Tới lúc ông muốn đổi sang tay kia, ghế không cho. Ông phải chống tay phải suốt buổi.
+ trung | TEO.cuoi.gio COM:021.chan | Tèo đặt chỗ lúc đang ăn bánh mì. Từ đó ai ngồi vào cũng phải *há miệng ra* mới vừa. Cốm ngồi thử, một con ruồi bay vào thăm.
+ can! | DUY.roi.viet | Duy đếm: "Ghế có mười một cái hốc, *không cái nào giống cái nào*! Muốn ngồi phải mang theo... giấy khai sinh cái mông!" !!KHAI SINH MÔNG?
+ trung | BO.nguong.keo ME.gian | Mà tệ nhất là: bố uống trà no quá, bụng bố *to thêm một chút*. Bố đứng dậy không được nữa. Bố kẹt luôn trong ghế!
+ can | BO.meu.gat | Mẹ kéo tay. Tớ kéo chân. Bố thì thào: "Hay là... mang cả *cái ghế* về nhà mình?"
+ can | MIT.vui.om | Em Mít còn đặt chỗ cho cả *con búp bê*, cái hốc bé xinh, có chỗ gác hai cái chân tí tẹo.
+# nguy
+BBC-030 trung! | N20.roi.gio BONG.so | Chiều chủ nhật, cả phường kéo ra công viên hóng mát! Ba mươi người, mà ghế thì *toàn hốc của người khác*! Không ai ngồi được! !!KHÔNG CHỖ NGỒI!
+ can | BA.meu.om | Có một bà cụ đi chậm lắm, chống gậy, nhìn cái ghế: hốc này nhỏ quá, hốc kia lệch quá. Bà *đứng tựa vào gốc cây*, xoa đầu gối.
+ can | BONG.meu | Tớ nhìn mà áy náy ghê. Ghế của chung, mà đứa nào cũng *giành cho riêng mình* một cái khuôn.
+# nghi
+BBC-030 can+ | BONG.suy | Ghế nở theo cái hình mà nó thấy. Nó thấy một người, nó nặn chỗ cho một người. Vậy nếu nó thấy... *cả nhóm ngồi sát nhau*?
+ can | BONG.long.gio^cam=003 "VẼ_CẢ_NHÓM!"@0,-.2/2.35 | Mình sẽ *vẽ* cho nó xem! Vẽ tất cả mọi người!
+# giai
+ trung | BONG.hao.viet COM:021.vui.ngoi | Tớ lấy viên phấn, vẽ lên mặt đất trước ghế: ông, bà, bố, bà cụ, Tèo, Duy, Cốm... *vai sát vai, tay khoác tay*. Ai đi qua tớ cũng vẽ thêm vào.
+ | &47(.6>1) | Ghế nghiêng đầu nhìn hình vẽ. Rồi nó rùng mình một cái. Các hốc nối vào nhau, phẳng ra, dài ra, thành *một băng ghế cong thật êm*! ~BAT-042@6
+ can! | BO.ha.nhao | *Phụp!* Bố bật ra khỏi hốc như nút chai! Bố bay một vòng, đáp xuống ngay chỗ trống cạnh mẹ. ~BAT-060@.2 !!PHỤP!
+ trung | BONG.vui.gio BA.long.ngoi | Tớ mời bà cụ ngồi đầu tiên. Bà ngồi xuống, chân chạm đất, lưng tựa êm. Bà cười móm mém: "Chỗ này *vừa bà quá*."
+ rong | ONG.cuoi.vo@-.8 BONG.hao.hong@0,-.2 TEO.cuoi.vo@.8 *36@0,-.5/.9*1.4 | Ba mươi người ngồi một hàng, chuyền tay nhau đĩa hạt dưa. *Ngồi chung mà ai cũng vừa!* Chim sẻ thì đậu trên vai ông tớ, khỏi cần hốc.
+ can | N20.vui.gio | Bác bảo vệ treo cái biển mới: "Ghế này của *bất kỳ ai đang mỏi chân*."
+# ket
+BBC-030 trung | %1@.3*1.4 BONG.vui@-.6 | Hoàng hôn xuống, gió mát rượi. Mèo Mướp cũng lững thững đi ra, nhảy lên chỗ cuối cùng, cuộn tròn lại. Ngoan quá!
+ can | %1*1.6 | Rồi Mướp ngáp một cái. Mướp *duỗi chân trước*. Duỗi. Duỗi nữa. Mèo mà đã duỗi thì... bạn biết rồi đấy. ~BAT-080@1
+ can! | BONG.ha.giat | Ghế thấy vậy, cũng *duỗi theo*! Ầm ầm ầm! ~BAT-056@4 !!DUỖI RA!
+ rong> | BO.ha@-.7^di=.8 BA.cuoi@-1.1,-.2^di=.3 | Ghế dài ra tận bờ hồ, vượt qua hồ, tới *gốc cây bên kia*! Ba mươi người trôi đi vèo vèo. Bà cụ giơ gậy lên reo: "Cho bà *đi vòng nữa*!"
+# chao
+ can | BONG.vay.cuoi | Hôm nay bạn đã nhường chỗ cho ai chưa? Kể Bông nghe nhé! Còn bây giờ tớ phải qua *bên kia hồ* đón bố!

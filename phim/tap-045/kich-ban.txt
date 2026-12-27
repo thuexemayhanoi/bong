@@ -21,7 +21,7 @@ BBC-021 trung! | %6@.1,.1/.3*2 BONG.ha@-.7 | Rồi tới chuyến bay chở hàn
  trung | BO.nguong.gai ME.gian | Bố định lấy cái quần đùi. Một con sẻ chặn lại: "Xin lỗi, đây là *đài kiểm soát không lưu*." Bố đành mặc quần ngủ đi làm.
 BBC-022 trung | N20.gian.gio BONG.nguong | Hàng xóm kêu ca. Bác bảo vệ tầng dưới gõ cửa: "Nhà cháu mở sân bay mà *không xin phép* à? Vụn bánh rơi trúng cốc trà của bác!"
 BBC-021 can | BONG.roi.chay | Tớ xua: "Xùy xùy!" Chúng nó cất cánh, lượn một vòng rồi... *hạ cánh tiếp*. Tớ vừa tạo thêm bốn mươi chuyến bay nữa!
- can | DUY.long.gio^cam=047 | Duy mang ống nhòm sang, ngồi ghi giờ bay: "Chuyến hai mốt trễ bốn phút, lý do: *mải ngắm con sâu*."
+ can | DUY.long.gio | Duy mang ống nhòm sang, ngồi ghi giờ bay: "Chuyến hai mốt trễ bốn phút, lý do: *mải ngắm con sâu*."
 # nguy
 BBC-021 trung! | %6@.6,.1/1.4*1.6^lo BONG.so@-.6 | Trời nổi gió. Mây đen kéo tới! Hai mươi chuyến trên trời chao đảo, cánh ướt sũng. Có *mấy bạn sẻ con* mới tập bay hôm qua! ~TT-083@.2:-6 !!THỜI TIẾT XẤU!
  can | BONG.meu | Đường băng thì *tắc cứng*, đầy hạt kê với cơ trưởng béo. Không hạ cánh được thì các bạn ấy ngã mất!

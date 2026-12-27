@@ -1,0 +1,47 @@
+tieude: Trọng Tài Có Ba Cái Còi, Thổi Nhầm Là Đứng Hình! | Bông Đại Tỷ
+tap: 48
+mota: Còi thứ nhất dừng người, còi thứ hai dừng bóng, còi thứ ba dừng mọi thứ mặc áo kẻ sọc. Mà trọng tài thì mặc áo gì? Đoán xem ông có tự làm mình đứng hình không!
+tukhoa: bóng đá, trọng tài, còi, sân cỏ, thi đấu
+ghim: Nếu có cái còi dừng được mọi thứ, bạn sẽ thổi lúc nào? 😮
+bia: BA CÁI CÒI/ĐỨNG HÌNH!
+# mo
+BBC-008 trung! | TEO:22.ha.lac BONG:013.so | Tuýt! Tèo đang chạy thì *đứng khựng lại*, một chân trên không! Mà quả bóng thì vẫn lăn! ~BAT-058@.1 !!ĐỨNG HÌNH!
+ | &48(0>.6) | Trọng tài có *ba cái còi*. Mỗi cái dừng một thứ khác nhau. Và ông thì... rất hay quên!
+ can | BONG:013.hong.nguong | Chào cả nhà, tớ là Bông! Giải bóng đá hôm nay luật rất lạ: còi một *dừng người*, còi hai *dừng bóng*, còi ba dừng mọi thứ mặc áo kẻ sọc.
+# vd
+BBC-008 trung | N27.hao.coi BONG:013.vui | Phút thứ năm, Tèo bị ngã. Trọng tài định dừng trận cho Tèo nghỉ. Ông lục túi, lấy đại một cái. Tuýt! ~BAT-058@6
+ can | BONG:013.lac.ha | Hai mươi hai cầu thủ *đứng như tượng*. Tớ đang há miệng gọi Cốm, thế là há luôn. Một con chuồn chuồn bay qua, đậu lên mũi tớ.
+ rong | =BDC-046@0,0*2^di=.8 TEO:22.nga@-.7 | Quả bóng thì chẳng ai cản. Nó lăn, lăn, lăn thong thả... *vào lưới*! Một không! Không ai được ăn mừng, vì không ai nhúc nhích được! ~BAT-043@1:-6 !!1 – 0!
+ can | COM.nguong.gio | Kiến bò lên giày Cốm, đi dạo một vòng, *leo lên tới đầu gối*. Cốm nhột lắm rồi mà không gãi được!
+ trung | N27.nguong.gai N15.lac | Trọng tài gãi đầu: "Ơ, nhầm. Cái này là còi dừng người." Ông đút còi vào túi, lấy cái khác. *Tuýt!* ~BAT-058@6
+# rac
+BBC-008 trung | =BDC-046@.1,0/1.5*2 COM.nhao.ha@-.6 | Bây giờ người chạy được, mà *quả bóng treo giữa trời*! Cốm nhảy lên với. Tèo nhảy. Cả hai đội xếp hàng nhảy như ếch.
+ can | TEO:22.nhao.roi | Tèo bảo: "Để tớ!" Tèo lấy đà, bật cao, *đánh đầu*! Cốp! Bóng không nhúc nhích. Tèo thì có. ~BAT-032@5 !!CỐP!
+ trung | N15.long.gio DUY.suy | Bạn thủ môn Kha ung dung nằm xuống bãi cỏ: "Bao giờ nó rơi thì *gọi tớ dậy*." Bốn phút sau bạn ấy ngáy thật.
+ can | N16.cuoi.gio | Bạn bình luận viên cũng cạn chuyện để nói: "Thưa quý vị, quả bóng vẫn đang... *ở đó*. Vâng. Một quả bóng rất kiên định."
+ | BA.vui.gio | Bà tớ ngồi trên khán đài gợi ý: "Mấy đứa thử *gọi tên nó* xem!" Cả sân đồng thanh: "Bóng ơi! Xuống ăn cơm!" Bóng không đói.
+ trung | N27.roi.gio BONG:013.lac | Trọng tài toát mồ hôi. Còn một cái còi cuối cùng. Tớ hét: "Khoan đã bác ơi, *bác nhìn xuống áo bác* đi!" Mà ông thổi mất rồi.
+ can! | N27.ha.coi | Tuýt! Còi ba dừng mọi thứ mặc áo kẻ sọc. Áo ông... *kẻ sọc*! Ông đứng im, má phồng, miệng chu ra như con cá! ~BAT-058@.1 !!TỰ DỪNG MÌNH!
+ trung | ONG.cuoi.chi BA.cuoi.vo | Khán giả cười nghiêng ngả. Có người còn chạy xuống *chụp ảnh chung* với trọng tài. Ông chớp mắt được, mà không cãi được.
+ rong | TEO:22.roi.chay@-.8^di=.8 COM.ha.chay@.7^di=-.5 | Sân cỏ loạn xạ! Không còi, không luật! Tèo ôm bóng... à không, *bóng vẫn treo*. Tèo ôm cột gôn chạy.
+ | DUY.so.viet | Duy cố ghi biên bản: "Phút mười chín: trọng tài *bị trọng tài* phạt."
+# nguy
+BBC-008 can! | BONG:013.so.gio | Trời sắp mưa! Mà trọng tài thì đứng đó, *không ô, không áo mưa*! Không ai biết cách bật ông lên lại! ~TT-083@.3:-8 !!SẮP MƯA!
+ can | N27.meu | Mắt ông nhìn tớ, chớp chớp ba cái, như muốn nói: "*Cứu bác với, bác mỏi miệng quá.*"
+ can | BONG:013.meu.nhat^cam=047 | Ba cái còi nằm lăn trên cỏ, *giống nhau như đúc*. Cái nào với cái nào? Thổi nhầm phát nữa thì đến khán giả cũng đứng hình mất!
+# nghi
+ can+ | BONG:013.suy^cam=047 | Thổi *ra* thì nó dừng. Vậy muốn nó chạy lại thì... tớ nhìn cái quạt ở nhà. Bấm một chiều thì thổi ra, bấm chiều kia thì...
+ can | BONG:013.long.gio^cam=047 "HÍT_NGƯỢC!"@0,-.2/2.35 | *Hít vào!* Thổi ngược lại!
+# giai
+ trung | BONG:013.hao.viet DUY.vui.gio | Nhưng trước hết phải *dán nhãn*! Duy giữ hộp, tớ vẽ: ngăn một hình người, ngăn hai hình quả bóng, ngăn ba hình kẻ sọc. Hết nhầm!
+ can | BONG:013.nghi.coi^cam=047 | Tớ lấy còi hình kẻ sọc, hít một hơi *thật dài*... Tíííu! Tiếng còi chạy ngược vào trong! ~TT-009@4:-10
+ | &48(.6>.1) | Trọng tài *xì hơi như quả bóng*, vươn vai, nói liền một mạch: "Thẻ-vàng-cho-cái-áo-của-tôi!" ~BAT-062@1 ~BAT-065@4
+ can! | BONG:013.cuoi.nhao | Rồi tớ hít còi quả bóng. Tíííu! Bóng rơi xuống, *trúng ngay bụng Kha*. Kha ôm chặt, vẫn ngủ. Pha bắt bóng đẹp nhất giải! !!BẮT DÍNH!
+ rong | COM.nhao.cuoi@-.8 BONG:013.hao.vo@0,-.2 TEO:22.nhao.cuoi@.8 *36@0,-.5/.9*1.4 | Khán đài vỡ òa! Có nhãn rồi thì *đúng còi đúng việc*, trận đấu chạy êm ru từ đầu tới cuối!
+# ket
+BBC-008 trung | N27:xanh.hao.cuoi BONG:013.vui | Hiệp hai, trọng tài khôn rồi. Ông thay *áo trơn*. Không sọc, không kẻ, không một vạch nào. Ông ưỡn ngực, đi lại rất tự tin.
+ can | N27:xanh.cuoi.coi | Ông cầm còi thứ ba lên: "Giờ thì thổi *thoải mái* nhé!" Tuýt! Ông vẫn đi lại được. Ông cười ha hả! ~BAT-058@6
+ can! | N25:ke.ha.nang | Chỉ có điều... bên căng tin, chú đầu bếp mặc *tạp dề kẻ sọc*. Chú đang tung cái bánh lên trời. !!THÔI RỒI!
+ trung | N25:ke.lac =BDC-039@.1,.2/1.7*2^roi TEO:22.long.gio@.8 | Chú đứng im. Cái bánh thì *không mặc áo sọc*. Nó cứ thế rơi xuống... và Tèo đã há miệng đứng sẵn ở dưới. ~BAT-023@6
+# chao
+ can | BONG:013.vay.cuoi | Hôm nay bạn mặc áo gì? Nếu là áo kẻ sọc thì... *cẩn thận nhé*! Tuýt! Bông dừng ở đây!
