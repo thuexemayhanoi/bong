@@ -20,7 +20,7 @@ BBC-015 trung | BO.vui.dua ME.vui | Cốc! Bố rót cốc sữa: "Của con đ�
  can | BONG.chan.nghieng | Có mỗi tớ là nhớ. Vì tớ *không ăn trứng*. Tớ ngồi đó, đếm được bố rót sáu lít sữa, mà cốc của tớ vẫn chưa kịp uống ngụm nào!
  | BONG.gio.gian BO.vui.nghieng | Tớ kêu lên: "Bố mẹ ơi, mình bị lặp rồi!" Bố ngạc nhiên: "Thật à? Để bố..." Cốc! Bố rót cốc sữa: "*Của con đây!*" Thôi, tớ khỏi giải thích. ~BAT-079@5
 PX-1 trung> | N20.roi.di@-.9^di=.3 | Ngoài cổng, bác hàng xóm đi làm. Đi tới cột điện, vèo, bác lại *đứng ở nhà bác*. Bác lẩm bẩm: "Sao cái cột điện này *xa thế nhỉ*?"
- can | N9.nghi.gio | Con gà trống gáy sáng lần thứ hai mươi, khản tiếng, giờ chỉ còn *giơ bảng*: "Ò ó o." ~BAT-084@2
+ can | %9 | Con gà trống gáy sáng lần thứ hai mươi, khản tiếng, giờ chỉ còn *giơ bảng*: "Ò ó o." ~BAT-084@2
  | %1 | Mèo Mướp thì lại thích. Cứ mỗi vòng, Mướp được ăn sáng *thêm một bữa*. Nó nhìn Bi bằng ánh mắt kính trọng chưa từng thấy. ~BAT-080@1
 BBC-015 can | BI.cuoi.om | Còn Bi, bụng tròn như *quả bóng*. Bốn mươi cái xúc xích rồi! Vòng lặp quay lại, nhưng mà cái bụng thì... hình như không!
 # nguy

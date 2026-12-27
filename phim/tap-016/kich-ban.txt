@@ -1,0 +1,46 @@
+tieude: Mẹ Ơi, Con Còn 1%! Hết Pin Là Đứng Hình | Hoạt Hình Hài
+tap: 16
+mota: Điện thoại còn bao nhiêu pin thì Bông chỉ cử động được bấy nhiêu phần cơ thể. Còn 10% thì nhúc nhích được bàn tay, còn 1% thì chỉ còn đúng ngón út, mà cục sạc thì cách một đốt ngón tay!
+tukhoa: hết pin điện thoại, sạc pin, nghiện điện thoại, mẹ và con, tiết kiệm pin
+ghim: Pin điện thoại của bạn đang còn bao nhiêu phần trăm? Khai thật nhé! 🔋
+bia: CÒN 1%/CỨU VỚI!
+# mo
+BBC-016 can! | BONG.so.thuong | Cứu tớ! Tớ đang *không nhúc nhích được*! Không phải tớ lười đâu. Là tại điện thoại của tớ... còn có mười phần trăm! !!10% PIN!
+ | &16(0>.6) | Pin đầy thì tớ chạy nhảy tưng bừng. Pin tụt thì tay chân tớ *tắt dần* từng cái một!
+ can | BONG.hong.cuoi | Chào cả nhà, tớ là Bông! Nhà tớ có một luật rất lạ: điện thoại còn bao nhiêu phần trăm, tớ chỉ *cử động được bấy nhiêu*.
+# vd
+BBC-016 trung | BONG.cuoi.nhao | Sáng nay pin một trăm phần trăm. Tớ nhảy ra khỏi giường, đánh răng bằng hai tay, vừa múa vừa mặc áo. *Khỏe như voi*!
+ can | BONG.vui.dt | Rồi tớ mở điện thoại ra, định xem *một video thôi*. Một video ngắn xíu, dạy cách gấp con ếch bằng giấy.
+ trung | BONG.cuoi.dt BI.nghieng | Con ếch xong tới con thỏ. Con thỏ xong tới con khủng long. Bi hỏi: "Chị ơi, đi chơi không?" Tớ bảo: "Chờ chị *một con nữa*!"
+ can | BI.chan.lac | Bi đợi hết con voi, con cua, con bạch tuộc tám chân. Rồi Bi đi chơi với *cái ghế*, vì cái ghế còn trả lời nhanh hơn chị.
+BBC-014 trung | BONG.ha.truot | Đến trưa, tớ đứng dậy đi ăn cơm. Ơ? *Chân trái đâu rồi?* Nó vẫn đấy, mà nó không chịu đi! Pin còn sáu mươi phần trăm. !!TẮT CHÂN!
+ can | BONG.nguong.nhao | Không sao, còn chân phải! Tớ nhảy lò cò ra bàn ăn. Tay gắp cơm, mắt vẫn dán vào màn hình. *Còn bốn mươi*.
+# rac
+BBC-014 trung | ME.nghi.hong BONG.thuong | Mẹ hỏi: "Sao con ngồi *thẳng đơ* thế kia?" Tớ định nhún vai, mà vai không nhún. Tớ chỉ chớp mắt được hai cái.
+ can | BO.vui.gat | Bố khen: "Hôm nay Bông ngồi ăn *ngay ngắn* quá!" Bố ơi, con có muốn thế đâu. Cái lưng nó tắt từ lúc ăn canh rồi!
+ trung | BI.cuoi.thi BONG.gian | Em Bi phát hiện ra. Nó rón rén lại gần, đội cái nồi lên đầu tớ, đeo kính bơi cho tớ, rồi *chụp ảnh lưu niệm*. ~BAT-049@6
+ can | BONG.gian | Bi ơi, em cứ đợi đấy. Khi nào chị *đầy pin* thì em biết tay chị!
+ trung | ONG.vui.gio BONG.thuong | Ông nội vào khoe câu chuyện dài. Tớ không gật được, không lắc được. Ông cảm động lắm: "Cả nhà chỉ có Bông là *ngồi nghe ông* từ đầu tới cuối!"
+BBC-016 trung | BO.day.vui BONG.thuong@.5 | Bố tưởng tớ buồn ngủ, bê tớ về phòng, *dựng vào góc tường*, y như dựng cây chổi. Bố còn vỗ vai: "Ngủ ngon con nhé!" Cạch, tắt đèn. ~BAT-048@7
+ can! | BONG.so | Còn *hai phần trăm*. Hai ngón tay tớ bò trên mặt bàn, lạch cạch, lạch cạch, như hai cái chân tí hon. !!2% THÔI!
+# nguy
+BBC-016 can | BONG.meu | Cục sạc ở kia rồi, ngay cạnh đèn ngủ. Còn một gang tay. Còn nửa gang. Bíp! *Một phần trăm!* Ngón trỏ tắt. ~BAT-050@5.4
+ | &16(.6>1) | Giờ tớ chỉ còn đúng một ngón. *Ngón út!* Ngón bé nhất, yếu nhất, từ bé tới giờ chỉ biết ngoáy mũi. !!NGÓN ÚT!
+ trung | %21@.4 BONG.so@-.5 | Ngón út cố lên! Nó rướn, nó bò, nó *vươn hết cỡ*. Đầu dây sạc cách đúng một đốt ngón tay... Mà không tới! ~BAT-063@6
+# nghi
+ can+ | BONG.suy.thuong | Đầu tớ thì vẫn chạy nhé. Ngón út không với tới cục sạc. Vậy có cách nào để *điện thoại tự đi* tới cục sạc không?
+ can | BONG.long.thuong "RUNG_LÊN!"@0,-.2/2.35 | Có! Điện thoại mà có người gọi thì nó... *rung*! Rung thì nó trượt!
+# giai
+ trung | BONG.long.dt =BDC-061@.7,.1*2 | Ngón út bấm phím gọi mẹ. Từng số một. Tút... tút... Bấm xong số cuối, ngón út *gục luôn xuống bàn*. ~BAT-049@2 ~BAT-049@2.6 ~BAT-049@3.2
+BBC-015 can | ME.vui.dt | Dưới bếp, mẹ đang rán cá. Mẹ thấy tên tớ hiện lên: "Ơ, nó ở *ngay trên gác* mà gọi làm gì?" Mẹ lau tay, bấm gọi lại.
+BBC-016 trung! | =BDC-061@-.3,.2*2.6^run^di=.3 | Rù rù rù! Điện thoại rung bần bật, *trượt từng tí* trên mặt bàn. Một phân. Hai phân. Ba phân... ~BAT-034@.2 ~BAT-034@1.4
+ can | %21^nhay | Tạch! *Trúng cục sạc!* Dây sạc ôm chầm lấy điện thoại như gặp lại người thân. ~BAT-035@.1 !!TRÚNG RỒI!
+ rong | BONG.thuong@0 BO.so.vo@-.8 ME.so.om@.8 BI.long.vo@.3,-.5 | Cả nhà chạy lên, xúm quanh tớ, hồi hộp như xem *phóng tên lửa*. Hai phần trăm... năm phần trăm... mười phần trăm...
+ can! | BONG.vui.gio | Ngón cái của tớ từ từ giơ lên. *Tuyệt vời!* Cả nhà ôm nhau reo hò. Bi mừng quá, trả lại cả cái kính bơi.
+# ket
+BBC-016 trung | ME.vui.gat BO.vui.nghieng@.8 | Nửa tiếng sau, máy kêu tinh một tiếng: "*Pin đã đầy một trăm phần trăm!*" Mẹ thở phào: "Tốt rồi, dậy đi con, ra *rửa bát* nào!" ~BAT-049@2
+ can | BONG.thuong | Tớ vẫn nằm im. *Không nhúc nhích.* Mẹ gọi lần nữa. Tớ vẫn nằm im. Chỉ có một con mắt hé ra một tí xíu.
+ can! | ME.nghi.hong | Mẹ cúi xuống, nheo mắt: "À, hóa ra con bật *chế độ tiết kiệm việc nhà* đấy hả?" !!BỊ LỘ!
+ trung | ME.nhay.gio BONG.ha.chay | Mẹ thò tay ra... *rút sạc*. Tớ bật dậy như lò xo: "Con rửa! Con rửa ngay đây ạ!"
+# chao
+ can | BONG.vay.cuoi | Bạn ơi, pin đang còn bao nhiêu đấy? Xem xong thì *cất máy, đứng lên vươn vai* một cái với Bông nhé! Một, hai, ba, vươn nào!

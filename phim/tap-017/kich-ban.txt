@@ -1,0 +1,46 @@
+tieude: Cả Phố Xếp Hàng Ngang! Mua Rau Dài Ba Con Ngõ | Hoạt Hình Hài
+tap: 17
+mota: Ở chợ phố Bông, ai cũng phải xếp hàng ngang để không ai thấy mình đứng cuối. Nghe công bằng quá! Cho tới khi hàng mua rau cắt ngang hàng mua cá, và cả khu chợ biến thành dấu cộng.
+tukhoa: xếp hàng, đi chợ, chợ Việt Nam, mua rau, chuyện phố phường
+ghim: Bạn từng xếp hàng lâu nhất là để mua gì? 🥬
+bia: XẾP HÀNG/NGANG!
+# mo
+BBC-025 can | BONG.ha.chi | Hàng mua rau hôm nay dài *ba con ngõ*. Mà không phải dài về phía sau đâu nhé. Nó dài... *sang ngang*! !!NGANG?
+ | &17(0>.4) | Ai cũng đứng hàng đầu! Không ai đứng cuối! Hai trăm người, *hai trăm hàng đầu tiên*!
+ can | BONG.hong.cuoi | Chào cả nhà, tớ là Bông! Chợ phố tớ có một luật kỳ lạ: người mua phải *xếp hàng ngang*, để không ai buồn vì phải đứng cuối hàng.
+# vd
+BBC-025 trung | BONG.vui.gio N21.cuoi | Mẹ sai tớ đi mua *một mớ rau muống*. Tớ tới nơi, hỏi: "Ai cuối hàng ạ?" Cả phố đồng thanh: "Không có cuối!"
+ can | N20.vui.chi | Bác bảo vệ chỉ tay: "Cháu đứng cạnh bác kia. Bác kia đứng cạnh bác nọ. Cứ đi về bên trái, *tới khi nào hết người* thì đứng."
+PX-1 rong> | BONG.di.vui@-1^di=.9 | Tớ đi. Qua tiệm tạp hóa. Qua cầu. Qua trường học. Qua cả *nhà bà ngoại*. Tớ tạt vào ăn bát chè, rồi đi tiếp.
+PX-3 can | BONG.roi.vay | Tới chỗ đứng thì tớ chẳng thấy cái chợ đâu nữa. Người bên cạnh tớ thì đang mua *cái khác*, ở một thành phố khác!
+BBC-025 trung | N21.so.chay@-.6^di=.7 | Khổ nhất là cô bán rau. Hàng dài bao nhiêu, cô phải *chạy bấy nhiêu*. Khách bên trái gọi cải, khách bên phải gọi hành!
+# rac
+BBC-025 can | N21.roi.gio | Có bác ở đầu ngõ hỏi: "Cà bao nhiêu một cân?" Cô chạy tới: "Hai mươi nghìn!" Bác bảo: "*Đắt thế!*" Cô chạy về. Bác gọi với: "Thôi lấy!"
+ trung | N21.nga.meu ONG.gio.vui | Ông nội tớ đặt đúng *một quả cà*. Cô chạy một cây số, đưa quả cà. Ông lật qua lật lại: "Có quả nào tròn hơn không cô?"
+ can! | TEO.cuoi.gio | Tèo nghĩ ra cách, đi giao rau bằng ván trượt. Tèo lướt vèo qua, *ném rau* như ném đĩa! Bắp cải thì bắt được, chứ trứng thì... thôi. ~BAT-031@6 !!BỐP!
+ rong! | N22.vui@-1^di=.9 N25.gian@0,-.6 N24.nghi@.4,.4 | Đúng lúc ấy, hàng mua cá cũng xếp ngang, mà lại xếp ngang *theo chiều kia*. Hai hàng đâm thẳng vào nhau. Rầm! ~TT-127@5
+ can | DUY.suy.gio | Duy trèo lên cột đèn nhìn xuống, reo lên: "Ôi! *Dấu cộng*! Cả chợ mình thành dấu cộng rồi!" Duy là người duy nhất thấy vui.
+ trung | N22.roi.gio N25.gian.lac | Người đứng đúng chỗ giao nhau thì khổ. Muốn mua rau, cô bán cá đưa cho *con cá chép*. Muốn mua cá, lại được bó rau ngót.
+ | COM.nguong.om BONG.ha | Cốm đi mua hoa tặng mẹ. Đứng một lúc, trên tay Cốm có *hai con mực*. Cốm nhìn tớ: "Thôi... cắm vào lọ chắc cũng được cậu nhỉ?"
+# nguy
+BBC-025 trung! | N21.khoc.nga | Tới mười một giờ, cô bán rau ngồi phịch xuống, *thở không ra hơi*. Giày cô mòn thủng cả đế. Rau thì bắt đầu héo.
+ can | BONG.so.giat | Mà hai trăm người vẫn đang đứng, nắng thì *chang chang*. Có em bé khóc. Có bác bắt đầu quạt cho nhau bằng... cá khô.
+ can | BONG.dt.meu | Mẹ gọi: "Bông ơi, nước *sôi ba lần* rồi, rau đâu con?" Con vẫn đang đứng hàng đầu tiên mẹ ạ, mà là đầu tiên *thứ một trăm chín mươi*.
+# nghi
+ can+ | BONG.suy | Đứng dọc thì có người buồn vì đứng cuối. Đứng ngang thì cô bán rau *chạy gãy chân*. Có cách nào mà ai cũng đứng gần cô như nhau không?
+ trung | BONG.nghi BI.cuoi.mua | Tớ nhìn em Bi đang quay cái chong chóng. Cánh nào cũng cách cái trục *bằng nhau*...
+ can | BONG.long.gio "VÒNG_TRÒN!"@0,-.2/2.35 | Vòng tròn! *Vòng tròn* thì làm gì có đầu, làm gì có cuối!
+# giai
+ trung | BONG.hao.viet^cam=003 DUY.vui | Tớ mượn viên phấn của Duy, buộc vào sợi dây, đặt sạp rau ở giữa rồi *chạy một vòng*. Một cái vòng tròn to đẹp hiện ra!
+ | &17(.4>1) | Tớ hô: "Mời cả nhà đứng lên vạch, *quay mặt vào sạp*!" Hàng ngang cong dần, cong dần, rồi hai đầu gặp nhau. Khép lại! ~BAT-065@6
+ can | N21.long.vo | Cô bán rau đứng giữa, chỉ cần *xoay một vòng* là với tới tất cả mọi người. Cô sung sướng, đá bay đôi giày thủng.
+ trung | N21.cuoi.dua N20.vui | "Cải của bác đây! Hành của chị đây! Cà tròn nhất của ông đây!" Ai mua xong thì bước ra, chỗ trống có *người mới điền vào*.
+ rong | N22.vo.cuoi@-.8 COM.nhao.cuoi@0,-.3 N25.vo.cuoi@.8 *36@0,-.5/.9*1.4 | Hàng cá cũng vẽ một vòng. Hàng hoa cũng một vòng. Cả chợ trông như *mặt ao có mưa rơi*. Mười lăm phút là xong hết!
+ can | BONG.hao.vay^cam=044 | Tớ cầm mớ rau muống, tươi rói, ngẩng cao đầu. Mẹ ơi, đun *nước lần thứ tư* đi mẹ!
+# ket
+ trung | N21.cuoi.gio^cam=047 BONG.vui | Cô bán rau vui quá, cầm loa hô to: "Hôm nay tôi *tặng một quả bí* thật to cho người đứng đầu hàng! Nào, ai là người đầu tiên?"
+ can! | BONG.ha.giat | Vòng tròn... mà hỏi ai đứng đầu? Tớ nhìn quanh. *Hai trăm cánh tay* cùng giơ lên một lúc: "TÔI!" !!TÔI! TÔI! TÔI!
+ rong! | N20.gio.cuoi@-.9 N22.gio.gian@-.3,-.3 N25.gio.gian@.4,-.3 ONG.gio.vui@.9 | Rồi ai cũng quay sang người bên phải: "Anh đứng *sau tôi* mà!" Người bên phải quay sang bên phải nữa: "Anh đứng sau tôi mà!"
+ can | N21.nguong.gai | Cứ thế, câu nói ấy chạy một vòng, *hai vòng, ba vòng*. Tới tối vẫn chưa ai được quả bí. Cô bán rau đành... nấu canh ăn một mình.
+# chao
+BBC-025 can | BONG.vay.cuoi | Nếu là bạn, bạn sẽ chia quả bí thế nào cho cả hai trăm người? Bày cho Bông với nhé! À, ai xem tới đây thì là *người đầu tiên* đấy!

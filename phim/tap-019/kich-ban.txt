@@ -1,0 +1,44 @@
+tieude: Bông Làm Bà Tiên Tập Sự! Hóa Xe Thành... Xô | Hoạt Hình Hài
+tap: 19
+mota: Đũa thần của bà tiên tập sự chỉ biến được đồ vật thành thứ có cùng chữ cái đầu. Xe biến thành xô, vương miện biến thành vịt. Tối nay có dạ hội, Bông phải xoay xở thế nào?
+tukhoa: bà tiên, đũa thần, phép thuật, bảng chữ cái, truyện cổ tích hài hước
+ghim: Chữ cái đầu trong tên bạn biến thành đồ vật gì? Bông là Bánh! 🪄
+bia: BÀ TIÊN/TẬP SỰ!
+# mo
+BBC-038 can | BONG:015.hao.vay | Úm ba la! Xe ơi, hãy biến thành *cỗ kiệu* lộng lẫy! Bùm! Ơ... sao lại là... *cái xô*? !!CÁI XÔ?!
+ | &19(0>.5) | Tớ thử lại. Quả bóng thành cây bút. Đèn thành đồng hồ. Cái gì cũng biến, mà *chẳng cái nào đúng*!
+ can | BONG:015.hong.nguong | Chào cả nhà, tớ là Bông! Hôm nay tớ đi thử việc làm bà tiên. Mà đũa của tiên tập sự có luật rất lạ: chỉ biến được đồ vật thành thứ có *cùng chữ cái đầu tiên*.
+# vd
+BBC-038 trung | N32.vui.gio BONG:015.gat | Bà tiên trưởng dặn: "Xe là chữ *ích xì*. Vậy xe chỉ biến thành xô, xẻng, xoài, xôi. Hiểu chưa?" Tớ gật đầu. Thật ra tớ đang nghĩ tới xôi.
+ can | N32.hong.nghi | "Tối nay có dạ hội ở cung vua. Cháu lo *khâu đưa đón khách*. Làm tốt thì được cấp bằng. Làm hỏng thì..." Bà lật sổ. "...thì đi quét mây."
+BBC-040 trung | N18:tien.long BONG:015.vui | Khách đầu tiên là một cô công chúa. Cô nhờ: "Bà tiên ơi, cho em xin một *đôi giày thủy tinh*!" Dễ ợt! Giày, chữ *dê*! ~BAT-039@6
+ can! | N18:tien.ha %9@.6,.1 | Bùm! Hai chiếc giày biến thành *hai con gà*. Công chúa xỏ chân vào, gà kêu cục tác, chạy mất. Công chúa cũng chạy theo, vì chân vẫn còn xỏ. ~BAT-084@1.5 !!CỤC TÁC!
+# rac
+BBC-040 trung | N34.vui.gio BONG:015.nguong | Đức vua đi ngang, đưa vương miện: "Cháu làm cho nó *sáng hơn* một tí nhé!" Vương miện là chữ *vê*. Vê... vê gì cho sáng nhỉ? Vàng! Vàng đi!
+ can! | N34.ha.giat %3@.6,.1/.9*.8 | Bùm! *Con vịt!* Một con vịt ngồi chễm chệ trên đầu vua. Nó còn đẻ luôn một quả trứng. ~BAT-082@1 !!VỊT!
+ can | N34.nguong.gai | Vua sờ lên đầu, thấy ấm ấm. Vua hắng giọng: "Ờ... cũng *được giữ ấm*. Ta vào trước đây." Rồi vua bước đi, thật từ tốn, để trứng khỏi rơi.
+ trung | N33.long.gio BONG:015.roi | Thần đèn nhờ biến cái đèn cho sáng. *Đê!* Đèn thành... đậu phụ. Bác lính nhờ sửa cái giáo. *Dê!* Giáo thành... giá đỗ. Bác lính đứng gác cổng, tay cầm cọng giá, rất nghiêm.
+ can | N36.thuong.hong^cam=044 | Có người hỏi: "Giá đỗ thì canh được ai?" Bác lính đáp: "*Ai đói thì sợ*."
+ | COM:tien.meu.gio BONG:015.nguong | Cốm nhờ biến cái khăn cho dài thêm. Khăn là chữ *ca*. Bùm! Khăn thành... khoai lang. Cốm quàng củ khoai lên cổ, mếu máo: "Ấm thì có ấm..."
+ | N32.chan.viet BONG:015.nguong | Bà tiên trưởng đứng bên cạnh, lật từ điển soàn soạt: "Lại sai! Trừ hai điểm! Lại sai! *Trừ luôn cả cái cán chổi*!" ~TT-119@1 ~TT-119@3
+# nguy
+BBC-040 trung! | N18:tien.so.gio N34.so | Đoong! Đồng hồ điểm bảy giờ. Khách đứng đầy ngoài cổng mà *chẳng có xe nào* chở vào! Đường vào cung thì dài hai cây số, toàn bùn! ~BAT-055@.1 !!7 GIỜ RỒI!
+ can | BONG:015.meu | Xe thì đã thành xô hết rồi. *Ba mươi cái xô* xếp hàng trước mặt tớ. Khách bắt đầu xắn váy, tháo giày. Nhìn mà muốn khóc.
+# nghi
+ can+ | BONG:015.suy | Xô. Chữ ích xì. Xô... xôi... xoài... Không, phải là thứ gì *chở được người* cơ. Xe ích xì, mà lại không phải xe...
+ trung | BONG:015.nghi BI.cuoi.gio | Em Bi chơi gần đó, đạp chân lạch cạch, mồm kêu: "Kính coong! Kính coong! *Xích lô đây*!" ~BAT-049@4 ~BAT-049@4.6
+ can | BONG:015.long.gio "XÍCH_LÔ!"@0,-.2/2.35 | Bi ơi, em là thiên tài! *Xích lô!* Cũng chữ ích xì!
+# giai
+ trung! | BONG:015.hao.vay *5@.6,.2/.7*1.3 | Úm ba la! Xô ơi, thành *xích lô*! Bùm! Bùm! Bùm! Ba mươi cái xích lô, có mái che, có đèn lồng, có cả chuông! ~BAT-039@1 ~BAT-039@3 !!XÍCH LÔ!
+ rong> | N18:tien.cuoi.vay@-1^di=.6 N33.cuoi.vay@-1.4,-.3^di=.2 | Khách ngồi lên, *kính coong kính coong*, lướt qua vũng bùn, váy không dính một giọt. Ai cũng bảo đi thế này mát hơn đi kiệu!
+ can | BI.hao.gio | Bi được phong làm *Tổng Đội Trưởng Xích Lô*. Bi đứng ở ngã ba, giơ tay chỉ đường, mồm vẫn kính coong, vì Bi không có chuông.
+ can | BONG:015.viet.hao | Tớ rút kinh nghiệm luôn, treo một cái bảng thật to: "*Chữ cái nào biến được gì*", có vẽ hình cho khách tự chọn.
+ trung | N34.long.chi BONG:015.vui.vay | Vua chỉ vào chữ vê: "Đổi vịt lấy *vương miện* được không?" Được chứ ạ! Bùm! Con vịt trước khi đi còn chào: "Quạc!" Trứng thì để lại làm kỷ niệm. ~BAT-082@6
+BBC-039 rong | N34.nhao.cuoi@-.8 N18:tien.mua.cuoi@0,-.3 N33.mua.cuoi@.8 *36@0,-.6/.9*1.5 | Dạ hội bắt đầu! Nhạc nổi lên, ai cũng nhảy. Món được khen nhiều nhất là *đậu phụ thần đèn*, chấm mắm tôm.
+# ket
+BBC-039 trung | N32.long.dua BONG:015.long | Bà tiên trưởng xúc động, lấy tấm bằng đỏ chót ra: "Ta quyết định trao cho cháu *bằng tốt nghiệp*, loại xuất sắc!"
+ can | N32.cuoi.vay | "Để ta làm cho nó *đẹp hơn* một chút nào!" Bà vui quá, tay run run, vung luôn cây đũa... Khoan! Bằng là chữ *bê* đấy bà ơi! ~BAT-039@6.4
+ can! | BONG:015.ha^cam=039 | Bùm! Trên tay tớ là... *cái bánh*. Bánh kem dâu, còn thơm mùi bơ. !!CÁI BÁNH!
+ trung | N32.ha BONG:015.cuoi.vui | Bà sững sờ. Tớ nhìn cái bánh. Tớ nhìn bà. Rồi tớ cắn một miếng thật to: "Dạ thưa bà... *em tốt nghiệp rồi ạ*!"
+# chao
+BBC-038 can | BONG:015.vay.cuoi | Tên bạn bắt đầu bằng chữ gì? Viết ra đây, Bông biến thử xem ra cái gì nhé! Mà ai tên Tuấn, tên Trang thì cẩn thận, lỡ thành *con tôm* đấy!

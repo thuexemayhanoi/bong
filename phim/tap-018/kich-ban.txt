@@ -1,0 +1,46 @@
+tieude: Thi Chạy Tiếp Sức Bằng Ghế! Người Thua, Ghế Thắng | Hoạt Hình Hài
+tap: 18
+mota: Cuộc đua này không tính tốc độ của người, mà tính tốc độ của cái ghế vận động viên đang chạm tay vào. Bông chạy nhanh nhất trường mà ghế thì ngồi im một chỗ!
+tukhoa: chạy tiếp sức, hội thao, đại hội thể thao trường, cuộc đua ghế, thi đấu hài hước
+ghim: Ghế nhà bạn mà đi thi thì được giải mấy? 🪑
+bia: GHẾ ĐI/ĐUA!
+# mo
+BBC-008 trung! | BONG:013.chay.cuoi | Tớ về nhất! Tớ chạy nhanh nhất trường! Thế mà trọng tài lắc đầu: "*Bạn thì về nhất*. Nhưng cái ghế của bạn vẫn chưa xuất phát." !!CÁI GHẾ?
+ | &18(0>.5) | Vâng, cuộc đua này là để *cho ghế thi*. Người chỉ là... phụ kiện thôi!
+ can | BONG:013.hong.nguong | Chào cả nhà, tớ là Bông! Hội thao trường tớ có luật rất lạ: vận động viên phải chạm tay vào một cái ghế, và ban giám khảo *chỉ đo tốc độ của cái ghế*.
+# vd
+BBC-008 rong | N14.vui.hong@-.7 BI.cuoi@0,-.3 COM:thao.vui@.7 =BSC-068@.35,.3 | Đội tớ có bốn người. Chạy tiếp sức thì phải chuyền gậy. Còn ở đây thì... *chuyền ghế*!
+ can | BONG:013.hao.gio | Vòng thử, tớ chạy vèo một phát, tay phẩy nhẹ vào ghế cho đúng luật. Tớ được mười hai giây. Cái ghế được... *không giây nào*. Nó còn đang ngáp.
+ trung | N27.nghi.gio =BSC-068@.7,.1 | Trọng tài cúi xuống hỏi cái ghế: "Vận động viên số bảy, em *có định chạy không*?" Ghế im lặng. Trọng tài ghi: "Thái độ chưa tích cực."
+# rac
+BBC-008 trung | BI.long.gio =BSC-068@.6,.1^xoay=7 | Em Bi nảy ra sáng kiến: *gắn bánh xe đồ chơi*! Bi đẩy một phát. Ghế không chạy thẳng. Nó quay vòng vòng như cái chong chóng!
+ can | BI.roi.nga | Bi bám theo ghế, quay được *bốn mươi vòng*. Lúc dừng lại, Bi chào cái cột cờ: "Con chào mẹ!" !!CHÓNG MẶT!
+ trung | N14.hao.day =BSC-012@.8,-.1*.8 | Đội trưởng thì tin vào sức mạnh. Anh ấy vác hẳn cái *ghế bành phòng khách* ra: "Ghế to thì ghế khỏe!" Anh đẩy, mặt đỏ như quả cà chua.
+ can! | N14.gian.day | Ghế bành chạy rầm rập, oai phong lắm. Tới khúc cua... kẹt! *Kẹt cứng* giữa hai cái cọc. Đằng sau tắc luôn mười một cái ghế. ~TT-064@1 ~BAT-032@5 !!KẸT!
+ trung | COM:thao.chay.so TEO:22.ha.day | Đội bạn còn khổ hơn. Tèo chọn *ghế xếp bãi biển*. Cứ đẩy được ba bước, nó lại tự gập, kẹp luôn Tèo ở giữa như bánh mì kẹp.
+ can | TEO:22.meu "CỨU_TÈO!"@0,.1/2 | Từ trong ghế có tiếng Tèo vọng ra: "Tớ vẫn *đang thi* đấy nhé! Đừng ai đụng vào!"
+ | BA.vui.ngoi MIT.vui | Hàng ghế khán giả cũng sốt ruột. Bà tớ vừa đứng lên vỗ tay, quay lại thì ghế của bà *đã chạy đi đăng ký* thi đấu mất rồi.
+ | THAY.so.keo DUY:thao.suy | Thầy Nghiêm mang ghế giáo viên. Cái ghế ấy quen rồi, hễ ai đứng cạnh là nó *bắt ngồi ngay ngắn*. Thầy ngồi thẳng lưng suốt hai vòng đua, không đứng lên được.
+# nguy
+BBC-008 trung! | N27.coi.vui BONG:013.so | Tuýt! Trọng tài thổi còi: "Năm phút nữa, *chung kết*!" Mà đội tớ có đúng một cái ghế quay vòng và một cái ghế bị kẹt! ~BAT-058@.1
+ can | N14.chan.lac | Đội trưởng thở dài: "Hay là mình *bỏ cuộc*?" Khán giả thì đang hô vang. Không phải hô tên tớ. Họ hô: "Ghế ơi cố lên!"
+# nghi
+ can+ | BONG:013.suy | Ghế không có chân... à không, ghế có bốn chân, mà *không biết chạy*. Đẩy mạnh thì đổ. Kéo thì kẹt. Vậy cái gì tự chạy được mà không cần chân?
+ trung | BONG:013.nghi BI.cuoi.truot | Tớ nhìn sang sân chơi. Bi đang trượt cầu trượt, vèo một cái, *chẳng tốn tí sức nào*.
+ can | BONG:013.long.gio "CẦU_TRƯỢT!"@0,-.2/2.35 | Trượt! Ghế không cần chạy. Ghế chỉ cần... *trượt*!
+# giai
+ trung | BONG:013.hao.chi N14.gat.keo | Tớ chọn cái ghế gỗ nhẹ nhất, bé nhất trường. Rồi cả đội đi xin ván: *ván kê sách, ván giường, cánh cửa hỏng*.
+ can | COM:thao.vui.day | Bọn tớ kê các tấm ván nối nhau, tấm trước cao hơn tấm sau một tí. Tớ còn lấy *nến* xát lên cho trơn bóng.
+ | &18(.3>1) | Tuýt! Xuất phát! Tớ đặt ghế lên ván, tay chạm nhẹ. *Vèo!* Ghế lướt như thuyền! ~BAT-058@.1 ~BAT-029@4 !!VÈO!
+ trung> | COM:thao.chay.cuoi@-.9^di=.5 =BSC-068@-.3^di=.9 | Tớ chuyền cho Cốm. Cốm chuyền cho đội trưởng. Đội trưởng chuyền cho Bi. Không ai phải đẩy, chỉ cần *chạm và thả*.
+ can | DUY:thao.suy.gio | Duy đứng bên đường bấm đồng hồ, hét lên: "Nhanh gấp *ba phẩy bảy lần*! Ghế này mà đi học thì không bao giờ muộn!"
+ can | BI.cuoi.chay | Bi chạy chặng cuối, hai ngón tay đặt lên thành ghế, *dịu dàng như dắt cún đi dạo*. Đích kia rồi!
+ rong! | BI.nhao.cuoi@-.7 BONG:013.nhao.cuoi@0,-.3 N14.vo.cuoi@.7 *36@0,-.5/.9*1.5 | Vượt qua ghế bành! Vượt qua ghế xếp! *Ghế đội tớ về nhất!* Cả sân nổ tung! !!VỀ NHẤT!
+# ket
+BBC-008 can | BONG:013.long.vay | Tớ vuốt tóc, chỉnh nơ, bước lên bục. Trọng tài mang cúp vàng ra. Tớ xúc động lắm, tớ *đưa hai tay ra* nhận...
+ trung! | N27.vui.dua =BSC-068@.5,.1 | ...Trọng tài đi *lướt qua tớ*. Ông đặt cúp lên cái ghế, còn đeo huy chương cho nó, bắt tay nó. À, bắt chân. !!Ơ KÌA?
+ can | BONG:013.nguong.gai | Thôi được rồi. Ghế thắng thì ghế được cúp, đúng luật mà. Chạy cả buổi mỏi quá, tớ kéo cái ghế vô địch lại, *ngồi phịch xuống* nghỉ.
+ can! | BONG:013.ha.giat | Loa vang lên: "Mời vận động viên Ghế chuẩn bị cho *vòng thi cấp thành phố*, xuất phát ngay bây giờ!" Khoan, tớ đang ngồi mà! ~BAT-058@6
+ rong> | =BSC-068@-.9^di=1 BONG:013.ngoi.ha@-.9,.05/.3^di=1 | Vèo! *Cứu tớ với!* Ghế ơi, dừng lại, cho tớ xuống! ~BAT-029@.1
+# chao
+BBC-008 can | BONG:013.vay.roi | Bạn nào thấy một cái ghế đeo huy chương chạy ngang qua nhà, trên đó có Bông, thì *giữ lại giúp* nhé! Hẹn gặp ở tập sau, nếu tớ kịp về!

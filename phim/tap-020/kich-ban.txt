@@ -1,0 +1,46 @@
+tieude: Dán Mũi Tên Lên Hộp, Hộp Bay Lên Trần! Giao Hàng Mặt Trăng | Hoạt Hình
+tap: 20
+mota: Ở quầy giao hàng trên Mặt Trăng, kiện hàng rơi theo hướng mũi tên dán trên hộp. Mũi tên lên thì bay lên trần, mũi tên trái thì phóng sang trái. Còn bố thì dán hai mũi tên ngược chiều!
+tukhoa: mặt trăng, giao hàng, trọng lực, vũ trụ cho bé, shipper hài hước
+ghim: Bạn muốn gửi món gì lên Mặt Trăng cho Bông? 📦
+bia: GIAO HÀNG/MẶT TRĂNG!
+# mo
+BBC-044 can! | BONG:017.ha.giat | Ơ! Hộp bánh của tớ... nó vừa *rơi lên trần nhà*! Không phải bay nhé. Là *rơi*. Rơi lên! !!RƠI LÊN?
+ | &20(0>.5) | Mũi tên chỉ đâu, hộp rơi đấy! Chỉ lên thì lên trần, chỉ ngang thì *đâm thẳng vào tường*!
+ can | BONG:017.hong.cuoi | Chào cả nhà, tớ là Bông! Hè này tớ đi làm thêm ở *bưu điện Mặt Trăng*. Trọng lực ở đây rất lạ: nó chỉ nghe lời cái mũi tên dán trên hộp.
+# vd
+BBC-044 trung | N30.vui.dua BONG:017.gat | Anh giao hàng hướng dẫn: "Dán mũi tên *xuống* là hộp nằm yên. Nhớ nhé, xuống!" Anh vừa quay đi, tớ quên sạch là lên hay xuống.
+ can | BONG:017.nguong.gio^cam=068 | Trên hộp hàng ở nhà, người ta hay in mũi tên chỉ *lên trời* cơ mà! Tớ dán theo thế. Vút! Bốp! Hộp bánh úp lên trần. ~BAT-029@6 ~BAT-031@6.4
+ trung | BI:vutru.cuoi.nhao =BDC-066@.5,.1*1.3^di=1.4 | Em Bi thích lắm. Bi dán mũi tên *sang trái*. Vèo! Hộp lướt ngang phòng như tàu điện. Bi chạy theo, reo: "Chờ em với!"
+ can | BI:vutru.long.gio | Rồi Bi dán một cái lên... *cái ghế*. Ghế đi. Bi dán lên cái bàn. Bàn đi. Cả văn phòng *đi dạo* thành một đoàn, rất có trật tự.
+ | N30.ha.chay BONG:017.nguong | Anh giao hàng quay lại, thấy cái bàn làm việc đi ngang qua mặt mình. Anh lịch sự *tránh đường*, rồi mới đứng hình: "Ủa, bàn của anh mà?"
+# rac
+BBC-044 trung | BO:vutru.vui.om BONG:017.nghi | Bố tớ mang vali tới gửi. Bố cẩn thận lắm. Bố dán *một mũi tên lên, một mũi tên xuống*: "Cho nó cân!"
+ trung! | =BDC-067@0,.1/.5*2^xoay=14 BO:vutru.ha.lui@-.8 | Cái vali đứng im một giây, bối rối. Rồi nó *quay tít mù*! Quần đùi bay ra, bàn chải bay ra, cả lọ mắm tép cũng bay ra! ~BAT-030@3 !!QUAY TÍT!
+ can | BO:vutru.roi | Bố chạy quanh vali: "Dừng lại! *Bố nói dừng lại*!" Vali không có tai. Nó chỉ có mũi tên.
+ trung | ME:vutru.gian.hong BONG:017.so | Mẹ thì gửi canh cho bà ngoại. Mẹ dán mũi tên đúng hướng. Nhưng mà nồi canh đúng hướng, *còn canh thì không có mũi tên*. ~BAT-078@6
+ can! | ME:vutru.chan | Canh bí lơ lửng khắp phòng, tròn tròn như bong bóng. Mẹ phải cầm cái bát đi *hứng từng giọt*, như bắt đom đóm. ~BAT-061@2 ~BAT-061@4
+ trung | N30.roi.chay@-.6 %7@.5,.1/.8^lo | Hôm ấy tớ gửi nhầm loạn cả lên. Thỏ đặt cà rốt thì nhận *cái chổi*. Trạm số năm đặt chổi thì nhận bố tớ.
+ can | N38.nghi.gio | Trạm số năm gọi điện khiếu nại: "Chúng tôi đặt cái chổi, sao cái này *biết nói* và cứ đòi uống trà?"
+# nguy
+BBC-044 trung! | N30.so.gio BONG:017.ha | Bỗng chuông reo khẩn cấp! Một đơn hàng *hỏa tốc*: năm mươi hộp bánh sinh nhật, phải tới trại trẻ bên kia miệng núi lửa trong *mười phút*! ~BAT-058@.2 !!HỎA TỐC!
+ can | BONG:017.meu | Đường tới đó vừa phải đi lên, vừa phải đi ngang, rồi lại đi xuống. Mà mỗi hộp thì chỉ dán được... *một mũi tên*.
+ | BI:vutru.so.keo BONG:017.so | Bi níu áo tớ: "Chị ơi, các bạn ấy *thổi nến* lúc tám giờ. Bây giờ là bảy giờ năm mươi!"
+# nghi
+ can+ | BONG:017.suy | Một hộp, một mũi tên, một hướng. Muốn rẽ thì phải đổi mũi tên. Mà hộp đang bay thì *ai đổi cho nó*?
+ trung | BONG:017.nghi BI:vutru.cuoi | Bi lại dán mũi tên lên tường chơi. Hộp bay tới, dính vào miếng dán mới, *đổi hướng cái vèo*!
+ can | BONG:017.long.gio "TRẠM_RẼ!"@0,-.2/2.35 | Đúng rồi! Không cần đổi ở hộp. Mình đặt *mũi tên dọc đường*!
+# giai
+ trung | BONG:017.hao.viet^cam=068 N30.vui.gat | Tớ vẽ bản đồ. Đoạn một *lên*, qua miệng núi lửa. Đoạn hai *ngang*, qua hồ bụi. Đoạn ba *xuống*, thật khẽ, trước cửa trại trẻ.
+ rong> | N30.chay.vui@-.8^di=.5 BO:vutru.chay.vui@-1.2,-.3^di=0 | Cả nhà chạy đi dán. Bố dán đoạn lên. Mẹ dán đoạn ngang. Anh giao hàng dán đoạn xuống, còn vẽ thêm *mặt cười* cho hộp đỡ sợ.
+ | &20(.4>1) | Sẵn sàng! Thả! Năm mươi hộp bánh *nối đuôi nhau* bay lên, rẽ ngang, lượn một đường tuyệt đẹp! ~BAT-029@1 ~BAT-028@3 !!THẢ!
+ can | BI:vutru.vo.cuoi | Bi vẫy tay: "Tạm biệt bánh nhé! *Đừng nói chuyện với người lạ*!"
+BBC-043 rong | MIT.nhao.cuoi@-.7 N12:vutru.vo.cuoi@.7 =BDC-066@0,.1*1.4^roi *36@0,-.6/.9*1.4 | Bên kia miệng núi lửa, từng hộp, từng hộp *đáp nhẹ như lông chim* vào tay các bạn nhỏ. Tám giờ đúng! Phù! Nến tắt. ~BAT-062@6
+ can | BONG:017.hao.hong | Còn bố? Bố cũng được gửi trả về, trên trán dán *mũi tên xuống*, và một tờ giấy: "Cảm ơn. Chổi này pha trà rất ngon."
+# ket
+BBC-044 trung | N30.cui.cuoi BONG:017.vui | Hết giờ làm. Anh giao hàng cúi chào: "Em làm *tuyệt vời* lắm! Anh đi giao nốt đơn cuối đây." Tớ vẫy tay. Tớ nhìn lên mũ anh...
+ can! | BONG:017.ha.chi | Ôi không. Trên mũ của anh, em Bi đã dán một *mũi tên chỉ lên trời*! !!ANH ƠIII!
+ trung | N30.ha.vay@0^nang | Vút! Anh bay lên, xuyên qua mái, nhỏ dần, nhỏ dần thành một chấm. Giọng anh vọng xuống: "Nhớ *đánh giá năm sao* cho anh nhéee..." ~BAT-029@.1
+ can | BONG:017.nguong.vay | Năm sao à? Bây giờ thì anh ở *giữa hàng tỉ ngôi sao* luôn rồi còn gì!
+# chao
+ can | BONG:017.vay.cuoi | Bạn muốn gửi gì lên Mặt Trăng, viết địa chỉ ra đây cho Bông nhé! Nhớ dán *mũi tên cho đúng*, đừng như nhà tớ!
