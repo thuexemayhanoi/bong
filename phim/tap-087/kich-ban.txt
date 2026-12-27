@@ -13,14 +13,18 @@ BBC-047 trung | N24.vui.gio BONG.vui | Sáng nay tớ lên xe, bác tài phát m
  trung | BONG.hao.gio^cam=027 BO.vui.gio | Tới cổng trường, tớ giơ phiếu "Trường". Bố giơ phiếu "*Chợ*". Bà giơ phiếu "Công viên". Xe chạy tiếp. ~BAT-055@7
  can | BONG.ha.nghieng | Tới chợ. Bố giơ chợ. Tớ giơ trường. Tới công viên. Bà giơ công viên. Bố giơ chợ. *Xe lại chạy tiếp.*
  trung! | %1@.5*1.5 BONG.gian.gio@-.6 | Rồi ở ghế cuối, có một cái chân đầy lông giơ lên. Mèo Mướp! Phiếu của nó ghi: "*Quán cá*"! ~BAT-080@5 !!QUÁN CÁ?!
+ | DUY.nghi.viet | Duy đếm phiếu: "Trường một, chợ một, công viên một, cá *bốn*." Bốn? "Nó giơ cả bốn chân."
 # rac
 BBC-047 trung | BA.vui.gio BO.nghi | Bà vận động tranh cử: "Công viên *mát lắm*! Ai đi với bà, bà cho kẹo lạc!" Ba phiếu ngả sang bà. Bố thì hứa mua cho mỗi người một mớ rau.
  can | BO.nguong.gai | Không ai theo bố. *Rau thì không cạnh tranh được với kẹo.*
  trung | TEO.long.gio COM.chan | Tèo lên xe ở bến thứ tư, bầu luôn "*Quán xôi*". Cốm bầu "Phòng múa". Duy bầu "Thư viện", kèm một bản phân tích dài hai mặt giấy.
  trung | THAY.nghi.gio BONG.nguong | Thầy Nghiêm ngồi hàng đầu, giơ phiếu trắng: "Tôi *đi dạy*. Nhưng giờ này thì chắc tôi đi... làm quen." Vì đã trễ hai tiết rồi.
  trung | N20.chan.ngoi N21.chan.ngoi | Có hai bác lên xe từ hôm qua. Hai bác *mang theo nồi*, nấu cơm luôn ở ghế số bảy. Bác gái còn trồng được chậu hành.
+ | COM.nguong.gio | Cốm ghé hỏi thăm: "Hai bác *định xuống đâu* ạ?" Bác trai gãi đầu: "Lâu quá, bác quên mất rồi."
  can | BI.vui.gio^cam=027 | Em Bi thì bầu "*Đi tiếp*". Bi bảo: "Đang vui mà!" Đúng là phiếu của Bi lần nào cũng thắng.
+ | ONG.vui.gio | Ông nội đứng ở bến, vẫy tay mỗi lần xe đi qua: "*Lại gặp nhau rồi!*" Tới vòng thứ sáu, ông mang cả ghế ra ngồi vẫy.
  rong! | BO.gian.gio@-.8 BA.gian.gio@0,-.3 TEO.gian.gio@.8 | "Chợ!" "Công viên!" "Xôi!" "Meo!" Cả xe *cãi nhau ầm ĩ*, phiếu bay như tuyết! ~BAT-080@3 !!CÃI NHAU TO!
+ | MIT.nghi.nghieng | Em Mít giơ phiếu ngược, hỏi: "Có phiếu nào *đi về nhà bà em* không ạ?" Bây giờ tới Mít cũng thành một phe.
 # nguy
 BBC-047 trung! | N24.so.gio BONG.so | Bác tài quay lại, mặt tái: "Các bác ơi, *sắp hết xăng* rồi! Hết là đứng giữa cầu, cửa vẫn khóa đấy!" ~BAT-050@.3 !!SẮP HẾT XĂNG!
  can | BA.nguong.om | Bà xoa đầu gối: "Bà cũng *mỏi chân* rồi cháu. Bà chỉ muốn ngồi dưới bóng cây một lúc thôi."
@@ -30,6 +34,7 @@ BBC-047 can+ | BONG.suy^cam=007 | Trường ở đây. Chợ ở đây. Công vi
  can | BONG.long.gio "ĐIỂM_CHUNG!"@0,-.2/2.35 | Không ai phải thua cả! Chỉ cần *một điểm chung*!
 # giai
  trung | BONG.hao.gio^cam=007 BO.long | "Cả nhà ơi! Mình *cùng xuống quảng trường* nhé! Rồi con đi học, bố đi chợ, con dắt bà qua công viên!" Mọi người ngẩn ra. Rồi gật gù.
+ | DUY.vui.gio | Duy đo trên bản đồ: "Đúng! Tới trường *hai trăm bước*, tới chợ hai trăm bước, tới xôi... một trăm chín mươi!"
  trung | %1@.5*1.5 BONG.vui.dua@-.6 | Còn một cử tri khó tính. Tớ vẽ lên phiếu một *con cá*, cạnh chữ quảng trường. Vì ở đó có hàng cá nướng mà! Mướp nheo mắt... giơ chân lên! ~BAT-080@7
  | &87(.45>1) | Từng phiếu, từng phiếu giơ lên. *Cùng một chữ!* Cạch... xì... Cửa mở toang! Gió mát ùa vào! ~BAT-062@4 ~BAT-065@6
  can! | N20.long.nhao | "*Mặt đất!* Mặt đất kìa bà nó ơi!" Hai bác ôm nhau, quên cả nồi cơm. !!CỬA MỞ RỒI!

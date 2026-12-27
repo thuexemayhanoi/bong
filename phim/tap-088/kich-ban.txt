@@ -13,26 +13,34 @@ BBC-011 trung | N28.vui.gio BONG.hao | Đề bài hôm nay: xây *một ngôi nh
  can | N28.hao.gio | "Để cô *gõ trống chấm điểm* nhé!" Khoan đã cô ơi! Tùng! ~BAT-070@5
  trung | BI.vui.gio BONG.meu | Bên cạnh, Bi xếp con vịt. Tùng! Con vịt lộn đầu, *đứng bằng mỏ*, chân chổng lên trời. Bi vỗ tay: "Vịt em biết làm xiếc!" ~BAT-070@5
  trung! | TEO.hao.gio DUY.ha | Tèo xếp cái bánh mì khổng lồ. Tùng! Nó dựng đứng lên, *cao như cột đèn*! Tèo: "Thế này thì cắn từ đâu?" ~BAT-070@5 !!BÁNH MÌ ĐỨNG!
+ | MIT.vui.gio | Em Mít xếp một hàng gà con. Tùng! Cả đàn *nằm ngửa phơi bụng*. Mít xoa từng cái bụng một.
 # rac
 BBC-011 trung | DUY.suy.viet BONG.nghi | Duy tính toán: "Mỗi khối có sáu mặt. Một trăm khối là... *sáu trăm kiểu đổ*." Duy bỏ xếp hình, chuyển sang xếp hàng.
+ | BO.hao.nang BONG.lac | Bố ghé phụ một tay: "Xây nhà phải *có móng*!" Bố đặt móng thật dày. Tùng! Bây giờ nhà có... cái mái rất dày.
  trung | COM.vui.nang MIT.long | Cốm xếp cái sân khấu. Tùng! Sân khấu thành *cầu trượt*. Mít ngồi lên trượt một vòng, xin trượt lại. Cốm mở bán vé.
  trung | ONG.vui.gio BA.nghi | Ông nội đi qua, thấy trống, ngứa tay: "Cho ông *thử một hồi trống hội* nào!" Đừng ông ơi! Tùng tùng tùng tùng tùng! ~BAT-070@6 ~BAT-070@6.4 ~BAT-070@6.8
  rong! | BONG.ha.nga@-.8 BI.ha.nga@0,-.3 TEO.ha.nga@.8 | Cả bàn thi *quay như chong chóng*! Nhà bay, vịt bay, bánh mì bay! Bọn tớ chui xuống gầm bàn, đội rổ lên đầu! ~BAT-056@.2 ~BAT-032@2 !!QUAY MÒNG MÒNG!
+ | TEO.nguong.gio | Tèo ló đầu ra khỏi rổ: "Ổ bánh mì của tớ *hạ cánh chưa*?" Chưa. Nó còn đang bay vòng thứ tư, thơm phức.
  can | ONG.nguong.gai | Ông đặt dùi trống xuống, ho khẽ: "Trống này... *kêu to nhỉ*?"
+ | N20.nghi.gio | Bác bảo vệ chạy tới: "*Ai đánh trống ra chơi* đấy? Cả trường ùa ra sân hết rồi!"
  trung | THAY.nghi.gio BONG.nguong | Thầy Nghiêm xếp đúng một khối. *Một khối vuông.* Tùng! Lật mặt nào cũng y như cũ. Thầy khoanh tay, không nói gì. Nhưng thầy hơi mỉm cười.
+ can | COM.long.gio | Cốm thì thào: "Hóa ra đơn giản mà *khó lật* thật." Bọn tớ định bắt chước thầy, nhưng đề bài là ngôi nhà, chứ không phải cục gạch.
 # nguy
 BBC-011 trung! | N28.vui.gio BONG.so | "Vòng cuối! Ai còn công trình *đứng vững sau ba tiếng trống* thì thắng!" Mà của tớ giờ là một đống củi! ~BAT-055@.3 !!3 TIẾNG TRỐNG!
  can | BONG.roi.day | Tớ xây lại. Dán băng keo. Buộc dây. Tùng! *Nó lật cả băng keo lẫn dây.* Tớ ngồi thụp xuống.
  can | BI.meu.om | Bi ôm mấy khối gỗ lại gần: "Chị ơi, nó thích lăn thì *cho nó lăn* đi. Đừng mắng nó."
+ | COM.nguong.gio | Cốm cũng lo: "Hay mình *bịt tai mấy khối gỗ* lại?" Bọn tớ thử thật. Nhưng tìm mãi không thấy tai nó ở đâu.
 # nghi
 BBC-011 can+ | BONG.suy | Cho nó lăn? Cái gì mà lăn kiểu nào cũng không hỏng nhỉ? Quả bóng! *Quả bóng làm gì có mặt nào là mặt dưới!*
  can | BONG.long.gio "KHÔNG_CÓ_MẶT_DƯỚI!"@0,-.2/2.35 | Vậy mình xây một cái *đẹp ở mọi phía*!
 # giai
  trung | BONG.hao.viet BI.vui.nhat | Tớ với Bi ghép thành một *khối cầu*. Mỗi phía một cảnh: phía này cửa chính, phía kia vườn hoa, trên là mái, dưới... cũng là mái!
  trung | COM.vui.viet DUY.vui.gio | Cả hội xúm vào. Cốm vẽ cửa sổ, Duy canh cho tròn, Tèo ngồi thử. *Vì Tèo cũng tròn.*
+ | TEO.nguong.cuoi | Tèo ngồi lên, lăn một vòng, đứng dậy, giơ ngón cái: "*Êm! Duyệt!*"
  | &88(.6>1) | *Tùng!* Lăn một vòng, lộ ra căn bếp có khói! Tùng! Lộ ra phòng ngủ có trăng! Tùng! Lộ ra cả nhà đang vẫy tay! ~BAT-070@.1 ~BAT-070@3 ~BAT-070@5.5
  can! | N28.long.vo | "Trời ơi! *Gõ kiểu nào cũng ra nhà!*" !!KIỂU NÀO CŨNG ĐẸP!
  rong | TEO.nhao.cuoi@-.8 BONG.hao.vo@0,-.2 BI.nhao.cuoi@.8 *36@0,-.6/.9*1.4 | Cả phòng vỗ tay! Mọi người xin gõ thêm. Mỗi tiếng trống là một *câu chuyện mới*!
+ | MIT.vui.gio | Em Mít nhìn quả cầu lăn, chỉ tay: "Trong đó có *chị Bông tí hon* đang vẫy em kìa!" Mít vẫy lại, vẫy mãi.
  can | BONG.vui.gat | Bị xoay mãi mà vẫn đẹp, thì chẳng còn sợ *bị xoay* nữa rồi!
 # ket
 BBC-011 trung | N28.hao.dua BONG.vui | Giám khảo trân trọng bưng ra *chiếc cúp vàng*. Chiếc cúp bóng loáng, xếp từ... ơ, sao nhìn nó ghép từng khối thế nhỉ?

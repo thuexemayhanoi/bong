@@ -10,6 +10,7 @@ BBC-006 can | BONG.gian.gio | Bạn thấy tớ đang phồng má, chun mũi, l�
  can | BONG.hong.nguong | Chào cả nhà, tớ là Bông! Tủ đồ diễn trường tớ có khóa rất lạ: nó chỉ mở khi mình làm lại *đúng nét mặt lúc khóa tủ*.
 # vd
 BBC-006 trung | COM:mua.vui.gio BONG.hao | Chiều nay trường diễn văn nghệ. Tối qua tập xong, tớ *khóa hết đồ diễn* vào tủ cho chắc ăn. Chắc quá. Giờ không ai mở được, kể cả tớ.
+ | BA.vui.gio BONG.nguong | Bà nội góp ý: "Hồi xưa bà khóa tủ bằng *cái que*. Mất que thì bẻ que khác. Khỏe re."
  trung | BONG.vui.dt BI.nghieng | Dễ mà! Hôm qua tớ vui, chắc là cười. Tớ đứng trước máy, *cười tươi như hoa*. Tít! "Giống ba phần trăm." ~BAT-051@7
  can | BONG.nghi.gai | Cười mỉm? Hai phần trăm. Cười hở lợi? Bốn phần trăm. Cười duyên? Máy im lặng một lúc: "*Xin đừng dọa máy.*"
  can! | BONG.gian.hong | Dọa á?! *Người ta cười duyên cơ mà!* !!CƯỜI DUYÊN ĐẤY!
@@ -18,11 +19,14 @@ BBC-006 trung | COM:mua.nghi.gio BONG.roi | Cốm nhớ lại: "Hôm qua cậu c
  trung | TEO.hao.gio BONG.chan | Tèo xung phong: "Để tớ *mở hộ*! Mặt nào tớ cũng làm được!" Tèo làm mười hai kiểu mặt. Máy chụp lại hết, cài làm hình nền.
  trung | DUY.suy.viet BONG.nghi | Duy thống kê: "Mặt người có bốn mươi hai cơ. Vậy có... *bốn nghìn tỉ* kiểu mặt. Mỗi giây một kiểu thì cậu cần sống thêm..." Thôi Duy ơi!
  trung | MIT.vui.nghieng BONG.roi | Em Mít đi qua, đứng xem một lúc, rồi mở cặp đưa cho tớ viên thuốc ho: "Chị *đau ở đâu* ạ?"
+ | BO.hao.gio BONG.lac | Bố đến xem diễn sớm, cũng thử một cái: *mặt oai phong*. Tít! "Phát hiện nồi cơm điện." Bố lùi ra, chỉnh lại kính.
  can | THAY.nghi.gio | Thầy Nghiêm nhìn vào máy thử. Tít! "Mặt này *không có trạng thái*. Xin chọn mặt khác." Thầy gật đầu: "Máy tốt đấy."
+ | COM:mua.vui.gio | Cốm bày: "Hay cậu nghĩ tới *bài kiểm tra Toán* đi!" Tớ nghĩ. Tít! Chín phần trăm! Gần rồi, mà vẫn chưa đủ đau khổ.
  trung! | N28.so.gio COM:mua.so | Cô dạy múa chạy vào: "Các em! Còn *hai phút nữa* là tới tiết mục của lớp mình! Sao chưa ai mặc đồ?" ~BAT-055@.2 !!CÒN 2 PHÚT!
 # nguy
 BBC-006 can | BONG.so.gai | Má tớ mỏi rã rời. Môi tớ tê cứng. Tớ không còn biết *mặt thật của mình* ở đâu nữa rồi.
  can | COM:mua.khoc.om | Cốm rơm rớm: "Trong đó có *cái váy bà tớ khâu tay*. Bà tớ khâu ba tuần..."
+ | MIT:mua.meu.gio | Em Mít thì mặc được đúng *một chiếc tất*: "Em ra múa trước với cái tất này nhé?"
  trung | BI.so.day TEO.roi.day | Bi với Tèo ra đẩy tủ. Kéo tủ. *Cù lét cái tủ.* Tủ đứng trơ, còn báo: "Phát hiện ba khuôn mặt khả nghi."
 # nghi
 BBC-006 can+ | BONG.suy | Bình tĩnh. Đừng đoán nữa. Muốn biết hôm qua mình làm mặt gì thì phải... *xem lại hôm qua*! Mà hôm qua ai cầm máy quay nhỉ?

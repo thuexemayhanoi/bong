@@ -17,7 +17,9 @@ BBC-044 trung | N38.vui.dua BONG:017.long | Bác quản trạm đưa cho mỗi n
 BBC-044 trung | BO:vutru.hao.viet ME:vutru.nghi | Tới lượt bố. Bố muốn mời ông bạn ở quán trà. Bố vẽ nhanh hai nét: "Đây, *quán trà*!" Mẹ nhìn: "Em tưởng... cái ấm."
  can | BO:vutru.nguong.gai | Tấm thiếp cũng tưởng thế. Nó bay về nhà, chui xuống *dưới đáy ấm trà*, nằm im trong đó ba ngày.
  trung | TEO:vutru.long.viet COM:vutru.nghi | Tèo vẽ tiệm bánh mì. Vẽ đẹp cực kỳ, có cả khói. Thiếp đi trúng phóc, và *quay về kèm một ổ bánh*. Tèo vẽ tiếp. Cả chiều Tèo chỉ vẽ tiệm bánh.
+ | ONG.vui.gio BA:vutru.nguong | Ông nội viết cho bà, dù bà *ngồi ngay bên cạnh*. Thiếp bay một vòng quanh sao Hỏa rồi rơi vào lòng bà. Bà đọc, bà lườm, bà cất kỹ.
  trung | COM:vutru.vui.viet DUY:vutru.nghi | Cốm vẽ sân khấu có rèm đỏ. Thiếp bay tới *phòng thay đồ của ông xiếc*. Ông viết trả lời: "Cảm ơn cháu, nhưng lần sau gõ cửa giúp chú."
+ | BI:vutru.cuoi.gio | Bi hỏi: "Thế ông ấy *đang mặc gì* hả chị?" Cốm bảo: "Tớ không biết, tớ chỉ là người vẽ thôi."
  trung | DUY:vutru.suy.viet BONG:017.chan | Duy thì vẽ bằng thước kẻ, ghi rõ kinh độ, vĩ độ. Thiếp đứng im: "*Bản vẽ này khô quá*, tôi không thấy nhà ai ở đó cả."
  trung! | MIT:vutru.vui.viet BONG:017.so | Em Mít vẽ một hình tròn, chấm hai cái mắt, một cái miệng: "Em gửi *ông mặt trăng*!" Vèo! Mà hình tròn có mắt miệng thì... ~BAT-029@7 !!ĐI ĐÂU THẾ?!
  can | THAY.nghi.nhat^cam=075 | Ở trường, thầy Nghiêm đang giảng bài thì có tấm thiếp *dính vào mặt*. Thầy bóc ra, đọc: "Con yêu ông. Ông tròn quá."
@@ -25,6 +27,7 @@ BBC-044 trung | BO:vutru.hao.viet ME:vutru.nghi | Tới lượt bố. Bố muố
 BBC-044 trung! | N38.so.gio BONG:017.so | Bác quản trạm hớt hải ôm một thùng hàng: "Cháu ơi! *Thuốc cho em bé ở trạm số chín*! Tàu hỏng rồi, chỉ còn cách gửi bằng thiếp!" ~BAT-055@.2 !!HÀNG KHẨN!
  can | BONG:017.meu.nghieng | Trạm số chín trông y hệt trạm số tám. Trạm số tám trông y hệt *cái nồi*. Vẽ sai là thuốc đi lạc mất!
  can | BO:vutru.meu.gio | Bố lắc đầu: "Bố thì thôi. Bố vẽ, *thuốc nó vào ấm trà* đấy."
+ | DUY:vutru.nghi.gio | Duy nhắc: "Trong vũ trụ có *hai trăm tỉ* chỗ tròn tròn giống cái nồi đấy."
 # nghi
 BBC-044 can+ | BONG:017.suy^cam=075 | Sao tấm vẽ nhà mình thì đi đúng nhỉ? À! Vì tớ có vẽ cái *ống khói méo* với chậu hoa sứt miệng. Cả vũ trụ chỉ nhà tớ có!
  can | BONG:017.long.gio^cam=004 "CHI_TIẾT_RIÊNG!"@0,-.2/2.35 | Phải vẽ *cái chỉ nơi đó mới có*!
