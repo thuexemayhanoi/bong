@@ -1,6 +1,6 @@
 # 100 tập Bông Đại Tỷ
 
-Đã dựng xong **26/100** tập. Mỗi thư mục `tap-xxx/` có `kich-ban.txt` (kịch bản), `phu-de.srt` (phụ đề), `anh-bia.jpg` (ảnh bìa), `seo.json` (tiêu đề, mô tả, từ khóa, hashtag, bình luận ghim).
+Đã dựng xong **29/100** tập. Mỗi thư mục `tap-xxx/` có `kich-ban.txt` (kịch bản), `phu-de.srt` (phụ đề), `anh-bia.jpg` (ảnh bìa), `seo.json` (tiêu đề, mô tả, từ khóa, hashtag, bình luận ghim).
 
 File MP4 không nằm trong repo vì nặng (mỗi tập khoảng 45–60 MB); chủ kênh nhận trực tiếp. Mất thì dựng lại từ kịch bản, xem `xuong/README.md`.
 
@@ -40,10 +40,10 @@ Giọng, nhạc và tiếng mới chỉ được máy kiểm (đo độ to, đ�
 | [30](tap-030/) | Mua Một Mét Vuông Chân Không! Đi Lấy Muối Phải Đi Xe · Hoạt Hình Hài | 2:34 | ✓ |
 | [31](tap-031/) | Kéo Khóa Áo, Kéo Luôn Cả Bầu Trời! · Bông Đại Tỷ |  |  |
 | [32](tap-032/) | Xin Phòng Riêng, Được Hẳn Một Toa Tàu! · Bông Đại Tỷ |  |  |
-| [33](tap-033/) | Bài Văn Có Mùi Hành Phi! Chấm Văn Phải Ngửi · Hoạt Hình Hài |  |  |
+| [33](tap-033/) | Bài Văn Có Mùi Hành Phi! Chấm Văn Phải Ngửi · Hoạt Hình Hài | 2:40 | ✓ |
 | [34](tap-034/) | Tô Bún Tự Thắt Nơ! Gọi Món Vòng Vo Là Bún Rối · Hoạt Hình Hài | 2:34 | ✓ |
-| [35](tap-035/) | Cá Vàng Bán Vé Xem... Người! · Bông Đại Tỷ |  |  |
-| [36](tap-036/) | Robot Hút Bụi Hút Mất Cả Cánh Cửa! · Bông Đại Tỷ |  |  |
+| [35](tap-035/) | Cá Vàng Bán Vé Xem... Người! · Bông Đại Tỷ | 2:36 | ✓ |
+| [36](tap-036/) | Robot Hút Bụi Hút Mất Cả Cánh Cửa! · Bông Đại Tỷ | 2:34 | ✓ |
 | [37](tap-037/) | Mua Một Mét Rau, Hai Mét Hành! Chợ Bán Theo Chiều Dài · Hoạt Hình | 2:29 | ✓ |
 | [38](tap-038/) | Càng Reo Hò, Đường Đua Càng Dài! Cuộc Đua Không Có Đích · Hoạt Hình |  |  |
 | [39](tap-039/) | Vua Mất Chữ VƯƠNG, Ngai Vàng Hóa Ghế Đẩu! · Bông Đại Tỷ |  |  |
