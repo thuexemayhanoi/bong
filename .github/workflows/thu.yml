@@ -1,0 +1,19 @@
+name: Thử máy
+on: {push: {branches: [thu-may]}}
+permissions: {contents: read}
+jobs:
+  thu:
+    runs-on: ${{ matrix.may }}
+    timeout-minutes: 25
+    strategy: {fail-fast: false, matrix: {may: [ubuntu-latest, ubuntu-24.04-arm]}}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - run: (cd tai-san/kho && npm ci --silent) && mkdir -p ~/pw && cd ~/pw && npm init -y >/dev/null && npm i --silent playwright && npx playwright install --with-deps chromium >/dev/null 2>&1; ls ~/.cache/ms-playwright; lscpu | grep -E "Model name|^CPU|Thread"; google-chrome --version || true; pip install -q numpy soundfile || true
+      - run: |
+          export PLAYWRIGHT=$HOME/pw/node_modules/playwright/index.mjs
+          python3 xuong/dich.py phim/tap-026 /tmp/tam
+          L=$(python3 -c "print(','.join(str(round(20+i/24,3)) for i in range(0,48)))")
+          SH=$(ls -d ~/.cache/ms-playwright/chromium_headless_shell-*/*/*headless*shell* | head -1); CR=$(ls -d ~/.cache/ms-playwright/chromium-*/chrome-linux*/chrome | head -1)
+          for c in /usr/bin/google-chrome $SH $CR; do [ -x "$c" ] || continue; for t in 1 2 4; do rm -rf /tmp/tam/xem; echo "== $c TRANG=$t"; CHROME=$c TRANG=$t timeout 240 node xuong/quay.mjs /tmp/tam --giay $L || true; done; done
