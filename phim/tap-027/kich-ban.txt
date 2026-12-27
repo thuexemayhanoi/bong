@@ -1,0 +1,45 @@
+tieude: Qua Đường Được Tặng Ô Gạch! Ô Gạch Biết Đi Theo Người | Hoạt Hình Hài
+tap: 27
+mota: Mỗi lần đi đúng vạch sang đường, một ô gạch lại lẽo đẽo đi theo bạn. Bông có hai ô, chú giao hàng có sáu ô, còn bác tập thể dục thì có nguyên cả cái nền nhà bám sau lưng!
+tukhoa: qua đường đúng vạch, an toàn giao thông, vạch kẻ đường, ô gạch biết đi, phố xá
+ghim: Hôm nay bạn qua đường đúng vạch chưa? Bao nhiêu ô gạch rồi? 🚸
+bia: Ô GẠCH/BIẾT ĐI!
+# mo
+PX-1 trung | BONG.nghi.nghieng | Sau lưng tớ đang có ai đó đi theo. Tớ dừng, nó dừng. Tớ đi, nó đi. Tớ quay lại... thì ra là *một ô gạch*! !!Ô GẠCH?!
+ | &27(0>.6) | Nó vừa *tách ra khỏi vạch sang đường*, lẽo đẽo theo chân tớ, y như con cún con!
+ can | BONG.hong.cuoi | Chào cả nhà, tớ là Bông! Phố tớ có một luật rất lạ: ai qua đường *đúng vạch*, thì được tặng một ô gạch. Nó sẽ đi theo người đó luôn.
+# vd
+PX-1 trung | BONG.vui.di@-.7^di=.6 | Tớ thích quá, đặt tên cho nó là *Vuông*. Vuông biết ngồi, biết nằm, và chỉ biết có hai việc đó thôi.
+ can | BONG.cuoi.ngoi | Mỏi chân thì tớ ngồi lên Vuông. Gặp vũng nước thì Vuông chạy lên trước, nằm xuống cho tớ bước qua. *Ga lăng* hết cỡ!
+ trung | TEO.gian.hong BONG.hao | Tèo qua đường không đi vạch, *chạy ngang chạy tắt*. Tèo chẳng được ô nào. Tèo đứng nhìn Vuông, ganh tị ra mặt.
+ trung | N30.vui.chay@-.8^di=.4 | Chú giao hàng thì qua đường sáu lần một buổi, nên có *sáu ô*. Chúng xếp hàng sau xe chú, trông như đoàn tàu lửa.
+ can | N30.cuoi.gio^cam=066 | Chú khoe: "Từ ngày có tụi nó, chú *khỏi cần bê hàng*. Để hộp lên, tụi nó khiêng tận cửa!"
+# rac
+PX-1 rong> | N20:thao.vui.chay@-.9^di=.6 | Nhưng rồi có bác hàng xóm. Bác *tập thể dục buổi sáng*. Bác chạy qua đường, rồi chạy về. Chạy qua, rồi chạy về. Bốn mươi vòng!
+ can! | N20:thao.ha.giat | Tới lúc bác dừng lại lau mồ hôi, sau lưng bác có... *tám mươi ô gạch*! Nguyên một cái nền nhà! !!80 Ô!
+ trung | N20:thao.roi.gai N29.so.lac | Bác vào quán trà. Cửa quán rộng một mét. Nền nhà của bác *rộng năm mét*. Rầm! Kẹt cứng, cả quán rung lên. ~BAT-032@5
+ can | N20:thao.nguong | Bác quay ra. Rầm! Bác cúi xuống buộc dây giày, tám mươi ô gạch cũng *cúi xuống theo*. Cả phố tưởng động đất.
+ rong | N24.gian.hong@-.8 N22.so.gio@0,-.3 N30.roi@.8 | Mà ai cũng thế cả! Cả phố đi đúng vạch, nên ai cũng có đàn. Gạch chen gạch, gạch *đè lên chân nhau*. Vỉa hè hết chỗ đi! ~TT-126@4 ~TT-126@5
+ can | COM.meu.gio | Cốm có hai mươi ô, xếp thành cái *đuôi áo cưới*. Cốm đi học mà cả lớp phải đứng né ra tận cửa sổ.
+ | BI.cuoi.nhao BONG.ha | Em Bi thì dạy mấy ô gạch chơi trốn tìm. Khổ nỗi chúng nó trốn giỏi quá. Cứ nằm im xuống vỉa hè là *không ai tìm ra* nữa.
+# nguy
+PX-1 trung! | BA.so.day@-.3 BONG.so@.6 =BDC-057@-.8,.1*1.4 | Rồi bà tớ đẩy xe đưa ông cụ nhà bên *ra công viên*. Tới giữa đường, bánh xe mắc kẹt! Trước mặt toàn gạch lổn nhổn, không nhích lên được! !!KẸT XE!
+ can | BONG.meu.chay | Còn cái vạch sang đường thì sao? Người ta được tặng gạch hết, nên nó... *thủng lỗ chỗ* như miếng phô mai!
+ can | N24.gio.so | Bác tài xe buýt thò đầu ra: "Vạch đâu mất rồi? Tôi *biết dừng ở đâu* bây giờ?"
+# nghi
+PX-1 can+ | BONG.suy | Gạch theo người thì vui. Nhưng một mình tớ giữ hai ô thì cũng chẳng làm được gì. Một ô gạch thì là gạch. Còn *nhiều ô gạch* thì là...
+ can | BONG.long.gio "CON_ĐƯỜNG!"@0,-.2/2.35 | Là *một con đường*! Đúng rồi!
+# giai
+ trung | BONG.gio.hao N20:thao.gat N30.gat@.9,-.2 | Tớ leo lên ghế đá, gọi to: "Cả nhà ơi! Mình *góp gạch lại* đi! Lấp vạch cho đủ, còn dư thì lát lối đi ra công viên!"
+ can | BONG.vui.nhat | Tớ cúi xuống xoa đầu Vuông: "Đi nhé, từ nay em có *việc lớn* rồi đấy." Vuông cọ cọ vào giày tớ một cái, rồi chạy vào chỗ.
+ | &27(.6>.05) | Từng ô, từng ô *xếp khít vào nhau*. Cạch, cạch, cạch! Vạch sang đường liền lại, thẳng tắp, trắng tinh! ~BAT-032@2:-6 ~BAT-032@2.8:-6 ~BAT-032@3.6:-6
+ trung> | BA.cuoi.di@-.9^di=.7 =BDC-057@-.4^di=1.1*1.4 | Rồi một lối đi rộng thênh thang chạy tới tận hồ. Bà đẩy xe đi *êm như ru*, không xóc một cái nào.
+BBC-030 rong | BA.vui.vo@-.8 BONG.nhao.cuoi@0,-.2 N20:thao.vo.cuoi@.8 *36@0,-.5/.9*1.4 | Cả phố ra công viên hóng mát. Ông cụ cười móm mém. Mấy ô gạch nằm phơi nắng, *vui vì có ích*. !!CON ĐƯỜNG MỚI!
+ can | TEO.nguong.gio | Tèo gãi đầu: "Từ mai tớ cũng *đi đúng vạch*. Tớ muốn góp một ô, đặt tên là Tròn." Ô gạch nào mà tròn hả Tèo?
+# ket
+PX-1 trung | N20:thao.vui.chay@-.9^di=.2 BONG.vui@.7 | Chiều hôm sau, bác hàng xóm lại ra tập thể dục. Người bác nhẹ tênh. Bác chạy tới bên đường, rồi *khựng lại*.
+ can! | N20:thao.nghi.nghieng | Bác nhìn cái vạch mới tinh. Bác nhìn đôi giày. Bác lẩm nhẩm đếm: "Bốn mươi vòng, đi và về..." !!KHOAN ĐÃ...
+ can | N20:thao.long.gio | Bác quay sang hỏi tớ, mắt sáng rực: "Thế... hôm nay bác *lại được phát nền nhà* à cháu?"
+ trung | BONG.ha.lac N20:thao.cuoi.hong | "Bác định làm gì ạ?" Bác xoa tay: "Nhà bác đang thiếu *cái sân phơi*!"
+# chao
+ can | BONG.vay.cuoi | Bạn ơi, qua đường thì nhớ nhìn trái, nhìn phải, rồi *đi đúng vạch* nhé! Biết đâu quay lại, bạn thấy một ô gạch đang vẫy đuôi!

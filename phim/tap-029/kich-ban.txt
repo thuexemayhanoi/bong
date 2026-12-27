@@ -1,0 +1,44 @@
+tieude: Rồng Đỏ Giữ Đồ, Thấy Gì Đỏ Là Ôm Hết! | Bông Đại Tỷ
+tap: 29
+mota: Con rồng canh kho báu chỉ nhận ra vật có màu giống mình. Gửi váy xanh nó đuổi ra, gửi váy đỏ nó ôm luôn cả rèm cửa lẫn thảm dưới chân vua. Bông phải dạy nó trông đồ thế nào?
+tukhoa: con rồng dễ thương, công chúa, trông đồ, màu đỏ, cổ tích vui
+ghim: Nếu bạn có một con rồng, bạn nhờ nó giữ hộ cái gì? 🐉
+bia: RỒNG ĐỎ/ÔM NHẦM!
+# mo
+BBC-039 trung! | %18@.6 BONG:016.ha.keo@-.6 | Buông ra! Đây là *váy của tớ*, không phải trứng của cậu! Trời ơi, con rồng này ôm chặt quá! !!TRẢ ĐÂY!
+ | &29(0>.6) | Cứ thấy cái gì *màu đỏ* là nó nhào tới, ôm vào lòng, rồi khịt mũi: "Giống mình! Giống mình!"
+ can | BONG:016.hong.nguong | Chào cả nhà, tớ là Bông! Hôm nay tớ làm công chúa một ngày. Trong cung có con rồng canh kho, mà nó chỉ nhận ra những thứ *cùng màu với nó*.
+# vd
+BBC-039 trung | N18:tien.vui.gio BONG:016.gat | Tối nay có dạ hội. Các công chúa mang váy tới gửi trước. Cô quản cung bảo: "Cứ giao cho rồng, *kẻ trộm nào dám bén mảng*!"
+ trung | BONG:016.vui.vay^cam=028 %18@.6 | Tớ đưa cái váy đầu tiên, *màu xanh*. Rồng ngửi ngửi. Rồng lắc đầu. Rồng lấy đuôi quét váy ra cửa: "Người lạ! Mời ra!" ~BAT-086@4:-6
+ can | BONG:016.roi.gai | Váy vàng, đuổi. Váy tím, đuổi. Váy hoa, nó phân vân một lúc, rồi *đuổi một nửa*.
+ | BI.gian.hong %18@.6 | Em Bi mang đôi dép xanh ra gửi. Rồng đuổi. Bi cãi: "Dép em mới mua mà!" Rồng chỉ cái *lưỡi đỏ* của Bi: "Cái đó thì được gửi." Bi ngậm miệng luôn.
+ trung! | %18@.5^nhay COM:do.vui@-.6 | Rồi Cốm mang tới cái *váy đỏ*. Mắt rồng sáng rực như đèn lồng! Nó ôm chầm lấy, hôn chùn chụt, ru: "Ngoan nào, *ba đây*!" ~BAT-086@4:-6 !!BA ĐÂY!
+# rac
+BBC-039 trung | N34.ha.giat %18@.6 | Có đà, nó nhìn quanh. Rèm cửa màu đỏ? *Ôm!* Đệm ghế màu đỏ? *Ôm!* Tấm thảm dưới chân vua màu đỏ? Xoạt! ~BAT-059@6
+ can! | N34.nga.ha | Vua đang đứng uy nghi đọc diễn văn, tự nhiên *nằm ngửa ra*, nhìn trần nhà. Vua giữ nguyên giọng: "...và trẫm rất vui." !!BỊCH!
+ can | N36.so.chay | Anh lính gác mặc *áo đỏ* từ đầu tới chân. Anh nhìn rồng. Rồng nhìn anh. Anh khẽ nói: "Thôi xong."
+ rong! | N36.so.keo@.1 %18@.6 BONG:016.ha.chay@-.8 | Rồng bế bổng anh lính lên, đặt vào giữa đống rèm, đắp thảm cho ấm. Anh lính vẫn nghiêm trang *giơ tay chào*, dù chỉ còn thò mỗi cái mũ.
+BBC-041 trung | N25.so.lac@-.5 %18@.6 | Nó xuống bếp. Cà chua, ớt, dưa hấu bổ đôi! Nó ôm *nồi tương ớt* mà khóc vì cảm động. Khóc xong thì hắt xì, vì cay. ~BAT-062@6.5
+ can | N25.meu.gio | Chú đầu bếp kêu: "Trả tôi *nồi canh cà chua*!" Rồng thổi phù phù cho canh nguội. Mà rồng thổi thì ra lửa. Canh sôi luôn.
+# nguy
+BBC-039 trung! | N18:tien.so.gio BONG:016.so | Còn một tiếng nữa là tới dạ hội! Ngoài cửa có *hai mươi cái váy* đủ màu nằm chỏng chơ, còn trong kho thì toàn cà chua! ~BAT-055@.2 !!CÒN 1 TIẾNG!
+ can | COM:do.khoc | Các công chúa mặc áo ngủ đứng khóc. Cốm mếu máo: "Tớ thì có váy, mà *con rồng nó không trả*! Nó bảo tớ tới tuần sau hẵng thăm."
+ can | %18 | Rồng nằm cuộn quanh đống đồ, gầm gừ. Nó không hư đâu. Nó chỉ nghĩ: cái gì đỏ thì là *người nhà*. Người nhà thì phải giữ thật chặt.
+# nghi
+ can+ | BONG:016.suy | Nó chỉ tin màu đỏ. Tớ thì không sơn đỏ cả hai mươi cái váy được. Hay là mình... sơn *chỗ khác*?
+ can | BONG:016.long.gio^cam=006 "CÁI_TỦ!"@0,-.2/2.35 | Phải rồi! Váy màu gì cũng được, miễn là *cái ngăn tủ* màu đỏ!
+# giai
+ trung | BONG:016.hao.viet BI.cuoi.gio | Tớ xin một cái tủ thật nhiều ngăn, lấy sơn *quét đỏ từng ô*. Em Bi vẽ thêm vảy rồng lên cho giống.
+ can | BONG:016.vui.dua | Ô thứ nhất để váy xanh. Ô thứ hai để váy vàng. Trên mỗi ô, tớ vẽ một *hình cái váy nhỏ* đúng màu, để biết của ai mà trả.
+ trung | %18@.4^di=.1 =BSC-093@.9,-.3 BONG:016.vui@-.8 | Rồng rón rén lại gần. Nó ngửi cái tủ. Đỏ! Nó liếc vào trong. Xanh? Nó nhìn lại cái ngăn. *Đỏ!* Nó gật gù: "À, *con nuôi*!" !!CON NUÔI!
+ can | %18 | Thế là nó nhận hết. Từng cái váy, từng đôi giày, nó xếp ngay ngắn, còn lấy đuôi *phủi bụi*.
+ trung | N36.vui.cui BONG:016.gat | Rèm về cửa sổ, thảm về dưới chân vua. Anh lính được thả ra, ấm quá nên hơi tiếc: "Mai tôi *ghé lại* được không?"
+ rong | N18:tien.mua.cuoi@-.8 COM:do.mua.cuoi@0,-.2 BONG:016.mua.cuoi@.8 *36@0,-.6/.9*1.4 | Dạ hội bắt đầu đúng giờ! Hai mươi cái váy *không nhầm một cái nào*. Rồng đứng ở cửa phát số, đeo nơ, lịch sự vô cùng.
+# ket
+BBC-039 trung | N34.vui.dua %18@.6 | Tiệc tan, vua thưởng: "Khanh giỏi lắm! Khanh muốn *vàng bạc châu báu* gì, cứ lấy!" Rồng lắc đầu. Nó chỉ vào đĩa hoa quả. Nó xin một quả *táo đỏ*.
+ can | %18^nho=0 | Nó ôm quả táo trước ngực, ngồi canh *suốt cả đêm*, không chợp mắt. Ai đi ngang nó cũng suỵt: "Khẽ thôi, *bé đang ngủ*." ~BAT-086@7:-10
+ can! | BONG:016.vui.nghieng | Sáng ra, tớ mang bữa sáng tới. Rồng thì thầm: "Bông ơi, cho tớ xin thêm một *cái két sắt* nhé." !!KÉT SẮT?
+ trung | %18@.6 N36.so.lui@-.6 | "Để làm gì?" Rồng liếc sang anh lính áo đỏ đang đứng gác, mắt long lanh: "Để cất... *đứa lớn*."
+# chao
+ can | BONG:016.vay.cuoi | Hôm nay bạn mặc áo màu gì? Nếu là *màu đỏ*, thì đi ngang cung vua nhớ đi nhanh nhanh một chút nhé!

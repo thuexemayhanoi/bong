@@ -24,13 +24,13 @@ def mon(t):
     m = re.match(r'^("[^"]+"|[=%&*]?(?:[A-ZĐ]+-?\d+|[A-ZĐ]+|\d+)(?::[a-z\d]+)?)', t)
     if not m: raise Loi(f'không hiểu: {t}')
     ten, con, o = m[1], t[m.end():], {'f': {}}
-    for a, v in re.findall(r'\^([a-zA-Z]+\d?)(?:=([^\^]+?))?(?=\^|@|$)', con):
+    for a, v in re.findall(r'\^([a-zA-Z]+\d?)(?:=([^\^@*/]+))?(?=[\^@*/]|$)', con):
         if a not in THUOC: raise Loi(f'thuộc tính lạ ^{a}')
         v = TAT.get(v, v.replace('_', ' ')) if v else True
         if a == 'm2' and v not in MAT or a == 'd2' and v not in DIEN: raise Loi(f'không có nét mặt/động tác: {v}')
         if a == 'cam' and f'BDC-{v}' not in DM: raise Loi(f'không có đồ cầm {v}')
         o['f'][a] = v if a in ('m2', 'd2', 'cam') or v is True else float(v)
-    con = re.sub(r'\^[^@^]+', '', con); u = re.search(r'\((-?[\d.]+)(?:>(-?[\d.]+))?\)', con)
+    con = re.sub(r'\^[^@^*/]+', '', con); u = re.search(r'\((-?[\d.]+)(?:>(-?[\d.]+))?\)', con)
     if u: o['u'] = [float(u[1]), float(u[2] or u[1])]; con = con.replace(u[0], '')
     v = re.search(r'@(-?(?:\d+(?:\.\d+)?|\.\d+))?(?:,(-?(?:\d+(?:\.\d+)?|\.\d+))?)?(?:,(-?(?:\d+(?:\.\d+)?|\.\d+)))?', con)
     if v: o['x'], o['z'], o['r'] = float(v[1] or 0), float(v[2] or 0), float(v[3]) if v[3] else None; con = con.replace(v[0], '')

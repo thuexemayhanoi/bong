@@ -1,0 +1,44 @@
+tieude: Mua Một Mét Vuông Chân Không! Đi Lấy Muối Phải Đi Xe | Hoạt Hình Hài
+tap: 30
+mota: Máy bán hàng vũ trụ đóng gói khoảng trống thành khối vuông. Bông mua một khối cho rộng tủ, Bi mở hai khối, còn bố bê cả thùng vào bếp. Từ đó đi lấy lọ muối cũng phải mang theo cơm nắm!
+tukhoa: chân không, không gian, nhà rộng, máy bán hàng tự động, vũ trụ hài hước
+ghim: Nếu mua được thêm chỗ trống, bạn để vào đâu trong nhà? 📐
+bia: MUA CHỖ TRỐNG/1M²!
+# mo
+BBC-015 can | BONG.roi.chi | Cái bếp nhà tớ hôm qua rộng ba mét. Hôm nay nó rộng... *ba cây số*! Bố đi lấy lọ muối từ sáng, tới giờ chưa về! !!3 CÂY SỐ!
+ | &30(0>.6) | Tất cả là tại cái hộp này. Bên trong nó *không có gì cả*. Mở ra một cái, căn phòng dài thêm một khúc!
+ can | BONG.hong.nguong | Chào cả nhà, tớ là Bông! Trên trạm vũ trụ có cái máy bán hàng rất lạ. Nó không bán bánh kẹo. Nó bán *khoảng trống*, đóng thành từng khối vuông.
+# vd
+BBC-045 trung | BONG.vui.gio N38.vui.dua | Tủ quần áo của tớ chật ních, nhét thêm chiếc tất cũng không lọt. Tớ bỏ một đồng xu vào máy. Cạch! Rơi ra *một mét vuông chân không*. ~BAT-048@7
+ can | BONG.nghi.nghieng^cam=028 | Cầm nhẹ tênh. Lắc không kêu. Nhãn ghi: "*Hàng dễ vỡ. Mà có vỡ cũng không sao, vì bên trong không có gì.*"
+BBC-016 trung | BONG.cuoi.nhao =BSC-018@.7,-.3 | Tớ đặt vào tủ, mở nắp. Phùuu! Cái tủ *rộng ra gấp đôi*! Áo quần treo thẳng thớm, còn dư chỗ cho tớ ngồi uống trà! ~BAT-062@2 !!RỘNG QUÁ!
+ trung | BI.long.gio BONG.lac | Em Bi nhìn thấy, mắt tròn xoe: "Cho em một cái đi chị!" Tớ bảo: "Một cái thôi nhé." Bi gật đầu. Và Bi mở... *hai cái*.
+# rac
+BBC-016 rong | BI.roi.chay@.9^di=.3 BONG.ha@-.9 | Phùuu! Phùuu! Phòng ngủ dài ra như *đường băng*! Cái giường của Bi ở tít đằng xa, bé bằng bao diêm. ~BAT-062@.2 ~BAT-062@1.2
+ can | BI.meu.gio | Bi gọi: "Chị ơiii! Em buồn ngủ mà giường *xa quá*!" Tiếng Bi vọng lại ba lần. Phải ba phút sau tớ mới nghe thấy lần thứ ba.
+BBC-015 trung | BO.hao.om ME.nghi.hong | Bố thì mê lắm. Bố ra máy, bê về *nguyên một thùng*: "Bếp nhà mình chật bao năm nay rồi! Để anh lo!" Mẹ chưa kịp nói câu nào.
+ trung! | BO.ha.giat@-.5 ME.ha.giat@.5 | *Phùuuuuu!* Bức tường chạy mất hút. Cái chạn chạy mất hút. Cái bếp ga chỉ còn là một chấm sáng ở *chân trời*! ~BAT-062@.1 ~TT-083@.6:-6 !!MẤT HÚT!
+ can | ME.gian.gio | Mẹ đang xào rau, đứng bên này. Lọ muối đứng *bên kia*. Mẹ nhìn chảo, nhìn lọ muối, nhìn bố: "Anh đi lấy đi."
+ rong> | BO.nguong.dap@-1^di=.8 | Bố mượn *xe đạp đồ chơi* của Bi, đeo ba lô, mang theo hai nắm cơm. Mẹ dặn: "Tới nơi nhớ gọi điện nhé!"
+ can | ME.roi.dt | Hai tiếng sau, bố gọi về: "Em ơi, anh *tới chỗ cái tủ lạnh* rồi. Phong cảnh đẹp lắm. Ở đây người ta... à không, có con kiến, nó chào anh."
+ trung | BA.roi.di@-.8^di=-.3 ONG.nghi@.6 | Bà đi từ phòng khách vào nhà vệ sinh, *mang theo cái đèn pin* với cái áo mưa. Ông cắm biển chỉ đường: "Nhà tắm, tám trăm mét."
+# nguy
+BBC-015 trung! | ME.so.gio BONG.so | Rồi đĩa rau cháy khét. Bát đũa thì rải khắp nơi. Đến bữa tối, sáu người nhà tớ *ngồi sáu góc*, xa đến mức phải... gọi video để mời nhau ăn cơm! ~BAT-049@5
+ can | BI.khoc | Bi mếu máo trong màn hình: "Em muốn *ngồi cạnh mẹ*..." Tự nhiên tớ thấy cái nhà rộng này sao mà buồn thế.
+# nghi
+ can+ | BONG.suy | Hồi trước nhà chật, nhưng với tay là *chạm được nhau*. Rộng thì thích, mà rộng quá thì lạc mất nhau. Giá mà gấp bớt lại được...
+ can | BONG.long.gio^cam=012 "GẤP_LẠI!"@0,-.2/2.35 | Gấp! Khối này là *hình hộp* mà! Hộp giấy mở ra được, thì cũng gấp lại được!
+# giai
+ trung | BONG.hao.day =BDC-012@.6,.1*2 | Tớ tìm mép của khoảng trống. Sờ sờ... *Đây rồi!* Tớ gấp một góc. Xẹp! Cái chạn chạy vèo về! ~BAT-029@6
+ | &30(.6>.05) | Gấp nữa! Xẹp! Bếp ga về. Tủ lạnh về. Bức tường trượt tới, *phanh két* ngay trước mũi mẹ! ~BAT-029@.6 ~BAT-028@1.8 ~BAT-029@3
+ trung | BO.ha.dap@.5 ME.vui@-.5 | Bố đang đạp xe thì thấy đích tự chạy tới. Bố lao thẳng vào bàn ăn, tay giơ cao *lọ muối* như giơ cúp vô địch: "Anh mang về rồi đây!"
+ can | BONG.gio.vui | Tớ chia lại: mỗi người chỉ giữ *đúng một khối nhỏ*. Của mẹ để trong tủ bếp, của bà để trong giỏ kim chỉ, của tớ để trong tủ áo.
+ rong | BI.cuoi.om@-.8 ME.cuoi.vo@0,-.2 BONG.nhao.cuoi@.8 *36@0,-.6/.9*1.4 | Tối ấy cả nhà ngồi quanh cái bàn bé xíu, *khuỷu tay chạm khuỷu tay*. Rau hơi mặn, vì bố rắc muối bù cho cả ngày.
+ can | BA.cuoi.gat | Bà bảo: "Nhà thì chỉ cần *rộng vừa đủ để thương nhau* thôi cháu ạ." Rồi bà cất cái áo mưa đi.
+# ket
+BBC-014 trung | BO.nghi.thi BONG.nghi | Khuya, tớ thấy bố lén lút trong góc nhà. Bố còn giấu lại *một khối cuối cùng*. Bố nhìn trước nhìn sau, rồi nhét nó vào... *cái ví*. ~BAT-062@7.4
+ can! | BO.long.vay | Phùuu! Cái ví phồng to, rộng thênh thang, *mười hai ngăn*, có cả cửa sổ! Bố mừng rỡ, mở toang ra đếm tiền. !!VÍ RỘNG!
+ can | BO.chan | Ngăn một: trống. Ngăn hai: trống. Bố gọi vào trong: "Có ai không?" Vọng ra: "*Không... không... không...*"
+ can | BONG.cuoi.che | Đi hết mười hai ngăn, bố tìm thấy *đúng một tờ hai nghìn*, ngồi co ro ở góc. Nó bảo rộng quá, nó *sợ ma*.
+# chao
+ can | BONG.vay.cuoi | Tối nay ăn cơm, bạn thử ngồi sát vào bố mẹ một chút nhé! *Chật mà vui* đấy! Hẹn gặp cả nhà ở tập sau!

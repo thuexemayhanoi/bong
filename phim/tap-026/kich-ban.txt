@@ -1,0 +1,46 @@
+tieude: Gõ Nhầm Dấu, Gà Rán Thành Gà Rắn! Bàn Phím Biến Hình | Hoạt Hình Hài
+tap: 26
+mota: Bộ gõ mới tự sửa cả thế giới theo dấu tiếng Việt mà Bông vừa gõ. Gọi gà rán mà gõ thành gà rắn, thế là một con gà dài ngoằng uốn quanh bàn ăn. Rồi bố lại đòi gõ thêm món!
+tukhoa: gõ tiếng Việt, dấu tiếng Việt, gà rán, sai chính tả, chơi chữ hài hước
+ghim: Bạn từng gõ nhầm dấu câu nào buồn cười nhất? ⌨️
+bia: GÀ RÁN/HÓA RẮN!
+# mo
+BBC-015 can! | BONG.ha.lui | Trên bàn ăn nhà tớ có một con gà. Mà nó *dài hai mét*, trườn qua đĩa rau, và nó vừa... thè lưỡi! !!GÀ GÌ THẾ?
+ | &26(0>.6) | Tớ gọi *gà rán*. Mà ngón tay tớ gõ nhầm có một cái dấu thôi. Thành ra *gà rắn*!
+ can | BONG.hong.nguong^cam=061 | Chào cả nhà, tớ là Bông! Nhà tớ mới có bộ gõ tiếng Việt siêu thông minh. Luật của nó: tớ *gõ dấu nào, đồ vật biến theo dấu ấy*.
+# vd
+BBC-015 trung | ME.vui.gio BI.long | Tối nay mẹ bận, mẹ bảo tớ gọi đồ ăn. Em Bi thèm gà rán. Tớ mở máy, gõ: gờ a huyền gà... rờ a... rồi *trượt tay*. ~BAT-049@5 ~BAT-049@5.6
+ trung! | BI.ha.giat %9@.6,.1/.3 | Bùm! Con gà rắn uốn éo quanh lọ tương ớt. Nó kêu: "Cục tác... *xì xì xì*..." ~BAT-084@3 !!XÌ XÌ!
+ can | BI.long.gio | Bi hỏi: "Chị ơi, con này *ăn cánh hay ăn đuôi*?" Tớ thì không dám ăn, vì nó đang nhìn tớ, như hỏi xem ai ăn ai.
+ can | BONG.nguong.dt | Bình tĩnh. Sửa lại là xong. Xóa dấu sắc... thêm dấu nặng... Ơ! Chết! Tớ lại gõ thành *gà rận*! ~BAT-049@2 ~BAT-049@3
+# rac
+BBC-015 trung | %9@0 BI.cuoi.gai@-.8 | Bùm! Con gà ngắn lại, ngồi phịch xuống, rồi *gãi sồn sột*. Nó gãi, Bi gãi, tớ cũng thấy ngứa theo! ~TT-114@3
+ can | BONG.gian.dt | Tớ bực quá, xóa luôn chữ "gà". Biến! Thế là con gà biến mất. Chỉ còn lại đúng một chữ... *"rận"*.
+ can! | BI.ha.chi | Trên đĩa, một *con rận bé xíu* đứng ngơ ngác, đeo cái tạp dề, tay cầm thực đơn: "Dạ, quý khách dùng gì ạ?" !!RẬN BỒI BÀN!
+ trung | BO.vui.di@-.9^di=-.3 BONG.nguong@.6 | Bố đi làm về, ngó qua vai tớ: "Con gõ gì thế, để bố giúp!" Bố gõ thêm món *canh bí*. Mà bố gõ có hai ngón.
+ can | BO.ha.giat | Canh bí thành *canh bì*. Rồi thành canh... *Bi*! Em Bi đang ngồi trên ghế, tự nhiên thấy mình ngồi trong nồi canh, cổ đeo cọng hành. ~BAT-061@6
+ can | BI.cuoi.vay^cam=044 | May mà canh nguội. Bi khoái chí, đạp nước: "Mẹ ơi, con *ngon không*?" ~BAT-078@3
+ | BA.dt.vui BONG.so | Bà cũng góp vui, gõ thêm *cá kho*. Thiếu mất cái dấu, thành "ca kho". Ngoài sân, nguyên một *cái kho* bắt đầu hát cải lương, giọng còn rất mùi.
+ trung | ME.ha.giat BONG.so | Mẹ bước vào, thấy con trai trong nồi, con rận bưng khay, còn bố thì đang gõ tiếp món *bò kho*. Mẹ hét: "Dừng tay!"
+ rong | =BDC-072@-.6,.1*1.4 N16.roi@.7 | Muộn mất rồi. Bò kho thành *bò khô*. Bò khô thành *bò khò*. Giữa bếp có một con bò nằm ngủ, ngáy khò khò, chăn đắp tới tận mũi. !!KHÒ KHÒ
+# nguy
+BBC-015 trung! | BONG.so.giat BO.nguong.gai | Rồi bố định gõ chữ "*nhà*" để ghi địa chỉ giao hàng. Bố đang phân vân: nhà dấu huyền, hay *nhá* dấu sắc? ~BAT-051@3
+ can | BONG.meu.lac | Không! Gõ nhầm chữ ấy là nhà mình bị *nhai mất*! Tớ ôm chặt bàn phím mà tay run lẩy bẩy.
+ can | ME.so.gio | Con bò trở mình, đá bay cái ghế. Bi thì bắt đầu *nổi váng mỡ*. Bụng cả nhà réo ầm ầm như trống hội. ~BAT-034@5
+# nghi
+ can+ | BONG.suy | Tại sao cứ sửa là lại sai thêm? Vì tớ *vội*. Vì tớ sửa chỗ này, vá chỗ kia, mà chưa bao giờ đọc lại cả câu.
+ can | BONG.long.gio "GÕ_LẠI_TỪ_ĐẦU!"@0,-.2/2.35 | Vậy thì... *xóa hết*! Làm lại từ đầu, thật chậm, thật cẩn thận!
+# giai
+ trung | BONG.vui.dt BI.vui | Tớ hít một hơi, xóa sạch cả dòng. Con bò tan biến, còn để lại *cái chăn*. Bi bụp một phát, ngồi lại trên ghế, tóc vẫn thơm mùi hành.
+ can | BONG.suy.viet | Tớ gõ từng chữ một, đọc thành tiếng. Gờ... a... *huyền*. Gà! Rờ... a... nờ... *sắc*. Rán! Đọc lại một lần. Đọc lại lần nữa.
+ can! | BONG.cuoi.vay^cam=039 | *Gà rán!* Bùm! Vàng ươm, giòn rụm, khói bốc nghi ngút! Không có con nào thè lưỡi hết! ~BAT-065@3 !!GÀ RÁN!!!
+ | &26(.05>0) | Tớ gõ tiếp: cơm nóng. Đúng cơm nóng. Rau muống. Đúng rau muống. Tớ còn gõ được cả *ba cốc trà đá*, đủ dấu, đủ đá.
+ rong | BI.nhao.cuoi@-.8 BONG.hao.hong@0,-.2 ME.vo.cuoi@.8 *36@0,-.6/.9*1.3 | Cả nhà vỗ tay! Mẹ khen tớ *viết đúng chính tả nhất nhà*. Con rận cúi chào, cởi tạp dề, xin nghỉ ca.
+ can | BONG.nghi.keo | Trước khi ăn, tớ nhẹ nhàng *kéo cái bàn phím* ra thật xa chỗ bố ngồi. Thật xa. Tận ngoài hiên.
+# ket
+BBC-015 trung | BO.cuoi.gio BONG.vui | Bố xoa tay, cười tủm tỉm: "Yên tâm! Bố *kịp gọi thêm một món* từ nãy rồi. Món bố thích nhất: mực!"
+ can! | BONG.ha.nghieng | Mực! Mực nướng, mực chiên, mực hấp gừng! Chữ này không có dấu nào sai cả! Kính coong! *Đồ ăn tới rồi!* ~BAT-049@6
+ trung | ME.chan@-.8,-.1 BO.nguong.gai@.8,-.1 =BDC-039@0,.1/.3*1.6 | Cả nhà mở hộp ra. Bên trong là một đĩa... *mực tím*. Loại để viết bài. Sóng sánh, thơm mùi học kỳ. !!MỰC TÍM?
+ can | BONG.hao.vay^cam=013 | Không ai nói gì. Tớ lặng lẽ lấy *cây bút máy* ra, chấm một cái, rồi làm luôn bài tập Tiếng Việt.
+# chao
+ can | BONG.vay.cuoi | Đố bạn đấy: chữ "*ma*" thêm đủ năm dấu thì ra những con gì, cái gì? Viết ra cho Bông nhé, mà nhớ gõ cho đúng!

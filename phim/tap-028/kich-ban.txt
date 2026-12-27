@@ -1,0 +1,45 @@
+tieude: Quân Cờ Ngáp Là Bỏ Đi Ngủ! Ván Cờ Buồn Ngủ Nhất | Hoạt Hình Hài
+tap: 28
+mota: Ở giải cờ tí hon, quân cờ nào ngáp thì sẽ tự nhảy về ô nghỉ. Bông đang thắng thì quân xe lăn ra ngáp, rồi Bi kể một câu chuyện dài ơi là dài. Cuối cùng chỉ còn hai ông vua cố mở mắt!
+tukhoa: chơi cờ, cờ vua cho bé, giải cờ, quân cờ biết ngủ, buồn ngủ
+ghim: Bạn vừa ngáp khi đọc chữ "ngáp" đúng không? 🥱
+bia: QUÂN CỜ/BUỒN NGỦ!
+# mo
+BBC-011 can! | BONG.ha.chi | Chiếu tướng! Tớ sắp thắng rồi! Chỉ còn một nước nữa thôi! Và quân xe của tớ... vừa *ngáp* một cái! !!Ơ, ĐỪNG!
+ | &28(0>.5) | Ngáp xong, nó *nhảy khỏi bàn cờ*, chui vào ô nghỉ, kéo chăn lên đắp. Ngủ luôn!
+ can | BONG.hong.meu | Chào cả nhà, tớ là Bông! Giải cờ tí hon trường tớ có luật rất lạ: quân nào *buồn ngủ* thì được tự về ô nghỉ, không ai được bắt nó ở lại.
+# vd
+BBC-011 trung | BONG.vui.ngoi N15.nghi.ngoi | Đối thủ của tớ là bạn Kha, vô địch năm ngoái. Bạn ấy suy nghĩ *lâu lắm*. Mỗi nước đi, bạn nghĩ đủ thời gian nấu một nồi xôi.
+ can | N15.suy | Bạn Kha đặt tay lên cằm. Một phút. Năm phút. *Mười phút*. Con ruồi đậu trên bàn cờ, tưởng là bảo tàng.
+ trung | BONG.chan DUY.suy.gio | Duy làm bình luận viên: "Thưa quý vị, bạn Kha đang... đang nghĩ. Vâng. *Vẫn đang nghĩ* ạ." Micro của Duy cũng muốn ngủ gật.
+ can! | BONG.ha | Và chuyện gì phải đến đã đến. Quân mã của tớ gục xuống. Quân tượng *dựa vào quân mã*. Hai đứa ngáy khe khẽ. !!NGÁP LÂY!
+# rac
+BBC-011 trung | BI.vui.di@-.9^di=-.2 BONG.nguong@.6 | Đúng lúc ấy em Bi vào cổ vũ. Bi bảo: "Chị cứ đánh đi, để em *kể chuyện* cho đỡ chán nhé!" Tớ chưa kịp can thì Bi đã kể.
+ can | BI.gio.long | "Ngày xửa ngày xưa, có một con ốc sên. Nó đi. Nó đi. Nó *lại đi*. Rồi nó nghỉ. Rồi nó đi. Rồi nó quên mất nó đi đâu..."
+ can! | N15.ha.giat | Ngáp! Ba quân tốt của bạn Kha *bò ra khỏi bàn*. Ngáp! Hậu của bạn ấy tháo vương miện, thay đồ ngủ. !!HẬU CŨNG NGỦ!
+ trung | BI.vui.gio N27.chan | "...Rồi con ốc sên gặp một con ốc sên khác. Hai con nhìn nhau. *Nhìn thật lâu*..." Trọng tài bắt đầu gục lên gục xuống.
+ | &28(.5>1) | Ngáp, nhảy. Ngáp, nhảy. Cả đội quân *xếp hàng về ô nghỉ*. Ô nghỉ chật cứng, có quân phải nằm dưới gầm. ~BAT-023@1 ~BAT-023@2 ~BAT-023@3
+ can | BONG.so.gai | Trên bàn cờ sáu mươi tư ô, bây giờ chỉ còn đúng *hai ông vua*. Hai ông nhìn nhau, mắt díp lại, lấy que tăm chống mí.
+ trung | N27.roi.gio BONG.nguong | Trọng tài lật sổ: "Không có quân thì... *đánh bằng gì*? Hai vua oẳn tù tì à?" Hai vua lắc đầu. Vua không có tay.
+ can | TEO.cuoi.gio | Tèo ngồi dưới góp ý: "Hay cho *hộp bút* của tớ vào thay!" Cục tẩy của Tèo xung phong làm tượng. Nó đi được hai ô thì cũng ngáp nốt.
+# nguy
+BBC-011 trung! | N19.so.gio BONG.so | Thầy hiệu trưởng chạy vào: "Các em ơi! *Đài truyền hình* tới quay trận chung kết! Năm phút nữa lên sóng!" ~BAT-058@.1 !!LÊN SÓNG!
+ can | BONG.meu.lac | Lên sóng cái gì bây giờ? Chiếu cảnh ba mươi quân cờ *đắp chăn* à? Tớ lay quân xe, nó trở mình, nói mớ: "Năm phút nữa thôi mẹ..."
+ | COM.gio.vui DUY.lac | Cốm đề nghị: "Hay mình *hát ru ngược* cho tụi nó dậy?" Duy tính nhanh: "Hát ngược thì phải thuộc bài xuôi trước. Mà tớ chưa thuộc."
+# nghi
+ can+ | BONG.suy | Quân cờ ngủ vì *chờ lâu quá*, chẳng có gì làm. Người ta chán thì người ta ngủ, cờ cũng vậy thôi.
+ can | BONG.long.gio^cam=055 "CHƠI_NHANH_LÊN!"@0,-.2/2.35 | Vậy thì phải làm cho ván cờ *vui lên, nhanh lên*!
+# giai
+ trung | BONG.hao.vay^cam=055 N15.nghieng | Tớ đề nghị bạn Kha: "Mỗi nước chỉ được nghĩ *mười giây*! Mà trước khi đi, phải đọc một câu đố cho quân cờ nghe!"
+ can | N15.vui.gio | Kha gãi đầu, rồi thử: "Đố các bạn, con gì *càng to càng nhỏ*?" Trong ô nghỉ, một quân tốt mở hé một mắt...
+ can | BONG.cuoi.gio | "Con cua! Càng nó to, mà nó thì nhỏ!" Quân tốt bật dậy cười khành khạch. *Quân mã cũng tỉnh*! Rồi quân tượng! ~BAT-073@4
+ | &28(.9>.02) | Từng quân, từng quân *nhảy trở lại đúng ô của mình*. Hậu đội vương miện, quên thay cả bộ đồ ngủ. ~BAT-023@.6 ~BAT-023@1.4 ~BAT-023@2.2
+ trung | BONG.vui.chi N15.cuoi.chi | Tạch! Tạch! Tạch! Ván cờ nhanh như pháo rang. Câu đố bay qua, câu đố bay lại. Khán giả vừa xem cờ, vừa *cười đau cả bụng*. ~BAT-032@.4:-6 ~BAT-032@1:-6 ~BAT-032@1.6:-6
+ rong | BONG.nhao.cuoi@-.7 N15.vo.cuoi@.1,-.2 BI.nhao.cuoi@.8 *36@0,-.5/.9*1.4 | Máy quay chiếu thẳng! Kết quả: *hòa*! Hai vua ôm nhau, tức là... chạm đầu cái cốc. Cả nước vỗ tay! !!HÒA RỒI!
+# ket
+BBC-011 trung | N27.vui.gio BONG.vui | Trọng tài đứng lên, hắng giọng, đọc kết quả thật trang trọng. Đọc xong tên tớ, đọc xong tên Kha, ông *lấy tay che miệng*...
+ can! | N27.chan | Oáp! Một cái ngáp dài, dài nhất từ đầu giải. Và cái ghế trọng tài... *khẽ rùng mình*. !!OÁP!
+ rong! | N27.ha.ngoi@-.3^di=1.1^nhay BONG.ha@-.9 =BSC-001@-.3,-.1^di=1.1^nhay | Hấp! Cái ghế mang theo cả trọng tài *nhảy tưng tưng* về phía ô nghỉ! Ba mươi quân cờ nằm xích vào, nhường cho ông một góc chăn. ~BAT-026@.2 ~BAT-026@1
+ can | BI.vui.gio | Bi ghé tai ông, thì thầm: "Để cháu *kể nốt chuyện con ốc sên* cho ông dễ ngủ nhé. Rồi nó đi. Nó lại đi..."
+# chao
+ can | BONG.chan.vay | Bạn có ngáp theo không đấy? Tớ thì... oáp... thôi chết, *ghế tớ nó bắt đầu rung* rồi! Hẹn gặp ở tập sau nhé, chúc ngủ ngon!
