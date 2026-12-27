@@ -1,0 +1,48 @@
+tap: 1
+tieude: Đụng Hàng Là Dính Lưng! Bông Cứu Cả Đội Múa Bằng Một Cái Nơ | Hoạt Hình Hài
+mota: Ở trường Bông, hễ mặc giống hệt nhau là dính lưng vào nhau như nam châm. Đúng hôm hội diễn, mười hai bạn trong đội múa mặc y chang nhau! Bông sẽ gỡ rối thế nào, và ba ông bố áo kẻ dưới khán đài định làm gì?
+tukhoa: đụng hàng, mặc áo giống nhau, dính nhau như nam châm, hội diễn văn nghệ, đội múa
+ghim: Nếu mặc giống nhau là dính lưng, bạn sẽ dính với ai trong lớp? 😆
+bia: ĐỤNG HÀNG/LÀ DÍNH!
+# mo
+BBC-004 trung+ | BONG.gio.cuoi | Cứu với! Tớ với Cốm vừa *dính lưng* vào nhau, ngay giữa cổng trường!
+ rong! | &1(0.02>0.6) | Cạch một cái, như hai cục *nam châm*. Tớ bước tới, Cốm bị kéo lùi. Cốm bước tới, tớ đi giật lùi! !!CẠCH!
+ can | BONG.noi.hong | Chào cả nhà, tớ là Bông! Trường tớ có một luật kỳ lạ lắm: hễ mặc *giống hệt nhau* là dính lưng vào nhau.
+ | BONG COM:021 | Mà hôm nay là ngày hội diễn. Tớ với Cốm rủ nhau mua một kiểu váy cho xinh. Xinh thì có xinh, mà giờ đi đâu cũng phải *đi hai người*.
+# vd
+BBC-007 rong> | COM:021@-.8^di=.6 BONG@-1.2,-.3^di=.2 | Hai đứa dìu nhau lên cầu thang. Tớ đếm một, Cốm bước hai. Tớ rẽ trái, Cốm rẽ phải. Thế là cả hai *xoay vòng vòng* như cái chong chóng.
+ trung | THAY.nghi.hong BONG.nguong | Thầy Nghiêm đi ngang, nhìn một lúc rồi hỏi: "Hai em tập *tiết mục gì* đấy?" Cốm nhanh miệng: "Dạ, múa cua ạ!"
+ can | THAY.gat.vui | Thầy gật gù: "Ừ, cua này *bò đẹp* đấy." !!CUA?
+ | COM:021.cuoi.che BONG.nguong.gai | Thầy đi khuất rồi, hai đứa mới dám cười. Mà hễ cười là lưng rung, lưng rung là *đầu cụng đầu*. Cốp! Đau điếng! ~BAT-032@3.6
+# rac
+BBC-006 trung! | N9:mua.ha N10:mua.ha N12:mua.so | Nhưng khoan! Hai đứa tớ chưa là gì. Mở cửa phòng thay đồ ra, tớ nhìn thấy đội múa. *Mười hai bạn*, mười hai bộ váy, giống nhau như đúc!
+ can | BONG.ha.lac | Tớ hét: "Đừng lại gần nhau!" Muộn rồi.
+ rong! | N9:mua^di=0@-1.2 N10:mua@0 N12:mua^di=.2@1.2 *16@0,.4/.9 | Cạch! Cạch! Cạch cạch cạch! Cả đội *nhập lại* thành một vòng tròn, mặt quay ra ngoài, y như bông hoa mười hai cánh. ~BAT-035@.3 ~BAT-035@.8 ~BAT-035@1.2 !!CẠCH CẠCH!
+ trung | N9:mua.chay N10:mua.keo | Bạn đứng trước bảo: "Đi trái!" Cả vòng đi trái. Bạn đứng sau bảo: "Trái nào? Trái của tớ là *phải của cậu* mà!"
+ | TEO:mua.chay.cuoi@.2^di=1.1 N9:mua.ha@-.5 | Đang giằng co thì Tèo nhớ ra mình đói. Tèo xuống căng tin *mua bánh*. Mà Tèo đi, thì mười một bạn kia cũng phải đi! Có bạn chưa kịp xỏ giày, cứ thế *nhảy lò cò* ra khỏi phòng.
+BBC-013 rong> | TEO:mua@-.9^di=.9 N9:mua@-1.3,-.4^di=.4 N10:mua@-1.6,-.1^di=0 | Cả bông hoa lăn lông lốc xuống căng tin. Cô bán bánh nhìn ra, thấy mười hai cái miệng, liền hỏi: "*Mười hai cái* hả con?" !!LĂN LUÔN!
+ can | TEO:mua.nguong.vay^cam=032 | Tèo bảo: "Dạ một cái thôi, nhưng cô cắt giùm con *mười hai miếng*."
+# nguy
+BBC-006 can! | N16.so.dt | Đúng lúc ấy loa trường vang lên: "Mời đội múa chuẩn bị! Còn *năm phút* nữa!" ~BAT-058@.1 !!CÒN 5 PHÚT
+ trung | N9:mua.meu N10:mua.so N12:mua.khoc | Năm phút! Ai cũng cuống. Kéo ra không được. Đếm một hai ba cùng nhảy cũng không được. Có bạn định *cởi giày* cho khác nhau, ai dè cả mười hai bạn cùng nghĩ ra, cùng cởi.
+ can | N12:mua.khoc.lac | Thế là lại giống nhau. Lại *cạch*! Có bạn mếu máo: "Hay là mình múa bài... *bông hoa bị dính* được không?"
+# nghi
+BBC-006 can+ | BONG.suy.gai | Tớ đứng nghĩ, tay cứ nghịch cái nơ trên đầu. Nghịch qua, nghịch lại, cái nơ *lệch* sang một bên.
+ rong | &1(0.6>1) | Tách! Tự nhiên lưng tớ nhẹ bẫng. Cốm *rời ra*, chúi về phía trước ba bước! ~BAT-036@.2 !!TÁCH!
+ can | BONG.long.gio "À,_RA_RỒI!"@0,-.2/2.35 | À! Ra rồi! Luật bảo giống *hệt* nhau mới dính. Vậy chỉ cần khác đi một tí tẹo là xong!
+# giai
+ trung | BONG.hao.vay^cam=022 =BDC-022@.5,.1*1.3 =BDC-022@-.5,.1*1.3 | Tớ vớ ngay cuộn ruy băng, cắt thành mười hai khúc. Mỗi bạn một khúc, *muốn buộc đâu thì buộc*!
+ | N9:mua.vui.gio N10:mua.cuoi.nhao | Bạn buộc cổ tay. Tách! Bạn buộc tóc. Tách! Bạn buộc mắt cá chân. Tách! ~BAT-036@.9 ~BAT-036@1.9 ~BAT-036@3
+ can | TEO:mua.cuoi.vay^cam=032 | Riêng Tèo buộc ruy băng vào *ổ bánh mì*. Tớ bảo thế không tính. Tèo cãi: "Nhưng nó đi biểu diễn cùng tớ mà!"
+ | TEO:mua.nguong COM:021.cuoi.che | Thôi được, *tách* luôn cho nhanh! Cả đội chạy ào ra cánh gà, vừa đúng lúc nhạc nổi lên. ~BAT-036@.6
+# giai
+BBC-005 rong+ | N9:mua.mua.cuoi@-.8 N10:mua.mua.cuoi@0,-.4 N12:mua.mua.cuoi@.8 | Đèn bật sáng. Mười hai bạn, mười hai kiểu buộc ruy băng, xoay một vòng là *bay phấp phới*, đẹp hơn cả lúc tập! Đến đoạn nắm tay nhau, tớ nín thở. May quá, *không ai dính* ai!
+ trung | N28.long.vo N19.cuoi.vo | Cô giám khảo khen: "Trang phục sáng tạo quá! Ai *thiết kế* thế?"
+ can | BONG.hao.noi | Tớ hất tóc: "Dạ, thiết kế *trong năm phút* ạ!"
+# ket
+ rong | BO:ke.vo.cuoi@-.75 ONG.vo@.7 *36@0,-.6/.9*1.6 | Cả hội trường vỗ tay rầm rầm. Dưới sân, bố tớ đứng dậy vỗ to nhất. Bố mặc cái *áo kẻ* mới mua.
+ can! | BONG.ha.giat | Khoan đã. Bố của Cốm cũng đứng dậy. Bố của Tèo cũng đứng dậy. Cả ba ông bố, ba cái áo kẻ, *giống nhau y đúc*! !!KHOAN!
+ rong! | BO:ke.nguong@-.55 BO:ke.ha@0,-.25 BO:ke.nguong@.55 *16@0,.3/1 | Cạch! Cạch! Ba ông bố *dính thành một hàng*, đứng thẳng đơ giữa hội trường. ~BAT-035@.1 ~BAT-035@.6 !!CẠCH CẠCH!
+ trung | BO:ke.cui@-.55 BO:ke.cui@0,-.25 BO:ke.cui@.55 | Cả ba nhìn nhau, rồi tỉnh bơ, cùng *cúi chào* khán giả một cái thật đều. Cả hội trường cười nghiêng ngả. Cô giám khảo giơ bảng: "*Mười điểm!* Tiết mục cuối hay nhất!"
+# chao
+BBC-004 can | BONG.vay.cuoi | Còn bạn, nếu lớp bạn có luật này, thì bạn sẽ dính với ai? Kể cho Bông nghe nhé! Mai nhớ *mặc khác* bạn đấy!

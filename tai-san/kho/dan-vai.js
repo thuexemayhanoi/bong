@@ -84,3 +84,8 @@ export const TRANGPHUC={
 '025':vaiNV('004',{ao:['Áo phông cổ tròn','ham','nghe']}),'026':vaiNV('006',{pk:[['Tạp dề','la'],'Nón lá']}),
 '027':vaiNV('034',{ao:['Áo vua','gach','nghe'],mat:{mieng:'cuoiTo',mohoi:0,ngh:0}}),'028':()=>{const p=vaiNV('024',{})();p.J.than.add(dung('h .16,.07,.02 @.1,.2,.16 #trang;v .15,.06:chu:TÀI_XẾ|gach @.1,.235,.172'));return p;},
 };
+
+// Mặc nhanh một kiểu đồ cho bất kỳ vai nào, giữ mặt và tóc của vai: vaiMac('010','mua')
+export const KIEU={mua:{ao:['Áo múa','gach','trang'],duoi:['vayXoe','gach','nghe'],giay:['Giày bệt','gach']},ke:{ao:['Áo kẻ','trang','gach']},ngu:{ao:['Áo ngủ','troi','trang'],duoi:['quan','troi','trang'],giay:['Dép','trang']},thao:{ao:['Áo thể thao','ngoc','trang'],duoi:['short','ngoc-'],giay:['Giày thể thao','nghe']},
+truong:{ao:['Áo đồng phục','trang','ham']},vutru:{ao:['Áo phi hành','trang','dat'],duoi:['quan','trang','dat'],giay:['ung','dat'],gang:'dat'},tron:{ao:['Áo trơn','trang']},vua:{ao:['Áo vua','gach','nghe']},tien:{ao:['Áo tiên','mint','hong']},lab:{ao:['Áo blouse','trang','ngoc']},xanh:{ao:['Áo trơn','lam']},do:{ao:['Áo trơn','gach']},vang:{ao:['Áo trơn','nghe']}};
+export const vaiMac=(ma,k)=>vaiNV(ma,KIEU[k])();

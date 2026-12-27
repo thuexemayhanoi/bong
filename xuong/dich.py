@@ -10,17 +10,26 @@ PX = {'PX-1': 'Phố nhà ống', 'PX-2': 'Phố nhà ống ban đêm', 'PX-3': 
 CHO = {1: [(0, 0)], 2: [(-.42, 0), (.42, 0)], 3: [(-.72, 0), (0, -.35), (.72, 0)], 4: [(-.78, .1), (-.28, -.45), (.28, .1), (.78, -.45)], 5: [(-.95, 0), (-.48, -.5), (0, .1), (.48, -.5), (.95, 0)]}
 NHAC = dict(mo=31, vd=1, rac=2, nguy=37, buon=44, nghi=42, giai=3, ket=48, lat=49, chao=50)  # 1, 2, 3 = bài của nhóm chủ đề
 NHOM = ['Tủ đồ phép thuật', 'Nhà Bông', 'Sân trường', 'Ăn gì hôm nay', 'Hội thú cưng', 'Công nghệ dở khóc dở cười', 'Phố xá kỳ quặc', 'Thi đấu mà như diễn hài', 'Cổ tích bị lỗi', 'Vũ trụ xàm xí']
-THUOC = {'di', 'nhay', 'run', 'xoay', 'to', 'nho', 'roi', 'nang', 'lo', 'm2', 'd2', 'cham', 'noi', 'lat'}
+THUOC = {'di', 'nhay', 'run', 'xoay', 'to', 'nho', 'roi', 'nang', 'lo', 'm2', 'd2', 'cham', 'noi', 'lat', 'cam'}
+TAT = {k: v.replace('_', ' ') for k, v in (p.split('=') for p in ('vui=Cười_nhẹ cuoi=Cười_hết_cỡ nguong=Cười_ngượng so=Sợ_nhẹ ha=Há_hốc khoc=Khóc_toon meu=Mếu gian=Giận_dỗi nghi=Nheo_mắt_nghi_ngờ suy=Nhíu_mày_suy_nghĩ long=Mắt_long_lanh hao=Tự_hào nhay=Nháy_mắt chan=Chán_nản roi=Bối_rối thuong=Trung_tính '
+    'vay=Vẫy_tay chi=Chỉ_tay hong=Chống_nạnh gio=Giơ_tay_phát_biểu vo=Vỗ_tay nhao=Nhảy chay=Chạy_tại_chỗ di=Đi_thường giat=Phản_ứng_giật_mình gai=Gãi_đầu lac=Lắc_đầu gat=Gật_đầu nga=Ngã_ngồi_toon truot=Trượt_chân_toon om=Ôm_đồ mua=Múa_nhịp_đơn keo=Kéo day=Đẩy cui=Cúi_chào che=Che_miệng_cười viet=Cầm_bút_viết dt=Gõ_điện_thoại ngoi=Ngồi_xuống nghieng=Nghiêng_đầu thi=Thì_thầm nem=Ném_nhẹ da=Đá_bóng dua=Đưa_nhận_đồ nang=Nâng_đồ nhat=Cúi_nhặt cat=Tạo_dáng_catwalk coi=Thổi_còi lui=Bật_lui dap=Đạp_xe').split())}
+# khi kịch bản không ghi: máy tự chọn góc quay, nét mặt, động tác theo đoạn truyện
+GOC = {1: ['trung+', 'can', 'trung>', 'thap+', 'can-', 'trung<'], 2: ['trung+', 'rong<', 'trung>', 'thap', 'rong+', 'trung-'], 3: ['trung+', 'rong+', 'trung>', 'rong-', 'trung<']}
+MATD = dict(mo=['Cười nhẹ', 'Cười hết cỡ'], vd=['Bối rối', 'Há hốc', 'Cười nhẹ'], rac=['Há hốc', 'Bối rối', 'Sợ nhẹ', 'Cười ngượng'], nguy=['Sợ nhẹ', 'Há hốc', 'Mếu'], buon=['Mếu', 'Chán nản'], nghi=['Nhíu mày suy nghĩ', 'Mắt long lanh'], lat=['Há hốc', 'Bối rối'], giai=['Tự hào', 'Cười nhẹ', 'Mắt long lanh'], ket=['Cười hết cỡ', 'Há hốc'], chao=['Cười hết cỡ'])
+DT = dict(mo=['Chỉ tay', 'Giơ tay phát biểu', 'Chống nạnh'], vd=['Nghiêng đầu', 'Chỉ tay', 'Gãi đầu'], rac=['Gãi đầu', 'Phản ứng giật mình', 'Lắc đầu', 'Chỉ tay'], nguy=['Phản ứng giật mình', 'Chạy tại chỗ', 'Lắc đầu'], buon=['Lắc đầu', 'Nghiêng đầu'], nghi=['Gãi đầu', 'Giơ tay phát biểu'], lat=['Phản ứng giật mình', 'Bật lui'], giai=['Chỉ tay', 'Gật đầu', 'Chống nạnh', 'Vỗ tay'], ket=['Vỗ tay', 'Che miệng cười'], chao=['Vẫy tay'])
+CHUNG = '#Shorts #hoathinh #hoathinh3D #haihuoc #BongDaiTy', 'hoạt hình hài, hoạt hình 3D, hoạt hình Việt Nam, phim hoạt hình ngắn, Bông Đại Tỷ, chuyện hài hước, shorts hoạt hình'
+KIEU = 'mua ke ngu thao truong vutru tron vua tien lab xanh do vang'.split()
 class Loi(Exception): pass
 def mon(t):
-    m = re.match(r'^("[^"]+"|[=%&*]?(?:[A-ZĐ]+-?\d+|[A-ZĐ]+|\d+)(?::\d+)?)', t)
+    m = re.match(r'^("[^"]+"|[=%&*]?(?:[A-ZĐ]+-?\d+|[A-ZĐ]+|\d+)(?::[a-z\d]+)?)', t)
     if not m: raise Loi(f'không hiểu: {t}')
     ten, con, o = m[1], t[m.end():], {'f': {}}
     for a, v in re.findall(r'\^([a-zA-Z]+\d?)(?:=([^\^]+?))?(?=\^|@|$)', con):
         if a not in THUOC: raise Loi(f'thuộc tính lạ ^{a}')
-        v = v.replace('_', ' ') if v else True
+        v = TAT.get(v, v.replace('_', ' ')) if v else True
         if a == 'm2' and v not in MAT or a == 'd2' and v not in DIEN: raise Loi(f'không có nét mặt/động tác: {v}')
-        o['f'][a] = v if a in ('m2', 'd2') or v is True else float(v)
+        if a == 'cam' and f'BDC-{v}' not in DM: raise Loi(f'không có đồ cầm {v}')
+        o['f'][a] = v if a in ('m2', 'd2', 'cam') or v is True else float(v)
     con = re.sub(r'\^[^@^]+', '', con); u = re.search(r'\((-?[\d.]+)(?:>(-?[\d.]+))?\)', con)
     if u: o['u'] = [float(u[1]), float(u[2] or u[1])]; con = con.replace(u[0], '')
     v = re.search(r'@(-?[\d.]*)(?:,(-?[\d.]*))?(?:,(-?[\d.]+))?', con)
@@ -28,7 +37,7 @@ def mon(t):
     for k, c in (('k', r'\*([\d.]+)'), ('y', r'/(-?[\d.]+)')):
         q = re.search(c, con)
         if q: o[k] = float(q[1]); con = con.replace(q[0], '')
-    dt = [a.replace('_', ' ') for a in con.split('.') if a]
+    dt = [TAT.get(a, a.replace('_', ' ')) for a in con.split('.') if a]
     if ten[0] == '"': o |= dict(loai='chu', ten=ten[1:-1].replace('_', ' '))
     elif ten[0] in '=%&*':
         ma = ten[1:]; ma = ma if '-' in ma else {'=': 'BDC-', '%': 'BSV-', '&': 'BLU-', '*': 'BFX-'}[ten[0]] + ma.zfill(3)
@@ -37,7 +46,9 @@ def mon(t):
     else:
         a, _, mac = ten.partition(':'); so = VAI.get(a) or (int(a[1:]) if re.fullmatch(r'N\d+', a) else 0)
         if not so or f'BNV-{so:03}' not in DM: raise Loi(f'không có vai: {a}')
-        o |= dict(loai='nv', ma=f'{so:03}', mac=mac.zfill(3) if mac else None, bong=a == 'BONG')
+        if mac and not mac.isdigit() and mac not in KIEU: raise Loi(f'không có kiểu đồ: {mac}')
+        if mac in ('23', '023', '24', '024'): raise Loi('023, 024 là cả nhóm người, dùng :mua hoặc :ke cho từng người')
+        o |= dict(loai='nv', ma=f'{so:03}', mac=(mac.zfill(3) if mac.isdigit() else mac) if mac else None, bong=a == 'BONG')
         for d in dt:
             if d == 'noi': o['f']['noi'] = True
             elif d in DIEN: o['d'] = d
@@ -49,14 +60,14 @@ def doc(f):
     for n, l in enumerate(pathlib.Path(f).read_text('utf8').splitlines(), 1):
         l = l.strip()
         if not l or l.startswith('//'): continue
-        if '|' not in l:
+        if '|' not in l or not C and re.match(r'[a-z_]+: ', l):
             if l[0] == '#':
                 doan = l[1:].strip()
                 if doan not in NHAC: raise SystemExit(f'dòng {n}: đoạn lạ {doan}, chỉ dùng {" ".join(NHAC)}')
             else: k, v = re.sub(r'\s+//.*$', '', l).split(':', 1); D[k.strip()] = v.strip()
             continue
         try:
-            a, b, c = [s.strip() for s in (l.split('|') + [''])[:3]]; q = dict(doan=doan, may='trung', mv='', giu=0.)
+            a, b, c = [s.strip() for s in (l.split('|') + [''])[:3]]; q = dict(doan=doan, may=None, mv='', giu=0.)
             for t in a.split():
                 m = re.fullmatch(r'(rong|trung|can|thap|cao)([-+<>!]*)', t)
                 if m: q['may'], q['mv'] = m[1], m[2]; continue
@@ -65,6 +76,18 @@ def doc(f):
                 canh = dict(ma=ma, neo=[float(x or 0) for x in neo.split(',')] if neo else None)
             if not canh: raise Loi('cảnh đầu chưa có bối cảnh')
             q['canh'] = canh; q['mon'] = [mon(t) for t in re.findall(r'"[^"]+"\S*|\S+', b)]
+            if not b and C:  # để trống: giữ người và đồ của cảnh trước, cơ chế chạy tiếp
+                q['mon'] = [json.loads(json.dumps(o)) for o in C[-1]['mon'] if o['loai'] not in ('fx', 'chu')]
+                for o in q['mon']:
+                    o['f'] = {}
+                    if o.get('tu'): o.pop('d', None); o.pop('m', None)
+                    if o['loai'] == 'coche': e = o.get('u', [0, 1])[1]; o['u'] = [e, min(1., e + .2)]
+            ng = [o for o in q['mon'] if o['loai'] == 'nv']
+            for j, o in enumerate(ng):
+                if 'm' not in o: o['m'] = MATD[doan][(len(C) + j) % len(MATD[doan])]; o['tu'] = 1
+                if 'd' not in o and 'di' not in o['f']: o['d'] = DT[doan][(len(C) * 2 + j) % len(DT[doan])]; o['tu'] = 1
+                if len(ng) == 1 and o['bong']: o['f']['noi'] = True
+            if not q['may']: L = GOC[3 if any(o['loai'] == 'coche' for o in q['mon']) else min(2, max(1, len(ng)))]; g = L[len(C) % len(L)]; q['may'], q['mv'] = re.match(r'([a-z]+)(.*)', g).groups()
             q['tieng'] = [[m[0], float(m[1] or 0), float(m[2] or 0)] for m in re.findall(r'~((?:BAT|TT)-\d+(?:-\d)?|NBG-\d+)(?:@([\d.]+))?(?::(-?\d+))?', c)]; c = re.sub(r'~(?:BAT|TT|NBG)-[\d-]+(@[\d.]+)?(:-?\d+)?', '', c)
             for m, *_ in q['tieng']:
                 tep = {'B': f'am/tep/{m}.ogg', 'N': f'nhac/tep/{m}.ogg', 'T': f'am/thu/{m if m.count("-") > 1 else m + "-1"}.ogg'}[m[0]]
@@ -159,7 +182,7 @@ def srt(C, dai):
         w = s.split(); k = min(range(1, len(w)), key=lambda k: abs(len(' '.join(w[:k])) - len(' '.join(w[k:])))); return ' '.join(w[:k]) + '\n' + ' '.join(w[k:])
     return '\n'.join(f'{i}\n{g(a)} --> {g(min(b, dai))}\n{dong(s)}\n' for i, (a, b, s) in enumerate(S, 1))
 def main(thu, tam):
-    thu, tam = pathlib.Path(thu), pathlib.Path(tam); tam.mkdir(parents=True, exist_ok=True); D, C = doc(thu / 'kich-ban.txt'); R = cum(C); (tam / 'loi.json').write_text(json.dumps([' '.join(sach(C[k]['loi']) for k in a) for a in R], ensure_ascii=False, indent=1), 'utf8'); co = (tam / 'giong.json').exists()
+    thu, tam = pathlib.Path(thu), pathlib.Path(tam); tam.mkdir(parents=True, exist_ok=True); D, C = doc(thu / 'kich-ban.txt'); Y = {str(y['tap']): y for y in json.loads((G / 'phim/y-tuong.json').read_text('utf8'))}.get(D['tap'], {}); D.setdefault('ten', Y.get('ten', '')); [D.setdefault('nhom', Y['nhom']) for _ in [0] if Y]; D.setdefault('bia_canh', str(next((i for i, q in enumerate(C) if any(o['loai'] == 'coche' for o in q['mon'])), 0) + 1)); R = cum(C); (tam / 'loi.json').write_text(json.dumps([' '.join(sach(C[k]['loi']) for k in a) for a in R], ensure_ascii=False, indent=1), 'utf8'); co = (tam / 'giong.json').exists()
     dat, het = canh_giong(C, R, tam) if co else uoc(C); dai = math.ceil((het + float(D.get('duoi', 1.6))) * FPS) / FPS
     for i, q in enumerate(C): q['t'] = 0. if i == 0 else round(max(0, q['bd'] - .08) * FPS) / FPS; q['wipe'] = bool(i and q['doan'] != C[i - 1]['doan'] and q['canh']['ma'] != C[i - 1]['canh']['ma'])
     for i, q in enumerate(C): q['giay'] = round((C[i + 1]['t'] if i + 1 < len(C) else dai) - q['t'], 4)
@@ -173,5 +196,5 @@ def main(thu, tam):
         (thu / 'phu-de.srt').write_text(srt(C, dai), 'utf8')
         if 'tieude' in D:
             if len(D['tieude']) > 100: raise SystemExit('tiêu đề dài quá 100 ký tự')
-            (thu / 'seo.json').write_text(json.dumps(dict(tap=P['tap'], kenh='CHƯA LẬP', tieu_de=D['tieude'], mo_ta=D['mota'].replace('\\n', '\n') + '\n\nGiọng đọc trong phim là giọng AI. Hình 3D, nhạc và tiếng động do kênh tự làm.\n\n' + D['hashtag'], tu_khoa=[k.strip() for k in D['tukhoa'].split(',')], hashtag=D['hashtag'].split(), binh_luan_ghim=D.get('ghim', ''), dai_giay=round(dai, 1), dinh_dang='YouTube Shorts dọc 1080x1920', phu_de='phu-de.srt', anh_bia='anh-bia.jpg', noi_dung_ai=True, danh_cho_tre_em=None, ghi_chu='danh_cho_tre_em để trống: chủ kênh tự chọn khi đăng. Nhớ bật nhãn nội dung AI.'), ensure_ascii=False, indent=1) + '\n', 'utf8')
+            (thu / 'seo.json').write_text(json.dumps(dict(tap=P['tap'], kenh='CHƯA LẬP', tieu_de=D['tieude'], mo_ta=D['mota'].replace('\\n', '\n') + '\n\nGiọng đọc trong phim là giọng AI. Hình 3D, nhạc và tiếng động do kênh tự làm.\n\n' + (D.get('hashtag') or CHUNG[0]), tu_khoa=[k.strip() for k in (D['tukhoa'] + ', ' + CHUNG[1]).split(',')], hashtag=(D.get('hashtag') or CHUNG[0]).split(), binh_luan_ghim=D.get('ghim', ''), dai_giay=round(dai, 1), dinh_dang='YouTube Shorts dọc 1080x1920', phu_de='phu-de.srt', anh_bia='anh-bia.jpg', noi_dung_ai=True, danh_cho_tre_em=None, ghi_chu='danh_cho_tre_em để trống: chủ kênh tự chọn khi đăng. Nhớ bật nhãn nội dung AI.'), ensure_ascii=False, indent=1) + '\n', 'utf8')
 if __name__ == '__main__': main(*sys.argv[1:3])
