@@ -8,7 +8,7 @@ sh xuong/lam.sh phim/tap-001 /tmp/tap-001 tap-001.mp4
 
 Trong `phim/tap-001/` chỉ cần có `kich-ban.txt`. Máy ghi thêm vào đó `phu-de.srt`, `anh-bia.jpg`, `seo.json`. Xem mẫu chạy được ở `phim/thu/` (phim thử 15 giây, không phải tập 1).
 
-Cần: Node, Playwright và Chrome (đặt `PLAYWRIGHT`, `CHROME` nếu ở chỗ khác), ffmpeg, bộ giọng VieNeu-TTS (`VIENEU_DIR`, tự tìm nếu cài bằng skill). Máy 2 nhân không GPU quay khoảng 2,5 khung mỗi giây, tức một tập 2:45 mất chừng 25–30 phút (ước tính từ phim thử). Đang quay mà dừng thì chạy lại `quay.mjs`, máy quay tiếp khung còn thiếu.
+Cần: Node, Playwright và Chrome (đặt `PLAYWRIGHT`, `CHROME` nếu ở chỗ khác), ffmpeg, bộ giọng VieNeu-TTS (`VIENEU_DIR`, tự tìm nếu cài bằng skill). Bộ giọng nằm sẵn trong `cong-cu/vieneu/`. Máy 2 nhân không GPU quay khoảng 3–5 khung mỗi giây. Dựng cả loạt thì dùng GitHub Actions, xem `AGENTS.md` mục 5. Đang quay mà dừng thì chạy lại `quay.mjs`, máy quay tiếp khung còn thiếu.
 
 **Sửa kịch bản hay sửa hình sau khi đã quay: dùng thư mục tạm mới**, vì khung cũ được giữ lại. Chép `cum/` sang thư mục mới để khỏi đọc lại giọng.
 
@@ -52,6 +52,14 @@ PX-1 rong> | COM@-.95^di=.5 TEO.Chạy@.2,-.7^di=-1 | Ra phố cũng phải *nh�
 **Máy quay:** `rong`, `trung`, `can`, `thap`, `cao`; thêm `+` tiến vào, `-` lùi ra, `<` `>` lia, `!` rung.
 
 **Người:** `BONG BI ME BO ONG BA ONGN BAN COM TEO DUY MIT THAY CO HT BV`, hoặc `N` kèm số của mã BNV, ví dụ `N21`. Mặc đồ khác: `BONG:005` (mã BTR). Nối thêm bằng dấu chấm: động tác, nét mặt (dấu cách viết `_`), `noi` để miệng nói. Ví dụ `BONG.Chỉ_tay.Cười_hết_cỡ.noi`. Viết sai tên thì máy báo.
+
+**Viết tắt (100 tập đều dùng):** nét mặt `vui cuoi nguong so ha khoc meu gian nghi suy long hao nhay chan roi thuong`; động tác `vay chi hong gio vo nhao chay di giat gai lac gat nga truot om mua keo day cui che viet dt ngoi nghieng thi nem da dua nang nhat cat coi lui dap`. Ví dụ `BONG.ha.gio` là há hốc, giơ tay.
+
+**Mặc nhanh cho mọi vai:** `:mua ke ngu thao truong vutru tron vua tien lab xanh do vang trang`, ví dụ `TEO:thao`. `trang` là mất hết màu từ đầu tới chân.
+
+**Để máy tự đạo diễn:** không ghi góc máy, nét mặt, động tác thì máy tự chọn theo đoạn. Phần giữa để trống thì giữ người và đồ của cảnh trước. Cận mặt mà cúi thì máy tự đổi sang nghiêng đầu cho thấy mặt.
+
+**Cầm đồ trước ngực:** `^cam=061` (số BDC). `=BDC-901` là cái chổi, làm thêm cho phim.
 
 **Đồ và phép:** `=BDC-022` hoặc `=BSC-013` đồ vật, `%5` con vật, `&1(0>.6)` cơ chế số 1 chạy từ 0 đến 60%, `*36` hiệu ứng, `"CHỮ_NỔI"` chữ 3D.
 

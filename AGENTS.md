@@ -6,10 +6,11 @@
 
 - **Tài sản: đã dựng xong đủ 700/700 mã. Không làm lại từ đầu, không dựng thêm món trùng chức năng.** Trạng thái từng mã ở `tai-san/qa.csv`.
 - **Có thêm ngoài 700 mã:** 60 bài nhạc riêng (`tai-san/nhac/`), 68 bộ tiếng động thu thật (`tai-san/am/thu/`), 4 cảnh phố và làng quê Việt Nam (`tai-san/kho/pho-xa.js`). Nhạc và tiếng mới chưa có người nghe duyệt.
-- **Xưởng dựng tập: đã có** ở `xuong/`, cách viết kịch bản xem `xuong/README.md`. Đã chạy trọn một phim thử 15 giây (`phim/thu/`), chưa chạy tập dài.
-- **Tập phim: chưa có tập nào.** `phim/thu/` và `tai-san/clip/dinh-nhau/` (giọng cũ) chỉ là bản thử.
-- **Còn thiếu:** kịch bản 100 tập. Phụ đề, ảnh bìa và SEO do xưởng làm ra khi có kịch bản.
-- **Kênh YouTube: chưa lập, vì chưa có video.** Đây là chủ ý, không phải thiếu sót. Chưa có tên kênh chính thức, địa chỉ kênh, logo hay ảnh bìa kênh. "Bông Đại Tỷ" là tên dự án. Không tự bịa địa chỉ kênh hay ghi là kênh đã có; chủ kênh sẽ báo khi lập.
+- **Xưởng dựng tập: đã chạy trọn tập dài** ở `xuong/`, cách viết kịch bản xem `xuong/README.md`. Dựng cả loạt trên GitHub Actions, xem mục 5.
+- **Kịch bản: đủ 100/100 tập** ở `phim/tap-xxx/kich-ban.txt`, viết theo `phim/y-tuong.json` (chép từ file Excel). **Tập nào dựng xong rồi thì xem bảng `phim/README.md`**, đừng dựng lại khi chưa cần.
+- **Video MP4 không để trong repo** (nặng). Repo chỉ giữ kịch bản, phụ đề, ảnh bìa, SEO.
+- **Chưa có người nghe duyệt** giọng, nhạc, tiếng của 100 tập; mới có máy đo.
+- **Kênh YouTube: chưa lập.** Đây là chủ ý của chủ kênh, không phải thiếu sót. Chưa có tên kênh chính thức, địa chỉ kênh, logo hay ảnh bìa kênh. "Bông Đại Tỷ" là tên dự án. Không tự bịa địa chỉ kênh hay ghi là kênh đã có; chủ kênh sẽ báo khi lập.
 
 ## 1. Giọng MC chính: Trúc Ly (đã chốt 27/12/2026)
 
@@ -42,3 +43,11 @@
 - Làm trên nhánh riêng, không đẩy thẳng vào `main`.
 - Không tự đăng YouTube.
 - Khi đăng phải bật nhãn nội dung AI, vì giọng đọc là AI.
+
+## 5. Dựng hoặc dựng lại tập trên GitHub
+
+1. Sửa `phim/tap-xxx/kich-ban.txt`, chạy `python3 xuong/dich.py phim/tap-xxx /tmp/t` để bắt lỗi. Ước lượng phải từ 150 đến 170 giây.
+2. Chụp thử `node xuong/quay.mjs /tmp/t --xem 1` và nhìn ảnh.
+3. Ghi số tập vào `phim/hang-doi.txt` (ví dụ `7 14 20-25`), đẩy lên nhánh `dung-phim`. Mỗi tập là một việc riêng, chạy song song tối đa 20 việc.
+4. Lấy phim ở mục Artifacts của lượt chạy, giữ 5 ngày. Repo đang công khai nên artifact cũng công khai.
+5. Kiểm thời lượng, độ to −14 LUFS, bảng khung hình `bang.jpg`, rồi chép phụ đề, ảnh bìa, SEO vào thư mục tập và chạy `python3 cong-cu/bang-tap.py`.
