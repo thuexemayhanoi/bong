@@ -1,0 +1,46 @@
+tieude: Cởi Áo Không Lộn, Cả Nhà Bị Lật Trái! | Bông Đại Tỷ
+tap: 22
+mota: Nhà Bông lộn trái mỗi khi có ai cởi áo mà không lộn lại. Bố thay áo, sofa thò ra vườn. Bi thay áo, cả nhà chui vào trong. Một mẻ giặt thôi mà ba người ăn cơm ở sáu địa chỉ!
+tukhoa: lộn áo, giặt đồ, việc nhà, ngôi nhà kỳ lạ, dọn nhà
+ghim: Nhà bạn ai hay cởi áo không lộn nhất? Khai ra đi! 👕
+bia: NHÀ BỊ/LỘN TRÁI!
+# mo
+BBC-018 trung! | =BSC-012@.3,.1 BONG.ha.chi@-.7 | Trời ơi! Cái *sofa nhà tớ* sao lại nằm ngoài vườn? Còn cái cây khế thì... đang mọc giữa phòng khách! !!LỘN RỒI!
+ | &22(0>.6) | Tường quay ra ngoài, mái quay vào trong. Cả căn nhà tớ vừa bị... *lộn trái*, y như một chiếc áo!
+ can | BONG.hong.chan | Chào cả nhà, tớ là Bông! Nhà tớ có một luật kỳ lạ: hễ ai *cởi áo mà không lộn lại*, thì cả ngôi nhà cũng lộn trái theo.
+# vd
+BBC-014 trung | BO.vui.mua ME.vui | Chuyện bắt đầu từ bố. Bố đi làm về, nóng quá, bố túm gấu áo, *kéo ngược qua đầu*, vứt lên ghế. Xoạt! ~BAT-074@5
+ can! | BO.ha.giat | Bố ngồi xuống sofa. Bịch! Bố ngồi giữa *luống rau cải*. Trên đầu bố là trời xanh, có con chim sẻ nhìn bố rất ngạc nhiên. ~BAT-031@2 !!Ủa?
+ trung | ME.gian.hong BO.nguong.gai | Mẹ từ trong bếp nói vọng ra, mà bếp thì giờ ở ngoài ngõ: "Em đã bảo bao nhiêu lần rồi! *Cởi áo thì phải lộn lại!*"
+ can | BO.nguong | Bố lật đật lộn áo lại. Xoạt! Nhà *trở về như cũ*. Phù! Chỉ có con chim sẻ là vẫn ngồi trên tivi. ~BAT-074@1.6
+# rac
+BBC-014 trung | BI:020.cuoi.nhao | Rồi tới em Bi đi học về. Bi cởi áo theo kiểu của Bi: *quay ba vòng rồi giật*. Áo bay lên quạt trần. ~BAT-030@3
+BBC-018 rong | BI:020.ha@-.5 BONG.so@.5 =BSC-019@0,-.6 | Xoạt! Nhà lại lộn. Lần này bàn ăn ra sân, *cái giếng vào bếp*. Con chó Tương ngồi trong tủ lạnh, trông mát mẻ lắm.
+ | ONG.vui.gio BONG.chan | Ông nội thì chẳng để ý gì. Ông nằm võng giữa *phòng tắm*, vừa đung đưa vừa khen: "Hôm nay sân nhà mình lát gạch hoa đẹp nhỉ?"
+ can | N20.roi.gio | Bác hàng xóm sang mượn cái kìm. Bác gõ cửa. Cửa mở ra... bác đang đứng *ở nhà bác*. Bác lẩm bẩm rồi đi về, tức là đi ra.
+BBC-014 trung! | ME.vui.gat BONG.ha.lac | Nhưng kinh khủng nhất là lúc mẹ bảo: "Thôi, để mẹ cho hết vào *máy giặt*." Hai mươi cái áo, mỗi cái lộn một kiểu! ~BAT-043@6:-6
+ rong! | =BSC-012@-.7^xoay=6 =BSC-019@.7,-.2^xoay=5 =BSC-014@0,-.5/1^xoay=7 | Máy quay một vòng, nhà lộn một vòng! Phải, trái, phải, trái, phải, trái! *Xoạt xoạt xoạt xoạt!* ~BAT-074@.4 ~BAT-074@1.4 ~BAT-074@2.4 !!QUAY MÒNG MÒNG
+ can | BONG.roi | Khi máy kêu "tinh", thì nhà tớ có ba người ăn cơm ở *sáu địa chỉ khác nhau*. Cái chân tớ ở nhà, cái bát tớ ở nhà bác hàng xóm.
+ | BI:020.long.gio | Bi gọi điện cho tớ, từ... *dưới gầm giường*: "Chị ơi, em đang ở đâu đấy?" Chị cũng muốn biết lắm Bi ạ.
+ can | ME.roi.gio | Mẹ đứng ở cửa sổ, mà cửa sổ thì nằm dưới đất. Mẹ hỏi: "Ai thấy cái *cầu thang* đâu không?" Cầu thang đang đi lên... mái nhà hàng xóm.
+# nguy
+BBC-018 trung! | ME.so.gio BONG.so | Tối rồi mà nhà vẫn chưa về đúng chỗ. Trời lại *sắp mưa*! Mà giường tủ, chăn gối, vở bài tập của tớ đang nằm hết ngoài sân! ~TT-092@4:-6 !!SẮP MƯA!
+ can | BO.meu.chay | Cả nhà lộn hết hai mươi cái áo lại cho đúng. Một, hai, ba... hai mươi. Xong! *Mà nhà vẫn trái!* Sao lại thế?
+ can | BONG.ha.lac | Tớ ngó trong máy giặt. Không còn. Dưới gầm ghế. Không còn. Trong *ống quần bố*? Cũng không!
+# nghi
+ can+ | BONG.suy | Còn một chiếc áo nữa ở đâu đó. Một chiếc mà *chẳng ai nhớ là mình đã cởi*...
+ can | BONG.long.chi "DÂY_PHƠI!"@0,-.2/2.35 | Kia rồi! Trên *dây phơi*! Chiếc áo của ông nội, phơi từ sáng, trái lè lè!
+# giai
+BBC-018 trung | BONG.chay@-.8^di=.2 BA.vui@.7 =BSC-021@.9,-.4 | Nhưng cái áo ấy to quá, gió thổi phồng lên như cánh buồm. Tớ kéo bên này, nó *bay bên kia*. Tớ gọi: "Bà ơi, giúp cháu!"
+ can | BA.vui.gio | Bà bảo: "Lộn áo cũng như *lộn vỏ gối* thôi cháu. Bà giữ hai cái tay, cháu cầm cái gấu, úp lại là xong."
+ | BONG.keo.vui BA.keo.vui | Một, hai, ba... *kéo*! Tớ chui cả người vào trong áo, bò qua cổ, rồi thò đầu ra: "Ú òa!"
+ | &22(.6>.02) | Xoạt! Tường quay về. Mái quay lên. Sofa chạy vào nhà, vừa chạy vừa *phủi bùn dưới chân*. ~BAT-074@.1 !!ĐÚNG RỒI!
+ rong | BO.nhao.cuoi@-.8 BI:020.nhao.cuoi@0,-.2 ME.vo.cuoi@.8 *36@0,-.6/.9*1.4 | Đúng lúc ấy mưa đổ xuống ào ào. Cả nhà ngồi bên trong, khô ráo, ấm áp. *Nhà mình là nhất!* ~TT-090@.4:-8
+ can | BONG.hao.vay^cam=026 | Tớ dán ngay một tờ giấy lên tủ: "Cởi áo phải *lộn lại*, không là ngủ với giun!" Cả nhà ký tên. Con chó Tương đóng dấu chân.
+# ket
+BBC-014 trung | ME.nghi.hong BONG.vui | Mẹ đếm người cho chắc: "Bông, Bi, ông, bà, mẹ. Ơ, thế *bố đâu*?" Cả nhà nhìn quanh. Bố không có trong nhà.
+BBC-018 can! | BO.vui.ngoi^cam=030 | Tớ mở cửa sổ. Bố đang ngồi *ngoài vườn*, dưới một mái hiên nhỏ xíu, thong thả uống trà, ngắm mưa. !!BỐ ƠI!
+ can | BONG.ha.gio | Tớ gọi: "Bố ơi, nhà mình về chỗ cũ rồi, *vào đi bố*!"
+ can | BO.hao.lac | Bố nhấp một ngụm trà, thủng thẳng đáp: "Kệ bố. Bố thích cái *ban công ở tầng trệt* này." Rồi bố giấu nhẹm một chiếc áo ra sau lưng. Trái lè lè!
+# chao
+ can | BONG.vay.cuoi | Tối nay thay đồ, bạn nhớ *lộn áo lại* nhé! Lỡ sáng mai dậy mà thấy mình đang nằm ngoài vườn, thì đừng trách Bông không dặn!

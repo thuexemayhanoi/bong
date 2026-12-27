@@ -1,0 +1,45 @@
+tieude: Áo Khoác Thần Kỳ! Thò Tay Vào Túi, Rút Ra Bó Rau Ở Chợ | Hoạt Hình Hài
+tap: 21
+mota: Hai cái túi áo khoác của Bông thông với hai đầu phố. Túi trái là chợ, túi phải là lớp học. Thế là phấn của thầy lạc sang hàng rau, còn cá tươi thì nhảy vào giờ Toán!
+tukhoa: áo khoác thần kỳ, túi thần kỳ, học toán vui, đi chợ, lớp học
+ghim: Bạn muốn túi áo của mình thông với chỗ nào? 🧥
+bia: TÚI THẦN KỲ/HAI ĐẦU PHỐ!
+# mo
+PX-1 can | BONG:004.ha.vay^cam=044 | Tớ thò tay vào túi áo tìm cái kẹo. Mà tớ lôi ra... *một bó rau muống*! Còn ướt nguyên! !!RAU MUỐNG?
+ | &21(0>.5) | Túi trái thông ra một nơi, túi phải thông ra nơi khác. *Hai cánh cổng bí mật* nằm ngay trên áo tớ!
+ can | BONG:004.hong.cuoi | Chào cả nhà, tớ là Bông! Bà vừa may cho tớ cái áo khoác mới. Mà cái áo này lạ lắm: hai cái túi của nó thông với *hai đầu phố*.
+# vd
+PX-1 trung | BONG:004.vui.gio BI.long | Túi trái thông với *sạp rau của bà Tư* ở chợ. Túi phải thông với *bàn giáo viên* lớp tớ. Tớ thử một cái cho em Bi xem.
+ can | BONG:004.cuoi.vay^cam=003 | Thò túi phải. Lục lục. Á! *Viên phấn của thầy Nghiêm*! Còn đang viết dở chữ "hai cộng".
+BBC-001 trung | THAY.roi.gai | Ở trường, thầy Nghiêm đang giảng bài. Tay thầy vẫn viết, mà *viên phấn thì biến đâu mất*. Thầy viết thêm ba chữ bằng không khí.
+BBC-025 trung | N21.so.giat@.4 | Còn ở chợ, bà Tư đang bó rau. Từ trong sọt cải, một *bàn tay bé xíu* thò lên, sờ sờ quả cà, rồi tụt xuống. Bà Tư đánh rơi cả cái nón!
+ can | N21.nghi.nhat | Bà Tư cúi xuống nhìn sọt rau, thì thầm: "Cải nhà mình *mọc tay* từ bao giờ thế nhỉ?"
+# rac
+BBC-001 trung | BONG:004.vui.ngoi TEO.nghi.nghieng | Tớ mặc áo tới lớp, dặn lòng không đụng vào túi nữa. Nhưng khổ quá, trời lạnh, mà túi thì *ấm*. Tớ đút hai tay vào.
+ can! | BONG:004.ha.giat | Thế là tay trái ở chợ, tay phải ở bàn thầy! Ai đó nắm lấy tay trái tớ, đặt vào một thứ *trơn tuột, giãy đành đạch*... ~BAT-061@6 !!CÁ TƯƠI!
+ trung! | BONG:004.so.om TEO.ha.giat %5@.1,.6/.3*1.4^nhay | Một con cá chép nhảy tưng tưng giữa *giờ Toán*! Tèo chụp trượt, Duy chụp trượt, cá nhảy lên bàn đầu, ngồi nghe giảng.
+ can | THAY.nghi.hong | Thầy Nghiêm quay lại: "Bạn nào *mới chuyển đến* đấy? Sao đi học không mặc đồng phục?" Cả lớp nín cười đến đỏ mặt.
+BBC-025 trung | N20.nghi.gio N21.gian.hong | Ở chợ cũng loạn. Một bàn tay cầm phấn thò ra, viết lên quả bí: "*Hai cộng hai bằng bốn*." Khách hỏi: "Bí này bốn nghìn à?" Bà Tư: "Bốn mươi nghìn!"
+ can | N21.meu.lac | Bàn tay lại viết tiếp lên quả mướp: "*Cần cố gắng hơn*." Bà Tư giận lắm. Mướp nhà bà mướp loại nhất chợ đấy chứ!
+ | ONG.cuoi.vay^cam=001 | Ông nội đi chợ, mua ba quả bầu. Về nhà mới thấy trên vỏ bầu có *nguyên bài kiểm tra* mười lăm phút của lớp tớ. Ông giải luôn, được chín điểm.
+# nguy
+BBC-001 trung! | THAY.hong.vui BONG:004.so | Thầy Nghiêm vỗ bàn: "Hôm nay ta học *toán đố*! Ai làm sai thì ở lại quét lớp." Đề khô như ngói, cả lớp mặt dài như quả mướp loại nhì.
+ can | COM.chan.viet | "Một người mua mười lăm quả cà, bớt đi ba quả..." Cốm ngáp. Mít ngáp. Con cá cũng *ngáp*.
+BBC-025 can | N21.khoc.gio | Đúng lúc ấy bà Tư ở chợ cũng kêu trời: khách đông quá, *tính tiền không kịp*! Bà gọi vọng vào sọt cải: "Tay ơi! Có biết tính tiền không, giúp bà với!"
+# nghi
+BBC-001 can+ | BONG:004.suy | Tớ nghe tiếng bà từ trong túi trái. Một bên thì chán vì toán *không có thật*. Một bên thì khổ vì có thật mà *không ai tính*...
+ can | BONG:004.long.gio "GHÉP_LẠI!"@0,-.2/2.35 | Ơ! Vậy thì *ghép hai bên lại*! Chợ thiếu người tính, lớp thiếu đề hay!
+# giai
+ trung | BONG:004.hao.vay^cam=011 THAY.nghieng | Tớ lấy cái bảng con, đẩy qua túi trái cho bà Tư. Bà ghi đơn hàng vào. Tớ kéo ra, *kẹp lên bảng lớp*.
+ | &21(.4>1) | "Ba mớ cải, hai quả bí, trả một trăm nghìn. *Thối lại bao nhiêu?*" Cả lớp bật dậy! Lần đầu tiên thấy toán đố mà có... tiền lẻ thật!
+ can | DUY.cuoi.gio | Duy gào lên: "Ba mươi hai nghìn!" Tớ đẩy bảng về chợ. Ba giây sau, bà Tư *thối đủ tiền*, khách khen: "Hôm nay bà tính nhanh như máy!"
+ trung | TEO.gio.cuoi COM.gio.cuoi | Đơn nữa! Đơn nữa! Tèo tính cà, Cốm tính hành, Mít tính tỏi. Cả lớp giơ tay *rào rào*, chưa bao giờ giờ Toán ồn mà vui thế.
+ rong | THAY.vo.cuoi@-.8 BONG:004.vo.cuoi@0,-.2 TEO.nhao.cuoi@.8 *36@0,-.6/.9*1.4 | Hết giờ, chợ bán sạch rau, lớp được *ba mươi chín điểm mười*. Con cá được trả về chậu, mang theo giấy khen chuyên cần.
+ can | N21.long.vay^cam=041 | Bà Tư gửi qua túi một rổ cà rốt, kèm tờ giấy: "Cho *mấy cái tay* ăn cho khỏe."
+# ket
+BBC-014 can | BONG:004.vui.gai | Tối về nhà, tớ thèm kem. Tớ thò tay vào túi trái *tìm tiền tiêu vặt*. Lục mãi, chẳng thấy đồng nào...
+ can! | BONG:004.ha.keo | Bỗng có ai *nắm chặt lấy tay tớ* ở đầu bên kia! !!AI ĐẤY?!
+ trung | N21.cuoi.keo BONG:004.lac.so | Giọng bà Tư vang lên từ trong túi: "A, đây rồi! Ở lại *trông sạp cho bà* tí, bà đi vệ sinh cái đã!"
+ can | BONG:004.meu | Thế là tối ấy, tớ ngồi trên sofa xem hoạt hình, còn *bàn tay trái* thì... đang bán hành.
+# chao
+ can | BONG:004.vay.cuoi | Bạn thử thò tay vào túi áo bạn xem, có gì trong đó không? Kể cho Bông nghe nhé! À, bạn có *mua hành không*?

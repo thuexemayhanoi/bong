@@ -1,0 +1,45 @@
+tieude: Bánh Mì Kẹp Luôn Cả Buổi Họp! | Bông Đại Tỷ
+tap: 24
+mota: Gập ổ bánh mì lại là thứ đang nằm giữa hai nửa bánh bị kẹp gọn. Bông kẹp được con ruồi, Bi kẹp được tiếng khoan, còn bác tổ trưởng kẹp nhầm cả buổi họp khu phố!
+tukhoa: bánh mì Việt Nam, họp tổ dân phố, bánh mì kẹp, chuyện khu phố, món ăn đường phố
+ghim: Bạn muốn kẹp thứ gì vào ổ bánh mì cho nó im lặng? 🥖
+bia: BÁNH MÌ/KẸP CẢ HỌP!
+# mo
+BBC-023 can | BONG.ha.vay^cam=032 | Trong ổ bánh mì này có *hai mươi bảy người*. Họ đang họp. Và họ đang cãi nhau xem... ai mở cửa sổ! !!27 NGƯỜI?
+ | &24(0>.5) | Tớ thề là tớ không bịa đâu. Hai nửa bánh khép lại, phập! *Cả phòng họp nằm gọn bên trong!* ~BAT-031@4
+ can | BONG.hong.cuoi | Chào cả nhà, tớ là Bông! Tiệm bánh phố tớ vừa ra loại bánh mì mới. Luật của nó: *gập bánh lại, thì thứ gì đang ở giữa sẽ bị kẹp vào trong*.
+# vd
+BBC-027 trung | N23.cuoi.dua BONG.vui | Chú bánh mì dặn: "Kẹp trứng thì được trứng, kẹp chả thì được chả. Nhưng *nhìn cho kỹ rồi hẵng gập* nhé cháu!" Tớ gật đầu, mà mắt thì nhìn pa-tê.
+ can | BONG.gian.nhay^cam=032 %12@.5,.1/1.3*.5^lo | Tớ ngồi ăn, có con ruồi cứ vo ve quanh mũi. Tớ giơ ổ bánh lên, *phập*! Hết vo ve. Ổ bánh thì rung rung. ~BAT-012:-8
+ trung | BI.cuoi.gio^cam=032 BONG.ha | Em Bi thấy hay quá. Nhà bên đang khoan tường, đinh tai nhức óc. Bi mở bánh ra, hướng về phía ấy, *phập*! ~TT-128:-14
+ can | BI.hao | Im phăng phắc. Cả ngõ thở phào. Bi áp bánh vào tai tớ. Trong bánh có tiếng "rèèèè" bé tí. Bi vừa *kẹp được tiếng khoan*! !!KẸP TIẾNG KHOAN!
+ | BA.vui.gio^cam=032 | Từ đó cả phố mua bánh mì. Bà tớ kẹp *mùi cá kho* mang sang biếu bà bạn. Bác tài kẹp một đoạn đường, để dành hôm nào vội thì mở ra đi.
+# rac
+BBC-022 rong | N20.vui.gio@-.8 N24.chan@0,-.3 ME.chan@.8 | Tối ấy cả khu họp tổ dân phố. Bác tổ trưởng họp thì hay lắm, chỉ có điều hơi... *dài*. Lần trước họp xong, cây bàng đã kịp thay lá.
+ can | N20.hao.gio^cam=032 | Bác vừa đi làm về, đói quá, tay cầm *ổ bánh mì cỡ đại*, miệng nói vào micro: "Thưa bà con, tôi xin nói ngắn gọn..."
+ can! | N20.vui.vay^cam=032 | Rồi bác giơ ổ bánh ra trước mặt, định cắn một miếng cho đỡ đói. Bánh khép lại. *Phập!* ~BAT-031@4 !!PHẬP!
+ trung | BONG.ha.giat BI.ha | Phòng họp *trống trơn*! Ghế không, người không, đèn cũng không. Chỉ còn mỗi cái ổ bánh mì nằm dưới đất, phồng to như con lợn con.
+ can | BONG.so.nhat | Tớ rón rén nhặt lên, ghé tai nghe. Từ trong bánh vọng ra: "...tôi xin nói ngắn gọn. *Ý thứ nhất, gồm chín phần*..."
+ | BI.nghi.gio BONG.lac | Bi thèm thuồng: "Chị ơi, em *cắn một miếng* được không?" Không! Trong đó có mẹ mình đấy Bi!
+ can | ONG.nghieng.nghi | Ông nội áp tai vào nghe, gật gù như nghe đài: "Suỵt! Đang tới đoạn *ai nuôi gà gáy sớm*. Gay cấn lắm cháu ạ!" Ông còn đi pha ấm trà, ngồi nghe tiếp.
+# nguy
+BBC-023 trung! | COM.khoc.chay BONG.so | Cốm chạy tới, thở hổn hển: "Bông ơi! Tối nay họp xong là công bố *kết quả thi vẽ* của tớ! Mà sao phòng họp đâu mất rồi?"
+ can | BONG.meu.vay^cam=032 | Tớ giơ ổ bánh lên. Cốm nhìn bánh, nhìn tớ, rồi òa khóc. Kết quả của Cốm nằm *đâu đó giữa hai lớp vỏ*! !!TRONG BÁNH!
+ can | N23.so.lac | Chú bánh mì chạy sang: "Đừng mở bừa! Mở một phát là hai mươi bảy người *văng ra cùng lúc*! Phải mở từng khúc, đúng khúc cần tìm!"
+# nghi
+ can+ | BONG.suy | Bánh dài một mét. Họp dài ba tiếng. Vậy mỗi gang bánh là *nửa tiếng họp*. Kết quả thi vẽ thì phải nằm chỗ nào nhỉ?
+ can | BONG.long.gio "VỖ_TAY!"@0,-.2/2.35 | Công bố giải thưởng thì phải có... *tiếng vỗ tay*! Mình đi tìm khúc bánh biết vỗ tay!
+# giai
+ trung | BONG.nghieng.vui COM.nghieng | Tớ áp tai vào khúc đầu: "...*tiền rác tháng này*..." Không phải. Khúc hai: "...ai để xe chắn lối..." Không phải.
+ can | BI.nghieng.cuoi | Khúc ba: tiếng *ngáy*. Bi nhận ra ngay: "Ngáy này là ngáy của bố!" Khúc bốn: tiếng cắn hạt dưa. Là mẹ!
+ can! | COM.long.giat | Khúc năm... Khoan, nghe này! Lộp bộp, lộp bộp... *Tiếng vỗ tay!* Đúng khúc này rồi! ~BAT-072@3:-10
+ | &24(.5>1) | Tớ nhẹ nhàng hé một đầu bánh. Tiếng loa ùa ra: "Giải Nhất cuộc thi vẽ... *bạn Cốm*!" !!GIẢI NHẤT!
+ rong | COM.nhao.cuoi@-.7 BONG.nhao.cuoi@0,-.2 BI.vo.cuoi@.7 *36@0,-.5/.9*1.4 | Cốm nhảy cẫng lên! Cả ngõ reo hò! Rồi từng người từ trong bánh *chui ra*, phủi vụn bánh trên vai, mặt tỉnh như không.
+ can | N20.vui.gat | Bác tổ trưởng ra cuối cùng, trên đầu dính cọng ngò: "Phòng họp hôm nay *ấm và thơm* nhỉ? Lần sau ta lại họp ở đây!"
+# ket
+BBC-015 trung | BO.vui.vay^cam=032 ME.vui | Sáng hôm sau, bố tớ dậy muộn, vớ đại *khúc bánh mì còn thừa* trên bàn, mang đi làm. Mẹ gọi với theo mà không kịp.
+BBC-047 can | BO.cuoi.vay^cam=032 | Bố ngồi trên xe buýt, đói bụng, mở bánh ra, cắn một miếng thật to. *Rộp!* ~BAT-031@4
+ can! | BO.ha.giat | Cả xe buýt giật mình. Từ trong miệng bố, giọng bác tổ trưởng vang lên sang sảng: "*Sau đây là mười bảy ý kiến bổ sung!*" !!17 Ý KIẾN!
+ trung | N24.chan@-.6 BO.nguong@.5 | Bác tài thở dài, tắt máy. Cả xe ngồi nghe tới *ý kiến thứ mười hai* thì bố mới dám nuốt.
+# chao
+BBC-023 can | BONG.vay.cuoi^cam=032 | Bạn mà có ổ bánh này, bạn sẽ kẹp cái gì? Kể cho Bông nghe nhé! Còn tớ kẹp luôn *câu chào* này lại. Phập!

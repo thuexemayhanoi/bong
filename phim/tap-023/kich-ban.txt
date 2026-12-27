@@ -1,0 +1,46 @@
+tieude: Bục Giảng Biết Lùi Thời Gian! Cô Bảo Lùi, Lùi Về Tiết Trước | Hoạt Hình
+tap: 23
+mota: Mỗi lần cô giáo bảo "lùi lại một chút", bục giảng lại lùi về tiết học trước. Lùi một cái gặp tiết Văn, lùi hai cái gặp thầy Thể dục, lùi ba cái thì Bông gặp... chính mình!
+tukhoa: du hành thời gian, bục giảng, lớp học kỳ lạ, gặp lại chính mình, tiết học vui
+ghim: Nếu lùi lại được một tiết, bạn muốn quay về tiết nào? ⏪
+bia: BỤC GIẢNG/LÙI GIỜ!
+# mo
+BBC-001 can | BONG.ha.chi | Tớ đang nhìn thấy một bạn giống hệt tớ. *Giống từng sợi tóc!* Vì bạn ấy... là tớ, của một tiếng trước! !!LÀ TỚ?!
+ | &23(0>.5) | Cái bục giảng này biết chạy! Nó trượt từ tiết Toán về *tiết Văn*, từ tiết Văn về tiết Nhạc!
+ can | BONG.hong.cuoi | Chào cả nhà, tớ là Bông! Bục giảng lớp tớ có một luật rất lạ: hễ cô giáo bảo "*lùi lại một chút*", là nó lùi thẳng về tiết học trước.
+# vd
+BBC-001 trung | N18.vui.gio TEO.cuoi | Đang tiết Toán, tiết thứ tư. Cô giáo viết sát mép bảng, cả lớp che hết. Cô nhẹ nhàng: "Các em *lùi lại một chút* nhé."
+ trung! | N18.ha.giat | Rầm! Cái bục giật một phát. Cô giáo đứng trên đó, *vèo*, trôi tuột về phía sau! ~BAT-029@1 ~TT-064@.3
+ can | N18.roi | Khi dừng lại, trên bảng không còn phép tính nữa. Trên bảng là bài thơ. Cả lớp đang khoanh tay đọc: "*Tiết Văn*, thưa cô!"
+ | TEO.long.nhao | Tèo sướng nhất. Vì ở tiết Văn, Tèo *chưa bị điểm hai*. Tèo giơ tay xin trả bài lại, thuộc làu làu.
+# rac
+BBC-001 trung | N18.roi.gio N17:thao.vui | Cô giáo bối rối: "Ơ... để cô *lùi lại* xem nào..." Trời ơi, cô lại nói chữ đó! Vèo! Tiết Thể dục! ~BAT-029@5
+ can! | N17:thao.gio.cuoi | Thầy Thể dục đang đứng ngay trên bục, hô: "*Một, hai! Một, hai!*" Cô giáo tay cầm phấn, chân nhảy dạng ra theo. Phản xạ mà! !!MỘT! HAI!
+ trung | N17:thao.nhao N18.nhao.roi | Hai thầy cô nhảy sóng đôi, đều tăm tắp. Phấn bay mù mịt. Lần đầu tiên tớ thấy *áo dài tập bật xa*.
+ | COM.cuoi.che BONG.cuoi.dt | Cốm thì thầm: "Hay mình *học lại giờ ra chơi* đi?" Ý kiến quá hay! Cả lớp quay sang nhìn cô bằng tám mươi con mắt long lanh.
+ can | DUY.suy.gio | Duy giơ tay: "Thưa cô, nếu mình lùi tiếp, thì sẽ tới *tiết Mỹ thuật*. Lùi nữa thì tới giờ ăn sáng ạ." Cả lớp đồng thanh: "Lùi đi cô!"
+BBC-002 trung! | N18.ha.giat BONG.ha | Vèo! *Tiết Mỹ thuật!* Tiết đầu tiên của buổi sáng. Và tớ nhìn xuống lớp... thấy ngay một cái nơ đen quen quen. ~BAT-029@.1
+ | BONG.cuoi.viet@.4 | Đó là tớ! Tớ của một tiếng trước, đang ngồi vẽ, vừa vẽ vừa *hát sai lời*. Hóa ra nhìn từ đằng sau, tớ trông thế đấy.
+ can | BONG.nguong.gai | Tớ xem tớ tô màu mà sốt ruột. Bạn ơi, *mặt trời màu tím* là sao? À nhớ rồi, lúc ấy bút vàng hết mực.
+# nguy
+BBC-002 can! | BONG.so.giat | Khoan! Tớ chợt nhớ ra. Sáng nay, đúng lúc này, tớ đã khua tay một phát, làm *đổ cả hộp màu* lên bài thi của Cốm! !!SẮP ĐỔ!
+ trung | COM.vui.viet BONG.vui.viet | Kia rồi! Hộp màu đang ở sát mép bàn. Cái tay kia của tớ đang vung vẩy. *Mười giây nữa thôi!* ~TT-155@3:-8
+ can | BONG.meu.gio | Tớ định nhảy xuống cản. Nhưng cô giáo giữ lại: "Đừng xuống! Xuống khỏi bục là em *ở lại hôm nay lúc nãy* luôn đấy!" Nghe chóng cả mặt.
+ | BONG.ha.lac | Tớ hét: "Bông ơi! Bông!" Tớ kia ngẩng lên... rồi *hát tiếp*. Sao hồi nãy mình hát to thế không biết!
+# nghi
+ can+ | BONG.suy | Hét không nghe, nhảy không được. Vậy tớ biết mình *hay để ý cái gì* nhất nào? Mình mà, mình phải biết chứ!
+ can | BONG.long.gio "TẤM_BIỂN!"@0,-.2/2.35 | Chữ to! Tớ mà thấy *chữ to* là tớ đọc liền, không cưỡng lại được!
+# giai
+ trung | BONG.viet.hao N18.vui | Tớ vớ tờ bìa, viết thật to, tô thật đậm: "*BÔNG ƠI, NHÌN BÊN TRÁI!*" Tớ giơ lên cao, vẫy vẫy.
+ can! | BONG.ha.nghieng^cam=012 | Bạn Bông kia ngẩng lên. Đọc. Nhìn sang trái. Thấy hộp màu. *Đỡ kịp!* Đúng một giây trước khi rơi! ~BAT-023@5 !!ĐỠ KỊP!
+ | COM.vui.viet BONG.nhay.gio | Cốm chẳng hay biết gì, vẫn vẽ ngon lành. Bạn Bông kia nhìn lên bục, thấy tớ. Hai đứa nháy mắt. Tớ *tự nháy mắt với tớ*, vui lạ lùng!
+BBC-001 trung | N18.nghi.gio BONG.vui | Giờ thì về thế nào đây? Cô giáo nghĩ ra trước: "Lùi thì về trước. Vậy... *tiến lên*!" Vèo! Bục chạy thẳng về tiết Toán! ~BAT-028@7
+ rong | COM.cuoi.nhao@-.7 BONG.vo.cuoi@.1,-.2 TEO.vo.cuoi@.8 *36@0,-.6/.9*1.4 | Vừa về tới nơi thì loa báo: bài thi của Cốm được *giải Nhì*! Bài không dính một vệt màu nào! Cả lớp vỗ tay rầm rầm.
+ can | TEO.khoc | Chỉ có Tèo là buồn. Về lại tiết Toán, thì *điểm hai cũng về theo*.
+# ket
+BBC-001 trung | N18.vui.vo BONG.vui | Cô giáo xúc động lắm, nhìn cả lớp trìu mến: "Hôm nay các em rất dũng cảm. *Tiến bộ* lắm đấy!"
+ can! | BONG.ha.giat | Khoan... cô vừa nói gì cơ? "*Tiến*... bộ"? Không! Cái bục rung lên bần bật! ~BAT-034@4 !!TIẾN BỘ?!
+ rong! | N18.ha.giat@-.6 BONG.ha.nga@.5 | Vèooo! Nó lao thẳng về phía trước! Qua tiết Năm! Qua giờ tan học! Qua cả *tuần sau*! ~BAT-028@.1 ~BAT-029@1.2
+BBC-005 trung | BO.nghi.hong@-.7 ME.nghi.gio@.7 BONG.nguong@0,.3 | Rồi dừng cái kịch, ngay giữa... *buổi họp phụ huynh*! Bố mẹ tớ đang ngồi hàng đầu. Trên bảng có chữ "Bông" rất to, và bên cạnh là... thôi, tắt máy đi bạn ơi! ~BAT-032@1.4
+# chao
+ can | BONG.vay.nguong | Nếu được gặp chính mình hôm qua, bạn sẽ dặn câu gì? Viết cho Bông nhé! Còn tớ thì sẽ dặn: "Đừng *hát sai lời* nữa!"

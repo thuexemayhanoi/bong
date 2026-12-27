@@ -1,0 +1,46 @@
+tieude: Con Chó Ăn Mất Chữ KHÔNG! Càng Cấm Càng Làm | Hoạt Hình Hài
+tap: 25
+mota: Nghe lệnh cấm là chó Tương chộp mất đúng chữ "không". Bông hô "Không ngồi lên ghế!" thì Tương ngồi ngay lên ghế. Tới khi nó ăn luôn chữ "không" trên biển báo thì cả phố rối tung!
+tukhoa: chó hài hước, dạy chó, chó Tương, thú cưng nghịch ngợm, nuôi chó
+ghim: Thú cưng nhà bạn hay "không nghe" câu nào nhất? 🐶
+bia: CHÓ ĂN CHỮ/KHÔNG!
+# mo
+BBC-014 trung | BONG.gian.chi@-.5 %2@.5,-.1/.5 | "Tương! *Không* ngồi lên ghế!" Và nó... nhảy phắt lên ghế, ngồi khoanh chân, vẫy đuôi tít mù! ~BAT-081@4 !!Ơ KÌA?
+ | &25(0>.6) | Nhìn kỹ này! Tớ vừa nói xong, nó *đớp* một cái. Chữ "không" bay thẳng vào miệng nó!
+ can | BONG.hong.chan | Chào cả nhà, tớ là Bông! Chó Tương nhà tớ ngoan lắm, bảo gì làm nấy. Chỉ có điều, nó rất thích *ăn chữ "không"*.
+# vd
+BBC-014 trung | BO.gian.hong %2@.6 | Bố hô: "Tương! Không được *tha dép* đi!" Đớp! Trong tai nó chỉ còn: "Được tha dép đi!" Thế là nó tha. Mà nó tha *cả đôi*, rất chu đáo. ~BAT-081@4
+BBC-015 trung | ME.hong.gio %2@.6 | Mẹ dặn: "Không ăn vụng *thịt gà* nhé!" Đớp! Mẹ quay đi quay lại, đĩa gà sạch bong. Tương nhìn mẹ, mắt long lanh, như chờ được khen.
+ can | ME.chan | Mà mắng thì sao đành. Rõ ràng nó *làm đúng y lời* mẹ bảo, không sai một chữ nào. Chỉ thiếu mất một chữ thôi!
+ trung | ONG.vui.gio %2@.6 | Ông nội thì khoái. Ông bảo: "Tương! *Không* mang tờ báo lại đây cho ông!" Thế là có báo đọc. Ông đúng là cao thủ. !!CAO THỦ!
+# rac
+PX-1 rong> | %2@-.6^di=.7 BONG.chay.so@-1.1,-.3^di=.2 | Chiều ấy, tớ dắt Tương ra phố. Tớ đâu có ngờ, nó không chỉ ăn chữ nghe được. Nó ăn cả chữ *viết trên biển*! ~BAT-081@6
+ can! | %2 "CẤM"@0,.1/.9 | Biển ghi: "*Không* phận sự, miễn vào." Đớp! Tương nhai rộp rộp, nhăn mặt vì chữ này hơi cứng. ~BAT-031@4
+BBC-009 trung | N20.ha.chay N24.vui.di@.8^di=-.3 | Giờ biển chỉ còn: "*Phận sự, vào!*" Thế là cả phố ùn ùn kéo vào kho của bác bảo vệ. Bác tài còn mang theo cả chiếu.
+BBC-030 can | BI.cuoi.nhao | Công viên có biển "*Không* giẫm lên cỏ." Đớp! Em Bi đọc: "Giẫm lên cỏ!" Bi vâng lời ngay, nhảy bốn mươi cái cho đủ chỉ tiêu.
+ | COM.ha.lac BONG.nguong | Hồ bơi có biển "*Không* mặc quần áo ngủ xuống nước." Đớp! Mười phút sau, cả hồ toàn áo hoa với quần kẻ, có bác còn mang theo gối.
+BBC-012 trung | N18.gian.hong TEO.cuoi.mua | Thư viện có biển "*Không* nói to." Đớp! Tèo đi vào, đọc biển, rồi hít một hơi thật sâu: "*A LÔ! A LÔ!*" Tám quyển sách rơi khỏi kệ. ~BAT-031@7
+PX-1 can | BONG.meu.keo | Rồi tới biển "Không vứt rác", "Không vẽ bậy"... Thôi, khúc này tớ kéo Tương *chạy thật nhanh*, không dám ngoái lại.
+# nguy
+PX-1 trung! | N24.ha.giat@-.5 N20.coi.so@.6 | Loạn quá rồi! Ngã tư có biển "Không rẽ trái". Đớp! Mười hai cái xe cùng *rẽ trái một lúc*, chụm đầu vào nhau như đàn cá ăn cám! ~TT-009@4 ~TT-009@5 !!KẸT CỨNG!
+ can | BONG.so.gio | Tớ hét: "Tương! *Không ăn nữa*!" Đớp! Nó nghe: "Ăn nữa!" Trời ơi, sao tớ ngốc thế, tớ lại nói chữ đó rồi!
+ | %2 | Mà cái bụng Tương thì tròn căng. Mỗi lần nó sủa, thay vì "gâu", nó kêu: "*Không! Không!*" ~BAT-081@5
+ | BO.so.chay | Bố gọi điện: "Con ơi, *Tương mới ăn* tờ giấy của bố! Trên đó mẹ ghi: Không mua thêm cần câu!" Rồi bố im lặng, rồi bố... đi mua cần câu.
+# nghi
+BBC-030 can+ | BONG.suy | Tớ càng cấm, nó càng làm. Vì tớ toàn nói cái mình *không muốn*. Thế sao mình chẳng nói luôn cái mình *muốn* nhỉ?
+ can | BONG.long.gio "NÓI_ĐIỀU_MUỐN!"@0,-.2/2.35 | Đúng rồi! Bỏ hẳn chữ ấy đi! *Nói điều mình muốn* thôi!
+# giai
+ trung | BONG.vui.chi %2@.6 | Tớ ngồi xuống, nhìn vào mắt nó, nhẹ nhàng: "Tương ơi, *ngồi xuống cỏ* nào." Tương nghiêng đầu. Nó tìm chữ để đớp. Chẳng có chữ nào.
+ can! | %2^nho=0 | Phịch! *Nó ngồi xuống!* Lần đầu tiên trong đời, nó làm đúng điều tớ muốn! ~BAT-031@.1 !!NGỒI RỒI!
+ | BONG.cuoi.gio %2@.6 | "Tương ơi, đặt dép vào giỏ." Nó đặt vào giỏ. "Tương ơi, nằm trên thảm." Nó *nằm trên thảm*. Ngoan ơi là ngoan!
+ can | BONG.vui.nghieng | Tớ xoa cái bụng căng tròn của nó: "Giờ mình *trả chữ cho mọi người* nhé?" Tương ợ một cái rõ to. Ợ! ~BAT-060@5
+PX-1 rong | %2@0 "KHÔNG"@-.4,-.2/1.6 N20.cuoi.vo@.8 N24.cuoi.vo@-.9 *36@0,-.5/.9*1.3 | Chữ "không" *bay ra như chim*, chữ về biển báo, chữ về thư viện, chữ về công viên. Xe cộ nhích đi. Phố xá thông rồi!
+ can | TEO.nguong.thi | Trong thư viện, Tèo đang hát tới bài thứ sáu thì thấy cái biển. Tèo đỏ mặt, *hạ giọng xuống bằng con muỗi*, hát nốt cho hết bài.
+BBC-014 | ME.vui.vo BO.cuoi.vo | Từ hôm ấy cả nhà học nói kiểu mới. Mẹ bảo Bi: "Đi *từ từ* con nhé!" thay vì "Không được chạy!" Lạ chưa, Bi cũng nghe lời luôn!
+# ket
+BBC-014 trung | BONG.nghi.hong %2@.6 | Nhưng tớ đếm lại, thấy vẫn *thiếu một chữ*. Tớ nhìn Tương. Tương nhìn trần nhà. Tớ hỏi: "Tương, còn giấu gì nữa không?"
+ can! | %2^cham | Tớ lỡ mồm! *Đớp!* Chữ "không" cuối câu của tớ biến mất tiêu! ~BAT-023@2 !!LẠI ĐỚP!
+ can | BONG.ha | Thành ra câu tớ hỏi chỉ còn: "Tương, *còn giấu gì nữa*?"
+ | %2^run | Nó suy nghĩ rất lâu. Rồi nó lắc đầu, vẻ mặt cực kỳ thật thà, mép còn dính *chữ G*. ~BAT-081@4.6
+# chao
+BBC-014 can | BONG.vay.cuoi | Đố bạn cả ngày mai không nói chữ "không" đấy! Ơ, tớ vừa nói mấy lần rồi? Đếm giúp Bông rồi viết ra nhé! *Tạm biệt*!
