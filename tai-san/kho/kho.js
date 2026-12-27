@@ -1,8 +1,10 @@
 // Cửa vào của kho: danh mục, dựng theo mã, ảnh mẫu, đo kiểm.
-import * as L from './loi.js';import {vat,mon} from './do-vat.js';import {VAI,TRANGPHUC,BONG,vai} from './dan-vai.js';import * as NG from './nguoi.js';import {SV} from './con-vat.js';import {BC,phongKin} from './boi-canh.js';import {BLU,NHIN,FOV} from './co-che.js';import * as H from './hieu-ung.js';import {DONGTAC,dien,nghi} from './dien.js';
+import * as L from './loi.js';import {vat,mon} from './do-vat.js';import './do-vat-2.js';import './do-vat-3.js';import './do-vat-4.js';import {VAI,TRANGPHUC,BONG,vai} from './dan-vai.js';import * as NG from './nguoi.js';import {SV} from './con-vat.js';import {BC,phongKin} from './boi-canh.js';import {BLU,NHIN,FOV} from './co-che.js';import * as H from './hieu-ung.js';import {DONGTAC,dien,nghi} from './dien.js';
 const {THREE,dung,dat,gop}=L;
 export {L,vat,mon,vai,BONG,NG,SV,BC,BLU,H,dien,DONGTAC};
-export const DM=await fetch(new URL('../danh-muc.json',import.meta.url)).then(r=>r.json());
+const nap=t=>fetch(new URL('../'+t,import.meta.url)).then(r=>r.json());
+// 700 mã gốc + 1.020 mã của bộ 50 phim dài
+export const DM=(await Promise.all(['danh-muc.json','danh-muc-phim.json'].map(nap))).flat();
 const theo=new Map(DM.map(d=>[d.ma,d]));const so=m=>m.slice(4);
 const ma=(o={})=>({khung:'be_nu',toc:['Không'],ao:['Áo trơn','kem'],duoi:['quan','cat','cat-'],giay:['Giày bệt','cat-'],mat:{mieng:'cuoi'},...o});
 const khung=(k,o)=>{const p=NG.nguoi(ma({khung:k,...o}));for(const j of['vT','vP','kT','kP','hT','hP','gT','gP','co','bT','bP']){const q=dung('q .045 #gach !s');p.J[j].add(q);q.traverse(m=>{if(m.isMesh){m.material=m.material.clone();m.material.depthTest=false;m.renderOrder=9;}});}p.J.vT.rotation.z=.5;p.J.vP.rotation.z=-.5;return p.g;};
