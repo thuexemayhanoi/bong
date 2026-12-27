@@ -1,5 +1,5 @@
 // Cửa vào của kho: danh mục, dựng theo mã, ảnh mẫu, đo kiểm.
-import * as L from './loi.js';import {vat,mon} from './do-vat.js';import './do-vat-2.js';import './do-vat-3.js';import './do-vat-4.js';import {VAI,TRANGPHUC,BONG,vai} from './dan-vai.js';import * as NG from './nguoi.js';import {SV} from './con-vat.js';import {BC,phongKin} from './boi-canh.js';import './boi-canh-2.js';import './boi-canh-3.js';import {BLU,NHIN,FOV} from './co-che.js';import * as H from './hieu-ung.js';import {DONGTAC,dien,nghi} from './dien.js';
+import * as L from './loi.js';import {vat,mon} from './do-vat.js';import './do-vat-2.js';import './do-vat-3.js';import './do-vat-4.js';import {VAI,TRANGPHUC,BONG,vai} from './dan-vai.js';import './dan-vai-2.js';import './trang-phuc-2.js';import * as NG from './nguoi.js';import {SV} from './con-vat.js';import {BC,phongKin} from './boi-canh.js';import './boi-canh-2.js';import './boi-canh-3.js';import {BLU,NHIN,FOV} from './co-che.js';import * as H from './hieu-ung.js';import {DONGTAC,dien,nghi} from './dien.js';
 const {THREE,dung,dat,gop}=L;
 export {L,vat,mon,vai,BONG,NG,SV,BC,BLU,H,dien,DONGTAC};
 const nap=t=>fetch(new URL('../'+t,import.meta.url)).then(r=>r.json());
