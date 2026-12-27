@@ -186,7 +186,7 @@ def srt(C, dai):
     return '\n'.join(f'{i}\n{g(a)} --> {g(min(b, dai))}\n{dong(s)}\n' for i, (a, b, s) in enumerate(S, 1))
 def main(thu, tam):
     thu, tam = pathlib.Path(thu), pathlib.Path(tam); tam.mkdir(parents=True, exist_ok=True); D, C = doc(thu / 'kich-ban.txt'); Y = {str(y['tap']): y for y in json.loads((G / 'phim/y-tuong.json').read_text('utf8'))}.get(D['tap'], {}); D.setdefault('ten', Y.get('ten', '')); [D.setdefault('nhom', Y['nhom']) for _ in [0] if Y]; D.setdefault('bia_canh', str(next((i for i, q in enumerate(C) if any(o['loai'] == 'coche' for o in q['mon'])), 0) + 1)); R = cum(C); (tam / 'loi.json').write_text(json.dumps([' '.join(sach(C[k]['loi']) for k in a) for a in R], ensure_ascii=False, indent=1), 'utf8'); co = (tam / 'giong.json').exists()
-    dat, het = canh_giong(C, R, tam) if co else uoc(C); dai = math.ceil((het + float(D.get('duoi', 1.6))) * FPS) / FPS
+    dat, het = canh_giong(C, R, tam) if co else uoc(C); dai = math.ceil(max(het + float(D.get('duoi', 1.6)), float(D.get('toi_thieu', 150.5))) * FPS) / FPS  # kênh chốt 2:30–2:55, tập đọc nhanh thì giữ cảnh cuối thêm cho đủ
     for i, q in enumerate(C): q['t'] = 0. if i == 0 else round(max(0, q['bd'] - .08) * FPS) / FPS; q['wipe'] = bool(i and q['doan'] != C[i - 1]['doan'] and q['canh']['ma'] != C[i - 1]['canh']['ma'])
     for i, q in enumerate(C): q['giay'] = round((C[i + 1]['t'] if i + 1 < len(C) else dai) - q['t'], 4)
     nh = NHOM.index(D['nhom']) * 3 if 'nhom' in D else 0; NH = dict(NHAC); NH |= dict(vd=nh + 1, rac=nh + 2, giai=nh + 3); NH |= {a: int(b) for a, b in re.findall(r'(\w+)=(\d+)', D.get('nhac', ''))}; doan = []

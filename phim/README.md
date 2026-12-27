@@ -1,6 +1,6 @@
 # 100 tập Bông Đại Tỷ
 
-Đã dựng xong **20/100** tập. Mỗi thư mục `tap-xxx/` có `kich-ban.txt` (kịch bản), `phu-de.srt` (phụ đề), `anh-bia.jpg` (ảnh bìa), `seo.json` (tiêu đề, mô tả, từ khóa, hashtag, bình luận ghim).
+Đã dựng xong **26/100** tập. Mỗi thư mục `tap-xxx/` có `kich-ban.txt` (kịch bản), `phu-de.srt` (phụ đề), `anh-bia.jpg` (ảnh bìa), `seo.json` (tiêu đề, mô tả, từ khóa, hashtag, bình luận ghim).
 
 File MP4 không nằm trong repo vì nặng (mỗi tập khoảng 45–60 MB); chủ kênh nhận trực tiếp. Mất thì dựng lại từ kịch bản, xem `xuong/README.md`.
 
@@ -18,7 +18,7 @@ Giọng, nhạc và tiếng mới chỉ được máy kiểm (đo độ to, đ�
 | [8](tap-008/) | Sút Trượt Là Bóng Nhân Đôi! Trận Cầu Loạn Nhất Phố · Hoạt Hình Hài | 2:36 | ✓ |
 | [9](tap-009/) | Con Ma Nhát Gan Nhất Lâu Đài! Càng Dọa Càng Bé · Hoạt Hình Hài | 2:33 | ✓ |
 | [10](tap-010/) | Người Sao Hỏa Hiểu Nhầm Cái Nơ! Mặc Áo Nào Làm Chức Đó · Hoạt Hình Hài | 2:33 | ✓ |
-| [11](tap-011/) | Cái Nơ Điều Khiển Gió! Lắc Đầu Một Cái, Cả Phố Bay Rau · Hoạt Hình Hài |  |  |
+| [11](tap-011/) | Cái Nơ Điều Khiển Gió! Lắc Đầu Một Cái, Cả Phố Bay Rau · Hoạt Hình Hài | 2:39 | ✓ |
 | [12](tap-012/) | Nút Bỏ Qua Lời Bố Mẹ! Bấm Một Cái, Hết Bài Ca Dọn Phòng · Hoạt Hình Hài | 2:34 | ✓ |
 | [13](tap-013/) | Xin Thêm Một Tờ Giấy, Đề Dài Thêm Một Trang! · Bông Đại Tỷ | 2:33 | ✓ |
 | [14](tap-014/) | Gõ Trứng Ốp La, Bữa Sáng Làm Lại Từ Đầu! Lặp Mãi Không Hết · Hoạt Hình | 2:34 | ✓ |
@@ -28,23 +28,23 @@ Giọng, nhạc và tiếng mới chỉ được máy kiểm (đo độ to, đ�
 | [18](tap-018/) | Thi Chạy Tiếp Sức Bằng Ghế! Người Thua, Ghế Thắng · Hoạt Hình Hài | 2:37 | ✓ |
 | [19](tap-019/) | Bông Làm Bà Tiên Tập Sự! Hóa Xe Thành... Xô · Hoạt Hình Hài |  |  |
 | [20](tap-020/) | Dán Mũi Tên Lên Hộp, Hộp Bay Lên Trần! Giao Hàng Mặt Trăng · Hoạt Hình | 2:33 | ✓ |
-| [21](tap-021/) | Áo Khoác Thần Kỳ! Thò Tay Vào Túi, Rút Ra Bó Rau Ở Chợ · Hoạt Hình Hài |  |  |
+| [21](tap-021/) | Áo Khoác Thần Kỳ! Thò Tay Vào Túi, Rút Ra Bó Rau Ở Chợ · Hoạt Hình Hài | 2:35 | ✓ |
 | [22](tap-022/) | Cởi Áo Không Lộn, Cả Nhà Bị Lật Trái! · Bông Đại Tỷ | 2:32 | ✓ |
 | [23](tap-023/) | Bục Giảng Biết Lùi Thời Gian! Cô Bảo Lùi, Lùi Về Tiết Trước · Hoạt Hình | 2:34 | ✓ |
-| [24](tap-024/) | Bánh Mì Kẹp Luôn Cả Buổi Họp! · Bông Đại Tỷ |  |  |
+| [24](tap-024/) | Bánh Mì Kẹp Luôn Cả Buổi Họp! · Bông Đại Tỷ | 2:34 | ✓ |
 | [25](tap-025/) | Con Chó Ăn Mất Chữ KHÔNG! Càng Cấm Càng Làm · Hoạt Hình Hài | 2:34 | ✓ |
 | [26](tap-026/) | Gõ Nhầm Dấu, Gà Rán Thành Gà Rắn! Bàn Phím Biến Hình · Hoạt Hình Hài |  |  |
 | [27](tap-027/) | Qua Đường Được Tặng Ô Gạch! Ô Gạch Biết Đi Theo Người · Hoạt Hình Hài |  |  |
 | [28](tap-028/) | Quân Cờ Ngáp Là Bỏ Đi Ngủ! Ván Cờ Buồn Ngủ Nhất · Hoạt Hình Hài |  |  |
 | [29](tap-029/) | Rồng Đỏ Giữ Đồ, Thấy Gì Đỏ Là Ôm Hết! · Bông Đại Tỷ |  |  |
-| [30](tap-030/) | Mua Một Mét Vuông Chân Không! Đi Lấy Muối Phải Đi Xe · Hoạt Hình Hài |  |  |
+| [30](tap-030/) | Mua Một Mét Vuông Chân Không! Đi Lấy Muối Phải Đi Xe · Hoạt Hình Hài | 2:34 | ✓ |
 | [31](tap-031/) | Kéo Khóa Áo, Kéo Luôn Cả Bầu Trời! · Bông Đại Tỷ |  |  |
 | [32](tap-032/) | Xin Phòng Riêng, Được Hẳn Một Toa Tàu! · Bông Đại Tỷ |  |  |
 | [33](tap-033/) | Bài Văn Có Mùi Hành Phi! Chấm Văn Phải Ngửi · Hoạt Hình Hài |  |  |
-| [34](tap-034/) | Tô Bún Tự Thắt Nơ! Gọi Món Vòng Vo Là Bún Rối · Hoạt Hình Hài |  |  |
+| [34](tap-034/) | Tô Bún Tự Thắt Nơ! Gọi Món Vòng Vo Là Bún Rối · Hoạt Hình Hài | 2:34 | ✓ |
 | [35](tap-035/) | Cá Vàng Bán Vé Xem... Người! · Bông Đại Tỷ |  |  |
 | [36](tap-036/) | Robot Hút Bụi Hút Mất Cả Cánh Cửa! · Bông Đại Tỷ |  |  |
-| [37](tap-037/) | Mua Một Mét Rau, Hai Mét Hành! Chợ Bán Theo Chiều Dài · Hoạt Hình |  |  |
+| [37](tap-037/) | Mua Một Mét Rau, Hai Mét Hành! Chợ Bán Theo Chiều Dài · Hoạt Hình | 2:29 | ✓ |
 | [38](tap-038/) | Càng Reo Hò, Đường Đua Càng Dài! Cuộc Đua Không Có Đích · Hoạt Hình |  |  |
 | [39](tap-039/) | Vua Mất Chữ VƯƠNG, Ngai Vàng Hóa Ghế Đẩu! · Bông Đại Tỷ |  |  |
 | [40](tap-040/) | Cả Trạm Vũ Trụ Chỉ Có Giày Trái! · Bông Đại Tỷ |  |  |
