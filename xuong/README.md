@@ -47,7 +47,7 @@ bối cảnh + máy quay | người và đồ | lời đọc
 PX-1 rong> | COM@-.95^di=.5 TEO.Chạy@.2,-.7^di=-1 | Ra phố cũng phải *nhìn trước ngó sau*. !!ĐỤNG RỒI! ~TT-009@.4:-6
 ```
 
-**Bối cảnh:** `BBC-001` đến `BBC-047`, `PX-1` phố nhà ống, `PX-2` phố đêm, `PX-3` phố dãy khác, `PX-4` làng quê. Bỏ trống thì giữ bối cảnh cảnh trước. Chuyển chỗ đứng: `BBC-004@x,y,z`.
+**Bối cảnh:** `BBC-001` đến `BBC-167`, `PX-1` phố nhà ống, `PX-2` phố đêm, `PX-3` phố dãy khác, `PX-4` làng quê. Bỏ trống thì giữ bối cảnh cảnh trước. Chuyển chỗ đứng: `BBC-004@x,y,z`.
 
 **Máy quay:** `rong`, `trung`, `can`, `thap`, `cao`; thêm `+` tiến vào, `-` lùi ra, `<` `>` lia, `!` rung.
 
@@ -76,6 +76,22 @@ PX-1 rong> | COM@-.95^di=.5 TEO.Chạy@.2,-.7^di=-1 | Ra phố cũng phải *nh�
 **Động tác:** `Bật_lui`, `Che_miệng_cười`, `Chạy`, `Chạy_tại_chỗ`, `Chỉ_tay`, `Chống_nạnh`, `Chớp_mắt`, `Cúi_chào`, `Cúi_nhặt`, `Cầm_bút_viết`, `Giơ_tay_phát_biểu`, `Gãi_đầu`, `Gõ_điện_thoại`, `Gật_đầu`, `Há_miệng_nói`, `Kéo`, `Leo_cầu_thang`, `Lắc_đầu`, `Múa_nhịp_đơn`, `Nghiêng_đầu`, `Ngã_ngồi_toon`, `Ngồi_xuống`, `Nhảy`, `Nâng_đồ`, `Ném_nhẹ`, `Phản_ứng_giật_mình`, `Quay_người`, `Thì_thầm`, `Thổi_còi`, `Trượt_chân_toon`, `Tạo_dáng_catwalk`, `Vẫy_tay`, `Vỗ_tay`, `Ôm_đồ`, `Đi_thường`, `Đá_bóng`, `Đưa_nhận_đồ`, `Đạp_xe`, `Đẩy`, `Đứng_dậy`.
 
 **Tiếng thu thật:** xem `tai-san/am/thu.json`. Các mã khác tra ở `tai-san/danh-muc.json` hoặc bảng ảnh `tai-san/bang/`.
+
+## Phim dài khung ngang
+
+Mẫu chạy được: `phim/thu-ngang/` (15 giây). Thêm vào đầu kịch bản:
+
+```
+khung: ngang      // 1920×1080, không ép 150 giây; phim thật phải 10–15 phút
+phim: 3           // số phim trong ma trận 50 phim, máy lấy bài chủ đề NBG cho mở và kết
+```
+
+- **Kho mới dùng y như cũ:** `N60` nhân vật, `BONG:029` trang phục, `=076` đạo cụ, `&101(0>1)` phép, `*37` hiệu ứng, `BBC-060` bối cảnh. Nhóm người (như `N83`) và con vật cũng nhận động tác, nét mặt.
+- **Động tác hai người:** `N59.Ôm_nhau ME`, người ghi ngay sau là bạn diễn. Có: Xoa đầu, Ôm nhau, Bắt tay, Đập tay ăn mừng, Khoác vai, Kéo tay nhau chạy, Cõng, Bế em (người lớn ghi trước).
+- **Thời tiết:** ghi ngay sau bối cảnh: `BBC-089 Mưa_rào`. Có: `Sáng_sớm_tinh_mơ Trưa_nắng_gắt Hoàng_hôn_cam Đêm_đèn_đường Mưa_rào Sương_mù Không_khí_Tết Đêm_Trung_thu`.
+- **Chuyển cảnh:** `>>218` trang sách, `>>219` giấy xé, `>>220` thu tròn, `>>221` ngăn kéo, `>>222` khói, `>>223` vật bay che khung.
+- **Tên 45 động tác và 14 nét mặt mới:** BMD-139 đến BMD-197 trong `tai-san/danh-muc-phim.json`.
+- **Chưa nối vào kịch bản, phải gọi bằng mã:** 12 kiểu máy quay BMD-206→217, 4 kiểu mở phim BMD-224→227, thẻ tên, bảng luật, chữ chương, màn kết (BMD-229→237).
 
 ## Độ dài
 

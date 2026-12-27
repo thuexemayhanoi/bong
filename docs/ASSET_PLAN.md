@@ -1,6 +1,6 @@
 # Bông Đại Tỷ — kế hoạch tài sản V1
 
-> **TRẠNG THÁI: ĐÃ DỰNG XONG ĐỦ 700/700 MÃ (27/12/2026). KHÔNG LÀM LẠI TỪ ĐẦU.**
+> **TRẠNG THÁI: ĐÃ DỰNG XONG ĐỦ 700/700 MÃ (27/12/2026). KHÔNG LÀM LẠI TỪ ĐẦU.** Kho 1.020 món cho 50 phim dài cũng đã dựng đủ, xem `tai-san/README.md`.
 > Kho nằm ở `tai-san/`, cách dùng ở `tai-san/README.md`, trạng thái từng mã ở `tai-san/qa.csv`. Chỉ sửa món nào chủ kênh chê hoặc `qa.csv` báo cần nghe lại.
 > File này giữ lại để tra mã nào thuộc nhóm, đợt và tập nào.
 

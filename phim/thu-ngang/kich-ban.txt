@@ -1,0 +1,20 @@
+// Phim thử khung ngang: chỉ để kiểm kho mới chạy được trong xưởng, không phải tập phim
+tap: 903
+ten: Thử khung ngang
+khung: ngang
+phim: 3
+thu: 1
+nhom: Nhà Bông
+bia: MŨ NÀY/ĐỔI TUỔI!
+bia_canh: 2
+# mo
+BBC-060 rong | BONG.chi N60 N59 =076@.1,.6*1.6 | Giỗ họ hôm ấy, ai đội *cái mũ này* cũng đổi tuổi. ~BAT-118@.3
+trung | BONG.Phản_ứng_giật_mình N60.Đấm_ngực_tự_hào | Em Bi thành *ông lão bảy mươi*! !!BI ƠI!
+BBC-061 >>219 rong | N59.Ôm_nhau ME | Còn ông thì đòi mẹ *bế*.
+# vd
+BBC-081 Hoàng_hôn_cam >>220 rong | BO.Bắt_tay BAN N84@1.4 | Bố gặp lại *chính mình* hồi lớp tám.
+BBC-080 >>218 rong | N82@-1.3 N83@.8 | Trên sao Hỏa, cả phi hành đoàn cũng *xin mũ*. ~BAT-136@.4
+# rac
+BBC-089 Mưa_rào >>222 rong | BONG.Che_miệng_cười N90.Khoanh_tay_hờn_dỗi N89 | Phố năm một chín tám lăm *mưa to* quá. ~BAT-116
+BBC-161 >>223 rong | &101(0>1) | Tối đến, *mũ* vẫn chưa chịu tha.
+BBC-133 Đêm_Trung_thu >>221 rong | BONG.Khoác_vai COM %016@1.5 | Thôi, đi *rước đèn* cái đã!
