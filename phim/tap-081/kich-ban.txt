@@ -1,0 +1,49 @@
+tieude: Muốn Mở Túi Phải Tranh Luận Với Nó! | Bông Đại Tỷ
+tap: 81
+mota: Cái túi xách của Bông chỉ chịu mở khi bị thuyết phục. Bông trích ba trang nội quy, nó ngủ gật. Cốm khen nó đẹp, nó đòi dẫn chứng. Mà thẻ dự thi hùng biện thì đang nằm bên trong!
+tukhoa: hùng biện, túi xách, thuyết phục, tranh luận, thi nói trước đám đông
+ghim: Bạn thử thuyết phục cái túi mở ra bằng một câu xem! 👜
+bia: TÚI BIẾT/CÃI!
+# mo
+BBC-006 can | BONG:010.gian.gio^cam=024 | "Mở ra!" "*Vì sao?*" "Vì tớ là chủ của cậu!" "Lý lẽ yếu. Mời trình bày lại." Trời ơi, tớ đang cãi nhau với... cái túi! !!TÚI BIẾT CÃI!
+ | &81(0>.5) | Nó ngậm chặt miệng, mắt lim dim. Chưa *thuyết phục được nó* thì đừng hòng lấy cái gì ra!
+ can | BONG:010.hong.nguong | Chào cả nhà, tớ là Bông! Bà tớ cho tớ cái túi xách rất lạ: muốn mở, phải *nói lý lẽ* cho nó nghe lọt tai.
+# vd
+BBC-006 trung | COM.vui.gio BONG:010.hao | Hôm nay tớ đi *thi hùng biện* cấp trường. Áo đẹp, bài thuộc, giọng ấm. Chỉ cần lấy cái thẻ dự thi trong túi ra là xong.
+ can | BONG:010.nghi.keo^cam=024 | Tớ kéo khóa. Không nhúc nhích. Tớ kéo mạnh hơn. Cái túi mở một mắt: "Cháu cần gì? *Trình bày trong ba phút.*"
+ trung | BONG:010.nguong.gio^cam=024 COM.ha | "Dạ, cháu cần lấy cái thẻ, vì... cháu cần cái thẻ." Túi lắc đầu: "*Lý do vòng vo.* Bác đơn!" Cạch! ~BAT-048@8
+ can! | BONG:010.gian.hong | Bác... bác đơn á?! *Túi của tớ cơ mà!* !!BÁC ĐƠN!
+# rac
+BBC-006 trung | COM.vui.nghieng BONG:010.nghi^cam=024 | Cốm bảo để Cốm: "Túi ơi, bạn *xinh nhất trần đời* luôn ấy!" Túi hé ra một tí: "Cảm ơn. Có số liệu không? So với bao nhiêu cái túi?"
+ can | COM.nguong.gai | Cốm ấp úng: "Dạ... so với *cái ba lô của Tèo* ạ." Túi khép lại: "Mẫu quá nhỏ."
+ | MIT.nghi.nghieng | Em Mít hỏi: "Túi ơi, bên trong *có tối không*?" Túi ngẩn ra: "Câu này... chưa ai hỏi. Tối. Hơi tối."
+ trung | TEO.hao.gio BONG:010.lac | Tèo xắn tay áo: "Nói nhẹ không nghe thì nói... *đồ ăn*!" Tèo chìa cái bánh rán ra. Túi há miệng, nuốt cái bánh, ngậm lại.
+ can | TEO.ha.gai | "Ơ? Thế còn mở?" "Hối lộ là *vi phạm quy tắc tranh luận*. Tịch thu tang vật."
+ trung | DUY.suy.gio^cam=007 BONG:010.chan | Duy lấy giấy chứng minh bằng hình học. Vẽ tới tam giác thứ ba, túi ngắt lời: "Em cho tôi hỏi, *hình này đáng yêu* ở chỗ nào?" Duy khóc.
+ trung | BONG:010.hao.gio^cam=001 COM.chan | Tớ quyết định dùng luật! Tớ đọc một mạch *ba trang nội quy nhà trường*, điều một tới điều bốn mươi. Đọc xong ngẩng lên...
+ can! | BONG:010.ha.nghieng^cam=024 | Khò... khò... Túi *ngủ mất rồi*! ~TT-029@.2:-6 !!NGỦ MẤT!
+ trung | THAY.nghi.gio BONG:010.nguong | Thầy Nghiêm đi qua, nhìn cái túi, nói đúng một câu: "Mở." Túi giật mình, hé ra... rồi khép lại: "*Áp đặt!*" Thầy im lặng. Thầy hơi buồn.
+ can | BI.vui.nghieng | Em Bi thì ghé tai túi, thì thầm chuyện gì đó. Túi cười khúc khích. Nhưng vẫn *không mở*. Hai đứa thành bạn. ~BAT-073@4
+# nguy
+BBC-006 trung! | N16.so.gio BONG:010.so | "Thí sinh Lê... Lưu... *Thí sinh Bông* chuẩn bị! Mời mang thẻ ra bàn ban tổ chức!" Còn đúng hai phút! ~BAT-055@.2 !!CÒN 2 PHÚT!
+ can | BONG:010.meu.om^cam=024 | "Túi ơi, xin đấy. Tớ tập *cả tháng trời* rồi..." Túi thở dài: "Cảm động. Nhưng cảm động chưa phải là lập luận."
+ can | COM.meu.gio | Cốm lo quá: "Hay mình *lấy kéo cắt* ra?" Không! Túi của bà mà. Với lại... nó cũng có làm gì sai đâu, nó chỉ thích cãi thôi.
+ | N16.chan.gio | Bạn dẫn chương trình nhìn đồng hồ: "Còn *chín mươi giây*! Tám mươi chín! Tám mươi tám!" Bạn ấy đếm nghe rất khó chịu.
+# nghi
+BBC-006 can+ | BONG:010.suy | Khoan. Nó thích cãi. Nó cãi hay hơn khối người. Cãi hay thế mà... suốt ngày *nằm trong góc tủ*, chẳng ai nghe. Hay là nó cần cái khác?
+ can | BONG:010.long.gio "HỎI_NÓ!"@0,-.2/2.35 | Từ nãy tới giờ toàn tớ nói. *Tớ chưa hỏi nó câu nào!*
+# giai
+ trung | BONG:010.vui.nghieng^cam=024 COM.nghi | "Này Túi. Cậu nói hay thế, sao cậu *chưa lên sân khấu* bao giờ?" Túi mở cả hai mắt. Im lặng. Lần đầu tiên nó không biết nói gì.
+ can | BONG:010.nhay.gio^cam=024 | "Hay là cậu... *sợ*?"
+ | &81(.5>1) | "SỢ? TÔI MÀ SỢ Á?!" Túi *há to miệng ra cãi*! Và từ trong miệng nó... thẻ dự thi, bánh rán, bút, chìa khóa, rơi ra lả tả! ~BAT-037@.2 ~BAT-023@4 ~BAT-065@6
+ can! | TEO.cuoi.om | "Bánh của tớ!" Tèo mừng rơi nước mắt. "*Còn nguyên!*" !!THẺ ĐÂY RỒI!
+ trung | BONG:010.vui.gio^cam=008 COM.nhao.cuoi | Tớ nhặt thẻ lên, rồi cúi xuống bảo túi: "Cậu nói đúng. Cậu không sợ. Vậy cậu *lên cùng tớ* nhé?" Túi ngượng, đỏ cả hai cái quai.
+BBC-005 rong | N28.vo.cuoi@-.8 BONG:010.hao.gio@0,-.2 COM.vo.cuoi@.8 *36@0,-.6/.9*1.4 | Trên sân khấu, tớ nói về chuyện *lắng nghe*. Cả hội trường im phăng phắc, rồi vỗ tay vang dội!
+ can | BONG:010.vui.gat | Muốn người ta mở lòng thì đừng kéo khóa. *Hỏi một câu* là được.
+# ket
+BBC-005 trung | N28.vui.gio BONG:010.vui^cam=024 | Ban giám khảo khen: "Bạn đồng hành của em cũng thú vị quá! Mời bạn túi phát biểu *vài lời* nhé?" Vài lời thôi ạ.
+ can | BONG:010.nghi.nghieng^cam=024 | Túi hắng giọng: "Kính thưa quý vị. Tôi xin trình bày *mười hai luận điểm*. Luận điểm một, gồm bảy ý nhỏ..."
+ rong! | N28.chan.nga@-.8 N19.chan.ngoi@0,-.3 DUY.roi.viet@.8 | *Hai tiếng sau.* Khán giả ngủ gục. Duy hết giấy. Túi mới tới luận điểm thứ tư. !!2 TIẾNG SAU!
+ can | N28.meu.gio | Cô giám khảo ghé tai tớ, năn nỉ: "Cháu ơi... *cháu đóng khóa giúp các cô* với."
+# chao
+ can | BONG:010.vay.cuoi^cam=024 | Bạn có điều gì muốn nói mà chưa ai hỏi không? Viết ra đây, Bông *lắng nghe* nhé! Tạm biệt!

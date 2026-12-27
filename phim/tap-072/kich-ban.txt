@@ -34,7 +34,7 @@ BBC-014 can+ | BONG.suy | Khoan. Lúc nãy kính của bố *rơi qua được* 
  can | BONG.long.gio "GHÉP_CÁC_Ô_LẠI!"@0,-.2/2.35 | Vậy thì mình *kéo khung* lại gần nhau!
 # giai
  trung | BONG.hao.keo BA.vui.keo | Tớ bám vào mép khung của mình, kéo về phía bà. Bà hiểu ý, *kéo lại phía tớ*. Khục! Hai khung dính vào nhau! ~BAT-036@7
- can | BA.cuoi.dua | Bà thò tay qua khe, đưa cho tớ cặp kính còn dính cọng hành: "*Chuyền cho bố mày!*" Tớ chuyền lên. Bố đeo vào, thấy đường rồi!
+ can | BA.cuoi.dua | Bà thò tay qua khe, đưa cho tớ cặp kính còn dính cọng hành: "*Chuyền cho bố cháu!*" Tớ chuyền lên. Bố đeo vào, thấy đường rồi!
  | ME.vui.keo | Mẹ kéo từ bên trái. Ông kéo từ bên phải. Tèo thì đẩy bằng lưng, *miệng vẫn nhai*.
  | &72(.6>.02) | Khục! Khục! Khục! Bốn ô ghép thành *một cánh cửa thật to*! Cả nhà nắm tay nhau, một hai ba, nhảy! ~BAT-036@.1 ~BAT-036@.8 ~BAT-065@5
  rong! | BO.ha.nga@-.8 BONG.cuoi.nhao@0,-.2 ONG.cuoi.nga@.8 | *Bịch bịch bịch bịch!* Cả nhà lăn ra thảm phòng khách, đúng lúc màn hình... tắt ngóm! ~BAT-031@.1 ~BAT-031@.5 ~BAT-031@.9 !!THOÁT RỒI!

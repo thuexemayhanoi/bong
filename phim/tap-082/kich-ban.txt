@@ -1,0 +1,49 @@
+tieude: Kéo Chăn Về Bên Nào, Phòng Rộng Bên Đó! | Bông Đại Tỷ
+tap: 82
+mota: Hai chị em ngủ chung phòng, cứ kéo chăn về phía mình là phòng bên mình rộng thêm. Bi kéo một phát, bàn học của Bông ép sát cửa. Bông kéo lại, giường Bi thò sang tận nhà hàng xóm!
+tukhoa: chị em, giành chăn, phòng ngủ chung, bà ngoại, mùa đông
+ghim: Nhà bạn ai là người hay giành chăn nhất? 🛏️
+bia: GIÀNH CHĂN/GIÀNH PHÒNG!
+# mo
+BBC-017 can | BONG.ha.gio | Tớ vừa ngủ dậy. Mũi tớ đang chạm vào tường bên trái. Gáy tớ chạm vào tường bên phải. *Phòng tớ còn ba mươi phân!* !!30 PHÂN!
+ | &82(0>.55) | Tại em Bi! Đêm qua nó kéo chăn! *Kéo chăn về bên nào, phòng rộng bên ấy!*
+ can | BONG.hong.gian^cam=019 | Chào cả nhà, tớ là Bông! Hai chị em tớ có chung cái chăn rất lạ: ai kéo được bao nhiêu chăn, là được *thêm bấy nhiêu mét phòng*.
+# vd
+BBC-017 trung | ME.vui.dua BI.vui.om | Trời trở lạnh, mẹ đưa cái chăn to của bà ngoại gửi lên: "Hai đứa đắp chung nhé, *đừng giành nhau*." Dạ vâng ạ! Hai đứa ngoan lắm.
+ trung | BI.nghi.keo BONG.chan | Nửa đêm, Bi lạnh chân, kéo một tí. Phùu! Phòng bên Bi *rộng ra một mét*. Bàn học của tớ trượt cái rầm, ép vào cửa. ~BAT-056@7
+ can | BONG.gian.gio | Tớ tỉnh dậy, thấy cục tẩy đang ở *trên mũi*. "Bi! Trả phòng cho chị!" Bi ngáy. Ngáy giả.
+ trung! | BONG.nghi.keo BI.ha.nga | Tớ kéo lại! Phùu! Phòng tớ rộng thênh thang! Còn giường Bi thì... *đâm qua tường*, thò sang nhà bác hàng xóm! ~BAT-032@5 !!THỦNG TƯỜNG!
+# rac
+BBC-022 trung | N20.nghi.gio BI.nguong.ngoi | Bác hàng xóm đang đánh răng, thấy một cái giường chui ra từ tường, trên có thằng bé: "*Chào bác ạ.*" Bác súc miệng, chào lại.
+BBC-017 trung | BI.gian.keo BONG.ha | Bi kéo! Phòng Bi có thêm chỗ để *đá bóng*. Tớ kéo! Phòng tớ có thêm cái ban công. Bi kéo! Có luôn hồ cá!
+ | %5@0*1.8 | Con cá trong hồ bơi ra, hỏi: "Cho hỏi đây là *phòng ai* ạ?" Hai đứa cùng đáp: "Của tớ!"
+ trung | TEO.vui.gio BONG.roi | Tèo sang chơi, đứng ở cửa, không biết vào bên nào: "Nhà cậu... *đang mở rộng thành phố* hả?"
+ | COM.nghi.vay BI.vui@.8 | Cốm thì đi thăm phòng Bi, đi *mười phút* mới tới giường, còn phải dừng lại nghỉ ở khúc giữa.
+ can | DUY.suy.viet | Duy đo: "Tổng diện tích không đổi. Mỗi lần cậu được một mét, *em cậu mất một mét*." Duy nói nghe đơn giản mà sao nhói nhói.
+ trung | %1@.4*1.5 BONG.nghi@-.6 | Mèo Mướp nằm ở giữa. Bên này kéo, bên kia kéo, *Mướp dài ra thành cái khăn*. Mướp không cãi. Mướp ghi thù. ~BAT-080@6
+ trung | BO.nghi.di@-.6^di=.1 ME.chan@.7 | Bố dậy đi vệ sinh, đi ngang phòng, bỗng thấy hành lang *biến mất*. Bố đứng trong tủ quần áo tới sáng, tưởng mất điện.
+ | ONG.nghi.gio | Ông nội gõ cửa phòng nào cũng nghe tiếng vọng: "Nhà mình... *mới xây nhà thi đấu* à?"
+ rong! | BONG.gian.keo@-.7 BI.gian.keo@.7 | "Của chị!" "Của em!" "Của chị!" "Của em!" *Kéooooo!* Chăn căng như dây đàn! ~BAT-059@.2 !!KÉOOO!
+ can | BONG.ha.nghieng | Phựt! Hai phòng căng ra hai đầu, còn ở giữa thì bị bóp lại, chỉ còn một hành lang *mỏng như sợi bún*.
+# nguy
+BBC-017 trung! | ME.vui.gio BONG.so | Đúng lúc đó, mẹ gọi vọng lên: "Hai đứa ơi! *Bà ngoại lên chơi, tối nay ngủ lại* nhé!" ~BAT-055@.2 !!BÀ LÊN CHƠI!
+ can | BONG.meu.nghieng | Bà ngủ ở đâu? Phòng tớ đầy đồ. Phòng Bi đầy hồ cá. Ở giữa là... *sợi bún*. Bà tớ thì tròn tròn cơ mà!
+ trung | N8.nguong.gio BI.meu | Bà đứng ở cửa, tay xách làn, ngó vào cái hành lang bé tẹo: "Không sao, *bà ngồi ghế ngoài kia* cũng được, bà quen rồi."
+ can | BI.meu.gai | Bi nhìn tớ. Tớ nhìn Bi. Tự nhiên hai đứa thấy phòng mình *rộng mà xấu hổ* ghê.
+# nghi
+BBC-017 can+ | BONG.suy^cam=019 | Kéo về bên trái thì trái rộng. Kéo về bên phải thì phải rộng. Vậy nếu muốn *ở giữa rộng*, thì phải... kéo kiểu gì nhỉ?
+ can | BONG.long.gio "GẤP_NẾP_Ở_GIỮA!"@0,-.2/2.35 | Cả hai cùng *đẩy chăn vào giữa*! Cho nó phồng lên!
+# giai
+ trung | BONG.hao.day BI.vui.day | "Một, hai, ba, nhường!" Hai chị em cầm hai đầu, *đi lại gần nhau*. Chăn ở giữa gấp thành từng nếp, từng nếp, phồng lên như cái bánh.
+ | &82(.55>1) | Phùu... Hành lang sợi bún nở ra! *Một căn phòng con con* hiện ra ở giữa, có cửa sổ, có trăng! ~BAT-042@2 ~BAT-065@5
+ can! | N8.long.gio | "Ôi, phòng của bà đấy à? *Ấm quá!*" !!PHÒNG CỦA BÀ!
+ trung | BI.vui.nang BONG.vui.dua^cam=031 | Bi khiêng gối sang. Tớ bưng bát chè nóng. Bà ngồi giữa, hai đứa *ngồi hai bên*, nghe bà kể chuyện con cáo ăn trộm mỡ.
+ rong | BO.cuoi.vo@-.8 N8.cuoi.vay@0,-.2 ME.cuoi.vo@.8 *36@0,-.6/.9*1.4 | Bố cũng vừa tìm được đường ra khỏi tủ. Cả nhà chui vào cái phòng bé xíu ấy. *Chật mà không ai muốn về.*
+ can | BONG.vui.gat | Phòng rộng thì thích thật. Nhưng rộng mà ở một mình thì... *lạnh chân lắm*.
+# ket
+BBC-017 trung | N8.vui.keo BONG.chan | Khuya rồi. Ai về phòng nấy. Bà nằm xuống, ngáp một cái, rồi *kéo cái chăn lên tới cằm*.
+ can | BONG.ha.nghieng | Khoan đã. Bà vừa... *kéo chăn* ạ?
+ rong! | BONG.ha.nga@-.6 BI.ha.nga@.6 BO.ha.nga@0,-.4 | Vèooo! Bàn, ghế, hồ cá, tớ, Bi, bố, mẹ, cả mèo Mướp *trượt tuột vào giữa*, dồn một đống quanh bà! ~BAT-029@.1 ~BAT-031@2 !!VÈOOO!
+ can | N8.cuoi.om | Bà vòng tay ôm hết, cười khà khà: "Đấy! Ở gần nhau *có ấm không*!"
+# chao
+ can | BONG.vay.cuoi | Tối nay bạn *nhường chăn* cho ai một tí nhé! Chúc cả nhà ngủ ngon!

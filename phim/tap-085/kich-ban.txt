@@ -1,0 +1,47 @@
+tieude: Kêu Giống Cái Gì, Hóa Thành Cái Đó! | Hoạt Hình Hài
+tap: 85
+mota: Ở khu rừng này, con vật nào giả được tiếng gì sẽ hóa thành thứ đó. Cáo kêu cót két thành cái ghế, thỏ giả tiếng chuông leng keng mãi không dừng. Bông đi tìm bạn mà chỉ thấy bàn ghế!
+tukhoa: con cáo, giả tiếng, khu rừng, trốn tìm, con gà
+ghim: Bạn giả được tiếng con gì giống nhất? 🦊
+bia: CÁO HÓA/CÁI GHẾ!
+# mo
+BBC-042 can | BONG.ha.chi | Bạn nhìn kỹ cái ghế này nhé. Nó có bốn chân. Có lưng tựa. Và có... *một cái đuôi cáo* đang cố giấu đi! !!GHẾ CÓ ĐUÔI?!
+ | &85(0>.55) | Cót két, cót két! Cáo ta vừa *giả tiếng cái ghế*, thế là hóa ghế thật!
+ can | BONG.hong.cuoi | Chào cả nhà, tớ là Bông! Khu rừng này có luật rất lạ: con nào *kêu giống thứ gì*, nó sẽ biến thành thứ đó.
+# vd
+BBC-042 trung | %11@.6*1.5 BONG.vui@-.6 | Hôm nay rừng mở hội *thi giả tiếng*. Bạn cáo là vua khoe khoang: "Tiếng gì tớ cũng làm được! Nghe đây!" Cáo hắng giọng.
+ trung | BONG.long.vo %11@.6*1.5 | Cáo giả tiếng mưa. Tí tách. Người cáo *ướt sũng*. Cáo giả tiếng lửa. Tanh tách. Khô ngay! Cả rừng vỗ tay. Cáo phổng mũi. ~BAT-061@3 ~BAT-061@3.6
+ can | %7@0*1.7 | Bạn thỏ không chịu thua: "Leng keng!" Phụt! Thỏ thành *cái chuông*. Mà chuông thì cứ gió thổi là kêu. Kêu mãi. Kêu tới trưa. ~BAT-049@3 ~BAT-049@4 ~BAT-049@5
+ trung! | BI.cuoi.gio TEO.ha | Em Bi thích quá: "*Bíp bíp!*" Ấy, luật này chỉ dành cho con vật thôi. May quá! Bi chỉ mọc thêm... cái còi trên mũi. ~BAT-055@3 !!CÒI TRÊN MŨI!
+# rac
+BBC-042 rong | %2@-.6*1.5 %1@.1*1.5 %9@.7*1.5 | Rồi thì loạn cả rừng! Tương gầm gừ, thành *cái xe máy*. Mướp rù rù, thành cái tủ lạnh. Bà gà cục tác... thì vẫn là bà gà. ~BAT-081@2
+ | %6@0*1.8 | Có bạn chim sẻ giả tiếng máy bay, bay lên thật cao, rồi *phát suất ăn* cho mấy bạn chim bên cạnh.
+ trung | DUY.suy.viet BONG.chan | Duy đi điểm danh: "Thỏ, là cái chuông. Chó, là xe máy. *Cáo... ai thấy cáo đâu không?*" Không ai thấy. Chỉ thấy bộ bàn ghế gỗ rất đẹp.
+ trung | THAY.nghi.ngoi BONG.ha | Thầy Nghiêm đi qua, mỏi chân, *ngồi luôn xuống ghế*. Cái ghế nín thở. Cái ghế đỏ mặt. Thầy bảo: "Ghế này... ấm nhỉ?"
+ | BI.cuoi.chi | Bi bấm cái mũi: Bíp! "Thầy ơi, *ghế nó thở* kìa!" Thầy bảo: "Ghế tốt thì phải thoáng khí."
+ can | TEO.vui.ngoi | Tèo thì gác chân lên *cái bàn* bên cạnh, bày xôi ra ăn. Cái bàn hắt xì một cái. Tèo tưởng xôi hết hạn.
+ trung | COM.nghi.gio BONG.lac | Cốm gọi khắp rừng: "Cáo ơi! Hội thi *sắp trao giải* rồi!" Bên cạnh có tiếng cót két, cót két, nghe rất sốt ruột. ~BAT-034@5:-8
+ can! | BONG.ha.nghieng | Tớ cúi xuống nhìn gầm ghế. Có một cái đuôi! Có hai con mắt! *Và chúng đang rưng rưng.* !!CÁO KÌA!
+# nguy
+BBC-042 trung! | N20.so.gio BONG.so | Bác kiểm lâm chạy tới: "Các cháu ơi! *Mặt trời lặn mà chưa về hình cũ*, thì thành đồ gỗ luôn đấy!" Trời đã đỏ rực rồi! ~BAT-055@.3 !!SẮP LẶN RỒI!
+ can | COM.meu.gio | Cốm hỏi dồn: "Cáo ơi, cậu kêu tiếng của cậu đi! *Tiếng cáo ấy!*" Ghế im lặng. Rồi khẽ: "Cót... két?"
+ trung | BONG.meu DUY.meu.gai | Thôi chết. Cáo giả tiếng người khác nhiều quá, đến nỗi... *quên mất tiếng của mình*! Mà bọn tớ cũng chẳng ai biết cáo kêu thế nào!
+ can | BI.khoc.om | Bi ôm chân ghế: "Em không muốn bạn cáo *đứng ở phòng khách* cả đời đâu..."
+# nghi
+BBC-042 can+ | BONG.suy | Giả vờ thì phải nghĩ. Còn tiếng thật thì *tự bật ra*, lúc mình quên nghĩ. Như lúc tớ giẫm phải đinh ấy. Hoặc lúc... tức điên lên!
+ can | BONG.nhay.gio "CHỌC_CHO_TỨC!"@0,-.2/2.35 | Cáo ghét nhất chuyện gì nhỉ? À há! *Chuyện con gà!*
+# giai
+ trung | BONG.hao.gio %7@.6*1.5 | Đầu tiên, tớ đưa micro cho từng bạn: "Kêu tiếng của cậu nào!" Tương: gâu! Mướp: meo! Thỏ thì *khụt khịt mũi*. Ai cũng về hình cũ! ~BAT-081@5 ~BAT-080@6
+ can | BONG.cuoi.hong | Rồi tớ nói thật to: "Mọi người biết gì chưa? Hôm nọ có *một con gà mái đuổi một bạn cáo* chạy quanh rừng ba vòng đấy!"
+ trung | TEO.cuoi.nga COM.cuoi.che | Cái ghế bắt đầu rung. "Bạn cáo ấy trèo lên cây, vừa trèo vừa gọi mẹ!" *Cái ghế rung bần bật.* Tèo cười lăn ra đất. ~BAT-034@4
+ | &85(.55>.05) | "KHÔNG PHẢI! *GRÀOOO! ÉC ÉC!*" Cáo tức quá, bật ra đúng tiếng của mình! Phụt! Hiện nguyên hình, lông dựng đứng! ~BAT-039@5 ~BAT-065@6
+ can! | %11*1.7 | Mặt trời vừa khuất núi. *Kịp đúng một giây!* !!KỊP RỒI!
+ rong | BI.nhao.cuoi@-.8 BONG.hao.vo@0,-.2 COM.nhao.cuoi@.8 *36@0,-.5/.9*1.4 | Cả rừng reo hò! Tiếng cáo nghe hơi chói tai, mà *là tiếng của nó*! Hay nhất hội thi hôm ấy!
+ can | BONG.vui.gat | Bắt chước thì vui thật. Nhưng đừng bắt chước tới mức *quên mất giọng mình* nhé.
+# ket
+BBC-042 trung | %11@.6*1.5 BONG.cuoi@-.6 | Cáo đứng chống nạnh, mặt vẫn đỏ: "Nói cho mà biết! Tôi không có chạy. Tôi chỉ *lịch sự về sau con gà một tí* thôi!"
+ can | BONG.nghi.nghieng | Ừ ừ. Lịch sự ba vòng. Tớ gật đầu, đưa tay vịn vào *cái bàn* bên cạnh cho đỡ buồn cười.
+ can! | BONG.ha.giat | Khoan. Ghế là cáo. Thế còn... *cái bàn này là ai*?! !!CÁI BÀN?!
+ trung | =BSC-013@.5,.1*.9 TEO.ha.lui@-.7 | Cái bàn im lặng một lúc. Rồi nó rụt rè kêu: "*Cục... cục tác?*" ~BAT-084@4
+# chao
+ can | BONG.vay.cuoi | Cái ghế bạn đang ngồi có kêu cót két không? Thử hỏi nó tên gì xem! *Tạm biệt cả nhà!*

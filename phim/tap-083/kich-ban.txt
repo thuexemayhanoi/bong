@@ -1,0 +1,47 @@
+tieude: Quay Lưng Một Cái, Bảng Đổi Đề Kiểm Tra! | Bông Đại Tỷ
+tap: 83
+mota: Chỉ cần một người quay lưng là bảng đen đổi đề. Lần đầu là phép cộng, lần hai là bài toán quãng đường. Bác bảo vệ đi ngang quay lưng, cả lớp phải tính bác đi bao giờ tới Huế!
+tukhoa: bài kiểm tra, bảng đen, đề toán, lớp học, tấm gương
+ghim: Bác bảo vệ đi bộ bao lâu thì tới Huế? Đố bạn đấy! 🚶
+bia: QUAY LƯNG/ĐỔI ĐỀ!
+# mo
+BBC-001 can | BONG.so.giat | Đừng! Đừng ai quay lưng lại! Tèo! *Ngồi yên!* Cậu mà quay một cái nữa là đề kiểm tra... đổi lần thứ chín đấy! !!ĐỪNG QUAY LƯNG!
+ | &83(0>.6) | Cái bảng này *khó tính* lắm! Chỉ cần một người quay lưng, nó xóa sạch, ra đề mới!
+ can | BONG.hong.nguong | Chào cả nhà, tớ là Bông! Lớp tớ có cái bảng đen rất lạ: nó rất ghét bị *quay lưng*. Quay là nó đổi đề ngay.
+# vd
+BBC-001 trung | N18.vui.gio BONG.hao | Sáng nay kiểm tra Toán. Cô viết: "Hai mươi lăm cộng mười bảy." *Dễ ợt!* Cả lớp cười tủm tỉm, cắm cúi viết.
+ trung | TEO.nguong.gai DUY.lac | Mới được mười giây thì Tèo quay xuống bàn dưới: "Cho tớ mượn *cục tẩy*." Rẹt! Bảng xóa trắng. Hiện ra đề mới. ~BAT-044@6
+ can | BONG.ha.nghieng | "Một người đi từ A tới B với vận tốc..." Ơ! *Bài toán quãng đường?!* Tớ vừa viết xong số bốn mươi hai cơ mà!
+ trung! | COM.so.gio TEO.nguong | "Tèo! Quay lên!" Cả lớp hét. Tèo quay lên. Thế là bạn nào *vừa quay sang hét Tèo* cũng... quay lưng với bảng! Rẹt! ~BAT-044@6 !!LẠI ĐỔI!
+# rac
+BBC-001 trung | DUY.suy.viet BONG.roi | Đề ba: "Có bao nhiêu hạt cát ở bãi biển?" Duy bắt đầu tính thật. *Một hạt, hai hạt, ba hạt...*
+ trung | MIT.nghi.gio N18.nguong | Em Mít ở lớp bên thò đầu vào hỏi cô mượn phấn, rồi quay đi. Rẹt! Đề bốn: "*Tả mẹ em bằng số thập phân.*" ~BAT-044@6
+ can | COM.meu.viet | Cốm cắn bút: "Mẹ em cao một phẩy sáu mét, thương em... *vô hạn tuần hoàn*."
+ | N19.vui.gio N18.so@.8 | Thầy hiệu trưởng ghé thăm lớp: "Các em ngoan quá, *nhìn bảng chăm chú* thế!" Rồi thầy quay ra về. Rẹt! Cả lớp gục xuống bàn.
+ trung | N20.vui.di@-.7^di=.7 BONG.so@.8 | Rồi bác bảo vệ đi ngang cửa sổ, huýt sáo, tay chắp sau lưng. *Lưng bác to lắm.* Bảng nhìn thấy cái lưng. Đừng mà...
+ can! | BONG.ha.gai | Rẹt! "Bác bảo vệ đi bộ *từ cổng trường tới Huế*, mỗi ngày dừng uống trà năm lần. Hỏi bao giờ bác tới?" !!TỚI HUẾ?!
+ trung | N20.ha.gai THAY.nghi | Bác thò đầu vào: "Ơ, bác *có định đi đâu* đâu?" Thầy Nghiêm nhìn đề, rồi nhìn bác: "Anh cứ đi thử xem, cho các em có số liệu."
+ can | N20.nguong.vay | Bác về nhà gói cơm nắm thật. Tới chiều bác mới *quay lại*, vì quên cái phích nước.
+ | ONG.vui.gio | Ông nội tớ gặp bác ngoài đường, dặn thêm: "Tới Huế thì *mua giúp tôi nón lá* nhé!" Đề kiểm tra nào ngờ thành đơn đặt hàng.
+ trung | %14@.5,.1/1*1.4 TEO.long@-.6 | Đề bảy là do *con bồ câu* đậu trên cửa sổ quay đuôi vào. Đề ấy hỏi bằng tiếng bồ câu. Tèo làm được. Tèo bảo Tèo đoán.
+# nguy
+BBC-001 trung! | N18.so.gio BONG.so | Cô nhìn đồng hồ: "Các em ơi, *mười phút nữa thu bài*! Mà giấy bạn nào cũng mới có... tên!" ~BAT-055@.2 !!CÒN 10 PHÚT!
+ can | COM.khoc.om | Cốm sụt sịt: "Tớ mỏi cổ quá rồi. *Bốn mươi người mà không ai được quay đầu*, ngứa lưng cũng không được gãi..."
+ can | TEO.meu.gio | Tèo ngồi thẳng đơ như khúc gỗ, mồ hôi chảy ròng ròng: "Tớ xin lỗi. Tớ *hứa không quay* nữa. Mà có con kiến ở gáy tớ..."
+# nghi
+BBC-001 can+ | BONG.suy^cam=073 | Tớ lấy gương ra lau mồ hôi. Trong gương có cái bảng ở sau lưng tớ. Khoan... trong gương... *vẫn là đề cũ*! Hai mươi lăm cộng mười bảy!
+ can | BONG.long.gio^cam=073 "GƯƠNG_NHỚ_ĐỀ_CŨ!"@0,-.2/2.35 | Bảng đổi, mà *cái bóng của bảng* thì chưa kịp đổi!
+# giai
+ trung | BONG.hao.gio =BSC-023@.75,-.2 DUY.vui.day@-.8 | Tớ với Duy khiêng cái gương to ở phòng múa sang, dựng *trước mặt cả lớp*. Đề đầu tiên hiện lên, rõ mồn một!
+ can | DUY.vui.gio | Duy phát hiện: "Chữ bị *ngược* rồi!" Không sao, bọn mình đọc từ phải sang trái. "Bảy mười cộng..." À, mười bảy!
+ | &83(.6>.1) | Cả lớp cắm cúi viết! Ai muốn gãi lưng cứ gãi, ai muốn quay cứ quay! *Cái bảng tức quá, đổi đề vèo vèo, mà chẳng ai thèm nhìn!* ~BAT-065@6
+ can! | TEO.cuoi.nhao | "Xong rồi! *Bốn mươi hai!*" Tèo quay một vòng ăn mừng. !!BẰNG 42!
+ rong | COM.nhao.cuoi@-.8 BONG.hao.hong@0,-.2 DUY.vo.cuoi@.8 *36@0,-.6/.9*1.4 | Cô thu bài, cười tươi rói. Còn cái bảng thì dỗi, tự lau mình trắng tinh. Tớ ra xoa xoa nó: "Lần sau *tụi mình nhìn cậu* nhiều hơn nhé."
+ can | N18.vui.gat | Cô bảo: "Nó chỉ muốn được *chú ý* thôi mà. Giống mấy bạn hay nói chuyện riêng ấy."
+# ket
+BBC-001 trung | N18.hao.viet BONG.vui | Hôm sau trả bài. Cô chấm nhanh lắm, vì cô cũng *chấm qua gương* cho tiện. Tớ hồi hộp cầm tờ giấy lên.
+ can! | BONG.ha.lui^cam=001 | Trên góc, bằng mực đỏ, to đùng: "*KHÔNG MỘT*"! Một điểm?! Tớ làm đúng hết mà! !!ĐIỂM 01?!
+ trung | BONG.meu.nghieng COM.nghi | Cốm nghiêng đầu nhìn. Duy nghiêng đầu nhìn. Cả lớp nghiêng đầu nhìn. Tự nhiên tớ *nhớ ra một chuyện*.
+ can | BONG.cuoi.gio^cam=073 | Tớ từ từ đưa tờ giấy ra trước gương. Trong gương hiện lên... *con số mười*!
+# chao
+ can | BONG.vay.cuoi | Chúc bạn hôm nay làm bài thật tốt nhé! Nếu bị điểm thấp thì thử... *soi gương* xem! Tạm biệt!

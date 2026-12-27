@@ -1,0 +1,48 @@
+tieude: Bánh Cuốn Cuốn Luôn Cả Thực Đơn! | Bông Đại Tỷ
+tap: 84
+mota: Bánh cuốn nhà Bông lăn qua đâu là cuốn hết chữ chỗ đó. Mất chữ "thịt" thì đĩa còn mỗi vỏ, mất chữ "nóng" thì cả quán nguội ngắt. Bảng giá rơi mất số 0, khách xếp hàng tới tận bờ hồ!
+tukhoa: bánh cuốn, quán ăn sáng, thực đơn, chơi chữ, món Việt
+ghim: Bánh cuốn chấm mắm thì bạn cho mấy quả ớt? 🌶️
+bia: BÁNH CUỐN/ĂN CHỮ!
+# mo
+BBC-026 can | BONG.ha.chi | Bà con ơi! Cái bánh cuốn này vừa lăn qua thực đơn, và nó cuốn mất... *chữ "thịt"*! Bây giờ cả quán không còn miếng thịt nào! !!MẤT CHỮ THỊT!
+ | &84(0>.55) | Lăn tới đâu, *cuốn chữ tới đó*! Nhân của nó bây giờ toàn là... chữ!
+ can | BONG.hong.nguong^cam=039 | Chào cả nhà, tớ là Bông! Mẹ tớ bán bánh cuốn sáng chủ nhật. Bánh nhà tớ rất lạ: nó *cuốn được cả chữ*.
+# vd
+BBC-026 trung | ME.vui.gio BONG.hao | Mẹ tráng một lớp bột mỏng tang, thơm phức: "Con bưng ra *đừng để rơi* nhé." Tớ bưng. Tớ cẩn thận. Tớ... vấp cái ghế.
+ trung | BONG.ha.giat =BDC-039@.6,.3*1.8 | Cái bánh rơi xuống, lăn tròn một vòng trên tờ thực đơn. Xoẹt xoẹt! *"Bánh cuốn thịt nóng"* chỉ còn lại "bánh cuốn... nóng". ~BAT-044@6
+ can | N22.nghi.nhat^cam=039 | Bác khách gắp lên, soi ra ánh sáng: "Cháu ơi, bánh của bác... *có mỗi vỏ*?" Mẹ mở nồi nhân. Trống trơn!
+ trung! | BO.roi.gio BONG.so.lac | Bố nhanh nhẹn: "Để bố lấy cái khác!" Cái thứ hai trượt khỏi tay bố, lăn qua chữ *"nóng"*. Đừng mà! ~BAT-044@5 !!CÒN CHỮ NÓNG!
+# rac
+BBC-026 rong | N22.so.om@-.8 ME.ha@0,-.3 N21.so.om@.8 | Phùuu! Cả quán *nguội ngắt*! Nồi nước dùng đóng băng, ấm trà mọc tuyết, khách ngồi run cầm cập, thở ra khói! ~TT-092@.2:-6
+ can | TEO.meu.om^cam=031 | Tèo cắn cái bánh, răng kêu lách cách: "Món này gọi là... *kem cuốn* hả cậu?"
+ | COM.vui.gio | Cốm thì xúc tuyết trên ấm trà, đắp luôn *một ông già tuyết* bé bé, đội cái nắp chai nước mắm.
+ trung | BI.long.gio BONG.lac | Bi thì tò mò, lăn thử một cái qua tờ báo của ông. Tin thể thao *thiếu mất tỷ số*. Ông nội gõ bàn: "Thế rốt cuộc là ai thắng?"
+ | THAY.nghi.gai | Rồi nó lăn qua sổ điểm danh của thầy Nghiêm. Thầy đọc: "Em... *khoảng trống*, có mặt không?" Không ai dám thưa.
+ trung | DUY.nghi.gio^cam=039 COM.nghieng | Duy mổ một cái bánh ra xem. Bên trong là chữ "hai", chữ "và", với *một dấu hỏi* còn nóng hổi. Duy nếm thử dấu hỏi. Duy bảo hơi cay.
+ trung! | BONG.so.gio ME.so | Rồi cái bánh to nhất tuột khỏi nồi, lăn lên tường, lăn ngang qua *bảng giá*! Ba mươi nghìn... mất một số không! !!MẤT SỐ 0!
+ can | ME.ha.gai | Còn *ba nghìn một đĩa*?!
+PX-1 rong | N21.cuoi.chay@-.8^di=-.4 N24.cuoi.chay@0,-.3^di=.3 N30.cuoi.chay@.8^di=1 | "Ba nghìn! Bà con ơi!" Khách kéo tới *xếp hàng dài tận bờ hồ*! Có bác mang theo cả nồi, có bác mang theo cả họ! ~TT-097@.3:-10
+# nguy
+BBC-026 trung! | ME.roi.gio BONG.so | Mẹ tráng không kịp thở. Mà bán đĩa nào *lỗ đĩa ấy*! Càng đông càng lỗ! Mẹ không nỡ đuổi khách... ~BAT-055@.3 !!CÀNG ĐÔNG CÀNG LỖ!
+ can | ME.meu.om | Mẹ lau mồ hôi, cười gượng: "Không sao con ạ. Khách người ta *chờ từ sáng* rồi, mình bán nốt."
+ | ONG.meu.gio | Ông bà cũng ra phụ. Ông bưng, bà rửa. Bà thì thầm: "Bán kiểu này... *mai mình bán luôn cái bàn*."
+ can | BONG.meu | Thương mẹ quá! Bốn giờ sáng mẹ đã dậy ngâm bột. Mấy cái bánh này *không hư*, chỉ là chúng thấy chữ là thèm.
+# nghi
+BBC-026 can+ | BONG.suy^cam=008 | Nó cuốn chữ "thịt" thì mất thịt. Vậy chữ nằm trong bánh thì... bánh *phải có vị của chữ ấy* chứ? Tớ nếm thử. Đúng là vị thịt!
+ can | BONG.long.gio^cam=008 "VIẾT_CHỮ_CHO_NÓ_CUỐN!"@0,-.2/2.35 | Vậy mình viết sẵn *đúng chữ cần*, rồi cho nó lăn qua!
+# giai
+ trung | BONG.hao.viet COM.vui.viet | Tớ với Cốm lấy giấy lót đĩa, viết từng tờ: "*Thịt. Mộc nhĩ. Hành phi. Nóng hổi.*" Tờ của Tèo thì viết thêm chữ "nhiều".
+ | DUY.vui.gio | Duy còn soát lỗi chính tả: "Nhớ *đủ dấu* nhé! Thiếu một dấu là hành phi thành... hành phí đấy."
+ can | BO.vui.gio^cam=012 | Bố bắc thang, treo bảng giá lên *thật cao*, viết lại đủ số không. Bánh nhảy lên, nhảy lên. Không tới!
+ | &84(.55>1) | Lăn nào! Lăn qua "thịt", nhân đầy ắp! Lăn qua "nóng", khói bốc nghi ngút! *Đĩa nào đúng đĩa nấy!* ~BAT-062@4 ~BAT-065@6
+ can! | N22.long.gio^cam=039 | Bác khách cắn một miếng, nhắm mắt lại: "Trời ơi... *đúng chữ, đúng vị*!" !!NGON ĐÚNG CHỮ!
+ trung | ME.vui.dua N21.nguong.dua | Khách biết chuyện, ai cũng tự giác *trả đủ ba mươi nghìn*. Có bác còn trả thêm số không bác vừa nhặt được ngoài cửa.
+ rong | TEO.nhao.cuoi@-.8 ME.cuoi.om@0,-.2 BONG.hao.vo@.8 *36@0,-.6/.9*1.4 | Bán hết veo trước chín giờ! Mẹ ôm tớ, tay còn thơm mùi hành: "Hôm nay con gái mẹ *viết chữ đẹp nhất nhà*!"
+# ket
+BBC-026 trung | ME.chan.viet BONG.vui | Mệt mà vui. Mẹ dán ra cửa một tờ giấy: "*Cần người phụ bếp.*" Còn mẻ bánh cuối cùng thì để nguội trên bàn.
+ can | BONG.nghi.nghieng | Ơ, thiếu một cái. Cái bánh cuối đâu rồi? Tớ nhìn ra cửa. Nó đang lăn... *lăn ngang qua tờ giấy*.
+ trung! | =BDC-039@.5,.1*2.4 ME.ha.lui@-.6 | Phụt! Cái bánh đứng dậy, *buộc tạp dề*, xắn hai bên mép bột lên, hắng giọng! ~BAT-023@.2 !!BÁNH ĐI LÀM!
+ can | ME.nguong.gai | "Dạ chào chị. Em tới xin việc. Lương mình tính *theo cân hay theo đĩa* ạ?"
+# chao
+ can | BONG.vay.cuoi | Sáng nay bạn ăn gì rồi? Nhớ *ăn nóng* nhé, kẻo có ai cuốn mất chữ đấy! Tạm biệt!
