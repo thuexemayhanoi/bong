@@ -13,11 +13,13 @@ BBC-008 trung! | TEO:22.da.ha | Tèo chạy đà. Tèo vung chân. Tèo sút! V�
 BBC-008 trung | N27.coi.vui | Trọng tài thổi còi. Trận chung kết giữa đội Ngõ Trên và đội *Ngõ Dưới* bắt đầu! Một quả bóng, hai mươi hai cái chân. ~BAT-058@.2
  can | TEO:22.chay.cuoi | Tèo có bóng! Tèo lừa qua một người, lừa qua hai người, lừa qua... *cột cờ góc*. Đẹp quá!
  trung! | TEO:22.da =BDC-046@.6,.2*1.4^nang | Tèo sút! Bóng bay lên trời, chạm con chim sẻ, *quay về hỏi đường*. Trượt! Một thành hai. ~BAT-040@4
+ | N27.nghi.gio | Trọng tài lật sổ luật, đọc to: "Trượt một quả, *thưởng một quả*." Khán giả vỗ tay. Tèo tưởng khen mình, cúi chào rất duyên.
  | N14.ha.lac TEO:22.nguong | Đội trưởng ôm đầu: "Tèo ơi, khung thành ở *đằng kia* cơ mà!" Tèo gãi đầu: "Tại gió!" Trời hôm ấy lặng như tờ.
 # rac
 BBC-008 rong | TEO:22.da@-.7 DUY:thao.da@.1,-.3 N14.da@.8 | Hai quả thì hai người cùng sút. Trượt cả hai! Thành bốn. Bốn người cùng sút. *Trượt sạch*! Thành tám! ~BAT-040@2 ~BAT-040@5
  can | DUY:thao.suy.gio | Duy mê toán, đứng giữa sân tính nhẩm: "Cứ đà này, trượt mười lần nữa là được... *tám nghìn một trăm chín mươi hai quả*!" !!8192 QUẢ!
  trung | N15.so.om | Tội nhất là thủ môn. Hai tay ôm được hai quả, cằm kẹp một quả, *nách kẹp một quả*. Còn bốn quả lăn lông lốc giữa hai chân.
+ can | N15.meu.lac | Bạn thủ môn nói lúng búng vì cằm đang bận: "Cho em xin *thêm hai cái tay*!" Trọng tài lật sổ: "Luật không cấm, mà cũng không có."
  can! | MIT.cuoi.vo | Khán giả thì loạn hết cả lên. Người giơ bảng ba không. Người giơ bảng *bảy tám phần*. Em Mít giơ luôn cái đĩa.
  | N27.roi.coi | Trọng tài chạy theo quả này, quay lại đuổi quả kia, chóng mặt quá, *rút thẻ vàng* phạt... chính quả bóng. ~BAT-058@4
  rong! | BONG:013.chay.so@-.6 COM:thao.chay.ha@.6 =BDC-046@0,.4^nhay =BDC-046@.4,.7^nhay =BDC-046@-.4,.6^nhay | Bóng lăn vào lều nước. Bóng chui vào *nồi chè* của cô bán nước. Bóng tranh ghế với ban giám khảo! Đi một bước là vấp một quả!
@@ -25,6 +27,7 @@ BBC-008 rong | TEO:22.da@-.7 DUY:thao.da@.1,-.3 N14.da@.8 | Hai quả thì hai n
 # nguy
 BBC-008 trung! | N14.so.chi BONG:013.so | Nhưng luật là luật. Trận chỉ kết thúc khi *trên sân không còn quả bóng nào*! Mà bây giờ đã có ba mươi hai quả rồi!
  can | BONG:013.meu | Trời bắt đầu tối. Mẹ tớ đứng ngoài rào gọi: "Bông ơi, về ăn cơm!" Không xong trận này thì cả ngõ *ngủ ngoài sân* mất!
+ | DUY:thao.so.viet TEO:22.nguong | Duy vẫn đang tính: "Nếu xếp chồng lên nhau thì cao bằng *tòa nhà mười tầng*. Còn nếu xì hơi hết thì đủ gió cho..." Cả đội bịt miệng Duy lại.
 # nghi
  can+ | BONG:013.suy | Tớ ngồi lên một quả bóng mà nghĩ. Sút xa thì trượt. Trượt thì nhân đôi. Vậy còn bóng *vào lưới* thì sao nhỉ?
  | BONG:013.nghi.chi =BDC-046@.7,.2*1.3 | Tớ lấy tay đẩy nhẹ một quả qua vạch vôi. Bóng chạm lưới. Bụp! Nó *biến mất*! ~BAT-023@4
@@ -33,6 +36,7 @@ BBC-008 trung! | N14.so.chi BONG:013.so | Nhưng luật là luật. Trận chỉ
  trung | BONG:013.chi.hao N14.gat TEO:22.nghieng | Tớ gọi cả hai đội lại: "Đứng thành từng cặp! Chuyền thật ngắn, thật nhẹ, tới sát khung thành rồi *đẩy vào như ru em bé*!"
  rong> | COM:thao.da.vui@-.7 DUY:thao.da.vui@.7 =BDC-046@-.5,.2^di=.5 | Cốm chuyền cho Duy. Duy chuyền cho Cốm. Nhẹ nào, nhẹ nào. *Vào!* Bụp, mất một quả! ~BAT-023@5
  | N14.da.cuoi N15.vo.cuoi | Ngõ Trên chuyền cho Ngõ Dưới. Ngõ Dưới chuyền cho Ngõ Trên. Giờ thì chẳng ai nhớ mình *đội nào* nữa. Ba mươi. Hai mươi. Mười. Năm!
+ can | N27.long.vo | Trọng tài bỏ cả còi, ngồi xuống cỏ vỗ tay theo nhịp. Bác bảo hai mươi năm làm nghề, lần đầu thấy hai đội *nhường nhau* ghi bàn.
  can | TEO:22.long.gat | Còn hai quả cuối. Ai cũng nhìn Tèo. Tèo nuốt nước bọt, nhắm mắt, *đẩy bằng mũi giày*, khẽ như gõ cửa.
  trung! | TEO:22.nhao.cuoi *36@0,-.4/.9*1.5 | Vào! Bụp! Tèo ghi bàn rồi! *Bàn thắng đầu tiên trong đời Tèo!* Còn đúng một quả! !!VÀO!!!
  rong | BONG:013.vo.cuoi@-.8 N14.nhao.cuoi@0,-.3 COM:thao.nhao.cuoi@.8 | Cả hai đội khiêng Tèo lên vai, hò hét ầm ĩ. Mẹ tớ ngoài rào cũng vỗ tay, tay kia vẫn *cầm cái muôi*.

@@ -1,0 +1,47 @@
+tieude: Gõ Trứng Ốp La, Bữa Sáng Làm Lại Từ Đầu! Lặp Mãi Không Hết | Hoạt Hình
+tap: 14
+mota: Cứ gõ thìa vào lòng đỏ trứng ốp la là bữa sáng nhà Bông quay lại từ đầu. Bi muốn ăn thêm xúc xích nên gõ liên tục, và cả nhà bị kẹt trong một buổi sáng không bao giờ hết!
+tukhoa: trứng ốp la, vòng lặp thời gian, bữa sáng, chủ nhật, em trai nghịch ngợm
+ghim: Nếu được lặp lại một buổi sáng, bạn chọn hôm nào? 🍳
+bia: BỮA SÁNG/LẶP MÃI!
+# mo
+BBC-015 can | BONG.roi.gai | Bố rót sữa. Mẹ nói: "Hôm nay..." Bi gõ cái cốc! Bố rót sữa. Mẹ nói: "Hôm nay..." *Ơ, sao quen quen?* !!LẠI NỮA?
+ | &14(0>.6) | Đúng rồi! Cả bữa sáng nhà tớ vừa *quay lại từ đầu*. Mà đây là lần thứ mười bảy!
+ can | BONG.hong.chan | Chào cả nhà, tớ là Bông! Trứng ốp la nhà tớ có luật rất lạ: hễ ai *gõ thìa vào lòng đỏ*, là bữa sáng làm lại từ đầu.
+# vd
+BBC-015 trung | BI.long.gio BO.vui | Chuyện là thế này. Sáng nay mẹ rán xúc xích, mỗi người đúng *hai cái*. Em Bi ăn hai cái trong ba giây, rồi nhìn đĩa trống mà buồn.
+ can | BI.nhay.gio^cam=018 | Bi lấy thìa gõ chơi vào quả trứng. *Cốc!* Ting! Đĩa xúc xích của Bi... *đầy trở lại*! ~BAT-079@2.4 ~BAT-049@3
+ | BI.suy.gai | Bi dụi mắt. Bi nhìn quanh. Không ai để ý cả. Bi thì thầm với quả trứng: "Cậu là *bạn thân nhất* của tớ từ nay nhé!"
+ can! | BI.cuoi.nhao | Mắt Bi sáng như đèn pha. Ăn hết thì gõ, gõ thì lại có, có thì lại ăn! *Máy đẻ xúc xích* đây rồi! !!XÚC XÍCH!
+# rac
+BBC-015 trung | BO.vui.dua ME.vui | Cốc! Bố rót cốc sữa: "Của con đây!" Mẹ mở miệng: "*Hôm nay*..." ~BAT-079@.1 ~BAT-078@1
+ trung | BO.vui.dua ME.vui | Cốc! Bố rót cốc sữa: "Của con đây!" Mẹ mở miệng: "*Hôm nay*..." ~BAT-079@.1 ~BAT-078@1
+ trung | BO.chan.dua ME.roi | Cốc! Bố rót cốc sữa, tay bắt đầu run: "Của... con... đây." Mẹ khản cả giọng: "Hôm... *khụ*... nay..." ~BAT-079@.1 ~BAT-078@1.4
+ can | BONG.chan.nghieng | Có mỗi tớ là nhớ. Vì tớ *không ăn trứng*. Tớ ngồi đó, đếm được bố rót sáu lít sữa, mà cốc của tớ vẫn chưa kịp uống ngụm nào!
+ | BONG.gio.gian BO.vui.nghieng | Tớ kêu lên: "Bố mẹ ơi, mình bị lặp rồi!" Bố ngạc nhiên: "Thật à? Để bố..." Cốc! Bố rót cốc sữa: "*Của con đây!*" Thôi, tớ khỏi giải thích. ~BAT-079@5
+PX-1 trung> | N20.roi.di@-.9^di=.3 | Ngoài cổng, bác hàng xóm đi làm. Đi tới cột điện, vèo, bác lại *đứng ở nhà bác*. Bác lẩm bẩm: "Sao cái cột điện này *xa thế nhỉ*?"
+ can | N9.nghi.gio | Con gà trống gáy sáng lần thứ hai mươi, khản tiếng, giờ chỉ còn *giơ bảng*: "Ò ó o." ~BAT-084@2
+ | %1 | Mèo Mướp thì lại thích. Cứ mỗi vòng, Mướp được ăn sáng *thêm một bữa*. Nó nhìn Bi bằng ánh mắt kính trọng chưa từng thấy. ~BAT-080@1
+BBC-015 can | BI.cuoi.om | Còn Bi, bụng tròn như *quả bóng*. Bốn mươi cái xúc xích rồi! Vòng lặp quay lại, nhưng mà cái bụng thì... hình như không!
+# nguy
+ trung | BONG.gian.chi BI.lac.nhay | Tớ bảo: "Bi, *thôi ngay*!" Bi ôm khư khư quả trứng: "Một cái nữa thôi!" Tớ giằng cái thìa. Cốc! Thìa lại *trở về tay Bi*. ~BAT-079@5
+ can! | BONG.so.giat | Tớ chợt nhìn lên tờ lịch. Trời ơi, chiều nay tớ có *sinh nhật Cốm*! Cứ thế này thì chiều không bao giờ tới! !!KHÔNG CÓ CHIỀU!
+ trung | BONG.keo BI.keo | Tớ thử giấu quả trứng vào túi. Cốc! *Trứng về đĩa*. Tớ thử bịt cái thìa bằng tất. Cốc! Tất về chân tớ, mà lại về *nhầm chân*. ~BAT-079@2 ~BAT-079@5
+ can | ME.meu.hong | Mà mẹ thì tội lắm. Mẹ có chuyện gì đó *muốn nói lắm*, nói mãi từ sáng, mà chưa bao giờ nói hết câu.
+# nghi
+ can+ | BONG.suy | Giấu trứng thì nó quay lại đĩa. Giấu thìa thì nó quay lại tay. Mọi thứ đều *quay về chỗ cũ*. Trừ những thứ đã... vào bụng!
+ can | BONG.long.gio^cam=032 "THÌA_BÁNH_MÌ!"@0,-.2/2.35 | A! Phải làm một cái thìa... *ăn được*!
+# giai
+ trung | BONG.hao.viet BI.nghieng | Tớ lấy ổ bánh mì, gọt gọt, đẽo đẽo, thành *cái thìa bánh mì* giòn rụm, thơm phức. Tớ đưa cho Bi: "Đổi không? Thìa này xịn hơn!"
+ can | BI.long.gio^cam=032 | Bi thích quá, cầm luôn. Bi gõ vào lòng đỏ. Không có tiếng "cốc". Chỉ có tiếng... *"bẹp"*. ~BAT-031@5 !!BẸP!
+ | BI.roi.vui | Thìa bánh mì mềm ra, *thấm đẫm lòng đỏ*. Bi nhìn cái thìa. Bi ngửi cái thìa. Thơm quá. Bi cắn một miếng.
+ can | BI.cuoi | Măm. Rồi miếng nữa. Bi *ăn luôn cả cái thìa*! Thế là hết đồ để gõ rồi nhé!
+ | BONG.hao.hong BI.nga.roi | Bi ngồi phịch xuống, ợ một cái rõ to: "Chị ơi, em... *no rồi*." Câu này cả nhà chờ suốt bốn mươi vòng đấy Bi ạ!
+ rong | BO.vui.vo@-.8 BONG.nhao.cuoi@0,-.2 ME.cuoi.vo@.8 *36@0,-.6/.9*1.4 | Kim đồng hồ nhích thêm một phút. Bác hàng xóm *đi qua được cột điện*! Con gà ngồi thụp xuống, ngủ luôn. ~BAT-065@.2
+# ket
+ can | ME.long.gio | Cả nhà im lặng, quay sang nhìn mẹ. Cuối cùng! Mẹ hít một hơi, nói trọn câu đầu tiên: "Hôm nay... *là chủ nhật*!" !!CHỦ NHẬT!
+ trung | BO.ha.giat BONG.ha | Chủ nhật? Thế là không phải đi làm, không phải đi học! Vậy mà bố đã dậy từ *năm giờ rưỡi*, rót sữa suốt bốn mươi lần!
+ can! | BO.nghi.vay^cam=018 | Bố nhìn đồng hồ. Bố nhìn cái giường. Rồi bố lặng lẽ kéo quả trứng về phía mình, *cầm cái thìa sắt* lên.
+ | BO.nhay.gio BONG.ha.lac | "Cho bố xin..." Bố nháy mắt. "...*ngủ thêm một vòng nữa* thôi!" Cốc! ~BAT-079@5 ~BAT-049@5.6
+# chao
+ can | BONG.roi.vay | Bố rót sữa. Mẹ nói: "Hôm nay..." Trời ơi! Bạn ơi, kéo lên *xem lại từ đầu* giúp Bông, xem lần này có gì khác không nhé!

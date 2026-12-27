@@ -1,0 +1,48 @@
+tieude: Cái Nơ Điều Khiển Gió! Lắc Đầu Một Cái, Cả Phố Bay Rau | Hoạt Hình Hài
+tap: 11
+mota: Cái nơ trên đầu Bông nghiêng về đâu, gió trong phố thổi về đấy. Gật đầu thì lá xếp thành đống, lắc đầu thì rau bay đầy phố. Rồi bài thi vẽ của Cốm bị cuốn mất...
+tukhoa: cái nơ, gió, điều khiển thời tiết, thi vẽ, bạn thân
+ghim: Nếu điều khiển được gió, việc đầu tiên bạn làm là gì? 🍃
+bia: CÁI NƠ/GỌI GIÓ!
+# mo
+PX-1 can | BONG.nguong.lac | Tớ chỉ lắc đầu một cái thôi mà. Thế mà cả phố... *mưa rau muống*! !!VÈO!
+ | &11(0>.5) | Nơ của tớ nghiêng bên trái, gió thổi sang trái. Nghiêng bên phải, gió *thổi sang phải*. Lá cây chạy theo như đàn gà con!
+ can | BONG.hong.cuoi | Chào cả nhà, tớ là Bông! Từ sáng nay, phố tớ có một luật kỳ lạ: cái nơ của tớ *chỉ về đâu*, gió thổi về đấy.
+# vd
+PX-1 trung | BONG.cui.vui ONG.long | Ban đầu thì vui lắm. Tớ gặp ông nội, tớ cúi đầu chào. Vù một cái, đống lá trước cổng *tự xếp gọn* thành một chồng! ~TT-081@2:-6
+ can | ONG.cuoi.vo | Ông khen: "Cháu ngoan quá, chào một cái là *sạch cả sân*! Hay cháu chào thêm bác hàng xóm, bác ấy chưa quét nhà."
+ rong> | BONG.cui.cuoi@-.6 N20.cui.vui@.6 *7@0,.2/.6*1.3 | Thế là tớ đi khắp ngõ, gặp ai cũng cúi chào. Chào đến đâu, *lá bay vào thùng rác* đến đấy. Bác quét rác được nghỉ phép!
+ can | BONG.hao | Có chú phơi quần áo mãi không khô. Tớ gật gật ba cái. Quần áo khô cong, *đứng thẳng như người mẫu*.
+ | BI.cuoi.gio BONG.vui | Em Bi mang diều ra: "Chị ơi, *ngửa cổ lên* đi!" Tớ ngửa cổ. Diều bay vút. Bi buộc dây diều vào hàng rào rồi đi ăn kem, bắt tớ ngửa cổ suốt nửa tiếng.
+# rac
+BBC-025 trung | BONG.vui N21.vui.gio | Rồi tớ đi chợ mua rau cho mẹ. Cô bán rau hỏi: "Con có lấy *hành* không?" Mà tớ thì ghét hành nhất trên đời.
+ can! | BONG.lac.nguong^d2=lac | Tớ lắc đầu lia lịa: "Không không không không!" Chết! Tớ *quên mất cái nơ*! !!QUÊN MẤT!
+ rong! | N21.ha.chay@.7 BONG.so@-.7 *7@0,.3/.5*1.8 =BDC-044@.1,-.3/1.1^xoay =BDC-044@-.4,-.5/1.4^xoay=5 | Trái, phải, trái, phải! Cả chợ được một màn *đảo rau*! Cải cúc bay sang hàng cá, cá bay sang hàng mũ. ~TT-083@.3:-6
+ can | N24.roi | Bác tài xe buýt đang ngồi uống trà, tự nhiên trên đầu có *bó hành* cắm thẳng đứng như ăng-ten.
+ | N22.ha.chay | Quán phở thì mừng húm: hành *tự bay vào nồi*. Bác chủ quán chạy ra cảm ơn trời, rồi thấy cả con cá trôi vào theo, bác thôi không cảm ơn nữa.
+ | N21.gian.chi BONG.nguong.gai | Cô bán rau thở hổn hển: "Con không ăn hành thì *nói một tiếng*! Đừng có lắc nữa!" Tớ định gật đầu xin lỗi, rồi kịp dừng lại.
+ can | BONG.thuong | Từ lúc ấy, tớ đi đứng *thẳng đơ*, cổ cứng như bưng bát canh trên đầu. Có con ruồi đậu trên mũi, tớ cũng mặc kệ nó.
+# nguy
+BBC-004 trung | COM.vui.viet BONG.thuong | Tới trường, Cốm đang ngồi vẽ ngoài sân. Hôm nay là *thi vẽ toàn trường*, Cốm vẽ ba tiếng đồng hồ, còn mỗi con mắt con mèo.
+ can | COM.cuoi.gio | Cốm hỏi: "Bông ơi, tranh tớ *đẹp không*?" Mà câu hỏi như thế, thì ai mà không gật đầu cơ chứ?
+ trung! | BONG.ha.gat COM.ha.giat =BDC-007@0,.1/1.2^nang | Tớ gật một cái. *Vùuu!* Bài thi của Cốm bay lên trời! ~TT-083@1.4:-4 !!ÔI KHÔNG!
+ rong | COM.khoc.chay@.2^di=1 BONG.so.chay@-.9^di=.2 =BDC-007@-.3,-.3/1.9^xoay | Tờ giấy lượn qua cổng, vòng quanh cột cờ, đậu lên mái nhà để xe, rồi *lại bay tiếp*. Cốm vừa chạy vừa khóc.
+ can | N18.nghi.gio | Cô giáo nhìn đồng hồ: "Còn *hai phút* nữa là thu bài nhé các em!" ~TT-155@1:-10
+ | DUY.nghi.gio BONG.meu | Duy tính nhanh: "Gió cấp bốn, giấy nặng năm gam, tới *phố bên cạnh* là cái chắc!" Duy ơi, lúc này tớ không cần đáp số!
+# nghi
+ can+ | BONG.suy | Tớ làm bay thì tớ phải *làm bay về*! Nhưng gió mà mạnh quá thì rách giấy, nhẹ quá thì giấy không nghe.
+ can | BONG.long.gio "THẬT_CHẬM!"@0,-.2/2.35 | Vậy thì không được lắc, không được gật. Phải xoay... *thật chậm*, thật chậm.
+# giai
+ | &11(.3>.8) | Tớ đứng ra giữa sân, nhắm mắt, nghiêng đầu từng tí một. Gió dừng lại. Rồi gió rón rén quay về, như *con mèo ăn vụng*. ~TT-081@2:-6
+ trung | BONG.vui@-.6 COM.long@.6 =BDC-007@0,.1/2^roi | Tờ giấy lơ lửng trên đầu bọn tớ. Trái một chút. Xuống một chút. *Một chút nữa thôi*...
+ can | BONG.cui.vui | Tớ nín thở, rồi cúi đầu trước giá vẽ, *nhẹ như chào một bông hoa*.
+ trung | COM.cuoi.nhao =BSC-007@.7,-.2 | Tờ giấy đáp xuống, đúng khung, không lệch một li! Mà còn có thêm *một chiếc lá vàng* đậu ở góc tranh nữa. ~BAT-065@2 !!ĐÚNG KHUNG!
+ | N18.long.vo COM.long BONG.vui | Cô giáo ngắm mãi: "Con mèo này nhìn chiếc lá rơi... *hay quá*! Em nghĩ ra lúc nào thế?" Cốm nhìn tớ, hai đứa cười khúc khích.
+ rong | COM.nhao.cuoi@-.6 BONG.vo.cuoi@.6 *36@0,-.5/.9*1.5 | Tranh của Cốm được *giải Nhất*! Cô giáo còn khen: "Đúng là nét vẽ có gió!"
+# ket
+ can | COM.vui.om | Cốm ôm tranh, xin tớ: "Bông ơi, tớ muốn giữ chiếc lá này mãi mãi. Tớ *cảm ơn cậu nhiều lắm*!"
+ can! | BONG.cuoi.gat | Người ta cảm ơn mình, thì mình phải đáp lễ chứ. Tớ vui quá, *gật đầu* lia lịa: "Không có gì, không có gì!" !!LẠI GẬT!
+ rong! | COM.ha@-.5 BONG.ha@.5 *7@0,.3/.4*2 *7@0,-.4/.9*2.2 | Ào! Cả cái cây giữa sân *trút sạch lá* xuống. Tranh ngập trong lá, Cốm ngập trong lá, cô giáo chỉ còn thò mỗi cái kính! ~TT-084@.2:-8
+ can | COM.chan | Cốm phủi lá trên đầu, thở dài: "Bông này... lần sau cậu *vẫy tay thôi* nhé."
+# chao
+PX-1 can | BONG.vay.cuoi | Còn bạn, nếu có cái nơ này, bạn sẽ thổi cái gì đi đầu tiên? Kể cho Bông nghe nhé! Tớ *không gật đầu chào* bạn đâu, tớ vẫy tay thôi!

@@ -24,10 +24,12 @@ BBC-020 trung | BO.ha.gio@-.5 BO.ha.gio@.5 | Từ cửa sổ nhà bên trái, b�
  | ME.gian.hong@-.5 ME.gian.hong@.5 | Hai mẹ cùng chống nạnh, cùng hỏi: "Bát đĩa hôm qua *ai chưa rửa*?" Hai bố cùng chỉ sang nhau: "Ông kia!"
  rong | BI.cuoi.chay@-.9^di=.5 BI.cuoi.chay@.9^di=-.5 | Hai thằng Bi thì khoái lắm. Chúng nó chơi *oẳn tù tì*. Ra búa, búa. Ra kéo, kéo. Ra bao, bao. Hòa tám mươi sáu lần liên tiếp!
  | N8.cuoi.vo | Bà ngoại thì mừng ra mặt: "Ôi, đông vui quá! Để bà luộc *hai nồi khoai*!" Cả hai bố cùng hô: "Nhiều muối nhé mẹ!"
+ | BO.hong@-.5 BO.hong@.5 | Hai bố còn thi xem ai *ngáy to hơn*. Kết quả: cả làng mất ngủ, mà vẫn hòa.
 # nguy
  trung! | BONG.so.giat | Đúng lúc ấy, điện thoại tớ rung lên: "Cảnh báo! Có *hai bản trùng nhau*. Sau năm phút, máy sẽ tự xóa một bản!" ~BAT-051@.2 !!XÓA MỘT BẢN?
  can | BONG.meu | Xóa một bản? Lỡ nó xóa *nhầm bản thật* thì sao? Tớ phải tìm ra nhà thật, mà hai nhà giống nhau đến từng vết nứt!
  | BO.gio.vui@-.5 BO.gio.vui@.5 | Tớ hỏi: "Ai là bố thật?" Hai bố cùng giơ tay. Tớ hỏi: "Ai hứa mua xe đạp cho con?" Hai bố cùng *bỏ tay xuống*.
+ | ME.suy@-.5 ME.suy@.5 | Tớ hỏi mẹ: "Hôm qua con được mấy điểm?" Hai mẹ cùng đáp ngay lập tức: "*Bốn điểm*, còn giấu dưới gối!" Thôi chết, tớ hỏi dại quá.
 # nghi
 BBC-020 can+ | BONG.suy | Tớ nghĩ đi. Có thứ gì trong nhà tớ mà máy tính *không chép nổi* không nhỉ? Một thứ thật là lộn xộn...
  can | BONG.long.gio "ĐÔI_DÉP!"@0,-.2/2.35 | Đôi dép! Sáng nay tớ đi vội, xỏ *dép cọc cạch*. Một chiếc đang dưới chân tớ, thì trong nhà thật phải thiếu đúng chiếc ấy!

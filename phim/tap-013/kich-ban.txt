@@ -1,0 +1,48 @@
+tieude: Xin Thêm Một Tờ Giấy, Đề Dài Thêm Một Trang! | Bông Đại Tỷ
+tap: 13
+mota: Giờ kiểm tra ở lớp Bông có luật lạ: cứ xin thêm giấy là đề dài thêm một trang. Bông xin một tờ, Tèo xin cả xấp, thế là cuộn đề lăn thẳng xuống căng tin!
+tukhoa: giờ kiểm tra, xin thêm giấy, đề thi dài, học sinh hài hước, tiết kiệm giấy
+ghim: Trong lớp bạn, ai là người hay xin thêm giấy nhất? 📝
+bia: XIN GIẤY/ĐỀ DÀI RA!
+# mo
+BBC-001 can! | BONG.ha.giat | Tớ chỉ xin cô *một tờ giấy* thôi, mà cái đề kiểm tra vừa... mọc thêm một trang nữa! !!MỌC THÊM?
+ | &13(0>.4) | Nó dài ra! Nó tràn xuống bàn, nó bò xuống đất, *như con rắn giấy*! ~BAT-044@.5
+ can | BONG.hong.nguong | Chào cả nhà, tớ là Bông! Lớp tớ có một luật rất lạ: lúc kiểm tra, cứ ai *xin thêm giấy* là đề sẽ dài thêm đúng một trang.
+# vd
+BBC-001 trung | N18.vui.hong | Sáng nay cô phát đề. Đề ngắn tũn, có *hai câu*. Cả lớp mừng rơn. Tớ mỉm cười, xắn tay áo.
+ can | BONG.hao.viet | Mà khổ, chữ tớ nó to. Mỗi chữ to bằng *quả trứng gà*. Mới viết xong họ tên với ngày tháng là hết trang rồi.
+ trung | BONG.gio.vui N18.gat | Tớ giơ tay: "Thưa cô, cho em xin thêm tờ giấy ạ!" Cô đưa giấy. Soạt! Đề của cả lớp *mọc thêm câu ba*. ~BAT-044@4.6
+ can | DUY.ha | Duy ngồi bàn trên quay xuống, thì thầm: "Ai vừa xin giấy đấy? Tớ *vừa làm xong* mà!" Tớ nhìn lên trần nhà, huýt sáo.
+ | COM.gian.viet BONG.nguong | Câu ba hỏi: "Con gà nhà em nặng mấy cân?" Cốm quay xuống lườm tớ: "Nhà tớ *không nuôi gà*!" Tớ thì thầm: "Cậu tả con vịt cũng được."
+# rac
+BBC-001 trung | COM.nguong.gio MIT.nguong.gio | Nhưng đề dài thì phải viết nhiều. Viết nhiều thì phải thêm giấy. Cốm xin một tờ. *Soạt!* Mít xin một tờ. *Soạt!* ~BAT-044@4 ~BAT-044@6
+ can | DUY.meu.viet | Câu bốn. Câu năm. Câu sáu. Duy làm nhanh nhất lớp, mà cứ xong một câu thì đề lại *đẻ thêm hai câu*.
+ | N18.vui.gat | Cô giáo thì vui lắm. Cô bảo: "Hôm nay các em *ham học* quá!" Cô còn ghi vào sổ: "Cả lớp xin học thêm, rất tự giác."
+ can! | TEO.hao.gio | Đúng lúc ấy, Tèo đứng phắt dậy, dõng dạc: "Thưa cô, cho em xin *cả xấp* cho tiện ạ!" !!CẢ XẤP?!
+ | N18.vui.dua TEO.cuoi | Cả lớp hét: "ĐỪNG!" Nhưng cô đã đưa mất rồi. *Năm mươi tờ*. Tèo còn cảm ơn rất lễ phép.
+ rong! | &13(.4>1) | Soạt soạt soạt soạt! Cuộn đề phồng lên, to bằng cái lu, rồi lăn *ầm ầm* ra khỏi lớp! ~BAT-044@.2 ~BAT-044@.7 ~BAT-043@1.6
+BBC-007 rong> | =BDC-009@-.9,.2*2.6^di=1 BONG.chay.ha@-1.3,-.3^di=.3 | Nó lăn qua hành lang, nhảy xuống cầu thang, từng bậc, từng bậc. *Bịch! Bịch! Bịch!* ~BAT-031@2.6 ~BAT-031@3.2 ~BAT-031@3.8
+ can | N20.roi.nhat | Bác bảo vệ nhặt một đầu lên đọc: "Câu ba mươi bảy: hãy tính diện tích... *sân trường*." Bác lặng lẽ đi tìm cái thước.
+ | N19.ha.gio | Thầy hiệu trưởng vấp phải khúc giữa, đọc: "Câu năm mươi hai: *kể tên* tất cả các bạn trong trường." Thầy toát mồ hôi, vội bước qua, giả vờ như chưa nhìn thấy.
+BBC-026 trung | N25.nghi.gai BONG.nguong | Nó trườn vào *căng tin*, chui qua nồi canh, trải dài trên mặt bàn. Chú đầu bếp ngạc nhiên: "Hôm nay có món *mì giấy* à?"
+# nguy
+BBC-001 trung! | N18.so.gio TEO.nguong | Cô giáo nhìn đồng hồ: "Còn *mười lăm phút*!" Mà đề bây giờ đã đến câu một trăm mười hai! ~TT-155@3:-10 !!CÂU 112!
+ can | COM.khoc | Cốm mếu máo: "Tớ hết giấy rồi. Mà xin giấy thì đề lại dài ra. Không xin thì *viết vào đâu*?"
+ | DUY.chan.viet | Duy đã viết lên thước, lên cục tẩy, lên hộp bút, giờ đang viết lên... *tay áo của Tèo*.
+ can | TEO.nguong.gio | Tèo giơ tay áo lên, rất hào phóng: "Viết đi! Còn *cái lưng* nữa này!" Cô nhìn sang, Tèo hạ tay xuống, thế là câu mười bảy bị gấp làm đôi.
+# nghi
+ can+ | BONG.suy^cam=001 | Tớ gục xuống bàn. Tờ giấy đầu tiên của tớ rơi xuống đất, *lật ngửa ra*. Tớ cúi xuống nhặt. Khoan đã...
+ can | BONG.long.gio "MẶT_SAU!"@0,-.2/2.35 | Mặt sau! *Trắng tinh!* Cả lớp mình, chưa ai dùng *mặt sau* cả!
+# giai
+ trung | BONG.gio.cuoi TEO.long COM.long | Tớ hô lên: "Các cậu ơi, *lật giấy lại*! Còn nguyên một mặt kìa!" Ba mươi chín tờ giấy cùng lật một lúc. Xoạt! ~TT-119@5
+ | N18.long.vui BONG.dua | Rồi tớ thưa cô: "Cô ơi, tụi em xin *trả lại* giấy chưa viết ạ!" Tớ trả một tờ. Soạt! Đề *ngắn lại* một trang!
+ rong< | TEO.dua.cuoi@-.7 MIT.dua.cuoi@.1,-.2 COM.dua.cuoi@.8 | Cả lớp ùa lên trả giấy. Tèo trả nguyên xấp, còn nguyên dây buộc! *Câu một trăm, câu năm mươi, câu mười...* biến mất!
+BBC-007 rong< | =BDC-009@1,.2*2^di=-1 | Dưới căng tin, cuộn đề giật mình, lăn ngược lên cầu thang, chui qua khe cửa, *co lại dần*, rồi nằm im trên bàn. ~BAT-043@.5
+BBC-001 rong | BONG.nhao.cuoi@-.7 DUY.nhao.cuoi@.1,-.3 COM.vo.cuoi@.8 *36@0,-.5/.9*1.4 | Còn đúng *hai câu*! Cả lớp làm xong trong năm phút. Duy ôm cái bàn mà khóc vì hạnh phúc. !!CÒN 2 CÂU!
+ can | N18.cuoi.gat | Cô giáo khen: "Hôm nay cả lớp vừa làm bài tốt, vừa *tiết kiệm giấy*. Cô cộng mỗi em nửa điểm!"
+# ket
+ trung | THAY.vui.di@.9^di=.3 N18.vui@-.5 | Thầy Nghiêm từ phòng bên bước sang, thở phào: "May quá! Nãy cuộn giấy nó *quấn quanh chân thầy* ba vòng. Giờ yên rồi."
+ can! | THAY.ha.giat | Thầy vừa dứt lời, thì cái máy in của trường kêu bíp một tiếng, màn hình sáng lên: "*Hết giấy. Xin thêm giấy!*" ~BAT-051@4 !!XIN GÌ CƠ?
+ rong! | THAY.ha.chay@-.6 BONG.ha.chay@.6 =BDC-009@0,-.4*3.4^run | *Soạt soạt soạt soạt soạt!* ~BAT-044@.1 ~BAT-044@.6 ~BAT-044@1.1 ~BAT-044@1.6
+# chao
+ can | BONG.vay.cuoi | Bạn ơi, giấy có hai mặt đấy, nhớ *lật lại* trước khi xin thêm nhé! Còn tớ phải chạy đây, đề nó sắp *đuổi kịp* rồi!

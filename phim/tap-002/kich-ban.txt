@@ -15,6 +15,7 @@ BBC-019 can+ | ONG.vui.lac | Ông nội tớ vừa bảo: "Ông no rồi." Thế
  can | ONG.ha.giat | Ông cúi xuống nhìn dòng chữ, mặt đỏ như gấc. Ông bảo: "Bà dịch sai rồi!" Phụ đề chạy tiếp: "Bà dịch *đúng lắm*." !!ĐÚNG LẮM
 BBC-020 rong | N22.hong.cuoi@.6 ONG.gat@-.6 | Bác hàng xóm sang chơi, khoe chậu cây mới. Ông gật gù: "Cây của bác *đẹp quá*!"
  can | N22.ha "THUA_CÂY_NHÀ_TÔI"@0,.2/.5 | Phụ đề chạy: "Còn *thua xa* cây nhà tôi." Bác hàng xóm đọc xong, ôm chậu cây đi về luôn.
+ | ONG.vui.dt BONG.che | Ông gọi điện cho bạn cũ: "Tôi khỏe lắm!" Phụ đề chạy: "Đau lưng, *hết dầu gió*, ai qua chơi nhớ mang theo." Chiều ấy có bốn lọ dầu gió gửi tới tận cửa.
  | ONG.meu BONG.che | Ông than: "Từ ngày có phụ đề, ông *mất ba người bạn* rồi đấy cháu ạ!"
 # rac
 BBC-019 | BONG.thi.long ONG.vui | Chuyện chỉ thật sự rắc rối khi tớ nhớ ra: *mai là sinh nhật bà*! Tớ muốn làm một bữa tiệc bất ngờ, mà phải rủ ông cùng làm.

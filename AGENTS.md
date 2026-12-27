@@ -25,7 +25,7 @@
 ## 2. Thời lượng và nhịp đọc
 
 - Mỗi tập là Shorts dọc 1080×1920, dài **2:30 đến 2:55**, luôn dưới 180 giây.
-- Lời đọc khoảng **740–820 chữ** một tập, tính cả quãng nghỉ. Đo lại bằng file giọng thật rồi mới dựng hình.
+- Lời đọc khoảng **750–870 chữ** một tập, tính cả quãng nghỉ. Đo lại bằng file giọng thật rồi mới dựng hình.
 - Dài quá thì cắt bớt chữ, không đọc nhanh lên. Ngắn quá thì thêm tình huống, không kéo chậm giọng.
 - Câu hook nằm trong 3 giây đầu.
 

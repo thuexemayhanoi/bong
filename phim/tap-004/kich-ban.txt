@@ -8,22 +8,25 @@ bia: SỢI PHỞ/2 CÂY SỐ!
 BBC-026 can! | BONG.ha.keo | Ơ kìa! Tớ vừa hút một sợi phở, thì *bát của bác bàn bên* trôi mất! !!AI KÉO ĐẤY?
  | &4(0>.6) | Tớ hút tiếp. Bàn thứ hai nhúc nhích. Hút nữa. *Bàn thứ ba bật dậy*! Sợi phở này nó dài tới đâu vậy trời?
  | BONG.hong.cuoi | Chào cả nhà, tớ là Bông! Phố tớ có một luật kỳ lạ: cả phố ăn chung đúng *một sợi phở*. Một sợi thôi! Mà nó dài tới hai cây số.
- | N22.cuoi.nang | Bác bán phở bảo: "Cắt làm gì cho *đứt tình làng nghĩa xóm*!" Nghe cũng có lý. Cho tới sáng hôm nay.
+ | N22.cuoi.vay | Bác bán phở bảo: "Cắt làm gì cho *đứt tình làng nghĩa xóm*!" Nghe cũng có lý. Cho tới sáng hôm nay.
 # vd
 BBC-026 trung | BONG.vui ONG.vui | Sáng chủ nhật, tớ với ông nội ngồi vào bàn. Tớ gắp một miếng, *hút cái rột*. ~BAT-054@3
  can | N20.ha.giat | Bác bảo vệ bàn bên đang gắp miếng thịt bò to nhất. Vèo! Miếng thịt trượt khỏi đũa, chạy theo sợi phở, rơi tõm vào *bát của tớ*!
  | N20.gian.keo BONG.nguong.keo | Bác không chịu, hút lại một hơi thật dài. Rột! Miếng thịt chạy về. Tớ hút. Nó chạy sang. Bác hút. Nó lại chạy về. *Kéo co bằng miệng*!
  can | ONG.chan | Ông nội ngồi giữa, miếng thịt chạy qua chạy lại trước mặt. Ông há miệng chờ sẵn. *Đớp!* Hết tranh luận. !!ĐỚP!
+ trung | N20.chan ONG.hao.hong | Bác bảo vệ nhìn cái đũa trống không. Ông nội vuốt râu, nói tỉnh bơ: "Phở này *ngọt nước* bác nhỉ?"
 # rac
 BBC-026 rong | N22.so.chay@0 N24@-.8,-.3 N28@.8,-.3 | Rồi tới *giờ cao điểm*. Khách kéo đến nườm nượp. Mười bàn, hai mươi bàn, ba mươi bàn. Ai cũng đói, ai cũng hút!
  can | N24.keo.gian | Bác tài xe buýt hút bên này. *Cô giám khảo* hút bên kia. Sợi phở căng như dây đàn, rung bần bật, kêu *tưng tưng*! ~BAT-034@3
  rong! | =BSC-037@-.9^di=.9 =BSC-037@-1.5,-.5^di=.4 N24.ngoi@-.9,-.1^di=.9 | Ầm! Cái ghế của bác tài bắt đầu trượt. Rồi cái bàn trượt. Rồi *cả quán trượt*! ~TT-064@.2 !!TRƯỢT LUÔN!
  | N24.ha.chay N28.ha.chay | Ba mươi cái bàn chạy vòng vòng quanh nồi nước dùng, y như *vòng xoay ngựa gỗ*. Người đang ăn vẫn ăn, người đang chạy vẫn chạy, có bác vừa chạy vừa xin thêm quẩy!
+ can | N16.roi.chay | Chị phục vụ bưng khay trà chạy theo: "Bàn số bảy ơi, *đứng lại* cho em tính tiền!" Bàn số bảy vẫy tay: "Vòng sau trả nhé!"
  can | BI.cuoi.nhao | Em Bi nhà tớ thì khoái chí: "*Cho em đi thêm vòng nữa*!" Rồi nó đưa tay lấy luôn cái quẩy của người chạy đằng trước.
  | N22.meu.lac | Bác bán phở đứng giữa kêu trời: "Khoan đã! Còn *sáu mươi bát* chưa có phở! Sợi này mà đứt bậy một chỗ, là nửa phố nhịn đói!"
 # nguy
 BBC-026 trung! | =BSC-035@0,-.2*1.2^run BONG.so.giat@-.8 | Nồi nước dùng bắt đầu *nghiêng*. Sợi phở quấn quanh nồi ba vòng, siết chặt lại! ~TT-065@.3
  can | BONG.ha.chay | Bà ngoại cuối phố gọi điện: "Bông ơi, bà đang ăn mà *phở nó chạy ngược về đằng ấy*!" Cả phố đang bị kéo về đây rồi!
+ | N22.khoc.gio | Bác bán phở ôm chặt cái nồi: "Hai mươi năm nay tôi chưa làm đổ một giọt nước dùng nào đâu nhé!" Nồi kêu *ục ục*, như thể sắp khóc cùng bác.
 # nghi
  can+ | BONG.suy | Tớ nhìn sợi phở, rối tinh rối mù. Muốn chia thì phải cắt. Mà cắt thì *không ai biết cắt chỗ nào*. Mọi khúc trông y như nhau!
  can | BONG.long.gio^cam=044 "HÀNH!"@0,-.2/2.35 | Đúng lúc ấy, một cọng hành rơi *trúng đầu tớ*. Cọng hành! Màu xanh! Buộc vào là thấy ngay!
@@ -31,7 +34,8 @@ BBC-026 trung! | =BSC-035@0,-.2*1.2^run BONG.so.giat@-.8 | Nồi nước dùng b
  | BONG.hao.gio N22.long | Tớ bảo bác: "Mình *buộc hành làm mốc*! Cứ tới cọng hành là một bát. Ai cũng chuyền phở đi, thấy hành mới được cắt!"
  | &4(.4>1) | Tớ buộc cọng hành đầu tiên. Bàn một chuyền sang bàn hai. Bàn hai chuyền sang bàn ba. Chấm xanh chạy tung tăng *khắp quán*.
  trung | N24.vui.dua N28.vui.dua | "Hành tới!" "Cắt!" "Hành tới!" "Cắt!" Hai người vừa giành nhau ban nãy, giờ *chuyền phở nhịp nhàng* như đội bóng. ~BAT-038@1.2 ~BAT-038@3
- can | N22.cuoi.nang | Mười bát. Ba mươi bát. Năm mươi chín bát. *Sáu mươi bát*! Bác bán phở lau mồ hôi, mừng muốn khóc. !!60 BÁT!
+ | BI.gio.cuoi^cam=044 ONG.dua.vui | Em Bi được giao chức *Trưởng Ban Hành*. Bi đứng trên ghế, hô to hơn cả loa phường: "Hành số ba mươi, mời bác *cắt gọn* giúp cháu!"
+ can | N22.cuoi.vay | Mười bát. Ba mươi bát. Năm mươi chín bát. *Sáu mươi bát*! Bác bán phở lau mồ hôi, mừng muốn khóc. !!60 BÁT!
  rong | N24.vo.cuoi@-.8 N28.vo.cuoi@0,-.3 N20.vo.cuoi@.8 *36@0,-.5/.9*1.5 | Cả quán vỗ tay ầm ầm. Bàn ghế đứng yên. Nồi nước dùng thẳng lại. Ai cũng có *một bát đầy*, nóng hổi, thơm lừng.
  | ONG.cuoi BONG.hao | Ông nội xoa bụng: "Cháu ông giỏi quá! Chia được *cả sợi phở* mà không ai giận ai."
 # ket

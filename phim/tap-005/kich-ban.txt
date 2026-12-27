@@ -13,15 +13,18 @@ BBC-024 can | %1^nho=0 "TRƯỢT!"@0,.1/.9 | "Trượt! *Người tiếp theo!*"
 BBC-024 trung | &5(0>.4) | Tớ ngồi xuống, dõng dạc: "Thưa anh Mướp, em có *mười ba năm kinh nghiệm* làm người ạ!"
  can | %1 | Mướp đeo kính, lật hồ sơ, hỏi: "Biết *gãi cằm* không?" Dạ biết. "Biết *hót cát* không?" Dạ biết. "Biết im lặng khi tôi đẩy cái cốc xuống đất không?"
  can | BONG.nguong.gai | Tớ nuốt nước bọt: "Dạ... *cốc nhựa* thì được ạ." Mướp gật gù, chấm một dấu chân. ~BAT-080@.2
+ | %1 | Mướp hỏi tiếp: "Ba giờ sáng tôi *chạy đua* khắp nhà, cô làm gì?" Tớ đáp: "Dạ... em cổ vũ ạ." Mướp ghi: "Biết điều."
  | %1@.5 BONG.gio.vui@-.5 | "Tốt. Giờ tới môn khó nhất: *mở cửa*." Tớ thở phào. Tưởng gì, mở cửa thì ai chả biết!
 # rac
 BBC-014 trung | %1@.4^di=-.3 BONG.keo@.8 | Mướp kêu "meo". Tớ mở cửa. Mướp ngồi xuống, *nhìn ra ngoài*. Không ra. Tớ đợi. Vẫn không ra. ~BAT-080@.6 ~BAT-047@1.6
  can | BONG.roi | Một phút. Hai phút. Tớ mỏi tay, tớ khép cửa lại. "Meo!" *Mướp đòi ra*! ~BAT-080@3
  trung! | BONG.ha.keo@.5 %1@-.5^nhay | Tớ mở. Mướp quay vào. Tớ đóng. Mướp cào cửa. Mở, vào. Đóng, ra. Cánh cửa đập *phành phạch* như quạt nan! !!RA HAY VÀO?
  can | %1 "3_ĐIỂM"@0,.1/.9 | Mướp thở dài, ghi vào sổ: "Mở cửa *chưa đúng lúc*. Ba điểm." Tớ cãi: "Lúc nào mới đúng ạ?" Mướp đáp: "Lúc tôi *chưa nghĩ tới*."
+ | BI.gio.long BONG.chan | Bi đứng ngoài nhắc bài: "Chị ơi, chị phải mở *một nửa* thôi!" Tớ mở một nửa. Mướp thò nửa người ra, rồi *nằm luôn ở đó*. Hai mươi phút.
  | BO.hong.vui BONG.nguong | Bố tớ không phục, xin thi lại. Bố đứng nghiêm, mở cửa đúng một phát, rồi hỏi: "*Vào hay ra?*"
  can! | %1^run "TRƯỢT!"@0,.1/.9 | Mướp dựng lông: "Trượt! *Không ai được hỏi mèo câu đó!* Mèo mà biết thì mèo đã không phải kêu meo!" ~BAT-081@.1 !!CẤM HỎI
  | N17.chan N20.meu N25.chan | Cả hội chợ trượt sạch. Thầy Nghiêm trượt vì mở *quá nghiêm*. Bác bảo vệ trượt vì đòi xem *thẻ ra vào*. Chú đầu bếp trượt vì cửa có mùi cá, mèo ăn luôn cái tay nắm.
+ can | ME.hong.vui | Tới mẹ tớ. Mẹ mở cửa, chống nạnh nói: "Ra thì ra, vào thì vào, *mát hết cả nhà rồi*!" Mướp sợ quá, cho mẹ tám điểm. Nhưng mẹ còn bận nấu cơm, không nhận việc.
 # nguy
 BBC-024 trung | %1 =BDC-055@.7,.1*2 | Đồng hồ sắp hết giờ. Mướp gấp sổ lại: "Nếu không tìm được người, tối nay tôi *tự nuôi tôi*, ở ngoài đường." ~BAT-058@.1
  | BI.khoc BONG.meu | Bi mếu máo níu áo tớ. Ngoài trời lại *lất phất mưa*. Không được, tớ phải nghĩ ra cách! ~TT-090:-12
@@ -34,7 +37,9 @@ BBC-024 can+ | BONG.suy | Mèo muốn ra, mèo muốn vào, mà mèo *không bi�
  trung> | %1@-.8^di=.8 =BDC-012@0,-.2*2.4 | *Phạch!* Mướp vào trong. Phạch, ra. Phạch, vào. Ra, vào, ra, vào! Mướp chạy mười tám vòng, mắt *sáng như đèn pha*. ~BAT-029@.3 ~BAT-028@1.4 ~BAT-029@2.4
  | %1 BONG.vui | Mướp ngồi phịch xuống, thở hổn hển, rồi hắng giọng: "Khá. *Rất khá*. Cô được tuyển vào vị trí... *Quản Lý Cửa*!" !!ĐƯỢC TUYỂN!
  rong | BONG.nhao.cuoi@-.7 BI.nhao.cuoi@.1,-.2 BO.vo.cuoi@.8,-.2 *36@0,-.6/.9*1.6 | Bi nhảy cẫng lên. Bố vỗ tay. Còn cả hội chợ thì xúm vào *xin bản vẽ* cái cửa.
+ | %2@-.4 %7@.4 | Chó Tương xin cỡ lớn. Thỏ xin cỡ có chỗ thò tai. Có cả một *con cá vàng* xin một cái, mà chắc nó chỉ xin cho vui.
  | &5(.4>1) | Mướp đẩy hợp đồng ra. Tớ ký cái roẹt. Mướp *đóng dấu chân* cái bộp. Từ hôm nay, nhà tớ chính thức... thuộc về một con mèo.
+ can | BO.vui.gai | Bố tớ gãi đầu hỏi: "Thế lương là bao nhiêu?" Mướp nghĩ ngợi, rồi đẩy sang *nửa con cá khô*. Đã gặm một miếng.
 # ket
 BBC-014 can | BONG.hao.vui^cam=001 | Về nhà, tớ khoe mẹ: "Việc nhàn lắm mẹ ạ! Hợp đồng ghi mỗi ngày chỉ phải mở cửa *hai lần* thôi!"
  | ME.nghi.chi BONG.nguong | Mẹ cầm hợp đồng lên, nheo mắt: "Thế con đã đọc *dòng chữ nhỏ* này chưa?"

@@ -11,8 +11,9 @@ BBC-013 can | BONG.vui.chi | Tớ bấm nút *lên tầng ba*. Cửa đóng lạ
 # vd
 BBC-027 | N23.cuoi.vay^cam=032 BONG.nguong | Chú bánh mì chìa ra ổ bánh nóng hổi: "Cháu ăn pa-tê không?" "Dạ không, cháu lên *thư viện trả sách* ạ." Chú gật gù: "Thế thêm trứng nhé!"
  can | BONG.nguong.lac^cam=032 | Năm phút sau, tớ quay lại thang máy, tay ôm chồng sách, miệng ngậm *ổ bánh mì hai trứng*.
+BBC-029 | N26.vui.gio BONG.ha | Bấm lần nữa. Ting! *Tiệm cắt tóc*. Bác thợ rung cái áo choàng: "Mời cháu ngồi! Cắt ngắn hay uốn xoăn?" Tớ ôm chặt cái nơ, lùi thẳng vào thang máy.
 BBC-013 trung | BONG.gian.chi | Tớ bấm lại, thật mạnh: "Thư viện! Tầng ba! *Đi lên*!" Thang máy kêu ro ro, nghĩ ngợi một lúc. ~BAT-034@3
-BBC-022 trung> | =BSC-055@0,0*1.6 BONG.roi@-.8 | Ting! Cửa mở. Trước mặt tớ là... một *chậu cây*. Cái cây có một chiếc lá đung đưa, chạm đúng vào nút gọi. Nó gọi thang!
+BBC-022 trung> | =BSC-055@.5,-.1 BONG.roi@-.4 | Ting! Cửa mở. Trước mặt tớ là... một *chậu cây*. Cái cây có một chiếc lá đung đưa, chạm đúng vào nút gọi. Nó gọi thang!
  can | BONG.chan | Tớ hỏi cái cây: "Bạn lên tầng mấy?" Nó *không trả lời*. Đúng là đồ cây cối!
 # rac
 BBC-022 trung | BO.hong.vui BONG.ha | Bố tớ ở tầng hai cũng đang đợi thang. Bố bấm nút, thang chạy *ngang qua mặt bố*, vèo, rồi dừng ở nhà bên cạnh.
@@ -21,6 +22,7 @@ BBC-004 rong! | N20.coi.hong@.6 | Dưới sân, bác bảo vệ thổi còi gọ
  | &7(.2>.9) | Nó dừng ngay trước mặt bác, ting, *mở cửa mời*. Bác bảo vệ giật mình rơi cả còi: "Tôi gọi cái xe đạp cơ mà!" ~BAT-049@2
  trung | BA.nghi.om@-.5 BONG.nguong@.5 | Rồi bà bán rau rao: "Ai mua rau không?" Thang tưởng gọi mình, *chạy ra chợ*. Con chó sủa, thang chạy tới chuồng chó. Có đứa bé khóc nhè, thang chạy tới... *đưa cái khăn*.
  can | BONG.roi.nga | Tớ ngồi trong thang, đi hết *mười bốn chỗ*. Tớ biết cả nhà ai đang luộc trứng. Chỉ có thư viện là chưa thấy đâu!
+ | COM.cuoi.vay BONG.meu | Có lúc cửa mở ra, gặp Cốm đứng ngay đó. Cốm hỏi: "Cậu đi đâu đấy?" Tớ đáp: "*Tớ không biết!*" rồi cửa đóng lại, tớ trôi đi tiếp.
 # nguy
 BBC-013 can! | BONG.so.giat^cam=002 | Tớ nhìn đồng hồ. Còn *mười phút* nữa là thư viện đóng cửa! Trả sách muộn là cô thủ thư phạt đọc... *từ điển*. Cả quyển! ~TT-155@.3:-10
  trung | BONG.meu ONG.chan | Đi thang bộ à? Cầu thang bộ tòa nhà này đang *đi vắng*. Nó sang phố bên thăm cầu thang cuốn từ hôm qua rồi.
@@ -29,8 +31,8 @@ BBC-013 can! | BONG.so.giat^cam=002 | Tớ nhìn đồng hồ. Còn *mười ph�
 BBC-013 can+ | BONG.suy | Bình tĩnh. Thang này không biết lên. Nhưng nó luôn chạy tới *bên cạnh thứ gọi nó*. Vậy nếu thứ gọi nó cứ... cao dần, cao dần lên thì sao?
  can | BONG.long.gio "XE_ĐẨY!"@0,-.2/2.35 | À! Tớ không cần lên tầng. Tớ chỉ cần *cái nút lên tầng*!
 # giai
-BBC-004 trung | BONG.hao.day =BSC-044@.6,.1 | Tớ mượn chiếc xe đẩy của chú bánh mì, tháo cái chuông gọi thang, *buộc chặt lên xe*. Rồi tớ nhìn ra con dốc dành cho xe lăn, chạy vòng quanh tòa nhà.
- rong> | =BSC-044@-.8^di=.8 BONG.day@-1.2,-.1^di=.4 | Tớ đẩy xe lên dốc một đoạn. Kính coong! Thang máy *bám theo*. Đẩy một đoạn nữa. Kính coong! Thang lại bám theo! ~BAT-049@3 ~BAT-049@6
+BBC-004 trung | BONG.hao.day =BSC-044@.75,-.1*.6 | Tớ mượn chiếc xe đẩy của chú bánh mì, tháo cái chuông gọi thang, *buộc chặt lên xe*. Rồi tớ nhìn ra con dốc dành cho xe lăn, chạy vòng quanh tòa nhà.
+ rong> | =BSC-044@-.7*.6^di=.9 BONG.day@-1.2,-.1^di=.4 | Tớ đẩy xe lên dốc một đoạn. Kính coong! Thang máy *bám theo*. Đẩy một đoạn nữa. Kính coong! Thang lại bám theo! ~BAT-049@3 ~BAT-049@6
  can | BONG.cuoi.gio | Tầng một. Tầng hai. Nó đi ngang thôi, nhưng mà là *đi ngang... chéo chéo lên*! !!LÊN RỒI!
  | BO.cuoi.vo@-.5 N20.cuoi.vo@.5 | Bố với bác bảo vệ chạy ra đẩy phụ. Cả phố ngó qua cửa sổ, hô: "Hai ba, *đẩy*! Hai ba, *đẩy*!"
 BBC-012 rong | BONG.nhao.cuoi *36@0,-.5/.9*1.4 | Ting! Cửa mở. Sách, sách, toàn là sách. *Thư viện đây rồi!* Còn đúng một phút! ~BAT-049@.1

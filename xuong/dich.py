@@ -132,12 +132,12 @@ def canh_giong(C, R, d):
             for j in range(k0, k1): bd[j] = s0 + (e1 - s0) * (j - k0) / (k1 - k0); kt[j] = s0 + (e1 - s0) * (j + 1 - k0) / (k1 - k0)
         dat.append([round(t, 3), m['a'], m['b']]); j = 0
         for k in a: w = [z for z in C[k]['loi'].split() if am(z)]; C[k]['tu'] = [(z, t + bd[j + r], t + kt[j + r]) for r, z in enumerate(w)]; C[k]['bd'] = C[k]['tu'][0][1] if w else t; j += len(w)
-        t += dai + .22 + C[a[-1]]['giu']; i = a[-1] + 1
+        i = a[-1] + 1; t += dai + .34 + C[a[-1]]['giu'] + (.45 if i < len(C) and C[i]['doan'] != C[a[-1]]['doan'] else 0)
     return dat, t
 def uoc(C):
-    t = .12
-    for q in C:
-        w = [z for z in q['loi'].split() if am(z)]; q['bd'] = t; q['tu'] = [(z, t + j * .175, t + j * .175 + .175) for j, z in enumerate(w)]; t += len(w) * .175 + q['giu'] + (.22 if re.search(r'[.!?…]$', q['loi']) else .05)
+    t = .12; het = {a[-1] for a in cum(C)}
+    for i, q in enumerate(C):
+        w = [z for z in q['loi'].split() if am(z)]; q['bd'] = t; q['tu'] = [(z, t + j * .184, t + j * .184 + .184) for j, z in enumerate(w)]; t += len(w) * .184 + q['giu'] + (.34 if i in het else 0) + (.45 if i + 1 < len(C) and C[i + 1]['doan'] != q['doan'] else 0)
     return [], t
 def phu_de(C):
     R = []

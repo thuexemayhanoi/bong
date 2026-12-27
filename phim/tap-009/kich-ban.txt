@@ -14,6 +14,7 @@ BBC-037 trung | %17@.5^lo BONG.nguong.gai@-.4 | Hù mếu máo: "Tại bạn hé
  | BI.vui.di@-.9^di=-.2 | Đúng lúc ấy em Bi đi tới, tay cầm cây kem, miệng hát nghêu ngao. Mắt Hù *sáng rực lên*. Cơ hội đây rồi!
  trung! | %17@.6*.6^to BI.ha.giat@-.4 | "HÙ!" Bi giật bắn, cây kem bay lên trời, rơi *úp lên đầu tượng đá*. Phụt! Hù nhỏ còn bằng cái cốc. ~BAT-041@4.2 !!BÉ NỮA!
  can | BI.khoc | Bi không khóc vì ma. Bi khóc vì *cây kem*. Hù nghe thế tự ái lắm.
+ can | %17^lo | Hù mở sổ tay ra ghi: "Người thứ hai: *khóc vì kem*. Không tính." Rồi nó thở dài, cái thở dài cũng bé bằng nửa lúc nãy.
 # rac
 BBC-037 trung | %17@0*.35^lo BONG.nghi.nghieng@-.8,-.2 | Giờ thì Hù bé đến mức phải *trèo lên hộp diêm* mới nhìn thấy mặt tớ. Nó chống nạnh: "Tôi vẫn đáng sợ lắm nhé!"
  | %17@.5*.35^lo %1@-.4 | Con mèo Mướp đi ngang. Hù lấy hết sức, bay vòng ra sau lưng, hét to nhất có thể: "*hù*..." Nghe như *tiếng muỗi*. ~BAT-012@5:-12
@@ -21,6 +22,7 @@ BBC-037 trung | %17@0*.35^lo BONG.nghi.nghieng@-.8,-.2 | Giờ thì Hù bé đ�
  can | BONG.ha.nhat | Tớ bò ra sàn tìm. Đâu rồi? Hù đâu rồi? À đây, ngay cạnh *hạt đậu xanh*. Khoan... cái nào là Hù, cái nào là đậu?
  | N32.nghi.hong BONG.nguong | Bà tiên quản lý lâu đài bước ra, cầm sổ chấm công: "Ma tập sự Hù đâu? Hôm nay dọa được mấy người?" Tớ xòe tay: "Dạ... *ba người*, một mèo ạ."
  can | N32.chan.lac | Bà đeo kính lúp, nhìn hạt đậu biết khóc: "Trời ơi, ma gì mà *bỏ vừa lọ tăm*! Tối nay khách tới đầy sân, lấy ai mà dọa?"
+ | N32.gio.nghi BONG.gio | Tớ xin cho Hù thêm một cơ hội. Bà tiên giơ một ngón tay: "*Một lần cuối*. Tối nay mà không ai vỗ tay, thì trả áo choàng cho lâu đài nhé!"
 # nguy
 BBC-040 rong | N20.vui.di@-.9^di=.2 N18.vui.di@.9^di=.3 N24.vui@0,-.5 | Khách đã xếp hàng ngoài cổng rồi! Ai cũng mua vé xem *con ma khổng lồ* in trên áp phích, cao bốn mét!
 BBC-037 can! | BONG.so.giat | Nếu Hù dọa thêm một người nữa thôi, nó sẽ nhỏ bằng hạt bụi, rồi *biến mất luôn*! Không được! !!NGUY RỒI!

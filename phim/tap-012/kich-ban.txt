@@ -1,0 +1,47 @@
+tieude: Nút Bỏ Qua Lời Bố Mẹ! Bấm Một Cái, Hết Bài Ca Dọn Phòng | Hoạt Hình Hài
+tap: 12
+mota: Nhà Bông có một cái điều khiển, bấm vào là bỏ qua luôn đoạn bố mẹ đang giảng giải. Nghe thích quá phải không? Cho tới khi bố bỏ qua luôn đoạn lắp quạt, còn thừa tám con ốc!
+tukhoa: bố mẹ càm ràm, dọn phòng, nút bỏ qua, bỏ qua quảng cáo, gia đình hài hước
+ghim: Bạn muốn bấm "bỏ qua" câu nào của bố mẹ nhất? Nói nhỏ thôi nhé! ⏩
+bia: NÚT BỎ QUA/BỐ MẸ!
+# mo
+BBC-014 can | BONG.cuoi.chi^cam=017 | Mẹ vừa nói: "Bông, dọn phòng ngay cho..." Tạch! *Bỏ qua!* Hết bài, sang bài khác luôn! !!BỎ QUA ▶▶
+ | &12(0>.5) | Người đang nói thì *giật một cái*, rồi nhảy thẳng tới đoạn sau. Y như tua phim!
+ can | BONG.hong.cuoi | Chào cả nhà, tớ là Bông! Tớ mới nhặt được cái điều khiển này dưới gầm ghế. Trên đó có đúng một nút, ghi là: "*Bỏ qua đoạn giảng giải*".
+# vd
+BBC-016 trung | ME.hong.gian BONG.nguong^cam=017 | Thử phát nhé! Mẹ chống nạnh: "Cái phòng này là phòng hay là *chuồng vịt*? Mẹ đã bảo bao nhiêu..." Tạch! ~BAT-048@5.4
+ can | ME.vui | "...rồi ra ăn cơm con nhé!" Mẹ cười tươi, đi ra. Ôi trời ơi! Tớ vừa tiết kiệm được *bốn mươi lăm phút* cuộc đời! !!SƯỚNG!
+ trung | BO.gio.vui BONG.cuoi.dt | Tới bố: "Ngày xưa bố đi học phải lội qua ba con suối, có hôm gặp cả..." Tạch! "...*thế là bố đỗ thủ khoa*!" Hay quá bố ơi!
+ can | BONG.cuoi.mua | Tớ bấm cả buổi chiều. Bỏ qua "ngồi thẳng lưng". Bỏ qua "uống nước đi". Bỏ qua luôn *"con nhà người ta"*!
+ trung | THAY.gio.nghi BONG.cuoi.dt | Tớ mang cả tới lớp. Thầy Nghiêm: "Bài này rất dễ, các em chỉ cần..." Tạch! "...*nộp bài*!" Ơ, khoan đã thầy ơi, em chưa kịp nghe đoạn "chỉ cần"!
+# rac
+BBC-014 trung | BO.vui.nang ME.vui | Nhưng tối ấy, bố lắp cái quạt mới. Bố trải tờ hướng dẫn, hắng giọng: "Nào! *Bước một*, ta lấy con ốc số ba..." Bố nói dài ơi là dài.
+ can! | BONG.chan.dt^cam=017 | Tớ ngáp. Ngón tay tớ... nó tự bấm! *Tạch!* ~BAT-048@2.6
+ trung! | BO.ha.giat =BSC-005@.6,-.1/.4 | Bố giật một cái. Tay còn cầm tua vít, mà cái quạt đã đứng ngay bên cạnh. Lắp xong rồi! *Nhưng ai lắp? Lắp lúc nào?* !!XONG RỒI?
+ can | BO.roi.gai | Bố nhìn xuống sàn. Một, hai, ba... *thừa tám con ốc*! ~TT-062@2 ~TT-062@2.7
+ rong! | BO.so.chay@-.6 ME.ha.chay@.6 =BSC-005@0,.1/1.3^xoay=12 | Bố rụt rè bật quạt. Cánh quạt quay ba vòng, rồi cả cái quạt *đứng dậy đi*! Nó đi ra bếp, thổi bay nồi cơm, rồi tự ra ban công ngắm cảnh. ~BAT-034@3
+ can | BI.cuoi.vo | Em Bi vỗ tay: "Quạt nhà mình *biết đi dạo* kìa bố!"
+ trung | ONG.gio.vui BONG.nguong | Rồi còn ông nội. Ông đang kể chỗ ông *giấu kẹo*, đúng đoạn hay nhất, tay tớ lại lỡ... tạch! "...thế nhé, nhớ chưa cháu?" Hả? Nhớ gì cơ ạ? ~BAT-048@4.6
+ can | BONG.nga.meu | Tớ lục cả buổi tối. Dưới gối không có, trong tủ không có. Tới giờ kẹo của ông vẫn là *bí ẩn lớn nhất* nhà tớ.
+# nguy
+BBC-014 trung | BONG.vui ME.vui | Sáng hôm sau, tớ cần tiền mua hộp màu. Tớ chuẩn bị một bài nói *thật cảm động*, dài ba trang giấy.
+ can | BONG.long.gio | "Mẹ ơi, từ ngày con biết cầm bút, con đã luôn mơ ước có một..." *Tạch!* ~BAT-048@4 !!Ơ?
+ can! | ME.cuoi.vay^cam=017 | Mẹ đang cầm cái điều khiển! "...Thôi con đi học đi, *muộn rồi đấy*!" Mẹ cười tươi rói. Bà mẹ này học nhanh thật!
+ can | BONG.khoc | Thì ra *bị bỏ qua* nó như thế này. Mình đang nói mà chẳng ai nghe, buồn ghê cơ. Tự nhiên tớ nhớ tới cái mặt bố hôm qua.
+# nghi
+ can+ | BONG.suy | Bố nói dài thật. Nhưng trong cái đoạn dài ấy có *tám con ốc*. Bỏ qua một phát là rơi hết ốc.
+ can | BONG.long.gio "VẼ_RA!"@0,-.2/2.35 | Hay là mình giúp bố nói *ngắn lại*, mà không mất con ốc nào?
+# giai
+BBC-014 trung | BONG.viet.vui BO.nghieng | Tớ giấu cái điều khiển vào lọ hoa. Rồi tớ ngồi nghe bố nói lại từ đầu, nghe tới đâu *vẽ ra tới đó*. Bước một, bước hai, bước ba.
+ can | BO.cuoi.chi | Bố nhìn tranh, mắt sáng lên: "Ơ, con vẽ thế này thì bố *khỏi phải nói* rồi!" Hai bố con vặn từng con ốc. ~TT-061@4
+ | BI.vui.dua BO.cuoi | Bi được giao giữ ốc. Bi đếm: "Một, hai, ba, năm, tám!" Bố bảo: "Thiếu bốn con thì đếm lại nhé con." Lần này, bố dạy đếm *đúng một câu*.
+ rong | BO.vo.cuoi@-.8 BONG.nhao.cuoi@.8 =BSC-005@0,-.3/1^xoay=8 *36@0,-.6/.9*1.4 | Không thừa con nào! Cái quạt đứng yên, *mát rượi*. Cả nhà ngồi hóng gió, ăn dưa hấu.
+ can | BONG.vui.gio | Tớ lấy hết can đảm, nói lại bài ba trang. Lần này mẹ nghe *từ đầu tới cuối*. Tới đoạn cảm động nhất, mẹ còn chấm nước mắt.
+ can | ME.long.om | Mẹ xoa đầu tớ: "Con nói hay thế, sao trước giờ mẹ *không nghe thấy* nhỉ?" Tớ liếc sang lọ hoa, im thin thít.
+# ket
+ trung | BO.hao.gat ME.vui BONG.long | Mẹ quay sang bố: "Thế mình cho con tiền mua màu nhé?" Bố gật gù, đứng dậy, rồi *vỗ tay hai cái*. ~BAT-071@5 ~BAT-071@5.4
+ can! | BO.nhay.hong "BẢN_MIỄN_PHÍ"@0,.1/2.2 | Một dòng chữ hiện lên trên đầu bố: "Bạn đang dùng *bản miễn phí*. Vui lòng nghe bố kể chuyện ngày xưa trong bốn mươi lăm phút." ~BAT-049@.1
+ can | BONG.ha.chay | Tớ nhào tới lọ hoa, bấm lấy bấm để. *Tạch tạch tạch!* Màn hình báo: "Nút Bỏ Qua sẽ xuất hiện sau... *bốn mươi bốn phút*." ~BAT-051@4.6 !!44 PHÚT!
+ trung | BO.gio.cuoi BONG.chan BI.chan@.9,-.2 | Bố ngồi xuống, xoa hai tay: "Ngày xưa ấy à, bố đi học phải lội qua *ba con suối*..."
+# chao
+BBC-014 can | BONG.vay.nguong | Thôi, tớ nghe bố đây. Lần này tớ nghe hết, để xem *ba con suối* ấy có gì. Bạn thì đừng bỏ qua tập sau nhé!

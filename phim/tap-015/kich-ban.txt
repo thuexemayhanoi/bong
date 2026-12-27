@@ -1,0 +1,47 @@
+tieude: Đàn Vịt Có Xi Nhan! Nháy Mắt Bên Nào, Rẽ Bên Ấy | Hoạt Hình Hài
+tap: 15
+mota: Hễ vịt đầu đàn chớp mắt bên nào là cả đàn rẽ bên đó. Bông chỉ cần đưa đàn vịt ra ao, mà con đầu đàn lại rất thích nháy mắt làm duyên với máy ảnh...
+tukhoa: đàn vịt con, vịt đáng yêu, xi nhan, chăn vịt, động vật hài hước
+ghim: Nháy mắt trái hay nháy mắt phải dễ hơn? Thử ngay đi! 🦆
+bia: VỊT CÓ/XI NHAN!
+# mo
+BBC-031 trung | %3@.3 %4@-.3,-.4 %4@-.7,-.7 | Suỵt, nhìn kỹ nhé. Con vịt này nháy mắt trái. Và ba, hai, một... *cả đàn rẽ trái*! ~BAT-082@5 !!RẼ TRÁI!
+ | &15(0>.5) | Nháy mắt phải, cả đàn *rẽ phải*. Không cần còi, không cần biển báo. Vịt nhà bà tớ có xi nhan!
+ can | BONG.hong.cuoi | Chào cả nhà, tớ là Bông! Hôm nay bà nhờ tớ một việc dễ ơi là dễ: đưa hai mươi con vịt *từ nhà ra ao*. Có ba trăm mét thôi!
+# vd
+PX-4 trung | BA.vui.gio BONG.gat.hao | Bà dặn: "Con đi đầu tên là Vịt Đại Ca. Nó *chớp mắt bên nào* thì cả đàn đi bên ấy. Cháu cứ để nó tự đi là xong."
+ rong> | %3@-.4^di=.7 %4@-.8,-.2^di=.3 %4@-1.1,.1^di=0 BONG.di.vui@-1.3,-.4^di=-.4 | Đúng là dễ thật. Đại Ca đi trước, đít lắc lư. Mười chín con đi sau, *lắc lư y hệt*. Thẳng tắp như đoàn tàu! ~BAT-082@1 ~BAT-082@3
+ | N21.cuoi.vay | Cô bán rau vẫy tay chào. Đại Ca gật đầu đáp lễ. Mười chín con phía sau *cũng gật đầu*. Cô bán rau vui cả buổi, bán rau quên lấy tiền.
+ can | BONG.cuoi.vay^cam=062 | Đáng yêu quá trời! Tớ rút máy ảnh ra: "Đại Ca ơi, *cười lên nào*!" !!TÁCH!
+# rac
+PX-4 can! | %3^cham | Ôi, tớ đâu có biết. Vịt Đại Ca *mê chụp ảnh*! Nó dừng lại, chỉnh lông, nghiêng đầu, rồi nháy mắt một cái rõ duyên.
+BBC-029 rong> | %3@-.6^di=.5 %4@-.9,-.2^di=.1 %4@-1.1,.2^di=-.3 N26.ha.giat@.9,-.3 | Nháy mắt phải! Cả đàn quẹo phải, đi thẳng vào... *tiệm cắt tóc*! ~BAT-082@.6 ~BAT-082@1.4 !!QUẸO!
+ can | N26.roi.gai | Bác thợ nhìn xuống: "Hai mươi vị... *cắt kiểu gì* ạ?" Mười chín con vịt nhìn Đại Ca. Đại Ca nhìn vào gương. Thấy mình đẹp quá, nó lại nháy!
+ | N26.cuoi.vo | Mười phút sau, đàn vịt bước ra. Con nào cũng *đầu bóng mượt*, rẽ ngôi giữa. Bác thợ không lấy tiền, chỉ xin mỗi con một quả trứng, trả góp.
+BBC-027 rong> | %3@-.5^di=.6 %4@-.9,-.2^di=.2 N23.ha@.9,-.3 | Rẽ trái! Vào *lò bánh mì*. Ba con vịt đi ra, mỗi con đội một cái bánh sừng bò, trông rất Pháp.
+BBC-026 trung | N22.so.lac@.5 %3@-.5 | Rẽ phải! Vào *quán phở*. Bác chủ quán giật mình, lật úp ngay cái biển "Hôm nay có món vịt". May quá, Đại Ca không biết chữ. !!GIẤU BIỂN!
+ | ONG.cuoi.gio BONG.meu | Ông nội ngồi trong quán gọi với ra: "Bông ơi, cháu đi *dạo phố với vịt* đấy à?" Dạ không ông ơi, vịt nó dắt cháu đi đấy ạ!
+ can | BONG.meu.chay | Tớ chạy theo mệt bở hơi tai: "Đại Ca ơi, *đừng nháy nữa*!" Nó nghe chữ "Đại Ca", sướng quá, nháy luôn hai cái.
+# nguy
+PX-1 can! | %3^run | Lần này thì hỏng to. Nó nháy *cả hai mắt cùng một lúc*! ~BAT-051@2.4 !!CẢ HAI?
+ rong | %3@0 %4@-.5,-.2 %4@.5,-.2 %4@-.9,.2 %4@.9,.2 | Trái hay phải? Đàn vịt không biết đi đâu. Hai mươi con *đứng im giữa ngã tư*, mắt nhấp nháy nhấp nháy, y như xe hỏng!
+ trung | N24.gian.hong@-.6 N20.coi.roi@.6 | Xe buýt dừng lại. Xe máy dừng lại. Cả phố *tắc đường* vì vịt. Bác bảo vệ thổi còi, vịt tưởng khen, vỗ cánh chào. ~TT-009@1.4:-8 ~BAT-058@4
+ | TEO.cuoi.gio | Tèo đi học về, thấy đông vui, liền đứng vào *cuối hàng*. Tớ hỏi: "Cậu xếp hàng làm gì?" Tèo đáp: "Tớ không biết, thấy hàng dài chắc là *có gì ngon*."
+ can | BONG.so | Trời thì nắng. Vịt con bắt đầu *thè lưỡi*. Còn cái ao thì ở ngay cuối đường, nhìn thấy nước lấp lánh, mà sao xa quá!
+# nghi
+ can+ | BONG.suy | Đại Ca chỉ nháy mắt khi nó *thấy ai đó đẹp*. Mà trên đời này, nó thấy ai đẹp nhất nhỉ?
+ can | BONG.long.gio^cam=073 "CÁI_GƯƠNG!"@0,-.2/2.35 | Hỏi thừa! Là *chính nó*!
+# giai
+BBC-029 trung | BONG.gio.vui N26.gat =BSC-023@.9,-.2 | Tớ chạy vào mượn bác thợ cắt tóc cái gương to, vác ra tận bờ ao, dựng chếch *bên tay phải*.
+BBC-031 trung | %3@-.4^di=.2 =BSC-023@.8,-.1 | Đại Ca lạch bạch đi tới. Nó nhìn thấy trong gương một chàng vịt *đẹp trai tuyệt vời*. Nó đứng thẳng, ưỡn ngực, chỉnh lại cái mỏ.
+ | BONG.so.thi TEO.nghi | Tớ nấp sau bụi cỏ, hai tay chắp lại: "Bên phải nhé, bên phải nhé..." Tèo thì thầm: "Phải của mình hay *phải của vịt*?" Trời ơi, đừng hỏi lúc này!
+ can | %3 | Và nó... *nháy mắt chào anh bạn ấy*. Mắt phải! ~BAT-049@2.6 !!NHÁY!
+ | &15(.4>1) | Rẽ phải! Tõm! Đại Ca xuống nước. Tõm, tõm, tõm! Mười chín con nối đuôi nhau, *thẳng tắp như kẻ chỉ*! ~TT-142@1.4:-8 ~BAT-061@3 ~BAT-061@3.6 ~BAT-061@4.2
+ rong | BONG.nhao.cuoi@-.6 N24.vo.cuoi@.7 *36@0,-.5/.9*1.4 | Đường phố thông rồi! Bác tài xe buýt bấm còi *hoan hô*. Lũ vịt con lặn ngụp, chổng mông lên trời.
+ can | BA.cuoi.vo | Bà ra tới nơi, đếm đủ hai mươi con, khen: "Cháu bà giỏi quá! Mà sao có mấy con *đầu bóng mượt* thế này?" "Dạ... tụi nó vừa đi cắt tóc ạ."
+# ket
+BBC-031 can | BONG.hao.vui | Thế là xong nhiệm vụ! Bí quyết chăn vịt rất đơn giản: thật bình tĩnh, thật thông minh, và một cái...
+ can! | BONG.nhay.chi | ...*nháy mắt*! Đấy, dễ ợt như thế này này! Ơ... khoan... tớ vừa nháy bên nào ấy nhỉ? ~BAT-049@1 !!NHÁY!
+ rong! | BONG.ha.giat@-.7 %3@.9^di=0 %4@1.2,-.3^di=.4 %4@1.4,.1^di=.7 | Đằng xa, hai mươi cái đầu cùng ngẩng lên. Hai mươi con vịt quay lại, lên bờ, *xếp hàng sau lưng tớ*! ~BAT-082@2 ~BAT-082@2.6 ~BAT-082@3.2
+# chao
+PX-4 rong< | BONG.nguong.vay@.6 %3@-.2,-.1 %4@-.6,-.4 %4@-.9,-.1 | Bà ơi, tối nay nhà mình có thêm khách! Còn bạn, nháy mắt với Bông một cái đi. Mà *nhớ xem sau lưng* đấy nhé!

@@ -18,6 +18,7 @@ BBC-043 rong | BO:025.so@0/.9 | Nhưng khổ nhất là bố tớ. Bố mặc á
 # rac
 BBC-043 trung | ME.gian.hong N38.cui | Mẹ tớ đi tìm bố. Mẹ mặc cái áo in *bông hoa*. Hai phút sau, mẹ bị trồng vào chậu. Có bạn còn mang bình tới *tưới*! ~BAT-078@6
  can | ME.gian | Mẹ nói: "Tôi là *khách du lịch*!" Họ ghi vào sổ: "Hoa này biết nói. Quý hiếm. *Tưới thêm*." !!TƯỚI THÊM!
+ | ONG:vua.hao.hong BONG.che | Sướng nhất là ông nội. Áo ông in hình *vương miện*. Ông được ngồi ghế cao, có người quạt, có người bóc nho. Ông dặn nhỏ: "Bông này, từ từ hãy giải thích nhé cháu."
  rong | N20.so.chay@-.8^di=.6 N17.roi@.8 | Đoàn du lịch loạn hết cả lên. Bác bảo vệ mặc áo có chữ "Nghỉ mát", bị nhốt vào *tủ lạnh cho mát*. Thầy Nghiêm áo kẻ ô, bị mang đi làm *bàn cờ*.
  can! | TEO.ha.lac | Còn Tèo thì mặc áo... *in hình cái bồn cầu*. Thôi, khúc này tớ xin phép không kể. ~BAT-063@5
  | N38.vui.dt BONG.lac | Tớ giải thích: "Đây là *hình trang trí* thôi!" Bạn quản trạm ghi chép chăm chú: "Trang trí... là chức *Trang Trưởng*, đúng không ạ?"
@@ -32,7 +33,7 @@ BBC-043 trung! | N38.so.gio BONG.ha | Bỗng còi báo động rú lên! Một *
  trung | BONG.hao.viet MIT.vui | Tớ vớ lấy giấy màu, cắt lia lịa. Cái búa cho thợ sửa. Cái cờ-lê cho kỹ sư. Cái chảo cho *đầu bếp thật*. ~BAT-045@2 ~BAT-045@4
  rong> | N31.vui.chay@-.9^di=.6 N25.vui.chay@.9^di=-.4 N38.gat@0,-.5 | Dán lên ngực một cái, các bạn sao Hỏa "à" một tiếng thật dài. Thợ sửa được thả về với *cái cổng*. Đầu bếp chạy về với cái nồi.
  can | BONG.gio.hao | Còn sợi dây thì sao? Ôi dào, việc ấy đúng *nghề của tớ* rồi! Vòng qua, luồn lại, kéo hai tai...
- trung! | BONG.keo.cuoi =BDC-021@.6,.1*3 | Một *cái nơ khổng lồ*! Cánh cổng đóng sập, chặt khít! Sao băng rơi lộp bộp bên ngoài, không lọt một hạt! ~BAT-032@4 !!CHẶT KHÍT!
+ trung! | BONG.keo.cuoi =BDC-021@.65,-.2/.6*1.6^to | Một *cái nơ khổng lồ*! Cánh cổng đóng sập, chặt khít! Sao băng rơi lộp bộp bên ngoài, không lọt một hạt! ~BAT-032@4 !!CHẶT KHÍT!
  rong | N38.nhao.cuoi@-.8 BI.nhao.cuoi@0,-.3 ME.vo.vui@.8 *36@0,-.6/.9*1.5 | Cả trạm reo hò. Mẹ tớ được nhổ ra khỏi chậu. Cả ba trăm người *thắt lại dây giày*, lần đầu tiên sau ba trăm năm.
 # ket
  can | N38.long.cui BONG.nguong | Bạn quản trạm cúi rạp: "Giờ chúng tôi hiểu rồi ạ! Hình trên áo chỉ *để cho đẹp*, không phải chức vụ!" Tớ gật đầu lia lịa. Đúng, đúng, đúng rồi!

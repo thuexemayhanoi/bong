@@ -17,6 +17,7 @@ BBC-007 rong> | COM:021@-.8^di=.6 BONG@-1.2,-.3^di=.2 | Hai đứa dìu nhau lê
 # rac
 BBC-006 trung! | N9:mua.ha N10:mua.ha N12:mua.so | Nhưng khoan! Hai đứa tớ chưa là gì. Mở cửa phòng thay đồ ra, tớ nhìn thấy đội múa. *Mười hai bạn*, mười hai bộ váy, giống nhau như đúc!
  can | BONG.ha.lac | Tớ hét: "Đừng lại gần nhau!" Muộn rồi.
+ | N10:mua.so.lui | Một bạn giật mình, lùi đúng một bước. Mà ngay sau lưng bạn ấy là *cả đội*.
  rong! | N9:mua^di=0@-1.2 N10:mua@0 N12:mua^di=.2@1.2 *16@0,.4/.9 | Cạch! Cạch! Cạch cạch cạch! Cả đội *nhập lại* thành một vòng tròn, mặt quay ra ngoài, y như bông hoa mười hai cánh. ~BAT-035@.3 ~BAT-035@.8 ~BAT-035@1.2 !!CẠCH CẠCH!
  trung | N9:mua.chay N10:mua.keo | Bạn đứng trước bảo: "Đi trái!" Cả vòng đi trái. Bạn đứng sau bảo: "Trái nào? Trái của tớ là *phải của cậu* mà!"
  | TEO:mua.chay.cuoi@.2^di=1.1 N9:mua.ha@-.5 | Đang giằng co thì Tèo nhớ ra mình đói. Tèo xuống căng tin *mua bánh*. Mà Tèo đi, thì mười một bạn kia cũng phải đi! Có bạn chưa kịp xỏ giày, cứ thế *nhảy lò cò* ra khỏi phòng.
