@@ -1,0 +1,47 @@
+tieude: Gọi "Bà Ơi" Một Tiếng, Thêm Một Bà! | Bông Đại Tỷ
+tap: 62
+mota: Cứ gọi "Bà ơi" là có thêm một bà ngoại xuất hiện. Hai bà gọt xoài, bốn bà buộc tóc, mười sáu bà đuổi theo hỏi ăn cơm chưa. Làm sao tìm ra bà ngoại thật để đưa đi xem hội?
+tukhoa: bà ngoại, tình bà cháu, về quê, hội làng, gia đình hài hước
+ghim: Bà bạn hay hỏi câu gì nhất? Kể Bông nghe nhé! 👵
+bia: 16 BÀ/NGOẠI!
+# mo
+BBC-019 trung | BONG.ha.lui N8.vui.gio@.9 N8.vui.dua@1.3,-.4 | "Cháu ăn cơm chưa?" "Ăn thêm bát nữa nhé!" "Sao gầy thế này?" Khoan khoan! *Sao có tận ba bà?!* !!BA BÀ?!
+ | &62(0>.6) | Cứ một tiếng gọi "Bà ơi" là *thêm một bà ngoại* bước ra! Giống nhau từ cái kính tới cái khăn!
+ can | BONG.hong.cuoi | Chào cả nhà, tớ là Bông! Về quê ngoại tớ thì phải nhớ một luật rất lạ: gọi bà *bao nhiêu lần*, có bấy nhiêu bà.
+# vd
+BBC-019 trung | BONG.vui.vay N8.vui.om | Sáng nay tớ về tới cổng, mừng quá: "*Bà ơi!*" Bà bước ra, ôm tớ, buộc lại tóc cho tớ. Thơm mùi trầu. Thích ơi là thích!
+ trung | BI.vui.nhao N8.cuoi.dua@.9 | Em Bi chạy sau: "*Bà ơi! Bà ơi!*" Thế là thêm hai bà. Một bà gọt xoài, một bà chấm muối ớt. Bi thấy cũng tiện.
+ can | BI.cuoi.gio | Bi giơ hai tay hai miếng xoài: "Chị ơi, nhà mình nên có *nhiều bà* ngay từ đầu mới phải!"
+ can | ME.long.gio | Mẹ thì vừa mừng vừa rối: "Mẹ ơi, con chào mẹ!" Mười sáu bà cùng đáp: "*Gầy đi rồi đấy con!*"
+ trung! | BO.roi.gio BONG.lac | Rồi bố bước vào, vấp bậc cửa: "Ối! *Bà ơi bà ơi bà ơi!*" Bụp bụp bụp! Ba bà nữa, mỗi bà cầm một lọ dầu gió. ~BAT-040@6 ~BAT-040@6.4 !!BỤP BỤP BỤP!
+# rac
+BBC-019 rong | N8.vui.gio@-.8 N8.gian.gio@0,-.3 N8.vui.dua@.8 | Tới trưa, trong nhà có *mười sáu bà ngoại*. Mười sáu bà cùng nấu cơm. Mười sáu cái nồi. Mười sáu loại nước chấm.
+ can | TEO.vui.ngoi^cam=031 | Tèo về quê chơi với tớ, ăn tới bát thứ mười sáu thì *không đứng dậy nổi*: "Bà nào cũng bảo: ăn nốt cho bà vui!"
+ trung | COM.vui.ngoi N8.vui.gio@.8 | Cốm thì được tết tóc. Mười sáu bà, mười sáu bím. Cốm quay đầu một cái, nghe *rào rào như rèm hạt*.
+ trung | N8.nghi.gio@-.5 BONG.chan.gio@.5 | Tớ vừa mặc áo khoác, một bà bảo: "Nóng thế, cởi ra!" Tớ cởi. Bà khác bảo: "Lạnh đấy, *mặc vào*!" Tớ mặc. Tớ cởi. Tớ mặc.
+ trung | N7.nghi.gai N8.vui.om@.8 | Khổ nhất là ông ngoại. Ông quên kính để đâu, hỏi một câu. *Mười sáu câu trả lời*, mười sáu chỗ khác nhau. Ông ngồi thụp xuống thềm.
+ can | N7.nguong.thi | Ông thì thầm với tớ: "Ông cưới *có một bà* thôi mà, cháu đếm lại giúp ông..."
+ trung | DUY.suy.viet BONG.nguong | Duy lập bảng: "Bà một thích kể chuyện. Bà hai cũng thích. Bà ba cũng... *giống nhau trăm phần trăm*. Không phân biệt được."
+ can! | COM.ha.gio | Cốm chạy vào: "Bông ơi! *Hội làng* sắp mở rồi! Cậu hứa đưa bà đi xem chèo mà!" !!SẮP MỞ HỘI!
+# nguy
+BBC-019 trung! | BONG.so.gio N8.vui@.8 | Đúng rồi! Tớ hứa từ *Tết năm ngoái*! Vé có đúng hai tờ: một cho bà, một cho tớ. Mà bà nào mới là bà của tớ?
+ can | BONG.meu.gio^cam=027 | Tớ hỏi: "Ai là bà thật ạ?" Mười sáu cánh tay cùng giơ lên: "*Bà đây!*" Bà nào mắt cũng long lanh.
+ trung | N8.meu.nghieng BONG.meu | Một bà nói khẽ: "Không sao, cháu *đi với bạn đi*. Bà ở nhà trông nhà cũng được." Mười lăm bà kia cũng gật gật. Tim tớ nghẹn lại.
+# nghi
+BBC-019 can+ | BONG.suy | Có một chuyện chỉ hai bà cháu biết. Hôm ấy trời mưa, tớ với bà *trốn ông ăn vụng kem*. Bà nào nhớ, bà ấy là thật!
+ can | BONG.long.gio "ĂN_VỤNG_KEM!"@0,-.2/2.35 | "Bà ơi... à không! *Thưa các bà!* Ai nhớ hôm mình ăn vụng kem?"
+# giai
+ rong! | N8.cuoi.gio@-.8 N8.cuoi.gio@0,-.3 N8.cuoi.gio@.8 | Mười sáu cánh tay giơ lên! "Kem dừa!" "Rơi vào áo!" "*Cháu lau bằng tay áo bà!*" Bà nào cũng nhớ. Nhớ từng tí một. !!BÀ NÀO CŨNG NHỚ!
+ can | BONG.long.che | Tớ hiểu rồi. Không có bà nào giả cả. *Bà nào cũng thương tớ y như nhau.* Vậy thì sao lại phải chọn?
+ trung | BONG.hao.gio BO.vui.dt | "Bố ơi! Đổi vé! Mình *thuê cả cái xe buýt*!" Bố nhìn ví, nhìn mười sáu bà, rồi nhìn tớ. Bố rút ví ra luôn!
+ | &62(.6>1) | Xe buýt lăn bánh! Mười sáu bà ngồi mười sáu ghế, *hát quan họ bằng mười sáu bè*, trầu cau thơm lừng cả đường làng! ~BAT-055@.3
+BBC-034 rong | N8.cuoi.vo@-.8 BONG.hao.vo@0,-.2 N7.cuoi.vo@.8 *36@0,-.5/.9*1.4 | Tới hội, các bà chiếm *nguyên hàng ghế đầu*, khóc cười cùng một lúc! Đoàn chèo bảo: chưa bao giờ diễn mà sướng thế!
+ can | N7.long.gio | Ông ngoại cầm mười sáu cái kẹo lạc, chia từng bà: "Bà này của tôi... *bà này cũng của tôi*..."
+ | BI.cuoi.om | Bi thì ngủ gật, đầu gối lên bà này, *chân gác lên bà kia*, tay còn nắm vạt áo bà nữa.
+# ket
+BBC-034 trung | BONG.vui.om N8.long.om@.7 | Tan hội, trời tối. Tớ tựa đầu vào vai một bà. Chẳng biết bà nào. *Ấm y như nhau.*
+ can | N24.vui.gio | Tới giờ về, mọi người lên xe. Bác tài kéo kính râm xuống, quay lại, giọng nghe quen lắm: "Thế... *bà lái nhé*?" ~BAT-055@8
+ can! | BONG.ha.giat | "Ơ! *Bà ơ...*" Tớ bịt miệng lại! Không kịp rồi! !!LỠ MIỆNG!
+ rong | N8.nghi.gio@-.8 N8.vui.gio@0,-.3 N8.nghi.gio@.8 | Mười sáu bà cùng quay phắt lại: "*Đứa nào vừa gọi bà đấy?* Đói hả cháu?"
+# chao
+ can | BONG.vay.cuoi | Cuối tuần này bạn nhớ gọi điện cho bà nhé! Gọi *một lần* thôi cũng đủ làm bà vui cả ngày đấy!

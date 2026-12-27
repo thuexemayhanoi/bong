@@ -1,0 +1,48 @@
+tieude: Đội Mũ Trong Nhà, Bãi Biển Hiện Ra! | Bông Đại Tỷ
+tap: 61
+mota: Đội chiếc mũ rộng vành trong phòng khách là dưới vành mũ mọc ra bãi biển. Mũ rộng tới đâu, biển rộng tới đó. Mẹ thử cái mũ to nhất nhà, thế là ghế sofa trôi ra tận mép nước!
+tukhoa: bãi biển, mũ rộng vành, nghỉ hè, phòng khách, lâu đài cát
+ghim: Nếu phòng khách thành bãi biển, bạn chơi trò gì trước? 🏖️
+bia: ĐỘI MŨ RA/BÃI BIỂN!
+# mo
+BBC-014 can | BONG.ha.nhat^cam=020 | Tớ đội thử cái mũ trong phòng khách. Và bây giờ... trong dép tớ *có cát*! Trên vai tớ có con cua! !!CÓ CÁT?!
+ | &61(0>.5) | Dưới vành mũ hiện ra *nguyên một bãi biển*! Có sóng, có nắng, có cả tiếng hải âu! ~TT-092@.5:-8
+ can | BONG.hong.cuoi | Chào cả nhà, tớ là Bông! Nhà tớ có chiếc mũ đi biển rất lạ: đội trong nhà, vành mũ *rộng tới đâu, biển tới đó*.
+# vd
+BBC-014 trung | BONG.long.gio BI.vui.nhao | Tớ xoay một vòng, bãi biển cũng xoay theo. Em Bi hét lên: "*Nghỉ hè rồi!*" rồi nhảy ùm xuống... cạnh cái tivi. ~BAT-061@7
+ can | ME.nghi.hong | Mẹ từ bếp đi ra, nhìn vũng nước, nhìn cát, nhìn con sao biển đang bám trên tủ lạnh. Mẹ hỏi đúng một câu: "*Ai lau?*"
+ trung | ME.long.gio^cam=020 BONG.nguong | Nhưng rồi mẹ thấy cái mũ. Mẹ cũng thích lắm. Mẹ bảo: "Mẹ chỉ *ướm thử một tí* thôi nhé." Mẹ lấy cái mũ rộng nhất nhà.
+ rong! | ME.ha@-.5 BONG.ha.lac@.5 | *Ầm!* Sóng tràn ra tận cửa bếp! Ghế sofa trôi lềnh bềnh! Bố đang ngủ trên đó, vẫn ngủ, trôi qua trước mặt cả nhà! ~TT-092@.1:-5 !!SOFA TRÔI!
+# rac
+BBC-014 trung | BO.chan.nga BI.cuoi.vay | Bi vẫy tay: "Chào bố ạ!" Bố mở một mắt: "Ừ, *bố đi làm đây*." Rồi trôi tiếp ra hành lang.
+ | N24.vui.gio BONG.nguong | Bác tài xe buýt đi ngang cửa sổ, dừng xe lại: "Ơ, *bến phà mới* mở à cháu? Cho bác đậu nhờ tí nhé!"
+ trung | BI.long.gio^cam=049 BONG.lac | Bi ghen tị. Bi không có mũ, Bi lấy *cái ô che nắng* đội lên đầu. Mà vành ô thì... to gấp mười cái mũ!
+ can! | BONG.so.giat | Thế là *cả tủ giày thành bến thuyền*! Đôi dép của ông nhổ neo, ra khơi, không hẹn ngày về! !!DÉP RA KHƠI!
+ trung | ONG.nghi.gio BA.lac | Ông nội đứng trên bàn, chống gậy như thuyền trưởng: "Đất liền ở *hướng nhà vệ sinh*!" Bà bảo: "Ông lấy cho tôi cái rổ, có tôm kìa."
+ trung | TEO.vui.dua COM.vui.nhao | Tèo với Cốm sang chơi, mang phao vịt, mang cả khoai nướng. Tèo hỏi: "Vé vào *phòng khách* nhà cậu bao nhiêu?"
+ | COM.cuoi.gio | Cốm trải khăn, nằm lên... bàn học của tớ, đeo kính râm: "Đừng ai che *cái bóng đèn tuýp* của tớ nhé, tớ đang tắm nắng."
+ can | DUY.suy.viet | Duy đo thủy triều bằng thước kẻ: "Hai giờ nữa, nước sẽ ngập tới *kệ tivi*. Bốn giờ nữa, nhà cậu là vịnh."
+BBC-022 trung! | N20.gian.gio BONG.nguong | Kính coong! Bác bảo vệ tầng dưới: "Bông ơi! *Trần nhà bác đang có mưa*! Mà lại còn... mặn!" ~BAT-061@6 !!MƯA MẶN!
+# nguy
+BBC-014 trung! | BONG.so.gio ME.so | Tớ vội giật mũ xuống. Nhưng gió biển thổi vèo! Mũ bay, *úp lên cái đèn trần*! Vành đèn thì to nhất nhà! ~TT-092@.2:-6 !!ĐÈN ĐỘI MŨ!
+ rong | BI.roi.nhao@-.8 BONG.so@0,-.2 ME.roi.gio@.8 | Sóng dâng ngang đầu gối! Nồi cơm trôi bên trái, *mèo Mướp ngồi trong chậu* trôi bên phải, mặt rất không hài lòng! ~BAT-080@4
+ can | ME.meu | Mẹ nhìn tấm ảnh gia đình sắp ướt, nhìn sách vở của tớ nổi lên: "Biển thì đẹp... mà *nhà mình chỉ có bốn mươi mét vuông*."
+ | BI.meu.nang | Bi ôm cái cặp lên đầu: "Bài tập của em *ướt hết rồi*..." Nói thật, mặt Bi không buồn lắm.
+# nghi
+BBC-014 can+ | BONG.suy | Vành to thì biển to. Nếu bỏ mũ đi thì hết biển, tiếc lắm. Vậy nếu đội cho *một cái đầu thật nhỏ* thì sao nhỉ?
+ can | BONG.long.gio "MŨ_TÍ_HON!"@0,-.2/2.35 | Con *búp bê của Mít*! Nó có cái mũ bé bằng đồng xu!
+# giai
+ trung | BONG.hao.gio BI.vui.keo | Bi công kênh tớ lên. Tớ với tay, *gỡ mũ khỏi đèn*. Rồi hai chị em lấy gấu bông ra thử trước. Đội mũ vừa: biển bằng cái chiếu!
+ can | BONG.vui.nhat | Vẫn hơi to. Tớ đặt cái mũ bé nhất lên đầu búp bê, đặt búp bê vào *giữa cái khay*. Nín thở nào...
+ | &61(.5>.05) | Nước rút xuống ào ào! Sofa hạ cánh, bố vẫn ngủ! Cả bãi biển thu lại, *vừa khít trong cái khay trà*! ~TT-092@.3:-8 ~BAT-041@5
+ can! | BI.long.nghieng | "Chị ơi! Có *sóng bé tí*! Có cả con cua bằng hạt vừng!" !!BIỂN TRONG KHAY!
+ trung | ME.cuoi.gio^cam=018 BO.vui | Cả nhà ngồi quanh cái khay, mỗi người một cái thìa, xây lâu đài cát. Mẹ xây *cái cổng*, bố xây chỗ để bố ngủ.
+ rong | ONG.cuoi.vo@-.8 BONG.hao.vo@0,-.2 BI.nhao.cuoi@.8 *36@0,-.6/.9*1.4 | Đi biển mà không cần gói đồ, không cần đặt phòng, và *cả nhà có mặt đông đủ*. Kỳ nghỉ vui nhất năm!
+ can | BA.vui.dua | Bà thì luộc xong rổ tôm rồi. Bà bảo: "Lần sau *úp mũ lâu lâu* hơn tí nhé."
+# ket
+BBC-014 trung | ME.nghi.nghieng BONG.vui | Tối, mẹ dọn khay, rót cho mình cốc nước. Bỗng mẹ nghiêng tai: "Sao mẹ vẫn nghe... *tiếng ai rao*?"
+ can | BONG.nghi.nghieng | Leng keng, leng keng... Nhỏ lắm. Ở rất gần. Hình như ở trong... *cái cốc của mẹ*. ~BAT-049@1:-6 ~BAT-049@2:-6
+ trung! | =BDC-036@.4,.2*2.4 ME.ha.lui@-.6 | Trên mặt nước, một bác bán kem *bé bằng hạt đậu* ngoi lên, đội cái nón, lau mồ hôi! !!KEM ĐÂY!
+ can | ME.nguong.nghieng | Bác ấy nói vọng lên: "Chị ơi! Chị lấy mấy que, để *em còn kịp về* ạ?"
+# chao
+ can | BONG.vay.cuoi | Mùa hè này nhà bạn đi đâu chơi? Chưa đi thì... *đội mũ vào* xem sao! Tạm biệt cả nhà!

@@ -1,0 +1,49 @@
+tieude: Mỗi Dấu Phẩy, Cả Lớp Nghỉ Một Phút! | Bông Đại Tỷ
+tap: 63
+mota: Cứ đọc tới dấu phẩy là cả lớp được nghỉ đúng một phút. Tèo lén chèn phẩy sau từng chữ, cả lớp đá cầu xong mà câu vẫn chưa hết. Bài còn bốn trang, buổi diễn thì sắp bắt đầu!
+tukhoa: dấu phẩy, tập đọc, giờ ra chơi, lớp học vui, tiếng Việt
+ghim: Nếu được nghỉ một phút, bạn làm gì đầu tiên? ⏱️
+bia: DẤU PHẨY/ĐƯỢC NGHỈ!
+# mo
+BBC-001 trung | TEO.cuoi.gio^cam=002 BONG.ha | "Ngày xưa," *Reng!* Nghỉ một phút! "Có," *Reng!* Nghỉ một phút! Tèo mới đọc được ba chữ mà cả lớp đã đá cầu hai hiệp! ~BAT-049@1 ~BAT-049@4 !!NGHỈ NỮA?!
+ | &63(0>.6) | Cứ gặp *một cái dấu phẩy*, là chuông kêu, đồng hồ đếm ngược đúng sáu mươi giây!
+ can | BONG.hong.cuoi | Chào cả nhà, tớ là Bông! Lớp tớ có một luật rất lạ: đọc bài tới dấu phẩy, cả lớp được *nghỉ đúng một phút*.
+# vd
+BBC-001 trung | N18.vui.gio BONG.vui | Cô giáo nghĩ ra luật ấy để dạy bọn tớ *ngắt nghỉ cho đúng*. Cô bảo: "Phẩy thì nghỉ, chấm thì dừng." Cô đâu ngờ có bạn hiểu theo kiểu khác...
+ can | TEO.hao.gio | Tèo giơ tay, giơ cả hai tay: "Thưa cô, em xin *đọc bài ạ*!" Cả lớp quay lại. Tèo mà xung phong đọc bài? Có mùi lạ rồi!
+ trung | TEO.nhay.viet DUY.ha | Thì ra đêm qua Tèo lấy bút chì, thêm vào sau mỗi chữ một dấu phẩy bé xíu. *Bài hai mươi dòng, ba trăm dấu phẩy!*
+ can! | DUY.ha.gio | Duy tính nhanh: "Ba trăm phút! Đọc xong bài này là... *mười giờ đêm*!" !!300 PHÚT!
+# rac
+BBC-004 trung | TEO:22.cuoi.nhao COM.vui.nhao | "Con," Reng! Cả lớp ùa ra sân đá cầu. "Mèo," Reng! Nhảy dây. "Trèo," Reng! *Ăn kem*. Vui nhất là được nghe kể chuyện từng chữ một. ~BAT-049@1:-4
+ trung | N29.vui.dua TEO.vui | Cô bán kem kéo xe vào hẳn sân trường: "Hôm nay lớp cháu đọc bài gì mà *hay thế*?" Dạ, bài con mèo ạ. Mới tới chữ "cây".
+ | N20.nghi.gio | Bác bảo vệ đánh trống mãi không biết nên đánh *vào lớp hay ra chơi*. Bác đánh đại một bài hát.
+BBC-001 trung | THAY.nghi.gio N18.nguong | Thầy Nghiêm đi qua, thấy lớp trống trơn: "Lớp này nghỉ học à?" Cô đáp: "Dạ không, lớp đang... *giữa câu* ạ."
+ can | THAY.nghi.gai | Mười phút sau thầy quay lại. Vẫn giữa câu. Thầy đứng chờ xem con mèo *trèo cây gì*. Thầy tò mò thật.
+ trung | DUY.nghi.gio BONG.cuoi | Duy bắt đầu thấy khó chịu: "Tớ muốn biết con mèo có xuống được không! Tớ *chờ từ sáng* rồi!"
+ trung | MIT.meu.gio COM.nguong | Lớp bên cạnh cũng nghe lỏm. Em Mít mếu máo: "Anh Tèo ơi, *cho con mèo xuống đi*, nó trèo hai tiếng rồi..."
+ can | BONG.cuoi.ngoi | Còn tớ thì mải chơi quá, quên béng một chuyện. Chuyện gì nhỉ? Chuyện gì mà *cô dặn từ tuần trước*...
+ | BI.vui.nhao | Ngoài cổng, em Bi lớp dưới ghen tị lắm: "Lớp em chỉ được *dấu chấm than* thôi. Phải đứng nghiêm rồi hét!"
+# nguy
+BBC-001 can! | BONG.so.giat | Thôi chết! *Buổi diễn văn nghệ!* Lớp tớ phải lên sân khấu lúc bốn giờ! Mà luật là phải đọc hết bài mới được ra khỏi lớp! ~BAT-055@.1 !!4 GIỜ DIỄN!
+ trung | COM:021.so.gio TEO.nguong | Cốm mặc sẵn đồ múa, nhìn đồng hồ: "*Ba giờ năm mươi* rồi! Còn bốn trang nữa!" Tèo giở sách ra, tay run run.
+ trung | TEO.meu.gio^cam=002 BONG.roi | Tèo đọc thật nhanh: "Trèo cây cau," Reng! Nghỉ. "Hỏi thăm," Reng! Nghỉ! Bây giờ cả lớp ngồi im, *không ai muốn nghỉ nữa*. ~BAT-049@2:-4 ~BAT-049@5:-4
+ can | TEO.khoc | Tèo thút thít: "Tớ tưởng nghỉ nhiều thì vui... ai ngờ *chờ cũng mệt* thế này."
+ | N18.long.gio | Cô xoa đầu Tèo: "Dấu phẩy là để người nghe *kịp hiểu*, chứ không phải để người đọc kịp đi chơi, em nhé."
+# nghi
+BBC-001 can+ | BONG.suy | Trang ba là danh sách đồ trong chợ. Bầu, bí, mướp, hành, tỏi... *bốn mươi thứ, bốn mươi dấu phẩy*. Có từ nào gom hết lại được không?
+ can | BONG.long.gio "VÂN_VÂN!"@0,-.2/2.35 | Có chứ! *"Vân vân"!* Hai chữ mà chở được cả cái chợ!
+# giai
+ trung | BONG.hao.gio^cam=002 N18.vui | "Thưa cô, em xin *đọc tiếp* ạ!" Cô gật. Tớ hít một hơi, đọc: "Trong chợ có bầu và bí *vân vân* chấm!"
+ can | BONG.nghi.gio^cam=002 | Đoạn nào có phẩy của Tèo thì tớ *thổi nhẹ*, bụi bút chì bay đi. Đoạn nào phẩy thật, tớ nghỉ đúng một nhịp thở.
+ | &63(.6>.05) | Từng dấu phẩy thừa *rụng lả tả như lá me*! Đồng hồ chạy vù vù! Trang ba! Trang bốn! Dấu chấm cuối cùng! ~BAT-044@2 ~BAT-065@6
+ can! | N18.cuoi.vo | "Hết bài! *Cả lớp ra sân khấu!*" !!CHẤM HẾT!
+BBC-005 rong> | COM:021.cuoi.chay@-.9^di=.5 TEO.cuoi.chay@-1.3,-.3^di=0 MIT.cuoi.chay@-.5,-.3^di=.9 *36@0,-.6/.9*1.4 | Màn vừa kéo lên thì bọn tớ vừa tới nơi! *Đúng bốn giờ, không lệch một giây!* Cả hội trường vỗ tay rần rần! ~BAT-072@4
+ trung | DUY.long.gio TEO.cuoi | À, con mèo *xuống được rồi* nhé. Chuột đi chợ đường xa, mua mắm mua muối. Duy thở phào: "Ngủ ngon được rồi!"
+ can | TEO.vui.gat | Tèo hứa: "Từ nay tớ chỉ phẩy ở chỗ *cần thở*. Nghỉ vừa đủ thì mới vui!"
+# ket
+BBC-005 trung | N19.hao.gio BONG.vui | Kết thúc buổi diễn, thầy hiệu trưởng bước lên bục, chỉnh micro, giở tập giấy: "Thầy xin có *vài lời phát biểu*." ~BAT-048@7
+ can | BONG.nghi.nghieng | Tớ ngồi hàng đầu, liếc thấy trang giấy của thầy. Dòng thứ nhất: phẩy, phẩy, phẩy. *Cả trang toàn dấu phẩy!*
+ can! | BONG.ha.gai | Không có một dấu chấm nào! !!TOÀN PHẨY!
+ rong | TEO.nhay.ngoi@-.8 COM:021.chan.ngoi@0,-.3 DUY.nghi.ngoi@.8 | Xoạch xoạch xoạch! Cả hàng ghế đầu đồng loạt mở ghế xếp, trải chiếu, *bày bữa tối* ra. Chuẩn bị tinh thần nào! ~BAT-075@.1 ~BAT-075@.6 ~BAT-075@1.1
+# chao
+ can | BONG.vay.cuoi | Bạn ơi, phẩy, nhớ, phẩy, xem tập sau nhé, chấm! *Tạm biệt!*

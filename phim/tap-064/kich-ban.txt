@@ -1,0 +1,49 @@
+tieude: Ai Nhìn Bánh Là Được Chia Bánh! | Bông Đại Tỷ
+tap: 64
+mota: Hễ ai nói "chia đều" là đĩa bánh tự chia cho tất cả những ai đang nhìn. Hai chị em định chia đôi, mèo ngó vào thành ba, bố gọi video cho cả họ, mỗi người được đúng một hạt vừng!
+tukhoa: chia bánh, chị em, nhường nhịn, gia đình, bánh kem
+ghim: Miếng bánh cuối cùng nhà bạn thường thuộc về ai? 🍰
+bia: NHÌN BÁNH/LÀ CHIA!
+# mo
+BBC-015 can | BONG.ha.nhat^cam=039 | Đây là phần bánh của tớ. Bạn nhìn thấy không? Không thấy đúng không? Vì nó *bé bằng hạt vừng*! !!HẠT VỪNG?!
+ | &64(0>.6) | Lúc nãy nó còn là cả *một cái bánh to đùng*! Tại có quá nhiều người... nhìn nó!
+ can | BONG.hong.meu | Chào cả nhà, tớ là Bông! Nhà tớ có cái đĩa rất lạ: ai nói "chia đều", nó sẽ chia cho *tất cả những ai đang nhìn*.
+# vd
+BBC-015 trung | ME.vui.dua BI.long.nhao | Chiều nay mẹ làm bánh sô cô la. Có một cái thôi. Mẹ dặn: "Hai chị em *chia nhau nhé*, mẹ đi chợ đây."
+ trung | BONG.hao.gio BI.vui | Tớ là chị, tớ công bằng lắm. Tớ nói rất trang trọng: "*Chia đều!*" Đĩa kêu tính tong. Hai phần bằng nhau chằn chặn! ~BAT-049@7
+ can! | %1*1.7 | Khoan. *Ba phần?!* Ngoài cửa sổ có hai con mắt tròn xoe. Mèo Mướp đang... nhìn. ~BAT-080@4 !!BA PHẦN?!
+ can | %1*1.7 | Mướp thong thả đi vào, bê phần của mình đi. *Mèo không ăn bánh sô cô la.* Nó bê về, ngồi lên.
+ | BI.meu.gai | Bi nhìn theo cái mông của Mướp: "Chị ơi... phần đó giờ *mình có lấy lại không*?" Thôi em ạ.
+# rac
+BBC-015 trung | BI.gian.hong BONG.nguong | Bi bảo: "Chị gộp lại đi!" Tớ gộp. Tớ đóng cửa sổ, kéo rèm, khóa cửa. "Chia đều!" Tính tong. *Bốn phần*. Hả?! ~BAT-049@7
+ trung | ONG.vui.gio BA.vui.gio | Ông nội với bà nội đang *đứng sau lưng tớ*. "Bánh gì mà thơm thế cháu?" Ông bà nhìn. Đĩa thấy ông bà nhìn. Thế là xong.
+ trung | BO.hao.dt BONG.lac | Bố đi làm về, thấy bánh đẹp quá, rút điện thoại: "Để bố *gọi video khoe cả họ*!" Đừng bố ơi! Đừng nói cái câu...
+ can! | BO.cuoi.gio^cam=061 | "Cả nhà nhìn này! Cháu nó *chia đều* giỏi chưa!" !!THÔI XONG!
+ rong | BO.ha@-.8 BONG.khoc.gai@0,-.2 BI.ha.gai@.8 | Tính tong tính tong tính tong! Ba mươi hai cô dì chú bác, bảy em bé, *một ông xe ôm đứng phía sau* cậu Tư. Bánh vụn như cám! ~BAT-049@.1 ~BAT-049@.5 ~BAT-049@.9
+ trung | DUY.suy.viet BONG.chan | Duy sang, cân thử: "Mỗi người được *không phẩy tám gam*. Muốn no cậu phải là cháu của... chính cậu, sáu trăm lần."
+ trung | N20.nguong.vay BONG.meu | Bác bảo vệ bấm chuông trả cái hạt vừng: "Bác *đi ngang cửa sổ* thôi mà sao trong túi bác lại có bánh?"
+ can | TEO.nguong.nghieng | Tèo thò đầu qua hàng rào: "Tớ có nhìn đâu! Tớ chỉ... *ngửi* thôi!" Đĩa kêu tính tong. Nó tính cả ngửi. ~BAT-049@7
+ | COM.nghi.gio | Cốm góp ý: "Hay cậu gọi nó là *đĩa rau luộc*? Chắc không ai nhìn đâu." Bọn tớ thử rồi. Ông bà vẫn nhìn.
+# nguy
+BBC-015 trung | BI.khoc.nga BONG.meu | Bi nhìn hạt bánh của mình, môi run run. Cả tuần nay Bi *ngoan để được ăn bánh* đấy. Bi còn tự đánh răng nữa.
+ | ME.nghi.gai | Mẹ gọi về hỏi: "Bánh ngon không con?" Tớ đáp: "Dạ... *cả họ mình* khen ngon ạ."
+ can | BONG.gian.hong | Tớ xót em, mà tớ cũng tức: "Tại em ồn ào nên ai cũng ra nhìn!" Bi cãi: "*Tại chị nói to!*"
+ can! | BI.khoc | "Chị lúc nào cũng *giành phần hơn*!" Bi quay mặt vào tường. Bếp im phăng phắc. !!CÃI NHAU RỒI!
+# nghi
+BBC-015 can+ | BONG.suy | Đĩa chia theo con mắt. Càng nhiều người dòm vào miếng bánh, *miếng bánh càng bé*. Vậy nếu không ai nhìn thì sao?
+ can | BONG.long.gio "NHẮM_MẮT!"@0,-.2/2.35 | *Cả nhà nhắm mắt lại!*
+# giai
+ trung | BONG.hao.gio ONG.vui BO.nguong@.9,-.3 | Tớ xin ông, bà, bố, cả cậu Tư trong điện thoại: "Mọi người nhắm mắt *mười giây* thôi ạ!" Ai cũng nhắm. Mướp thì phải lấy khăn che.
+ | &64(.6>.1) | Vụn bánh chạy về giữa đĩa, *dính lại, phồng lên*, thành cái bánh tròn trịa như cũ! ~BAT-042@3
+ trung | BONG.vui.cat BI.nghi | Tớ mở mắt ra trước, cắt sẵn hai miếng. Một miếng to, một miếng nhỏ. Tớ nhìn sang Bi. Bi vẫn *nhắm tịt mắt*.
+ can | BONG.nghi.nghieng | Tớ hỏi khẽ: "Bi, sao em không mở mắt?" Bi lí nhí: "Em nhắm để *chị được phần to hơn*..."
+ can! | BONG.khoc.om | Trời ơi. Tớ thấy sống mũi cay cay. Tớ đặt ngay *miếng to nhất* vào tay em. !!MIẾNG TO!
+ trung | BI.long.om BONG.cuoi | Bi mở mắt ra: "Ơ, chị *cắt nhầm* rồi!" "Không nhầm đâu. Hôm nay chị thích miếng nhỏ, vì nó *xinh hơn*."
+ rong | ONG.vo.cuoi@-.8 BONG.hao.om@0,-.2 BI.nhao.cuoi@.8 *36@0,-.6/.9*1.4 | Cả nhà mở mắt, vỗ tay! Bà mang thêm chè ra: "Hai đứa *nhường nhau* thế này, bà thưởng thêm!"
+# ket
+BBC-015 trung | BONG.vui BI.vui.gio | Vẫn còn một góc bánh nhỏ trên đĩa. Bi hào hứng: "Chị ơi, cái này mình lại *chia đều* nhé!" ~BAT-049@7
+ can | BONG.cuoi.gat | Ừ! Bây giờ trong bếp chỉ còn hai chị em. Không ai nhìn. *An toàn tuyệt đối.* Phải không nhỉ?
+ can! | BI.ha.lui | Tính tong tính tong tính tong tính tong! Trên áo mới của Bi có in họa tiết... *một nghìn con mắt*! Chúng nó vừa mở ra! !!1000 CON MẮT!
+ trung | BONG.nguong.nhat^cam=018 BI.nguong.nhat^cam=018 | Hai chị em nhìn nhau. Không nói gì. Lặng lẽ đi lấy hai cái thìa, *xúc vụn*.
+# chao
+ can | BONG.vay.cuoi | Bạn có đang nhìn đĩa bánh của Bông không đấy? Nhìn rồi thì... *phần của bạn đây*! Tạm biệt nhé!

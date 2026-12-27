@@ -1,0 +1,48 @@
+tieude: Giẫm Vào Vệt Ốc Sên, Chạy Mà Như Bò! | Hoạt Hình Hài
+tap: 65
+mota: Ốc sên bò tới đâu, trên vệt bóng ấy mọi thứ đều chậm như ốc. Bông chạy tiếp sức mà nửa phút mới chớp xong một mắt, trọng tài phồng má mãi chưa thổi được còi. Làm sao để thắng?
+tukhoa: ốc sên, chạy tiếp sức, chậm mà chắc, luyện tập, hội thao
+ghim: Việc gì bạn muốn làm thật CHẬM? 🐌
+bia: CHẬM NHƯ/ỐC SÊN!
+# mo
+BBC-008 can | BONG:013.ha.chay | Bạn thấy tớ đang chạy không? Đang chạy hết tốc lực đấy! Tớ bắt đầu bước này từ... *hai phút trước*! !!2 PHÚT 1 BƯỚC!
+ | &65(0>.6) | Tại *cái vệt bóng loáng* này! Ốc sên vừa bò qua, ai giẫm vào cũng chậm như bạn ấy!
+ can | BONG:013.hong.cuoi | Chào cả nhà, tớ là Bông! Sân vận động phố tớ có một luật kỳ lạ: chỗ nào ốc sên đi qua, chỗ đó *cái gì cũng chậm lại*.
+# vd
+BBC-008 trung | %8@.6*1.6 BONG:013.vui@-.6 | Đây là bác ốc sên. Bác tự nhận là *huấn luyện viên*, đeo cái còi bé bằng hạt gạo. Bác bảo: "Các cháu cứ từ từ."
+ trung | COM:thao.vui.gio TEO:22.hao | Hôm nay thi chạy tiếp sức. Đội tớ có Tèo, Cốm, Duy với tớ. Bốn đứa tập mãi mà lần nào *trao gậy cũng rơi*.
+ trung | BONG:013.vui.hong N27.coi.gio@.8 | Tớ đứng vào vạch. Sẵn sàng! Chân tớ đặt lên một chỗ trơn trơn, bóng bóng... Và thế giới bắt đầu... *châm... chậm... lại*.
+ can! | BONG:013.ha | Tớ định chớp mắt. *Nửa phút sau* mới chớp xong. Con muỗi bay qua mũi tớ, tớ đếm được cả số cánh của nó! !!CHỚP CHƯA XONG!
+ | BONG:013.nghi.nghieng | Trong lúc chờ mắt mở ra, tớ kịp nghĩ xem tối nay ăn gì, *nhớ lại cả ngày hôm qua*, và đặt tên cho con muỗi là Tùng.
+# rac
+BBC-008 can | N27.nghi.coi | Trọng tài cũng đứng trúng vệt ốc. Ông phồng má định thổi còi. Má phồng... phồng... *phồng mãi*. Còi vẫn chưa kêu.
+ trung | TEO:22.roi.gio COM:thao.nghi | Tèo thì vừa mở miệng ngáp. Cốm đi mua nước, uống xong, rửa cốc, quay lại, Tèo *vẫn đang ngáp*. Mới tới khúc giữa.
+ trung | ONG.vui.ngoi^cam=030 BA.nghi | Ông nội tớ lại mê chỗ ấy lắm. Ông mang chén trà ra ngồi: "Trà này *nóng được cả buổi chiều*. Quá tốt!"
+ can | DUY:thao.suy.viet | Duy đo: "Trên vệt ốc, một giây dài bằng *hai mươi giây*. Vậy nếu tớ làm bài kiểm tra ở đây..." Duy ơi, đừng nghĩ nữa.
+ trung | BI.vui.nhao BONG:013.nghi@.8 | Em Bi thì ăn kem ở đấy. Kem không chảy! Bi liếm một cái, *vị ngọt kéo dài bốn phút*. Bi xin bác ốc làm bạn thân.
+ | COM:thao.nguong.gio | Cốm thử hát một câu ở đó. Nốt cao nhất ngân từ *lúc nắng tới lúc mát*. Hàng xóm tưởng có đoàn tàu đi qua.
+ trung! | N14.cuoi.chay@-.8^di=.8 BONG:013.so@.5 | Nhưng đội bạn thì đứng ở chỗ khô! Họ chạy *vèo vèo*, tập ba vòng rồi, còn đội tớ vẫn đang nhấc cái chân đầu tiên! ~BAT-029@3 !!ĐỘI BẠN VÈO VÈO!
+ can | COM:thao.meu.gio | Cốm lo lắng: "Bông ơi, cứ thế này thì *tới Tết* mình mới về đích..."
+ | THAY.nghi.vay | Thầy Nghiêm đứng nhầm chỗ, vẫy tay chào cả lớp. Bọn tớ chào lại, về nhà ăn cơm, *sáng hôm sau đi học*, thầy vừa hạ tay xuống.
+# nguy
+BBC-008 trung! | %8@.4*1.6 BONG:013.so.gio@-.6 | Mà bác ốc thì vẫn bò! Bác bò vòng quanh sân. Vệt bóng *dài ra từng tí*, sắp phủ kín đường đua! !!SẮP KÍN SÂN!
+ can | TEO:22.gian.gio | Tèo ngáp xong rồi, tức mình: "Hay *nhấc bác ấy ra chỗ khác* đi!" Bác ốc nghe thấy, thụt đầu vào vỏ, buồn xo.
+ | BI.gian.hong | Em Bi dang tay chắn trước mặt bác: "Không ai được nhấc! Bác ấy là *bạn thân bốn phút* của em!"
+ trung | %8@.05*1.4 | "Bác chỉ thấy các cháu *trao gậy vội quá*, cứ rơi hoài. Bác muốn giúp thôi mà..."
+# nghi
+BBC-008 can+ | BONG:013.suy | Rơi gậy vì *vội*. Mà ở đây thì muốn vội cũng không được... Khoan đã! Ở đây mình nhìn rõ từng ngón tay một!
+ can | BONG:013.long.gio "TẬP_CHẬM!"@0,-.2/2.35 | *Tập ở chỗ chậm! Chạy ở chỗ khô!*
+# giai
+ trung | BONG:013.hao.gio COM:thao.vui.dua | Bọn tớ bước vào vệt ốc, tập trao gậy. Tay tớ mở ra... từ từ. Gậy của Cốm đưa tới... từ từ. Thấy rõ luôn: *tớ nắm quá sớm*!
+ trung | %8@.05*1.4 | Bác ốc ló ra, chỉ đạo: "Chờ gậy chạm lòng tay... *rồi hãy nắm*. Đúng rồi. Lại nào. Lần nữa." Hai mươi lần. Không rơi lần nào!
+ | &65(.6>.05) | Tới giờ thi! Bọn tớ nhảy lò cò qua các *khoảng khô*, như chơi ô ăn quan! Chân chạm đất khô: vèo! ~BAT-028@3 ~BAT-029@5
+ trung> | TEO:22.nghi.chay@-.9^di=.3 BONG:013.vui.chay@.2^di=1 | Tèo chạy tới, đưa gậy... chạm lòng tay... *nắm*! Chắc như đinh đóng cột! Cả đội không rơi một lần nào!
+ can! | COM:thao.cuoi.nhao | "Về đích! *Đội mình về đích rồi!*" !!VỀ ĐÍCH!
+ rong | TEO:22.nhao.cuoi@-.8 BONG:013.hao.vo@0,-.2 DUY:thao.nhao.cuoi@.8 *36@0,-.5/.9*1.4 | Bọn tớ công kênh bác ốc lên! Bác bảo: "Chậm... để *sau này nhanh*." Bác nói câu ấy mất ba phút, mà ai cũng đứng nghe hết.
+# ket
+BBC-008 trung | N14.vui.vay BONG:013.vui.vay | Hai đội bắt tay nhau, uống nước, chụp ảnh, thay quần áo xong xuôi, chuẩn bị ra về.
+ can! | BONG:013.ha.giat | *TUÝÝÝT!* Cả sân giật bắn mình! Cái gì thế? !!TUÝT!
+ trung | N27.hao.coi BONG:013.nghi@.8 | Là trọng tài! Ông vẫn đứng trên vệt ốc. Má ông vừa mới xẹp xuống. *Còi xuất phát*, bây giờ mới kêu! ~BAT-058@.3
+ can | N27.hao.gio | Ông dõng dạc phất cờ: "Các vận động viên... *CHẠY!*"
+# chao
+ can | BONG:013.vay.cuoi | Tạm biệt bạn nhé! Lần sau Bông xin *đứng ở chỗ khô*. Còn bạn, có việc gì làm chậm lại thì hay hơn không?
