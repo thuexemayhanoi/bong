@@ -1,0 +1,50 @@
+tieude: Ông Nội Có Phụ Đề! Ông Nói Một Đằng, Chữ Chạy Một Nẻo | Hoạt Hình Hài
+tap: 2
+mota: Hễ ông nội đeo kính lên là dưới chân ông hiện phụ đề, mà phụ đề lại do bà dịch! Ông bảo "Ông no rồi", chữ chạy "Cất cho ông hai cái bánh". Bông muốn làm tiệc bất ngờ cho bà thì phải giấu thế nào đây?
+tukhoa: ông nội bà nội, phụ đề hài hước, tiệc bất ngờ cho bà, gia đình vui vẻ
+ghim: Nếu ông bà nhà bạn có phụ đề, câu nào sẽ hiện ra nhiều nhất? 😂
+bia: ÔNG NỘI/CÓ PHỤ ĐỀ!
+# mo
+BBC-019 can+ | ONG.vui.lac | Ông nội tớ vừa bảo: "Ông no rồi." Thế mà dưới chân ông hiện ra dòng chữ: "*Cất cho ông hai cái bánh*"! !!PHỤ ĐỀ?
+ | &2(0>.35) | Thật đấy! Phụ đề hẳn hoi, chữ vàng, chạy ngang như trên *phim nước ngoài*!
+ | BONG.hong.cuoi | Chào cả nhà, tớ là Bông! Nhà ông bà tớ có một luật rất lạ: hễ ông *đeo kính* vào, là câu nào của ông cũng có phụ đề. Mà phụ đề ấy lại do *bà tớ dịch*.
+ | BA.dt.vui ONG.roi | Bà ngồi góc nhà, tay gõ gõ như đánh máy. Ông nói tới đâu, bà *dịch* tới đó. Dịch thật hơn cả lời ông nói!
+# vd
+ | ONG.hong BONG.nghieng | Tớ hỏi: "Ông ơi, sinh nhật ông thích quà gì?" Ông xua tay: "Ôi dào, *không cần quà*!"
+ | ONG.nguong.gai "GIÀY_CỠ_41_NHÉ"@0,.3/.4 | Phụ đề chạy ngay: "*Giày cỡ bốn mươi mốt*. Màu nâu. Đừng mua màu đen."
+ can | ONG.ha.giat | Ông cúi xuống nhìn dòng chữ, mặt đỏ như gấc. Ông bảo: "Bà dịch sai rồi!" Phụ đề chạy tiếp: "Bà dịch *đúng lắm*." !!ĐÚNG LẮM
+BBC-020 rong | N22.hong.cuoi@.6 ONG.gat@-.6 | Bác hàng xóm sang chơi, khoe chậu cây mới. Ông gật gù: "Cây của bác *đẹp quá*!"
+ can | N22.ha "THUA_CÂY_NHÀ_TÔI"@0,.2/.5 | Phụ đề chạy: "Còn *thua xa* cây nhà tôi." Bác hàng xóm đọc xong, ôm chậu cây đi về luôn.
+ | ONG.meu BONG.che | Ông than: "Từ ngày có phụ đề, ông *mất ba người bạn* rồi đấy cháu ạ!"
+# rac
+BBC-019 | BONG.thi.long ONG.vui | Chuyện chỉ thật sự rắc rối khi tớ nhớ ra: *mai là sinh nhật bà*! Tớ muốn làm một bữa tiệc bất ngờ, mà phải rủ ông cùng làm.
+ can | BONG.thi | Tớ ghé tai ông thì thầm: "Ông ơi, mình làm bánh, thắp nến, rồi nấp sau rèm hù bà nhé! *Bí mật* đấy!"
+ | ONG.cuoi.gat | Ông thích quá, gật đầu lia lịa: "Được! *Bí mật nhé*!"
+ can! | BA.nghi.dt | Thôi chết. Ông vừa nói mà! Ở góc nhà, bà ngẩng lên, tay gõ *nhanh gấp đôi*. ~BAT-049@.5 ~BAT-049@1.1
+ | &2(.6>1) | Phụ đề hiện ra to đùng: "Bí mật gì thế? *Bà nghe hết rồi*." !!LỘ RỒI!
+ | ONG.so.lac BONG.lac | Ông cuống lên chữa: "Không có gì! Không có bánh, không có nến, *không có nấp sau rèm* đâu!"
+ can | BONG.chan | Ông ơi là ông. Ông vừa đọc *nguyên cái kế hoạch* ra rồi!
+ | BONG.gio ONG.giat | Tớ bảo ông tháo kính ra. Ông tháo kính, phụ đề tắt phụt. Nhưng ông lại đi thẳng vào... *cái tủ lạnh*. Cộp! ~BAT-032@5
+ can | ONG.nga.meu | Không kính thì ông không thấy đường. Có kính thì cả nhà *thấy hết bí mật*. Làm sao bây giờ?
+# nguy
+BBC-015 trung | BO.om.so BONG.chay | Chiều hôm sau, bố mang bánh kem về. Mẹ giấu nến trong nồi cơm. Còn đúng *mười phút* nữa là bà đi chợ về! ~BAT-058@.2
+ | ONG.so.gio "NẾN_Ở_TRONG_NỒI"@0,.2/.5 | Ông đeo kính vào, hỏi nhỏ: "Nến đâu?" Phụ đề hiện trên tường, *to bằng cái chiếu*, đứng ngoài ngõ cũng đọc được!
+ can | BONG.ha.giat | Tớ lấy chăn trùm lên chữ. Chữ *chui ra ngoài chăn*. Tớ lấy chổi quét chữ. Chữ nhảy lên nóc tủ!
+# nghi
+ can+ | BONG.suy | Tớ ngồi bệt xuống, nghĩ mãi. Ông *nói* thì có phụ đề. Vậy nếu ông... *không nói* thì sao nhỉ?
+ can | BONG.long.gio "KỊCH_CÂM!"@0,-.2/2.35 | Đúng rồi! *Kịch câm!*
+# giai
+ | ONG.suy BONG.hao.gio | Tớ dặn ông: "Từ giờ ông đừng nói câu nào hết. Muốn gì, ông cứ *lấy tay chỉ*!"
+BBC-019 trung | ONG.chi.vui =BDC-039@.75,.1*1.6 | Ông chỉ cái bánh, tớ bê bánh lên bàn. Ông chỉ cây nến, bố cắm nến. Ông chỉ cái cửa, mẹ chạy ra *canh bà*.
+ can | ONG.mua.cuoi | Ông hăng quá, múa luôn một đoạn. Cả nhà tưởng ông *bị kiến đốt*. ~TT-114
+ rong | BA.om.nghi | Bà về tới sân, xách giỏ rau, nhìn quanh. Nhà im thin thít. Bà nhìn xuống dưới chân ông: *không có chữ nào* cả.
+ can | BA.vui.dt | Bà tủm tỉm cười. Lần đầu tiên trong đời, phụ đề của ông *trống trơn*.
+ rong! | BONG.nhao.cuoi@-.75 ONG.vo.cuoi@0,-.3 BO.vo.cuoi@.75 *36@0,-.5/.9*1.6 | Bà vừa mở cửa, cả nhà ùa ra: "*Chúc mừng sinh nhật bà!*" !!BẤT NGỜ!
+ | BA.khoc.om ONG.nguong | Bà ôm chầm lấy ông, mắt rưng rưng. Ông xúc động quá, quên mất kịch câm, nói luôn: "Bà già rồi, *sinh nhật gì mà bày vẽ*!"
+ can | ONG.nguong "NĂM_NÀO_CŨNG_LÀM_NHÉ"@0,.3/.45 | Phụ đề chạy, lần này chữ màu hồng: "*Năm nào cũng làm nhé.*" Cả nhà cười ồ.
+# ket
+ | BA.nghi.chi BONG.nguong | Tớ hỏi: "Bà có bất ngờ không ạ?" Bà bảo: "Bất ngờ chứ!" Rồi bà *chỉ xuống sàn*.
+ can! | BONG.ha.giat | Tớ nhìn xuống. Ở đó vẫn còn một dòng chữ nhỏ xíu, bà gõ từ lúc nào: "*Nhạc nền hồi hộp. Hai ông cháu đang nấp sau rèm.*" !!BÀ BIẾT HẾT!
+ | BA.cuoi.che ONG.chan | Trời ơi! Bà biết từ đầu, mà vẫn giả vờ. Bà mới là *diễn viên giỏi nhất* nhà!
+# chao
+BBC-019 can | BONG.vay.cuoi | Còn bạn, nếu câu nào bạn nói cũng có phụ đề, thì bạn sợ nhất câu nào bị dịch ra? Kể cho Bông nghe nhé! Phụ đề: "*Nhớ xem tập sau!*"

@@ -32,7 +32,7 @@ def mon(t):
         o['f'][a] = v if a in ('m2', 'd2', 'cam') or v is True else float(v)
     con = re.sub(r'\^[^@^]+', '', con); u = re.search(r'\((-?[\d.]+)(?:>(-?[\d.]+))?\)', con)
     if u: o['u'] = [float(u[1]), float(u[2] or u[1])]; con = con.replace(u[0], '')
-    v = re.search(r'@(-?[\d.]*)(?:,(-?[\d.]*))?(?:,(-?[\d.]+))?', con)
+    v = re.search(r'@(-?(?:\d+(?:\.\d+)?|\.\d+))?(?:,(-?(?:\d+(?:\.\d+)?|\.\d+))?)?(?:,(-?(?:\d+(?:\.\d+)?|\.\d+)))?', con)
     if v: o['x'], o['z'], o['r'] = float(v[1] or 0), float(v[2] or 0), float(v[3]) if v[3] else None; con = con.replace(v[0], '')
     for k, c in (('k', r'\*([\d.]+)'), ('y', r'/(-?[\d.]+)')):
         q = re.search(c, con)

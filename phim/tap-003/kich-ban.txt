@@ -1,0 +1,47 @@
+tieude: Thầy Gọi Nhầm Tên Cái Bàn, Cả Lớp Hóa Tượng! | Bông Đại Tỷ
+tap: 3
+mota: Ở lớp Bông, ai được điểm danh mới cử động được. Hôm nay thầy cầm nhầm sổ kiểm kê, thế là ba mươi cái bàn đứng dậy, quạt trần giơ tay, còn cả lớp ngồi im như ảnh thẻ!
+tukhoa: điểm danh lớp học, thầy giáo hài hước, bàn ghế biết đi, chuyện học đường, lớp trưởng
+ghim: Lớp bạn mà có luật này thì ai sẽ là người không bao giờ muốn được gọi tên? 😆
+bia: CẢ LỚP/HÓA TƯỢNG!
+# mo
+BBC-001 can! | BONG.ha.giat | Suỵt! Cả lớp tớ vừa *hóa tượng*, còn cái bàn thì vừa giơ tay nói: "Có ạ!" !!BÀN BIẾT NÓI?
+ | &3(0>.6) | Bàn đứng dậy, ghế đứng dậy, *quạt trần cũng giơ cánh*! Chỉ có học sinh là ngồi im như ảnh thẻ.
+ | BONG.hong.cuoi | Chào cả nhà, tớ là Bông! Lớp tớ có một luật rất lạ: sáng nào cũng vậy, ai được thầy *điểm danh* thì người đó mới cử động được.
+ | TEO.thuong.ngoi DUY.thuong.ngoi | Chưa được gọi tên thì cứ ngồi đơ ra đó. Ngứa mũi cũng chịu. Có hôm Tèo bị con ruồi đậu lên trán *suốt năm phút*, mà chỉ biết liếc!
+# vd
+BBC-001 trung+ | THAY.hong.vui | Sáng nay thầy Nghiêm bước vào, tay cầm quyển sổ dày cộp. Thầy gọi: "*Nguyễn Thị Bông!*" Tớ đáp: "Có ạ!" Phù, tớ cử động được rồi!
+ can | BONG.vui.mua | Tớ vươn vai một cái, vặn cổ một cái, *gãi lưng* một cái. Sướng ơi là sướng!
+ can | THAY.nghi.gio | Thầy lật sang trang sau. Thầy đẩy kính, đọc tiếp: "Bàn Gỗ... *Số Một*." !!HẢ?
+ trung! | =BSC-001@0,0^nhay BONG.ha.giat@-.9,-.2 | Cái bàn đầu tiên giật nảy lên. Nó *đứng thẳng bằng hai chân sau*, hô dõng dạc: "Có!" ~BAT-032@.4
+ | THAY.gat | Thầy không ngẩng lên, đọc một lèo: "Bàn Gỗ Số Hai. Bàn Gỗ Số Ba. *Ghế Tựa Lung Lay*. Bảng Đen."
+ rong | =BSC-001@-.8,0^nhay =BSC-001@.8,-.2^nhay =BSC-003@0,-.7^run | Có! Có! Có! Ba mươi cái bàn xếp hàng, nhún nhảy *như tập thể dục*. Cái bảng đen vặn mình răng rắc.
+ can | =BSC-005/1.2^xoay=6 | Thầy đọc tới: "*Quạt Trần*." Quạt trần giơ một cánh lên: "Có mặt!" Rồi quay tít, vì vui quá!
+# rac
+ | TEO.thuong.ngoi COM.thuong.ngoi@.5 MIT.thuong.ngoi@-.9 | Còn cả lớp thì ngồi *im phăng phắc*. Mười, hai mươi, ba mươi chín cái miệng mím chặt. Chỉ có bảy mươi tám con mắt đảo lia lịa.
+ can! | BONG.ha.chi | Tớ nhìn quyển sổ trong tay thầy. Trời đất! Đó đâu phải sổ điểm danh. Đó là *sổ kiểm kê tài sản*! !!NHẦM SỔ!
+ | THAY.roi BONG.gio | Tớ giơ tay: "Thưa thầy..." Nhưng thầy bảo: "Bông trật tự! Để thầy điểm danh nốt *bạn Thùng Rác*."
+ rong | =BSC-001@-.7^di=.7 =BSC-001@.9,-.4^di=-.5 THAY@0,-.8.ha | Bàn ghế được đà quậy tưng bừng. Hai cái bàn rủ nhau *đuổi bắt*. Ghế tựa trèo lên bục giảng. Viên phấn tự viết lên bảng: "Hôm nay nghỉ!" ~BAT-075@.3
+ can | TEO.thuong "CỨU!"@0,-.2/2.2 | Tội nghiệp Tèo! Cái bàn của Tèo chạy mất, mà Tèo thì đang gục đầu ngủ trên đó. Thế là Tèo *gục đầu trên không khí*.
+ | DUY.thuong BONG.che.cuoi | Còn Duy thì hóa tượng đúng lúc đang ngáp, miệng há to như *cái hang*. Tớ phải lấy vở che lại, kẻo ruồi bay vào.
+# nguy
+BBC-007 rong! | =BSC-001@-1^di=1.1 =BSC-001@-1.5,-.4^di=.5 | Rầm rầm rầm! Bàn ghế kéo nhau ra hành lang, đòi *đi ăn sáng*! Mà chỉ còn mười phút nữa là thầy hiệu trưởng sang dự giờ! ~BAT-034@.3 !!CHẠY MẤT!
+ | N19.vui.di@-.9^di=.4 | Tớ ngó ra, thấy thầy hiệu trưởng đang đi tới thật. *Lớp thì toàn tượng, bàn thì đi ăn sáng*. Phen này lớp tớ đứng chót trường!
+# nghi
+BBC-001 can+ | BONG.suy | Bình tĩnh nào Bông ơi. Bàn chạy được vì *được gọi tên*. Các bạn ngồi im vì chưa được gọi. Vậy chỉ cần đọc đúng sổ là xong!
+ can | BONG.long.gio^cam=002 | Tớ là người duy nhất trong lớp nhúc nhích được. Tớ lao tới tủ, lục tung lên. Đây rồi, *sổ điểm danh* đây rồi!
+# giai
+ | THAY.nguong.gai BONG.dua.vui | Tớ đưa sổ cho thầy. Thầy nhìn bìa sổ, nhìn cái bàn đang trèo cửa sổ, rồi đỏ mặt: "À... thảo nào sáng nay lớp *đi học đủ thế*."
+ | TEO.cuoi.nhao COM.cuoi.nhao | Thầy đọc thật to: "Trần Văn Tèo!" "Có!" "Lê Thị Cốm!" "Có!" Cứ một tiếng "có" là *một bạn sống lại*. ~BAT-023@2 ~BAT-023@4
+ rong | =BSC-001@-.7 =BSC-001@.7 | Còn bàn ghế nghe gọi tên người khác thì xìu dần, xìu dần, rồi *ngoan ngoãn đứng yên*. Riêng cái quạt trần phải dỗ mãi mới chịu hạ cánh.
+ | THAY.vui BONG.vui | Thầy gấp sổ: "Đủ rồi! Cả lớp ngồi!" Nhưng tớ nhìn về góc cuối lớp. Vẫn còn một bạn *ngồi im thin thít*.
+ can | N13.thuong.ngoi | Đó là bạn mới, vừa chuyển đến sáng nay. Tên bạn *chưa có trong sổ*. Bạn cứ ngồi đó, mắt rơm rớm, mà chẳng ai để ý.
+ | BONG.vui.chi N13.thuong | Tớ chạy lại đọc bảng tên trên áo bạn, rồi hô thật to: "*Phạm Gia An*! Mời bạn làm lớp trưởng tạm quyền ngày hôm nay!"
+ rong | N13.cuoi.nhao@0 TEO.vo.cuoi@-.8,-.3 COM.vo.cuoi@.8,-.3 *36@0,-.5/.9*1.5 | An bật dậy, cười toe: "*Có mặt!*" Cả lớp vỗ tay rào rào. Hóa ra được gọi đúng tên mình, vui thế cơ đấy!
+# ket
+ | N19.vo.vui THAY.hao | Thầy hiệu trưởng bước vào, gật gù: "Lớp này *trật tự nhất trường*!" Thầy Nghiêm lau mồ hôi: "Dạ, vừa mới trật tự xong ạ."
+ can | N13.viet.nghi^cam=002 | Mọi chuyện êm đẹp. Lớp trưởng An mở sổ đầu bài, *hí hoáy ghi* cái gì đó rất nghiêm túc.
+ can! | BONG.ha.giat | Tớ ghé mắt đọc. Trong sổ ghi: "Tiết một: *Quạt Trần quay cóp suốt tiết*. Bàn Số Ba bỏ học đi ăn sáng. Đề nghị mời phụ huynh!" !!MỜI PHỤ HUYNH?
+ | THAY.gai.roi =BSC-002@.7,-.2 | Thầy Nghiêm gãi đầu: "Phụ huynh của cái bàn... thì chắc là *cái cây* ngoài sân trường nhỉ?"
+# chao
+ can | BONG.vay.cuoi | Còn bạn, sáng nay thầy cô gọi tên, bạn có hô "có" thật to không? Bông điểm danh nhé: ai xem đến đây thì ghi "*Có mặt!*" ở dưới cho Bông!
