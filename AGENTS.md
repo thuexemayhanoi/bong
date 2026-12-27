@@ -48,6 +48,6 @@
 
 1. Sửa `phim/tap-xxx/kich-ban.txt`, chạy `python3 xuong/dich.py phim/tap-xxx /tmp/t` để bắt lỗi. Ước lượng phải từ 150 đến 170 giây.
 2. Chụp thử `node xuong/quay.mjs /tmp/t --xem 1` và nhìn ảnh.
-3. Ghi số tập vào `phim/hang-doi.txt` (ví dụ `7 14 20-25`), đẩy lên nhánh `dung-phim`. Mỗi tập là một việc riêng, chạy song song tối đa 20 việc.
+3. Ghi số tập vào `phim/hang-doi.txt` (ví dụ `7 14 20-25`), đẩy lên nhánh `dung-phim`. Mỗi tập là một việc riêng, chạy song song tối đa 20 việc trên máy ARM của GitHub (đo thử: khoảng 35 phút một tập, nhanh hơn máy thường). Các repo khác cùng tài khoản dùng chung 20 suất này, nên có lúc phải xếp hàng lâu. Tập nào ngắn hơn 2:30 thì `dich.py` tự giữ cảnh cuối cho đủ.
 4. Lấy phim ở mục Artifacts của lượt chạy, giữ 5 ngày. Repo đang công khai nên artifact cũng công khai.
 5. Kiểm thời lượng, độ to −14 LUFS, bảng khung hình `bang.jpg`, rồi chép phụ đề, ảnh bìa, SEO vào thư mục tập và chạy `python3 cong-cu/bang-tap.py`.
