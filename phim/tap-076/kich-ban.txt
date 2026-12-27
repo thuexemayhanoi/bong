@@ -1,0 +1,50 @@
+tieude: Máy In 3D Hết Mực... Chiều Cao! | Bông Đại Tỷ
+tap: 76
+mota: Máy in 3D hết đúng loại mực chiều cao, in gì cũng mỏng như tờ giấy. Cốc không đựng được nước, ghế không ngồi được, mô hình trường đi thi lọt tọt qua khe cửa. Còn mười phút nữa là chấm!
+tukhoa: máy in 3D, mô hình trường học, gấp giấy, hội thi sáng tạo, thủ công
+ghim: Bạn muốn in thứ gì đầu tiên bằng máy in 3D? 🖨️
+bia: MỎNG NHƯ/TỜ GIẤY!
+# mo
+BBC-002 can | BONG.ha.nhat^cam=012 | Đây là cái cốc tớ vừa in. Đẹp chưa? Có quai, có hoa. Chỉ có điều... nó *mỏng như tờ giấy*! !!CỐC PHẲNG!
+ | &76(0>.6) | Máy hết mực rồi! Mà hết đúng một loại: *mực chiều cao*!
+ can | BONG.hong.nguong | Chào cả nhà, tớ là Bông! Phòng sáng tạo trường tớ có cái máy in rất lạ: hết mực chiều cao, là in gì ra cũng *dẹp lép*.
+# vd
+BBC-002 trung | BONG.vui.dt BI.long | Tớ bấm in cái cốc. Bíp bíp, xoẹt! Ra một tờ. Tớ rót nước vào. Nước chảy ra bàn, chảy xuống đất, chảy vào *giày của Bi*. ~BAT-049@5 ~BAT-078@6
+ can | BI.nguong.nghieng | Bi nhấc chân lên, giũ giũ: "Chị ơi, cái cốc này để uống *nước ép* hả chị?"
+ | MIT.vui.gio^cam=012 | Em Mít thì thích lắm: "Cốc này *kẹp vào sách* được này! Uống xong khỏi phải rửa!"
+ trung | BO.hao.ngoi BONG.lac | Bố ghé trường đón tớ, thấy có cái ghế mới in, màu đẹp quá. Bố nói: "Để bố *thử độ bền* cho!" Bố ngồi xuống.
+ can! | BO.ha.nga | *Bịch!* Bố ngồi luôn dưới sàn. Ghế thì vẫn đẹp, vẫn nguyên, vẫn... nằm bẹp dưới mông bố! ~BAT-031@.1 !!BỊCH!
+# rac
+BBC-002 trung | BO.nguong.gat TEO.vui | Bố xoa lưng: "*Bền thật.* Không gãy tí nào." Tèo thì in cái bánh mì kẹp thịt. Tèo cầm lên, lật qua lật lại, tìm chỗ cắn.
+ can | TEO.nghi.nhat^cam=012 | Tèo xếp ba mươi cái bánh mì mỏng chồng lên nhau: "Đây rồi! *Một miếng vừa miệng!*" Tèo lúc nào cũng có cách.
+ | BA.nghi.nhat^cam=012 | Bà nội nhờ in cái nồi. Bà cầm cái nồi phẳng, ngắm nghía, rồi *đem đi dán tường*: "Treo Tết cũng đẹp."
+ trung | COM.vui.dua^cam=012 MIT.long | Cốm in con búp bê tặng Mít. Mít mừng lắm, dựng búp bê dậy. Nó ngã. Dựng dậy. Nó ngã. Mít đắp chăn cho nó: "*Bạn mệt rồi, ngủ đi.*"
+ trung | THAY.nghi.gio BONG.nguong | Thầy Nghiêm cần cây thước mới. Thước in ra thì đúng là thước. Chỉ có điều gió thổi một cái, *thước bay lên trần*, đo luôn cái trần.
+ trung | DUY.suy.viet BONG.nghi | Duy tháo nắp máy ra xem. Bình mực chiều dài: đầy. Chiều rộng: đầy. Bình chiều cao: *khô cong*, dưới đáy còn một con kiến đang nằm bẹp dí. ~BAT-032@3
+ | BI.so.gio | Bi hốt hoảng: "Con kiến *cũng bị in* rồi hả chị?" Không, nó đang ngủ thôi.
+ can! | COM.so.gio | Cốm bỗng kêu lên: "Bông ơi! *Mô hình trường* của lớp mình... in chưa?" !!THÔI CHẾT!
+# nguy
+BBC-002 can | BONG.so.nhat^cam=012 | In rồi. Nó đây. Ngôi trường ba tầng, có cột cờ, có sân bóng. Tất cả trên *một tấm bìa phẳng lì*.
+ trung! | BONG.so.chay COM.ha.chay@.8 | Đúng lúc cô mở cửa. Gió lùa! Ngôi trường bay lên, lượn một vòng, *chui tọt qua khe cửa*! Đuổi theo mau! ~TT-092@.2:-6 !!TRƯỜNG BAY MẤT!
+ trung | N16.vui.gio BONG.meu | Vừa bắt lại được thì loa vang lên: "Hội thi mô hình bắt đầu *sau mười phút nữa*! Mời các lớp mang tác phẩm lên!" ~BAT-055@.2
+ can | COM.meu.om | Cốm nhìn sang lớp bên: "Người ta có cả *lâu đài cao một mét*. Mình thì có... một tờ rơi."
+ | DUY.meu.gai | Duy thở dài: "Nếu ban giám khảo *nhìn từ trên xuống* thì mình nhất. Nhìn từ bên cạnh thì... mình vô hình."
+# nghi
+BBC-002 can+ | BONG.suy^cam=012 | Máy chỉ in được cái phẳng. Mà phẳng thì... tờ giấy cũng phẳng, thế mà bà tớ gấp được *con hạc*, cái thuyền, cái mũ...
+ can | BONG.long.gio^cam=012 "GẤP_LÊN!"@0,-.2/2.35 | Bức tường thì cũng phẳng mà! *In từng bức tường, rồi gấp lên!*
+# giai
+ trung | BONG.hao.viet DUY.vui.gio | Tớ vẽ từng bức tường *nằm ngửa ra*. Tường trước, tường sau, mái, cầu thang gấp khúc như cái quạt. Duy tính chỗ gài mép.
+ trung | COM.vui.cat TEO.vui.nhat | Xoẹt, xoẹt, xoẹt! Máy in chạy hết công suất, *khen nó một câu* là nó chạy nhanh hơn. Cốm cắt, Tèo gấp. Không cần một giọt keo nào! ~BAT-044@1 ~BAT-044@2
+ | &76(.6>1) | Gấp lên... gài vào... *tách*! Ngôi trường đứng phắt dậy! Cao, thẳng, có cả bậc thềm! ~BAT-048@4 ~BAT-065@5
+ can! | COM.cuoi.nhao | "Nó *đứng được rồi*! Đứng một mình luôn!" !!ĐỨNG DẬY RỒI!
+BBC-005 trung | BONG.hao.dua^cam=012 N28.nghi.hong | Lên sân khấu, tớ rút từ trong vở ra một xấp bìa. Ban giám khảo nhíu mày. Tớ gẩy một cái. Phựt! *Cả ngôi trường bật lên trên tay!* ~BAT-028@7
+ rong | N28.vo.cuoi@-.8 BONG.hao.cui@0,-.2 DUY.nhao.cuoi@.8 *36@0,-.6/.9*1.4 | Cả hội trường ồ lên! Lâu đài một mét phải *bốn người khiêng*. Còn trường tớ thì... bỏ vừa cặp sách!
+ | TEO.hao.gio | Tèo ưỡn ngực: "Trường này còn *chống trộm* nữa! Hết giờ học là gấp lại, mang về nhà."
+ can | BONG.vui.gat | Hóa ra *thiếu một thứ* cũng hay. Thiếu thì mới phải nghĩ!
+# ket
+BBC-005 trung | N28.long.nghieng BONG.vui | Cô giám khảo ghé mắt nhìn từng ô cửa: "Có lớp học, có thư viện... *Thế căng tin đâu* em? Trường mà không có căng tin à?"
+ can | BONG.nguong.gai | Ơ. Căng tin. Tớ quên mất căng tin! Cả lớp nhìn nhau. Rồi cả lớp *nhìn Tèo*.
+ can! | TEO.hao.gio | Tèo thong thả rút trong ví ra một ổ bánh mì... *mỏng dính*! !!CÓ NGAY!
+ trung | TEO.vui.dua^cam=012 N28.cuoi | "Dạ thưa cô, có cả *suất ăn mang đi* ạ!"
+# chao
+ can | BONG.vay.cuoi | Bạn thử gấp một ngôi nhà từ *một tờ giấy* xem! Gấp xong nhớ để cửa cho Bông vào chơi nhé!

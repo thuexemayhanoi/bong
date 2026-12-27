@@ -1,0 +1,48 @@
+tieude: Treo Biển "Đang Sửa", Ngai Vàng Bay Tới! | Hoạt Hình Hài
+tap: 79
+mota: Đồ nào bị treo biển "Đang sửa" sẽ nhường chỗ cho món cùng loại gần nhất. Cầu gỗ hỏng thì cầu đồ chơi thế chỗ, cổng làng hỏng thì gọi cổng chuồng gà. Cả làng phải bò mà đi!
+tukhoa: cầu gỗ, làng quê, thợ sửa, biển báo, làng xóm
+ghim: Bạn muốn treo biển ĐANG SỬA lên cái gì? 🔧
+bia: ĐANG SỬA/MỜI ĐỒ KHÁC!
+# mo
+BBC-036 trung | ONG.ha.gio BONG.ha | Cả làng đang đứng chờ qua cầu. Mà cái cầu thì... *dài đúng một gang tay*! Nó là cầu của xe đồ chơi! !!CẦU GÌ ĐÂY?
+ | &79(0>.6) | Tại tấm biển này! Ai treo chữ "*Đang sửa*" lên, nó gọi ngay một món khác tới thế chỗ!
+ can | BONG.hong.nguong | Chào cả nhà, tớ là Bông! Làng tớ có tấm biển rất lạ: treo lên đồ hỏng, nó gọi *món cùng loại gần nhất* tới thay.
+# vd
+BBC-036 trung | N31.nghi.gio BONG.vui | Sáng nay cây cầu gỗ gãy một tấm ván. Bác thợ treo biển: "Đang sửa". Phụt! Cầu gỗ bay đi, *cầu đồ chơi của Bi* bay tới. Vừa khít... con kiến. ~BAT-039@6
+ can | BI.long.nhao | Bi mừng lắm: "Cầu của em *được đi làm* rồi!" Bi đứng đó soát vé. Vé dành cho kiến, một hạt đường.
+ trung | N24.gian.gio N31.nguong | Bác tài xe buýt phanh kít lại: "Tôi có *hai mươi hành khách*!" Bác thợ gãi đầu: "Bác thử... gấp xe lại xem?" ~BAT-055@.4
+ | DUY.suy.gio | Duy đo: "Cầu mới chịu được *tối đa hai con ốc sên*. Với điều kiện là hai bạn ấy đi so le."
+ trung! | N31.gio.nghi BONG.lac | Bác thợ bảo: "Để tôi đi lấy đồ nghề ở cổng làng." Cổng làng thì cũng long một viên gạch. Bác tiện tay... *treo biển lên cổng*. !!THÊM CÁI NỮA?!
+# rac
+PX-4 trung | N20.ha.cui ONG.meu.nghieng | Phụt! Cổng làng nhường chỗ cho... *cổng chuồng gà*! Cao tới đầu gối. Cả làng muốn về nhà phải bò. Các cụ bò trước, thanh niên bò sau. ~BAT-039@.1
+ can | %9*1.8 | Mấy bà gà mái đứng hai bên, *kiểm tra từng người*. Ai không có mào thì phải giải thích. ~BAT-084@2
+ | TEO.nguong.gai | Tới lượt Tèo thì... kẹt. *Đầu ở trong làng, mông ở ngoài làng*. Tèo hỏi: "Thế này thì tính là về chưa ạ?"
+ trung | BA.nghi.gio ME.nguong | Bà nội xách làn cá, chui qua, đứng dậy, phủi áo: "Tôi *gả về làng này* năm mươi năm, chưa bao giờ phải cúi thấp thế."
+ trung | THAY.nghi.di@-.6^di=0 BONG.chan@.7 | Thầy Nghiêm thì không chịu bò. Thầy đi *vòng quanh làng*. Tối thầy mới tới nơi, vẫn rất thẳng lưng.
+ trung | N22.gian.gio BONG.nguong | Bác bán phở có cái nồi thủng đáy, cũng xin tấm biển. Phụt! Nồi phở đi, *cái ấm trà* tới. Hôm ấy ai ăn phở cũng phải... rót.
+ can | TEO.vui.gio^cam=031 | Tèo giơ bát: "Bác *rót cho cháu* bát tái nạm!"
+ trung! | DUY.so.viet BONG.so | Duy hốt hoảng: "Khoan! Món được gọi đi thì *chỗ của nó cũng trống*! Rồi chỗ ấy lại gọi món khác! Cứ thế thì..." ~BAT-039@7 !!DÂY CHUYỀN!
+# nguy
+PX-4 rong! | N21.ha.gio@-.8 COM.ha.gai@0,-.3 N20.so.gio@.8 | Đúng thế thật! Chuồng gà mất cổng, nó gọi *cửa tủ lạnh*! Tủ lạnh gọi nắp hộp cơm! Hộp cơm gọi mũ bảo hiểm! Loạn cả làng! ~BAT-039@3 ~BAT-039@4 ~BAT-039@5
+ can | N31.khoc.gai | Bác thợ ôm đầu: "Tôi chỉ có *hai cái tay*! Mà bây giờ có bốn mươi chỗ gọi tôi!"
+ can | ONG.nguong.gio | Bên kia sông, một cụ già đứng chờ: "Cháu ơi, *thuốc của bà nhà ông* ở bên ấy..."
+ | COM.meu.gio | Cốm nhìn dòng sông, nhìn cây cầu bé xíu: "Mình *không để ông cụ chờ* được đâu Bông ơi."
+# nghi
+BBC-036 can+ | BONG.suy | Tấm biển chỉ gọi *món gần nhất*, chứ không xem món ấy có vừa không. Vậy nếu mình để sẵn món vừa ở ngay bên cạnh thì sao?
+ can | BONG.long.gio^cam=007 "ĐỂ_SẴN_ĐỒ_VỪA!"@0,-.2/2.35 | Phải chuẩn bị *đồ thay thế trước*, rồi mới treo biển!
+# giai
+ trung | BONG.hao.viet N20.vui.gio | Việc đầu tiên: gỡ hết biển treo bừa. Phụt phụt phụt! *Đồ ai về nhà nấy.* Mũ bảo hiểm về đầu, nắp hộp cơm về hộp. ~BAT-039@5
+ trung | COM.vui.nang TEO.vui.nang | Rồi cả làng góp: nhà này *tấm phản*, nhà kia cánh cửa cũ, nhà nọ cái thang. Xếp thẳng hàng cạnh bờ sông, buộc lại thật chặt.
+ | &79(.6>.05) | Bây giờ mới treo biển lên cây cầu gãy. Phụt! *Cầu tạm nhảy vào đúng chỗ*, dài vừa bờ, chắc như đinh! ~BAT-065@4
+ can! | N24.cuoi.gio | "Xe buýt *qua được rồi*!" Bác tài bấm còi vui vẻ. ~BAT-055@3 !!QUA ĐƯỢC RỒI!
+ trung | BONG.vui.dua ONG.long.nhat | Tớ chạy qua cầu đưa gói thuốc cho cụ. Cụ cầm tay tớ, không nói gì, *lắc lắc mãi*.
+ rong | N31.vo.cuoi@-.8 BONG.hao.hong@0,-.2 N21.vo.cuoi@.8 *36@0,-.5/.9*1.4 | Bác thợ thì có đủ thời gian sửa cầu thật, *thong thả, từng cái đinh một*. Sửa xong còn chắc hơn cả lúc mới!
+ | BI.cuoi.om | Còn cây cầu đồ chơi thì được Bi ôm về, lau sạch, thưởng cho *một viên kẹo*, vì đã đi làm nửa ngày.
+# ket
+BBC-036 trung | N31.chan.ngoi BONG.vui | Xong việc, bác thợ thở phào, kéo cái ghế đẩu ra bờ sông nghỉ trưa. Ghế kêu *cọt kẹt*. Bác tiện tay với tấm biển... ~BAT-034@6:-8
+ can | BONG.so.gio | "Bác ơi! Bác *treo lên cái gì* đấy ạ?" "À, cái ghế. Nó hơi..." Phụt! ~BAT-039@6
+ can! | N31.ha.nga | Bác thợ đang ngồi trên *ngai vàng*! Cao hai mét, nạm ngọc, có cả rồng! !!NGAI VÀNG!
+BBC-039 trung | N34.nguong.ngoi N35.ha | Còn trong cung, đức vua vừa ngồi xuống thì *cọt kẹt*. Vua nhìn quanh: "Ơ... ai cho trẫm ngồi ghế đẩu thế này?" ~BAT-034@3:-8
+# chao
+BBC-036 can | BONG.vay.cuoi | Bạn ngồi ghế cẩn thận nhé! Nếu tự nhiên thấy *êm quá* thì... nhớ trả lại cho vua! Tạm biệt!

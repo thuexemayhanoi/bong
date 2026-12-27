@@ -1,0 +1,49 @@
+tieude: Kéo Co Mà Kéo Mất Luôn Vạch Giữa! | Bông Đại Tỷ
+tap: 78
+mota: Sợi dây kéo co này hút hết mọi vạch màu đỏ nó chạm vào. Kéo qua vạch giữa, vạch chui vào dây. Kéo sang sân bên, đường chạy mất biên. Trọng tài chẳng biết đội nào thắng!
+tukhoa: kéo co, hội thao, đồng đội, trò chơi dân gian, thi đấu
+ghim: Bạn vào đội Bông hay đội Tèo? Kéo nào! 💪
+bia: KÉO MẤT/VẠCH GIỮA!
+# mo
+BBC-008 trung! | BONG:013.nghi.keo TEO:22.nghi.keo | Hai, ba, kéo! Hai, ba, kéo! Đội tớ thắng rồi! Qua vạch rồi! Ơ... *Vạch đâu?!* !!VẠCH ĐÂU?!
+ | &78(0>.6) | Sợi dây vừa *húp* cái vạch đỏ như húp sợi mì! Xụt một cái, biến mất!
+ can | BONG:013.hong.cuoi^cam=050 | Chào cả nhà, tớ là Bông! Hội thao phố tớ có sợi dây kéo co rất lạ: chạm vào *vạch đỏ* nào, nó nuốt luôn vạch đó.
+# vd
+BBC-008 trung | N27.coi.vui BONG:013.hao | Sáng nay đội Bông gặp đội Tèo. Trọng tài kẻ một vạch đỏ thật thẳng: "Ai kéo được đội kia *qua vạch này* là thắng!" Tuýt! ~BAT-058@8
+ trung | TEO:22.hao.keo DUY:thao.nghi.keo | Đội Tèo có chiến thuật: ăn sáng *bốn bát xôi*. Đội tớ có chiến thuật: đội Tèo ăn no quá sẽ buồn ngủ.
+ | MIT.vui.gio^cam=048 | Em Mít làm cổ động viên cho cả hai đội. Mít hô: "*Hai bên cùng cố lên!*" Hô vậy thì biết ai thắng hả Mít?
+ can | TEO:22.chan.keo | Đúng thật. Tèo vừa kéo vừa ngáp. *Mắt nhắm một bên.* Nhưng Tèo nặng lắm. Tèo ngủ mà vẫn kéo thắng.
+ can! | N27.ha.gai | Trọng tài cúi xuống tìm vạch. Bới cỏ. Lật giày. *Không có!* "Ai cất cái vạch của tôi?" !!MẤT VẠCH!
+# rac
+BBC-008 trung | N27.roi.viet BONG:013.vui.keo | Ông kẻ vạch khác. Dây quẹt qua. Xụt! Mất. Ông kẻ *ba vạch cho chắc*. Xụt, xụt, xụt! Dây còn ợ một cái. ~BAT-062@6
+BBC-010 trung | BONG:013.so.keo COM:thao.ha.keo | Đội tớ kéo hăng quá, lùi sang cả đường đua bên cạnh. Dây quét qua *vạch biên màu đỏ*. Thế là bạn chạy ở làn một... chạy luôn ra chợ.
+ can | N21.nghi.dua | Cô bán rau đưa cho bạn ấy bó hành: "Cháu *về nhất* rồi, cầm lấy này."
+ | ONG.cuoi.gio | Ông nội tớ đứng xem, vỗ đùi: "Hồi xưa ông kéo co, kéo *trôi cả cái ao*!" Bà bảo: "Ông kéo có mỗi cái gàu."
+BBC-008 trung | THAY.nghi.gio BONG:013.nguong | Dây quệt qua chồng vở thầy Nghiêm đang chấm. *Tất cả lời phê mực đỏ* biến mất! Cả lớp bỗng thấy mình học giỏi lạ thường.
+ can | DUY:thao.suy.gio | Duy thì hoảng: "Điểm mười của tớ *cũng màu đỏ* mà!"
+ | COM:thao.vui.gio | Cốm an ủi: "Không sao, cậu *nhớ trong lòng* là được." Duy nhớ rồi. Nhưng Duy muốn mẹ Duy cũng nhớ.
+ trung | BI.cuoi.gio MIT.meu | Rồi cái mũ đỏ của Bi: xụt! Quả dâu trên áo Mít: xụt! Mít nhìn áo: "Dâu của em... *chỉ còn cái cuống*..."
+ trung! | N14.gian.gio TEO:22.gian.hong | Hai đội cãi nhau um sùm: "Bọn tớ thắng!" "Bọn tớ chứ!" "*Vạch đâu mà thắng!*" "Thì vạch ở trong bụng sợi dây!" !!AI THẮNG?!
+# nguy
+BBC-008 can | N27.meu.lac | Trọng tài ngồi bệt xuống cỏ: "Tôi làm nghề này hai mươi năm. Chưa bao giờ... *mất cái vạch* mà lại mất tới mười một cái."
+ trung! | N16.so.gio BONG:013.so | Bạn dẫn chương trình chạy tới: "Nửa sân bên kia *không còn vạch nữa*! Các bạn chạy tiếp sức đang chạy vòng quanh... trường khác!" ~BAT-055@.2 !!CHẠY LẠC RỒI!
+ can | BONG:013.meu.nhat^cam=050 | Sợi dây thì no căng, *béo gấp ba lúc sáng*, nằm thở phì phò. Nó đâu có xấu. Nó chỉ thấy màu đỏ là thèm.
+# nghi
+BBC-008 can+ | BONG:013.suy^cam=050 | Vạch nằm dưới đất, dây kéo qua là chạm. Vậy phải có cái mốc *không nằm dưới đất*. Và không màu đỏ. Và đi theo sợi dây được...
+ can | BONG:013.long.gio^cam=022 "NƠ_Ở_GIỮA_DÂY!"@0,-.2/2.35 | Tớ sờ lên đầu. *Cái nơ!* Buộc nơ vào giữa dây!
+# giai
+ trung | BONG:013.hao.keo DUY:thao.vui.gio =BDC-060@.95,-.1*1.8 | Tớ thắt cái nơ xanh vào chính giữa. Duy đo hai bên, *cắm hai cái cọc đứng*. Nơ sang tới cọc bên nào, bên đó thắng!
+ can | N27.long.gio | Trọng tài sáng mắt: "Vạch *bay trên không*! Sao tôi không nghĩ ra!" Ông phủi quần, đứng dậy, chỉnh còi.
+ | BI.vui.nhao | Bi xung phong *làm giám sát nơ*: nằm bẹp xuống cỏ, mắt không chớp, chỉ sợ cái nơ chạy mất.
+ | &78(.6>.1) | Tuýt! Kéo lại từ đầu! Nơ nhích sang trái... sang phải... *Cả sân nín thở nhìn cái nơ!* ~BAT-058@.1 ~BAT-059@3
+ trung! | BONG:013.nghi.keo TEO:22.so.keo | Tèo tỉnh ngủ rồi! Hai bên ngang nhau, *mặt ai cũng đỏ*. Sợi dây liếc nhìn mặt bọn tớ... Này! Đừng có thèm nhé! !!ĐỪNG THÈM!
+ rong | TEO:22.nga.cuoi@-.8 BONG:013.nga.cuoi@0,-.2 COM:thao.nga.cuoi@.8 *36@0,-.6/.9*1.4 | Phựt! Nơ đứng đúng giữa, cả hai đội cùng *ngã chổng kềnh*! Hòa! Bọn tớ nằm cười lăn, cỏ dính đầy tóc!
+ can | TEO:22.vui.gio | Tèo giơ tay kéo tớ dậy: "Mai *kéo tiếp* nhé?" "Ừ! Mà cậu ăn ít xôi thôi!"
+ trung | N27.vui.gio =BDC-050@.6,.1*2 | Trọng tài vỗ về sợi dây. Nó *ợ ra từng vạch* một, trả lại đủ cả sân. Quả dâu của Mít ra sau cùng, còn hơi ướt.
+# ket
+BBC-008 trung | BONG:013.vui.nhat^cam=050 COM:thao.cuoi | Tan hội, tớ cuộn dây cất đi. Cốm nhìn tớ chằm chằm, *che miệng cười*: "Bông ơi... hôm nay cậu đeo nơ dự phòng màu gì?"
+ can | BONG:012.nghi.gai | Màu đỏ. Thì sao... *Khoan đã.*
+ can! | BONG:012.ha.lac | Xụuuuut! Đầu tớ nhẹ bẫng! Sợi dây đang *húp cái nơ của tớ*, kéo dài ra, dài ra, thành một dải đỏ vắt ngang sân! ~BAT-059@.1 !!NƠ CỦA TỚ!
+ trung | N27.hao.gio BONG:012.nguong | Trọng tài ngắm nghía, gật gù rất hài lòng: "Đẹp! *Cờ đích cho năm sau* đây rồi!"
+# chao
+ can | BONG:012.vay.cuoi | Hôm nay bạn có mặc gì màu đỏ không? Nếu có thì... *đứng xa sợi dây ra* nhé! Tạm biệt!

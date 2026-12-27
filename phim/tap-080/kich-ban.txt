@@ -1,0 +1,48 @@
+tieude: Bấm Nút Nào, Cả Hành Tinh Có Đồ Khổng Lồ! | Bông Đại Tỷ
+tap: 80
+mota: Hành tinh này có bảng điều khiển đầy hình vẽ, bấm hình gì là món ấy to lên khắp nơi. Bi bấm cái ghế, ghế to bằng nhà. Bố bấm cái ly, cả phố ngập trong cốc. Rồi Bông lỡ chạm hình cái nơ!
+tukhoa: bảng điều khiển, hành tinh, khổng lồ, nút bấm, phi hành gia
+ghim: Bạn muốn phóng to món gì cho cả thế giới? 🔘
+bia: BẤM LÀ/KHỔNG LỒ!
+# mo
+BBC-043 can | BONG:017.ha.chi | Bạn thấy cái cột to sau lưng tớ không? Không phải cột đâu! Đó là... *chân của một cái ghế*! !!CHÂN GHẾ?!
+ | &80(0>.6) | Bảng này có *chín mươi chín cái nút*! Bấm vào hình gì, cả hành tinh có món đó... khổng lồ!
+ can | BONG:017.hong.nguong | Chào cả nhà, tớ là Bông! Tớ đang ở một hành tinh rất lạ: *bấm nút hình đồ vật nào*, đồ ấy phóng to lên khắp nơi.
+# vd
+BBC-043 trung | N38.nghi.gio BI:vutru.long | Bác quản trạm dặn đi dặn lại: "Các cháu *chỉ nhìn thôi nhé*, đừng bấm." Bi gật đầu. Bi nhìn. Bi nhìn bằng... ngón tay. Bíp! ~BAT-048@8
+ can! | BI:vutru.ha.lui | Rầm! Tất cả ghế trên hành tinh cao vọt lên! Ông bác đang ngồi uống nước giờ *ở trên mây*: "Alô? Cho tôi xin cái thang!" ~BAT-056@.1 !!GHẾ TRÊN MÂY!
+ | DUY:vutru.long.gio | Duy ngửa cổ đo: "Chân ghế cao *bốn mươi mét*! Muốn ngồi phải đi tàu vũ trụ!"
+ trung | BO:vutru.vui.gio ME:vutru.lac | Bố thì đang khát: "Có nút hình cái ly kìa! Bấm một cái *cho mọi người giải khát*!" Đừng anh ơi! Bíp! ~BAT-048@6
+ rong | BO:vutru.ha.nhao@-.7 BONG:017.ha.lui@.7 | Ùm! Cái ly nào cũng to như bể bơi! *Cả quán ngồi trong nước chanh*! Bố bơi sải, miệng vẫn uống. ~BAT-061@.3
+# rac
+BBC-043 trung | TEO:vutru.long.gio COM:vutru.lac | Tèo chạy tới, mắt sáng rực: "Có nút hình *cái bánh* không?" Có. Bíp. Bây giờ Tèo đứng trước một cái bánh rán cao bốn tầng, chắp hai tay lại.
+ can | TEO:vutru.nguong.gai | Mười phút sau Tèo đi ra, bụng tròn vo: "Tớ mới ăn được... *cái mép*. Còn cái giữa để *cả đời* ăn dần."
+ | MIT:vutru.vui.gio | Em Mít thì chọn nút hình *con gấu bông*. Gấu to bằng ngọn núi, Mít nằm lọt thỏm trong cái tai. Ấm lắm!
+ trung | DUY:vutru.suy.viet BONG:017.nghi | Duy đọc hướng dẫn: "Cấm bấm nút hình *con muỗi*." Cả hội cùng nhìn cái nút hình con muỗi. Cả hội cùng lùi lại ba bước.
+ trung | ONG:vutru.vui.gio BA:vutru.gian | Ông nội bấm hình cái kính. Kính to bằng cánh cửa. Ông nhìn qua: "Bà nó ơi, *bà vẫn đẹp như xưa*!" Bà bảo: "Ông đang nhìn cái cây."
+ | COM:vutru.nghi.gio | Cốm thắc mắc: "Có chín mươi chín nút mà *không ai ghi chú* gì à? Mẹ tớ còn dán nhãn từng lọ mắm."
+ trung! | BONG:017.gio.nghi BI:vutru.so | Tớ đứng ra dẹp loạn: "Không ai được bấm nữa! *Nhìn chị đây này!*" Tớ chỉ tay rất oai. Ngón tay tớ... chạm vào một cái nút. Bíp. ~BAT-048@7 !!BÍP!
+ can | BONG:017.ha.nghieng | Nút ấy có hình... *cái nơ*.
+ rong | N38.ha@-.8 BO:vutru.ha@0,-.3 ME:vutru.gian.hong@.8 | Bụp bụp bụp! Mọi cái nơ trên hành tinh to như *cánh máy bay*! Cả phố đeo nơ, nặng quá, cúi gằm mặt xuống đất. Bác bán báo cất cánh luôn. ~BAT-042@.3
+# nguy
+BBC-043 trung! | N38.so.gio BONG:017.so | Bác quản trạm cuống lên: "Đồ to quá, *hành tinh nặng quá* rồi! Nó sắp lăn ra khỏi quỹ đạo!" Mặt đất nghiêng đi, kêu răng rắc! ~BAT-056@5 !!SẮP LĂN!
+ can | BI:vutru.khoc.om | Bi ôm chặt chân tớ: "Em chỉ bấm có *một cái* thôi mà..."
+ can | BONG:017.meu.lac | Tớ tìm mãi. Có nút hình cây kim, có nút hình con voi. Mà chẳng có cái nút nào ghi chữ "*Thu nhỏ*" cả.
+# nghi
+BBC-043 can+ | BONG:017.suy | Cái đồng hồ của bố cũng chỉ có một nút. *Bấm nhanh thì sáng đèn*, còn bấm giữ thật lâu thì... nó làm việc khác!
+ can | BONG:017.long.gio "GIỮ_THẬT_LÂU!"@0,-.2/2.35 | Thử *giữ nút* xem! Mà lần này phải thử với món nhỏ thôi!
+# giai
+ trung | BONG:017.nghi.nhat DUY:vutru.vui.gio | Tớ chọn nút hình viên sỏi. Bấm: sỏi to bằng quả dưa. *Giữ... một, hai, ba...* Sỏi từ từ xẹp xuống, về đúng cỡ cũ! ~BAT-041@7
+ can | BONG:017.hao.viet^cam=007 | Được rồi! Mà lần này không ai bấm bừa. Tớ lập bảng: *món nào, cỡ bao nhiêu, ai kiểm tra*. Từng nút một!
+ | &80(.6>.05) | Ghế! Giữ... xuống! Ly! Giữ... xuống! Nơ! Giữ... *xuống nhẹ nhàng*! Hành tinh thẳng lưng lại! ~BAT-041@2 ~BAT-041@3.5 ~BAT-065@6
+ can! | N38.cuoi.nhao | "Về đúng quỹ đạo rồi! *Không lệch một ly!*" !!AN TOÀN RỒI!
+ rong | BI:vutru.nhao.cuoi@-.8 BONG:017.hao.hong@0,-.2 N38.vo.cuoi@.8 *36@0,-.6/.9*1.4 | Cả phố reo hò! Bác bán báo đáp xuống êm ru. Riêng cái bánh thì Tèo xin *giữ lại cỡ vừa vừa*, đủ chia cho cả hội.
+ can | BI:vutru.nguong.gio | Bi giơ ngón tay lên, nói rất nghiêm túc: "Từ giờ ngón này phải *hỏi em trước* đã."
+ | COM:vutru.vui.viet | Cốm thì đi dán nhãn từng nút, chữ to, rõ, thêm cả *dòng cảnh báo* màu hồng.
+# ket
+BBC-043 trung | N38.vui.dua BO:vutru.hao | Bác quản trạm tặng bố tấm bảng làm kỷ niệm, *đã tháo pin*. Bố thích quá, giơ lên khoe: "Cả nhà xem này! Bố là người điều khiển vũ trụ!"
+ can | ME:vutru.nghi.hong | Mẹ hỏi: "Có chắc là *tháo pin rồi* không anh?" Bố cười ha hả: "Chắc chứ!" Bíp. ~BAT-048@7
+ can! | BO:vutru.ha.lui | Bố vừa bấm vào nút hình... *ngón tay cái*! !!NGÓN CÁI?!
+ rong | BO:vutru.nguong.gai@.2 ME:vutru.nhay.hong@-.8 | Từ sau ngọn đồi, *một ngón cái khổng lồ* từ từ nhô lên trời, hướng thẳng về phía bố. Khen bố giỏi. ~BAT-065@3
+# chao
+ can | BONG:017.vay.cuoi | Thấy nút lạ thì nhớ *hỏi trước khi bấm* bạn nhé! Riêng nút theo dõi kênh thì... bấm thoải mái! Tạm biệt!

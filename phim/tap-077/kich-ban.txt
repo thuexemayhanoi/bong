@@ -1,0 +1,48 @@
+tieude: Máy Đổi Tiếng Động Thành Đồ Vật! | Bông Đại Tỷ
+tap: 77
+mota: Cái máy ở lễ hội nghe tiếng gì là nhả ra món đồ có hình dáng giống tiếng ấy. Còi thành sợi dây, trống thành quả cầu nảy, bố ho ra hai cục bông. Rồi cả dàn nhạc biến thành đống đồ!
+tukhoa: âm thanh, lễ hội, dàn nhạc, trống và còi, tiếng động
+ghim: Tiếng cười của bạn sẽ thành đồ vật hình gì? 🥁
+bia: TIẾNG ĐỘNG/HÓA ĐỒ!
+# mo
+BBC-034 can | BONG.ha.chi | Khụ khụ! Bố tớ vừa ho một cái. Và từ trong máy rơi ra... *hai cục bông gòn*! Của bố đấy! ~BAT-023@4 !!HO RA BÔNG!
+ | &77(0>.6) | Cái máy này *nuốt tiếng động*, rồi nhả ra đồ vật! Tiếng nào thì hình nấy!
+ can | BONG.hong.cuoi | Chào cả nhà, tớ là Bông! Lễ hội phố tớ có quầy đổi đồ rất lạ: đưa vào một tiếng động, lấy ra *một món giống hệt tiếng ấy*.
+# vd
+BBC-034 trung | N29.vui.gio BONG.long | Cô bán hàng rao: "Đổi ồn lấy yên đây! Ai *có tiếng gì cũ, hỏng, không dùng*, mang ra đổi nào!" Tớ thổi thử cái còi. Tuýt! ~BAT-058@8
+ can | BONG.long.keo | Máy nhả ra một sợi dây *thẳng tắp, dài mười mét*, sờ vào thấy lạnh lạnh. Đúng là hình của tiếng tuýt thật!
+ trung | BI.cuoi.nhao TEO.vui | Em Bi đánh trống. Tùng! Ra *quả cầu cao su*, nảy tưng tưng. Tèo thì... ợ. Ra một cái bong bóng, bên trong có mùi xôi. ~BAT-070@3 ~BAT-060@7
+ | COM.vui.gio | Cốm ngân một nốt thật cao. Ra *dải lụa hồng*, bay lượn mãi mới chịu rơi xuống đất.
+ can! | TEO.hao.om | Tèo ôm cái bong bóng: "*Kỷ niệm bữa sáng* của tớ!" !!ĐỪNG CHỌC!
+# rac
+BBC-034 trung | MIT.cuoi.gio COM.long | Em Mít cười khúc khích. Máy nhả ra *một vốc hạt cườm* lấp lánh. Cốm xâu ngay thành vòng cổ. Đeo vào, đi tới đâu nghe rúc rích tới đó. ~BAT-073@3
+ trung | THAY.nghi.gio BONG.nguong | Thầy Nghiêm nói thử một câu: "Trật tự." Máy im lặng rất lâu, rồi nhả ra *một viên gạch*. Vuông vức. Không một vết nứt.
+ trung | ONG.vui.gio BA.nghi | Ông nội ngáy thử. Ra cái *cưa máy*. Bà bảo: "Đấy, ông thấy chưa? Ba mươi năm nay tôi nằm cạnh cái này đấy!"
+ | BO.vui.gio ME.nhay | Bố hát tặng mẹ một câu tình ca. Máy nhả ra *cái chảo méo*. Mẹ cầm lên: "Thôi cũng được, nhà đang thiếu."
+ can | DUY.suy.viet | Duy ghi: "Tiếng muỗi: *sợi tóc xoăn*. Tiếng xé giấy: cái lược. Tiếng im lặng..." Duy đứng chờ. Máy nhả ra một cái hộp rỗng, đẹp lắm.
+ trung | N16.so.gio BONG.vui | Vui quá, chẳng ai để ý *dàn nhạc của trường* đang khiêng đồ đi ngang qua. Bạn đánh trống vấp chân, va vào cái máy...
+ can! | N16.ha.gai | Cái miệng máy quay sang dàn nhạc. Nó hít một hơi. *Hút sạch!* !!HÚT SẠCH!
+ rong | N18.ha@0 COM.ha.gai@-.8 N16.ha.gio@.8 | Trống, sáo, đàn, kèn, bài hát, cả *tiếng "một hai ba" của cô giáo*, tuôn ra thành một đống! Cầu, dây, hoa, thang, bánh xe lăn lóc! ~BAT-043@4
+# nguy
+BBC-034 trung! | N19.vui.gio BONG.so | "Kính thưa bà con, *tiết mục mở màn* xin được bắt đầu!" Cô giáo vẫy đũa. Các bạn thổi. Không ra một tiếng nào cả! ~BAT-055@.2 !!KHÔNG CÓ TIẾNG!
+ can | N18.meu.gio | Cô giáo há miệng định nói gì đó. Cũng *không ra tiếng*. Giọng cô đang là cái khăn lụa nằm dưới chân bàn.
+ trung | COM.meu.gio TEO.roi.om | Cốm múa máy: nhà mình... hỏng... rồi! Khán giả tưởng *kịch câm*, vỗ tay. Mà vỗ tay cũng bị hút mất, thành đống dép!
+ | BI.so.gai | Bi há miệng gọi tớ, không ra tiếng. Dưới chân Bi rơi ra *hai chữ "chị ơi"* bằng gỗ. Đẹp mà buồn cười.
+# nghi
+BBC-034 can+ | BONG.suy | Đồ nào cũng từ tiếng mà ra. Vậy nếu *bỏ đồ trở lại vào máy*, thì ra tiếng chứ? Nhưng bỏ cả đống vào thì thành một mớ inh ỏi mất.
+ can | BONG.long.gio^cam=007 "XẾP_THEO_BẢN_NHẠC!"@0,-.2/2.35 | Phải *xếp hàng*! Theo đúng thứ tự bản nhạc!
+# giai
+ trung | BONG.hao.nhat DUY.vui.gio^cam=007 | Duy cầm bản nhạc đọc: "Trống, trống, sáo." Tớ nhặt: *cầu, cầu, dải lụa*! "Đàn, đàn, kèn." Bi khiêng cái thang nhỏ tới!
+ can | COM.vui.gio | Cốm nhận ra món nào mềm thì phải đi khẽ, *món nào to thì để cuối câu*. Tèo xếp cái bong bóng xôi vào túi. Cái đó không có trong bài.
+ | THAY.nghi.nhat | Thầy Nghiêm lặng lẽ đặt viên gạch vào đúng chỗ *dấu lặng*. Thầy bảo: "Nhạc hay là nhờ chỗ này đấy."
+ | &77(.6>.05) | Từng món lăn vào máy, đều đều. Và nhạc tuôn ra! *Tùng, tùng, tuýt! Êm như suối, vui như Tết!* ~BAT-070@4 ~BAT-070@4.5 ~BAT-065@6
+ can! | N18.cuoi.gio | "Á! *Giọng cô về rồi!*" Cô giáo reo lên, giọng còn hơi thơm mùi lụa. !!CÓ GIỌNG RỒI!
+ rong | N16.cuoi.vo@-.8 BONG.hao.vay@0,-.2 COM.nhao.cuoi@.8 *36@0,-.5/.9*1.4 | Cả lễ hội đung đưa theo nhạc! Lần đầu tiên bọn tớ *nhìn thấy bản nhạc* trước khi nghe nó. Đẹp cả hai lần!
+ can | BONG.vui.gat | Tiếng nào cũng quý. Chỉ cần *đúng lúc, đúng chỗ*, là thành nhạc.
+# ket
+BBC-034 trung | N29.chan.ngoi BONG.vui.vay | Hội tan. Cô bán hàng ngồi xuống cạnh cái máy, đấm lưng. Cả ngày rao mỏi miệng quá. Cô khẽ... *thở dài*.
+ can! | N29.ha.nhat^cam=019 | Phùuu... Máy kêu tính tong, nhả ra *một cái gối*! Trắng, mềm, phồng phồng! ~BAT-049@2 !!MỘT CÁI GỐI!
+ trung | N29.long.om BONG.cuoi | Cô nhìn cái gối. Cô nhìn đồng hồ. Rồi cô ôm gối, *nằm luôn cạnh sân khấu*.
+ can | BI.nghi.nghieng | Bi thì thầm: "Suỵt! Đừng ai ho nhé. *Ho là có chăn đấy.*"
+# chao
+ can | BONG.vay.cuoi | Bạn cười to lên một cái cho Bông nghe nào! Ôi, tiếng cười của bạn thành... *cả một chùm bóng bay*! Tạm biệt!
