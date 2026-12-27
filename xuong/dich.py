@@ -88,6 +88,9 @@ def doc(f):
                 if 'd' not in o and 'di' not in o['f']: o['d'] = DT[doan][(len(C) * 2 + j) % len(DT[doan])]; o['tu'] = 1
                 if len(ng) == 1 and o['bong']: o['f']['noi'] = True
             if not q['may']: L = GOC[3 if any(o['loai'] == 'coche' for o in q['mon']) else min(2, max(1, len(ng)))]; g = L[len(C) % len(L)]; q['may'], q['mv'] = re.match(r'([a-z]+)(.*)', g).groups()
+            if q['may'] == 'can':  # cận mặt mà cúi thì chỉ thấy đỉnh đầu
+                for o in ng:
+                    if o.get('d') in (TAT['nhat'], TAT['cui']) and 'cam' not in o['f']: o['d'] = TAT['nghieng']
             q['tieng'] = [[m[0], float(m[1] or 0), float(m[2] or 0)] for m in re.findall(r'~((?:BAT|TT)-\d+(?:-\d)?|NBG-\d+)(?:@([\d.]+))?(?::(-?\d+))?', c)]; c = re.sub(r'~(?:BAT|TT|NBG)-[\d-]+(@[\d.]+)?(:-?\d+)?', '', c)
             for m, *_ in q['tieng']:
                 tep = {'B': f'am/tep/{m}.ogg', 'N': f'nhac/tep/{m}.ogg', 'T': f'am/thu/{m if m.count("-") > 1 else m + "-1"}.ogg'}[m[0]]
