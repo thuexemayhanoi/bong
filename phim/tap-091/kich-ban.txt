@@ -1,0 +1,50 @@
+tieude: Váy Xếp Ly Xòe Ra Cả Khán Đài! | Bông Đại Tỷ
+tap: 91
+mota: Mỗi nếp váy của Bông xòe ra là thêm một hàng ghế. Hội diễn thiếu chỗ, Bông xoay một vòng là cả sân có ghế ngồi. Nhưng Bông mà ngồi xuống nghỉ thì ba hàng đầu cụp lại như quạt giấy!
+tukhoa: váy xếp ly, hội diễn, khán đài, hàng ghế, thời trang học sinh
+ghim: Bạn muốn ngồi hàng ghế thứ mấy? 💺
+bia: VÁY XÒE RA/KHÁN ĐÀI!
+# mo
+BBC-005 can | BONG.ha.gio | Không ai được bảo tớ ngồi xuống nhé! Tớ mà ngồi là... *năm mươi khán giả bẹp dí*! Vì họ đang ngồi trên váy tớ! !!TRÊN VÁY?!
+ | &91(0>.6) | Mỗi nếp váy xòe ra là *một hàng ghế*! Tớ xoay càng nhanh, ghế càng nhiều!
+ can | BONG.hong.cuoi | Chào cả nhà, tớ là Bông! Tớ có cái váy xếp ly rất lạ: *mỗi nếp xòe ra, thêm một hàng ghế*.
+# vd
+BBC-005 trung | N19.so.gio BONG.vui | Tối nay hội diễn. Thầy hiệu trưởng lo toát mồ hôi: "Giấy mời gửi năm trăm người, mà trường mình có đúng *tám mươi cái ghế*!"
+ trung | BONG.hao.vo COM.long | Đang đứng nghe, tớ ngứa chân, xoay một vòng cho mát. Vùùù! Váy xòe ra... *phụt*! Một hàng ghế nhung đỏ! ~BAT-074@5 ~BAT-023@7
+ can! | N19.long.gio | Thầy dụi mắt: "Em... *em xoay lại lần nữa* cho thầy xem!" !!XOAY NỮA ĐI!
+ trung | BONG.cuoi.vo N16.vui.vay | Tớ xoay. Vùù! Hàng hai! Vùù! Hàng ba! Hàng bốn! Khán giả ùa vào, *ai cũng có chỗ*, còn khen ghế êm, thơm mùi nắng. ~BAT-074@3 ~BAT-074@4.5
+ | BI.vui.gio | Em Bi chọn chỗ ngay nếp giữa: "Chị ơi, ghế này *có cả túi* để đựng kẹo này!" Đấy là túi váy của chị đấy Bi.
+# rac
+BBC-005 trung | BONG.roi COM.nghi.gio | Mà xoay mười hai vòng thì... tớ hoa cả mắt. Tớ thấy có ba bạn Cốm. Cả ba đều hỏi: "Cậu *có sao không*?"
+ can | BONG.chan.ngoi | "Tớ ngồi nghỉ một tí thôi..." Tớ *ngồi xuống*.
+ rong! | N21.ha@-.8 N22.ha@0,-.3 BO.ha.gio@.8 | Xoẹt! Ba hàng ghế đầu *cụp lại như cái quạt giấy*! Khán giả ép sát rạt vào nhau, má dính má! ~BAT-044@.1 !!CỤP LẠI!
+ trung | TEO.vui.gio N22.nguong | Tèo bị kẹp ở giữa, giơ gói bỏng ngô lên: "Gần thế này thì *ăn chung* luôn cho tiện!" Cả hàng chung một gói. Hết trong ba giây.
+ trung | THAY.nghi.gio N18.nguong | Thầy Nghiêm bị ép cạnh cô bán kem. Thầy nói rất nghiêm: "Chào cô. *Hôm nay trời đẹp.*" Trong hội trường thì làm gì có trời.
+ | MIT.cuoi.ngoi | Em Mít thì mê trò này lắm: "Chị Bông *ngồi xuống đứng lên* nữa đi! Vui như đi cầu trượt!"
+ trung | ME.gian.gio BONG.so.nhao | "Bông! *Đứng lên con!*" Tớ bật dậy. Phụt! Ghế xòe ra. Khán giả thở phào. Rồi tớ... hắt xì. ~BAT-023@4
+ can! | BONG.ha.giat | *Hắt xì!* Váy phồng lên một cái, cả khán đài nảy lên như bỏng ngô! Có bác rơi xuống, đổi luôn sang chỗ tốt hơn! ~BAT-026@.6 !!HẮT XÌ!
+ can | DUY.suy.viet | Duy ghi sổ: "Hắt xì nhẹ: nảy *hai gang*. Đề nghị Bông không ngửi hạt tiêu."
+ | ONG.nghi.gio | Ông nội ngồi hàng cuối, gọi vọng lên: "Cháu ơi, *xoay nhẹ sang trái* một tí, ông bị cái cột che!" Tớ nhích. Cả khán đài nhích theo.
+# nguy
+BBC-005 trung! | N16.so.gio BONG.so | "Mời lớp bảy A lên biểu diễn! Người mở màn là... *bạn Bông*!" Tớ á?! Mà tớ thì phải mặc cái váy này để múa! ~BAT-055@.2 !!TỚ MỞ MÀN!
+ can | BONG.meu | Tớ mà múa thì cả hội trường *quay như chong chóng*. Tớ mà đứng yên thì lớp tớ không có tiết mục.
+ trung | COM.meu.gio BI.meu | Cốm nắm tay tớ: "Bọn mình tập cả tháng rồi..." Dưới hàng ghế đầu, bà nội tớ đang *giơ máy ảnh sẵn*.
+ | TEO.meu.om | Tèo ôm gói bỏng rỗng: "Cậu múa thì tớ *say ghế* mất. Tớ vừa ăn no xong..."
+# nghi
+BBC-006 can+ | BONG.suy | Khoan. Ghế mọc ra từ cái váy, chứ có mọc ra *từ tớ* đâu? Vậy thì đâu nhất thiết tớ phải ở trong váy!
+ can | BONG.long.gio "THÁO_VÁY_RA_TREO!"@0,-.2/2.35 | Mình *cho cái váy đứng một mình*!
+# giai
+BBC-006 trung | BONG:013.hao.keo COM.vui.keo | Tớ chạy vào phòng thay đồ, mặc bộ thể thao. Rồi bọn tớ treo cái váy lên *khung tròn như cái ô*, căng ra thật đều.
+ trung | DUY.vui.gio^cam=014 TEO.vui.nhat | Duy đếm nếp, Tèo giữ kẹp. *Mỗi nếp một cái kẹp giấy.* Tạch, tạch, tạch! Chắc như bàn thạch! ~BAT-048@4 ~BAT-048@4.5 ~BAT-048@5
+BBC-005 | &91(.6>1) | Váy đứng im phăng phắc! Mười hai hàng ghế *phẳng phiu, êm ái*, không rung một tí nào! ~BAT-065@4
+ can! | N19.cuoi.vo | "*Đủ chỗ cho năm trăm người!* Còn dư mười hai ghế!" !!ĐỦ CHỖ RỒI!
+ rong | COM.cuoi.vay@-.8 BONG:013.hao.vay@0,-.2 MIT.cuoi.vay@.8 *36@0,-.6/.9*1.4 | Đèn sáng, nhạc lên! Tớ múa trong bộ đồ thể thao, *thoải mái như gió*! Khán giả vỗ tay rung cả nếp váy!
+ can | BA.long.vay^cam=062 | Bà nội chụp được một tấm rất đẹp. Chỉ có điều bà *chụp nhầm cái váy*.
+ can | BONG:013.vui.gat | Muốn giúp mọi người thì không nhất thiết phải *gồng mình lên* mà chịu. Tìm cách khéo là được!
+# ket
+BBC-004 trung | BA.vui.vay BONG:013.vui.om | Hội diễn xong, tớ gấp váy lại cẩn thận. Bà ra cổng đón, tay cầm *chiếc quạt xếp*: "Nóng quá, để bà quạt cho nào."
+ can | BONG:013.nghi.nghieng | Quạt xếp ạ? Cái quạt mà... *cũng có nếp* ấy ạ? "Ừ, bà mượn vải thừa của váy cháu may đấy." Bà ơi...
+ can! | BA.vui.vay | Phạch! Phạch! Hai cái! ~BAT-074@.3 ~BAT-074@1.2 !!PHẠCH PHẠCH!
+ rong | N20.cuoi.ngoi@-.8 N21.cuoi.ngoi@0,-.3 N22.cuoi.ngoi@.8 | Trên chiếc quạt của bà, *cả ban phụ huynh* đã ngồi ngay ngắn, chân đung đưa: "Mát quá! Bà quạt mạnh nữa lên bà ơi!"
+# chao
+BBC-004 can | BONG:013.vay.cuoi | Mời bạn ngồi *hàng ghế đầu* xem tập sau của Bông nhé! Nhớ đừng ăn hết gói bỏng ngô đấy!

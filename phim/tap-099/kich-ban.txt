@@ -1,0 +1,49 @@
+tieude: Đội Vương Miện Là Cả Đàn Ngỗng Theo Sau! | Bông Đại Tỷ
+tap: 99
+mota: Ai đội vương miện thì cả đàn ngỗng đi theo hộ vệ. Vua đi họp ngỗng cũng đi, vua đi ngủ ngỗng canh giường. Rồi vương miện rơi trúng đầu một con ngỗng, và cả đàn xếp hàng trước mặt nó!
+tukhoa: đàn ngỗng, vương miện, nhà vua, cung điện, đoàn hộ vệ
+ghim: Nếu có đàn ngỗng theo sau, bạn dẫn đi đâu? 🦢
+bia: ĐÀN NGỖNG/HỘ VỆ VUA!
+# mo
+BBC-039 trung | N34.so.gio BONG.ha | "Bông ơi, cứu trẫm! *Chúng nó theo trẫm vào tận nhà tắm!*" Ai cơ ạ? Quác quác quác! ~BAT-085@6 !!NGỖNG KÌA!
+ | &99(0>.6) | Cứ ai đội *cái vương miện này*, là cả đàn ngỗng xếp hàng đi theo! Bước trái là trái, bước phải là phải!
+ can | BONG.hong.cuoi^cam=070 | Chào cả nhà, tớ là Bông! Cung vua có chiếc vương miện rất lạ: ai đội nó, *đàn ngỗng nhận làm chủ*.
+# vd
+BBC-039 trung | N34.meu.gio %16@.8*1.2 | Nhà vua kể khổ: "Trẫm ăn, chúng nó nhìn. Trẫm ngủ, *chúng nó đứng quanh giường*. Trẫm lật người, chúng nó quác một tiếng, báo cáo!" ~BAT-085@8
+ trung | N35.roi.gio N36.meu | Quan với lính cũng khổ. Bậc thềm cung điện *đứng kín ngỗng*. Muốn gặp vua phải xin phép từng con. Con thứ bảy khó tính nhất.
+ can | N36.nguong.gai | Anh lính thì thầm: "Hôm qua tôi *bị mổ vào mông*, vì quên chào."
+ | ME.nghi.gio | Mẹ tớ góp ý: "Hay bệ hạ *nói chuyện nghiêm túc* với chúng nó xem?" Vua bảo: "Trẫm nói rồi. Chúng nó biểu quyết không đồng ý."
+ trung! | N34.nghi.dua BONG.vui.gio^cam=070 | Vua tháo vương miện, đưa tớ: "Cháu *đội thử hộ trẫm* một lúc, trẫm đi họp!" Dễ ợt! Tớ đặt lên đầu, cạnh cái nơ. Quác! ~BAT-085@7 !!QUÁC!
+# rac
+BBC-039 trung | BONG:016.hao.di@-.6^di=.2 %16@-1.2,-.2*1.2 | Mười hai cái cổ dài quay phắt sang tớ. Tớ bước một bước. Bộp bộp bộp! Tớ đi kiểu *sàn diễn thời trang*. Ngỗng cũng lắc mông theo! ~BAT-085@3
+ can | BONG:016.cuoi.hong | Tớ hất tóc. *Mười hai con ngỗng hất cổ.* Trời ơi, đội hình đẹp nhất đời tớ!
+ trung | BI.cuoi.nhao COM.long | Em Bi vỗ tay: "Chị ơi, cho nó *nhảy lò cò* đi!" Tớ nhảy lò cò. Ngỗng nhảy lò cò. Ba con ngã chồng lên nhau, đứng dậy, phủi lông.
+ | DUY.suy.viet | Duy đo khoảng cách: "Mỗi con cách nhau *đúng hai gang*. Đều hơn cả lớp mình xếp hàng thể dục."
+ trung | TEO.roi.chay@-.5^di=.8 BONG:016.nguong@.9 | Tèo cầm ổ bánh mì đi ngang. Ngỗng nhìn bánh mì. Tèo nhìn ngỗng. *Không ai nói câu nào.* Rồi Tèo chạy. ~BAT-085@7
+ trung | THAY.nghi.gio %16@.7*1.2 | Thầy Nghiêm dừng lại, nhìn con ngỗng đầu đàn. Hai bên *đứng im, thẳng lưng, nghiêm nghị*. Một phút sau, con ngỗng cúi chào trước.
+ | MIT.vui.gio | Em Mít thì đặt tên cho từng con: "Đây là Trắng, đây là Trắng Hai, đây là *Trắng Hơi Ngà*..." Con nào cũng gật.
+ can! | BONG:016.ha.cui | Tớ cúi xuống khen con ngỗng ấy: "Giỏi quá!" Vương miện trượt khỏi tóc. *Rơi... trúng ngay đầu nó!* ~BAT-033@5 !!RƠI TRÚNG ĐẦU NGỖNG!
+ rong | %16@0*1.7 N35.ha.lui@-1 N36.ha.cui@1 | Cả đàn ngỗng lập tức xếp hàng trước nó. Nó ngẩng cao cổ, *bước lên ngai vàng, ngồi xuống*. Quác một tiếng. Lính cũng lỡ chào theo! ~BAT-085@5
+# nguy
+BBC-039 trung | N35.so.gio BONG.nguong | Con ngỗng vua bắt đầu *ra chiếu chỉ*. Quác: mang thóc. Quác: mở cửa sổ. Quác quác: đuổi cái ông mặc áo tím kia ra ngoài!
+ can | N34.meu.gio | "Ơ kìa! *Ông áo tím là trẫm mà!*"
+ | BI.so.nghieng | Bi ghé tai tớ: "Chị ơi, *ngỗng làm vua* thì mai mình có phải học tiếng ngỗng không?"
+ trung! | N36.so.gio N34.so | Đúng lúc ấy, lính chạy vào: "Tâu bệ hạ! *Vua nước láng giềng* đã tới cổng! Ngài ấy muốn gặp... đức vua!" ~BAT-055@.2 !!KHÁCH TỚI RỒI!
+# nghi
+BBC-039 can+ | BONG.suy | Giật vương miện lại thì ngỗng mổ. Đuổi thì ngỗng không đi, vì chúng nó *chỉ theo cái vương miện*. Mà ngỗng còn thích gì hơn cả làm lính nhỉ?
+ can | BONG.long.gio^cam=074 "GIỎ_HẠT!"@0,-.2/2.35 | *Ăn!* Cho cái giỏ hạt làm vua!
+# giai
+ trung | BONG.hao.dua^cam=074 %16@.8*1.3 | Tớ cung kính bưng giỏ hạt tới: "Kính mời ngài *cúi xuống dùng bữa* ạ." Ngỗng vua cúi. Tớ đỡ vương miện, nhẹ như không, đặt luôn lên quai giỏ!
+ can | BONG.vui.cui^cam=074 | Mười hai cái cổ quay sang nhìn... cái giỏ. *Đức vua mới!* Thơm phức!
+ | &99(.6>.05) | Tớ bưng "nhà vua giỏ hạt" đi ra sân sau. Bộp bộp bộp! *Cả đàn rồng rắn theo sau*, không sót một con! ~BAT-085@3 ~BAT-065@6
+BBC-020 can! | BONG.cuoi.gio | Tới bãi cỏ, tớ rắc hạt ra, *rút vương miện lại*. Ngỗng mải ăn, chẳng con nào ngẩng lên! !!XONG RỒI!
+BBC-039 rong | N34.hao.vay@0 N35.cuoi.vo@-.9 N36.cuoi.vo@.9 *36@0,-.6/.9*1.4 | Vua đội lại vương miện, đón khách đàng hoàng. Khách khen: "Cung của ngài *yên tĩnh quá*!" Vua cười, mắt rưng rưng.
+ trung | N34.vui.gio BONG.vui | Vua phong cho tớ chức "*Đại tướng ngỗng*". Còn đàn ngỗng được cả bãi cỏ, muốn canh thì canh, muốn ngủ thì ngủ.
+ can | BONG.vui.gat | Ai cũng cần có người đi cùng. Nhưng đi cùng thì cũng phải *cho nhau chút khoảng trống* chứ nhỉ!
+# ket
+BBC-020 trung | BONG.vui.vay %16@.7*1.4 | Tớ ra bãi cỏ chào tạm biệt. Con ngỗng đầu đàn đang ăn, ngẩng lên. Trên đầu nó dính *một miếng vỏ hạt vàng óng*, tròn tròn, có răng cưa.
+ can | BONG.nghi.nghieng | Trông giống... giống cái gì ấy nhỉ? *Giống cái vương miện.* Ơ. Đừng nói là...
+ rong! | %10@-.8*1.5 %10@-.3,.2*1.5 %10@.2*1.5 %10@.7,.1*1.5 | Chiếp chiếp chiếp chiếp! Một đàn *gà con* lon ton chạy tới, xếp hàng sau lưng ngỗng, ưỡn ngực! !!HỘ GIÁ!
+ can | %10@0*2.6 | Bạn gà con bé nhất đi cuối, vấp ngã, đứng dậy, hô thật to: "*Chiếp!*" Nghĩa là: có mặt!
+# chao
+ can | BONG.vay.cuoi^cam=070 | Bạn đội thử cái mũ lên đầu xem có ai *xếp hàng sau lưng* không nào! Tạm biệt cả nhà! Quác!

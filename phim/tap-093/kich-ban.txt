@@ -1,0 +1,50 @@
+tieude: Điền Vào Chỗ Trống, Nó Ngồi Luôn Bàn Cuối! | Bông Đại Tỷ
+tap: 93
+mota: Bài tập điền từ của lớp Bông hơi nguy hiểm: điền gì vào chỗ trống, thứ ấy xuất hiện ngay cuối lớp. Bà mang rá rau tới, đàn vịt đi qua, và Tèo thì viết vào hai chữ... "sân trường"!
+tukhoa: điền vào chỗ trống, bài tập tiếng Việt, lớp học, đàn vịt, bà nội
+ghim: Trong cặp của em có một... Điền giúp Bông với! ✍️
+bia: ĐIỀN GÌ/RA NẤY!
+# mo
+BBC-001 trung | BA.vui.gio BONG.ha | Bạn nhìn bàn cuối lớp tớ đi. Bà nội tớ đang ngồi đó. *Nhặt rau muống.* Giữa giờ Tiếng Việt! !!BÀ NỘI?!
+ | &93(0>.6) | Vì tớ vừa điền chữ "bà em" vào chỗ trống! *Điền gì, nó ra ngay chỗ đó!*
+ can | BONG.hong.nguong^cam=002 | Chào cả nhà, tớ là Bông! Vở bài tập của lớp tớ rất lạ: điền chữ gì vào *chỗ trống*, thứ ấy sẽ tới ngồi bàn cuối.
+# vd
+BBC-001 trung | N18.vui.gio BONG.hao | Cô giáo phát vở mới: "Các em làm bài điền từ nhé. *Câu một: Người em yêu nhất là...*" Dễ quá! Tớ viết ngay: "bà em".
+ trung | BA.ha.gio BONG.nguong | Phụt! Bà xuất hiện, tay còn cầm rá rau: "Ơ, *bà đang dở nồi canh* mà cháu!" Rồi bà nhìn quanh: "Lớp cháu đông nhỉ. Ăn cơm chưa?" ~BAT-023@.2
+ trung | DUY.nghi.viet %3@.7*1.4 | Duy làm câu hai: "Dưới ao có một..." Duy viết: "*đàn vịt*". Cạp cạp cạp! Cả lớp nhấc chân lên bàn! ~BAT-082@5 ~BAT-082@6
+ can! | COM.so.nhao | Mười hai con vịt đi thành hàng, *điểm danh rất nghiêm túc*! !!CẠP CẠP CẠP!
+# rac
+BBC-001 trung | N18.nguong.gio BA.vui | Cô giáo hơi bối rối: "Các em... điền *từ nhỏ nhỏ thôi* nhé." Bà nội thì đã kịp rang xong đĩa lạc, đi từng bàn mời.
+ | TEO.vui.gio^cam=039 | Tèo nhận đĩa lạc, mắt sáng lên: "Cô ơi, mai mình *học bài này nữa* được không ạ?"
+ trung | MIT.vui.viet BONG.nghi | Em Mít học ghép lớp hôm nay. Câu ba: "Em thích ăn..." Mít viết: "*mây*". Một đám mây chui vào, ngồi ngay ngắn, mưa nhẹ lên vở Mít. ~TT-092@6:-8
+ can | COM.nguong.viet | Cốm viết: "Mùa xuân có *hoa*." Hoa mọc kín bàn. Đẹp quá! Chỉ khổ bạn ngồi cạnh bị viêm mũi, hắt xì tới câu mười.
+ | BI.cuoi.gio | Bi ngó qua cửa sổ, hét vào: "Chị ơi, điền *một con khủng long* đi!" Không! Không ai được nghe lời Bi!
+ trung | THAY.ha.gio BONG.nguong | Có bạn điền: "Thầy Nghiêm có một... *đôi cánh*." Thầy đang dạy lớp bên, tự nhiên thấy mình lơ lửng. Thầy vẫn giảng bài. Từ trên trần.
+ | N19.nghi.gai N18.so | Thầy hiệu trưởng ghé qua, thấy vịt, thấy mây, thấy bà nội. Thầy khép cửa lại rất nhẹ: "Xin lỗi, *tôi nhầm phòng*."
+ trung! | TEO.nhay.viet DUY.nghi | Rồi tới câu tám: "*Sân trường em có một...*" Tèo cười hí hí: "Để tớ điền cái này hay lắm!" Tèo viết: "sân trường". !!TÈO ƠI!!!
+ can | DUY.ha.gai | "Khoan! Sân trường em có một... *sân trường*?! Mà trong sân trường đó lại có một..." ~TT-155@6:-12
+# nguy
+BBC-004 rong! | TEO.ha@-.8 BONG.ha.lui@0,-.2 DUY.so.gai@.8 | ẦM! Cả cái sân trường *mọc ra trong lớp*! Trên sân ấy có một lớp học nhỏ hơn! Trong lớp ấy lại có một sân trường nhỏ hơn nữa! ~BAT-056@.1
+ trung | BONG.so.gio COM.so | Tớ nhìn xuống. Dưới kia có một *Bông bé bằng ngón tay*, cũng đang nhìn xuống. Tớ nhìn lên. Trời ơi! Có con mắt của ai to thế kia?! !!AI NHÌN TỚ?!
+ can | TEO.khoc.gio | Tèo mếu: "Tớ *đói* rồi. Mà Tèo bé ở dưới cũng đói. Tèo to ở trên chắc cũng đói. Đói... ba tầng."
+ | COM.so.gio | Cốm vẫy tay với Cốm tầng dưới. Cốm tầng dưới *vẫy lại chậm mất một nhịp*. Cốm sợ quá, thôi không vẫy nữa.
+ trung | BA.vui.gio COM.meu | Chỉ có bà là bình tĩnh: "Tầng nào ăn cơm rồi thì *giơ tay*!"
+# nghi
+BBC-004 can+ | BONG.suy^cam=002 | Phải ra khỏi đây. Mà cửa ở tầng nào? Tớ giở lại vở. Điền gì thì có nấy. Vậy còn câu nào... *đang bỏ trống* không?
+ can | BONG.long.gio^cam=002 "CÂU_SỐ_KHÔNG!"@0,-.2/2.35 | Có! Trên đầu trang: "Ví dụ: Trước mặt em là một..." *Chưa ai điền cả!*
+# giai
+ trung | BONG.hao.viet DUY.vui.gio | Tớ cầm bút, viết thật rõ ràng, đủ dấu đủ nét: "*lối ra*". Duy canh cho tớ không sai chính tả. Sai là ra... lối rá!
+ | MIT.nghi.nghieng | Em Mít ôm một con vịt, thì thầm: "Chị nhớ viết *to to*, để bạn vịt đọc được nữa nhé."
+ can | BONG.nghi.viet^cam=004 | Chấm một cái dấu chấm hết. *Nín thở...*
+ | &93(.6>.05) | Phụt! Một cánh cửa sáng trưng hiện ra giữa trang vở! *Từng tầng, từng tầng gấp lại* như cái đèn lồng giấy! ~BAT-039@.1 ~BAT-044@3 ~BAT-065@5
+ can! | TEO.cuoi.chay | "*Chạy mau! Vịt đi trước!*" !!LỐI RA KÌA!
+BBC-001 rong | COM.nhao.cuoi@-.8 BONG.hao.hong@0,-.2 TEO.nhao.cuoi@.8 *36@0,-.6/.9*1.4 | Cả đoàn chui ra khỏi trang vở, lăn ra sàn lớp thật! *Sàn chỉ có một tầng!* Chưa bao giờ thấy thương cái sàn thế!
+ can | N18.vui.gat | Cô thở phào, dặn: "Viết gì cũng phải *nghĩ xem nó ở vào đâu* cho vừa, các em nhé."
+ can | TEO.nguong.viet | Tèo sửa lại câu tám: "Sân trường em có một... *cái cây*." Đơn giản, mát mẻ, không ai phải chạy.
+# ket
+BBC-001 trung | BA.vui.vay BONG.vui.vay | Bà xách rá ra về, chào cô, chào cả lớp. *Lớp học yên tĩnh trở lại*. Tớ gấp quyển vở, đặt lên bàn, thở ra nhẹ nhõm.
+ can! | BONG.ha.giat | Cộc cộc cộc! *Tiếng gõ gấp lắm!* Mà không phải ở cửa lớp. Ở... trong quyển vở?! ~BAT-032@.1 ~BAT-032@.4 ~BAT-032@.7 !!GÕ TỪ TRONG VỞ!
+ trung | BA.gian.gio BONG.nguong | Bà quay lại, chống nạnh: "Đứa nào *điền nốt cái rổ* cho bà mau!"
+ can | BA.nguong.gio | "Bà để quên. *Rau còn ở trong kia!*"
+# chao
+ can | BONG.vay.cuoi | Đố bạn điền: Bông Đại Tỷ là một bạn rất... *gì nào*? Viết nhanh cho Bông biết nhé!

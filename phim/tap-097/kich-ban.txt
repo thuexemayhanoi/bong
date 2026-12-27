@@ -1,0 +1,50 @@
+tieude: Biển Chỉ Đường Quay Mặt Nhìn Người Lạc! | Bông Đại Tỷ
+tap: 97
+mota: Mọi biển chỉ đường trong phố tự quay mặt về phía ai đang bị lạc. Bố cầm bản đồ ngược, cả ngõ đồng loạt quay sang nhìn bố. Khách du lịch thì đứng giữa phố chẳng đọc được chữ nào!
+tukhoa: biển chỉ đường, lạc đường, bản đồ, phố cổ, bồ câu
+ghim: Bạn đã bao giờ bị lạc chưa? Kể Bông nghe! 🧭
+bia: BIỂN ĐƯỜNG/BIẾT NHÌN!
+# mo
+BBC-023 can | BONG.ha.gio | Đừng quay lại. Cứ đi bình thường. Có... *mười bảy cái biển chỉ đường* đang nhìn em trai tớ! !!BIỂN ĐANG NHÌN!
+ | &97(0>.6) | Cứ có ai *không biết mình đang ở đâu*, là biển trong phố quay hết mặt về phía người đó!
+ can | BONG.hong.cuoi | Chào cả nhà, tớ là Bông! Phố tớ có mấy cái biển chỉ đường rất lạ: chúng *quay mặt nhìn người bị lạc*.
+# vd
+BBC-023 trung | BONG.vui.gio BI.vui | Hôm nay tớ dẫn Bi đi tham quan phố cổ. Tớ hỏi: "Bi, em biết mình đang ở đâu không?" Bi đáp to: "*Ở cạnh chị!*" Kẹt... kẹt... kẹt... ~BAT-034@8:-6
+ can | BI.so.nghieng | Mười bảy cái biển từ từ quay lại. *Nhìn chằm chằm vào Bi.* Bi nép vào tớ: "Chị ơi, em có nợ tiền ai đâu."
+ | %1@0*1.6 | Mèo Mướp đi ngang. Biển liếc một cái rồi thôi. *Mèo thì lúc nào cũng biết mình đang ở đâu.*
+ trung | BO.hao.gio^cam=007 BONG.nghi | Bố bảo: "Để bố dẫn! Bố thuộc phố này *từ hồi còn bé*!" Bố giở bản đồ ra, chỉ trỏ rất oai. Bản đồ thì đang cầm ngược.
+ can! | BO.ha.lui | Kẹt! *Cả con ngõ đồng loạt quay sang bố*! Biển đường, biển số nhà, cả cái biển "Bán bún chả"! ~BAT-034@.2 !!CẢ NGÕ NHÌN BỐ!
+# rac
+BBC-023 trung | BO.nguong.gai ME.nhay | Bố đỏ mặt, rẽ đại vào một ngõ: "Bố đi *đường tắt* đấy." Biển ở ngõ đó cũng quay lại nhìn. Mẹ cười: "Biển nó biết hết rồi anh ạ."
+ trung | N16.meu.gio N30.roi.gai | Mà biển đã nhìn người lạc thì *không chỉ đường cho ai nữa*! Khách du lịch đứng giữa phố, chỉ thấy toàn lưng biển. Chú giao hàng đi vòng tròn.
+ | N16.roi.gio | Bạn hướng dẫn viên giơ cờ: "Thưa quý khách, bên trái là... là *một bức tường rất cổ*." Bức tường ấy mới xây tuần trước.
+ trung | N30.roi.dua TEO.long | Chú giao hàng mang bát phở đi từ sáng: "Cho hỏi... *đây là Hàng Bạc hay Hàng Gà*?" Tèo nhận luôn: "Dạ đây là hàng... cháu ạ!"
+ trung | DUY.suy.viet COM.chan | Duy lập công thức: "Người lạc càng nhiều, biển càng quay. Biển càng quay, *người càng lạc*. Đây gọi là... vòng luẩn quẩn." Rồi Duy cũng lạc.
+ can | DUY.meu.gio | "Tớ chỉ vừa *cúi xuống viết* thôi mà!"
+ | COM.cuoi.chi DUY.nguong | Cốm chỉ: "Duy ơi, cậu đang đứng *trước cửa nhà cậu* đấy." Duy ngẩng lên. Ừ nhỉ.
+ trung | ONG.vui.gio BA.gian | Ông nội đứng ngay trước cửa nhà mình, hỏi: "Nhà mình ở đâu ấy nhỉ?" Bà bảo ông *đùa đấy*. Biển không biết đùa. Biển quay cái rắc. ~BAT-034@7
+ | THAY.nghi.hong | Riêng thầy Nghiêm thì *không cái biển nào dám nhìn*. Có cái còn quay mặt đi chỗ khác, đứng thẳng lên.
+ trung! | N24.gian.gio BONG.so.lui | Pin pin! Bác tài xe buýt thò đầu ra: "Biển đâu? Tôi *đi qua hồ ba lần* rồi! Hành khách còn tưởng là tour!" ~BAT-055@.1 !!BA VÒNG HỒ!
+# nguy
+BBC-023 trung | COM.so.gio BONG.so | Bỗng Cốm níu tay tớ: "Bông ơi! Có em bé *đang khóc* kìa!" Một em nhỏ xíu đứng giữa đám đông, biển vây quanh em, nhìn. Em càng sợ. ~TT-104@8:-12
+ can! | MIT.khoc | Là *em Mít*! Mít lạc mẹ! !!MÍT LẠC RỒI!
+ trung | BONG.nghi.om MIT.khoc.om | Tớ chạy tới, ngồi xuống ngang tầm mắt em: "Có chị đây rồi. *Mình đứng yên một chỗ nhé*, không chạy lung tung."
+# nghi
+BBC-023 can+ | BONG.suy | Biển nhìn vì mình không biết mình ở đâu. Không phải nó trêu. *Nó lo đấy!* Vậy chỉ cần ai cũng biết mình đang đứng chỗ nào...
+ can | BONG.long.gio^cam=003 "VẼ_BẢN_ĐỒ_XUỐNG_ĐƯỜNG!"@0,-.2/2.35 | Vẽ một cái bản đồ *thật to, ngay dưới chân*!
+# giai
+ trung | BONG.hao.viet COM.vui.viet | Cả hội lấy phấn, vẽ kín quảng trường. Đây là hồ, đây là chợ, *đây là cây bàng có tổ chim*. Mít vẽ thêm cái nhà có mẹ đứng ở cửa.
+ can | BONG.vui.gio | "Bà con ơi! Ai nhìn thấy gì quanh mình thì *đứng vào chỗ ấy trên bản đồ* nhé!"
+ trung | BO.long.gio N30.vui.vay | Bố bước vào ô có quán bún chả: "À! *Mình đang ở đây!*" Chú giao hàng đứng vào ô Hàng Gà. Từng người, từng người, gật gù.
+ | &97(.6>.05) | Kẹt... kẹt... Từng cái biển thở phào, *quay về đúng hướng*, thẳng tắp như hàng lính! ~BAT-034@.2 ~BAT-065@4
+ can! | MIT.cuoi.nhao | "*Mẹ em kia rồi!* Ở ngay chỗ cây bàng!" !!MẸ KIA RỒI!
+ rong | N16.cuoi.vay@-.8 BONG.hao.hong@0,-.2 N24.cuoi.vay@.8 *36@0,-.5/.9*1.4 | Phố lại nhộn nhịp! Xe buýt đi đúng tuyến, phở tới đúng nhà. *Hơi nguội, mà đúng nhà!*
+ | BO.nguong.gio | Bố ghé tai tớ: "Lần sau con *nhắc bố cầm bản đồ cho đúng chiều* nhé. Nhắc khẽ thôi."
+ can | BONG.vui.gat | Bị lạc thì đừng chạy. *Đứng yên, nhìn quanh, và hỏi người đáng tin* nhé!
+# ket
+BBC-023 trung | %14@.4,.3*1.6 BONG.vui@-.7 | Chiều xuống, phố vắng dần. Một con bồ câu sà xuống giữa cái bản đồ phấn, đi đi lại lại, *nghiêng đầu ngó*.
+ can | BONG.nghi.nghieng | Nó đứng vào ô cái hồ. Lắc đầu. Đứng vào ô chợ. Lắc đầu. Hình như nó đang... *tìm nhà*?
+ can! | BONG.ha.lui | Kẹt!!! Mười bảy cái biển cùng lúc... *ngẩng mặt lên trời*! ~BAT-034@.1 !!NGẨNG LÊN TRỜI!
+ trung | BI.cuoi.chi BONG.nguong | Bi gãi đầu: "Thôi chết, chị ơi. Bản đồ của mình... *quên vẽ mây* rồi."
+# chao
+ can | BONG.vay.cuoi | Bạn có thuộc địa chỉ nhà và *số điện thoại của bố mẹ* chưa? Học thuộc ngay hôm nay nhé! Tạm biệt!

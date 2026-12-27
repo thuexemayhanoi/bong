@@ -1,0 +1,46 @@
+tieude: Trạm Cứu Hộ Dây Sạc Đi Lạc! | Bông Đại Tỷ Tập 100
+tap: 100
+mota: Mọi dây sạc bị bỏ quên trong nhà tụ lại thành một sinh vật dài ngoằng đầy đầu cắm, chỉ muốn tìm đúng ổ của mình. Bi tưởng con rết, bố thì hết pin, còn Bông mở hẳn một trạm cứu hộ!
+tukhoa: dây sạc, hết pin, đồ thất lạc, dọn nhà, tập 100
+ghim: Nhà bạn có bao nhiêu sợi dây sạc không biết của ai? 🔌
+bia: DÂY SẠC/ĐI LẠC!
+# mo
+BBC-014 trung | BI.so.lui BONG.ha | "Chị ơi! Dưới gầm ghế có *con rết khổng lồ*! Nó có... hai mươi cái đầu!" Mà đầu nào cũng... đầu cắm điện?! !!CON GÌ THẾ?!
+ | &100(0>.6) | Không phải rết đâu! Là *tất cả dây sạc bị bỏ quên* trong nhà, tụ lại với nhau, thành một bạn dài ngoằng!
+ can | BONG.hong.cuoi^cam=064 | Chào cả nhà, tớ là Bông! Tập một trăm rồi đấy! Nhà tớ có luật rất lạ: dây sạc nào bị *bỏ quên lâu quá* sẽ tự đi tìm chủ.
+# vd
+BBC-014 trung | BO.roi.gio^cam=061 ME.nghi | Chuyện bắt đầu từ sáng. Bố la lên: "Ai lấy *dây sạc của bố*? Còn một phần trăm!" Mẹ mở ngăn kéo. Hôm qua có cả mớ, hôm nay trống trơn. ~BAT-050@4
+ can | BO.meu.gio^cam=061 | Tít. "Không phần trăm." Bố nhìn màn hình đen, thấy *mặt mình trong đó*. Bố chào một cái cho đỡ buồn.
+ trung | BI.nghi.nghieng BONG.nghi | Rồi Bi nghe tiếng loạt soạt. Cái gì đó bò qua chân tủ, *thử chui vào lỗ khóa*, lắc đầu. Thử chui vào mũi mèo Mướp. Mướp hắt xì. ~BAT-080@6
+ trung! | %21@.5*1.4 BONG.ha.lui@-.7 | Nó ngẩng lên nhìn tớ! Hai mươi cái đầu cắm, *đầu nào cũng nghiêng nghiêng*, như muốn hỏi: "Có phải nhà em ở đây không?" !!NÓ HỎI KÌA!
+# rac
+BBC-014 trung | %21@.4*1.4 BO.long.gio@-.7 | Bố mừng quá, chụp đuôi nó cắm vào điện thoại. *Không vừa.* Thử đầu khác. Lật lại. Lật lại nữa. Vẫn không vừa! Ai cũng biết cảm giác này mà.
+ trung | %21@.5*1.4 BI.vui.om@-.6 | Nó buồn, cuộn tròn lại. Bi thương quá, thổi phù phù: "Đừng khóc nữa, *chập điện đấy*."
+ trung | DUY.suy.gio COM.nghi | Duy soi kính lúp: "Sợi này của cái máy nghe nhạc *đời ông Bành Tổ*. Sợi này của cái đèn. Sợi này... của cái gì có trời mới biết."
+ trung | TEO.vui.dua %21@.6*1.3 | Tèo cũng góp một sợi, còn dính *vụn bánh mì*: "Hôm nọ tớ tưởng là mì ăn liền." Sinh vật ấy dài thêm một khúc, hơi thơm.
+ | THAY.nghi.gio | Thầy Nghiêm thì biết phân loại theo tuổi: "Sợi này *cùng khóa với tôi*." Thầy nhìn nó, nó nhìn thầy. Hai bên hiểu nhau.
+ trung | ONG.vui.gio BA.nghi | Ông nội mang ra cả một hộp bánh quy: "Ông *giữ từ năm chín mươi*!" Mở ra không có bánh. Toàn dây. Bà bảo: "Tôi đoán ngay mà."
+ rong! | %21@.2*1.9 BO.ha.lui@-1 ME.ha.lui@1.1 | Rào rào! Dây trong hộp nhảy ra, *nhập hội*! Giờ nó dài từ phòng khách ra tới ngõ, quấn ba vòng quanh cột đèn! ~BAT-059@3 !!DÀI TỚI NGÕ!
+ can | N20.nghi.gio | Bác bảo vệ gọi điện: "Alô, có *con gì* đang xếp hàng trước ổ cắm nhà tôi. Mà nó lễ phép lắm, nó gõ cửa."
+# nguy
+BBC-014 trung! | DUY.so.gio BONG.so | "Bông ơi! Nó *thử hết mọi ổ* mà không ổ nào vừa! Nó mệt rồi, đang mờ dần đi!" Hai mươi cái đầu rũ xuống. ~BAT-050@4 !!NÓ MỆT RỒI!
+ can | ME.nguong.gio | Mẹ thở dài: "Lỗi tại mình. Mua cái mới là *quăng cái cũ vào góc*, có bao giờ nhìn lại đâu."
+ trung | BI.khoc.om BONG.meu | Bi ôm một đầu dây: "Nó chỉ muốn *được ai cần tới* thôi mà chị..."
+# nghi
+BBC-014 can+ | BONG.suy | Cả một đám đông thì rối. Mà từng sợi thì *sợi nào cũng có một chủ*. Vậy phải cho từng bạn tự nhận ra nhà mình...
+ can | BONG.long.gio^cam=008 "TRẠM_CỨU_HỘ!"@0,-.2/2.35 | Giống hồi tập bốn ba ấy! *Chia việc ra, mỗi bạn một cửa!*
+# giai
+ trung | BONG.hao.viet COM.vui.viet | Bọn tớ làm một dãy cổng bằng bìa cứng. Mỗi cổng vẽ một hình: *điện thoại, đèn bàn, máy cạo râu của ông*, con rô bốt hút bụi.
+ can | BONG.vui.gio | "Mời các bạn *xếp hàng*! Đi chậm thôi! Thấy hình nào quen thì bước vào nhé!"
+ trung | N19.vui.dua THAY.vui.dua | Cả xóm mang đồ cũ tới. Thầy Nghiêm mang *cái đài hồi thầy đi học*. Tách! Vừa khít! Đài hát. Lần đầu tiên tớ thấy thầy cười hết cỡ.
+ | &100(.6>.05) | Tách! Tách! Tách! Từng sợi về đúng nhà! Đèn sáng, đài kêu, rô bốt chạy! *Con rết ngắn dần, ngắn dần...* ~BAT-048@1 ~BAT-048@2 ~BAT-048@3 ~BAT-065@5
+ can! | BO.cuoi.nhao^cam=061 | "*Lên nguồn rồi!* Hai phần trăm! BA phần trăm!" Bố ôm sợi dây như ôm bạn cũ. !!LÊN NGUỒN!
+ rong | COM.cuoi.vo@-.8 BONG.hao.hong@0,-.2 TEO.cuoi.vo@.8 *36@0,-.6/.9*1.4 | Cả phòng khách sáng bừng! Đồ cũ, bạn cũ, *cái nào cũng còn dùng được*! Đẹp như đêm hội!
+ can | BONG.vui.gat | Một trăm tập rồi, tớ thấy cái gì hỏng, cái gì rối, cái gì lạ... *cứ nhìn kỹ một chút* là có cách.
+# ket
+BBC-014 trung | %21@.4*.9 BONG.nghi.nghieng@-.6 | Nhưng khoan. Còn đúng *một sợi*. Bé xíu, cũ kỹ. Nó đi qua hết các cổng. Không cổng nào vừa cả.
+ trung | MIT.vui.dua %21@.5*.9 | Em Mít chìa ra *cái ổ cắm đồ chơi* bằng gỗ: "Cho bạn ấy ở nhà em đi ạ." Sợi dây rụt rè... Tách. Vừa khít.
+ can! | MIT.long.om | Nó cuộn tròn lại trong lòng Mít, *ngủ mất rồi*! ~TT-029@2:-10 !!NGỦ RỒI!
+ can | BONG.long.thi | Trên đầu nó hiện lên một dòng chữ nhỏ xíu: "Đang sạc: không phần trăm. *Đang mơ: một trăm phần trăm.*"
+# chao
+ can | BONG.vay.cuoi | Cảm ơn bạn đã đi cùng Bông *một trăm chuyện kỳ lạ*! Bạn thích tập nào nhất? Viết cho Bông nhé! Hẹn gặp lại!

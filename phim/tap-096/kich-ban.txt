@@ -1,0 +1,49 @@
+tieude: Bà Vuốt Điện Thoại, Kéo Cả Bầu Trời Xuống! | Bông Đại Tỷ
+tap: 96
+mota: Ứng dụng thời tiết của bà vuốt lên vuốt xuống là kéo cả bầu trời theo. Bà vuốt một cái, mây sà xuống tận luống cải. Bà vuốt ngang tìm thứ Năm, cả đàn chim trôi vèo qua hiên nhà!
+tukhoa: bà ngoại, thời tiết, điện thoại, tưới rau, bầu trời
+ghim: Bạn muốn kéo thời tiết gì xuống sân nhà mình? ☁️
+bia: BÀ KÉO/BẦU TRỜI!
+# mo
+BBC-020 trung | N8.vui.dt BONG.ha.lui | Bà ơi! Bà đang làm gì thế ạ?! "Bà xem thời tiết." *Mà bà vừa kéo đám mây xuống ngang mũi cháu rồi!* !!MÂY NGANG MŨI!
+ | &96(0>.6) | Vuốt xuống một cái, *cả bầu trời trôi xuống*! Vuốt lên, nó lại chạy lên! Y như kéo trang sách!
+ can | BONG.hong.nguong^cam=061 | Chào cả nhà, tớ là Bông! Điện thoại bà tớ có ứng dụng thời tiết rất lạ: *vuốt màn hình* là kéo được cả trời thật.
+# vd
+BBC-020 trung | BO.vui.dua N8.long | Bố mua tặng bà cái điện thoại mới: "Mẹ xem thời tiết cho tiện *tưới rau*." Bà đeo kính, giơ một ngón tay, chọc chọc như chọc quả bưởi.
+ | N8.nghi.nghieng | Bà gõ gõ vào mặt kính: "Alô, *trời đấy à*?" Bố bảo: "Mẹ ơi, cái này không phải để gọi ạ."
+ trung | N8.nghi.dt N7.nghi | "Tuần sau có mưa không nhỉ?" Bà *vuốt xuống*. Rầm rì... mây đen tụt xuống, đậu kín luống cải. Ông thò đầu ra khỏi mây: "Bà nó ơi, ai tắt đèn thế?" ~TT-083@5:-10
+ can | N8.nguong.nghieng | Bà dí mắt vào màn hình: "Sao chữ cứ *mờ mờ* ấy nhỉ?" Dạ, tại bà đang đứng trong mây ạ.
+ trung! | N8.vui.dt %14@.6,.1/1.2*1.5^di=-.9 | Bà vuốt ngang tìm thứ Năm. Vèo! *Cả đàn chim trôi ngang hiên nhà*, mắt tròn xoe, cánh vẫn đang vỗ! ~BAT-029@3 !!CHIM TRÔI!
+# rac
+BBC-020 trung | N8.nghi.dt BONG.roi | Vuốt tới thứ Sáu: nắng chói. Thứ Bảy: gió giật. Chủ nhật: *có cầu vồng*. Bà lướt ba giây, tớ sống hết một tuần.
+ trung | BI.cuoi.nhao TEO.long | Em Bi thích lắm: "Bà ơi! Bà vuốt tới *Tết* đi!" Vèo vèo vèo! Hoa đào nở, pháo hoa nổ, Tèo kịp ăn hai cái bánh chưng. ~BAT-029@4
+ can | TEO.meu.gio | "Ơ! Sao bà vuốt đi rồi? *Còn miếng nữa mà!*"
+ | MIT.vui.nhao | Em Mít xin: "Bà vuốt tới *sinh nhật cháu* đi ạ!" Vèo! Mít thổi nến xong, bà lỡ tay vuốt tiếp. Mít thành sáu tuổi rưỡi.
+ trung | N20.gian.gio BONG.nguong | Bác hàng xóm chạy sang: "Bà ơi, tôi *phơi thóc bảy lần* sáng nay rồi! Cứ phơi là mưa, cứ cất là nắng!"
+ trung | DUY.suy.viet COM.nghi | Duy tính: "Mỗi lần bà vuốt một phân, mây đi *hai cây số*. Tay bà mà ngứa thì... cả nước đổi mùa."
+ | COM.nguong.gai | Cốm nhìn tủ quần áo: "Bà ơi, cháu mới *thay đồ lần thứ chín* sáng nay đấy ạ."
+ trung | THAY.nghi.di@-.6^di=.4 BONG.nguong@.9 | Thầy Nghiêm đi ngang, bên trái đầu thầy nắng, bên phải đầu thầy mưa. Thầy *đi đúng ở giữa*. Áo vẫn thẳng.
+ trung! | N8.vui.gio N7.ha | Bà phát hiện ra cái mới: "Ơ, cái này *chạm hai lần* thì sao nhỉ?" Cộp cộp. ÀOOOO! ~TT-090@5 !!ÀOOO!
+ can | N7.nguong.gai | Mưa trút xuống đúng *chỗ ông đang đứng*. Ông vuốt mặt: "Tôi có phải là cải đâu hả bà?"
+# nguy
+BBC-020 trung! | N8.so.dt BONG.so | Bà cuống quá, vuốt loạn cả lên! *Sấm bên trái, tuyết bên phải*, gió cuốn cái nón bay vèo! Luống cải ngả nghiêng! ~TT-085@.3:-6 !!LOẠN HẾT RỒI!
+ can | N8.meu | Bà giơ hai tay lên, không dám chạm nữa: "Thôi, bà *già rồi, không biết dùng*. Cháu cất đi cho bà."
+ trung | BONG.meu.nghieng BO.nguong | Bố gãi đầu: "Tại con. Con mua xong rồi *đi luôn*, chẳng chỉ cho mẹ câu nào." Bà cười, mà mắt bà buồn.
+# nghi
+BBC-020 can+ | BONG.suy | Bà tớ tay khéo lắm. Bà nhặt sạn trong gạo không sót một hạt. Bà xâu kim không cần kính. *Bà chỉ chưa có ai chỉ thôi.*
+ can | BONG.long.gio "VUỐT_NHƯ_NHẶT_RAU!"@0,-.2/2.35 | "Bà ơi! Bà vuốt *nhẹ như lúc bà nhặt rau* ấy ạ!"
+# giai
+ trung | BONG.vui.om N8.long.dt | Tớ ngồi xuống cạnh bà, cầm tay bà. "Một ngón thôi. *Chậm thôi. Rồi nhấc tay lên.*" Mây trôi xuống từ từ... dừng lại đúng mép rau!
+ can | N8.vui.gio | "Giờ bà chạm hai lần, *nhẹ như gõ trứng*." Cộp, cộp. Mưa rơi lất phất. Vừa đủ ướt lá. ~TT-084@4:-14
+ | &96(.6>.05) | Rồi hai ngón chụm lại... *thu nhỏ*! Đám mây bé bằng cái gối, bay theo ngón tay bà, tưới từng gốc cải một! ~BAT-041@3 ~BAT-065@6
+ can! | N8.cuoi.gio | "Trời ơi! Bà *điều khiển được trời* rồi này!" !!BÀ LÀM ĐƯỢC RỒI!
+ rong | N7.vo.cuoi@-.8 N8.hao.hong@0,-.2 BO.vo.cuoi@.8 *36@0,-.5/.9*1.4 | Cả xóm mang chậu cây sang nhờ bà tưới giúp! Bà đi từng nhà, *mây con lon ton theo sau* như chú cún!
+ can | BONG.vui.gat | Người lớn dạy mình cầm đũa, buộc dây giày. Tới lượt mình, chỉ cần *kiên nhẫn một tí*.
+ trung | N20.cuoi.dua N8.vui | Bác hàng xóm phơi thóc cũng được bà tặng riêng *một khoảnh nắng vuông vức*, vừa đúng cái sân.
+# ket
+BBC-020 trung | N8.nghi.dt BONG.vui | Chiều, bà gọi tớ: "Bông ơi, dùng thích lắm. Có điều *chữ bé quá*, bà đọc không rõ." Chuyện nhỏ! Để cháu phóng to cho bà!
+ can | BONG.hao.gio^cam=061 | Hai ngón tay đặt lên chữ "có tuyết nhẹ", rồi *kéo rộng ra*... Khoan. Tớ vừa phóng to cái gì ấy nhỉ?
+ trung! | N7.ha.nga BONG.ha.lui@-.8 | Bụp! *Một bông tuyết to bằng cái chăn* rơi xuống, trùm kín ông tớ! ~BAT-019@.1 ~BAT-031@1 !!BÔNG TUYẾT!
+ can | N7.nguong.gai | Từ trong bông tuyết, ông nói vọng ra: "Bà nó ơi... *tuần sau có mưa không*?"
+# chao
+ can | BONG.vay.cuoi | Cuối tuần này bạn chỉ cho ông bà *một điều mới* trên điện thoại nhé! Từ từ thôi! Tạm biệt!

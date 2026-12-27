@@ -1,0 +1,51 @@
+tieude: Muỗi Ăn Mất Nốt Nhạc Của Đội Hát! | Bông Đại Tỷ
+tap: 95
+mota: Muỗi ở đây không hút máu, chúng hút nốt nhạc. Đội hát vừa lên tới nốt cao là cả đàn muỗi no căng, điệp khúc biến mất. Tối nay lên sân khấu, cả đội chỉ còn biết há miệng!
+tukhoa: con muỗi, nốt nhạc, đội hát, điệp khúc, hát tốp ca
+ghim: Bạn hát được nốt cao tới đâu? Coi chừng muỗi! 🎵
+bia: MUỖI ĂN/NỐT NHẠC!
+# mo
+BBC-005 trung | COM.ha.gio BONG.ha | Cả đội hát đang lên tới đoạn cao nhất, hay nhất, xúc động nhất, và... *im re*! Há miệng mà không ra tiếng! !!MẤT TIẾNG!
+ | &95(0>.6) | Thủ phạm đây! Một con muỗi *béo tròn*, trong bụng nó có nốt Son đang sáng lấp lánh! ~BAT-012@.5:-6
+ can | BONG.hong.nguong | Chào cả nhà, tớ là Bông! Muỗi ở phố tớ rất lạ: chúng không đốt ai cả. Chúng chỉ *hút đúng nốt nhạc mình thích*.
+# vd
+BBC-005 trung | N18.vui.gio COM.vui | Tối nay lớp tớ hát tốp ca. Cô giáo bắt nhịp: "Hai, ba!" Bọn tớ hát rất hay. Tới *nốt cao nhất*... vo ve vo ve... phụt! Mất. ~BAT-012@5:-6
+ can | N18.nghi.nghieng | Cô nhíu mày: "Sao tới đoạn đó các em lại *nghỉ ăn* thế?"
+ trung | %12@.5,.1/1.1*1.5 BONG.nghi@-.6 | Tớ thử ngân một mình. Aaaa... Ba con muỗi bay tới, hút lấy hút để, bụng tròn căng, rồi *rơi bộp xuống gối*, nằm ợ ra nhạc. ~BAT-031@7
+ can! | %12@0,.1/.4*2.2 | *Ợ... son! Ợ... la!* !!Ợ RA NHẠC!
+# rac
+BBC-005 trung | TEO.hao.gio DUY.lac | Tèo xung phong: "Để tớ hát, *muỗi chê*!" Tèo hát. Muỗi bay ra xa thật. Mà khán giả cũng bay ra xa.
+ | MIT.vui.gio | Em Mít thì hát bài "Một con vịt". Muỗi nghe xong *không hút, mà ngồi xuống nghe tiếp*. Chúng nó thích Mít.
+ trung | THAY.nghi.gio BONG.nguong | Thầy Nghiêm chỉ hát được đúng *một nốt*, từ đầu tới cuối. Muỗi hút hết. Từ đó thầy nói câu nào cũng không có dấu huyền.
+ can | THAY.nghi.gio | "*Cac em ngôi xuông.*" Bọn tớ hiểu ý, mà cười đau cả bụng.
+ | N27.nghi.coi | Bác trọng tài đi ngang cũng khổ: thổi còi chỉ ra được *nửa đầu tiếng tuýt*. Nửa sau thì muỗi ăn mất. ~BAT-058@4
+BBC-014 trung | ONG.gian.gio BA.nhay | Ở nhà, ông tớ đang hát ru bé hàng xóm. Tới chữ "ơi" thì mất. Em bé tỉnh dậy, *chờ nốt "ơi"*, không chịu ngủ tiếp.
+ trung | ONG.nghi.gio^cam=036 BA.nghi | Chuông cửa nhà tớ kêu "kính" mà *không có "coong"*. Khách đứng chờ mãi, tưởng nhà chưa bấm xong. ~BAT-049@3
+ | ME.gian.gio | Mẹ thì hát trong bếp, tới đoạn ngân thì tịt. Mẹ cầm cái chảo đi tìm: "Con nào? *Con nào vừa ăn nốt của tôi?*"
+BBC-005 trung | DUY.suy.viet COM.meu | Duy phân tích: "Muỗi thích nốt cao vì *ngọt*. Nốt trầm thì hơi bùi. Còn giọng Tèo thì..." Tèo nhìn. Duy im.
+ can | BI.long.gio | Em Bi bắt được một con, lắc lắc bên tai: "Chị ơi, con này *có cả đoạn dạo đầu*!"
+ | BO.vui.gio | Bố huýt sáo gọi mèo. Huýt nửa câu thì mất. Mướp dừng lại giữa sân, *một chân giơ lên*, chờ nửa câu sau.
+# nguy
+BBC-005 trung! | N16.so.gio BONG.so | "Còn *năm phút nữa* mở màn!" Mà điệp khúc thì đang nằm trong bụng bốn mươi hai con muỗi, ngủ khò trên gối! ~BAT-055@.2 !!CÒN 5 PHÚT!
+ trung | N20.nghi.gio COM.lac | Bác bảo vệ xách bình xịt tới: "Để bác *xử lý* cho!" Đừng bác ơi! Xịt một cái là mất luôn bài hát!
+ can | COM.khoc.om | Cốm ôm tờ nhạc: "Đoạn điệp khúc là đoạn *cả lớp tự sáng tác* mà..."
+ | TEO.nguong.gio | Tèo vỗ vai Cốm: "Hay để tớ hát *điệp khúc thay* cho?" Cả đội đồng thanh: "Thôi!" May quá, nốt "thôi" này trầm, muỗi không lấy.
+# nghi
+BBC-005 can+ | BONG.suy | Lúc nãy con muỗi bị giật mình bay lên, tớ nghe rõ ràng nó *ngân lại nốt vừa hút*! Bay lên thì kêu. Vậy thì...
+ can | BONG.long.gio "DÀN_BÈ_MUỖI!"@0,-.2/2.35 | Vậy đâu cần đòi lại! *Cho muỗi hát cùng!*
+# giai
+ trung | BONG.hao.gio DUY.vui.viet | Bọn tớ chia gối thành từng hàng: hàng này nốt Son, hàng kia nốt La, *hàng cuối nốt Đố*. Duy dán nhãn từng cái gối.
+ can | BONG.vui.vay^cam=048 | Bà cho mượn cái quạt nan. Tớ thử phẩy nhẹ vào hàng Son. Vo... *Sonnnn!* Trong vắt! ~TT-104@5:-14
+ | COM.long.nhao | Cốm reo lên: "Nó hát *còn sạch hơn mình*!" Con muỗi ngượng, xoa bụng, nằm xuống lại.
+BBC-005 | &95(.6>.05) | Màn kéo lên! Cả đội hát lời, tớ đứng chỉ huy bằng quạt. Phẩy! Son! Phẩy! La! Phẩy! *Điệp khúc bay lên lấp lánh cả hội trường!* ~BAT-065@6
+ can! | N18.long.vo | Cô giáo ôm má: "Trời ơi! *Bè cao đẹp quá!* Em nào hát thế?" !!BÈ CAO ĐỈNH!
+ rong | COM.cuoi.gio@-.8 BONG.hao.cui@0,-.2 TEO.cuoi.gio@.8 *36@0,-.6/.9*1.4 | Khán giả đứng cả dậy! Đàn muỗi cũng xếp hàng cúi chào. Lần đầu tiên trong đời *được vỗ tay mà không phải né*! ~BAT-072@3
+ can | THAY.long.gat | Thầy Nghiêm lấy lại được dấu huyền. Thầy nói: "*Tuyệt vời.*" Nghe đầy đủ, ấm áp hẳn.
+ can | BONG.vui.gat | Đứa phá đám đôi khi chỉ là đứa *thích hát quá* mà chưa ai rủ thôi.
+# ket
+BBC-005 trung | N19.vui.gio COM.vui | "Hát lại! Hát lại!" Cả hội trường hô vang. Thầy hiệu trưởng cũng hô. *Bà tớ hô to nhất.* Được thôi! Hát lại nào!
+ can | BONG.hao.vay^cam=048 | Tớ quay lại phía dàn bè, giơ quạt lên thật oai, *phẩy một cái*... Im re.
+ can! | BONG.ha.nghieng | Mấy cái gối... *trống trơn*! !!MUỖI ĐÂU?!
+ trung | BONG.nguong.gio BI.gai | "Dạ thưa cô... dàn bè nhà em vừa bị *mẹ mắc màn nhốt hết* rồi ạ!" Dưới hàng ghế, mẹ tớ giơ cái màn lên, vẫy vẫy.
+# chao
+ can | BONG.vay.cuoi | Bạn hát một câu cho Bông nghe đi! Nếu tự nhiên thiếu mất một nốt thì... *nhìn quanh xem có ai no bụng* không nhé!

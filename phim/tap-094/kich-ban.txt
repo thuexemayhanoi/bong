@@ -1,0 +1,50 @@
+tieude: Kem Chảy Tới Đâu, Hết Mùa Hè Tới Đó! | Bông Đại Tỷ
+tap: 94
+mota: Kem của phố này giữ cả mùa hè: tan tới vạch nào, mùa hè lùi tới vạch đó. Đi ba bước đã phải mặc áo bông, hồ bơi thì đóng băng, mà Bông sắp thi bơi trong mười phút nữa!
+tukhoa: kem que, mùa hè, thi bơi, bốn mùa, bể bơi
+ghim: Bạn thích kem vị gì nhất? Đừng liếm vội nhé! 🍦
+bia: KEM TAN/HẾT HÈ!
+# mo
+BBC-033 can | BONG:014.ha.om | Tớ đang mặc đồ bơi, đứng cạnh bể bơi, giữa tháng Bảy. Và trước mặt tớ là... *một bể nước đá*! !!ĐÓNG BĂNG?!
+ | &94(0>.6) | Tại que kem này! Kem *tan tới đâu, mùa hè rút tới đó*! Sắp hết hè đến nơi rồi!
+ can | BONG:014.hong.nguong^cam=040 | Chào cả nhà, tớ là Bông! Quầy kem phố tớ bán loại kem rất lạ: *mùa hè nằm trong que kem*. Kem tan, hè lùi.
+# vd
+PX-1 trung | N29.vui.dua BONG.vui | Sáng nay cô bán kem vừa mở thùng, cả phố bừng nắng. Ve kêu râm ran, ai cũng áo cộc quần đùi. *Đúng chất mùa hè!* ~TT-090@5:-14
+ trung | BI.cuoi.nhao TEO.long | Em Bi mua một que, liếm một phát. Ơ? *Đầu ngõ lá rụng!* Bi liếm phát nữa. Giữa ngõ có người đốt lò sưởi!
+ can! | BI.ha.giat^cam=040 | "Chị ơi! Em *liếm mất tháng Tám* rồi!" !!MẤT THÁNG TÁM!
+ trung | TEO.vui.gio^cam=040 COM.so.om | Tèo thì ăn ba que một lúc. Ăn xong ngẩng lên, *tuyết rơi trên đầu Tèo*. Đúng mỗi trên đầu Tèo.
+ | THAY.nghi.gio | Thầy Nghiêm đi qua, đứng đúng vạch ranh giới, nhìn hai bên, *mở ô ra*. Bên này che nắng, bên kia che tuyết.
+# rac
+PX-1 trung | BO.roi.di@-.6^di=.5 ME.nghi@.9 | Bố đi làm về, ba bước đầu mặc áo phông, năm bước sau *phải khoác áo bông*, tới cửa thì đeo thêm khăn len, đi găng.
+ | ME.nghi.gio | Mẹ hỏi: "Anh đi *Sa Pa* về à?" Bố run cầm cập: "Dạ, anh đi... từ đầu ngõ về."
+ trung | ONG.vui.ngoi BA.nghi | Ông nội ngồi ở thềm, *nửa bên phải mùa hè, nửa bên trái mùa đông*. Ông quạt một tay, sưởi một tay: "Vừa đẹp!"
+ trung | DUY.suy.viet BONG.nghi | Duy vẽ bản đồ: "Mùa hè còn đúng *một vòng tròn quanh quầy kem*. Bán kính hai mươi mét. Đang nhỏ dần."
+ | N20.nghi.gio | Bác bảo vệ treo biển đầu ngõ: "Phía trước *hết mùa hè*. Đề nghị bà con mặc thêm áo."
+ can | COM.nguong.gio | Cốm bước qua bước lại chỗ ranh giới: "Áo cộc. Áo ấm. Áo cộc. Áo ấm. *Tủ đồ của tớ mệt quá!*"
+ | %6@-.4*1.5 %14@.4*1.5 | Mấy bạn chim thì rối nhất. Xếp vali *bay về phương Nam tránh rét*. Bay được hai mét thì nóng quá, lại bay về.
+ trung | N22.vui.gio N29.so | Bác bán phở thì mừng: khách rét run kéo tới. Còn cô bán kem thì sắp *hết hàng*: "Chỉ còn bốn que cuối cùng thôi!"
+ | MIT.meu.om | Em Mít mặc áo phao tay cụt, đội mũ len: "Hôm nay em phải *hát bài mùa nào* ạ?"
+BBC-033 trung! | N27.coi.vui BONG:014.so | Mà đúng lúc này ở bể bơi: "Mời các vận động viên vào vị trí! *Mười phút nữa thi bơi!*" ~BAT-058@.2 !!SẮP THI BƠI!
+# nguy
+BBC-033 can | BONG:014.meu.gio | Tớ thò một ngón chân xuống. *Cốp!* Bể bơi cứng như mặt bàn. Có bạn chim cánh cụt nào đó còn lướt ngang qua, chào tớ. ~BAT-032@2.5
+ trung | N27.nghi.gio COM.meu | Trọng tài gãi đầu: "Hay mình đổi sang thi... *trượt băng*?" Mà tớ thì tập bơi cả mùa hè, tập tới nhăn cả da tay.
+ | TEO.nghi.gio | Tèo góp ý: "Hay cậu bơi *ở trên mặt băng*? Bơi khô ấy!" Tớ nằm xuống, quạt tay thử. Được đúng... không phân nào.
+ can | BI.khoc.om^cam=040 | Bi ôm que kem đang chảy, khóc: "Em không dám ăn nữa. Mà *nó tự chảy*, em biết làm sao..."
+# nghi
+BBC-033 can+ | BONG:014.suy^cam=040 | Mùa hè lùi về phía que kem. Quanh quầy kem thì vẫn nắng. Vậy nếu mang quầy kem... à không, mang *mấy que kem* tới đây!
+ can | BONG:014.long.gio^cam=040 "XẾP_KEM_QUANH_BỂ!"@0,-.2/2.35 | Bốn que cuối cùng! *Mỗi góc bể một que!*
+# giai
+BBC-033 trung | BONG:014.hao.chay@-.6^di=.1 BI.vui.chay@-1.2,-.2^di=-.4 | Tớ với Bi chạy như bay về quầy, ôm bốn que kem vào thùng đá. *Không ai được liếm!* Tèo! Bỏ cái lưỡi vào!
+ trung | DUY.vui.gio^cam=059 COM.vui.nhat | Duy đo góc. Cốm cắm từng que vào bốn góc, *đầu kem quay ra giữa bể*. Nào... hè ơi, về đây!
+ | &94(.6>.1) | Tí tách... tí tách... Băng nứt ra, tan ra, *xanh biếc*! Vòng mùa hè co lại, vừa khít làn bơi! Nắng chiếu thẳng xuống! ~BAT-032@2 ~BAT-061@4 ~BAT-065@6
+ can! | BONG:014.cuoi.nhao | "*Nước ấm rồi!*" Tùm! ~BAT-061@2 !!NƯỚC ẤM RỒI!
+ rong | COM.nhao.cuoi@-.8 BONG:014.hao.gio@0,-.2 DUY.nhao.cuoi@.8 *36@0,-.6/.9*1.4 | Tớ bơi hết sức! Chạm thành bể! *Huy chương vàng!* Khán giả ngồi trên bờ mặc áo bông, vỗ tay bằng găng tay, bộp bộp!
+ can | BONG:014.vui.gat | Mùa hè còn ngắn thì mình *dùng cho khéo*. Đừng liếm một phát hết sạch!
+ trung | N29.long.gio BONG:014.vui | Cô bán kem cười: "Mai cô làm mẻ mới. *Hè sẽ dài thêm* cho các cháu chơi." Cả phố reo lên!
+# ket
+BBC-033 trung | BONG:014.hao.gio BI.nguong.om | Tớ đứng trên bục nhận huy chương, tạo dáng thật oai. Bi đứng dưới, cạnh góc bể, mắt nhìn *que kem cuối cùng*.
+ can | BI.nhay.nghieng^cam=040 | "Một cái thôi... *chị ấy nhận giải rồi mà*..." Liếm.
+ can! | BONG:014.ha.giat | Khoan, sao nửa người bên trái tớ... *mát mát*?! !!MÁT QUÁ!
+ trung | BONG:014.nguong.gio COM.cuoi | Chân phải tớ đi dép tông, đứng trong nắng. Chân trái tớ... *đi giày trượt băng*, trên có một ông già tuyết bé xíu.
+# chao
+ can | BONG:014.vay.cuoi | Bạn ăn kem thì *chậm chậm thôi* nhé, để dành mùa hè cho cả xóm! Tạm biệt! Ôi lạnh quá!

@@ -1,0 +1,49 @@
+tieude: Múa Sai Một Nhịp, Mọc Thêm Một Bông! | Bông Đại Tỷ
+tap: 98
+mota: Sân khấu này hễ ai múa sai một nhịp là sinh ra một bản sao chỉ biết đúng nhịp sai ấy. Một Bông vỗ tay muộn, hai Bông quay ngược, còn Bi thì nhún mãi không dừng!
+tukhoa: đội múa, bản sao, múa sai nhịp, sân khấu, tập múa
+ghim: Bản sao của bạn sẽ lặp lại động tác gì? 💃
+bia: SAI MỘT NHỊP/THÊM MỘT BÔNG!
+# mo
+BBC-005 rong! | BONG.vo.cuoi@-.8 BONG.ha.gio@0,-.2 BONG.nhao.cuoi@.8 | Khoan khoan! Đứa nào là Bông thật?! *Tớ đây!* Còn hai đứa kia là... tớ múa sai ban nãy! !!BA BÔNG?!
+ | &98(0>.6) | Trên sân khấu này, *sai một nhịp là đẻ thêm một người*! Người đó chỉ biết làm đúng cái nhịp sai ấy!
+ can | BONG.hong.nguong | Chào cả nhà, tớ là Bông! Sân khấu trường tớ rất lạ: ai *múa sai nhịp nào*, nó giữ lại nhịp ấy, thành một bản sao.
+# vd
+BBC-005 trung | N28.vui.gio COM:mua.hao | Cô dạy múa dặn: "Tối nay diễn rồi! Bài có tám nhịp. *Đúng cả tám nhé!*" Đội tớ năm người. Vừa đẹp một hàng ngang.
+ | MIT:mua.vui.gio | Em Mít được múa phụ, đứng cuối hàng: "Em *đếm nhịp bằng ngón chân* cơ!" Mười ngón, tám nhịp, dư hai ngón để dự phòng.
+ can | BONG.vui.vo | Một, hai, ba, vỗ tay! Tớ vỗ hơi muộn. *Có tí xíu thôi mà.* Phụt! ~BAT-040@6
+ trung! | BONG.ha.lui@-.5 BONG.vo.cuoi@.5 | Bên cạnh tớ hiện ra một Bông nữa! Nó đứng vỗ tay. *Muộn.* Vỗ nữa. Vẫn muộn. Vỗ hoài không nghỉ! ~BAT-071@4 !!VỖ HOÀI!
+ trung | COM:mua.nghi.gio BONG.roi | Cốm bảo: "Bình tĩnh, làm lại từ đầu!" Tớ quay trái. Ơ, phải quay phải! Phụt! Phụt! *Hai Bông quay ngược*, quay như hai cái quạt trần. ~BAT-040@6 ~BAT-040@6.5
+# rac
+BBC-005 trung | BI.vui.nhao BONG.lac | Em Bi đứng dưới xem, thấy nhạc hay, nhún nhún hai cái. Phụt! *Trên sân khấu có một Bi nhún.* Nhún. Nhún. Nhún. Như cái lò xo. ~BAT-040@5
+ can | BI.long.gio | Bi thật thích quá: "A! Em có *em trai* rồi!"
+ | BO.ha.gai | Bố ngồi dưới hàng ghế, tháo kính ra lau: "Mẹ nó ơi, nhà mình *có mấy đứa* ấy nhỉ?"
+ trung | TEO.cuoi.gio COM:mua.gian | Tèo leo lên định giúp, trượt vỏ chuối. Phụt! Bây giờ cứ năm giây lại có một Tèo *trượt vỏ chuối*. Bịch. Bịch. Bịch. ~BAT-031@7 ~BAT-031@8.5
+ trung | DUY.suy.viet BONG.meu | Duy đếm: "Sai mười một lần, thêm mười một người. Sân khấu còn chỗ cho... *nửa bàn chân*." Duy lùi lại một bước. Phụt. Có thêm một Duy lùi.
+ trung | THAY.nghi.gio N28.nguong | Thầy Nghiêm bước lên kiểm tra, *ho một tiếng*. Phụt. Từ đó sân khấu cứ có tiếng ho rất nghiêm khắc, đều như đồng hồ.
+ | N28.roi.gio | Cô dạy múa giở danh sách: "Đội mình đăng ký năm người. *Bây giờ là mười bảy.* Cô biết khai thế nào với ban tổ chức?"
+ can | COM:mua.meu.gio | Cốm bị ép sát mép: "Bông ơi! Bảo *Bông số bốn* đừng giẫm chân tớ nữa!"
+ | BI.cuoi.gio | Bi ở dưới hét lên: "Chị ơi! Chị nào là chị em thì *gãi mũi* đi!" Tớ gãi mũi. Phụt. Sai nhịp. Thêm một Bông gãi mũi.
+ rong! | BONG.vo.cuoi@-.9 BONG.nhao.cuoi@-.3,-.3 BONG.gat.cuoi@.3,-.3 BONG.vay.cuoi@.9 | Vỗ, quay, nhún, trượt, ho! *Mười hai bạn mười hai kiểu*! Nhạc thì một đằng, người thì một nẻo! ~BAT-071@1 ~BAT-031@3 !!LOẠN SÂN KHẤU!
+# nguy
+BBC-005 trung! | N16.so.gio BONG.so | "Còn *ba phút* nữa kéo màn!" Mà đội thật của tớ bị đẩy hết xuống dưới, không còn chỗ đặt chân! ~BAT-055@.2 !!CÒN 3 PHÚT!
+ can | BONG.gian.gio | Tớ bảo mấy bản sao: "Các cậu *về đi*! Các cậu là nhịp sai mà!"
+ trung | BONG.meu.vo BONG.nguong@.7 | Bông vỗ tay muộn dừng lại một giây. Nó cúi mặt. Rồi nó *vỗ tiếp, nhỏ hơn, khẽ hơn*. Ôi. Tự nhiên tớ thấy có lỗi.
+ | COM:mua.nguong.nghieng | Cốm cũng nhìn: "Mà... nó vỗ *vui vẻ* thật đấy chứ. Từ nãy tới giờ chưa kêu mệt câu nào."
+# nghi
+BBC-005 can+ | BONG.suy | Nó đâu muốn sai. Nó chỉ biết có một nhịp thôi. Nhưng mà... *nhịp ấy của nó đều ghê*! Đều hơn cả tớ!
+ can | BONG.long.gio "DÀN_PHỤ_HỌA!"@0,-.2/2.35 | Một mình thì là sai. *Ghép lại thì là một điệu mới!*
+# giai
+ trung | BONG.hao.gio DUY.vui.viet | Tớ xếp các bạn ra hai mép sân khấu. "Bông vỗ tay, cậu *đứng đầu hàng*. Vỗ, rồi tới bạn quay, rồi tới Bi nhún nhé!"
+ can | TEO.vui.gio | "Tèo trượt vỏ chuối thì *để cuối cùng*. Làm dấu chấm hết!" Tèo gật gù: vai này quan trọng.
+ | &98(.6>1) | Màn kéo lên! Vỗ! Quay! Nhún! Vỗ! Quay! Nhún! *Như một làn sóng chạy qua sân khấu!* Còn thầy ho đúng nhịp trống! ~BAT-071@2 ~BAT-065@6
+ can! | N28.long.vo | "Trời ơi! *Cô chưa bao giờ dạy điệu này!* Đẹp quá!" !!ĐẸP QUÁ!
+ rong | COM:mua.nhao.cuoi@-.8 BONG.hao.cui@0,-.2 MIT:mua.nhao.cuoi@.8 *36@0,-.6/.9*1.4 | Nhịp cuối cùng: *bịch*! Tèo trượt vỏ chuối, cả đội đồng loạt ngã theo, giơ tay! Khán giả cười, vỗ tay rung cả rạp! ~BAT-031@2 ~BAT-072@4
+ can | BONG.vui.gat | Từ nay tớ không sợ sai nữa. *Sai mà biết sắp xếp*, là thành của riêng mình!
+# ket
+BBC-005 trung | BONG.vui.vay BONG.cuoi.vo@.7 | Màn hạ. Các bản sao cúi chào rồi *tan ra như bong bóng*. Bông vỗ tay vỗ một cái cuối cùng. Lần này... đúng nhịp. ~BAT-060@6
+ can | BONG.long.vay | Tớ dọn đồ, tắt đèn. Yên tĩnh quá. Mà khoan... sao sau tấm rèm *vẫn có tiếng nhún nhún*? ~BAT-026@5:-10
+ trung! | BI.nhao.gian@.4 BONG.ha.lui@-.6 | Là bản sao của Bi! Nó *khoanh tay, vẫn nhún*, mặt rất nghiêm! !!CHƯA VỀ?!
+ can | BI.gian.gio | "Diễn xong rồi. *Tiền công đâu?* Trả bằng bánh cũng được. Mà... hai cái nhé, tôi nhún hai tiếng."
+# chao
+ can | BONG.vay.cuoi | Bạn thử nghĩ một điệu nhảy *của riêng bạn* đi! Sai cũng được! Phụt! Ôi, lại thêm một Bông... Tạm biệt!

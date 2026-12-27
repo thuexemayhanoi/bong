@@ -1,0 +1,49 @@
+tieude: Ai Giành Được Điều Khiển, Người Đó Lên Tivi! | Bông Đại Tỷ
+tap: 92
+mota: Trong nhà Bông, ai giật được điều khiển tivi sẽ biến thành người của kênh đang mở. Bố hóa bình luận viên, Bi rao bán nồi cơm, còn Bông vớ đúng lúc chiếu thế giới động vật!
+tukhoa: điều khiển tivi, xem tivi, gia đình, thế giới động vật, giành kênh
+ghim: Nhà bạn ai giữ điều khiển tivi? 📺
+bia: GIÀNH KÊNH/LÊN TIVI!
+# mo
+BBC-014 can | BO.cuoi.gio | "Và đây là một pha *ĂN CƠM* vô cùng đẹp mắt! Mẹ gắp! Mẹ gắp! VÀOOO!" Dạ, đó là bố tớ. Bố vừa bị... tivi bắt! !!VÀOOO!
+ | &92(0>.6) | Ai cầm được cái điều khiển là *hóa thành người trong kênh đang mở*! Không thoát ra được!
+ can | BONG.hong.nguong^cam=017 | Chào cả nhà, tớ là Bông! Nhà tớ có cái tivi rất lạ: ai *giành được điều khiển*, người ấy lên sóng luôn.
+# vd
+BBC-014 trung | BO.vui.gio^cam=017 BI.gian | Tối nay cả nhà ngồi xem tivi. Bố muốn xem bóng đá. Bi muốn xem hoạt hình. Hai bố con cùng nhào tới cái điều khiển. *Bố nhanh hơn!*
+ can! | BO.hao.gio^cam=012 | Phụt! Bố đứng thẳng, tai đeo tai nghe: "Xin chào quý vị! Trận đấu giữa *chổi và thảm phòng khách* xin được bắt đầu!" ~BAT-039@.1 !!LÊN SÓNG!
+ trung | ME.nghi.hong BO.cuoi.gio | Mẹ đi lấy cốc nước. Bố hét: "Số mười dẫn cốc! Rẽ trái! Qua ghế! Ôi, *một pha rót nước tuyệt vời*!" Mẹ rót tràn cả ra ngoài. ~BAT-078@5
+ trung | BI.long.keo BO.ha | Bi thừa lúc bố nghỉ giữa hiệp, giật luôn cái điều khiển! Mà kênh thì vừa *nhảy sang quảng cáo*. ~BAT-048@6
+# rac
+BBC-014 can! | BI.cuoi.gio | Phụt! "Chỉ một trăm chín mươi chín nghìn! *Nồi cơm biết hát!* Gọi ngay! Gọi ngay! Gọi ngay kẻo hết!" ~BAT-039@.1 !!GỌI NGAY!
+ trung | BI.vui.gio BA.long | Bi rao không ngừng. Bà nội nghe hay quá, mua ba cái. *Nồi cơm nhà mình, bà mua lại của nhà mình*. Bi còn khuyến mãi thêm cái vung.
+ | N30.nghi.dua | Chú giao hàng bấm chuông: "Cho hỏi, ai đặt *ba cái nồi cơm* của nhà này, giao tới... nhà này ạ?"
+ trung | ONG.vui.gio^cam=017 BONG.lac | Ông nội cầm nhầm, tưởng cái kính. Phụt! Kênh cải lương! Ông ngồi gảy đàn không khí, *hát sáu câu*, hàng xóm mang ghế sang nghe. ~BAT-039@4
+ trung | TEO.vui.gio COM.nghi | Tèo sang chơi, chộp được lúc đang chiếu nấu ăn. Tèo thành đầu bếp: "Cho một thìa đường. *Nếm thử.* Cho thìa nữa. Nếm thử." Hết lọ đường.
+ | MIT.nghi.nghieng COM.cuoi | Em Mít sờ vào được kênh dạy ngoại ngữ. Mít nói liền một tràng, *không ai hiểu gì*, kể cả Mít.
+ trung | DUY.nghi.gio COM.lui | Duy cầm vào đúng bản tin thời tiết: "Ngày mai, phòng khách nhiều mây. *Bếp có giông.* Khả năng mẹ nổi giận: chín mươi phần trăm."
+ trung! | BONG.nghi.keo BI.roi.gio | Để vậy thì cả nhà điên mất! Tớ nhào tới, giật lấy điều khiển. Được rồi! Chuyển về kênh thường thôi... Ơ. *Kênh gì đây?* ~BAT-048@7 !!KÊNH GÌ?
+ can | BONG.ha.nghieng | "*Thế giới động vật* xin kính chào quý vị..."
+# nguy
+BBC-014 trung | BONG.nghi.thi %8@.6*1.5 | Người tớ tự nhiên bò xuống sàn. Giọng tớ thì thào: "Trước mắt chúng ta... là *một chú ốc sên*. Chú ấy đang... ngủ. Hoặc đang chạy. Rất khó nói."
+ can | BONG.meu.thi | Tớ muốn đứng dậy bấm nút, mà *không đứng được*! Tay thì đang lách bụi cỏ. Mà bụi cỏ là... cái thảm chùi chân.
+ | %1@0*1.7 | Mèo Mướp đi ngang. "Và kia là... *chúa sơn lâm*. Nó đang tiến về phía bát cơm nguội." Mướp ngẩng cao đầu. ~BAT-080@6
+ trung! | ME.gian.gio BO.cuoi.gio | Mẹ đứng giữa nhà. Bên trái bóng đá, bên phải bán nồi, sau lưng cải lương. Mẹ hít một hơi: "*MỘT! HAI!*" ~BAT-055@.2 !!MẸ ĐẾM RỒI!
+ can | DUY.so.gio | "Tin khẩn: *bão cấp mười hai* đang hình thành ở khu vực bếp!"
+# nghi
+BBC-014 can+ | BONG.suy | Tớ vẫn cầm điều khiển, mà không bấm được vì tay đang bận... tường thuật. Nhưng trong túi tớ có *cái bút chì*. Miệng thì rảnh!
+ can | BONG.long.thi^cam=004 "BẤM_BẰNG_BÚT!"@0,-.2/2.35 | Ngậm bút, *bấm bằng đầu bút*! Tìm kênh nào có đường về nhà!
+ | ONG.vui.gio | Tớ nháy mắt ra hiệu cho ông. Ông hiểu ngay, *hát to hơn* để che tiếng bấm nút. Ông nội là nhất!
+# giai
+ trung | BONG.nghi.nghieng^cam=004 BI.vui.gio | Tạch! Kênh bơi lội. Cả nhà ướt nhẹp. Tạch! Kênh múa ba lê. Bố xoay một vòng. Tạch! Tạch! *Kênh... hướng dẫn đường đi!* ~BAT-048@.2 ~BAT-048@3 ~BAT-048@6
+ can | BONG.cuoi.gio | "Đi thẳng mười bước. *Rẽ trái ở cái ghế bành. Bạn đã về đến nhà.*"
+ | &92(.6>.05) | Màn hình mở ra như cánh cửa! Từng người bước ra, *phủi áo, chớp mắt, thành người thường*! ~BAT-032@3 ~BAT-065@5
+ can! | ME.long.gio | "Hai rưỡi... Hai... *Ơ, thôi được rồi.*" Mẹ dừng đếm. !!SUÝT NỮA!
+ rong | BO.cuoi.vo@-.8 BONG.hao.hong@0,-.2 BI.nhao.cuoi@.8 *36@0,-.6/.9*1.4 | Cả nhà quyết định: hôm nay *tắt tivi*. Bố kể chuyện, ông hát thật, Bi rao bán... nụ cười. Vui hơn hẳn!
+ can | BONG.vui.gat | Mà kể ra thì nhà mình *có đủ mọi kênh* rồi. Cần gì giành nhau nhỉ?
+# ket
+BBC-014 trung | ME.nghi.gio BO.nghi | Mọi người ngồi quanh mâm. Nhưng sao tivi *tắt rồi* mà đèn vẫn nháy nháy? Có ai chưa ra à?
+ can | BONG.nghi.nghieng | Cả nhà đếm. Đủ hết. Rồi từ khe màn hình, có cái gì đó... *đang bò ra*. Rất chậm. Rất, rất chậm.
+ trung! | %8@.3*1.7 BONG.ha@-.7 | Là bạn ốc sên! Bạn ấy bò từ *lúc bảy giờ tối*! !!ỐC SÊN!
+ can | %8@0*2^lo | Bạn ấy ngẩng lên, cúi chào rất trang trọng: "Cảm ơn quý vị đã chờ... *hết phần quảng cáo*."
+# chao
+ can | BONG.vay.cuoi^cam=017 | Bạn đang cầm điều khiển hay cầm điện thoại đấy? Cẩn thận... *phụt*! Hẹn gặp trên sóng nhé!
