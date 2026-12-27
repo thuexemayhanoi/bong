@@ -1,6 +1,6 @@
 # 100 tập Bông Đại Tỷ
 
-Đã dựng xong **48/100** tập. Mỗi thư mục `tap-xxx/` có `kich-ban.txt` (kịch bản), `phu-de.srt` (phụ đề), `anh-bia.jpg` (ảnh bìa), `seo.json` (tiêu đề, mô tả, từ khóa, hashtag, bình luận ghim).
+Đã dựng xong **66/100** tập. Mỗi thư mục `tap-xxx/` có `kich-ban.txt` (kịch bản), `phu-de.srt` (phụ đề), `anh-bia.jpg` (ảnh bìa), `seo.json` (tiêu đề, mô tả, từ khóa, hashtag, bình luận ghim).
 
 File MP4 không nằm trong repo vì nặng (mỗi tập khoảng 45–60 MB); chủ kênh nhận trực tiếp. Mất thì dựng lại từ kịch bản, xem `xuong/README.md`.
 
@@ -53,30 +53,30 @@ Giọng, nhạc và tiếng mới chỉ được máy kiểm (đo độ to, đ�
 | [43](tap-043/) | Bông Làm Tổ Trưởng... Của Cả Tổ Kiến! · Bông Đại Tỷ | 2:32 | ✓ |
 | [44](tap-044/) | Nồi Cơm Họp Quốc Hội! Hơn Nửa Số Hạt Mới Được Ăn · Hoạt Hình Hài | 2:32 | ✓ |
 | [45](tap-045/) | Ban Công Hóa Sân Bay Cho Chim Sẻ! · Bông Đại Tỷ | 2:31 | ✓ |
-| [46](tap-046/) | Ảnh Lớp Hiện Ra 42 Chiếc Nơ Có Răng! · Bông Đại Tỷ |  |  |
+| [46](tap-046/) | Ảnh Lớp Hiện Ra 42 Chiếc Nơ Có Răng! · Bông Đại Tỷ | 2:31 | ✓ |
 | [47](tap-047/) | Ghế Công Viên Ôm Vừa Khít Cái Bụng Của Bố! · Hoạt Hình Hài | 2:30 | ✓ |
 | [48](tap-048/) | Trọng Tài Có Ba Cái Còi, Thổi Nhầm Là Đứng Hình! · Bông Đại Tỷ | 2:34 | ✓ |
 | [49](tap-049/) | Xin Thần Đèn Điều Ước Phải Lấy Số Thứ Tự! · Hoạt Hình Hài | 2:34 | ✓ |
-| [50](tap-050/) | Cầm Bản Đồ Dựng Đứng, Mặt Đất Chạy Lên Tường! · Bông Đại Tỷ |  |  |
-| [51](tap-051/) | Đi Tất Sọc, Mất Luôn Đôi Chân! · Bông Đại Tỷ |  |  |
-| [52](tap-052/) | Bố Bị Kẹt Trong Ảnh Gia Đình! · Bông Đại Tỷ |  |  |
-| [53](tap-053/) | Chung Cư Tí Hon Trong Vở Ô Ly! · Bông Đại Tỷ |  |  |
-| [54](tap-054/) | Viên Trân Châu Phồng To Bằng Quả Bóng! · Hoạt Hình Hài |  |  |
-| [55](tap-055/) | Thỏ Dựng Tai Lên Là Đặt Hai Củ Cà Rốt! · Hoạt Hình Hài |  |  |
-| [56](tap-056/) | Con Trỏ Chuột Rơi Ra Ngoài, Bố Bị "Đã Chọn"! · Bông Đại Tỷ |  |  |
-| [57](tap-057/) | Tiệm Cắt Tóc Cắt Luôn... Cái Hàng Rào! · Bông Đại Tỷ |  |  |
-| [58](tap-058/) | Thi Nhảy Xa Mà Tính Cả Cái Nơ! · Bông Đại Tỷ |  |  |
-| [59](tap-059/) | Cửa Lâu Đài Chỉ Mở Khi Trả Lời SAI! · Bông Đại Tỷ |  |  |
+| [50](tap-050/) | Cầm Bản Đồ Dựng Đứng, Mặt Đất Chạy Lên Tường! · Bông Đại Tỷ | 2:31 | ✓ |
+| [51](tap-051/) | Đi Tất Sọc, Mất Luôn Đôi Chân! · Bông Đại Tỷ | 2:31 | ✓ |
+| [52](tap-052/) | Bố Bị Kẹt Trong Ảnh Gia Đình! · Bông Đại Tỷ | 2:32 | ✓ |
+| [53](tap-053/) | Chung Cư Tí Hon Trong Vở Ô Ly! · Bông Đại Tỷ | 2:31 | ✓ |
+| [54](tap-054/) | Viên Trân Châu Phồng To Bằng Quả Bóng! · Hoạt Hình Hài | 2:35 | ✓ |
+| [55](tap-055/) | Thỏ Dựng Tai Lên Là Đặt Hai Củ Cà Rốt! · Hoạt Hình Hài | 2:32 | ✓ |
+| [56](tap-056/) | Con Trỏ Chuột Rơi Ra Ngoài, Bố Bị "Đã Chọn"! · Bông Đại Tỷ | 2:32 | ✓ |
+| [57](tap-057/) | Tiệm Cắt Tóc Cắt Luôn... Cái Hàng Rào! · Bông Đại Tỷ | 2:31 | ✓ |
+| [58](tap-058/) | Thi Nhảy Xa Mà Tính Cả Cái Nơ! · Bông Đại Tỷ | 2:30 | ✓ |
+| [59](tap-059/) | Cửa Lâu Đài Chỉ Mở Khi Trả Lời SAI! · Bông Đại Tỷ | 2:32 | ✓ |
 | [60](tap-060/) | Đầu Bếp Ngoài Hành Tinh Nấu Theo Nét Mặt! · Hoạt Hình Hài |  |  |
-| [61](tap-061/) | Đội Mũ Trong Nhà, Bãi Biển Hiện Ra! · Bông Đại Tỷ |  |  |
-| [62](tap-062/) | Gọi "Bà Ơi" Một Tiếng, Thêm Một Bà! · Bông Đại Tỷ |  |  |
-| [63](tap-063/) | Mỗi Dấu Phẩy, Cả Lớp Nghỉ Một Phút! · Bông Đại Tỷ |  |  |
+| [61](tap-061/) | Đội Mũ Trong Nhà, Bãi Biển Hiện Ra! · Bông Đại Tỷ | 2:32 | ✓ |
+| [62](tap-062/) | Gọi "Bà Ơi" Một Tiếng, Thêm Một Bà! · Bông Đại Tỷ | 2:31 | ✓ |
+| [63](tap-063/) | Mỗi Dấu Phẩy, Cả Lớp Nghỉ Một Phút! · Bông Đại Tỷ | 2:32 | ✓ |
 | [64](tap-064/) | Ai Nhìn Bánh Là Được Chia Bánh! · Bông Đại Tỷ |  |  |
 | [65](tap-065/) | Giẫm Vào Vệt Ốc Sên, Chạy Mà Như Bò! · Hoạt Hình Hài |  |  |
-| [66](tap-066/) | Mất Mạng Một Cái, Cả Xóm Đứng Hình! · Bông Đại Tỷ |  |  |
+| [66](tap-066/) | Mất Mạng Một Cái, Cả Xóm Đứng Hình! · Bông Đại Tỷ | 2:30 | ✓ |
 | [67](tap-067/) | Bác Bảo Vệ Giữ Hộ... Cái Bóng Của Bạn! · Bông Đại Tỷ |  |  |
 | [68](tap-068/) | Đánh Trúng Chữ Nào, Cầu Lông Bay Theo Chữ Ấy! · Hoạt Hình |  |  |
-| [69](tap-069/) | Mượn Cánh Tiên, Chỉ Vào Đâu Cánh Mọc Ở Đó! · Bông Đại Tỷ |  |  |
+| [69](tap-069/) | Mượn Cánh Tiên, Chỉ Vào Đâu Cánh Mọc Ở Đó! · Bông Đại Tỷ | 2:30 | ✓ |
 | [70](tap-070/) | Máy Giặt Vũ Trụ Giặt Mất Màu Bầu Trời! · Bông Đại Tỷ |  |  |
 | [71](tap-071/) | Thắt Nơ Một Cái, Truyện Đổi Kết! · Bông Đại Tỷ |  |  |
 | [72](tap-072/) | Cả Nhà Bị Hút Vào Cuộc Gọi Video! · Bông Đại Tỷ |  |  |
@@ -105,6 +105,6 @@ Giọng, nhạc và tiếng mới chỉ được máy kiểm (đo độ to, đ�
 | [95](tap-095/) | Muỗi Ăn Mất Nốt Nhạc Của Đội Hát! · Bông Đại Tỷ |  |  |
 | [96](tap-096/) | Bà Vuốt Điện Thoại, Kéo Cả Bầu Trời Xuống! · Bông Đại Tỷ |  |  |
 | [97](tap-097/) | Biển Chỉ Đường Quay Mặt Nhìn Người Lạc! · Bông Đại Tỷ |  |  |
-| [98](tap-098/) | Múa Sai Một Nhịp, Mọc Thêm Một Bông! · Bông Đại Tỷ |  |  |
-| [99](tap-099/) | Đội Vương Miện Là Cả Đàn Ngỗng Theo Sau! · Bông Đại Tỷ |  |  |
+| [98](tap-098/) | Múa Sai Một Nhịp, Mọc Thêm Một Bông! · Bông Đại Tỷ | 2:31 | ✓ |
+| [99](tap-099/) | Đội Vương Miện Là Cả Đàn Ngỗng Theo Sau! · Bông Đại Tỷ | 2:35 | ✓ |
 | [100](tap-100/) | Trạm Cứu Hộ Dây Sạc Đi Lạc! · Bông Đại Tỷ Tập 100 | 2:30 | ✓ |
