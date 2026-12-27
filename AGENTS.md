@@ -2,7 +2,7 @@
 
 Đọc file này trước khi làm bất cứ việc gì trong repo. Trả lời chủ kênh bằng tiếng Việt, ngắn gọn.
 
-## 0. Đang ở đâu (cập nhật 27/12/2026)
+## 0. Đang ở đâu (cập nhật 28/12/2026)
 
 - **Tài sản: đã dựng xong đủ 700/700 mã. Không làm lại từ đầu, không dựng thêm món trùng chức năng.** Trạng thái từng mã ở `tai-san/qa.csv`.
 - **Có thêm ngoài 700 mã:** 60 bài nhạc riêng (`tai-san/nhac/`), 68 bộ tiếng động thu thật (`tai-san/am/thu/`), 4 cảnh phố và làng quê Việt Nam (`tai-san/kho/pho-xa.js`). Nhạc và tiếng mới chưa có người nghe duyệt.
@@ -12,7 +12,7 @@
 - **Kịch bản: đủ 100/100 tập** ở `phim/tap-xxx/kich-ban.txt`, viết theo `phim/y-tuong.json` (chép từ file Excel). **Tập nào dựng xong rồi thì xem bảng `phim/README.md`**, đừng dựng lại khi chưa cần.
 - **Video MP4 không để trong repo** (nặng). Repo chỉ giữ kịch bản, phụ đề, ảnh bìa, SEO.
 - **Chưa có người nghe duyệt** giọng, nhạc, tiếng của 100 tập; mới có máy đo.
-- **Kênh YouTube: chưa lập.** Đây là chủ ý của chủ kênh, không phải thiếu sót. Chưa có tên kênh chính thức, địa chỉ kênh, logo hay ảnh bìa kênh. "Bông Đại Tỷ" là tên dự án. Không tự bịa địa chỉ kênh hay ghi là kênh đã có; chủ kênh sẽ báo khi lập.
+- **Kênh YouTube: đã lập 28/12/2026.** Tên **Bống Đến Đây**, https://www.youtube.com/@bongdenday, ID `UCqkelIXhD2iBhVgINIIsn5Q`. Avatar, banner, mô tả, từ khóa và cách làm lại hình ở `kenh/README.md`. Không tự đổi tên kênh, địa chỉ hay khai báo "dành cho trẻ em"; chủ kênh quyết.
 
 ## 1. Giọng MC chính: Trúc Ly (đã chốt 27/12/2026)
 
