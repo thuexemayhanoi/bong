@@ -1,0 +1,47 @@
+tieude: Mượn Cánh Tiên, Chỉ Vào Đâu Cánh Mọc Ở Đó! | Bông Đại Tỷ
+tap: 69
+mota: Cánh tiên mọc đúng vào chỗ mình đang chỉ tay. Bông chỉ lưng thì cánh mọc trên ba lô, Bi chỉ giày thì giày bay quanh phòng, bác đầu bếp chỉ cái nồi và nồi canh bay thẳng tới bàn vua!
+tukhoa: cánh tiên, bà tiên, bếp hoàng gia, phép thuật, cổ tích vui
+ghim: Nếu có đôi cánh, bạn gắn vào thứ gì? 🧚
+bia: CÁNH MỌC/LUNG TUNG!
+# mo
+BBC-041 can | BONG.ha.lui | Tránh ra tránh ra! *Nồi canh đang bay*! Nó có cánh! Nó vừa lượn qua đầu tớ, nhỏ một giọt xuống mũi! !!NỒI CÓ CÁNH!
+ | &69(0>.6) | Đôi cánh lấp lánh này mọc ở *bất cứ chỗ nào mình chỉ vào*! Chỉ nhầm là... thôi rồi!
+ can | BONG.hong.nguong | Chào cả nhà, tớ là Bông! Tớ vừa mượn được đôi cánh của bà tiên. Luật rất lạ: ngón tay *chỉ vào đâu, cánh mọc ở đó*.
+# vd
+BBC-038 trung | N32.vui.gio BONG.vui | Bà tiên dặn: "Cánh này dễ dùng lắm. Con *chỉ thẳng vào chỗ cần bay* là được." Tớ gật gật. Tớ muốn bay lắm rồi, có nghe hết đâu!
+ can | BONG.hao.chi | Tớ quay tay ra sau, chỉ vào lưng mình. Phụt! Cánh mọc... trên *cái ba lô*! Ba lô bay lên. Tớ thì không. ~BAT-039@6
+ trung | BI.cuoi.chi BONG.ha.nhao | Em Bi đòi thử. Bi chỉ xuống chân. Phụt! Đôi giày mọc cánh, *tuột khỏi chân Bi*, bay vòng quanh phòng như hai con bồ câu! ~BAT-039@7
+ can! | BI.vui.vay | "Giày ơi! *Về ăn cơm!*" Giày lượn một vòng, đậu lên nóc tủ, rỉa cánh. !!GIÀY ĐẬU TỦ!
+ | DUY.suy.gio BONG.nguong | Duy thì chỉ lên đầu mình, bảo: "Để tớ *suy nghĩ cao hơn*." Phụt! Cặp kính của Duy bay mất. Duy suy nghĩ... mò mẫm.
+# rac
+BBC-041 trung | N25.gian.gio BONG.nguong | Bọn tớ đuổi theo giày, chạy lạc vào *bếp hoàng gia*. Bác đầu bếp đang nấu tiệc: "Ai cho mang giày vào nồi canh của ta?"
+ trung | N25.gio.ha =BDC-072@.7,.2/.5*1.8 | Bác tức quá, chỉ tay vào nồi canh: "*Cái nồi này là nồi của vua đấy!*" Phụt! Nồi mọc cánh, vỗ phành phạch, bay ra cửa sổ! ~BAT-039@6
+BBC-039 trung! | N34.ha.lui N35.so.gio | Trong phòng tiệc, nhà vua đang đói meo. Bỗng một nồi canh *bay vào, đáp xuống trước mặt*, cúi chào. Vua hỏi: "Món mới hả?" !!MÓN MỚI?
+ can | N34.vui.gio | Vua thích quá: "Trẫm muốn mọi thứ *tự bay tới*!" Vua chỉ cái bàn. Bàn bay. Chỉ cái ghế. Ghế bay. Mà vua thì đang ngồi trên ghế!
+ rong | N34.so.nang^nang@0 N36.ha.gio@-.8 N35.meu.chay@.8 | Lính chạy theo ở dưới, giơ tấm chăn ra đỡ. Vua bay hai vòng quanh cung, *vẫy tay chào dân chúng*. Dân tưởng có lễ, vỗ tay.
+ trung | N35.gian.chi N36.nguong | Quan mắng lính: "Tại *cái mũ của ngươi* che mất tầm nhìn!" Phụt! Mũ bay. "Tại cái bụng của ta!" Phụt! Thôi, quan bay nốt. ~BAT-039@5
+ can | COM.vui.chi | Cốm khôn hơn: chỉ vào cái váy. Váy mọc cánh, *xòe tròn*, Cốm lơ lửng cách đất một gang, múa đẹp như trong phim.
+ | TEO.vui.chi | Còn Tèo? Tèo chỉ vào *đĩa gà rán*. Đĩa gà mọc cánh. Tèo đứng ngẫm: gà này... giờ có tận bốn cánh!
+# nguy
+BBC-041 trung! | N25.so.gio BONG.so | Bác đầu bếp ôm đầu: "Tiệc sắp bắt đầu! Mà *bốn mươi cái nồi* đang bay lung tung trên trời!" Canh rơi lộp bộp như mưa! ~BAT-061@6 ~BAT-061@6.5 !!MƯA CANH!
+ can | BI.so.gio | "Chị ơi! Ở dưới sân có *em bé*! Cái chảo sắp rơi xuống!" Bi chỉ tay... chảo có thêm một đôi cánh nữa, bay còn nhanh hơn! ~BAT-055@.2
+ can | BONG.meu.om | Càng cuống thì càng chỉ. Càng chỉ thì càng *bay loạn*. Tớ phải đút cả hai tay vào túi áo.
+# nghi
+BBC-041 can+ | BONG.suy | Bà tiên bảo sao nhỉ? "Chỉ thẳng vào chỗ cần bay." Ngón tay thì to, lại hay run. Phải chỉ vào một thứ *nhỏ, rõ, không nhầm được*...
+ can | BONG.long.gio^cam=008 "VẼ_RỒI_CHỈ!"@0,-.2/2.35 | Vẽ nó ra giấy! *Chỉ vào hình vẽ!*
+# giai
+ trung | BONG.hao.viet N25.long | Tớ vẽ từng cái nồi, đánh số. Nồi canh số một. Chảo số hai. *Vẽ đúng cái nào, chỉ đúng cái đó*, cánh nghe lời ngay!
+ can | BONG.vui.chi^cam=008 | "Nồi số một, *hạ xuống*! Chảo số hai, ra khỏi chỗ em bé, đậu lên bàn!" Phành phạch, phành phạch, cộp! ~BAT-033@6
+ | &69(.6>1) | Bốn mươi cái nồi bay *thành hàng, thành lối*, bưng thẳng tới từng bàn, không sánh một giọt! ~BAT-065@4
+ can! | N25.cuoi.nhao | Bác đầu bếp nhảy cẫng lên: "Hai mươi năm bưng bê, *lần đầu ta được đứng yên*!" !!KHỎI BƯNG!
+BBC-039 rong | N34.cuoi.vo@-.8 BONG.hao.cui@0,-.2 COM.vo.cuoi@.8 *36@0,-.6/.9*1.4 | Cả phòng tiệc vỗ tay! Vua được thả xuống nhẹ nhàng. Tóc vua dựng ngược, mà mặt thì *cười không khép lại được*.
+ trung | N32.vui.gio BONG.nguong | Bà tiên bước vào, cười: "Bây giờ con *nghe ta nói hết câu* được chưa?" Dạ... được rồi ạ!
+ | BI.cuoi.om | Hai chiếc giày của Bi cũng về, *hơi mỏi*, tự xếp ngay ngắn lên kệ.
+# ket
+BBC-039 trung | N34.hao.ngoi N35.vui | Tiệc sắp tàn. Vua ăn ngon quá, giơ tay lên: "Trẫm xin *thêm một bát nữa*!" Mà ngón tay vua thì đang chỉ vào...
+ can! | N34.ha.nhat^cam=018 | Phụt! *Cái thìa* mọc cánh! ~BAT-039@.1 !!CÁI THÌA!
+ trung | =BDC-018@.4,.2/1.1*2.6 N34.nghi.gio@-.6 | Cái thìa cúi chào vua một cái rất lễ phép, rồi bay thẳng xuống bếp. *Nó đi gọi món hộ vua.*
+ can | N25.nguong.gat | Ở dưới bếp, bác đầu bếp ghi vào sổ: "Bàn số một, một bát canh. Người gọi: *cái thìa*."
+# chao
+ can | BONG.vay.cuoi | Bây giờ bạn đang chỉ tay vào cái gì đấy? Cẩn thận... *phụt*! Tạm biệt nhé, Bông đi trả cánh cho bà tiên đây!

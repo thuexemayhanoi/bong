@@ -1,0 +1,47 @@
+tieude: Mất Mạng Một Cái, Cả Xóm Đứng Hình! | Bông Đại Tỷ
+tap: 66
+mota: Đang gọi video mà mất sóng là người đứng hình ngay ở nét mặt cuối cùng. Cô bán hàng kẹt giữa cái ngáp, bố kẹt nụ cười chụp ảnh. Bông đi khắp khu tập thể, cứu từng khuôn mặt một!
+tukhoa: mất mạng, gọi video, wifi, khu tập thể, hàng xóm
+ghim: Mặt bạn lúc mất mạng trông như thế nào? 📶
+bia: MẤT MẠNG/ĐỨNG HÌNH!
+# mo
+BBC-022 trung | N21.ha.gio BONG.ha.lui | Cô bán rau đang ngáp. Ngáp từ... *tám giờ sáng*! Bây giờ là mười một giờ rồi! Cô không khép miệng lại được! !!NGÁP 3 TIẾNG!
+ | &66(0>.6) | Cả xóm bị *đứng hình*! Trên đầu ai cũng có cái vòng tròn quay quay, quay quay...
+ can | BONG.hong.nguong | Chào cả nhà, tớ là Bông! Khu tập thể tớ có một luật rất lạ: đang nói chuyện qua mạng mà *mất sóng*, là kẹt luôn ở nét mặt cuối cùng.
+# vd
+BBC-014 trung | BO.cuoi.gio^cam=061 ME.vui | Sáng nay bố gọi video cho bà ngoại. Bố giơ ngón cái, cười thật tươi: "Mẹ ơi, nhà con *khỏe lắm*..." Phụt! Mất mạng! ~BAT-050@7
+ can! | BO.cuoi | Và bố cứ thế *cười*. Cười từ lúc ấy tới giờ. Ruồi đậu lên răng bố, bố vẫn cười. !!CƯỜI MÃI!
+ trung | ME.nghi.gio BO.cuoi | Mẹ hỏi: "Anh ơi, tiền điện tháng này đâu?" Bố cười. "Anh lại quên đóng à?" Bố cười. Mẹ bảo: "*Anh cười nữa xem!*" Bố... cười.
+ trung | BONG.nghi.dua^cam=031 BO.cuoi | Tới bữa trưa, tớ phải bê bát phở tới tận miệng bố. Mà miệng bố thì *khít rịt*, chỉ có răng. Tớ gõ thìa vào răng, nghe keng keng.
+# rac
+BBC-022 trung | N20.nghi.gio@-.5 BONG.nghi@.5 | Tớ chạy ra hành lang gọi người giúp. Bác bảo vệ đứng im, *môi chu ra*. Bác đang nói dở chữ gì mà phải chu môi thế nhỉ?
+ can | DUY.suy.gio | Duy phân tích: "Chữ có thể là *u, ô, hoặc... thu tiền*." Cả khu nghe chữ thu tiền là đóng cửa đi ngủ hết.
+ trung | TEO.cuoi.gio COM.ha | Tèo thì đang khoe với bạn: "Tớ *trồng cây chuối* giỏi lắm, xem này!" Phụt! Bây giờ Tèo vẫn đang trồng cây chuối. Mặt tím như quả cà.
+ | %1@.5*1.4 | Mèo Mướp nhân cơ hội, nằm luôn lên đầu bác hàng xóm. Bác không đuổi được. *Mướp ngủ rất ngon.*
+ can | COM.nguong.gai | Cốm che cho Tèo cái ô, đặt bên cạnh *một tấm biển*: "Tượng nghệ thuật, xin đừng sờ."
+ trung | ONG.vui.gio BA.nghi | Ông nội thì không bị sao cả. Ông gọi điện bằng cách... *đứng ở ban công hét*. Mạng nào cũng thua ông.
+ rong | N22.ha.gio@-.8 N26.nhay.gio@0,-.3 N18.chan@.8 | Cả cầu thang như *viện bảo tàng*! Người đang gãi lưng, người đang nháy mắt, cô giáo tớ thì đang lắc đầu. Lắc được nửa cái.
+ | MIT.nghi.gio BONG.nguong@.8 | Em Mít thì đứng vẽ lại: "Mẫu vẽ ở đây *ngoan ghê*, chẳng ai cựa quậy."
+ can! | BI.so.gio | Bi hoảng hốt: "Chị ơi! *Nồi canh của cô tầng ba đang sôi trào*! Mà cô thì đứng hình rồi!" !!CANH TRÀO!
+# nguy
+BBC-022 trung! | BONG.so.chay BI.so.chay@.8 | Bọn tớ chạy lên tắt bếp. Vừa kịp! Nhưng còn *bốn mươi nhà nữa*! Nhà nào cũng có vòi nước chảy, nồi đang kho, em bé đang khóc! ~TT-104@7:-10
+ can | BI.meu | Bi níu áo tớ: "Chị đừng gọi mạng nhé. *Đừng đứng hình* nhé. Em không biết nấu cơm đâu..."
+ can | BONG.meu.dt | Bộ phát mạng của cả khu thì *tối om*, không một cái đèn nào sáng. Gọi thợ? Thợ nghe máy xong cũng... đứng hình nốt.
+# nghi
+BBC-021 can+ | BONG.suy | Tớ ra ban công cho đỡ rối. Bỗng góc màn hình nhấp nháy. *Một vạch!* Có đúng một vạch sóng, ở đúng chỗ này!
+ can | BONG.long.gio^cam=061 "PHÁT_SÓNG_LƯU_ĐỘNG!"@0,-.2/2.35 | Sóng không tới được mọi người, thì mình *mang sóng tới từng người*!
+# giai
+BBC-022 trung | BONG.hao.vay^cam=061 BI.vui.nang | Tớ bật điểm phát sóng, giơ cao điện thoại, đi như *rước đuốc*. Bi đi trước dẹp đường: "Sóng tới! Sóng tới đây!"
+ | &66(.6>.05) | Vừa tới gần cô bán rau... *ting*! Cô ngáp nốt: "...oáp! Ơ, rau của tôi đâu?" ~BAT-049@4
+ trung! | N20.cuoi.gio BONG.vui.gio | *Ting!* Bác bảo vệ nói nốt: "...uuu quà Trung thu nhé các cháu!" À! Hóa ra là *thu quà*, không phải thu tiền! ~BAT-049@.1 !!KHÔNG PHẢI THU TIỀN!
+ trung | TEO.ha.nga COM.cuoi | *Ting!* Tèo rơi phịch xuống, thở hổn hển: "Thấy chưa! Tớ trồng được... *ba tiếng*! Kỷ lục nhé!" ~BAT-049@.1 ~BAT-031@1
+BBC-014 trung | BO.long.gio ME.nhay | *Ting!* Tới lượt bố. Bố khép miệng lại, xoa má: "Ôi mỏi quá... À mà em ơi, *tiền điện anh đóng rồi*." Mẹ đỏ mặt. ~BAT-049@.1
+BBC-022 rong | N22.vo.cuoi@-.8 BONG.hao.hong@0,-.2 N21.vo.cuoi@.8 *36@0,-.6/.9*1.4 | Cả khu ùa ra hành lang. Lâu lắm rồi mới *đứng nói chuyện trực tiếp* với nhau đông thế này. Không cần sóng, mà nghe rõ từng chữ!
+ can | N18.vui.gio | Cô giáo bảo: "Mỗi tuần mình *tắt mạng một tối* đi! Sang nhà nhau chơi!" Ai cũng gật. Ông nội tớ gật to nhất.
+# ket
+BBC-022 trung | BONG.vui.vay^cam=061 BI.vui | Xong xuôi, tớ cầm điện thoại đi về. Bỗng tớ thấy ai cũng nhìn tớ. Hình như cả xóm *còn câu gì chưa nói hết*.
+ rong! | N20.ha.gio@-.8 N21.ha.gio@0,-.3 N22.ha.gio@.8 | Bốn mươi nhà cùng hít một hơi, cùng nói nốt hai chữ cuối: "*NGHE KHÔNGGGG?!*" !!NGHE KHÔNG?!
+ can! | BONG.ha.giat | Tớ giật bắn mình! Điện thoại rơi khỏi tay! Rơi... rơi... *cạch*! Mất sóng! ~BAT-055@4
+ trung | BONG.ha BI.nghi.nghieng | Và thế là tớ đứng đây. *Mồm há hốc.* Bi đi vòng quanh tớ, thở dài, rồi đi lấy cái ô.
+# chao
+ can | BONG.vay.cuoi | Ting! May quá, Bi *cắm lại mạng* rồi! Tối nay bạn thử tắt máy, sang nhà ai đó chơi nhé!

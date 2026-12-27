@@ -1,0 +1,48 @@
+tieude: Đánh Trúng Chữ Nào, Cầu Lông Bay Theo Chữ Ấy! | Hoạt Hình
+tap: 68
+mota: Cây vợt mới đánh trúng cả chữ. Bình luận viên hô "cao" là cầu lao lên trần, hô "nhanh" là cầu biến mất. Bông lỡ đánh trúng chữ "hỏng", cả tấm lưới rơi phịch xuống sàn!
+tukhoa: cầu lông, bình luận viên, vợt thần kỳ, chơi chữ, thi đấu
+ghim: Bạn muốn đánh trúng chữ gì? Viết ra cho Bông vụt nào! 🏸
+bia: ĐÁNH TRÚNG/CHỮ!
+# mo
+BBC-009 trung! | BONG:013.ha.gio^cam=051 N16.cuoi.gio | Bạn bình luận viên hô: "Một quả rất *CAO*!" Chữ "cao" bay ngang mặt tớ, tớ lỡ tay vụt một cái. Thế là quả cầu... cắm luôn vào trần nhà! !!CẮM TRẦN!
+ | &68(0>.6) | Cây vợt này không chỉ đánh cầu. Nó đánh trúng *cả chữ*! Chữ nào trúng vợt, chữ ấy thành thật!
+ can | BONG:013.hong.cuoi^cam=051 | Chào cả nhà, tớ là Bông! Nhà thi đấu phố tớ có cây vợt rất lạ: ai nói gì, chữ hiện lên, *vụt trúng chữ nào thì xảy ra chuyện đó*.
+# vd
+BBC-009 trung | N27.coi.vui COM:thao.hao.vay^cam=051 | Trận chung kết: tớ gặp Cốm. Bên cạnh là bạn dẫn chương trình, nổi tiếng *nói không ngừng nghỉ*. Tuýt! Bắt đầu! ~BAT-058@7
+ trung | N16.vui.gio BONG:013.vui.nem | "Bông phát cầu, một cú đánh *NHANH*!" Bốp! Trúng chữ "nhanh"! Quả cầu thành một vệt trắng, bay quanh sân bốn vòng, không ai kịp thấy! ~BAT-029@5
+ can! | COM:thao.ha.gai | Cốm đứng im, chớp mắt: "Bông ơi... *cậu đánh chưa*?" Đánh rồi! Cầu đang ở trong túi áo trọng tài kìa! !!ĐÁNH CHƯA?
+ trung | N16.cuoi.gio COM:thao.vui.nem | "Cốm trả cầu, *NHẸ* như lông hồng!" Bốp! Cầu lơ lửng giữa trời, bay lững lờ. Bọn tớ đứng chờ. Uống nước xong vẫn chờ.
+ | COM:thao.nghi.gio | Cốm bảo: "Hay mình *tranh thủ làm bài tập* đi?" Làm xong hai bài Toán, quả cầu mới rơi được một gang.
+# rac
+BBC-009 trung | N16.vui.gio BONG:013.roi | "Trận đấu *NÓNG* quá thưa quý vị!" Bốp! Cả nhà thi đấu nóng như cái lò. Khán giả cởi áo khoác, có bác nướng luôn được bắp ngô.
+ trung | TEO:22.long.gio N16.nghi | Tèo ngồi dưới hét ké: "*XÔI GÀ!*" Tớ né. Cốm né. Trọng tài không né kịp. Bốp! Một nắm xôi gà rơi trúng đầu ông. ~BAT-023@7
+ can | TEO:22.vui.nhat | Tèo chạy ra nhặt: "Xin lỗi bác, *của cháu* ạ."
+ | N27.nguong.gio | Trọng tài phủi mấy hạt xôi trên vai, nghiêm giọng: "Ăn trong lúc thi đấu là *một điểm trừ*. Mà... ở đâu bán ngon thế?"
+ trung | DUY:thao.suy.gio COM:thao.nghi | Duy thì hét: "*Căn bậc hai của chín!*" Chữ dài quá, cả sân không ai vụt nổi. Nó bay qua, kéo theo số ba lẽo đẽo đằng sau.
+ trung | THAY.nghi.gio BONG:013.so | Thầy Nghiêm chỉ nói đúng một chữ: "*TRẬT TỰ*." Tớ không vụt mà nó tự có hiệu lực. Cả sân im phắc, tới con ruồi cũng đáp xuống.
+ trung! | N16.meu.gio BONG:013.ha | Rồi bạn bình luận thở dài: "Ôi, cú đánh này *HỎNG* rồi!" Không! Đừng nói chữ đấy! Mà vợt tớ thì... đã vung! !!ĐỪNG!!!
+ can | BONG:013.nguong.lac | *Bốp.* Rầm! Tấm lưới rơi phịch xuống sàn. Rồi cái ghế trọng tài. Rồi cái bảng điểm. Rồi quai dép của thầy Nghiêm. ~BAT-056@.5 ~BAT-032@2 ~BAT-032@3 ~BAT-048@4
+# nguy
+BBC-009 trung! | N27.gian.gio COM:thao.so | Trọng tài đứng dưới đất: "Không có lưới, *không có trận đấu*! Mười phút nữa không sửa xong là hủy giải!" ~BAT-055@.3 !!HỦY GIẢI?!
+ trung | N16.so.gio BONG:013.lac | Bạn bình luận hoảng quá, càng nói nhiều: "Trời ơi! *Sập! Vỡ! Cháy!*" Bọn tớ chạy như vịt, tránh từng chữ một!
+ | BI.so.gio | Em Bi đứng ngoài bịt tai, hét: "Chị ơi, nói *kẹo* đi! Sao không ai nói chữ kẹo?"
+ can | COM:thao.meu.om^cam=051 | Cốm ôm vợt, giọng nghèn nghẹn: "Tớ tập cả mùa hè để *được đánh với cậu* một trận..."
+# nghi
+BBC-009 can+ | BONG:013.suy | Chữ xấu làm hỏng. Vậy *chữ tốt* thì sao? Mà trước hết phải có người nói ít thôi, nói đúng thôi, nói... chữ mình cần!
+ can | BONG:013.long.gio^cam=011 "CHỌN_CHỮ_MÀ_NÓI!"@0,-.2/2.35 | *Viết ra bảng!* Cổ vũ bằng bảng, không ai hét lung tung nữa!
+# giai
+ trung | BONG:013.hao.viet TEO:22.vui.viet | Bọn tớ phát bảng con với phấn cho cả khán đài. Ai muốn nói gì thì viết ra. Tèo viết "xôi gà" rồi *tự xóa*. Tiến bộ quá!
+ can | N16.nghi.thi | Còn bạn bình luận viên, tớ dặn nhỏ: "Cậu nói đúng *một chữ* thôi nhé." Bạn ấy hít một hơi thật sâu, nhịn hết mấy trăm chữ khác...
+ trung! | N16.hao.gio BONG:013.hao.gio^cam=051 | "*LÀNH!*" Chữ ấy bay ra, tròn trịa, sáng ấm. Tớ với Cốm cùng vung vợt. *Bốp!* ~BAT-039@5
+ | &68(.6>.05) | Lưới tự đứng dậy, *khâu lại từng mắt*! Ghế liền chân! Bảng điểm sáng lên! Quai dép thầy Nghiêm cũng lành! ~BAT-065@5
+ can! | THAY.long.gio | Thầy nhún nhún thử đôi dép, gật đầu: "*Chắc hơn cả lúc mới mua.*" !!LÀNH RỒI!
+ rong | COM:thao.hao.gio@-.8 BONG:013.hao.gio@.1 N27.vui.coi@.9 *36@0,-.6/.9*1.4 | Trận đấu lại tiếp tục! Đường cầu qua lại *hơn trăm lần*. Khán đài giơ bảng: "Đẹp quá!" "Cố lên!" "Cả hai!"
+ can | BONG:013.cuoi.nghieng | Tớ thua Cốm hai điểm. Mà vui như thắng. Hóa ra *một lời nói tử tế* cũng đánh được quả rất xa.
+# ket
+BBC-009 trung | N16.nhay.gio COM:thao.vui | Còn mười giây cuối. Bạn bình luận viên nhịn mãi, nhịn mãi, cuối cùng buột miệng: "Thưa quý vị, sắp *HẾT GIỜ* rồi!"
+ can! | BONG:013.ha.gio^cam=051 | Tớ đang vung vợt! *Bốp!* !!TRÚNG RỒI!
+ can | N27.ha.gai | Cái đồng hồ trên tường... *biến mất*. Hết giờ. Hết luôn cả giờ. Không còn giờ nào để mà về nữa!
+ rong | COM:thao.nhao.cuoi@-.8 TEO:22.nhao.cuoi@0,-.3 BI.nhao.cuoi@.8 | Cả sân nhìn nhau. Rồi đồng thanh hô: "*CHƠI TIẾP!*"
+# chao
+ can | BONG:013.vay.cuoi^cam=051 | Bạn nói một chữ thật đẹp cho Bông đi, Bông *vụt sang cho cả nhà* cùng nhận nhé! Tạm biệt!

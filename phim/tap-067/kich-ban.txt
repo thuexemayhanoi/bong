@@ -1,0 +1,46 @@
+tieude: Bác Bảo Vệ Giữ Hộ... Cái Bóng Của Bạn! | Bông Đại Tỷ
+tap: 67
+mota: Hội làng đông quá nên phải gửi lại cái bóng ở cổng. Lúc về trả nhầm: bố nhận bóng con trâu, tường mọc sừng. Bi có cái bóng của... một chiếc ghế! Còn bóng của Bông đang bán kẹo ở đâu?
+tukhoa: cái bóng, hội làng, gửi xe, đèn sân khấu, trò chơi bóng
+ghim: Bóng của bạn hôm nay đang làm dáng gì? 👤
+bia: TRẢ NHẦM/CÁI BÓNG!
+# mo
+BBC-034 can | BONG.ha.chi | Bạn nhìn cái bóng của tớ đi. Tớ đứng im. Mà nó... *đang bưng cái mẹt, mời khách mua kẹo*! !!BÓNG AI ĐÂY?
+ | &67(0>.6) | Tại vì ở cổng hội làng, bóng của ai cũng phải *gửi lại* như gửi xe. Mà bác bảo vệ thì... trả nhầm!
+ can | BONG.hong.nguong | Chào cả nhà, tớ là Bông! Hội làng tớ có luật rất lạ: đông người quá, nên ai vào cũng phải *gửi cái bóng ở cổng* cho đỡ chật.
+# vd
+BBC-034 trung | N20.vui.dua^cam=027 BONG.vui | Chiều nay cả nhà đi hội. Bác bảo vệ xé vé: "Bóng số bốn mươi hai. *Mất vé là đền bóng mới* đấy nhé!" Tớ gỡ bóng ra, cuộn lại, đưa bác.
+ can | BI.cuoi.nhao | Không có bóng thì *nhẹ tênh*! Bi nhảy một cái cao gấp đôi mọi ngày. Chỉ có điều chơi trốn tìm thì hơi khó.
+ trung | BO.hao.ngoi TEO.vui | Cả nhà xem múa lân, ăn bánh đúc, ném vòng cổ vịt. Trời tối, đèn lồng sáng lên. *Đến giờ về, lấy bóng.*
+ trung! | N20.roi.dua N24.gian.gio | Năm trăm người cùng chìa vé! Bác bảo vệ cuống quá, vơ cả nắm: "Đây đây đây! *Bóng nào cũng đen, ai cũng như ai!*" !!AI CŨNG NHƯ AI?!
+# rac
+BBC-034 trung | BO.nghi.gai ME.ha | Bố nhận bóng, đi được vài bước. Mẹ hét lên. Trên tường, bóng của bố... *mọc hai cái sừng*! Còn ve vẩy cái đuôi nữa! ~TT-187@.1:-20
+ can | BO.long.gio | Bố nhìn cái bóng trâu, gồng tay lên: "Nhưng mà trông *khỏe* đấy chứ em nhỉ?"
+ trung | BI.nghi.nghieng BONG.cuoi | Bi thì nhận bóng của... một cái ghế. Bi đi đâu cũng có người tưởng ghế, *định ngồi lên*. Bi phải vừa đi vừa hô: "Có người ạ!"
+ trung | %1@-.5*1.5 %2@.5*1.5 | Mèo Mướp đi hội cũng gửi bóng. Giờ Mướp có bóng của chó Tương. Tương có bóng của Mướp. Cái bóng này đuổi cái bóng kia, *hai đứa thì ngồi xem*. ~BAT-081@6
+ trung | COM.meu.gio TEO.cuoi | Cốm nhận bóng của ông đánh trống. Cốm múa nhẹ nhàng, mà bóng thì *tùng tùng tùng*! Khán giả không biết nhìn bên nào. ~BAT-070@5
+ can | DUY.nghi.viet | Duy nhận bóng của Tèo. Duy ngồi học, bóng *nằm ngủ*. Duy bảo lần đầu tiên thấy mệt mà không biết mệt ở đâu.
+ | THAY.nghi.gai | Thầy Nghiêm thì nhận bóng của một em bé. Thầy đi rất nghiêm, còn bóng thầy thì *nhảy chân sáo*, mút tay.
+ can! | BONG.roi.chay | Còn bóng tớ là bóng bác bán kẹo! Nó cứ kéo tớ đi khắp hội: "*Kẹo đây! Ai kẹo nào!*" Tớ bán được bảy cái rồi! !!KẸO ĐÂY!
+# nguy
+BBC-034 trung! | N20.so.gio BONG.so | Bác bảo vệ tái mặt: "Chết rồi! Bóng nào mà *qua nửa đêm* chưa về đúng chủ, thì sẽ ở với chủ mới... mãi mãi!" ~TT-155@5:-12 !!MÃI MÃI?!
+ can | BO.meu.om | Bố nhìn cái đuôi trâu: "Thế thì ngày mai... *bố đi làm hay đi cày* hả con?"
+ can | BI.khoc | Bi mếu: "Em không muốn lớn lên làm *cái ghế* đâu..."
+# nghi
+BBC-034 can+ | BONG.suy | Nhìn cái bóng nằm đống dưới đất thì giống nhau thật. Nhưng lúc nó *cử động* thì không ai giống ai. Bóng trâu có dáng trâu, bóng Tèo có dáng lười...
+ can | BONG.long.gio "ĐỨNG_LẠI_NHƯ_CŨ!"@0,-.2/2.35 | Phải cho bóng *nhận ra dáng của chủ*!
+# giai
+BBC-035 trung | BONG.hao.gio N20.long.keo | Tớ xin bật cái *đèn sân khấu* to nhất, chiếu lên tấm phông trắng. Bác bảo vệ rải hết bóng ra, xếp hàng chờ.
+ can | BONG.vui.gio | "Cô bác ơi! Ai *vào cổng lúc nãy đứng kiểu gì*, giờ đứng lại y như thế nhé!"
+ trung | BO.nguong.gai ME.cuoi | Bố nhớ ra: lúc ấy bố đang *hít bụng lại* cho vừa cổng. Bố hít một hơi, hóp bụng. Cái bóng đầu tiên giật mình, chạy tới!
+ | &67(.6>.05) | Từng cái bóng ngẩng lên, nhìn ngó, rồi *chạy ào về chân chủ mình*, ôm chặt! Khớp như chìa với khóa! ~BAT-074@2 ~BAT-065@5
+ can! | BI.cuoi.nhao | Bi đứng một chân, tay cầm kẹo, y như lúc vào. Bóng nhỏ xíu nhảy tót tới! "*Bóng của em biết liếm kẹo!*" !!ĐÚNG BÓNG EM!
+ rong | COM.nhao.cuoi@-.8 BONG.hao.vo@0,-.2 TEO.nhao.cuoi@.8 *36@0,-.5/.9*1.4 | Cả hội reo hò! Có mấy bác còn *múa bóng tay* lên phông: con chim, con chó, con thỏ. Thành tiết mục hay nhất đêm hội!
+ trung | N22.vui.dua BONG.nguong | Bác bán kẹo nhận lại bóng, đưa tớ một gói to: "Bóng bác khoe, cháu *bán khéo hơn cả bác*!"
+# ket
+BBC-034 trung | N20.nghi.gai BONG.nghi | Hội tan, đèn tắt dần. Bác bảo vệ đếm lại: "Ơ, sao *còn thừa một cái*?" Dưới đất có một cái bóng tròn vo, nằm co ro.
+ can | BONG.nghi.nghieng | Tròn vo. Không tay. Không chân. *Bóng của ai* mà lạ thế nhỉ? Hay là của quả bí? Của mặt trăng?
+ trung! | N20.long.nang^cam=049 BONG.vui | Bác gãi đầu, tiện tay mở *chiếc ô* của bác ra. Cái bóng tròn reo lên, nhảy phóc một cái, bám chặt vào chân ô! !!CỦA CÁI Ô!
+ can | N20.cuoi.om | Bác ôm ngực thở phào: "May quá! Suýt nữa bác phải *nuôi thêm một cái bóng*."
+# chao
+ can | BONG.vay.cuoi | Bạn giơ tay vẫy Bông đi, xem cái bóng của bạn có *vẫy theo* không? Nếu nó vẫy sai thì... quay lại cổng đổi ngay nhé!

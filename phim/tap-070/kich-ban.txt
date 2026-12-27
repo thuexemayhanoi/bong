@@ -1,0 +1,48 @@
+tieude: Máy Giặt Vũ Trụ Giặt Mất Màu Bầu Trời! | Bông Đại Tỷ
+tap: 70
+mota: Máy giặt ngoài hành tinh tách màu ra thành những viên bi. Bông bấm màu đỏ, áo cả hội trắng bệch. Bi bấm màu xanh, bầu trời nhạt phếch. Còn bố thì bấm... tất cả các màu!
+tukhoa: máy giặt, màu sắc, vũ trụ, viên bi, giặt quần áo
+ghim: Nếu cả thế giới chỉ giữ lại một màu, bạn chọn màu gì? 🎨
+bia: GIẶT MẤT/BẦU TRỜI!
+# mo
+BBC-043 can | BONG:017.ha.gai | Bạn có thấy bầu trời hôm nay hơi... *nhạt* không? Tại em trai tớ. Nó vừa *giặt mất bầu trời*! !!GIẶT BẦU TRỜI!
+ | &70(0>.6) | Cái máy giặt này không giặt vết bẩn. Nó hút *màu* ra, vo tròn lại thành từng viên bi!
+ can | BONG:017.hong.nguong^cam=071 | Chào cả nhà, tớ là Bông! Trạm vũ trụ có cái máy giặt rất lạ: bấm vào màu nào, nó *lấy hết màu đó*, làm thành bi.
+# vd
+BBC-043 trung | ME:vutru.vui.dua BONG:017.vui | Mẹ dặn: "Con giặt giúp mẹ *cái khăn dính tương ớt* nhé." Dễ! Vết bẩn màu đỏ, tớ bấm nút đỏ. Ùng ục ùng ục! ~BAT-030@6
+ can | BONG:017.long.nhat^cam=071 | Khăn sạch bong! Trong máy lăn ra một viên bi đỏ, *đẹp như quả cà chua tí hon*. Tớ khoái quá, quay ra khoe mọi người...
+ rong! | TEO:trang.ha@-.8 COM:trang.ha.gai@0,-.3 DUY:trang.nghi@.8 | Áo đỏ của Tèo: trắng. Nơ đỏ của Cốm: trắng. Cờ đỏ trên nóc trạm: trắng! *Cả hội như vừa rơi vào chậu bột!* !!TRẮNG BÓC!
+ can | TEO:trang.meu.gio | Tèo giơ chai tương lên, mếu: "*Tương ớt trắng*! Thế này thì là... tương ớt hay là kem?" Tèo nếm thử. Là tương ớt.
+ | COM:trang.nguong.gai | Cốm soi vào vỏ máy giặt, giật mình: "Ơ, *bạn nào* ngồi đây thế?" Là cậu đấy Cốm ạ.
+# rac
+BBC-043 trung | BI:vutru.cuoi.dt BONG:017.lac | Em Bi thấy có bi thì mắt sáng lên: "Em muốn *bi xanh*!" Đừng Bi ơi! Bíp! Ùng ục ùng ục! ~BAT-048@6 ~BAT-030@7
+ can! | BONG:017.ha.chi | Ngoài cửa kính, bầu trời đang xanh... *rồi hết xanh*. Biển hết xanh. Quả dưa hấu bên ngoài giờ trắng toát, bên trong hồng nhạt! !!HẾT XANH!
+ trung | N38:trang.khoc.gio BONG:017.nguong | Bác quản trạm sao Hỏa người màu xanh. À không, *vừa mới* màu xanh. Giờ bác trắng như cục bông: "Ai lấy tôi đi đâu rồi?"
+ trung | DUY:trang.suy.viet COM:trang.nghi | Duy ghi chép: "Đèn giao thông mất đỏ, mất xanh. Chỉ còn vàng. Nghĩa là cả vũ trụ đang... *đi chậm lại*."
+ trung | ONG:vutru.vui.gio BA:vutru.nghi | Ông nội thì vui: "Giống *cái tivi đen trắng* hồi xưa quá! Bà nó ơi, ra xem tuổi thơ này!"
+ | TEO:trang.nghi.nhat^cam=041 | Tèo ăn thử củ cà rốt trắng: "Ăn bằng mắt thì chán, mà ăn bằng miệng thì... *vẫn là cà rốt*." Tèo thông thái ghê.
+ trung | BO:vutru.hao.gio BONG:017.so | Rồi bố bước tới, xắn tay áo: "Tưởng gì! Máy giặt thì *phải biết chọn chế độ*." Bố nheo mắt đọc, rồi bấm cái nút to nhất. ~BAT-048@7
+ can | BONG:017.ha.nghieng | Trên nút ấy viết bốn chữ: "*Tất cả các màu*." Bố ơi là bố!
+ rong! | BO:trang.ha@-.8 BONG:trang.ha.gai@0,-.2 ME:trang.gian.hong@.8 | *ÙNG ỤC ÙNG ỤC ÙNG ỤC!* Bi bảy sắc cầu vồng tuôn ra ào ào! Còn cả trạm vũ trụ... trắng như tờ giấy chưa vẽ! ~BAT-030@.1 !!HẾT MÀU!
+# nguy
+BBC-043 trung | BI:trang.khoc BONG:trang.so | Bi sờ mặt mình, sờ áo mình: "Chị ơi, em *tìm không thấy mẹ*. Ai cũng giống ai..."
+ can | ME:trang.meu.gio | Tiếng mẹ gọi: "Bi ơi! Mẹ đây!" Mà nhìn đâu cũng một màu. Bi phải lần theo *tiếng mẹ* mới tới nơi.
+ | BA:trang.vui.gio | Bà nội thì khéo: bà *hát ru* khe khẽ. Cả nhà nghe tiếng hát, từ từ tìm được về bên nhau.
+ can! | N38:trang.so.gio | Bác quản trạm hốt hoảng: "Tàu cứu hộ không thấy trạm mình đâu! *Trắng lẫn vào mây* rồi! Họ sắp bay qua mất!" ~BAT-055@.2 !!SẮP BAY QUA!
+# nghi
+BBC-043 can+ | BONG:trang.suy^cam=071 | Màu không mất. Màu nằm hết trong mấy viên bi. Máy hút vào được, thì phải có nút... *xả ra* chứ? Máy giặt nào chẳng xả!
+ can | BONG:trang.long.gio^cam=071 "XẢ_NGƯỢC!"@0,-.2/2.35 | Nhưng xả một lúc thì loạn mất. Phải *chia bi theo ngăn*, trả từng màu một!
+# giai
+ trung | BONG:trang.hao.viet DUY:trang.vui.nhat^cam=071 | Cả hội bò ra nhặt bi. Ngăn đỏ, ngăn xanh, ngăn vàng. Tèo tìm được một viên *màu mỡ hành*, không biết xếp vào đâu.
+ can | BONG:trang.vui.dt | Tớ bấm nút xả, nói rõ địa chỉ: "Xanh da trời, *về trời*! Xanh lá, về cây! Xanh của bác, về bác!"
+ | &70(.6>.05) | Từng viên bi vỡ ra như pháo hoa! Trời xanh lại! Cờ đỏ lại! *Cả vũ trụ được tô màu từ đầu!* ~BAT-039@3 ~BAT-065@5
+ can! | BI:vutru.cuoi.nhao | "Mẹ kìa! *Em thấy mẹ rồi!*" !!THẤY MẸ RỒI!
+ rong | TEO:do.nhao.cuoi@-.8 BONG:017.hao.vo@0,-.2 COM:vang.nhao.cuoi@.8 *36@0,-.6/.9*1.4 | Tàu cứu hộ quay lại, bấm còi chào! Cả hội nhảy múa. Lúc mất màu mới biết: *mỗi người một màu*, nhìn vào mới thấy vui mắt!
+ can | N38.cuoi.vo | Bác quản trạm ngắm đôi tay xanh lè của mình, rưng rưng: "*Đúng màu tôi rồi!* Không lệch tí nào!"
+# ket
+BBC-043 trung | BO:vutru.nghi.nhat^cam=071 BONG:017.vui | Dọn dẹp xong, bố thấy dưới gầm máy còn sót *một viên màu nâu*. Xinh xinh. Bố thổi bụi, bỏ vào túi: "Để bố làm kỷ niệm."
+ can | BONG:017.nghi.nghieng | Màu nâu? Màu nâu là của cái gì nhỉ? Đất thì vẫn nâu. Tóc Bi vẫn nâu. Vậy *ai đang thiếu màu nâu*?
+BBC-045 trung! | %20@.6*1.3 TEO:vutru.ha.nhat@-.6 | Ở quán cách đó ba hành tinh, Tèo đang nâng cốc *ca cao nóng* lên uống. Phụt! Trong cốc chỉ còn... sữa trắng! !!CA CAO ĐÂU?
+ can | TEO:vutru.khoc.gio | Tèo ngửa mặt lên trời: "Ai! *Ai lấy sô cô la của tôi!*"
+# chao
+BBC-043 can | BONG:017.vay.cuoi | Trước khi giặt đồ, bạn nhớ *lật túi* ra xem nhé! Biết đâu có màu của ai trong đó. Tạm biệt!

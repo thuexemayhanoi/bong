@@ -18,7 +18,7 @@ GOC = {1: ['trung+', 'can', 'trung>', 'thap+', 'can-', 'trung<'], 2: ['trung+', 
 MATD = dict(mo=['Cười nhẹ', 'Cười hết cỡ'], vd=['Bối rối', 'Há hốc', 'Cười nhẹ'], rac=['Há hốc', 'Bối rối', 'Sợ nhẹ', 'Cười ngượng'], nguy=['Sợ nhẹ', 'Há hốc', 'Mếu'], buon=['Mếu', 'Chán nản'], nghi=['Nhíu mày suy nghĩ', 'Mắt long lanh'], lat=['Há hốc', 'Bối rối'], giai=['Tự hào', 'Cười nhẹ', 'Mắt long lanh'], ket=['Cười hết cỡ', 'Há hốc'], chao=['Cười hết cỡ'])
 DT = dict(mo=['Chỉ tay', 'Giơ tay phát biểu', 'Chống nạnh'], vd=['Nghiêng đầu', 'Chỉ tay', 'Gãi đầu'], rac=['Gãi đầu', 'Phản ứng giật mình', 'Lắc đầu', 'Chỉ tay'], nguy=['Phản ứng giật mình', 'Chạy tại chỗ', 'Lắc đầu'], buon=['Lắc đầu', 'Nghiêng đầu'], nghi=['Gãi đầu', 'Giơ tay phát biểu'], lat=['Phản ứng giật mình', 'Bật lui'], giai=['Chỉ tay', 'Gật đầu', 'Chống nạnh', 'Vỗ tay'], ket=['Vỗ tay', 'Che miệng cười'], chao=['Vẫy tay'])
 CHUNG = '#Shorts #hoathinh #hoathinh3D #haihuoc #BongDaiTy', 'hoạt hình hài, hoạt hình 3D, hoạt hình Việt Nam, phim hoạt hình ngắn, Bông Đại Tỷ, chuyện hài hước, shorts hoạt hình'
-KIEU = 'mua ke ngu thao truong vutru tron vua tien lab xanh do vang'.split()
+KIEU = 'mua ke ngu thao truong vutru tron vua tien lab xanh do vang trang'.split()
 class Loi(Exception): pass
 def mon(t):
     m = re.match(r'^("[^"]+"|[=%&*]?(?:[A-ZĐ]+-?\d+|[A-ZĐ]+|\d+)(?::[a-z\d]+)?)', t)

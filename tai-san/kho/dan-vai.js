@@ -88,4 +88,6 @@ export const TRANGPHUC={
 // Mặc nhanh một kiểu đồ cho bất kỳ vai nào, giữ mặt và tóc của vai: vaiMac('010','mua')
 export const KIEU={mua:{ao:['Áo múa','gach','trang'],duoi:['vayXoe','gach','nghe'],giay:['Giày bệt','gach']},ke:{ao:['Áo kẻ','trang','gach']},ngu:{ao:['Áo ngủ','troi','trang'],duoi:['quan','troi','trang'],giay:['Dép','trang']},thao:{ao:['Áo thể thao','ngoc','trang'],duoi:['short','ngoc-'],giay:['Giày thể thao','nghe']},
 truong:{ao:['Áo đồng phục','trang','ham']},vutru:{ao:['Áo phi hành','trang','dat'],duoi:['quan','trang','dat'],giay:['ung','dat'],gang:'dat'},tron:{ao:['Áo trơn','trang']},vua:{ao:['Áo vua','gach','nghe']},tien:{ao:['Áo tiên','mint','hong']},lab:{ao:['Áo blouse','trang','ngoc']},xanh:{ao:['Áo trơn','lam']},do:{ao:['Áo trơn','gach']},vang:{ao:['Áo trơn','nghe']}};
-export const vaiMac=(ma,k)=>vaiNV(ma,KIEU[k])();
+// kiểu 'trang': mất hết màu từ đầu tới chân, chỉ còn nét mặt
+const trangHet=v=>{const o={da:'trang'};for(const k of['toc','ao','duoi','giay'])if(v[k])o[k]=[v[k][0],'trang','trang'];o.pk=(v.pk||[]).map(x=>[Array.isArray(x)?x[0]:x,'trang']);return o;};
+export const vaiMac=(ma,k)=>vaiNV(ma,k==='trang'?trangHet(VAI[ma]):KIEU[k])();
