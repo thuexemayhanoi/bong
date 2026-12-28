@@ -1,4 +1,4 @@
-"""Ghi lại phim/README.md: bảng 100 tập, tập nào đã dựng xong (có phụ đề, ảnh bìa, seo). Chạy: python cong-cu/bang-tap.py"""
+"""Ghi lại phim/README.md: bảng các tập, tập nào đã dựng xong (có phụ đề, ảnh bìa, seo). Chạy: python cong-cu/bang-tap.py"""
 import json, pathlib, re
 G = pathlib.Path(__file__).resolve().parent.parent / 'phim'; Y = json.loads((G / 'y-tuong.json').read_text('utf8')); D = []
 Y = Y if isinstance(Y, list) else Y.get('tap', Y)
@@ -8,9 +8,9 @@ for y in Y:
     g = json.loads(s.read_text('utf8'))['dai_giay'] if s.exists() else None
     D.append((n, t.replace('|', '·'), f'{int(g // 60)}:{int(g % 60):02}' if g else '', bool(g)))
 x = sum(d[3] for d in D)
-(G / 'README.md').write_text(f'''# 100 tập Bông Đại Tỷ
+(G / 'README.md').write_text(f'''# Các tập Bông Đại Tỷ (mùa 1: 1–100, mùa 2: từ 101)
 
-Đã dựng xong **{x}/100** tập. Mỗi thư mục `tap-xxx/` có `kich-ban.txt` (kịch bản), `phu-de.srt` (phụ đề), `anh-bia.jpg` (ảnh bìa), `seo.json` (tiêu đề, mô tả, từ khóa, hashtag, bình luận ghim).
+Đã dựng xong **{x}/{len(D)}** tập có trong bảng ý tưởng. Mỗi thư mục `tap-xxx/` có `kich-ban.txt` (kịch bản), `phu-de.srt` (phụ đề), `anh-bia.jpg` (ảnh bìa), `seo.json` (tiêu đề, mô tả, từ khóa, hashtag, bình luận ghim).
 
 File MP4 không nằm trong repo vì nặng (mỗi tập khoảng 45–60 MB); chủ kênh nhận trực tiếp. Mất thì dựng lại từ kịch bản, xem `xuong/README.md`.
 

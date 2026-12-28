@@ -6,7 +6,7 @@ tukhoa: kính râm, mùa hè nắng nóng, giữa trưa trời tối, ngắm sao
 ghim: Nếu kính râm của bạn tắt được nắng, bạn sẽ đeo vào lúc nào? 😎
 bia: TẮT NẮNG/CẢ PHỐ!
 bia_canh: 1
-bia_luc: .9
+bia_luc: .13
 # mo
 PX-1 trung! toi=0>.62 | BONG.ha.giat^kinh | Ơ! Tớ vừa đeo cái kính râm lên, thì... *cả phố tối sầm lại*! !!AI TẮT NẮNG?
  can toi=.62>0 | BONG.nghi.nghieng^cam=348 | Tớ bỏ kính ra. Nắng chang chang. Đeo vào. Tối om. Bỏ ra. Sáng trưng. Cứ như tớ đang cầm *công tắc của ông mặt trời* vậy!

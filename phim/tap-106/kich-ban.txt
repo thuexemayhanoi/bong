@@ -7,7 +7,7 @@ ghim: Mèo nhà bạn đã làm rơi món gì đắt nhất? Kể Bông nghe cho
 bia: MÈO KÊU/LÀ ĐỒ RƠI!
 bia_canh: 1
 # mo
-BBC-014 can! | %1@-.25,0*1.6 =224@.6,-.1^roi*1.3^tinh | "*Meo.*" Choang! ... "Meo." Choang! Đấy, bạn nghe thấy chưa? Con mèo nhà tớ có *điều khiển từ xa*! ~BAT-080@.1 ~TT-129@.9:-6 ~BAT-080@2.2 ~TT-130@2.8:-6 !!MEO LÀ RƠI!
+BBC-014 trung! | %1@-.25,0*1.6 =224@.45,.05^roi*1.4^tinh | "*Meo.*" Choang! ... "Meo." Choang! Đấy, bạn nghe thấy chưa? Con mèo nhà tớ có *điều khiển từ xa*! ~BAT-080@.1 ~TT-129@.9:-6 ~BAT-080@2.2 ~TT-130@2.8:-6 !!MEO LÀ RƠI!
  trung | BONG.hong.nguong %1@.65*1.3 | Đây là Mướp. Mướp không đụng tay vào cái gì hết. Nó chỉ kêu một tiếng, là *món đồ gần nó nhất tự rơi xuống*.
  can | BONG.vui.vay^cam=901 | Còn tớ là Bông, *người quét mảnh vỡ* của gia đình. Tuần này tớ đã quét hai cái bát, một lọ hoa, và một... tớ không nói đâu, mẹ chưa biết.
 # vd

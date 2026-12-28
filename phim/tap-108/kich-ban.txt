@@ -30,7 +30,7 @@ PX-1 can | BONG.suy | Đuổi chim thì ác. Để chim thì ồn. Khoan... ồn
  can | BONG.long.gio^cam=074 | Mà chim thì đậu ở đâu? Ở đâu *có thóc* thì tụi nó đậu ở đấy! !!RẮC THÓC!
 # giai
 BBC-019 trung | BA.vui.Há_miệng_nói BONG.vui.viet^cam=002 | Tớ chạy sang bà nội, nhờ bà hát lại bài *ru ngày xưa bà ru bố*. Bà hát tới đâu, tớ chấm nốt vào vở tới đó. ~BAT-166@2:-4
-PX-1 rong | BO.nghi.nang@-.75 BONG.hao.chi@0,.1 =241@.7,-.4^tinh | Rồi tớ nhờ chú thợ điện, đứng trên thang, gắn lên dây *từng nhúm thóc bé xíu*. Nhúm này nốt sol. Nhúm này nốt mi. Đúng y như trong vở!
+PX-1 rong | BO.nghi.nang@-.75 BONG.hao.chi@0,.1 =241@.7,-.4^tinh | Rồi tớ nhờ chú thợ điện, đứng trên thang, gắn lên dây *từng nhúm thóc bé xíu*. Nhúm này nốt son. Nhúm này nốt mi. Đúng y như trong vở!
  trung | N51.cuoi.gio BI.long.Đếm_ngón_tay | Bi đứng dưới soát lại: "Chị ơi, chỗ này thiếu *một nốt lặng*." Nốt lặng thì đừng rắc thóc là được. Nhạc cũng cần chỗ để thở mà.
 PX-2 can toi=.15 | BONG.so.thi | Năm giờ sáng hôm sau. Cả phố nín thở sau cánh cửa. Đàn chim bay về... Lượn một vòng... Rồi *từng con, từng con* đáp xuống. ~BAT-154@6:-6
 BBC-102 trung | =351@.6,-.5 %6@-.5,-.4/2.28*1.4 %6@-.25,-.4/2*1.4 %6@0,-.4/2.28*1.4 %6@.25,-.4/2.55*1.4 %6@.5,-.4/2.28*1.4 %6@.75,-.4/1.72*1.4 *5@.1,-.2/2.2*1.3 | Và loa phường cất tiếng. Khe khẽ. Dịu ơi là dịu. *Bài hát ru của bà*, do hai trăm con chim sẻ cùng chơi. ~BAT-166@.4:2

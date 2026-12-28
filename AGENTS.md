@@ -9,7 +9,8 @@
 - **Kho cho 50 phim dài: đã dựng đủ 1.020 món mới (27/12/2026), không dựng lại.** Danh mục `tai-san/danh-muc-phim.json`, điểm và trạng thái `tai-san/qa-phim.csv`, bảng ảnh `tai-san/bang/phim-*.jpg`. Gồm BNV-039→167, BTR-029→116, BDC-076→337, BBC-048→167, BMD-139→238, BFX-037→087, BLU-101→200, BAT-097→216, NBG-061→110. Hình do AI tự chấm qua ảnh. **Tiếng và nhạc mới chỉ qua máy đo, chưa có người nghe: không ghi "đạt".** Năm tiếng nên nghe trước: BAT-127, 179, 192, 193, 215.
 - **Phim ngang 16:9:** ghi `khung: ngang` và `phim: <số>` ở đầu kịch bản, xem `xuong/README.md` mục "Phim dài khung ngang". Phim thử chạy được ở `phim/thu-ngang/`.
 - **Xưởng dựng tập: đã chạy trọn tập dài** ở `xuong/`, cách viết kịch bản xem `xuong/README.md`. Dựng cả loạt trên GitHub Actions, xem mục 5.
-- **Kịch bản: đủ 100/100 tập** ở `phim/tap-xxx/kich-ban.txt`, viết theo `phim/y-tuong.json` (chép từ file Excel). **Tập nào dựng xong rồi thì xem bảng `phim/README.md`**, đừng dựng lại khi chưa cần.
+- **Mùa 2 (từ tập 101):** đã viết kịch bản và dựng tập 101–120. Đạo cụ mới ở `tai-san/kho/do-vat-5.js`, cú pháp thêm ở `xuong/README.md`. Mỗi tập phải có đạo cụ hoặc bối cảnh mới, mở đầu và cách gỡ rối khác tập liền trước. Chưa đăng YouTube: chờ chủ kênh bảo.
+- **Kịch bản mùa 1: đủ 100/100 tập** ở `phim/tap-xxx/kich-ban.txt`, viết theo `phim/y-tuong.json` (chép từ file Excel). **Tập nào dựng xong rồi thì xem bảng `phim/README.md`**, đừng dựng lại khi chưa cần.
 - **Video MP4 không để trong repo** (nặng). Repo chỉ giữ kịch bản, phụ đề, ảnh bìa, SEO.
 - **Chưa có người nghe duyệt** giọng, nhạc, tiếng của 100 tập; mới có máy đo.
 - **Kênh YouTube: đã lập 28/12/2026.** Tên **Bống Đến Đây**, https://www.youtube.com/@bongdenday, ID `UCqkelIXhD2iBhVgINIIsn5Q`. Avatar, banner, mô tả, từ khóa và cách làm lại hình ở `kenh/README.md`. Không tự đổi tên kênh, địa chỉ hay khai báo "dành cho trẻ em"; chủ kênh quyết.
@@ -35,7 +36,7 @@
 ## 3. Hình, tiếng, hiệu ứng
 
 - Phải khác kênh Bi: được dùng chung ý, không chép 100%. Kho và cách dùng: `tai-san/README.md`.
-- Nhạc: chỉ dùng nhạc riêng `NBG-001` đến `NBG-110` (061–110 là bài chủ đề của 50 phim dài). Không lấy nhạc của repo hay kênh khác (chủ kênh chốt 27/12/2026). Thiếu thì soạn thêm bằng `tai-san/nhac/soan.py`.
+- Nhạc: chỉ dùng nhạc riêng `NBG-001` đến `NBG-122` (061–110 là bài chủ đề của 50 phim dài, 111–122 cho mùa 2). Không lấy nhạc của repo hay kênh khác (chủ kênh chốt 27/12/2026). Thiếu thì soạn thêm bằng `tai-san/nhac/soan.py`.
 - Mỗi tập nằm ở `phim/tap-xxx/kich-ban.txt` và dựng bằng `xuong/lam.sh`. Xem `--xem 1` trước khi quay cả tập.
 - Trạng thái từng tài sản ở `tai-san/qa.csv`. Không ghi "đạt" cho âm thanh hay giọng khi chưa có người nghe.
 - Nội dung 100 tập nằm trong `BONG_DAI_TY_100_Y_TUONG.xlsx`. Không tự đổi luật kỳ lạ của tập.

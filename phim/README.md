@@ -1,6 +1,6 @@
-# 100 tập Bông Đại Tỷ
+# Các tập Bông Đại Tỷ (mùa 1: 1–100, mùa 2: từ 101)
 
-Đã dựng xong **100/100** tập. Mỗi thư mục `tap-xxx/` có `kich-ban.txt` (kịch bản), `phu-de.srt` (phụ đề), `anh-bia.jpg` (ảnh bìa), `seo.json` (tiêu đề, mô tả, từ khóa, hashtag, bình luận ghim).
+Đã dựng xong **100/120** tập có trong bảng ý tưởng. Mỗi thư mục `tap-xxx/` có `kich-ban.txt` (kịch bản), `phu-de.srt` (phụ đề), `anh-bia.jpg` (ảnh bìa), `seo.json` (tiêu đề, mô tả, từ khóa, hashtag, bình luận ghim).
 
 File MP4 không nằm trong repo vì nặng (mỗi tập khoảng 45–60 MB); chủ kênh nhận trực tiếp. Mất thì dựng lại từ kịch bản, xem `xuong/README.md`.
 
@@ -108,3 +108,23 @@ Giọng, nhạc và tiếng mới chỉ được máy kiểm (đo độ to, đ�
 | [98](tap-098/) | Múa Sai Một Nhịp, Mọc Thêm Một Bông! · Bông Đại Tỷ | 2:31 | ✓ |
 | [99](tap-099/) | Đội Vương Miện Là Cả Đàn Ngỗng Theo Sau! · Bông Đại Tỷ | 2:35 | ✓ |
 | [100](tap-100/) | Trạm Cứu Hộ Dây Sạc Đi Lạc! · Bông Đại Tỷ Tập 100 | 2:30 | ✓ |
+| [101](tap-101/) | Tớ Đeo Kính Râm, Cả Phố Tắt Nắng! · Bông Đại Tỷ |  |  |
+| [102](tap-102/) | Tủ Lạnh Nhà Tớ Bắt Đồ Ăn Xếp Hàng! · Bông Đại Tỷ |  |  |
+| [103](tap-103/) | Sân Trường Tớ Là Cái Bập Bênh Khổng Lồ! · Bông Đại Tỷ |  |  |
+| [104](tap-104/) | Úp Một Gói Mì, Cả Ngõ Ngập Sợi! · Bông Đại Tỷ |  |  |
+| [105](tap-105/) | Nếu Nhà Tớ Mất Trọng Lực, Bố Cao Thêm 5 Cm! · Bông Đại Tỷ |  |  |
+| [106](tap-106/) | Mèo Nhà Tớ Kêu Một Tiếng Là Đồ Rơi! · Bông Đại Tỷ |  |  |
+| [107](tap-107/) | Bật Xóa Phông, Cả Nhà Tớ Mờ Thật! · Bông Đại Tỷ |  |  |
+| [108](tap-108/) | Chim Đậu Dây Điện, Cả Phố Thành Dàn Nhạc! · Bông Đại Tỷ |  |  |
+| [109](tap-109/) | Cứ Nói "Sắp Tới Rồi" Là Đích Chạy Mất! · Bông Đại Tỷ |  |  |
+| [110](tap-110/) | Em Tớ Ăn Một Bát Cơm, Cao Thêm Một Mét! · Bông Đại Tỷ |  |  |
+| [111](tap-111/) | Nếu Một Ngày Dài 243 Ngày Thì Sao? · Bông Đại Tỷ |  |  |
+| [112](tap-112/) | Sao Chổi Đỗ Trước Cửa Nhà Tớ! · Bông Đại Tỷ |  |  |
+| [113](tap-113/) | Máy Giặt Nhà Tớ Giặt Co Cả Bố! · Bông Đại Tỷ |  |  |
+| [114](tap-114/) | Mẹ Gọi Mãi, Cầu Thang Dài Tới Mây! · Bông Đại Tỷ |  |  |
+| [115](tap-115/) | Cãi Nhau Một Câu, Nồi Lẩu Trào Tung! · Bông Đại Tỷ |  |  |
+| [116](tap-116/) | Nếu Trái Đất Phanh Gấp Một Giây Thì Sao? · Bông Đại Tỷ |  |  |
+| [117](tap-117/) | Thầy Nói "Trật Tự", Mây Cũng Xếp Hàng! · Bông Đại Tỷ |  |  |
+| [118](tap-118/) | Mở Cửa Đầu Tiên, Cả Đàn Vịt Theo Tớ Đi Học! · Bông Đại Tỷ |  |  |
+| [119](tap-119/) | Muốn Vào Nhà Phải Chọn Ô Có Đèn Đỏ! · Bông Đại Tỷ |  |  |
+| [120](tap-120/) | Ở Chợ Này, Người Bán Xin Giảm Giá! · Bông Đại Tỷ |  |  |

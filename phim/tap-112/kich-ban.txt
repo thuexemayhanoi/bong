@@ -8,7 +8,7 @@ bia: SAO CHỔI/ĐỖ SAI CHỖ!
 bia_canh: 1
 bia_luc: .7
 # mo
-BBC-023 rong! | =353@-.5,-.8*1.1^tinh BONG.ha.gio@.3,.2 | "Cái gì đỗ trước cửa nhà tôi thế kia? *Xe tải à?*" Không phải xe tải đâu bác ơi... !!SAO CHỔI!
+BBC-023 rong! | =353@-.5,-.8*1.1^tinh BONG.ha.gio@.55,.2 | "Cái gì đỗ trước cửa nhà tôi thế kia? *Xe tải à?*" Không phải xe tải đâu bác ơi... !!SAO CHỔI!
  trung | =353@0,0/.45*1.5^nhay | "Dạ... em xin lỗi. Em mệt quá. Em đỗ nhờ *năm phút* thôi ạ."
  trung | BONG.nguong.vay BI.long.nhao | Tớ là Bông. Sáng nay nhà tớ có một vị khách *hơi dài*. Đầu ở trước cửa nhà tớ, còn cái đuôi thì đang ở... cuối phố.
 # vd
@@ -43,6 +43,6 @@ BBC-160 rong toi=.15 | =353@-.6,-1/1*1.2^truot=.9^nang^tinh BI.cuoi.vay@-.3 BONG
 # ket
 BBC-160 can toi=.1 | BONG.Xúc_động_mím_môi.nghieng^cam=355 | Trên bậc cửa có một mảnh giấy còn lạnh. Vé gửi xe. Phía sau ghi: "*Bảy mươi sáu năm nữa*, mình quay lại lấy. Giữ hộ mình que kem nhé."
  trung toi=.1 | BI.long.Đếm_ngón_tay BONG.vui.Khoác_vai | Bi đếm ngón tay, đếm cả ngón chân. Lúc đó Bi *tám mươi hai tuổi*. Nó gật đầu cái rụp: "Được. Em sẽ đợi ở đúng cái cổng này."
- can toi=.1 | BONG.vui.gio | Có sao chổi như thế thật đấy nhé! Tên nó là *Halley*, cứ khoảng bảy mươi sáu năm lại ghé thăm Trái Đất một lần. Lần tới là năm hai nghìn không trăm sáu mốt.
+ can toi=.1 | BONG.vui.gio | Có sao chổi như thế thật đấy nhé! Tên nó là *Ha-lây*, cứ khoảng bảy mươi sáu năm lại ghé thăm Trái Đất một lần. Lần tới là năm hai nghìn không trăm sáu mốt.
 # chao
  can toi=.1 | BONG.vay.cuoi | Bạn thử tính xem, năm đó *bạn bao nhiêu tuổi*? Hẹn cùng ra ngõ đón nhé!

@@ -1,6 +1,6 @@
-# Nhạc riêng của Bông: 110 bài
+# Nhạc riêng của Bông: 122 bài
 
-`NBG-061` đến `NBG-110` là bài chủ đề của 50 phim dài, thông số ở `bai_phim.py`. Phần dưới viết cho 60 bài đầu.
+`NBG-061` đến `NBG-110` là bài chủ đề của 50 phim dài, thông số ở `bai_phim.py`. `NBG-111` đến `NBG-122` là 12 bài thêm cho mùa 2 (nhóm Nếu thì, và nhạc mở, hồi hộp, kết, chào để đổi luân phiên), thông số ở `bai_mua2.py`. Phần dưới viết cho 60 bài đầu.
 
 Tự soạn, tự phối, tự tạo tiếng nhạc cụ bằng mã. Không dùng bài có sẵn, bản thu hay mẫu nhạc của ai, nên không vướng bản quyền nhạc.
 
