@@ -9,6 +9,8 @@
 - Tập "Nếu… thì…": con số khoa học phải có nguồn, nói rõ đâu là tưởng tượng, cuối tập có câu hỏi mời bình luận.
 - Không đưa hành động trẻ dễ bắt chước mà nguy hiểm (chui vào tủ lạnh, đứng ngoài trời có sét).
 
+**Dễ sai:** dòng không ghi mã bối cảnh sẽ dùng lại bối cảnh của dòng trước. Khi lời kể chuyển sang chỗ khác ("dưới nhà", "trong bếp", "ngoài sân") phải ghi mã bối cảnh mới; tập 105, 112, 114, 118 từng phải dựng lại vì thiếu.
+
 **Tập gắn dịp** (nếu tập 101 đăng 07/04/2027, mỗi ngày một tập)
 
 | Tập | Ngày | Dịp |
