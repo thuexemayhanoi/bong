@@ -1,0 +1,48 @@
+tieude: Ngủ Nướng Quá 6 Giờ, Giường Gập Đôi! | Bông Đại Tỷ
+tap: 125
+do: BONG=039
+mota: Nhà Bông có bộ giường biết nhìn đồng hồ: quá sáu giờ sáng mà còn nằm là giường tự gấp lại như cái bánh mì! Rét thế này mà sáu giờ phải dậy, cả nhà nghĩ đủ cách để ngủ thêm năm phút. Ai thắng?
+tukhoa: ngủ nướng, dậy sớm, mùa đông rét, báo thức, giường thông minh, chuyện gia đình
+ghim: Trời rét, bạn đặt mấy cái báo thức mới dậy nổi? ⏰
+bia: NGỦ NƯỚNG/BỊ GẤP ĐÔI!
+bia_canh: 1
+# mo
+BBC-016 trung! | =409@0,-.1*1.15^tinh^run | "Ưm... cứu... con..." Đừng sợ. Đây là *bánh mì kẹp Bi*. Mới ra lò lúc sáu giờ không một phút. ~BAT-030@.1 !!GẤP RỒI!
+ can | BONG.nguong.gai | Chuyện là nhà tớ có bộ giường biết xem đồng hồ. Quá *sáu giờ sáng* mà còn nằm, giường tự gấp đôi lại. Người bên trong thì... nóng giòn.
+# vd
+BBC-014 trung | ME.hao.gio@-.4 =409@.6,-.3*.8^tinh | Mẹ mua giường này hồi mùa hè, giảm giá bảy mươi phần trăm. Người bán dặn: "*Hàng này không cho ngủ nướng đâu chị nhé.*" Mẹ bảo càng tốt!
+BBC-051 can | BONG.Ngái_ngủ.Trùm_chăn | Mùa hè thì dễ. Nhưng giờ là tháng Giêng. Ngoài trời mười độ. Trong chăn ba mươi. *Ra khỏi chăn lúc này là đi du lịch Bắc Cực.*
+ can | BONG.chan.Ngáp_vươn_vai | Sáu giờ kém năm. Não bảo: dậy đi. Chân bảo: *em không đi đâu*.
+# rac
+BBC-016 trung | =410@0,-.1*1.4^nhay^tinh | Ngày đầu, tớ đặt báo thức năm giờ năm mươi chín. Đủ *sáu mươi giây* để lăn xuống đất. Kế hoạch hoàn hảo! ~BAT-050@.3
+ trung! | BONG.ha.Trượt_dài@-.3 =409@.6,-.35*.8^tinh | Trừ việc chăn quấn vào chân. Tớ lăn được nửa người ra ngoài thì *phập*. Nửa trên đi học, nửa dưới còn ngủ. ~BAT-032@3
+BBC-017 can | BI:ngu.hao.gio | Bi thông minh hơn. Bi ngủ *dưới gầm giường*. Giường gấp lên trên, Bi vẫn nằm khoanh. Được đúng một hôm.
+ trung | BI:ngu.meu.nga@-.4 | Hôm sau, cái thảm dưới gầm... cũng cuộn lại. *Nem Bi.* !!NEM CUỐN BI!
+BBC-016 trung | BONG.hao.gio@-.35 =328@.5,-.2*.7^tinh | Tớ nghĩ ra mẹo: vặn đồng hồ của cái giường *lùi lại hai tiếng*. Hôm đó tớ ngủ sướng ơi là sướng. Tới lớp thì thầy Nghiêm đang dạy... tiết ba.
+BBC-014 trung | BO.hao.ngoi@-.3 =BSC-012@0,-.5 | Bố tuyên bố: "Dễ ợt. Bố ngủ ở sofa." Sáu giờ. Sofa nhìn bố. Bố nhìn sofa. Sofa bảo: "*Em với cái giường là hai anh em.*"
+ trung! | BO.ha.nga@.0 | Bố đi làm với cái lưng *cong hình dấu hỏi*. Cả ngày hôm đó, ai cũng tưởng bố đang thắc mắc.
+ can | ME.gian.hong | Chỉ có mẹ là chưa bị gấp lần nào. Mẹ dậy lúc năm giờ. Mẹ hỏi: "Mấy bố con *khó dậy thế cơ à*?"
+ trung | %1@0,.1*1.6 =019@.0,-.2*1.3 | Mướp thì chẳng làm sao cả. Giường gấp, Mướp *chảy ra ngoài như nước*, rồi lại chảy vào chỗ khác nằm tiếp. Mèo không có xương sống, chắc thế.
+# nguy
+BBC-016 trung | BONG.so.Trùm_chăn@-.35 BI:ngu.so.Trùm_chăn@.45,-.2 | Rồi tới hôm rét nhất năm. Tám độ. Cả nhà rúc chung một giường lớn. *Ấm quá.* Không ai nghe thấy chuông. ~BAT-116@.2:-10
+ can! | =410@0*1.6^run^tinh | Năm giờ năm mươi chín phút... năm mươi tám giây... *năm mươi chín*... ~BAT-160@.2 !!DẬY ĐI!
+ rong! | =409@0,-.2*1.7^tinh^run | *PHẬP!* Bánh mì cỡ gia đình. Đầy đủ nhân: một bố, một Bông, một Bi, một Mướp. ~BAT-031@.1:0 !!PHẬP!
+ can | BONG.so.Đơ_cứng | Trong đó tối om. Khuỷu tay ai chọc vào mũi tớ. Chân ai đang ở trên đầu tớ. Bi hỏi: "*Mình thành bữa sáng rồi hả chị?*"
+# nghi
+BBC-015 can | BONG.suy | Mẹ kéo ra từng người. Tớ ngồi xoa mũi, nghĩ mãi. Sao năm giờ sáng trời rét thế, mẹ *vẫn dậy được*? Mẹ có thích lạnh đâu.
+ trung | ME.vui.nghieng@.4 =344@-.35,.1*1.1^tinh | Tớ hỏi. Mẹ đẩy cho tớ bát mì nóng: "Mẹ cũng muốn ngủ lắm chứ. Nhưng mẹ biết dậy là có *cái gì đó hay hay* đang chờ." 
+ can | BONG.long | Cái gì hay hay? À... Có hôm là nồi xôi vừa chín tới. Có hôm là được *hôn trán hai đứa* lúc còn ngủ. Tớ chưa bao giờ biết vụ hôn trán đấy.
+# giai
+BBC-015 trung | BONG.long.gio@-.4 BI:ngu.long@.4 | Thế là bọn tớ đổi luật. Không đặt chuông nữa. Mỗi tối, mỗi người giấu *một thứ hay hay* cho người khác sáng mai đi tìm.
+BBC-014 trung | BI:ngu.cuoi.chay@-.3 =032@.45,.1*1.3^tinh | Sáng hôm sau, năm giờ rưỡi, Bi bật dậy như lò xo: "Trong giày em có *cái bánh mì nóng*!" Của bố giấu đấy. ~BAT-068@.2
+ trung | BO.ha.nhao@-.35 =087@.45,-.2^tinh | Bố thì tìm được tờ giấy trong ca nước: "Bố ơi, hôm nay *bố đẹp trai*." Bố đánh răng mà cứ cười, bọt bay khắp gương.
+ trung | ME.ha.nhao@-.35 =155@.45,-.3^tinh | Mẹ dậy muộn hơn mọi ngày năm phút. Vì mẹ *bận đi tìm*. Bi giấu cho mẹ một viên kẹo trong hộp muối. Bát canh hôm đó... hơi đặc biệt.
+ can | BONG.cuoi | Còn tớ, tớ tìm thấy đôi tất đã được *hơ ấm sẵn* trên nồi cơm. Mẹ không nhận. Nhưng ai trong nhà này dậy lúc năm giờ, tớ biết thừa.
+ trung | =BSC-017@0,-.4*.9^tinh =410@.9,.1*.7^tinh | Cái giường chờ tới sáu giờ. Gấp thử một cái. *Không có ai.* Nó mở ra, có vẻ... hơi buồn. ~BAT-034@2
+# lat
+BBC-019 trung | ONG.Ngái_ngủ.Ngủ_gật@0,-.1 =BSC-081@0,-.6 | Tuần đó ông nội lên chơi. Ông không ngủ giường. Ông có thói quen ngồi gật gù trên *cái ghế gỗ*. Sáu giờ sáng. Cái ghế từ từ... ngẩng đầu lên.
+ can! | ONG.ha.giat | Bọn tớ chạy ra định cứu. Ông mở mắt, quay lại nhìn cái ghế, nói đúng một câu: "*Thử xem.*" !!THỬ XEM!
+# ket
+BBC-019 trung | ONG.vui.ngoi@-.3 =268@.45,.1*1.2^tinh | Cái ghế ngồi xuống, ngoan như cún. Từ đó tới giờ, nó còn *biết tự đi pha trà* cho ông. ~BAT-078@2
+# chao
+BBC-016 can | BONG.cuoi.vay | Tối nay bạn thử giấu một thứ hay hay cho ai trong nhà xem. Rồi *sáu giờ kém năm*, hẹn gặp bạn ngoài chăn!

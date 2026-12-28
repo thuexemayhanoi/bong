@@ -1,0 +1,47 @@
+tieude: Con Ếch Trong Sách Sinh Học Nhảy Ra Lớp! | Bông Đại Tỷ
+tap: 129
+do: BONG=002
+mota: Ở lớp Bông, học môn nào thì hình minh họa môn ấy sống dậy! Con ếch trong sách Sinh nhảy lên đầu thầy, Trái Đất trong sách Địa lăn khắp lớp, và Tèo thì lỡ mở đúng trang... khủng long.
+tukhoa: sách giáo khoa, con ếch, môn sinh học, khủng long, chuyện học đường, lớp học vui
+ghim: Nếu một hình trong sách nhảy ra, bạn sợ nhất hình nào? 🐸
+bia: CON ẾCH/NHẢY KHỎI SÁCH!
+bia_canh: 1
+# mo
+BBC-001 trung! | =416@.35,.1*1.3^nhay^tinh TEO.ha.giat@-.55 | "Ộp." Cả lớp quay lại. "Ộp ộp." Nó *vừa ở trang bốn mươi hai* xong! ~BAT-026@.1 !!BẮT LẤY NÓ!
+ trung | THAY.Đơ_cứng@0 =416@0,.0/1.62*.7^tinh | Nó nhìn quanh. Nó chọn chỗ cao nhất, êm nhất. Đó là *cái đầu của thầy Nghiêm*. ~BAT-031@4
+ can | BONG.nguong.gio | Đừng sợ, hiền lắm. Ở lớp tớ, học môn nào thì hình trong sách môn đó *sống dậy*. Từ hôm nhà trường đổi sang bộ sách mới, bìa ghi: "*Sinh động hơn!*"
+# vd
+BBC-001 trung | BONG.vui.chi@-.65 =415@.45,-.2*1.1^tinh | Thứ hai, giờ Mỹ thuật, một bình hoa hướng dương mọc ra giữa bàn. Thơm lắm. Cả lớp thích mê, ai cũng bảo: *sách này đáng đồng tiền!*
+ trung | DUY.long.gio@-.4 =366@.5,-.2*1.5^lo^xoay=1^tinh | Giờ Địa, quả địa cầu bay lơ lửng. Duy chạm vào nước Nga, *rụt tay lại vì lạnh*. Chạm vào sa mạc, có hạt cát rơi ra.
+BBC-008 trung | TEO.cuoi.Đá_cầu@-.4 COM.cuoi@.4 | Tới giờ Thể dục, cái hình người tập mẫu trong sách bước ra tập cùng. Anh ấy tập đẹp. Chỉ có điều anh ấy *chỉ biết đúng ba động tác*.
+# rac
+BBC-001 trung | THAY.thuong.gio@-.4 =415@.45,-.2*1.1^tinh | Rồi tới giờ Sinh. Thầy bảo: "Các em mở trang bốn mươi hai. *Con ếch.*" Bốn mươi quyển sách mở ra cùng một lúc.
+ rong! | =416@-.9,-.3*.7^nhay^tinh =416@-.3,.1*.7^nhay^tinh =416@.3,-.4*.7^nhay^tinh =416@.9,.0*.7^nhay^tinh COM.ha.giat@0,-.8 | Bốn mươi quyển sách. *Bốn mươi con ếch.* Lớp tớ thành cái ao sau mưa. ~BAT-026@.2 ~BAT-026@1 !!BỐN MƯƠI CON!
+ can | COM.so.nhao | Cốm nhảy lên ghế. Ếch tưởng Cốm rủ chơi, nhảy lên theo. Cốm hét, *ếch cũng hét*. Hai bên cùng sợ nhau.
+ trung | TEO.hao.nhat@-.35 =292@.4,.1*1.2^tinh | Tèo xách xô đi bắt. Bắt được ba con, *nhảy ra bốn*. Tèo gãi đầu: phép tính này học ở lớp mấy nhỉ?
+ trung | MIT.cuoi.gio@-.4 =416@.45,.1*.9^tinh | Mít thì đặt tên cho từng con. Con này là Ộp. Con kia là Ộp Hai. Con đang ngồi trên thầy tên là *Ộp Phó Hiệu Trưởng*.
+BBC-007 trung | HT.ha.giat@.35 =416@-.45,.1*.8^nhay^tinh | Thầy hiệu trưởng đi ngang, một con ếch nhảy tõm vào cốc trà của thầy. Thầy nhìn cốc. Ếch nhìn thầy. Thầy hỏi: "*Lớp nào đấy?*" ~BAT-138@3
+BBC-008 trung | N20.ha.chay@.4 =416@-.5,-.1*.8^nhay^tinh =416@-.1,-.6*.7^nhay^tinh | Bác bảo vệ mở cổng, cả đàn ếch xếp hàng hai nhảy ra sân, *đòi tập thể dục giữa giờ*. Bác thổi còi. Chúng nó ộp lại đúng nhịp.
+BBC-001 can | BONG.so.Vò_đầu_bứt_tóc | Thầy Nghiêm hô: "Đóng sách lại!" Đóng rồi thầy ơi! Mà đóng rồi thì chúng nó *mất đường về*, lại càng nhảy khỏe hơn.
+# nguy
+BBC-001 trung | TEO.roi.nhat@-.35 =415@.45,-.1*1.1^tinh | Tèo cuống lên, giở loạn xạ để tìm trang bốn mươi hai. Tay ếch nhớt, trang giấy trơn. Sách lật soạt soạt soạt... *dừng ở trang chín mươi mốt*. ~BAT-044@3
+ can! | TEO.Đơ_cứng | Tèo đọc nhỏ: "Bài hai mươi. *Các loài bò sát cổ đại.*" ... Ôi. !!THÔI CHẾT RỒI!
+ rong! | N155@.2,-.5*1.3^to^tinh TEO.so.chay@-.8 BONG.so.chay@.95,.1 | Sàn rung. Bóng đèn đung đưa. Một cái bóng to đùng che hết cả cửa sổ. "*Gừ...*" May quá, nó màu hồng. Mà màu hồng thì cũng vẫn là khủng long! ~BAT-086@.3:0
+ can | THAY.so.Dang_tay_che_chắn | Thầy Nghiêm dang tay che cho cả lớp, đầu vẫn đội con ếch: "Các em *bình tĩnh*! Thầy... thầy cũng đang bình tĩnh!"
+# nghi
+BBC-001 can | BONG.suy | Tớ nghĩ nhanh lắm. Học hình nào thì hình ấy ra. Vậy muốn cất chúng nó đi, mình phải học một hình *biết cất đồ*!
+ can | BONG.long.gio | Sách Công nghệ! Bài ba mươi mốt! *Cái tủ đựng dụng cụ!* Hôm đó tớ còn chê bài này chán nhất quyển. !!CÁI TỦ!
+# giai
+BBC-001 trung | BONG.vui.keo@-.45 =BSC-018@.5,-.4*1.1^to^tinh | Tớ lật tới bài ba mươi mốt, đọc thật to: "Tủ đựng dụng cụ có *hai cánh và ba ngăn*!" Bụp! Một cái tủ gỗ đứng sừng sững giữa lớp. ~BAT-039@5
+ trung | MIT.hao.gio@-.4 =416@.4,-.1*.9^nhay^tinh | Mít mở cửa tủ, vỗ tay: "Ộp! Ộp Hai! Ộp Ba! *Xếp hàng về nhà nào!*" Ếch nghe gọi tên mình, nhảy vào lần lượt, không chen nhau.
+ trung | N155@.35,-.4*.9^tinh COM.vui.dua@-.6 | Còn bạn khủng long thì sao? Cốm run run đưa ra một cái kẹo. Bạn ấy liếm một cái, nằm lăn ra đòi gãi bụng. Rồi *chui tọt vào ngăn dưới cùng*.
+ trung | THAY.ha.nghieng@.4 =416@0,.1*.8^tinh BONG.nguong@-.5 | Riêng Ộp Hai chưa chịu vào. Nó nhìn thầy, nhìn cái tủ, rồi *đi lùi*. Tớ phải hứa thứ tư tuần sau có tiết Sinh nữa.
+ can | BONG.hao.Chống_nạnh | Đóng cửa. Cạch. Im phăng phắc. Bài chán nhất quyển sách... *vừa cứu cả lớp*. ~BAT-048@1.2
+ trung | THAY.Nhẹ_nhõm_thở_phào.vo@.4 BONG.vui@-.4 | Thầy thở ra một hơi dài: "Từ nay, lớp mình không bỏ qua *bài nào* nữa." Cả lớp đồng thanh: "Vâng ạ!" Và lần đầu tiên, vâng thật.
+# lat
+BBC-001 trung | DUY.nghi.chi@-.4 THAY.vui@.4 | Duy giơ tay: "Thưa thầy, em đếm ở trong tủ thì có ba mươi chín con." Ba mươi chín? *Còn một con nữa đâu?* Mọi người từ từ nhìn lên đầu thầy...
+ trung | THAY.nguong@0 =416@0,.0/1.62*.7^tinh BONG.cuoi.che@-.75 DUY.cuoi.chi@.8 | Thầy hắng giọng: "À... con này *thầy thấy nó hợp với thầy*. Để thầy trông giúp." ~BAT-026@4
+# ket
+BBC-001 trung | TEO.cuoi.gio@-.35 =415@.45,-.1*1.1^tinh | Hôm sau là giờ Tiếng Anh. Tèo mở sách trước cả thầy, chọn đúng trang có *cái bánh sinh nhật ba tầng*. Bài này thì Tèo thuộc từ lâu rồi! ~BAT-065@4
+# chao
+ can | BONG.cuoi.vay | Trong sách của bạn, bài nào bạn chê chán nhất? Mở ra xem lại đi, *biết đâu có cái tủ*. Bông chào bạn! Ộp!

@@ -1,0 +1,48 @@
+tieude: Giao Thừa, Năm Cũ Ngồi Lì Không Chịu Đi! | Bông Đại Tỷ
+tap: 139
+do: BONG=034
+mota: Đêm 29 Tết, năm cũ là một con ngựa ngồi lì giữa phòng khách nhà Bông, còn dê năm mới đứng chờ ngoài cửa, tay xách vali. Nó chỉ chịu đi khi cả nhà cảm ơn đủ những chuyện của năm.
+tukhoa: giao thừa, đêm 30 Tết, năm cũ năm mới, Tết Đinh Mùi 2027, cảm ơn, đón Tết, gia đình
+ghim: Bạn muốn cảm ơn năm cũ chuyện gì nhất? 🐴🐐
+bia: NĂM CŨ/KHÔNG CHỊU ĐI!
+bia_canh: 1
+# mo
+BBC-014 trung Đêm_đèn_đường | =434@0,-.3*1.5^tinh | Còn mười phút nữa là giao thừa. Cả nước chuẩn bị đếm ngược. Còn năm cũ thì... *đang ngồi giữa nhà tớ, ăn hạt dưa*. ~BAT-190@6 !!SAO CHƯA ĐI?
+PX-2 trung | =435@.0,-.1*1.4^tinh | Và đây là năm mới. Nó đứng ngoài cửa, tay xách vali, chân giậm giậm: "Chị ơi... *em vào được chưa ạ*? Ngoài này lạnh quá."
+BBC-014 can | BONG.nguong.gio | Tớ là Bông. Nhà tớ đang có chuyện: *năm cũ không chịu về*!
+# vd
+BBC-014 trung | =434@.4,-.3*1.2^tinh ONG.nghi.nghieng@-.4 | Ông nội đeo kính, ngắm một hồi: "Bính Ngọ đây mà. Con ngựa này tới nhà mình *đêm giao thừa năm ngoái*. Hồi đó nó chạy nhanh lắm."
+ trung | ME.vui.dua@-.4 =434@.45,-.3*1.2^tinh | Mẹ lịch sự lắm. Mẹ gói cho nó ít mứt, đưa tận tay: "*Bác về ạ.*" Ngựa nhận mứt. Ngựa nói cảm ơn. Ngựa ngồi xuống.
+ can | =434@0,-.2*1.7^gian^tinh | "Tôi chưa về được. Ở nhà này một năm, tôi làm bao nhiêu việc. *Mà chưa ai cảm ơn tôi câu nào.*" Rồi nó quay mặt vào tường.
+# rac
+BBC-014 trung! | BO.gian.day@-.4 =434@.35,-.2*1.2^tinh | Bố xắn tay áo ra đẩy. Bố đẩy tới đỏ mặt. Con ngựa trượt được một gang... rồi *nó kéo cái thảm lùi lại hai gang*. ~BAT-059@.4
+ trung | BI.hao.keo@-.4 =434@.45,-.3*1.1^tinh =041@.0,.2*1.2 | Bi lấy củ cà rốt ra dụ. Đi ra tới cửa, ngựa ăn hết cà rốt, *quay vào nhà xin củ nữa*. Bi dụ đúng sáu vòng.
+ trung | BA.gian.Quét_nhà@-.4 =434@.45,-.3*1.1^tinh | Bà nội cầm chổi. Bà bảo quét năm cũ ra ngoài cho sạch. Ngựa *nhấc chân lên cho bà quét*, rồi đặt chân xuống. Lễ phép vô cùng.
+PX-2 trung | =435@.4,-.1*1.1^run^tinh COM.meu.nghieng@-.4 | Ngoài cửa, dê năm mới bắt đầu hắt hơi. Cốm đi hái lộc ngang qua, *cho nó mượn cái khăn*. Nó hỏi nhỏ: "Nhà này năm nào cũng thế hả chị?"
+BBC-014 trung toi=.5 | BI.nghi.Thì_thầm@-.4 BONG.nghi.nghieng@.4 | Bi thì thầm: "Hay mình *đi ngủ sớm* cho nó tưởng hết Tết rồi?" Cả nhà tắt đèn, nằm im. Trong bóng tối vẫn có tiếng cắn hạt dưa, tách, tách.
+BBC-014 can | BONG.roi.Vò_đầu_bứt_tóc | Mà năm cũ chưa ra thì năm mới *không vào được*! Cửa nhà tớ có mỗi một cái thôi!
+BBC-023 trung | N117.gian.coi@.4 BO.nguong.gai@-.4 | Bác tổ trưởng sang hỏi: "Cả phố đón năm mới rồi, sao riêng nhà số bảy *vẫn đang là năm ngoái*?" Bố chỉ biết cười trừ.
+# nguy
+BBC-014 rong! | =434@.3,-.3*1.2^tinh BO.so.keo@-.95 ME.so.keo@-.5,-.3 BI.so.Chạy@.95 | Còn năm phút! Ngựa ôm chặt chân bàn thờ. Bố kéo đuôi, mẹ kéo bờm. Mâm ngũ quả lắc lư. *Quả bưởi đang nghiêng!* ~BAT-160@.3 !!CÒN 5 PHÚT!
+ can! | BA.ha.Dang_tay_che_chắn | "*DỪNG LẠI!*" Bà nội đỡ được quả bưởi bằng một tay. Bà thở. "Có ai đuổi khách ngày Tết như thế bao giờ không?"
+ trung | =434@0,-.2*1.4^tinh | Ngựa cúi đầu. Bây giờ tớ mới nhìn kỹ. Móng nó mòn vẹt. Bờm nó rối. Trên lưng còn dính *một mẩu giấy khen của tớ*.
+# buon
+BBC-014 can | BONG.long | Ơ... cái giấy khen hồi tháng năm. Hôm đó, tớ vui quá, chạy một mạch về nhà. *Hóa ra có người cõng tớ chạy.*
+# nghi
+BBC-014 can | BONG.suy | Nó có đòi mứt đâu. Nó có đòi cà rốt đâu. Cả năm nó chạy cho nhà mình, tới lúc về, mình chỉ nói mỗi câu: *về đi*.
+ can | BONG.long.gio | "Cả nhà ơi! Bỏ tay ra đã! *Mỗi người một câu cảm ơn!* Nhanh lên, còn ba phút!" !!CẢM ƠN ĐI!
+# giai
+BBC-014 trung | BONG.vui.cui@-.4 =434@.45,-.3*1.2^tinh | Tớ nói trước: "Cảm ơn năm cũ. Năm nay cháu *biết đi xe đạp, biết xin lỗi Bi*." Tai con ngựa dựng lên. Nó nhích ra khỏi chân bàn. ~BAT-184@7
+ trung | BO.Xúc_động_mím_môi.cui@-.4 =434@.45,-.3*1.2^tinh | Bố gãi đầu: "Cảm ơn bác. Tháng tám tôi ốm một trận. Nhờ thế... tôi *được ở nhà với các con hai tuần*." Ngựa đứng dậy.
+ trung | ME.long.nghieng@-.4 =434@.45,-.3*1.2^tinh | Mẹ nói: "Có hôm em khóc trong bếp, tưởng không ai biết. *Sáng hôm sau trời vẫn sáng.* Cảm ơn bác nhé." Ngựa bước một bước.
+ trung | ONG.vui.gat@-.4 BA.vui.Khoác_vai@.35 | Ông nội chỉ nói một câu: "Cảm ơn, vì *cuối năm đếm lại, nhà vẫn đủ người*." Bà quay đi, giả vờ sửa lại cành đào.
+ trung | BI.vui.Ôm_nhau@-.3 =434@.4,-.2*1.2^tinh | Tới lượt Bi. Bi ôm chân nó: "Cảm ơn ngựa. Năm nay *em cao thêm bốn xăng*." Ngựa cúi xuống, dụi mũi vào tóc Bi.
+PX-2 trung | COM.vui.gio@-.4 =435@.4,-.1*1.1^tinh | Ngoài cửa, Cốm cũng ngó vào: "Cảm ơn bác ngựa! Nhờ bác mà cháu *thân với Bông*!" Dê năm mới nghe thế, đứng thẳng lên, vuốt lại râu cho tử tế.
+PX-2 rong | =434@-.6,-.2*1.2^di=-.3^tinh =435@.6,-.2*1.2^tinh BONG.vui.vay@0,-.6 | Mười, chín, tám... Ở ngưỡng cửa, hai đứa gặp nhau. Ngựa vỗ vai dê: "*Nhà này được đấy. Em vào đi.*" ~BAT-160@.3
+# ket
+PX-2 rong | BO.cuoi@-.95 ME.cuoi@-.5,-.4 BONG.cuoi.nhao@0 BI.cuoi.nhao@.45,-.3 =435@.95,-.2*1^nhay^tinh *36 | ...ba, hai, một! *CHÚC MỪNG NĂM MỚI!* Trời bừng sáng. Dê năm mới đặt vali xuống, hắt hơi một cái ra... pháo hoa. ~BAT-072@4 !!CHÚC MỪNG NĂM MỚI!
+# lat
+BBC-048@-.9,0,0 trung | =434@0,-.1*1.4^tinh | *Cốc cốc cốc.* Mở cửa ra, lại là con ngựa. Nó cười ngượng: "Xin lỗi, tôi... quên cái mũ." ~BAT-048@.1
+ can | ONG.cuoi.gio | Ông nội bảo: "Thôi cứ để đấy! *Mười hai năm nữa quay lại lấy.*" Ngựa nghĩ một lúc, rồi gật đầu.
+# chao
+BBC-014 can | BONG.cuoi.vay | Trước khi đón năm mới, bạn *cảm ơn năm cũ một câu* đã nhé. Bông với cả nhà chúc bạn năm mới thật vui!

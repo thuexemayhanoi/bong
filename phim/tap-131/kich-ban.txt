@@ -1,0 +1,46 @@
+tieude: Nếu Cây Mọc Nhanh Như Tre, Phố Tớ Thành Rừng? | Bông Đại Tỷ
+tap: 131
+do: BONG=012
+mota: Có loài tre mọc tới 91 xăng ti mét chỉ trong một ngày, kỷ lục Guinness đấy! Nếu mọi cái cây trong phố đều mọc nhanh như thế thì sao? Sáng gieo hạt xoài, chiều nhà Bông đã ở trên ngọn cây!
+tukhoa: nếu thì, cây tre mọc nhanh, kỷ lục Guinness, khoa học vui, trồng cây, kiến thức cho học sinh, rừng trong phố
+ghim: Nếu cây mọc 91 cm một ngày, bạn trồng cây gì trước cửa nhà? 🌱
+bia: SÁNG GIEO HẠT/CHIỀU THÀNH RỪNG!
+bia_canh: 1
+# mo
+PX-1 trung | =419@0,-.3*1.5^run^tinh | Nhìn lên ngọn cây kia đi. Thấy cái nhà be bé không? *Nhà tớ đấy.* Sáng nay nó còn ở dưới đất! ~BAT-042@.3 !!NHÀ TỚ KÌA!
+BBC-003 can | BONG.nguong.gio | Tưởng tượng thôi nhé! Nhưng có thật là: có loài tre mọc được tới *chín mươi mốt xăng ti mét* chỉ trong một ngày. Kỷ lục Guinness hẳn hoi.
+ trung | =420@.4,-.3*1.2^tinh BONG.hao.chi@-.5 | Chín mươi mốt xăng! Tính ra mỗi giờ gần bốn xăng. Bạn ngồi xem hết một bộ phim, nó cao thêm *bằng cả bàn tay*. !!CHUYỆN CÓ THẬT!
+# vd
+BBC-018 trung | BI.vui.nhat@-.4 BONG.nguong.nghieng@.4 | Vậy nếu cây nào cũng mọc nhanh như tre thì sao? Bảy giờ sáng, Bi ăn xoài xong, vùi cái hạt xuống sân. Bi dặn: "*Lớn nhanh nhé!*"
+ trung | =420@-.4,-.2*1^tinh BI.ha.giat@.4 | Bảy giờ mười lăm, mầm chui lên. Tám giờ, nó cao hơn ngón chân cái. Bi đi rửa mặt quay lại, cái cây *nhìn thẳng vào mắt Bi*.
+BBC-015 trung | ME.ha.lui@-.35 =044@.5,.1*1.5^run | Trong bếp, mẹ vừa nhặt rau vừa phải chạy. Mớ rau muống để trên bàn, mẹ quay đi lấy rổ, *nó đã bò ra tới cửa*. ~BAT-044@5
+BBC-001 trung | THAY.ha.giat@.4 DUY.hao.Đếm_ngón_tay@-.4 | Ở lớp, thầy bảo quan sát cây đậu trong một tháng. Duy giơ tay: "Thưa thầy, *em quan sát xong rồi ạ*. Nó đang ở trên mái."
+ can | BONG.long | Mà thích thật! Sáng thèm ổi thì gieo ổi, trưa có ổi ăn. Cả phố xanh rì, *mát như ở trong tủ lạnh*.
+# rac
+BBC-029 trung | N26.roi.gai@.4 BO.meu.ngoi@-.35 | Rồi rắc rối kéo tới. Bác thợ cắt tóc bỏ nghề, chuyển sang *cắt hàng rào*. Bác cắt đầu này, đầu kia đã rậm lại như cũ.
+BBC-023 trung | N30.roi.Đi_rón_rén@-.35 =373@.45,-.3*1.4^run^tinh | Chú giao hàng gọi điện: "Em tới ngõ nhà mình rồi, mà *ngõ đâu mất rồi chị*?" Ngõ vẫn ở đó. Chỉ là nằm dưới bụi tre.
+BBC-004 trung | BV.gian.Quét_nhà@.4 TEO.cuoi.nhao@-.4 | Bác bảo vệ quét lá từ sáng. Quét tới gốc bàng thì gốc phượng lại đầy. Bác thở dài: "*Bác quét hay cây nó quét bác?*"
+BBC-007 trung | HT.ha.Bám_víu_trên_dốc@.35 COM.ha.giat@-.4 | Cây phượng nâng dần cái hành lang. Lớp bảy A tuần trước ở tầng một. Tuần này, thầy hiệu trưởng báo: lớp bảy A *ở tầng ba*.
+BBC-018 trung | ONG.meu.om@-.35 =113@.45,-.1*1.3^run | Ông nội mới thương. Ông nuôi chậu cây cảnh hai mươi năm, uốn từng cành cho nó bé xinh. Sau một đêm, nó *đội luôn cái ban công*.
+ can | ONG.khoc | Ông ngước cổ lên, gọi vọng: "Con ơi, con *cúi xuống cho bố tưới*!"
+# nguy
+PX-1 trung! | BO.ha.Trèo_tường@-.3 =419@.5,-.5*1.2^run^tinh | Và cây xoài của Bi thì mọc ngay giữa sân. Một ngày, chín mươi mốt xăng. Một tuần, *hơn sáu mét*. Nó xúc cả nhà tớ lên như xúc miếng bánh. ~BAT-155@2
+BBC-119 trung! | BI.so.Nấp_sau_đồ_vật@-.3 ME.so.Dang_tay_che_chắn@.2 | Cửa sổ nhà tớ giờ nhìn thấy mái nhà người ta. Bi hỏi: "Mẹ ơi, *mai đi học bằng gì*?" Bố bảo: "Bằng... dù."
+ can | BONG.so.Run_cầm_cập | Mà cây vẫn chưa chịu dừng. Một tháng nữa là hai mươi bảy mét. Bằng *tòa nhà chín tầng*. Bánh mì sáng ai trèo lên giao cho tớ đây?
+BBC-018 trung | BI.gian.hong@-.4 =420@.45,-.2*1.1^tinh | Bi quát xuống gốc: "Thôi! Đủ rồi! Lùn lại đi!" Cây xoài nghe thấy tên mình, *tưởng được khen*, mọc thêm một gang.
+# nghi
+BBC-012 trung | DUY.vui.chi@-.4 BONG.suy@.4 | Tớ chạy đi hỏi Duy. Duy lật sách soạt soạt: "Khoan. Tre nó nhanh thế, nhưng *nó chỉ lao lên trong một mùa thôi*. Xong mùa, nó đứng yên cả đời."
+ can | BONG.long.gio | Ra thế! Nó có vội mãi đâu. Cao đủ thì nó dừng, để thân cứng lại cho khỏi đổ. Vậy là phải bảo cây xoài: *thế là đủ cao rồi!* !!ĐỦ RỒI!
+# giai
+BBC-018 trung | BI.long.Xoa_đầu@-.35 =113@.4,-.1*1.2^tinh | Bi ra ôm cái thân cây, vỗ vỗ: "Mày cao lắm rồi. Tao *hết cần mày cao nữa* rồi. Mày nghỉ đi, ra quả thôi."
+PX-1 trung | =419@0,-.3*1.3^tinh | Cây rung lá một cái. Đứng im. ... Rồi từ trên ngọn, một quả xoài rụng xuống, *rơi trúng tay bố*. Chín vàng. ~BAT-065@4
+BBC-021 trung | BONG.vui.nang@-.4 COM.cuoi.nhao@.4 | Còn cả phố thì sao? Tụi tớ lấy cây làm cầu. Nhà tớ sang nhà Cốm chỉ mất *hai cành ổi*. Trời mưa đi học không cần ô.
+ trung | ONG.vui.Uống_nước@-.4 =113@.45,-.1*1.2^tinh | Ông nội cũng được đền. Ông ngồi dưới gốc cây cảnh của mình uống trà. Hai mươi năm nay *ông che cho nó*, giờ nó che cho ông.
+ can | BONG.hao | Nhanh thì oai thật đấy. Nhưng cái cây nào cũng biết: lớn xong phải *đứng lại cho chắc* đã, rồi mới có quả.
+# lat
+BBC-016 trung | BI.hao.hong@-.4 =384@.4,-.2*1.2^tinh | Bi thích quá, xin một điều: "Em cũng muốn lớn như tre!" Tớ bảo: một ngày chín mươi mốt xăng à? *Sáng mai quần dài của em thành quần đùi* đấy.
+ can | BI.ha | Bi nghĩ. "Thế tối mai?" Tối mai thì chân em *ở ngoài ban công*.
+# ket
+BBC-016 trung | BI.nguong.gio@-.35 =384@.45,-.2*1.2^tinh BONG.cuoi.Xoa_đầu@-1 | Bi đứng vào thước đo. Tháng này cao thêm nửa xăng. Bi thở phào: "May quá. *Vẫn còn mặc vừa siêu nhân.*"
+# chao
+ can | BONG.cuoi.vay | Bạn lớn chậm cũng không sao đâu, *ăn cơm đủ, ngủ đủ là được*. Cây còn phải nghỉ nữa là! Bông chào bạn nhé!

@@ -1,0 +1,47 @@
+tieude: Nếu Ông Bà Đi Học Cùng Lớp Tớ Thì Sao? | Bông Đại Tỷ
+tap: 121
+do: BONG=002
+mota: Nếu một sáng ông bà nội xách cặp vào học cùng lớp với bạn thì sao? Ông giơ tay liên tục, bà mang cả nải chuối vào giờ Toán, còn thầy Nghiêm thì không biết xưng hô thế nào! Có chuyện thật về cụ học sinh lớp một 84 tuổi.
+tukhoa: nếu thì, ông bà đi học, học sinh lớn tuổi nhất, bạn cùng lớp, chuyện học đường, tình bà cháu
+ghim: Nếu ông bà học cùng lớp, bạn muốn ngồi cạnh ông hay cạnh bà? 🎒
+bia: BẠN CÙNG LỚP/LÀ ÔNG NỘI!
+bia_canh: 1
+# mo
+BBC-001 trung | ONG:truong.hao.gio@-.3 =401@.6,-.2*1.1^tinh | "Em có mặt!" Cả lớp quay phắt xuống. Người vừa hô to nhất lớp... là *ông nội tớ*. !!BẠN MỚI 72 TUỔI!
+ can | BONG.ha.giat | Khoan khoan. Đây là chuyện tưởng tượng thôi nhé: nếu một sáng, *ông bà mình đi học cùng lớp* với mình, thì chuyện gì sẽ xảy ra?
+ trung | BA:truong.vui.vay@-.4 BONG.nguong.che@.45 | Bà nội vẫy tớ từ bàn đầu: "Bông ơi, bà *xí chỗ cho cháu rồi*!" Bà xí bằng một cái khăn mùi soa.
+# vd
+BBC-004 trung | ONG:truong.cuoi.di@-.4 BA:truong.vui.di@.45 | Buổi đầu tiên, ông bà dậy từ bốn giờ sáng. Sáu giờ đã đứng ở cổng trường. Bác bảo vệ hỏi: "Hai cụ *đón cháu* ạ?" "Không, chúng tôi đi học!"
+BBC-001 can | BA:truong.vui.gio =401@.55,-.3*1.1^tinh | Cặp của bà không có sách. Cặp của bà có nải chuối, chai dầu gió, và một cái áo len dự phòng: "*Lỡ có bạn nào lạnh.*"
+ trung | THAY.roi.gai@.5 ONG:truong.hao.hong@-.45 | Khó nhất là thầy Nghiêm. Thầy mở sổ điểm danh: "Mời em... à, mời bác... dạ, *thưa cháu Nội*..." Thầy đứng hình mất nửa phút.
+# rac
+BBC-001 can | ONG:truong.hao.gio | Thầy hỏi câu nào ông cũng giơ tay. Thầy hỏi chiến thắng Điện Biên Phủ, ông không trả lời năm. Ông kể: "Hôm ấy *trời mưa lắm*. Bố tôi đi dân công..."
+ rong | THAY.long.nghieng@.9,-.3 COM.long.Ngồi_bệt_ôm_gối@-.9 TEO.ha.Ngồi_bệt_ôm_gối@-.35,-.2 DUY.long.Ngồi_bệt_ôm_gối@.25 | Cả lớp ngồi há miệng nghe. Trống hết giờ rồi mà *không ai chịu đứng dậy*. Thầy cũng quên cho ghi bài.
+ can | BA:truong.nghi.nghieng DUY.nguong@.6,-.3 | Tới giờ Toán. Đề bài: một nải chuối mười hai quả, chia cho ba bạn. Bà lắc đầu: "Sai rồi thầy ơi. Phải để *một quả cho người đến muộn* chứ."
+BBC-002 trung | ONG:truong.roi.gai@-.3 =386@.45,-.3*1.2^tinh | Tiết Tin học, thầy bảo "mở cửa sổ". Ông đứng dậy, ra mở *hai cánh cửa sổ thật*. Gió lùa bay hết giấy. !!MỞ CỬA SỔ!
+ can | BA:truong.so.chi | Thầy bảo "nhấp chuột". Bà rút hai chân lên ghế: "*Chuột ở đâu? Ở đâu?*"
+BBC-008 trung | ONG:truong.cuoi.Đá_cầu@-.4 TEO.ha@.45 | Tiết Thể dục thì khác. Ông tâng cầu một trăm hai mươi cái, không rơi. Tèo tâng được bốn. Tèo xin ông *nhận làm đệ tử*. ~BAT-072@4
+BBC-068 trung | BA:truong.vui.dua@-.35 COM.cuoi@.35 MIT.cuoi@.9,-.3 | Giờ ăn trưa, bà gắp cho cả bàn. Bạn nào gầy, bà gắp hai lần. Cả lớp *tăng ba cân* sau đúng một tuần.
+# nguy
+BBC-001 trung | BONG.so.che =086@.5,-.3*1.2^tinh | Nhưng rắc rối lớn nhất thì bây giờ mới tới. Thầy trả bài kiểm tra. Tớ được... *bốn điểm*. Bình thường tớ còn có quãng đường về nhà để nghĩ cách nói. !!THÔI XONG!
+ can! | BONG.meu.lac ONG:truong.nghi@.6,-.35 | Giờ thì khỏi về nhà. *Người nhà ngồi ngay bên cạnh*. Ông nội nghiêng sang nhìn bài của tớ. Tớ nhắm tịt mắt lại.
+ can | ONG:truong.Hối_lỗi_cụp_mắt =093@.5,-.3*1.1^tinh | "Bông này..." Ông thì thầm. "Ừ, ông." "*Ông được ba.*"
+# nghi
+ can | BONG.ha | Tớ mở một mắt. Bài của ông đầy mực đỏ. Mà chữ ông thì *run run*, dòng nào cũng nắn nót như lần đầu cầm bút.
+ can | BONG.suy | Tự nhiên tớ nghĩ: hồi tớ học viết chữ o, ai ngồi cạnh tớ? Ai *cầm tay tớ* tô từng nét một? Chính là ông.
+# giai
+BBC-001 trung | BONG.vui.viet@-.35 ONG:truong.long.viet@.35 | "Ông đưa tay đây cháu." Lần này tới lượt tớ cầm tay ông. Bấm máy chiếu. Nhấp chuột. *Gõ dấu mũ*. Ông gõ chữ Bông mất đúng tám phút.
+ trung | BA:truong.cuoi.dt COM.cuoi.chi@.55,-.1 | Cốm thì dạy bà nhắn tin. Tin đầu tiên của bà gửi cho cả lớp, viết hoa hết: "CÁC CHÁU NHỚ *MẶC ẤM*." Kèm mười bảy bông hoa.
+ can | ONG:truong.hao.chi | Đổi lại, ông dạy cả lớp cách học thuộc mà không cần chép: "Đọc to lên. Rồi *kể cho người khác nghe*. Kể được là nhớ." Tuần sau, tớ được tám.
+ can | BONG.long.gio =402@.55,-.3^tinh | Mà bạn biết không, chuyện này có thật đấy! Ở nước Kenya có cụ Maruge, *tám mươi tư tuổi* mới vào lớp một. Sách kỷ lục Guinness ghi tên cụ. !!CHUYỆN CÓ THẬT!
+BBC-004 trung | N132.hao.di =401@.6,-.2^tinh | Cụ mặc đồng phục, quần ngắn, đi học cùng các bạn sáu tuổi. Vì hồi bé, nhà cụ *không có tiền đóng học*. Bảy mươi mấy năm sau, cụ vẫn nhớ là mình muốn đi học.
+# buon
+BBC-019 can | BA.thuong.nghieng | Tối đó tớ hỏi thật: "Bà ơi, hồi bé bà học tới lớp mấy?" Bà cười: "Bà học hết lớp ba. Rồi ở nhà *bế em cho mẹ đi làm*."
+ can | BONG.Xúc_động_mím_môi | Tớ im một lúc. Lớp ba. Thế mà bài văn nào của tớ, bà cũng nghe tớ đọc, rồi khen: "*Hay quá!*"
+# lat
+BBC-001 trung | ONG:truong.hao.gio@.4 THAY.long.Cầm_bút_viết@-.45 | Hôm sau, có một bài thơ thầy tìm mãi không ra tên tác giả. Ông đứng dậy đọc một mạch, từ đầu tới cuối. *Thầy Nghiêm cúi xuống... chép bài.*
+ can | THAY.nguong.gio | Chép xong thầy hỏi nhỏ: "Thưa thầy, đoạn cuối *em chưa kịp ạ*." Cả lớp cười ầm. Ông tớ đỏ mặt, sướng cả tuần. ~BAT-073@5
+# ket
+BBC-061 trung | ONG.cuoi.Khoác_vai BONG:032.cuoi BA.vui.chi@.85,-.2 | Chuyện tưởng tượng hết rồi. Nhưng tối nay tớ có học trò mới thật: ông học gõ dấu, bà học gọi video. *Lớp học hai người, cô giáo mười ba tuổi.*
+# chao
+ can | BONG:032.cuoi.vay | Còn bạn, bạn sẽ dạy ông bà mình cái gì đầu tiên? *Kể cho Bông nghe nhé!* Tan học!

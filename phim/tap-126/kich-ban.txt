@@ -1,0 +1,47 @@
+tieude: Nếu Bạn Có Ba Quả Tim Như Bạch Tuộc? | Bông Đại Tỷ
+tap: 126
+do: BONG=018
+mota: Bạch tuộc có tới ba quả tim, chuyện thật đấy! Nếu người mình cũng có ba quả, một quả lo thở, một quả lo vui, một quả lo... lo lắng, thì một ngày đi học sẽ ra sao? Bông thử, và ba quả tim cãi nhau ngay trước giờ kiểm tra!
+tukhoa: nếu thì, ba quả tim, bạch tuộc có mấy tim, máu màu xanh, khoa học vui, kiến thức cho học sinh, hồi hộp
+ghim: Nếu được thêm một quả tim nữa, bạn giao cho nó việc gì? 💗
+bia: NẾU CÓ/BA QUẢ TIM?
+bia_canh: 1
+# mo
+BBC-003 trung | =411@0,-.2*1.2^nhay^tinh | Thình thịch. *Thình thịch thịch.* Thịch! Nghe thử xem: trong ngực tớ lúc này đang có... ba ca sĩ hát ba bài khác nhau! !!BA QUẢ TIM!
+ can | BONG.nguong.gio | Bình tĩnh, chuyện tưởng tượng thôi nhé. Nhưng ngoài biển kia, có một bạn *có ba quả tim thật*. 
+ trung | =412@0,-.2*1.1^tinh | Bạn bạch tuộc! Hai quả tim nhỏ bơm máu qua mang để lấy ô xi. Quả lớn bơm máu đi khắp người. *Máu của bạn ấy còn màu xanh nữa cơ.* !!CHUYỆN CÓ THẬT!
+# vd
+BBC-003 trung | BONG.vui.chi@-.75 =411@.4,-.35*.85^tinh | Vậy nếu mình cũng có ba quả thì sao? Tớ chia việc luôn. Quả đỏ lo thở. Quả hồng lo vui. Quả tím lo... *lo lắng*. Có gì là nó lo.
+BBC-016 trung | =411@0,-.1*1.2^nhay^tinh | Sáu giờ sáng. Quả đỏ dậy trước, rất đều. Quả hồng thấy nắng là *nhảy cẫng lên*. Quả tím vừa mở mắt đã hỏi: "Hình như mình quên cái gì đúng không?"
+BBC-015 trung | BI.nghi.nghieng@-.45 BONG.nguong.che@.4 | Bi áp tai vào lưng tớ: "Chị ơi, trong người chị có *ai đang họp* à?" Ừ. Họp từ lúc mẹ gọi dậy tới giờ.
+BBC-004 trung | BONG.cuoi.nhao@-.35 COM.cuoi.vay@.5 | Tới trường, gặp Cốm, quả hồng đập bùm bùm bùm! Vui gấp ba. Tớ nhảy một cái, *bay qua luôn cái ghế đá*. ~BAT-072@3
+ can | BONG.hao | Có ba quả tim sướng thật! Chạy ba vòng sân không mệt, vì hai quả kia... *chạy hộ*.
+# rac
+BBC-068 can | BONG.roi.gai | Trưa, rắc rối bắt đầu. Ba quả tim, *ba cái đói khác nhau*. Quả đỏ đòi cơm. Quả hồng đòi chè. Quả tím sợ ăn chè bị đau bụng.
+ trung | N70.ha@.5 BONG.nguong.Ăn_bằng_đũa@-.4 | Cô căng tin nhìn khay của tớ: ba bát cơm, ba bát chè, và *ba cốc nước lọc cho yên tâm*. Cô hỏi: "Con ăn cho mấy người?"
+BBC-009 trung | TEO.vui.chi@-.4 BONG.so.giat@.4 | Chiều, thầy cho đo nhịp tim. Tèo đếm cho tớ. Tèo đếm một lúc, *gọi bác sĩ*, rồi gọi luôn cả đội trống.
+ trung | N52.suy.nghieng@.45 BONG.nguong@-.4 =411@0,-.9*.6 | Cô y tế đặt ống nghe lên ngực tớ. Cô nghe. Cô gõ gõ chân. Cô bảo: "Bạn này không ốm. Nhưng mà *nhạc hơi hay*."
+BBC-001 trung | THAY.thuong.dua@.45 BONG.ha.giat@-.4 | Rồi thầy Nghiêm bước vào lớp, tay cầm tập giấy trắng: "Các em cất sách vở. *Kiểm tra mười lăm phút.*" ~BAT-058@6 !!KIỂM TRA!
+ can! | =411@0,-.1*1.6^run^tinh | Quả tím thức dậy. Quả tím *hét lên*. Thịch thịch thịch thịch thịch!
+# nguy
+BBC-001 can! | BONG.so.Run_cầm_cập | Quả đỏ thấy bạn chạy cũng chạy theo. Quả hồng thì sợ quá *trốn mất*. Trong ngực tớ như có ba con ngựa, mà ngựa nào cũng đòi đi trước. ~BAT-190@.3
+ trung | DUY.ha.nghieng@-.45 BONG.so.Vò_đầu_bứt_tóc@.4 | Tay tớ run. Cây bút nhảy tưng tưng trên giấy. Đề hỏi năm mươi tư chia sáu. Tớ viết: "*Cứu*." Duy ngồi cạnh nhìn sang, lo quá.
+ can | BONG.meu | Mồ hôi rơi tách tách. Tớ bảo quả tím: "Im đi! Đừng lo nữa!" Mà bạn biết không? Càng quát, *nó càng đập to*.
+ trung | =411@.4,-.3*.95^run^tinh BONG.gian.chi@-.65 | Tớ thử nhốt nó lại. Tớ thử giả vờ không có nó. Tớ còn định *đổi nó lấy một quả lựu*. Vô ích. Nó cứ gõ cửa: có ai không, có ai không?
+# nghi
+BBC-001 can | BONG.suy | Mười phút trôi qua. Khoan đã. Nó gõ cửa... là vì *nó muốn nói gì đó*? Tớ đặt tay lên ngực. Lần đầu tiên, tớ hỏi nó: "Này, bạn lo cái gì thế?"
+ can | =411@.0,-.1*1.5^tinh | Quả tím nín thở. Rồi nó nói, bé xíu: "Tớ sợ cậu làm sai. *Tớ sợ cậu buồn.*"
+# giai
+BBC-001 can | BONG.long | À... Thế ra nó không phá tớ. *Nó đang canh cho tớ.* Chỉ là nó canh hơi to tiếng.
+ can | BONG.vui.nghieng | Tớ thở chậm. Hít vào... bốn nhịp. Thở ra... sáu nhịp. "Cảm ơn nhé. Tớ biết rồi. *Giờ cho tớ làm bài với.*"
+ trung | =411@0,-.2*1.2^tinh | Quả đỏ nghe nhịp thở, đi chậm lại. Quả tím bám theo quả đỏ. Rồi ở góc trong cùng, có tiếng gõ cửa rụt rè: *quả hồng quay về*. ~BAT-065@5
+ trung | BONG.hao.viet@0 | Thịch... thịch... thịch. Ba quả, một nhịp. Tớ viết: chín. *Năm mươi tư chia sáu bằng chín!* Viết xong còn kịp tô màu cái tên. !!BẰNG CHÍN!
+ trung | THAY.vui.gat@.45 BONG.cuoi@-.4 | Thầy thu bài, liếc qua, gật một cái. *Cái gật của thầy Nghiêm quý hơn điểm mười.* Vì mười năm thầy mới gật ba lần.
+# lat
+BBC-003 trung | =412@.35,-.3*.95^tinh BONG.long.gio@-.75 | Mà có chuyện này buồn cười. Lúc bạch tuộc bơi, *quả tim lớn của bạn ấy hay ngừng một nhịp*. Nên bạn ấy bơi rất nhanh mệt. Bạn ấy thích... đi bộ hơn.
+ can | BONG.cuoi | Đấy, ba quả tim mà vẫn cần nghỉ. Huống gì tụi mình, *có mỗi một quả*, việc gì cũng đổ lên đầu nó!
+# ket
+BBC-017 trung | BI:ngu.meu.Trùm_chăn@.4 BONG.vui.Xoa_đầu@-.3 | Tối, Bi không ngủ được, vì mai Bi thi hát. Bi ôm ngực: "Chị ơi, tim em nó cứ thình thịch." Tớ bảo: "Thế là *nó đang tập hát với em đấy*."
+ can | BI:ngu.cuoi | Bi nghĩ một lúc, rồi vỗ vỗ ngực mình: "Ừ. *Mai hát to nhé!*" Rồi ngủ khì.
+# chao
+BBC-016 can | BONG.cuoi.vay | Lần tới tim bạn đập nhanh quá, thử hỏi nó: "Bạn lo gì thế?" *Biết đâu nó cũng chỉ đang canh cho bạn.* Mai gặp lại nhé!

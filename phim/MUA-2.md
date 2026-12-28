@@ -11,19 +11,15 @@
 
 **Dễ sai:** dòng không ghi mã bối cảnh sẽ dùng lại bối cảnh của dòng trước. Khi lời kể chuyển sang chỗ khác ("dưới nhà", "trong bếp", "ngoài sân") phải ghi mã bối cảnh mới; tập 105, 112, 114, 118 từng phải dựng lại vì thiếu.
 
-**Tập gắn dịp** (tính theo lịch cũ: tập 101 đăng 07/04/2027, mỗi ngày một tập. Tập 101–120 đã đổi sang kênh Bi Đến Rồi từ 29/12/2026, nên tập 110 lên ngày 07/01/2027; từ tập 121 phải tính lại khi có lịch)
+**Tập gắn dịp** (lịch thật: tập 101–200 đăng trên kênh Bi Đến Rồi, 17:00 mỗi ngày, từ 29/12/2026 đến 07/04/2027; ngày đăng = 29/12/2026 + số tập − 101)
 
 | Tập | Ngày | Dịp |
 |---|---|---|
-| 110 | 16/4 | Giỗ Tổ Hùng Vương |
-| 121 | 27/4 | mùa giông |
-| 124 | 30/4 | nghỉ lễ |
-| 125 | 1/5 | nghỉ lễ |
-| 133 | 9/5 | Ngày của Mẹ |
-| 153 | 29/5 | chia tay cuối năm học |
-| 156 | 1/6 | Quốc tế Thiếu nhi |
-| 163 | 8/6 | tổng kết năm học |
-| 164 | 9/6 | Tết Đoan Ngọ |
-| 175 | 20/6 | Ngày của Cha |
-| 179 | 24/6 | World Cup nữ khai mạc |
-| 183 | 28/6 | Ngày Gia đình Việt Nam |
+| 133 | 30/1/2027 | 23 tháng Chạp, ông Công ông Táo |
+| 137 | 3/2 | dọn nhà đón Tết |
+| 139 | 5/2 | đêm 29 Tết, giao thừa |
+| 140 | 6/2 | mùng một Tết Đinh Mùi |
+| 154 | 20/2 | rằm tháng Giêng |
+| 170 | 8/3 | Quốc tế Phụ nữ |
+| 180 | 18/3 | mùa hoa gạo |
+| 194 | 1/4 | Cá tháng Tư |

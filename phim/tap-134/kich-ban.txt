@@ -1,0 +1,46 @@
+tieude: Vỉa Hè Phố Tớ Có Làn Cao Tốc! | Bông Đại Tỷ
+tap: 134
+do: BONG=052
+mota: Phố Bông vừa kẻ vỉa hè thành hai làn: làn nhanh và làn chậm. Bước nhầm vào làn nhanh là bị đẩy chạy vèo vèo, còn làn chậm thì đi mãi không tới. Muốn đổi làn, phải biết một câu thần chú rất đơn giản.
+tukhoa: vỉa hè, đi bộ, làn nhanh làn chậm, đi học muộn, phố xá, văn minh đường phố, giơ tay xin đường
+ghim: Sáng nay bạn đi làn nhanh hay làn chậm? 🚶
+bia: VỈA HÈ/CAO TỐC!
+bia_canh: 1
+# mo
+PX-1 trung | BONG.ha.Chạy@0 =425@0,-1.2*1.5^tinh *21 | Tớ không chạy! Tớ thề là tớ *không hề chạy*! Cái vỉa hè nó chạy đấy chứ! Tránh ra, tránh ra nào! ~BAT-029@.2 !!LÀN NHANH!
+ trung | =426@0,.3/.05*1.7^tinh BI.vui.di@.45,.3 TEO.ha.Chạy@-.45,-.2 | Phố tớ mới kẻ vạch. Bên này, làn nhanh: đặt chân vào là *vèo*. Bên kia, làn chậm: đặt chân vào là... từ... từ... ~BAT-207@4
+ can | BONG.roi.gai | Còn tớ là Bông. Tớ định đi mua xôi. Tớ đã đi *qua* hàng xôi... bốn lần.
+# vd
+BBC-057 trung | N117.hao.gio@-.4 =425@.45,-.4*1.1^tinh | Bác tổ trưởng khoe: "Từ nay đi bộ có trật tự! *Ai vội đi làn nhanh, ai thong thả đi làn chậm.*" Cả phố vỗ tay. Nghe hay quá chứ còn gì. Có cả biển, có cả mũi tên.
+ trung | N42.vui.Chạy@-.4 *21 N47.vui.di@.45 | Chị văn phòng trễ giờ, bước vào làn nhanh, vèo, tới cơ quan. Bà đi chợ đi làn chậm, vừa đi vừa *đan xong nửa cái áo*.
+ trung | BO.hao.Chạy@0 *21 | Bố tớ sướng nhất. Mọi hôm bố đi bộ hai mươi phút. Hôm nay bốn phút. Bố giơ tay: "Phố mình *văn minh thật*!" Rồi bố đi luôn qua cổng công ty.
+# rac
+BBC-070 can | BO.Choáng_váng_mắt_xoáy | Bố vòng lại. Lại qua. Vòng lại. Lại qua. Đồng nghiệp đứng ở cửa sổ đếm. Vòng thứ sáu, sếp thò đầu ra: "Anh ơi, *họp online cũng được*."
+PX-1 trung! | N40.ha.Chạy@-.45 N43.ha.Chạy@.1,-.4 COM.ha.Chạy@.65 *21 | Làn nhanh có vào mà không có ra! Ai cũng vèo vèo, vẫy tay cầu cứu, mà nhìn cứ như đang *chào nhau rất vui vẻ*. ~BAT-093@.3:-8
+ trung | TEO.chan.di@-.35 %8@.5,.1*1.2 | Tèo khôn, Tèo chọn làn chậm. Bảy giờ Tèo ra khỏi nhà. Tám giờ, một con ốc sên *vượt Tèo*. Ốc còn ngoái lại, bấm còi. ~BAT-181@6
+ trung | N132.vui.nghieng@.4 TEO.meu.gai@-.4 | Bà cụ bên cạnh an ủi: "Cháu cứ bình tĩnh. Bà đi mua muối *từ hôm thứ hai* đấy." Hôm nay là thứ năm.
+BBC-026 trung | N22.ha.dua@.4 BONG.meu.Chạy@-.45 *21 | Tớ qua hàng phở, bác chìa bát ra, tớ húp được *một ngụm*. Vòng sau, tớ húp ngụm nữa. Bác bảo: "Tới vòng thứ chín là cháu no."
+PX-1 can | BONG.so.gio | Có mỗi hai làn thôi mà loạn cả lên. Người vội thì không dừng được. Người muốn nhanh thì *không vội được*.
+# nguy
+BBC-029 trung | N26.roi.gai@.4 N92.ha.Chạy@-.4 *21 | Có người vừa cắt tóc xong nửa đầu, bước ra vỉa hè soi gương, thế là *đi luôn với nửa cái đầu*. Bác thợ cầm kéo đứng ở cửa, chờ khách quay lại.
+BBC-129 trung! | %1^nhay@-.3 *21 ONG.ha.Bám_víu_trên_dốc@.45 | Mướp nhảy ra làn nhanh đuổi con bướm. Ông nội chạy theo Mướp. Ông vốn đi rất chậm, chưa từng chậm trễ ai. Giờ ông lao đi, *tay vẫn cầm chén trà*! ~BAT-080@.4
+ can! | ONG.ha.Dang_tay_che_chắn | Chén trà không rơi giọt nào. Ông hét: "Bông ơi! *Hãm ông lại!*"
+PX-1 rong! | BI.hao.Khoanh_tay_hờn_dỗi@0 ONG.ha.Chạy@-.8,-.3 *21 BO.ha.Chạy@.85,-.3 | Mà lạ chưa. Giữa làn nhanh, có một đứa đang *đứng im*. Khoanh tay. Ngáp. Đó là em tớ, Bi.
+ can | BI.Đắc_ý_nhếch_mép | Bi bảo: "Em có đi đâu. Vỉa hè nó đi. *Em chỉ đứng cho đẹp.*" Thế là Bi tới trường sớm nhất phố, tóc còn không rối. !!ĐỨNG CHO ĐẸP!
+BBC-004 trung | BV.ha.coi@.4 COM.roi.Chạy@-.4 *21 | Còn cả lớp tớ thì chạy vòng vòng quanh cổng trường. Trống vào lớp rồi. Bác bảo vệ điểm danh: "Bông qua! Cốm qua! Bông lại qua!" ~BAT-159@.2
+# nghi
+PX-1 can | BONG.suy.Chạy | Ra bằng cách nào nhỉ? Nhảy ra, bị đẩy vào. Bò ra, cũng bị đẩy vào. Mà khoan... lúc nãy có *một người ra được*!
+BBC-057 trung | N123.vui.gio@-.35 N43.vui.lui@.45 | Cô lao công! Cô đẩy xe rác, tới nơi, cô *giơ tay lên*, nói một câu gì đó. Người làn bên lùi nửa bước. Và cô bước ra, nhẹ như không.
+ can | BONG.long.nghieng | Vòng sau tớ dỏng tai lên. Cô nói: "*Cho cô sang nhờ một tí nhé.*" Chỉ có thế! !!CHO TỚ SANG!
+# giai
+PX-1 trung | BONG.vui.gio@-.4 N40.vui.lui@.4 | Tớ giơ tay thật cao: "Cho cháu sang nhờ một tí ạ!" Chú bên cạnh nép vào. Vạch kẻ sáng lên. *Tớ bước ra.* Đất đứng yên. Ôi, đất ơi! ~BAT-065@6
+ trung | ONG.vui.gio@-.4 BO.vui.cui@.4 | Tớ hô cho cả phố. Ông giơ tay, có người đỡ khuỷu tay ông. Bố giơ tay, có người nhường. Mướp giơ chân, *ai cũng nhường*.
+ trung | TEO.vui.gio@-.4 N132.vui.gat@.4 | Bên làn chậm, Tèo cũng giơ tay: "Bà ơi, cháu xin vượt ạ!" Bà cụ cười: "Ừ, đi đi con. Nhân tiện *mua hộ bà gói muối*."
+BBC-057 rong | N42.cuoi@-.9 N22.cuoi.vay@-.4,-.4 N123.hao.hong@.1 N43.cuoi.vo@.55,-.4 COM.cuoi.nhao@.95 | Từ hôm đó, vỉa hè phố tớ lúc nào cũng có cánh tay giơ lên, như lớp học ngoan nhất thế giới. *Nhanh chậm gì cũng sang được.*
+ can | BONG.hao | Hóa ra thứ làm mình kẹt không phải là tốc độ. Là vì *ai cũng ngại mở miệng xin nhờ*.
+# lat
+BBC-070 trung | BO.hao.gio@-.4 N72.nghi.gat@.4 | Bố áp dụng luôn ở cơ quan. Bố giơ tay: "Sếp ơi, *cho em về sớm nhờ một tí ạ*." Sếp nép sang một bên... rồi chỉ vào chồng giấy.
+# ket
+BBC-014 trung | BI.hao.gio@-.35 ME.nghi.hong@.45 | Tối, Bi đứng trước tủ lạnh, giơ tay rất lễ phép: "Mẹ ơi, *cho con sang làn kem nhờ một tí*." Mẹ bảo: "Làn đó đang sửa đường."
+# chao
+PX-1 can | BONG.cuoi.vay | Lần tới muốn đi nhờ, bạn nhớ giơ tay và nói một câu nhé. *Người ta tránh liền à!* Bông chào bạn, giờ tớ đi mua xôi đây!

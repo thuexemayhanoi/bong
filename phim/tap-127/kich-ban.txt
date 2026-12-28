@@ -1,0 +1,46 @@
+tieude: Mặc Áo Này, Ai Trêu Tớ Là Dội Ngược! | Bông Đại Tỷ
+tap: 127
+do: BONG=091
+mota: Bông có cái áo phản quang rất lạ: ai nói câu gì với người mặc áo, câu ấy dội ngược lại đúng người nói. Trêu thì bị trêu lại, mà khen thì... cũng được khen lại! Và rồi bố tớ mắng một câu.
+tukhoa: áo phản quang, bị trêu, bạn bè trêu nhau, lời khen, lời xin lỗi, chuyện học đường, tủ đồ phép thuật
+ghim: Hôm nay bạn đã nói câu nào mà muốn được nghe lại chưa? 🦺
+bia: LÊU LÊU/DỘI NGƯỢC!
+bia_canh: 1
+# mo
+BBC-001 trung | TEO.cuoi.chi@-.85 =413@0,-.2*.9^tinh BONG.hao.hong@.85 | "Bông nơ to như *cánh quạt trần*!" Boong! "...Tèo nơ to như cánh quạt trần." Ơ? Tèo sờ lên đầu mình. ~BAT-033@3 !!DỘI NGƯỢC!
+ can | TEO.ha.giat | Tèo thử lại: "Lêu lêu!" Boong. "Lêu lêu!" *Tèo vừa bị chính Tèo lêu lêu.*
+ can | BONG.hao | Xin giới thiệu, đây là áo phản quang của tớ. Áo người ta thì dội ánh sáng. Áo này *dội lời nói*. Ai nói gì với tớ, câu đó bay ngược về người nói.
+# vd
+BBC-088 trung | BONG.nghi.nghieng@-.35 =132@.5,-.3^tinh | Tớ tìm được nó trong hòm đồ cũ trên gác, dưới cái mũ của ông. Cổ áo thêu một dòng: "*Dùng khi đi đường nhiều gió.*"
+BBC-023 trung | N96.nghi.hong@-.4 BONG.vui.di@.45 | Sáng đó, bà Bảy đầu ngõ thấy tớ, bĩu môi: "Con gái gì mà đi cứ như *vịt chạy lụt*." Boong! Bà Bảy cả ngày đi... lạch bạch. ~BAT-033@6
+BBC-004 can | BONG.cuoi.che | Tớ sướng rơn. Bao nhiêu năm bị trêu cái nơ, giờ tớ không phải nghĩ câu nào để cãi lại. *Áo nó cãi hộ!*
+# rac
+BBC-004 trung | COM.vui.vay@-.45 BONG.vui@.4 | Cốm chạy tới: "Bông ơi, hôm nay cậu xinh thế!" Boong. "...Cốm hôm nay xinh thế!" Cốm đỏ mặt: "Ơ, *cảm ơn tớ nhé*." !!CẢ LỜI KHEN!
+ can | BONG.roi.gai | Khoan. Tức là ai khen tớ... *tớ cũng không nghe được*? Câu nào cũng dội đi hết. Người tớ kín như cái vung.
+BBC-001 trung | THAY.vui.gio@.45 BONG.ha.giat@-.4 | Thầy Nghiêm trả bài: "Bông được chín điểm. Giỏi lắm!" Boong. Thầy Nghiêm tự nhiên *đứng thẳng lưng, mỉm cười một mình*, đi hết cả hành lang.
+ trung | DUY.nghi.Đếm_ngón_tay@-.45 BONG.nguong@.45 | Duy hỏi: "Bài này làm thế nào?" Boong. Duy tự hỏi Duy. Duy tự trả lời Duy. *Hai Duy cãi nhau tới hết tiết.*
+BBC-068 trung | N70.ha.nghieng@.45 BONG.meu.gio@-.4 | Căng tin còn tệ hơn. Cô hỏi: "Con ăn gì?" Boong. Cô ngẫm nghĩ, rồi *tự múc cho mình một đĩa cơm rang*, ngồi ăn ngon lành.
+BBC-004 trung | MIT.meu@-.4 BONG.roi@.4 | Mít ngã, chạy tới tớ: "Chị ơi em đau!" Boong. Mít tự dỗ mình: "Ừ, đau hả? *Có đau lắm không?*" Mít ngơ ngác. Tớ cũng ngơ ngác.
+ trung | HT.vui.vay@.4 BONG.meu.Vò_đầu_bứt_tóc@-.45 | Thầy hiệu trưởng hỏi thăm: "Bông, *dạo này con có khỏe không*?" Boong. Thầy gật gù tự trả lời: "Ừ, dạo này hơi đau lưng." Rồi thầy đi tìm dầu xoa.
+ can | BONG.chan | Trống tan trường, tớ nhận ra: cả ngày hôm nay, chưa có *một câu nào tới được tai tớ*. Yên tĩnh kinh khủng.
+# nguy
+BBC-014 trung | BO.gian.chi@.4 BONG.so.lui@-.45 =224@0,-.1^tinh | Về nhà, tớ lỡ tay làm vỡ bình hoa. Bố đang mệt, bố quát: "Sao con *hậu đậu thế hả*?!" ~BAT-079@.3 !!CHOANG!
+ can! | BO.ha.giat | *BOONG!* Lần này, tiếng vang to nhất từ sáng tới giờ. "...Sao mày hậu đậu thế hả." Bố đứng sững. Câu của bố... *quay về đúng chỗ của bố*. ~BAT-033@.1:0
+ can | BO.Rưng_rưng_cố_nén | Bố ngồi xuống sofa. Rất lâu. Bố nói, như nói với ai khác: "Hồi bé, ông cũng mắng bố đúng câu này. *Bố nhớ là nó đau.*"
+ trung | BO.Hối_lỗi_cụp_mắt@.4 BONG.long@-.4 | "Bố xin lỗi con." Boong. "...Xin lỗi con." Bố nói lại. Lại dội. *Ba lần.* Câu xin lỗi cứ bay ra, rồi quay về, không tới được chỗ tớ.
+# nghi
+BBC-016 can | BONG.suy.Ngồi_bệt_ôm_gối | Tớ ngồi trong phòng, sờ vào cái áo. Nó chặn được hết mấy câu làm đau. Nhưng nó cũng chặn luôn *câu xin lỗi, câu khen, câu Mít gọi chị ơi*.
+ can | BONG.long | Chắc ai may cái áo này cũng từng bị gió thổi nhiều lắm. Nhưng người ta dặn là *dùng khi đi đường nhiều gió*. Có ai bảo mặc cả lúc về nhà đâu?
+# giai
+BBC-014 trung | BONG:006.vui.gio@-.45 =438@0,.25*.8^tinh BO.long@.5,-.1 | Tớ cởi áo, gấp lại, đi ra: "Bố ơi. *Bố nói lại đi. Giờ con nghe được rồi.*"
+ trung | BO.Ôm_nhau BONG:006 | "Bố xin lỗi con." Không có tiếng boong nào cả. Chỉ có câu đó, đi thẳng một mạch, *đậu đúng vào giữa ngực tớ*. Ấm.
+ can | BONG:006.cuoi | "Con cũng xin lỗi ạ. Cái bình... con định cắm hoa tặng mẹ." Bố nhìn cái bình. Bố bảo: "Thôi, *mình trồng hẳn vào chậu cho khỏi vỡ*."
+BBC-001 trung | BONG:006.vui.gio@-.4 TEO.nguong.gai@.45 | Sáng hôm sau, tớ đi học không mặc áo. Tèo rụt rè: "Nơ cậu... to như cánh quạt." Tớ cười: "Ừ, *mát lắm, ngồi gần không*?" Tèo xách ghế sang ngồi luôn.
+ can | BONG:006.hao | Hóa ra câu trêu nào mình cười được, thì *nó tự rơi xuống đất*. Chẳng cần cái áo nào hết.
+# lat
+BBC-014 trung | BI.hao.hong@-.4 =438@-.4,.02/.24*.62^tinh ME.ha.giat@.45 | Tưởng yên. Ai dè Bi lục được cái áo, mặc vào, trốn dọn phòng. Mẹ gọi: "Bi! Dọn đồ chơi ngay!" *Boong.* ~BAT-033@5
+ trung | ME.Đơ_cứng.Quét_nhà@.4 BI.Đắc_ý_nhếch_mép@-.4 =438@-.4,.02/.24*.62^tinh | Mẹ tự nghe lệnh của mẹ. Mẹ quay đi, *dọn sạch bong phòng Bi*, còn tự khen: "Bi hôm nay ngoan quá!" Boong. Mẹ hôm nay ngoan quá.
+# ket
+BBC-014 trung | BI.ha.che@-.4 =438@-.4,.02/.24*.62^tinh ME.vui.dua@.45 | Rồi tới giờ ăn. Mẹ gọi: "Bi ơi, có *gà rán* này!" Boong. Mẹ ngồi xuống, ăn hết đùi gà. Bi cởi áo nhanh chưa từng thấy. !!GÀ CỦA EM!
+# chao
+BBC-016 can | BONG:006.cuoi.vay | Hôm nay bạn có câu nào đang bay lòng vòng mà chưa nói không? *Nói đi, có người đang chờ nghe đấy.* Bông nghe trước nhé: chào bạn!

@@ -1,0 +1,46 @@
+tieude: Mùng Một, Chúc Câu Nào Thành Thật Câu Đó! | Bông Đại Tỷ
+tap: 140
+do: BONG=036
+mota: Sáng mùng một, nhà Bông chúc câu gì là câu đó thành thật y nguyên từng chữ. "Tiền vào như nước" thì ngập nhà, "vạn sự như ý" thì như ý... con Mướp! Chúc thế nào cho an toàn đây?
+tukhoa: mùng 1 Tết, chúc Tết, lời chúc năm mới, lì xì, Tết Đinh Mùi 2027, vạn sự như ý, tiền vào như nước
+ghim: Câu chúc nào mà thành thật từng chữ thì bạn sợ nhất? 🧧
+bia: TIỀN VÀO/NHƯ NƯỚC!
+bia_canh: 1
+# mo
+BBC-015 trung! | =436@0,-.2*1.5^tinh | Ai đó khóa vòi lại giùm nhà tớ với! Không phải nước đâu. *Là tiền!* Tiền đang chảy ra ào ào! ~BAT-196@.3:-4 !!KHÓA VÒI LẠI!
+ can | BONG.so.Dang_tay_che_chắn | Tất cả tại một câu chúc Tết. Bạn nghe xong thì cẩn thận cái miệng nhé. *Hôm nay là mùng một đấy!*
+# vd
+BBC-014 rong Không_khí_Tết | ONG.vui.dua@-.9 BONG.cuoi.cui@-.35 BI.cuoi.cui@.2,-.1 BA.vui@.75 | Sáng mùng một. Áo mới, bánh chưng, phong bao đỏ. Ông nội lì xì rồi chúc: "Bông năm nay *hay ăn chóng lớn* nhé!" Vui quá, đúng không?
+ trung! | BONG.ha.giat^to@0,-.2 | Đúng ba giây. Tớ cao vống lên, cộc đầu vào trần nhà. "*Ông ơi! Chóng quá!*" ~BAT-042@.4
+ can | ONG.ha.nghieng | Ông giật mình: "Ấy, thôi, từ từ hẵng lớn!" Tớ *xẹp xuống như cũ*. Cả nhà nhìn nhau. Thôi chết. Chúc câu nào, thành thật câu đó.
+# rac
+BBC-048@-.9,0,0 trung | N75.cuoi.vay@.4 BO.vui.cui@-.4 | Mà mùng một thì ai cũng sang chúc! Bác Ba bước vào, tay bắt mặt mừng: "Chúc nhà mình năm nay *tiền vào như nước*!"
+BBC-015 trung! | =436@.35,-.2*1.4^tinh ME.ha.Dang_tay_che_chắn@-.45 | Ào! Vòi bếp phun ra tiền. Bồn rửa phun ra tiền. Mẹ lấy xô hứng, lấy chậu hứng, rồi lấy *cái mũ của ông*. ~BAT-196@.2:-4
+ trung | BO.cuoi.nhat@-.4 =379@.45,.1*1.6 | Bố sướng quá, hét lên: "Giàu rồi!" Bố vớt một tờ lên xem cho kỹ. Tờ tiền ướt nhẹp, in hình... *con Mướp đội vương miện*.
+BBC-014 trung | N76.vui.gio@.4 =437@-.4,-.4*1.2^tinh | Bác Tư sang, chưa ai kịp bịt miệng: "Chúc cả nhà *vạn sự như ý*!" Ai cũng nín thở. Như ý ai? Như ý... Mướp. ~BAT-080@6
+ trung | %1^mao@0,-.1*1.8 =324@.6,-.5*1 | Thế là cả nhà ăn cơm dưới đất. Tivi chỉ chiếu cá. Cứ mười phút một lần, *mọi người phải đứng dậy mở cửa*, rồi Mướp nhìn, rồi không đi.
+BBC-048@-.9,0,0 trung | N65.vui.vay@.4 ME.so.Xua_tay_từ_chối@-.4 | Chị thu tiền điện ghé qua: "Em chúc chị *trẻ mãi không già*!" Mẹ đang xua tay thì đã muộn.
+BBC-048@-.9,0,0 trung | ME:truong.ha.giat@-.4 BO.Đơ_cứng@.4 | Mẹ mặc đồng phục, buộc tóc hai bên. Mẹ nhìn bố: "*Chú ơi, chú là ai đấy ạ?*" Bố ngồi thụp xuống. ~BAT-118@.3
+BBC-014 trung | COM.vui.cui@-.4 BI.ha@.45 | Cốm sang chơi, chúc Bi "học đâu hiểu đấy". Bi hiểu hết. Bi hiểu luôn *vì sao mẹ hay thở dài*. Bi ngồi trầm ngâm, trông như ông cụ.
+BBC-023 trung | TEO.cuoi.gio@-.4 DUY.ha.giat^nang=.5@.4 | Ngoài ngõ còn loạn hơn. Tèo chúc Duy: "Năm nay học *lên như diều*!" Thế là Duy bay lên thật, đuôi áo phần phật, tay vẫn ôm quyển toán. ~BAT-155@4
+# nguy
+BBC-014 rong! | =436@-.8,-.6*1.2^tinh BO.so.Lơ_lửng_bơi_trong_không_khí@-.1,-.1 BI.so.Lơ_lửng_bơi_trong_không_khí@.6,-.3 *22 | Tiền dâng tới ngang bụng. Ghế trôi. Dép trôi. *Bánh chưng nổi lên như cái phao.* Mà mỗi lần có người hoảng, lại buột miệng chúc thêm!
+ can! | BA.so.gio | Bà nội cuống lên: "Thôi, chúc nhà mình *bình an vô sự*!" Vô sự thật. Bà định rán nem, bếp không cháy. Định rót trà, trà không chảy. *Chẳng có sự gì xảy ra hết.*
+BBC-014 trung | ONG.nguong.gai@.4 BONG.so.giat@-.4 | Ông nội định giúp: "Thế thì ông chúc cho nó *hết sạch*..." Cả nhà lao vào bịt miệng ông. Hết sạch cái gì? Hết sạch bánh chưng thì sao?
+BBC-048@-.9,0,0 trung! | N96.cuoi.gio@.4 BONG.ha.Chạy@-.4 | Và ngoài ngõ, bà Bảy đang tới. Bà Bảy nổi tiếng chúc Tết *dài mười hai phút, không nghỉ lấy hơi*! !!BÀ BẢY TỚI!
+BBC-048@-.9,0,0 can | BONG.khoc.lac | Mười hai phút câu chúc mà thành thật hết thì nhà tớ thành cái gì hả trời?
+# nghi
+BBC-014 can | BONG.suy | Khoan. Câu ông nội lúc nãy, ông thêm chữ "từ từ" là ổn ngay. Vậy đâu phải tại chúc. *Tại mình chúc to quá, mà chẳng ai nghĩ xem nó là cái gì.*
+ can | BONG.long.gio | Chúc nho nhỏ thôi. Chúc cái mình *muốn thật*. !!CHÚC NHO NHỎ!
+# giai
+BBC-048@-.9,0,0 trung | BONG.vui.cui@-.4 N96.ha.nghieng@.4 | Tớ chạy ra chặn trước: "Cháu chúc bà năm nay *đêm nào cũng ngủ ngon một giấc*!" Bà Bảy khựng lại. Mười hai phút câu chúc trôi đâu mất.
+ can | N96.Xúc_động_mím_môi | Bà nhìn tớ một lúc lâu. "Sao cháu biết bà hay mất ngủ?" Rồi bà nắm tay tớ: "Bà chúc cháu... *đi học về có người mở cửa*."
+BBC-014 trung | BONG.vui.gio@-.4 =436@.4,-.3*1^tinh | Hiểu cách rồi! Tớ chúc cái vòi: "Chúc mày *chảy ra nước*." Vòi ho một tiếng. Nước trong vắt. Tiền tan ra thành cánh đào. ~BAT-078@5
+ trung | BO.vui.nghieng@.4 ME.vui.nghieng@-.4 | Bố nhìn mẹ học sinh, đỏ mặt: "Chúc em... cứ như hôm qua." Mẹ về lại như cũ, đủ cả *hai nếp nhăn ở đuôi mắt*. Bố bảo đẹp nhất hai nếp đó.
+ rong | ONG.cuoi@-.95 BA.vui.dua@-.5,-.4 BI.cuoi.nhao@0 BONG.cuoi@.5,-.3 N75.cuoi@.98 | Rồi cả nhà ngồi chúc nhau. Chúc bố không quên ô. Chúc bà hết đau gối. *Toàn chuyện bé tí, mà ai nghe cũng thấy ấm.*
+# lat
+BBC-014 trung | %1@.4,-.1*1.6 BI.hao.cui@-.4 | Còn sót một câu. Vạn sự vẫn đang như ý Mướp. Bi quỳ xuống: "Em chúc Mướp... *muốn gì thì tự làm*." Mướp nghĩ. Mướp đi ngủ. ~BAT-080@7
+# ket
+BBC-015 can | BI.Tham_ăn_thèm_thuồng.gio | Chiều, Bi lén đứng một mình trong bếp, nói thật nhỏ: "Em chúc em *thêm một cái đùi gà*." ... Phụp. Phụp. "Ơ, em nói một thôi mà!" ~BAT-084@6
+# chao
+BBC-014 can | BONG.cuoi.cui | Còn Bông chúc bạn: hôm nay *có một bữa cơm vui*. Thế thôi. Mà thành thật là được! Chúc mừng năm mới!

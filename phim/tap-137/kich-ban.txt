@@ -1,0 +1,48 @@
+tieude: Hố Đen Nhà Tớ Hút Mọi Thứ, Trừ Bụi! | Bông Đại Tỷ
+tap: 137
+do: BONG=009
+mota: Dọn nhà đón Tết, Bông đổi được một cái hố đen bỏ túi để hút bụi. Nó hút được tất: tất, điều khiển, bài tập, cả cái ghế bố đang ngồi. Chỉ trừ một thứ: hạt bụi!
+tukhoa: hố đen, hút bụi, dọn nhà đón Tết, vũ trụ, tổng vệ sinh, việc nhà, chuyện gia đình
+ghim: Dọn Tết, thứ gì ở nhà bạn dọn mãi vẫn còn nguyên? 🧹
+bia: HỐ ĐEN/CHÊ BỤI!
+bia_canh: 1
+# mo
+BBC-014 trung | =431@-.4,-.1*.75^tinh =432@.45,.1*.9^tinh | Đây là hố đen. Nó nuốt được cả ngôi sao. Còn đây là một hạt bụi. Mời hố đen dùng bữa. ... "*Ọe.*" ~BAT-062@6 !!NÓ CHÊ BỤI!
+ can | BONG.chan.gio | Vâng. Cả vũ trụ sợ nó. Còn nó thì *kén ăn*.
+# vd
+BBC-078 trung | ME.gian.hong@.4 BONG.roi.lac@-.4 | Còn mười ngày nữa là Tết. Mẹ chỉ vào phòng khách: "Bông, *trưa nay mẹ muốn nhìn thấy cái sàn*." Lâu rồi cả nhà không ai gặp cái sàn.
+BBC-045 trung | N58.vui.dua@.4 BONG.nghi.nghieng@-.4 =125@0,-.6*.9 | Máy hút bụi hỏng. Tớ mang ra chợ vũ trụ đổi. Chú bán hàng vỗ ngực: "Lấy cái này đi cháu. *Hút mạnh nhất thiên hà!*"
+BBC-014 trung | =431@0,.1*.6^tinh BONG.hao.chi@-.75 BI.ha@.75 | Hố đen bỏ túi, có quai xách, có đèn ngủ. Giấy hướng dẫn in chữ bé tí ở cuối trang. *Mà ai lại đọc chữ bé tí?* ~BAT-055@.4
+ trung! | =025@.4,.1/.3*1^xoay=2^tinh =431@-.3,-.1*.75^tinh | Bật lên. *Phụp!* Chiếc tất dưới gầm ghế biến mất. *Phụp!* Vỏ kẹo biến mất. Sướng quá! ~BAT-028@.8 ~BAT-028@3
+# rac
+BBC-014 can | BONG.ha.nhat | Tớ cúi xuống nhìn sàn. Ơ. Vỏ kẹo hết. Tất hết. Mà bụi thì... *vẫn nguyên xi*. Còn xếp thành hàng cho đẹp.
+ trung! | BO.ha.nga@.0 =431@-.55,-.2*.85^tinh | "Hút lại xem nào!" *Phụp!* Mất cái điều khiển. *Phụp!* Mất cái ghế. Mà bố thì *đang ngồi trên cái ghế đó*. ~BAT-032@5
+ trung | ME.ha.Dang_tay_che_chắn@-.4 =072@.45,.1*1^run | Mẹ ôm chặt nồi canh: "Đừng có nhìn sang đây!" Hố đen không nhìn. Nó chỉ *liếm mép*.
+ trung | BONG.nguong.Quét_nhà@-.4 =432@.4,.1*.9^nhay^tinh | Tớ thử dụ. Tớ rắc bụi lên miếng bánh quy. Hố đen ăn mất cái bánh, rồi *nhè hạt bụi ra*, đặt ngay ngắn bên cạnh, như người ta nhè hạt dưa.
+ can | BI.khoc | Bi khóc: "Nó ăn mất *bài tập Tết* của em rồi!" Khóc được ba giây, Bi nghĩ lại. Bi hết khóc.
+ trung | =432@-.3,.1*.9^nhay^tinh =432@.35,-.1*.7^nhay^tinh | Còn lũ bụi thì mở tiệc. Chúng nó nhảy trên nóc tivi, *viết tên mình lên mặt bàn*. Chữ còn đẹp hơn chữ tớ.
+BBC-048@-.9,0,0 trung | N96.vui.nghieng@.45 BONG.nguong.Dang_tay_che_chắn@-.4 | Đúng lúc ấy bà Bảy đầu ngõ sang chơi. Bà nhìn quanh: "Nhà cháu dọn gọn thế! *Gọn tới mức không có ghế cho bà ngồi.*" Bà vừa nói xong thì mất cái dép.
+BBC-015 trung | ONG.gian.chi@-.4 =431@.45,-.2*.9^tinh | Ông nội ra nói chuyện phải trái: "Này cháu, bụi cũng là đồ ăn, *phải ăn đều các món*." Phụp. Mất hàm răng giả của ông.
+ can | ONG.meu.che | Ông nói gì đó. Không ai hiểu. *Nhưng nghe là biết ông giận.*
+# nguy
+BBC-014 rong! nghieng=0>9 | BO.so.Bám_víu_trên_dốc@-.9 ME.so.Bám_víu_trên_dốc@-.2,-.3 BI.so.Bám_víu_trên_dốc@.35 =431@1,-.3*1.4^to^tinh | Mà các bạn biết hố đen rồi đấy, càng ăn nó càng to, càng to nó càng đói. Cái rèm bay ngang. Cái sofa trượt đi. Cả nhà bám vào chân tủ như *phơi quần áo hôm gió bão*! ~BAT-155@.3:0
+ trung! | %1^lo^xoay=1@-.2,-.2/.9*1.2 =431@.6,-.3*1.4^tinh | Con Mướp bay ngang qua phòng khách, vẫn giữ nguyên tư thế ngồi. Mặt nó như muốn nói: *lại chuyện gì nữa đây*. ~BAT-080@1
+ trung! | BA.gian.om@-.35 =431@.5,-.3*1.4^tinh | Bà nội ôm khư khư cái bánh chưng đầu tiên của năm: "Cái gì thì cái, *cái này thì không*!" Hố đen ngửi ngửi, rồi lùi lại một bước. Nó cũng biết sợ bà.
+ can | BONG.so.Dang_tay_che_chắn | Tớ hét: "Tắt đi! Nút tắt ở đâu?" Bố hét lại: "Con vừa cho nó *ăn cái điều khiển* rồi còn gì!"
+# nghi
+BBC-014 can | BONG.suy.nhat | Tờ hướng dẫn bay qua mặt tớ. Tớ chộp lấy, đọc hàng chữ bé tí: "Hố đen chỉ ăn *những thứ có người đang tìm*."
+ can | BONG.long | Tất, bố đang tìm. Điều khiển, cả nhà đang tìm. Còn bụi... *có ai đi tìm bụi bao giờ đâu*! !!RA THẾ!
+# giai
+BBC-014 trung! | BONG.hao.Gọi_loa_tay@-.4 =431@.5,-.4*1.05^tinh | Tớ bèn chạy quanh nhà, vừa chạy vừa gào: "Ôi, *hạt bụi yêu quý của tôi đâu rồi*? Tôi cần nó lắm! Ai thấy hạt bụi của tôi không?"
+ trung! | =432@-.2,-.1/.5*.8^lo^xoay=2^tinh =431@.4,-.3*1.3^tinh | Hố đen dỏng tai. *Phụp phụp phụp phụp!* Bụi trên tủ, bụi gầm giường, bụi sau tivi từ hồi tớ học lớp ba. Hút đến đâu, sáng đến đấy. Sạch bong! ~BAT-028@2 ~BAT-028@2.6
+ can | ME.Ngạc_nhiên_vui | Mẹ ngó xuống, tay ôm miệng. "Ôi... *cái sàn*." Mẹ rưng rưng như gặp lại bạn cũ.
+ trung | =431@0,-.2*1.2^run^tinh | Nhưng ăn nhiều bụi quá, mũi nó bắt đầu ngứa. Nó nhăn mặt. Nó... "*Á... á...*" ~BAT-207@.3
+ rong! | =025@-.8,-.2/1*.8^xoay=2^lo =017@.0,-.4/1.4*.8^xoay=2^lo =028@.8,-.3/1.1*.8^xoay=2^lo BO.ha.lui@-.5,.2 BONG.ha.lui@.5,.2 | "*HẮT XÌ!*" Trả lại đủ hết! Ghế, tất, điều khiển, dép bà Bảy, răng của ông. Nó còn trả thêm *mười bốn chiếc tất lẻ* từ năm ngoái. ~TT-129@.1:-4 !!TRẢ HẾT!
+BBC-014 trung | ONG.cuoi.gio@.4 =431@-.5,-.3*.6^tinh | Ông nội lắp răng vào, câu đầu tiên ông nói là: "*Bi, cái bánh trên bàn thờ đâu?*" Thì ra từ nãy tới giờ ông chỉ muốn hỏi mỗi câu đó.
+# lat
+ trung | ME.long.nghieng@.4 BONG.vui.Lau_bàn@-.4 | Mẹ lau thêm một lượt cho chắc. Mẹ hỏi: "Hồi nãy con gào cái gì mà hay thế?" Tớ bảo con đi tìm bụi. Mẹ cười: "Mẹ tìm nó *mười ba năm nay rồi*."
+BBC-016 trung | BI.ha.giat@-.4 =086@.4,.1*1.3^tinh | Nó trả cả bài tập Tết của Bi. Bi mở ra, mặt trắng bệch. Vở kín chữ. *Nó làm xong hết rồi.* Mà làm sai... đúng kiểu của Bi.
+# ket
+BBC-014 trung | BO.nguong.gai@-.4 ME.nghi.hong@.4 =431@0,-.5*.45^tinh | Bố hỏi nhỏ: "Nó còn hút được gì nữa không?" Mẹ đưa cho bố cái chổi: "*Nó no rồi. Đến lượt anh.*"
+# chao
+BBC-014 can | BONG.cuoi.vay | Nhà bạn dọn Tết tới đâu rồi? Mất cái gì thì cứ thôi đi tìm, *nó tự ra ngay ấy mà*. Bông chào bạn nhé!

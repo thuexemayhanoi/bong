@@ -1,0 +1,49 @@
+tieude: Đĩa Bánh Flan Lắc, Cả Nhà Tớ Lắc Theo! | Bông Đại Tỷ
+tap: 128
+do: BONG=032
+mota: Mẹ Bông làm bánh flan mềm nhất phố: nó lắc một cái là cả nhà lắc theo! Bàn ghế nhún, tranh trên tường nhảy, khách đang ngồi cũng rung. Ăn kiểu gì để đĩa flan chịu đứng yên đây?
+tukhoa: bánh flan, caramen, mẹ nấu ăn, món tráng miệng, khách tới nhà, chuyện gia đình
+ghim: Bạn ăn flan từ ngoài vào hay múc luôn miếng giữa? 🍮
+bia: FLAN LẮC/NHÀ LẮC!
+bia_canh: 1
+# mo
+BBC-015 trung | =414@0,-.1*1.5^run^tinh | Đừng ai thở mạnh. Thứ nguy hiểm nhất nhà tớ... *đang nằm trên cái đĩa kia*. ~BAT-034@.3 !!ĐỪNG AI ĐỘNG!
+ rong! | =414@-.1,.1*.9^run^tinh BI.ha.giat@-.95 BO.ha.giat@.9 | Bi lỡ hắt hơi. Đĩa flan lắc sang trái. *Cái nhà lắc sang trái.* Đĩa flan lắc sang phải... Ôm chặt vào! ~BAT-131@1.5
+ can | BONG.nguong.gio | Tớ là Bông, và mẹ tớ làm bánh flan mềm nhất phố. Mềm tới mức nó *không biết đứng yên là gì*.
+# vd
+BBC-015 trung | ME.hao.Khoanh_tay_hờn_dỗi@-.4 =042@.4,.1*1.4^tinh | Chuyện là mẹ học được công thức mới: mười hai quả trứng, sữa tươi, và *hấp thật nhỏ lửa*. Mẹ đứng canh nồi đúng ba tiếng, không cho ai trong nhà nói to.
+ trung | ME.long.nghieng@-.45 =414@.35,-.1*1.1^to^tinh | Mở vung ra, cả bếp ồ lên. Vàng ươm. Bóng loáng. Thơm nức mũi. Đĩa vừa chạm mặt bàn, *núng nính* một cái. ~BAT-062@.3
+ trung! | BO.ha.nhao@-.25 =101@.55,.1*1.2 | Và cái bàn cũng núng nính. Cái tủ lạnh cũng núng nính. Bố đang bưng đĩa gà, *nhún theo hai nhịp* như đi thảm đỏ.
+ can | BONG.long.chi | Thế là bọn tớ hiểu ra luật: bánh flan ở trên bàn, thì cả nhà *rung theo nó*. Nó nghỉ thì mình mới được nghỉ.
+# rac
+BBC-014 trung | BI.cuoi.Múa_nhịp_đơn@-.4 BONG.cuoi.mua@.45 | Mười phút đầu thì vui như hội. Bi ngồi yên cũng thành nhảy. Tranh trên tường *gật đầu khen hay*. ~NBG-053@.2:-10
+ trung | BO.Choáng_váng_mắt_xoáy.cat@0 =309@.5,.1*1.1 | Sang phút mười một, bố định uống cà phê. Bố uống được... *một bên tai*. Áo sơ mi trắng, giờ là áo sơ mi sữa đá.
+BBC-093 trung | BONG.roi.gai@-.4 =358@.5,.0*1.3^run^tinh | Tớ đi rửa mặt cho tỉnh. Nước trong cốc sóng sánh như biển. Kem đánh răng bóp ra, *trúng mũi*.
+BBC-014 can | ME.gian.gio | Mẹ gắt: "Ai mở nhạc to thế?" Không ai mở nhạc cả. Đấy là *hai mươi cái bát* đang gõ vào nhau trong chạn. ~BAT-079@3
+ trung | %1@0,.1*1.6^run^tinh | Mướp nằm trên nóc tủ. Mèo thì ghét rung. Mướp nhìn đĩa flan, ánh mắt nói rõ: *"Tao với mày, chỉ một đứa được ở lại nhà này."*
+ trung | N75.roi.nghieng@.4 BONG.nguong.gai@-.4 | Bác Ba hàng xóm gõ tường: "Nhà cháu khoan tường à?" Dạ không. Nhà cháu *ăn tráng miệng* ạ.
+# nguy
+BBC-018 trung | COM.vui.vay@-.45 BONG.nguong.nhao@.4 | Cốm đứng ngoài cổng gọi tớ đi chơi. Tớ ra mở cổng mà cứ nhún lên nhún xuống. Cốm nhìn một lúc, hỏi khẽ: "Nhà cậu... *nuôi động đất* à?"
+BBC-014 trung! | ME.so.Vò_đầu_bứt_tóc@-.4 =410@.55,-.2*.9^tinh | Rồi mẹ nhìn đồng hồ, tái mặt: "Năm giờ *sếp của bố tới ăn cơm*! Cả bộ cốc thủy tinh nữa!" !!SẾP ĐẾN!
+ trung | BO.so.Đi_rón_rén@-.4 =414@.4,.1*1^run^tinh | Bố định bưng đĩa flan đi giấu. Bố nhấc lên. Flan lắc mạnh. Cả nhà *nghiêng như tàu gặp bão*. Bố đặt xuống. Rất, rất nhẹ.
+ trung | BI.hao.Thổi_nguội@-.45 =414@.35,-.1*1.1^run^tinh | Bi hiến kế: "Hay mình thổi cho nó cứng lại?" Bi thổi. Flan... *buồn cười, càng rung khỏe hơn*. ~BAT-062@4
+BBC-048@-.9,0,0 trung! | N72.vui.gio@.4 BO.Cười_gượng_méo_miệng.Dang_tay_che_chắn@-.4 | *Ding dong.* Sếp tới. Sếp vừa bước chân qua cửa, cái đầu bóng loáng của sếp cũng... núng nính. ~BAT-048@.1:-2
+ can | N72.Choáng_váng_mắt_xoáy | Sếp ngồi xuống ghế. Ghế nhún. Sếp nhún. Sếp nghiêm mặt hỏi: "Nhà anh... *đang chạy à?*"
+# nghi
+BBC-015 can | BONG.suy | Tớ nhìn đĩa flan chằm chằm. Mẹ bảo ăn thì phải ăn từ ngoài vào, cho đẹp. Nhưng cái chỗ đang rung... *là ở chính giữa* mà!
+ can | BONG.long.gio | Giống lúc tớ run trước cả lớp. Người ta vỗ vai, xoa tay, đều không hết. Phải *chạm đúng cái chỗ đang sợ*. !!CHÍNH GIỮA!
+# giai
+BBC-015 trung | BONG.vui.gio@-.4 =018@.1,.2/.7*1.2 =414@.45,-.1*1.1^run^tinh | Tớ cầm thìa, hít một hơi: "Em xin phép múc *miếng ở giữa*." Mẹ che mắt. Cả nhà bám vào nhau.
+ can | =414@0,-.1*1.6^tinh | Xắn một thìa. Nhẹ như cắt mây. ... Đĩa flan khựng lại. *Thở ra một cái.* Rồi đứng yên. ~BAT-184@4
+BBC-014 rong | N72.cuoi.vo@.75 ME.Nhẹ_nhõm_thở_phào@-.1,-.3 BO.Nhẹ_nhõm_thở_phào@-.85 | Bát thôi gõ. Tranh thôi gật. Nhà tớ đứng yên lần đầu tiên từ trưa. Sếp vỗ tay: "Hay! *Tráng miệng có cả trò cảm giác mạnh!*" ~BAT-072@4
+ trung | N72.Tham_ăn_thèm_thuồng.Ăn_bằng_đũa@.4 =414@-.4,.1*1^tinh | Sếp ăn ba miếng liền. Sếp nhắm mắt lại. Sếp bảo hồi bé, mẹ sếp cũng làm flan như thế này, *run run* trong cái bát sứt.
+ can | N72.Xúc_động_mím_môi | "Lâu lắm rồi, không có cái gì *làm tôi rung động* nữa." Bố tớ định cười. Nhưng nhìn mắt sếp, bố thôi, gắp thêm cho sếp một miếng.
+# buon
+BBC-015 trung | ME.vui.nghieng@.4 BONG.long@-.4 | Tối, lúc rửa bát, tớ hỏi mẹ có bí quyết gì mà bánh mềm thế. Mẹ nghĩ mãi: "Chắc tại mẹ *đứng cạnh nồi cả ba tiếng*, sợ nó cháy. Nó lây cái run của mẹ."
+# lat
+BBC-015 trung | =414@0,-.1*.6^tinh | Đĩa flan hết sạch, chỉ còn vệt đường. Bọn tớ thở phào. *Hết rung rồi!* Đi ngủ thôi.
+BBC-014 trung! | BI.Cười_chảy_nước_mắt.Ôm_bụng_cười_lăn@-.35 BO.cuoi.che@.5 | Thế mà nửa đêm, cả nhà lại rung bần bật. Tớ chạy ra. Bi với bố đang kể lại lúc *cái đầu của sếp núng nính*. Cười không thở được. ~BAT-073@.2
+# ket
+BBC-014 rong | ME.cuoi.che@-.8 BO.Cười_chảy_nước_mắt@-.2,-.3 BI.cuoi.nhao@.35 BONG.cuoi@.9,-.2 | Mẹ ra mắng, mắng được nửa câu thì *mẹ cũng rung*. Cái nhà này, hóa ra chẳng cần flan.
+# chao
+ can | BONG.cuoi.vay | Nhà bạn hôm nay có món gì làm cả nhà rung không? *Kể Bông nghe nhé!* Chào bạn... ơ, sao màn hình lắc thế này?

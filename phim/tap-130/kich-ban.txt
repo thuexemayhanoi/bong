@@ -1,0 +1,47 @@
+tieude: Chuột Hamster Phát Điện Cho Cả Xóm! | Bông Đại Tỷ
+tap: 130
+do: BONG=029
+mota: Mất điện đúng đêm rét nhất! May mà bánh xe của bạn hamster nhà Bông phát ra điện cho cả xóm. Bật tivi, bật nồi cơm, bật máy sưởi... Nhưng mà hamster thì cũng biết mệt chứ?
+tukhoa: chuột hamster, mất điện, đêm rét, hàng xóm, thú cưng, tiết kiệm điện, chuyện xóm tớ
+ghim: Nhà bạn mất điện thì cả nhà làm gì đầu tiên? 🐹
+bia: HAMSTER/PHÁT ĐIỆN!
+bia_canh: 1
+# mo
+BBC-117 trung | =417@0,-.1*1.4^run^tinh | Cả xóm tối om. Chỉ còn một thứ đang quay. Ro ro ro ro... Đây là *nhà máy điện nhỏ nhất thế giới*. Nặng một trăm hai mươi gam. ~BAT-076@.2
+ can | BONG.hao.gio | Tên bạn ấy là Bột. Hamster nhà tớ. Bột chạy một vòng, sáng một bóng đèn. *Bột chạy nhanh, cả xóm có điện!* !!BỘT ƠI CỐ LÊN!
+# vd
+BBC-014 trung toi=0>.55 | BO.ha.giat@.4 ME.roi@-.4 | Chuyện bắt đầu đêm rét nhất tháng. Bảy giờ tối, cả nhà đang xem phim đến đoạn hay thì... *phụt*. ~BAT-063@.3
+BBC-117 trung | N117.gian.gio@-.4 N75.roi.gai@.4 | Bác tổ trưởng đi báo từng nhà: đường dây hỏng, mai mới có thợ. Cả xóm mười hai nhà, *tối như trong túi áo*.
+BBC-016 trung toi=.45 | BI:ngu.ha.chi@-.45 =417@.45,-.2*.9^tinh | Đúng lúc ấy, trong phòng tớ có ánh sáng. Bi reo: "Chị ơi! Cái đèn ngủ *cắm nhầm vào bánh xe của Bột*, mà nó sáng!"
+ can | BONG.long.nghieng | Tớ nối thêm cái quạt. Quạt quay. Nối thêm cái đài. Đài hát. Bột vẫn chạy, mặt tỉnh bơ, *như thể việc này bình thường lắm*.
+# rac
+BBC-117 trung | N64.ha.chay@-.45 N76.cuoi.chay@.45 | Tin đồn bay nhanh hơn điện. Năm phút sau, mười hai nhà, mười hai cái *ổ cắm kéo dài* thò qua cửa sổ nhà tớ.
+ trung | N96.cuoi.dua@-.4 =417@.4,-.2*.9^run^tinh | Bà Bảy cắm nồi cơm. Bác Ba cắm tivi. Bác Tư cắm máy sấy tóc, dù bác Tư *không có tóc*.
+ rong | =256@-.9,-.4*1.1^tinh =417@0,-.2*.9^run^tinh =256@.9,-.4*1.1^tinh | Đèn trong ngõ bật lên từng cái, vàng ươm. Trẻ con ùa ra. *Cả xóm vỗ tay cho Bột!* ~BAT-072@2
+ can | N117.hao.gio | Bác tổ trưởng xúc động lắm, tuyên bố luôn: "Tôi đề nghị bầu cháu Bột làm *tổ trưởng tổ điện lực*." Cả xóm giơ tay. !!TỔ TRƯỞNG BỘT!
+BBC-016 trung | =417@.0,-.1*1.3^run^tinh | Bột chạy. Mười phút. Hai mươi phút. Mới đầu Bột chạy vui. Rồi Bột chạy vừa. Rồi Bột... *bắt đầu nhìn tớ*.
+BBC-014 trung | BO.hao.gio@-.4 =386@.45,.1*1.2^tinh | Bố thì vẫn chưa biết. Bố mừng quá: "Có điện rồi! Để bố *sạc luôn cái máy tính, cái điện thoại, cái dao cạo râu*!" Đèn chớp một cái. ~BAT-050@6
+ can | ME.vui | Mẹ cũng nhân tiện: "Mẹ giặt mẻ chăn." Ở nhà bên, bà Bảy cũng nhân tiện. *Cả xóm mười hai nhà cùng nhân tiện.*
+ BBC-117 trung | N96.hao.gio@.4 COM.cuoi.nhao@-.4 | Bà Bảy hấp luôn hai nồi bánh bao. Có người mang cả *cây đàn điện* ra ngõ. Đèn nhấp nháy như hội chợ. Vui tới mức không ai nghe thấy tiếng ro ro đang chậm lại.
+# nguy
+BBC-117 rong! toi=0>.5 | N75.ha.giat@-.7 N96.ha.giat@0,-.3 N76.ha.giat@.7 | Chớp. Chớp. *Phụt.* Lại tối om. Có tiếng gọi: "Bột ơi! Chạy nhanh lên cháu ơi! Bác đang *dở trận bóng*!" ~BAT-063@.4
+BBC-016 can toi=.4 | =417@0,-.1*1.6^tinh | Tớ chạy vào. Cái bánh xe đứng im. Bột nằm bẹp, bụng phập phồng, *hai cái má xẹp lép*. Bột thè lưỡi ra thở. !!BỘT MỆT RỒI!
+ trung toi=.4 | BI:ngu.gian.Dang_tay_che_chắn@0,.1 =417@.5,-.4*.7^tinh | Người ta đưa hạt hướng dương, đưa cà rốt, đưa cả nhạc sôi động. Bi đứng chắn trước cái lồng, mắt đỏ hoe: "*Bột không phải cái ổ cắm!*"
+ can | BONG.Hối_lỗi_cụp_mắt | Cả xóm im bặt. Tớ thấy nóng mặt. Đúng rồi. Từ tối tới giờ, ai cũng khen Bột giỏi. *Chưa ai hỏi Bột có mệt không.*
+# nghi
+ trung | BI:ngu.long.Thổi_nguội@-.35 =439@.4,-.1*.9^tinh | Tớ tháo Bột ra khỏi bánh xe, đặt vào cái mũ len. Bi thổi thổi cho bạn ấy mát, thì thầm: "*Nghỉ đi. Tối nay hết ca rồi.*"
+BBC-117 can | BONG.suy | Mười hai nhà. Mười hai cái đèn, mười hai cái nồi, mười hai cái bếp... Khoan. *Sao phải mười hai?*
+ can | BONG.long.chi | Mỗi nhà một mình một phòng thì mới cần nhiều điện. Chứ nếu *ngồi chung*, một cái đèn là đủ rồi! !!MỘT CÁI THÔI!
+# giai
+BBC-114 trung | BONG.vui.gio@-.4 N117.vui.gat@.4 | Tớ rủ cả xóm mang chiếu ra bếp củi cuối ngõ. Rút hết phích cắm. Mỗi nhà góp *một thứ không cần điện*.
+ trung | N96.vui.dua@-.75 N75.hao.dua@0,-.3 N76.vui@.75 | Bà Bảy có bếp than. Bác Ba có nồi ngô nếp. Bác Tư có cây đàn, và hóa ra bác Tư *hát hay hơn đài*. ~BAT-167@.3:-8
+ rong | COM.cuoi.vo@-1 BO.cuoi@-.5,-.4 ME.vui@0 BI:ngu.cuoi.nhao@.5,-.3 ONG.vui@1 | Trời tám độ mà ngồi sát nhau, ấm sực. Bố kể chuyện ma. Kể tới đoạn sợ, chính bố *hét to nhất*. ~BAT-073@4
+ trung | BI:ngu.long.Xoa_đầu@-.35 =439@.45,-.1*1^tinh | Còn Bột được ngủ trong mũ len của Bi. Lâu lâu Bột mở mắt, ăn một hạt hướng dương, *rồi ngủ tiếp*. Tổ trưởng nghỉ phép.
+ can | N76.vui.nghieng | Bác Tư nhai ngô, gật gù: "Ở cạnh nhau mười năm, *hôm nay tôi mới biết nhà ông Ba có nồi ngô ngon thế*." Có điện thì ai ra đây làm gì.
+# lat
+BBC-117 trung | N51.hao.gio@.4 N117.ha@-.4 | Sáu giờ sáng, chú thợ điện tới, sửa một cái là xong. Đèn sáng trưng khắp ngõ. Cả xóm nhìn nhau, đáng lẽ phải mừng, mà mặt ai cũng... *hơi tiếc*.
+ can | N117.nghi.thi | Bác tổ trưởng kéo chú thợ ra một góc, nói rất nhỏ: "Chú ơi, thứ bảy nào chú cũng... *tắt hộ một tiếng* được không?" !!TẮT HỘ NHÉ!
+# ket
+BBC-114 trung | =439@-.4,-.1*1.1^tinh =418@.55,-.1*1.1^tinh | Thế là giờ, tối thứ bảy nào xóm tớ cũng có hội tắt đèn. Bột ngồi ghế danh dự. *Không phải chạy vòng nào cả.*
+# chao
+ can | BONG.cuoi.vay | Ai trong nhà bạn đang "chạy bánh xe" cho cả nhà thế? *Hỏi xem người ta có mệt không nhé.* Bông với Bột chào bạn!

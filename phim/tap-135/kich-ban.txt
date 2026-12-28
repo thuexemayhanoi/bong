@@ -1,0 +1,46 @@
+tieude: Tò He Đi Thi Thay Tớ, Được 1024 Giấy Khen! | Bông Đại Tỷ
+tap: 135
+do: BONG=078
+mota: Hội thi nặn tò he năm nay có luật lạ: con nào nặn ra sẽ tự thi đấu thay người nặn. Con tò he Bông nặn y hệt Bông, giỏi đủ thứ, thắng hết giải này tới giải khác... nhưng không biết nhường ai.
+tukhoa: tò he, đồ chơi dân gian, hội làng, thi đấu, giấy khen, nhường bạn, thua cuộc, nghề truyền thống
+ghim: Có tò he đi thi hộ, bạn cho nó thi môn nào? 🎏
+bia: TÒ HE/ĐI THI HỘ!
+bia_canh: 1
+# mo
+PX-4 trung | =430@.35,-.3*1.3^tinh BONG.Đơ_cứng@-.6 | Một nghìn không trăm hai mươi bốn tờ giấy khen. Tất cả đều ghi tên tớ. Mà tớ... *chưa thi môn nào cả*! !!1024 TỜ!
+ trung | =427@0,-.2*1.4^tinh | Thủ phạm đây. Cao một gang, làm bằng bột nếp. Nó giống tớ, nó giỏi hơn tớ, và nó *không biết dừng lại*. ~BAT-057@.4
+# vd
+BBC-034 trung | N158.vui.gio@-.4 =429@.45,-.2*1.2^tinh | Hội làng năm nay có trò mới. Các cụ thông báo: nặn một con tò he, *con tò he đó sẽ thi thay cho người nặn*. Kéo co, nấu cơm, leo cột mỡ, thi tất.
+BBC-034 trung | BONG.hao.viet@-.05 | Tớ nặn ngay chính tớ. Nơ to. Má hồng. Tay chống nạnh. Tớ thổi phù một cái, nó mở mắt: "*Thi gì đây?*" ~BAT-039@5
+ trung | TEO.hao.nang@-.4 =428@.45,-.1*1.1^tinh | Tèo cũng nặn. Tèo bảo là sư tử. Cả làng nhìn, cả làng im lặng. Con sư tử của Tèo kêu: "*Ủn ỉn.*" ~BAT-062@7
+BBC-034 trung! | =427@-.4,-.2*1.1^nhay^tinh =267@.5,-.2*1 | Môn thứ nhất, cờ người. Tò he Bông thắng sau bốn nước. Môn thứ hai, bịt mắt bắt vịt. *Con vịt tự đến nộp mình.* ~BAT-082@6
+ can | BONG.cuoi.vo | Tớ ngồi ăn bánh rán, xem chính mình đi thi. Có ai trên đời sướng như tớ không? *Không mỏi chân, không run tay, mà có giải!*
+# rac
+BBC-034 trung | =430@.4,-.3*1^tinh ME.hao.vo@-.4 | Giấy khen về tới tấp. Mẹ dán kín tường. Hết tường, mẹ dán sang trần. Hết trần, bố bảo: "Hay mình *mượn tường nhà bác Ba*?"
+BBC-001 trung! | THAY.ha.giat@.4 =427@-.4,.0/.8*.8^nhay^tinh | Hết hội, nó đòi thi tiếp. Nó thi chép chính tả với cả lớp tớ. Thầy chưa đọc hết câu, nó *đã nộp bài*, còn xin thêm giấy.
+BBC-009 trung | =427@-.4,-.1*1^nhay^tinh DUY.meu.gai@.4 | Nó thi nhảy dây, thắng Cốm. Nó thi tính nhẩm, thắng Duy. Duy tháo kính ra lau. *Lau hơi lâu.*
+BBC-049 trung | BI.khoc@.4 =427@-.4,-.1*.9^tinh | Về nhà, nó thi ăn cơm nhanh với Bi. Nó làm bằng bột nếp mà *vẫn thắng*. Bi khóc: "Em chỉ muốn ăn từ từ thôi mà!"
+BBC-023 trung | N75.ha.giat@.4 =427@-.4,-.1*1^nhay^tinh | Nó sang thi cả với hàng xóm. Thi tưới cây, bác Ba thua. Thi ngủ trưa, bác Tư thua. Thi *khen người khác*, nó tự khen nó, vẫn đòi giải nhất.
+BBC-014 can | BONG.roi.Vò_đầu_bứt_tóc | Tớ bảo: "Thôi, nghỉ đi!" Nó đáp: "Thi nghỉ à? *Tớ nghỉ giỏi hơn cậu.*" Rồi nó nằm im thin thít suốt ba tiếng. Thắng.
+# nguy
+PX-4 trung | N158.roi.gai@.4 =427@-.45,-.2*1.1^tinh | Ngày chung kết, còn đúng hai đối thủ: tò he Bông, và... con lợn của Tèo. Con lợn vào chung kết vì *hai mươi đội kia sợ quá bỏ về hết*.
+ rong! | =427@-.7,-.2*1.1^nhay^tinh =428@.7,-.2*1.1^run^tinh TEO.so.Chắp_tay_cầu_nguyện@1,-.6 BONG.nghi@-1,-.6 | Môn cuối: rước quả bưởi qua cầu tre. Tò he Bông phóng một mạch. Con lợn thì vừa đi vừa rơi chân. *Chân trước nó dính bằng tăm mà.* ~BAT-087@.3:-8
+BBC-036 can! | TEO.meu | "Cố lên Ủn!" Tèo hét khản cả cổ. Rồi một tiếng *tách*. Con lợn ngã ra giữa cầu, quả bưởi lăn sát mép nước. ~BAT-141@4
+ trung | =427@-.35,-.2*1.2^tinh =428@.5,.1*.9^tinh | Tò he Bông ngoái lại nhìn. Nó dừng. Rồi nó nói đúng một câu: "Tránh ra. *Tớ còn phải thắng.*"
+# buon
+BBC-036 can | BONG.Hối_lỗi_cụp_mắt | Cái câu ấy... giọng ấy... Sao mà giống tớ thế. Giống y tớ *hôm chơi cờ với Bi*.
+# nghi
+BBC-034 can | BONG.suy | Tớ xòe tay ra nhìn. Lúc nặn nó, tớ cho vào đủ hết: thông minh này, nhanh này, tự tin này. Tớ *quên cho vào một thứ*.
+ trung | N136.long.nghieng@.4 BONG.suy@-.4 | Bác nặn tò he già ngồi cạnh, thấy thế thì cười: "Con nào nặn ra cũng *giống tay người nặn* cháu ạ. Thiếu gì thì thêm nấy thôi."
+ can | BONG.long.gio | Chạy ngay tới bàn nặn. Còn một mẩu bột trắng bằng hạt đỗ. Tớ vo tròn, thổi vào đó đúng một chuyện: *cái lần Cốm chờ tớ buộc dây giày*. !!MỘT MẨU NỮA!
+# giai
+BBC-036 trung | BONG.vui.nghieng@-.4 =427@.4,-.1*1.1^tinh | Tớ ấn mẩu bột vào giữa ngực nó. Tò he chớp mắt. Một cái. Hai cái. Nó nhìn con lợn, rồi hỏi nhỏ: "*Cậu ấy có đau không?*" ~BAT-184@7
+ trung | =427@-.3,-.1*1.1^tinh =428@.4,-.1*1.1^tinh | Nó quay lại. Nó gỡ cái tăm trên nơ của mình, *nối lại chân cho con lợn*. Nơ nó xẹp một bên, trông hơi buồn cười.
+ rong | =427@-.35,-.2*1.1^nhay^tinh =428@.3,-.2*1.1^nhay^tinh TEO.cuoi.nhao@.95 COM.cuoi.vo@-1 DUY.cuoi.vo@-.7,-.6 | Hai con khiêng chung quả bưởi, đi rất chậm. Về bét. *Mà cả làng đứng dậy vỗ tay.* Con lợn khóc ra hạt nếp. ~BAT-072@4
+PX-4 trung | N158.vui.dua@.4 BONG.cuoi.cui@-.4 | Các cụ gãi đầu, rồi viết thêm một tờ giấy khen. Tờ này ghi: "*Biết dừng lại.*" Tờ duy nhất tớ dán đầu giường.
+# lat
+BBC-034 trung | =427@-.4,-.1*1.2^tinh TEO.ha.giat@.45 | Tò he Bông trèo lên bục, cầm micro: "Tớ xin *trả lại một nghìn không trăm hai mươi bốn giấy khen*." Cả làng ồ lên. "...đổi lấy một bữa ăn với các bạn."
+# ket
+BBC-049 trung | BI.cuoi.Ăn_bằng_đũa@-.4 =427@.4,-.1*1^tinh | Trưa ấy, nó ngồi ăn với Bi. Bi ăn từ từ. Nó cũng ăn từ từ. Rồi Bi nhìn nó, nuốt nước bọt: "Chị ơi... *bột nếp có ăn được không*?"
+# chao
+PX-4 can | BONG.cuoi.vay | Giỏi thì vui. Mà giỏi xong *ngoái lại chờ bạn* thì vui hơn. Bông chào bạn! Ơ Bi, bỏ nó xuống! Bi!

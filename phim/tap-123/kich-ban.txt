@@ -1,0 +1,49 @@
+tieude: Sờ Voi Nói Sai, Voi Biến Thành Cái Quạt! | Bông Đại Tỷ
+tap: 123
+do: BONG=016
+mota: Chuyện "Thầy bói xem voi" bị lỗi rồi! Ai sờ voi và nói nó giống cái gì, con voi biến thành đúng cái đó. Quạt, cột đình, cái chổi... Vua sắp tới lấy voi, mà voi đâu mất rồi?
+tukhoa: thầy bói xem voi, truyện ngụ ngôn, cổ tích việt nam, con voi, nhìn toàn cảnh, nghe nhau nói
+ghim: Có lần nào bạn mới thấy một góc mà đã vội kết luận chưa? 🐘
+bia: CON VOI/THÀNH CÁI QUẠT!
+bia_canh: 1
+# mo
+PX-4 trung | =405@.45,-.3^tinh^run BONG.ha.giat@-.55 | Cái quạt này nặng bốn tấn. Vì năm phút trước, *nó là một con voi*! ~BAT-086@.6 !!TRẢ VOI ĐÂY!
+ can | BONG.meu.gio | Mà voi này tớ mượn của nhà vua! Chiều nay vua cho người sang lấy. *Vua chưa bao giờ đặt mua cái quạt nào hết.*
+# vd
+PX-4 trung | =404@.4,-.4*1.1^tinh BI.cuoi.nhao@-.75 | Chuyện là thế này. Hôm qua, tớ với Bi đọc sách rồi ngủ quên, lạc luôn vào truyện "Thầy bói xem voi". Lần đầu thấy voi thật, Bi *ôm chân voi từ sáng tới trưa*.
+ trung | N132.nghi.di@-.75 N136.nghi.gio@0,-.35 N54.nghi.nghieng@.75 | Rồi mấy ông thầy bói đi tới, mắt nhắm tịt, vừa đi vừa cãi nhau. *Ông nào cũng bảo mình biết voi rồi.*
+ can | BONG.hao.vay | Tớ thuộc truyện này mà! Tớ bảo: "Các ông cứ sờ thoải mái đi ạ." Tớ quên mất, đây là *bản bị lỗi*.
+# rac
+PX-4 trung! | =405@.45,-.3^tinh N132.hao.gio@-.5 | Ông thứ nhất sờ tai voi: "Voi giống *cái quạt thóc*!" Bụp! Voi thành cái quạt. Vẫn còn mắt. Mắt nó nhìn tớ, rất hoang mang. Nó thử kêu một tiếng, chỉ ra được tiếng gió. ~BAT-039@3.4
+ trung! | =BSC-091@.45,-.3*.8^tinh N136.hao.gio@-.5 | Ông thứ hai sờ trúng cán quạt: "Đâu, giống *cái cột đình*!" Bụp! Cái cột cao tới ngọn cau, đầu cột còn vẫy vẫy cái đuôi. ~BAT-039@2.6
+ trung! | =BDC-901@.45,-.2*1.4^tinh N54.cuoi.gio@-.5 | Ông thứ ba: "Các ông nhầm hết. Nó sun sun như *cái chổi cùn*!" Bụp. Bà hàng xóm đi ngang, *cầm luôn cái chổi về quét sân*. ~BAT-039@2.8 !!BÀ ƠI KHOAN!
+PX-4 rong | BONG.so.chay@-.5 N72.vui@-1.1,-.3 N47.vui.Quét_nhà@.6,-.2 | Tớ chạy theo xin lại con voi. Bà nhìn tớ: "Voi nào? Cháu có say nắng không?" *Nói thế nào cho bà tin bây giờ.*
+ can | BI.long.gio =BDC-901@.5,-.2*1.2 | Bi thương quá, xoa xoa cái chổi: "Tròn tròn, êm êm... Giống *bụng bố lúc ngủ trưa*." Bi! Đừng!
+ trung | BI.ha.lui@-.4 BONG.gian.gio@.4 | "Em có nói voi giống bố đâu! Em chỉ nói *cái bụng* thôi mà!" Muộn rồi. Truyện này không nghe hết câu bao giờ.
+ trung! | BO.Ngái_ngủ.Ngủ_gật@0 =308@-.6,-.2 | Bụp. ... Bố tớ. Mặc nguyên quần đùi. *Đang ngáy.* ~BAT-205@1.6:-4 !!BỐ?!
+ trung | BONG.so.keo@-.5 BO.Ngái_ngủ.Ngủ_gật@.35 BI.meu.day@1,-.2 | Hai chị em hì hục lay. Bố lẩm bẩm: "Cho bố xin năm phút..." Tớ tính nhanh: *mất một con voi, thừa một ông bố*. Lỗ hay lãi đây?
+# nguy
+PX-4 trung! | N35.gian.gio@.5 BONG.so.giat@-.4 | Đúng lúc ấy, có tiếng trống. Quan quân kéo tới cổng làng: "*Nhà vua sang lấy voi!* Voi đâu?" ~BAT-211@.2:-8
+ can! | BONG.nguong.gai BO.Ngái_ngủ.Ngủ_gật@.7,-.35 | Tớ chỉ vào bố: "Dạ... voi đây ạ." Quan nhìn bố. Bố trở mình, *gãi bụng*. Quan bảo: "Voi này hơi gầy."
+ trung | N132.gian.chi@-.75 N136.gian.chi@0,-.3 N54.gian.chi@.75 | Mấy ông thầy bói thì vẫn cãi. "Quạt!" "Cột!" "Chổi!" Bố tớ cứ thế *biến qua biến lại*, chóng cả mặt. ~BAT-030@3
+ trung | BONG.so.chay@-.45 =405@.45,-.3*.9^tinh | Quạt thì vua nóng. Cột thì vua không dắt về được. Tớ nghĩ tới lúc nhà vua cưỡi... *một cái chổi*. Thôi, thế thì lạc sang truyện khác mất rồi.
+# nghi
+PX-4 can | BONG.suy | Tớ bịt tai lại, nghĩ. Khoan đã. Tai voi giống cái quạt, đúng. Chân voi giống cái cột, cũng đúng. *Có ông nào nói dối đâu?*
+ can | BONG.long.chi | Các ông đều đúng. Chỉ là mỗi ông đúng *có một miếng*. Mà con voi thì to hơn một miếng nhiều.
+# giai
+PX-4 trung | BONG.vui.gio@0,.1 N132.nghi@-.85,-.3 N136.nghi@.85,-.3 | "Các ông ơi, đừng nói chữ *hay là* nữa. Mình thử nói chữ *và* xem sao ạ!"
+ can | N132.vui.gio | Ông thứ nhất hắng giọng: "Nó có cái tai như quạt thóc... *và?*"
+ can | N136.vui.gio | "...*và* có bốn cái chân như cột đình..." "...*và* có cái đuôi như chổi cùn, *và?*" Cả ba ông cùng quay sang Bi.
+ can | BI.cuoi.gio | Bi hét: "*Và* cái bụng êm như bụng bố! *Và* cái vòi! *Và* hay ăn chuối của em!"
+ rong+ | =404@0,-.3*1.3^to^tinh BONG.cuoi.nhao@-1 BI.cuoi.nhao@1 | Mỗi chữ *và*, một miếng voi hiện ra. Tai! Chân! Đuôi! Bụng! Bụp một cái cuối cùng... Voi! Đủ cả con! ~BAT-086@6 !!VOI VỀ RỒI!
+ trung | N132.long.nghieng@-.6 N136.cuoi@.1,-.35 N54.long@.8 | Ba ông đứng lùi lại, lần đầu tiên nhìn thấy cả con voi. Một ông thì thầm: "*Hóa ra các ông cũng đúng.*" Cãi nhau hai trăm năm, giờ mới chịu nói câu này.
+ can | BONG.long | Mà hai trăm năm nay, ai đọc truyện này cũng cười các ông. Thật ra, có lần nào tớ cãi nhau với Bi, mà tớ *chịu lùi lại nhìn cả con voi* đâu.
+ trung | BI.vui.gio@-.5 =404@.45,-.4*1^tinh | Con voi mừng quá, lấy vòi vỗ vỗ đầu Bi. Rồi nó ăn hết nải chuối của Bi, *ăn luôn cả cái làn*. Đúng là voi thật.
+# lat
+PX-4 trung | N34.vui.gio@-.4 =404@.5,-.4*1^tinh | Nhà vua xuống kiệu, thích thú đưa tay sờ vòi voi. Cả làng nín thở. "Ồ, cái này giống..." *Đừng, bệ hạ ơi, đừng!*
+ can | N34.hao | "...giống *một con voi*!" Phù. Vua này học giỏi. Cả làng thở ra một lượt, cờ quạt bay phần phật.
+# ket
+PX-4 trung | BI.hao.di@-.3 | Tưởng xong rồi. Ai dè Bi cũng muốn thử làm thầy bói. Nó bịt mắt lại, quờ quờ, *sờ trúng đầu tớ*. "Cái này giống..."
+ can! | =021@0,.1/.3*2.2^tinh BI.ha.giat@-.7,-.3 | "...*cái nơ*!" Bụp. ... "Bi. Nói chữ *và*. Ngay lập tức." ~BAT-039@1.2 !!TRẢ CHỊ ĐÂY!
+# chao
+PX-4 can | BONG.cuoi.vay | Lần sau cãi nhau, bạn thử thêm chữ *và* xem. Bông chào bạn, *và* chúc bạn vui, *và* mai gặp lại nhé!

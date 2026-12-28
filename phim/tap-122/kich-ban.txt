@@ -1,0 +1,49 @@
+tieude: Diều Chỉ Bay Khi Cả Đội Thổi Cùng Lúc! | Bông Đại Tỷ
+tap: 122
+do: BONG=034
+mota: Ở hội thi thả diều phố Bông, con diều chỉ bay khi cả đội thổi cùng một nhịp. Tèo thổi trước, Duy đang tính, Cốm bận cười, còn ông nội thì... sắp hắt hơi! Con diều sẽ bay tới đâu?
+tukhoa: thả diều, hội thi diều, làm việc nhóm, đồng đội, ông nội, trò chơi dân gian
+ghim: Nhóm bạn có ai luôn "thổi trước" một nhịp không? Tag bạn ấy vào đây! 🪁
+bia: MỘT HAI BA/PHÙ!
+bia_canh: 1
+# mo
+BBC-008 trung | TEO.cuoi.gio@-.75 BONG.gian.hong@0,-.1 DUY.suy.Đếm_ngón_tay@.75 =403@.3,.3*.7^tinh | "Một, hai..." "*PHÙ!*" "Ba. Tèo ơi! Chưa tới ba mà!" Con diều nhảy lên một gang, rồi nằm bẹp xuống đất. ~BAT-062@.8 !!THỔI SỚM RỒI!
+ trung | =403@0,0*1^run^tinh | Mà nó nằm bẹp kiểu *dỗi*, úp mặt xuống cỏ. ~BAT-063@.5
+ can | BONG.vui.chi | Xin giới thiệu, đây là diều đồng đội. Nó không thèm bay bằng gió trời. Nó chỉ bay khi *cả đội thổi cùng một lúc*.
+# vd
+BBC-135 rong | N16.hao.gio@0 COM.vui@-.9,-.2 TEO.vui@.8,-.2 | Hôm nay là hội thi diều toàn phố. Đội nào giữ được diều trên trời *lâu nhất* thì thắng. Giải nhất là một thùng kem to bằng cái tủ.
+ can | MIT.nghi.nghieng =403@.5,-.2*.7^tinh | Mít nhỏ nhất đội, đứng ngắm con diều mãi: "Chị ơi, sao bụng nó cứ động đậy thế?" Bận quá, *chẳng ai nghe Mít nói gì*. Nhớ chi tiết này nhé!
+ trung | COM.cuoi.nhao@-.7 DUY.hao.gio@0,-.3 TEO.cuoi.gio@.7 | Nghe tới kem, đội tớ quyết tâm lắm. Năm người, năm cái miệng. *Thổi một cái thì có gì khó?*
+ trung | N78.cuoi.Đập_tay_ăn_mừng@-.5 =403@.6,-.3/.9*.9^lo^tinh | Khó đấy bạn ạ. Đội bên cạnh đã bay cao bằng ngọn cây rồi. Họ là đội kèn của phường, *lấy hơi đều như máy*.
+# rac
+BBC-008 can | TEO.nguong.gai | Lần hai. Tèo thổi trước. Tèo giải thích: "Tớ thổi trước để *nhỡ muộn*." Nhỡ cái gì mà nhỡ!
+ can | DUY.suy.Đếm_ngón_tay | Lần ba. Duy không thổi. Duy đang tính: "Nếu góc thổi ba mươi độ thì..." Diều rơi. "...thì *đáng lẽ đã bay*."
+ can | COM.cuoi.Ôm_bụng_cười_lăn | Lần bốn. Cốm nhìn mặt Tèo lúc phồng má, phì một cái, cười lăn ra đất. *Cười thì hơi đi đường khác*, diều cũng rơi. ~BAT-073@2
+ trung | MIT.vui.gio@-.4 =403@.45*.8^nhay^tinh | Lần năm. Mít thổi rất đúng nhịp. Chỉ có điều Mít thổi vào... *cái bánh mì đang nóng*.
+ trung! | =403@0,-.2/.4*1.1^run^tinh | Con diều nhấc được lên ngang đầu gối. Lắc trái. Lắc phải. Rồi cắm đầu xuống *vũng nước duy nhất* trên sân. ~BAT-138@4 !!TÕM!
+ can | BONG.gian.gio | Tớ thử hô to hơn. Tớ thử thổi còi. Tớ thử vẽ sơ đồ. Càng hô, *mỗi đứa càng thổi một kiểu*, như dàn nhạc bị rơi xuống cầu thang.
+BBC-008 trung | BO.hao.gio@-.35 TEO.nghi@.5,-.2 | Bố tớ chạy ra mách nước: "Để bố!" Bố hít một hơi dài như sắp lặn biển, thổi đỏ cả mặt. Diều đứng im. *Còn bố thì phải ngồi xuống, vì hoa mắt.* ~BAT-062@4
+ can | TEO.hao.chi | Tèo còn định gian lận: vác cái quạt máy của căng tin ra. Bật số ba. Con diều quay mặt đi, *ngáp một cái*. Nó không ăn gió giả.
+# nguy
+BBC-135 rong! | N16.ha.gio@-.6 N78.cuoi.vo@.6,-.2 | "Còn *năm phút*!" Cả sân vận động, diều đội nào cũng ở trên trời. Mỗi diều đội tớ đang phơi trên hàng rào cho khô. ~BAT-188@.2:-6
+ trung | TEO.gian.chi@-.45 COM.gian.chi@.45 | Rồi tới đoạn nhóm nào cũng có: "Tại cậu!" "Tại cậu trước!" Hai đứa thổi vào mặt nhau, *mạnh nhất từ sáng tới giờ*.
+ can | =403@0,-.2*1.4^tinh | Con diều he hé một mắt. Nó thở dài đánh thượt. Ừ, nó *cũng biết thở*, chỉ là không ai hỏi. ~BAT-145@2
+# nghi
+BBC-008 can | BONG.suy.nghieng | Khoan. Nó thở? Tớ ghé tai vào. Phập... phồng. Phập... phồng. Từ nãy tới giờ, bọn tớ hô một hai ba. Mà chưa ai *nghe xem nó thở lúc nào*.
+ can | BONG.long.thi | "Suỵt. Không đếm nữa. *Nắm tay nhau, rồi thở theo nó.*"
+# giai
+BBC-008 trung | TEO.vui@-.95 COM.vui@-.48,-.4 BONG.vui@0,.05 DUY.vui@.48,-.4 MIT.vui@.95 | Năm đứa nắm tay thành vòng tròn. Hít vào. Con diều phồng lên. Thở ra. *Lần đầu tiên từ sáng, không ai nhanh, không ai chậm.*
+ rong+ | =403@0,-.3/.3*1^nang=1.6^tinh TEO.ha@-.8 BONG.cuoi.nhao@.1,.1 DUY.ha@.85 | Phùùù... Diều nhấc lên. Ngang vai. Ngang ngọn cây. Ngang tầng ba! Nó *quay lại nháy mắt* với bọn tớ. ~BAT-155@.5:-4 !!BAY RỒI!
+ can | COM.cuoi | Cốm vẫn buồn cười, nhưng giờ nó *cười đúng nhịp*. Hóa ra cười cũng là một kiểu thổi.
+ can | MIT.hao.gio | Mít chạy theo hét: "Em bảo rồi mà! *Bụng nó động đậy!*" Ừ, chị xin lỗi Mít. Cả đội cần năm người, mà người nói đúng nhất thì lại bé nhất.
+BBC-135 rong | N16.ha.gio@.8 =403@-.1,-.4/1.5*1^lo^tinh TEO.cuoi.nhao@-.7 | Còn một phút! Diều đội kèn bắt đầu chao: họ thổi khỏe, nhưng *thổi mãi không ai được nghỉ*. Bên tớ thì thay nhau. Đứa này mệt, đứa kia đỡ.
+ trung | ONG.vui.di@-.3 BONG.vui.vay@.5 | Đúng lúc đó ông nội đi bộ ngang qua. Ông thích quá: "Cho ông *góp một hơi* với nào!"
+# lat
+ can | ONG.roi.che | Ông hít vào. Mà cỏ thì vừa cắt. Mũi ông bắt đầu ngứa. Mặt ông nhăn lại. "Á... á..." *Đừng ông ơi. Đừng...* 
+ can! | ONG.ha.nga | "*HẮT XÌIII!*" ~TT-129@.1:-4 !!HẮT XÌ!
+ rong! | =403@0,-.4/.6*.9^nang=2.4^nho^xoay=2^tinh BONG.ha.nga@-.5 TEO.ha.nga@.6 | Cả sân ngã rạp. Con diều vút lên như tên lửa. Qua mây. Qua máy bay. *Rồi chỉ còn là một chấm đỏ.* ~BAT-028@.2
+# ket
+BBC-160 trung | N161.vui@0,-.5 =403@.75,-.2/.6*.7^lo^tinh | Đêm ấy, mặt trăng có thêm *một cái nơ*. Diều nhà tớ mắc trên đó, vẫn phập phồng thở đều. Trăng có vẻ thích lắm, đêm nào cũng nghiêng đầu soi xuống hồ.
+BBC-135 trung | N16.roi.gai@.6 ONG.hao.gio@-.3 =242@-1,-.4*.6^tinh | Ban giám khảo bấm đồng hồ tới mỏi tay mà không xong, vì diều... *vẫn chưa rơi*. Thế là cả phố chia nhau thùng kem. Ông nội được hai que.
+# chao
+BBC-008 can | BONG.cuoi.vay | Lần sau làm nhóm mà rối quá, thử đừng hô nữa. *Nghe nhau thở một tí* xem. Một, hai... chào bạn nhé!

@@ -1,0 +1,47 @@
+tieude: Cài Lệch Một Cúc, Cả Ngày Lệch Theo! | Bông Đại Tỷ
+tap: 138
+do: BONG=011
+mota: Sáng vội, Bông cài lệch một cái cúc áo. Thế là mọi thứ trong ngày lệch đi đúng một ô: vào nhầm lớp, lấy nhầm bánh, chào nhầm người, cả chữ trong câu cũng nhảy chỗ!
+tukhoa: cài lệch cúc áo, sáng dậy muộn, đi học vội, chuyện học đường, chậm lại một chút, tủ đồ phép thuật
+ghim: Sáng nay bạn có mặc ngược áo hay đi lệch tất không? 👕
+bia: LỆCH MỘT CÚC/LỆCH CẢ NGÀY!
+bia_canh: 1
+# mo
+BBC-050 trung | BONG.ha.giat@-.4 N148.nghi.nghieng@.4 =433@0,-.8*.9^tinh | Tớ ngồi vào chỗ, lấy sách ra, ngẩng lên... Ai đây? Lớp ai đây? *Sao tớ đang ngồi ở lớp bảy B?* ~BAT-047@5 !!NHẦM LỚP!
+ can | BONG.roi.gai | Tớ nhớ rõ là tớ đi đúng đường. Chỉ có điều... *mọi thứ đã xê đi một ô*.
+# vd
+BBC-016 trung | =433@0,-.1*1.4^tinh | Tất cả bắt đầu lúc sáu giờ bốn mươi. Tớ dậy muộn. Tớ cài áo như bay. Cúc thứ nhất, tớ cài vào *cái lỗ thứ hai*. ~BAT-141@5
+BBC-015 trung | ME.ha.nghieng@.4 BONG.vui.vay@-.4 | Chạy qua bếp, tớ chào thật to: "Con chào bố ạ!" Mẹ đứng đó, cầm cái muôi, *sờ lên mép xem có râu không*.
+ trung | BONG.ha.Uống_nước@-.4 N149@.5,.1*1 | Tớ với lấy hộp sữa. Tay tớ chụp trúng chai bên cạnh. Tớ uống một ngụm. *Nước mắm.* Loại ngon. ~BAT-201@4
+# rac
+BBC-048@-.9,0,0 trung | BONG.nguong.di@-.4 =136@.5,.1*1.4 | Tớ xỏ giày. Chân trái vào giày của Bi, chân phải vào *dép của ông nội*. Bên thì chật cứng, bên thì rộng thênh. Đi kêu: cộp, xoẹt, cộp, xoẹt.
+BBC-047 trung | N24.nghi.gai@.4 BONG.nguong@-.4 | Tớ lên xe buýt, xuống đúng bến. Đúng bến... *tiếp theo*. Bác tài bảo: "Cháu ơi, trường cháu là cái mình vừa đi qua đấy."
+BBC-050 trung | N148.vui.dua@.4 BONG.meu.gio@-.4 | Rồi tớ vào nhầm lớp bảy B. Cô điểm danh tới số mười hai, tớ hô "có". *Số mười hai lớp này là con cá vàng.*
+BBC-068 trung | N70.vui.dua@.4 BONG.ha@-.4 | Ra chơi, tớ xếp hàng mua bánh mì. Tới lượt tớ thì cô bán xong bánh mì, chuyển sang bán... *cọ rửa nồi*. "Của cháu đây."
+BBC-001 trung | THAY.nghi.nghieng@.4 BONG.roi.gio@-.4 | Về được lớp mình thì tới giờ trả bài cũ. Thầy hỏi năm nhân năm. Tớ trả lời dõng dạc: "*Ba mươi ạ!*" Đó là đáp án của câu sau.
+ can | BONG.hao.gio | Thầy hỏi câu sau: năm nhân sáu. Tớ: "Ba mươi lăm ạ!" Tớ *đúng hết*, bạn ạ. Chỉ là đúng sớm một câu.
+ trung | COM.ha.giat@.4 BONG.roi.Vò_đầu_bứt_tóc@-.4 | Tới cả chữ cũng lệch! Tớ định nói: "Cốm ơi, tóc cậu đẹp." Miệng tớ lại ra: "Ơi tóc, *cậu đẹp Cốm*." Cốm nghĩ mất mười phút.
+BBC-012 trung | DUY.nghi.gai@.4 BONG.nguong.dua@-.4 | Tớ trả sách cho thư viện, trả đúng quyển, đúng ngày. Chỉ là *đưa cho Duy*, còn cô thủ thư thì tớ tặng quả chuối. Cô ăn ngon lành.
+BBC-008 trung! | BONG.ha.Đá_bóng@-.4 TEO.ha.nhao@.45 *14 | Giờ thể dục, tớ sút phạt. Bóng bay đẹp tuyệt, vào góc cao, không ai cản được. Khung thành... *của sân bên cạnh*. ~BAT-188@6
+# nguy
+BBC-005 trung | THAY.vui.vay@.4 COM.so.keo@-.4 | Mà gay nhất là chiều nay. Hai giờ, lớp tớ diễn văn nghệ trước toàn trường. Tiết mục số bảy. Tớ *hát chính*. !!2 GIỜ DIỄN!
+BBC-053 rong! | N157.hao.cat@.2 BONG.Đơ_cứng@-.8 | Đèn bật. Tớ bước ra sân khấu, hít hơi, mở miệng. Rồi tớ nhìn sang. *Đây là tiết mục số sáu.* Đội kéo co.
+BBC-005 trung! | BONG.ha.keo@-.35 N157.gian.keo@.5 | Nhạc nổi lên. Người ta đưa tớ cái dây. Tớ vừa kéo vừa hát bài "Mẹ là mặt trời". *Khán giả khóc mà không biết vì sao.* ~BAT-142@.3
+ can | N16.roi.gio | Bạn dẫn chương trình lật giấy, lật nữa: "Vừa rồi là... *kéo co có lời hát*. Một thể loại mới. Xin một tràng pháo tay!" ~BAT-072@6
+ can | BONG.khoc | Tớ chạy vào cánh gà. Còn hai phút nữa mới tới lượt mình. Mà với cái đà này, tớ sẽ bước ra ở... *tiết mục số tám. Ảo thuật cưa người.*
+# nghi
+BBC-006 trung | N85.nghi.chi@.4 BONG.meu@-.4 | Cô phục trang nhìn tớ từ đầu xuống chân, bật cười: "Cháu ơi, *cháu cài lệch cúc rồi kìa*."
+BBC-006 can | BONG.ha | Tớ nhìn xuống. Vạt bên này dài. Vạt bên kia ngắn. Trên cổ thừa một cái lỗ, dưới bụng *thừa một cái cúc*. !!LỆCH THẬT!
+ can | BONG.suy | Tớ định bứt ra sửa mỗi cái dưới cùng cho nhanh. Bứt xong, nó lại lệch chỗ khác. Vì nó có sai ở dưới đâu. *Nó sai từ cái đầu tiên.*
+# giai
+BBC-006 can | BONG.long | Còn một phút. Tim tớ bảo: nhanh lên! Tay tớ bảo: từ từ. Lần này, *tớ nghe cái tay*.
+ trung | =433@0,-.1*1.5^tinh | Cởi hết ra. Bắt đầu lại. Cúc thứ nhất, lỗ thứ nhất. *Tách.* Cúc thứ hai, lỗ thứ hai. *Tách.* ... Cúc cuối cùng. *Tách.* ~BAT-141@3 ~BAT-141@5.5
+BBC-005 rong | BONG.cuoi.gio@0 COM.cuoi.mua@-.7,-.3 TEO.cuoi.mua@.7,-.3 *35 | Cả thế giới xê lại đúng một ô. Tớ bước ra. Tiết mục số bảy. *Đúng lớp, đúng bài, đúng câu.* Cả hội trường hát theo. ~BAT-072@6
+ can | BONG.hao | Tính ra nhé: sáng nay tớ tiết kiệm được *bốn giây*. Và tớ mất cả một ngày để đi tìm bốn giây đó.
+# lat
+BBC-014 trung | BI.hao.cat@-.4 ONG.cuoi@.4 | Về nhà mới biết, hôm nay cả phố chỉ có Bi là không trễ, không lạc, không nhầm. Vì Bi mặc áo thun. *Áo thun làm gì có cúc.*
+ can | BI.Đắc_ý_nhếch_mép | Bi khuyên tớ: "Chị cứ sống *chui đầu* cho lành."
+# ket
+BBC-048@-.9,0,0 trung | BO.vui.vay@.4 ME.ha.giat@-.4 | Cửa mở. Bố đi làm về, hớn hở ôm chầm lấy... cái giá treo mũ: "Anh nhớ em quá!" Mẹ từ từ nhìn xuống áo bố. *Lệch hai cúc.* ~BAT-062@7
+# chao
+BBC-014 can | BONG.cuoi.vay | Sáng mai vội mấy, bạn cũng *cài cái cúc đầu tiên cho đúng* nhé. Mấy cái sau nó tự theo. Chào Bông... à nhầm, *Bông chào bạn!*

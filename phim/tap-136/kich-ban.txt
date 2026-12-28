@@ -1,0 +1,47 @@
+tieude: Nếu "Con Nhà Người Ta" Dọn Đến Cạnh Nhà? | Bông Đại Tỷ
+tap: 136
+do: BONG=010
+mota: Con nhà người ta dậy năm giờ sáng, điểm mười đầy cặp, rửa bát không cần nhắc. Nếu bạn ấy có thật, lại còn dọn đến sát vách nhà Bông thì sao? Và ai mới là "con nhà người ta" của bạn ấy?
+tukhoa: nếu thì, con nhà người ta, bố mẹ so sánh, áp lực điểm số, nghịch lý tình bạn, chuyện học trò, khoa học vui
+ghim: Bạn có biết mình đang là "con nhà người ta" của ai không? 😳
+bia: CON NHÀ/NGƯỜI TA!
+bia_canh: 1
+# mo
+BBC-023 trung | N148.vui.vay@.4 BONG.ha.giat@-.4 | Cặp phẳng lì. Áo không một nếp nhăn. Nó cười, răng nó *lóe một cái*. Mẹ tớ thì thào: "Đấy! Nó đấy! *Con nhà người ta!*" ~BAT-039@3 !!LÀ NÓ ĐẤY!
+ can | BONG.nguong.gio | Tưởng tượng thôi nhé. Chứ ngoài đời, đã ai *tận mắt nhìn thấy* con nhà người ta chưa? Nghe tên thì ngày nào cũng nghe.
+BBC-014 trung | ME.vui.chi@.4 BONG.chan.Khoanh_tay_hờn_dỗi@-.4 | "Con nhà người ta dậy năm giờ." "Con nhà người ta ăn hết rau." Nếu bạn ấy có thật, và dọn về ở... *ngay sát vách nhà tớ*, thì sao?
+# vd
+BBC-022 trung | N148.vui.Quét_nhà@.4 BONG.Ngái_ngủ.Ngáp_vươn_vai@-.45 | Ngày thứ nhất. Năm giờ sáng, tớ nghe xoẹt xoẹt. Bạn ấy đang quét hành lang. Quét xong nhà bạn ấy, *quét luôn sang nhà tớ*.
+ trung | ME.hao.nghieng@.4 BONG.meu.gai@-.4 | Mẹ tớ đứng ở cửa, tay ôm ngực, nhìn như xem phim: "Bông ơi, *con ra đây mà xem người ta quét*."
+BBC-001 trung | THAY.vui.vo@.4 N148.vui.gio@-.4 | Ở lớp, thầy hỏi câu nào, bạn ấy giơ tay câu ấy. Thầy chưa hỏi, bạn ấy *cũng giơ tay*. Quạt trần hỏng, bạn ấy sửa xong lúc ra chơi.
+BBC-013 can | BONG.roi | Tên bạn ấy là Minh Anh. Mà không ai gọi tên cả. Cả phố gọi bạn ấy là "*con nhà cô Hương*".
+# rac
+BBC-015 trung | BO.nghi.chi@.4 BONG.meu.Rửa_bát@-.4 | Từ đó, bữa cơm nào cũng có mặt bạn ấy, dù bạn ấy *không hề ngồi ăn*. "Con nhà cô Hương rửa bát, bát kêu ken két cơ." Tớ rửa. Bát kêu "chán quá".
+BBC-014 trung | BI.gian.hong@-.4 ME.vui.gio@.4 | Đến Bi cũng dính. "Con nhà cô Hương hồi bằng tuổi Bi đã biết bơi!" Bi gào lên: "Con *cũng từng ở trong bụng mẹ bơi chín tháng*!"
+BBC-018 trung | %1@-.35,.1*1.5 =107@.5,-.1*1.2 | Con Mướp nằm ngủ, bố thở dài: "Mèo nhà người ta bắt chuột." Mướp mở một mắt. *Mướp nhớ câu này.* ~BAT-080@6
+BBC-022 trung! | N109.vui.nghieng@.4 BONG.ha.lui@-.4 | Cả khu mua cái ghế, đặt ngoài hành lang, ngồi xem bạn ấy *làm bài tập*. Có người mang theo cả hạt hướng dương.
+BBC-016 can | BONG.gian.Đấm_ngực_tự_hào | Tớ thề: tớ sẽ dậy sớm hơn. Bốn giờ năm mươi chín! Tớ sẽ quét hành lang! *Tớ sẽ quét cả nhà bạn ấy!*
+# nguy
+BBC-022 trung toi=.35 | BONG.Ngái_ngủ.Đi_rón_rén@-.4 =122@.5,-.1*1.3^tinh | Bốn giờ năm mươi chín. Tối thui. Tớ rón rén ra hành lang. Và tớ nghe thấy... *tiếng khóc*. Rất khẽ. Từ sau cánh cửa bên cạnh.
+ trung toi=.35 | N148:ngu.khoc.Ngồi_bệt_ôm_gối@.35 BONG.ha.nghieng@-.4 | Con nhà người ta ngồi bệt dưới đất, ôm cái chổi. Áo ngủ của bạn ấy... *có hình con vịt*. Giống hệt của tớ.
+ can toi=.25 | N148:ngu.meu | Bạn ấy lau mặt vội: "Tớ mệt lắm. Nhưng mẹ tớ bảo... *con nhà người ta* ở phố bên kia, bốn giờ đã dậy rồi."
+ can! | BONG.Đơ_cứng | Hả?! Khoan khoan. Con nhà người ta... *cũng có con nhà người ta*? !!CŨNG CÓ Á?
+# buon
+BBC-022 trung toi=.2 | N148:ngu.Hối_lỗi_cụp_mắt@.4 BONG.long@-.4 | "Mẹ tớ còn hay khen một bạn nữa," bạn ấy kể. "Bạn ấy vẽ đẹp, lúc nào cũng cười, em trai lúc nào cũng bám theo. *Mẹ tớ bảo: sao con không vui được như Bông.*"
+# nghi
+BBC-022 can | BONG.suy | Tớ ngồi im. Thì ra trong nhà bạn ấy, bữa cơm nào *cũng có mặt tớ*.
+BBC-003 trung | =105@.4,-.3*1.3^tinh BONG.vui.chi@-.5 | Mà chuyện này các nhà khoa học tính rồi nhé! Đếm trung bình, bạn bè của mình *thường có nhiều bạn hơn mình*. Nghịch lý tình bạn đấy. !!CHUYỆN CÓ THẬT!
+ can | BONG.long.gio | Vì người đông bạn thì có mặt trong danh sách của rất nhiều người. Nên *ai nhìn quanh cũng thấy mình kém*. Kể cả người đang bị nhìn!
+# giai
+BBC-022 trung | BONG.vui.keo@-.4 N148:ngu.roi@.4 | Tớ kéo Minh Anh đứng dậy: "Đi. Đi tìm xem *con nhà người ta cuối cùng* là ai." Hai đứa mặc nguyên đồ ngủ hình vịt, đi gõ cửa từng nhà một.
+PX-1 rong | BONG.vui.di@-.95 N148:ngu.vui.di@-.5,-.3 COM.vui.di@0 DUY.vui.di@.5,-.3 N14.vui.di@.95 | Bạn kia chỉ sang bạn nọ. Bạn nọ chỉ sang bạn nữa. Hàng người dài hết phố. Tới nhà cuối cùng, mở cửa ra là... *Tèo*.
+BBC-048@-.9,0,0 can | TEO.Ngái_ngủ.gai | Tèo dụi mắt: "Hả? Con nhà người ta á? Mẹ tớ bảo là *cái Bông*, vì nó ở gần nhất." ~BAT-034@5
+PX-1 rong | TEO.cuoi@-.95 BONG.cuoi.Ôm_bụng_cười_lăn@-.4,.1 N148:ngu.cuoi.che@.1,-.2 COM.cuoi.nhao@.55 DUY.cuoi@1,-.3 | Thế là thành một vòng tròn. *Cả phố ai cũng là con nhà người ta của ai đó.* Tụi tớ cười tới mức có người mở cửa sổ ra mắng. ~BAT-073@4
+BBC-014 trung | ME.Xúc_động_mím_môi@.4 BONG.vui.nghieng@-.4 | Tớ kể cho mẹ. Mẹ im lặng một lúc, rồi bảo: "Hồi bé, bà ngoại toàn khen con bác Tư. *Mẹ ghét câu đó lắm.* Mà mẹ quên mất."
+ can | ME.long.nghieng | Từ hôm ấy mẹ đổi câu. Mẹ bảo: "Con nhà người ta giỏi thật. Còn đây là *con nhà mình*."
+# lat
+BBC-022 trung | N148.cuoi.vay@.4 BONG.cuoi@-.4 | Bảy giờ sáng chủ nhật, hành lang im re. Tớ sang gõ cửa. Con nhà người ta... *vẫn đang ngủ*. Ngáy to hơn cả bố tớ. ~BAT-205@5
+# ket
+BBC-018 trung | %1@-.3,.1*1.5 BO.ha.giat@.45 | Còn Mướp thì tha về một con chuột, thả vào giày bố. Rồi nó nằm xuống ngủ tiếp. *Đấy, mèo nhà người ta đấy.*
+# chao
+PX-1 can | BONG.cuoi.vay | Bạn cứ so mình với *mình của hôm qua* thôi nhé. Người ta cũng đang bận so với bạn rồi! Bông chào bạn!

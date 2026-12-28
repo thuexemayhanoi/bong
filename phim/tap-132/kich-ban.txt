@@ -1,0 +1,47 @@
+tieude: Bố Tớ Mua Sofa 99 Nghìn, Giao Tới Bé Tí! | Bông Đại Tỷ
+tap: 132
+do: BONG=031
+mota: Bố Bông săn được bộ sofa sang trọng giá chỉ 99 nghìn. Hàng giao tới bé bằng hộp diêm! Hóa ra đồ mua trên mạng to đúng bằng số tiền mình trả. Và rồi bố bấm thừa mấy số 0 khi mua con vịt nhựa...
+tukhoa: mua hàng online, sofa 99k, săn sale, giao hàng, vịt nhựa, chuyện nhà, mua sắm trên mạng
+ghim: Món đồ nào bạn mua trên mạng về mà... không giống trong ảnh? 📦
+bia: SOFA 99K/BÉ BẰNG HỘP DIÊM!
+bia_canh: 1
+# mo
+BBC-014 trung | =421@0,-.1*1.4^tinh | Bộ sofa sang trọng, da thật, gỗ thật, giá chín mươi chín nghìn. Bố mở hộp. Đủ hết. Da thật. Gỗ thật. *Chỉ là... bé bằng hộp diêm.* ~BAT-062@6 !!99 NGHÌN!
+ can | BO.Đơ_cứng | Bố nhìn cái sofa. Cái sofa nhìn bố. Bố nói khẽ: "Trong ảnh... *nó ngồi được bốn người*."
+ can | BONG.nguong.gio | Tớ là Bông. Còn đây là luật mà cả nhà tớ vừa phát hiện: đồ mua trên mạng, trả bao nhiêu tiền thì nó *to bấy nhiêu*.
+# vd
+BBC-014 trung | BO.hao.dt@-.35 ME.nghi.hong@.4 | Tối hôm trước, bố ngồi canh giảm giá tới mười hai giờ đêm. Mẹ hỏi có rẻ quá không. Bố phẩy tay: "Em yên tâm, *anh đọc hết bình luận rồi*!"
+ trung | BO.hao.dt@-.3 BI.nghi.nghieng@.45 | Bình luận viết: "Hàng xinh lắm." "Nhỏ gọn." "Để vừa túi áo." Bố tưởng người ta *nói đùa*.
+BBC-048@-.9,0,0 trung | N30.vui.dua@.4 BO.ha.dua@-.4 | Chú giao hàng đưa cái hộp bằng một ngón tay: "Sofa của anh ạ." Bố còn dang hai tay ra đỡ, *gọi cả bác Ba sang khiêng*.
+ trung | N75.ha.nghieng@.35 BO.nguong.gai@-.4 | Bác Ba xắn tay áo, nhìn cái hộp, rồi nhìn bố: "Để tôi khiêng một mình được. *Anh mở cửa hộ tôi.*" ~BAT-073@4
+# rac
+BBC-014 can | BO.roi.dt | Bố không tin. Bố đặt thử cái tủ lạnh, một trăm năm mươi nghìn. Tới nơi, nó đựng vừa *đúng một quả trứng cút*.
+ trung | ME.gian.hong@-.4 =207@.45,.1*.45 | Mẹ mua cái chảo hai mươi nghìn. Cái chảo rán được một hạt lạc. Mẹ rán thật. Mẹ gắp cho bố: "*Mời anh xơi.*"
+ trung | ONG.nghi.gai@.4 =076@-.4,.1*.5 BONG.nguong.che@-.9 | Ông nội đặt cái mũ nồi mười lăm nghìn. Ông đội lên... *đầu ngón tay cái*. Ông bảo: "Cũng ấm. Ấm một ngón."
+BBC-023 trung | N96.ha.che@.4 ONG.nguong.gio@-.4 | Bà Bảy đầu ngõ đi qua, thấy ông giơ ngón cái đội mũ, tưởng ông khen bà. Bà *khoe với cả xóm suốt ba ngày*.
+BBC-016 can | BONG.hao.gio | Được cái Mướp thì thích lắm. Cái sofa đỏ kia, *Mướp ngồi vừa một bên chân trước*. Mặt Mướp sang hẳn ra.
+BBC-014 trung | BI.long.nghieng@-.4 BO.vui.dt@.4 | Rồi Bi kéo áo bố: "Bố ơi, mua cho con *con vịt nhựa thả bồn tắm*." Mười chín nghìn thôi. Bố hứa ngay. Bố mở điện thoại, mắt nhắm mắt mở.
+ can! | BO.Ngái_ngủ.dt | Một. Chín. Không, không, không... Bố ngủ gật. *Ngón tay cái vẫn đè lên số không.* Tít tít tít tít. Màn hình báo: đặt hàng thành công, xin cảm ơn quý khách. ~BAT-050@5 !!THỪA SỐ 0!
+# nguy
+PX-1 rong! | =422@0,-.6*2.3^tinh N30.ha.chay@-.85,.2 N75.ha.giat@.9,.2 | Sáng hôm sau, cả ngõ tối sầm. Có tiếng còi. Có tiếng: "*Quác.*" Con vịt vàng to bằng cái nhà ba tầng, nằm chắn kín đầu phố! ~BAT-082@4.5:2
+ can | N117.gian.coi | Bác tổ trưởng dân phố thổi còi: "Vịt nhà ai? *Vịt nhà ai để đây?*" Không ai dám nhận. Mà trên cổ vịt có cái phiếu ghi rõ tên bố tớ.
+ trung! | BO.so.day@-.45 =422@.45,-.5*1.7^tinh | Bố ra đẩy. Vịt không nhúc nhích. Bố đẩy mạnh hơn. Vịt nghiêng một tí, kêu *quác*, rồi lại ngồi ngay ngắn như cũ.
+BBC-057 trung | N24.roi.gai@.4 COM.meu.Chạy@-.4 | Xe buýt không vào được. Học sinh không ra được. Cô bán rau đành phải mở sạp *dưới cánh vịt* cho mát. Mới tám giờ mà đã thành cái chợ.
+BBC-014 can | ME.ha | Mẹ xem tài khoản. Mẹ ngồi xuống. Nhà mình không còn sofa nên mẹ *ngồi xuống đất*. "Anh ơi... anh mua con vịt này bao nhiêu tiền?"
+ can | BO.khoc | Bố lí nhí: "Mười chín... *triệu*."
+# nghi
+BBC-014 can | BONG.suy | Tớ nghĩ. Trả nhiều tiền thì nó to. Trả ít tiền thì nó bé. Vậy nếu... *lấy lại tiền* từng tí một thì sao?
+ can | BONG.long.gio | Tớ chộp cái điện thoại, bấm "trả hàng, hoàn tiền". Không phải trả cả con. *Trả lại từng nghìn một!* !!HOÀN TIỀN!
+# giai
+PX-1 trung | BONG.vui.dt@-.5 =422@.4,-.5*1.5^run^tinh | Tít, hoàn một triệu. Vịt xẹp xuống bằng cái nhà hai tầng. Tít, tít, tít. Bằng cái ô tô. *Tiền chạy về, vịt chạy nhỏ lại.* ~BAT-041@2
+ trung | BI.cuoi.nhao@-.4 =422@.4,-.1*1^tinh | Bi hét: "Dừng! Dừng ở đó!" Con vịt vừa đúng bằng... *cái sofa bốn chỗ*. Vàng óng, êm ru, lại có cả cái đầu để dựa.
+BBC-014 rong | =422@0,-.5*1.5^tinh BO.cuoi.nhao@-.85 ME.vui@.8,-.1 BI.cuoi.vo@.35,.15 | Thế là nhà tớ có sofa thật! Bố ngồi giữa, mẹ dựa vào cánh. Cứ ai ngồi mạnh quá thì cả nhà lại nghe... *quác*. ~BAT-082@5:2
+ can | ME.vui.nghieng | Mẹ tính lại: đúng bằng tiền một cái sofa tử tế. Mẹ gật gù: "Thì ra *của rẻ nó không nói dối*. Nó bé đúng bằng giá của nó."
+ can | BO.Hối_lỗi_cụp_mắt | Bố giơ tay thề: "Từ nay anh buồn ngủ là *anh cất điện thoại*."
+# lat
+BBC-024 trung | =439@.4,-.1*1^tinh BONG.vui.dua@-.4 | Còn bộ sofa hộp diêm thì tớ tặng hamster Bột. Bột ngồi thử, gác một chân. Đến giờ, nhà sang nhất phố vẫn là *nhà của Bột*.
+# ket
+BBC-048@-.9,0,0 trung | N30.vui.dua@.4 BI.hao.dua@-.4 | Ding dong. Chú giao hàng lại tới. "Có ai đặt *siêu nhân, giá bảy nghìn* không ạ?" Bi ngửa bàn tay ra. "Đâu ạ?" "Đấy, *đang vẫy cháu đấy*." ~BAT-048@.1:-2
+# chao
+BBC-014 can | BONG.cuoi.vay | Trước khi bấm "mua ngay", bạn nhớ *đếm lại mấy số không* nhé. Ngõ nhà tớ hết chỗ để vịt rồi! Chào bạn!

@@ -1,0 +1,48 @@
+tieude: Cá Chép Ông Táo Chìm Nghỉm Vì Nhà Tớ! | Bông Đại Tỷ
+tap: 133
+do: BONG=044
+mota: 23 tháng Chạp, cá chép đưa ông Táo về trời. Nhà nào kể điều tốt thì cá bay cao, kể điều xấu thì cá chìm xuống. Mà nhà Bông thì đang cãi nhau vì dọn nhà... Cá nằm luôn đáy chậu!
+tukhoa: ông Công ông Táo, 23 tháng Chạp, cá chép, cúng ông Táo, Tết, dọn nhà đón Tết, chuyện gia đình
+ghim: Năm nay ông Táo nhà bạn sẽ kể điều tốt gì về bạn? 🐟
+bia: CÁ CHÉP/CHÌM NGHỈM!
+bia_canh: 1
+# mo
+BBC-015 trung | =424@0,-.1*1.5^tinh | Hai mươi ba tháng Chạp. Nhà người ta, cá chép đang bay vèo vèo lên trời. Nhà tớ, cá chép... *nằm dưới đáy chậu, thở dài*. ~BAT-061@6 !!SAO KHÔNG BAY?
+ trung | =440@0,-.1*1.4^gian^tinh | Còn đây là ông Táo nhà tớ. Ông đã đội mũ, đã gấp sớ, đã *trễ chuyến ba tiếng* rồi.
+ can | BONG.nguong.gio | Tại nhà tớ hết. Để tớ kể. Cá chép ông Táo không chạy bằng xăng. Nó chạy bằng... *chuyện nhà mình kể*.
+# vd
+BBC-015 trung | =423@.4,.1/.4*.9^lo^tinh ONG.vui.chi@-.45 | Ông nội dặn: "Kể một điều tốt, cá bay lên một thước. Kể một điều xấu, cá tụt xuống một thước. Từ thời các cụ, *ông Táo đã về trời bằng cách đó*."
+BBC-023 rong | N96.vui.gio@-.7 =423@.0,-.5/1.4*.9^lo^tinh N76.cuoi.vay@.75 | Bên hàng xóm người ta kể: cháu ngoan, con hiếu thảo, bếp sạch, chó không cắn ai. *Vèo!* Cá nhà họ bay qua cột đèn. ~BAT-155@4
+BBC-014 rong | BO.gian.chi@-.75 ME.gian.hong@.05 BI.gian.lac@.75 | Còn nhà tớ thì đang tổng vệ sinh. Mà tổng vệ sinh nhà nào cũng thế, *mười phút đầu là dọn, còn lại là cãi*.
+# rac
+BBC-015 trung | ME.gian.gio@-.4 =423@.45,.0/.9*.9^tinh | Mẹ nói trước: "Bố nó để cốc bẩn từ thứ hai!" Cá đang bay ngang vai mẹ, nghe xong, *tụt cái bịch* xuống ngang bàn. ~BAT-031@4
+ trung | BO.gian.chi@.45 =423@-.4,.0/.45*.9^tinh =440@-.4,.03/1.3*.45^tinh | Bố cãi: "Thế ai mua *bảy cái hộp nhựa không có nắp*?" Cá tụt tiếp xuống ngang ghế. Ông Táo bám vào vây, mũ lệch sang một bên.
+ trung | BI.hao.gio@-.4 BONG.gian.giat@.4 | Bi góp vui: "Chị Bông giấu bánh trong tủ quần áo!" Tớ gào lên: "Còn em *lau bàn bằng con Mướp*!" ~BAT-080@5
+ can! | =424@0,-.1*1.6^tinh | Bõm. Cá rơi thẳng vào chậu. Nó thổi một cái bong bóng, rồi *úp mặt xuống đáy*. ~BAT-138@.1
+ can | BO.vui.gio | Bố bảo dễ ợt, giờ kể điều tốt bù vào là xong. Bố hắng giọng: "Tôi là người chồng *rất chăm rửa bát*!" Cá nằm im. Cá lật mắt nhìn bố.
+ trung | BO.nguong.Rửa_bát@-.35 BI.hao.dt@.45 | Bố bèn đi rửa thật. Nhưng bố bắt Bi *đứng quay phim*. Rửa đúng một cái bát, quay mất mười phút. Cá chìm thêm hai phân.
+ can | ME.nguong.nghieng | Mẹ thử: "Em chưa bao giờ to tiếng với ai." Cái chậu *nứt một đường*. ~BAT-034@3
+ trung | BA.roi.gai@-.4 =423@.45,.0/.2*.9^tinh | Bà nội chữa cháy: "Thằng Bi nhà này... *ăn rất khỏe*." Cá nhích lên một gang. Bi hớn hở: "Con ăn hết cả bánh cúng rồi ạ!" Bõm. ~BAT-138@8
+# nguy
+BBC-015 trung | =440@0,-.1*1.3^gian^tinh | Ông Táo rút đồng hồ ra xem: "Sáu giờ tối *cổng trời đóng cửa*. Tôi mà không lên được, sang năm nhà này nấu cơm bằng... niềm tin nhé." !!CÒN 1 TIẾNG!
+BBC-023 trung | COM.cuoi.vay@-.4 =423@.4,-.4/1.3*.8^lo^tinh | Tớ ngó ra ngõ. Cốm đang kể cho cá nhà nó nghe: Cốm dắt bà cụ qua đường. Cá nhà Cốm lên cao tới mức *phải bật đèn xi nhan*.
+BBC-160 rong | =423@-.6,-.6/1.6*.6^lo^tinh =423@.1,-.8/2*.5^lo^tinh =423@.7,-.5/1.7*.6^lo^tinh | Ngoài trời, cá nhà người ta bay thành đàn, lấp lánh như đèn lồng. Con cuối cùng ngoái lại nhìn nhà tớ, *lắc đầu*.
+BBC-015 rong! | BO.so.keo@-.75 ME.so.keo@-.1,-.2 =424@.6,.1*1.1^tinh | Cả nhà cuống lên, xúm vào khen nhau rối rít. "Em đẹp nhất!" "Anh giỏi nhất!" "Con chăm nhất!" Cá bịt tai. *Lời khen cho xong thì nó cũng nặng như chì.*
+ can | BI.khoc | Bi òa khóc: "Tại nhà mình *không có điều gì tốt* thật hả chị?"
+# buon
+BBC-015 can | BONG.Hối_lỗi_cụp_mắt | Tớ nghẹn ở cổ. Có chứ. Nhiều lắm. Chỉ là cả năm nay, *chẳng ai nói ra câu nào*.
+# nghi
+BBC-015 can | BONG.long.gio | Khoan. Cá không cần điều to. Cá cần điều *thật*. Mà điều thật thì phải nhìn vào người ta mới thấy!
+# giai
+BBC-015 trung | BONG.vui.nghieng@-.4 =423@.45,.1/.3*.9^tinh | Tớ nhìn bố, nói nhỏ: "Hôm con sốt, bố *thức quạt cho con cả đêm*, rồi sáng vẫn đi làm." Trong chậu, cái đuôi khẽ động đậy. ~BAT-184@6
+ trung | BO.Xúc_động_mím_môi@-.4 ME.long@.4 =423@0,-.4/1*.8^lo^tinh | Bố nhìn mẹ: "Mẹ nó toàn ăn *cái đầu cá*, bảo là thích. Mười năm rồi, anh biết là không phải." Cá vọt lên khỏi chậu.
+ trung | ONG.long.gio@-.4 BA.nguong.che@.4 | Ông nội hắng giọng: "Bà nó cằn nhằn tôi suốt. Nhưng sáng nào cũng *pha sẵn ấm trà*, đặt đúng chỗ tôi với tay tới." Bà quay đi, lau mãi một cái bát sạch.
+ trung | ME.long.Xoa_đầu@.35 BI.vui@-.2 | Mẹ xoa đầu Bi: "Bi lau bàn bằng con Mướp. Nhưng mà *không ai nhờ, Bi tự lau*." Bi sụt sịt: "Chị Bông giấu bánh... là để dành cho em."
+ rong! | =423@0,-.5/1.5*1.1^lo^tinh =440@0,-.45/2.5*.55^lo^tinh BO.cuoi.gio@-.8 BONG.cuoi.nhao@.3,.1 BI.cuoi.nhao@.85 | *VÈO!* Cá phóng một mạch qua cửa sổ. Ông Táo ngồi trên lưng, ôm mũ hét: "*Từ từ thôi! Tôi già rồi!*" ~BAT-155@.2 !!BAY RỒI!
+BBC-160 trung | =423@.1,-.6/1.5*.8^lo^tinh =440@.1,-.56/2.28*.42^lo^tinh BONG.vui.vay@-.6 | Năm giờ năm mươi chín, cá nhà tớ lọt qua khe cổng trời. Đi sau cùng, *mà bay cao nhất đàn*.
+# lat
+BBC-015 trung | =440@.35,-.1*1.2^tinh BA.ha.giat@-.4 | Mười phút sau, có tiếng gõ nắp nồi. Ông Táo quay lại. Ông gãi râu: "Tôi nộp sớ rồi. Mà... nhà mình *tối nay có chè đúng không*?"
+# ket
+BBC-014 rong | ONG.cuoi@-.95 BA.vui.dua@-.5,-.4 =440@0,.1*1^tinh BO.cuoi@.5,-.4 BI.cuoi.nhao@.95 | Tối đó, ông Táo ăn ba bát chè. Trước khi đi, ông dặn: "Sang năm đừng đợi hai ba tháng Chạp mới kể. *Kể hằng ngày cho cá nó khỏe.*"
+# chao
+BBC-015 can | BONG.cuoi.vay | Thả cá thì nhớ *thả cá thôi, đừng thả túi ni lông* nhé. Còn điều tốt thì cứ nói luôn hôm nay đi! Bông chào bạn!
