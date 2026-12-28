@@ -1,6 +1,6 @@
 # Các tập Bông Đại Tỷ (mùa 1: 1–100, mùa 2: từ 101)
 
-Đã dựng xong **100/120** tập có trong bảng ý tưởng. Mỗi thư mục `tap-xxx/` có `kich-ban.txt` (kịch bản), `phu-de.srt` (phụ đề), `anh-bia.jpg` (ảnh bìa), `seo.json` (tiêu đề, mô tả, từ khóa, hashtag, bình luận ghim).
+Đã dựng xong **100/200** tập có trong bảng ý tưởng. Mỗi thư mục `tap-xxx/` có `kich-ban.txt` (kịch bản), `phu-de.srt` (phụ đề), `anh-bia.jpg` (ảnh bìa), `seo.json` (tiêu đề, mô tả, từ khóa, hashtag, bình luận ghim).
 
 File MP4 không nằm trong repo vì nặng (mỗi tập khoảng 45–60 MB); chủ kênh nhận trực tiếp. Mất thì dựng lại từ kịch bản, xem `xuong/README.md`.
 
@@ -128,3 +128,83 @@ Giọng, nhạc và tiếng mới chỉ được máy kiểm (đo độ to, đ�
 | [118](tap-118/) | Mở Cửa Đầu Tiên, Cả Đàn Vịt Theo Tớ Đi Học! · Bông Đại Tỷ |  |  |
 | [119](tap-119/) | Muốn Vào Nhà Phải Chọn Ô Có Đèn Đỏ! · Bông Đại Tỷ |  |  |
 | [120](tap-120/) | Ở Chợ Này, Người Bán Xin Giảm Giá! · Bông Đại Tỷ |  |  |
+| [121](tap-121/) | Nếu sét nướng bánh mì, mùa giông thành tiệm bánh |  |  |
+| [122](tap-122/) | Diều chỉ bay khi cả đội thổi cùng lúc |  |  |
+| [123](tap-123/) | Sờ con voi nói sai, voi biến thành cái quạt |  |  |
+| [124](tap-124/) | Ngày lễ, đĩa bay xếp hàng gửi xe ngõ tớ |  |  |
+| [125](tap-125/) | Ngủ nướng quá 6 giờ, giường gập đôi |  |  |
+| [126](tap-126/) | Nếu người có ba quả tim như bạch tuộc |  |  |
+| [127](tap-127/) | Mặc áo phản quang, lời trêu bật ngược |  |  |
+| [128](tap-128/) | Đĩa bánh flan lắc, cả nhà rung theo |  |  |
+| [129](tap-129/) | Tiết Sinh, con ếch trong sách nhảy ra |  |  |
+| [130](tap-130/) | Con chuột hamster phát điện cả xóm |  |  |
+| [131](tap-131/) | Nếu cây mọc nhanh như tre, phố thành rừng |  |  |
+| [132](tap-132/) | Gõ sai một chữ, đồ thật đổi theo |  |  |
+| [133](tap-133/) | Ai góp ý, tấm thiệp tặng mẹ đổi hình |  |  |
+| [134](tap-134/) | Vỉa hè phố tớ có làn cao tốc |  |  |
+| [135](tap-135/) | Con tò he tớ nặn đi thi thay tớ |  |  |
+| [136](tap-136/) | Nếu "con nhà người ta" chuyển đến cạnh nhà |  |  |
+| [137](tap-137/) | Hố đen nhà tớ hút mọi thứ trừ bụi |  |  |
+| [138](tap-138/) | Cài lệch một cúc, cả ngày lệch theo |  |  |
+| [139](tap-139/) | Bấm điều hòa 16 độ, phòng thành Bắc Cực |  |  |
+| [140](tap-140/) | Há miệng to bao nhiêu, quán bưng ra bấy nhiêu |  |  |
+| [141](tap-141/) | Nếu hạt gạo to bằng quả bưởi |  |  |
+| [142](tap-142/) | Lau bảng một cái, lớp có tuyết rơi |  |  |
+| [143](tap-143/) | Con ốc sên bò qua, cả nhà chậm như phim |  |  |
+| [144](tap-144/) | App bảo rẽ phải, cả con đường rẽ theo |  |  |
+| [145](tap-145/) | Bùng binh phố tớ là cái mâm xoay |  |  |
+| [146](tap-146/) | Nếu tin nhắn phải đi bộ đến người nhận |  |  |
+| [147](tap-147/) | Dẫn điểm càng nhiều, sân càng nặng |  |  |
+| [148](tap-148/) | Nhìn qua cái ống, cả bầu trời nhỏ lại |  |  |
+| [149](tap-149/) | Nối sao thành hình, đồ rơi xuống thật |  |  |
+| [150](tap-150/) | Đội mũ lưỡi trai, che nắng cả phố |  |  |
+| [151](tap-151/) | Nếu tiếng Việt mất hết dấu thì sao? |  |  |
+| [152](tap-152/) | Ông đeo kính lão, chữ to tràn nhà |  |  |
+| [153](tap-153/) | Cuối năm, ngăn bàn trả đồ 10 năm trước |  |  |
+| [154](tap-154/) | Món chín tự hô tên, bánh xèo to như sấm |  |  |
+| [155](tap-155/) | Mèo ngồi vào hộp, hộp to bằng nhà |  |  |
+| [156](tap-156/) | Nếu giờ ra chơi dài bằng giờ học |  |  |
+| [157](tap-157/) | Bấm máy tính, cam rơi đầy phòng |  |  |
+| [158](tap-158/) | Hàng rong rao đến đâu, đồ rơi đến đó |  |  |
+| [159](tap-159/) | Ném vòng, vòng chỉ bám đồ đang quay |  |  |
+| [160](tap-160/) | Nói khắc nhập, cả phố nối thành dây |  |  |
+| [161](tap-161/) | Nếu ngáp lây sang cả cánh cửa |  |  |
+| [162](tap-162/) | Mẹ khuấy nồi, cả thiên hà quay theo |  |  |
+| [163](tap-163/) | Đồng phục in nhầm cỡ, trùm cả trường |  |  |
+| [164](tap-164/) | Quả dưa chỉ mở khi gõ đúng nhịp |  |  |
+| [165](tap-165/) | Kéo rèm đến đâu, phố sáng đến đó |  |  |
+| [166](tap-166/) | Nếu mưa rơi ngược lên trời |  |  |
+| [167](tap-167/) | Hàng thể dục co lại như lò xo |  |  |
+| [168](tap-168/) | Con chó vẫy đuôi, mát cả nhà |  |  |
+| [169](tap-169/) | Đeo tai nghe chống ồn, em tớ biến mất |  |  |
+| [170](tap-170/) | Ổ gà trên đường có gà thật |  |  |
+| [171](tap-171/) | Nếu muỗi to bằng con gà |  |  |
+| [172](tap-172/) | Quả cầu bay về ai cười to nhất |  |  |
+| [173](tap-173/) | Thổi một hơi, nhà rơm bay mất |  |  |
+| [174](tap-174/) | Thả viên đá, thiên thạch băng rơi xuống ngõ |  |  |
+| [175](tap-175/) | Ngày của Cha, bố lắp tủ thành ô tô |  |  |
+| [176](tap-176/) | Nếu một phút có 100 giây thì sao? |  |  |
+| [177](tap-177/) | Đeo khẩu trang, mùi hiện thành chữ |  |  |
+| [178](tap-178/) | Hút ngụm trà sữa, cả quán mất màu |  |  |
+| [179](tap-179/) | Bóng phải chạm đủ người mới được ghi bàn |  |  |
+| [180](tap-180/) | Cây phượng trường tớ bị trừ điểm thi đua |  |  |
+| [181](tap-181/) | Nếu con người có đuôi |  |  |
+| [182](tap-182/) | Gà ấp quả bóng, nở ra bóng con |  |  |
+| [183](tap-183/) | Gương nhà tớ chậm 5 giây |  |  |
+| [184](tap-184/) | Nói bật quạt, loa bật quả lạc |  |  |
+| [185](tap-185/) | Tưới nhầm nước, cây đa bay lên trời |  |  |
+| [186](tap-186/) | Nếu bầu trời có hai Mặt Trời |  |  |
+| [187](tap-187/) | Cột đèn đi theo tớ về nhà |  |  |
+| [188](tap-188/) | Sân trường tớ có đèn giao thông |  |  |
+| [189](tap-189/) | Ai dậy sớm nhất, mặt trời mọc ở nhà người đó |  |  |
+| [190](tap-190/) | Mặc áo mưa, tiếng ồn trượt khỏi người |  |  |
+| [191](tap-191/) | Nếu cầu vồng đi được |  |  |
+| [192](tap-192/) | Mèo ngủ chỗ nào, chỗ đó thành buổi tối |  |  |
+| [193](tap-193/) | Đồng hồ nhắc đứng dậy, cả phố đứng lên |  |  |
+| [194](tap-194/) | Bánh gối thành cái gối thật |  |  |
+| [195](tap-195/) | Bóc vạch kẻ đường như bóc băng dính |  |  |
+| [196](tap-196/) | Nếu ông bà đi học cùng lớp tớ |  |  |
+| [197](tap-197/) | Ăn được quan, bê không nổi |  |  |
+| [198](tap-198/) | Mưa rào, đồ nhà tớ tự leo lên cao |  |  |
+| [199](tap-199/) | Chạy bộ trên vành đai Sao Thổ |  |  |
+| [200](tap-200/) | Nếu đường phố là cầu trượt |  |  |
