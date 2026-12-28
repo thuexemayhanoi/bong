@@ -1,8 +1,8 @@
 {
  "tap": 110,
- "kenh": "Bống Đến Đây",
+ "kenh": "Bi Đến Rồi",
  "tieu_de": "Em Tớ Ăn Một Bát Cơm, Cao Thêm Một Mét! | Bông Đại Tỷ",
- "mo_ta": "Nghe chuyện Thánh Gióng xong, Bi ăn một bát cơm là cao thêm một mét thật! Ba bát thì đầu thò lên khỏi mái nhà, năm bát thì chim làm tổ trên tóc. Làm sao để Bi nhỏ lại trước giờ đi ngủ?\n\nGiọng đọc trong phim là giọng AI. Hình 3D, nhạc và tiếng động do kênh tự làm.\n\n#Shorts #hoathinh #hoathinh3D #haihuoc #BongDaiTy",
+ "mo_ta": "Nghe chuyện Thánh Gióng xong, Bi ăn một bát cơm là cao thêm một mét thật! Ba bát thì đầu thò lên khỏi mái nhà, năm bát thì chim làm tổ trên tóc. Làm sao để Bi nhỏ lại trước giờ đi ngủ?\n\nBông Đại Tỷ là loạt phim hoạt hình 3D hài trên kênh Bi Đến Rồi: mỗi tập, phố nhà Bông có một chuyện kỳ quặc. Đăng ký kênh Bi Đến Rồi để xem tập tiếp theo nhé!\n\nGiọng đọc trong phim là giọng AI. Hình 3D, nhạc và tiếng động do kênh tự làm.\n\n#BongDaiTy #BiDenRoi #HoatHinh3D #HaiHuoc #Shorts",
  "tu_khoa": [
   "thánh gióng",
   "giỗ tổ hùng vương",
@@ -10,6 +10,7 @@
   "em trai",
   "ăn cơm mau lớn",
   "làng quê",
+  "bi đến rồi",
   "hoạt hình hài",
   "hoạt hình 3D",
   "hoạt hình Việt Nam",
@@ -19,11 +20,11 @@
   "shorts hoạt hình"
  ],
  "hashtag": [
-  "#Shorts",
-  "#hoathinh",
-  "#hoathinh3D",
-  "#haihuoc",
-  "#BongDaiTy"
+  "#BongDaiTy",
+  "#BiDenRoi",
+  "#HoatHinh3D",
+  "#HaiHuoc",
+  "#Shorts"
  ],
  "binh_luan_ghim": "Nếu mỗi bát cơm cao thêm một mét, bạn sẽ dừng ở bát thứ mấy? 🍚",
  "dai_giay": 156.3,
@@ -31,6 +32,9 @@
  "phu_de": "phu-de.srt",
  "anh_bia": "anh-bia.jpg",
  "noi_dung_ai": true,
- "danh_cho_tre_em": null,
- "ghi_chu": "danh_cho_tre_em để trống: chủ kênh tự chọn khi đăng. Nhớ bật nhãn nội dung AI."
+ "danh_cho_tre_em": false,
+ "ghi_chu": "Đăng ở kênh Bi Đến Rồi theo lời chủ kênh 28/12/2026. Không dành cho trẻ em. Bật nhãn nội dung AI.",
+ "handle": "@bidenroi",
+ "lich_dang": "2027-01-07T17:00:00+07:00",
+ "danh_sach_phat": "Bông Đại Tỷ"
 }

@@ -1,14 +1,15 @@
 {
  "tap": 106,
- "kenh": "Bống Đến Đây",
+ "kenh": "Bi Đến Rồi",
  "tieu_de": "Mèo Nhà Tớ Kêu Một Tiếng Là Đồ Rơi! | Bông Đại Tỷ",
- "mo_ta": "Mèo Mướp cứ kêu \"meo\" một tiếng là món đồ gần nó nhất rơi xuống. Cốc rơi, bình hoa rơi, hôm nay đến lượt cái laptop có báo cáo cả tháng của bố! Phải bịt miệng mèo, hay phải hiểu mèo?\n\nGiọng đọc trong phim là giọng AI. Hình 3D, nhạc và tiếng động do kênh tự làm.\n\n#Shorts #hoathinh #hoathinh3D #haihuoc #BongDaiTy",
+ "mo_ta": "Mèo Mướp cứ kêu \"meo\" một tiếng là món đồ gần nó nhất rơi xuống. Cốc rơi, bình hoa rơi, hôm nay đến lượt cái laptop có báo cáo cả tháng của bố! Phải bịt miệng mèo, hay phải hiểu mèo?\n\nBông Đại Tỷ là loạt phim hoạt hình 3D hài trên kênh Bi Đến Rồi: mỗi tập, phố nhà Bông có một chuyện kỳ quặc. Đăng ký kênh Bi Đến Rồi để xem tập tiếp theo nhé!\n\nGiọng đọc trong phim là giọng AI. Hình 3D, nhạc và tiếng động do kênh tự làm.\n\n#BongDaiTy #BiDenRoi #HoatHinh3D #HaiHuoc #Shorts",
  "tu_khoa": [
   "mèo mướp",
   "mèo phá đồ",
   "mèo kêu meo meo",
   "laptop của bố",
   "thú cưng hài hước",
+  "bi đến rồi",
   "hoạt hình hài",
   "hoạt hình 3D",
   "hoạt hình Việt Nam",
@@ -18,11 +19,11 @@
   "shorts hoạt hình"
  ],
  "hashtag": [
-  "#Shorts",
-  "#hoathinh",
-  "#hoathinh3D",
-  "#haihuoc",
-  "#BongDaiTy"
+  "#BongDaiTy",
+  "#BiDenRoi",
+  "#HoatHinh3D",
+  "#HaiHuoc",
+  "#Shorts"
  ],
  "binh_luan_ghim": "Mèo nhà bạn đã làm rơi món gì đắt nhất? Kể Bông nghe cho đỡ tủi! 🐱",
  "dai_giay": 158.5,
@@ -30,6 +31,9 @@
  "phu_de": "phu-de.srt",
  "anh_bia": "anh-bia.jpg",
  "noi_dung_ai": true,
- "danh_cho_tre_em": null,
- "ghi_chu": "danh_cho_tre_em để trống: chủ kênh tự chọn khi đăng. Nhớ bật nhãn nội dung AI."
+ "danh_cho_tre_em": false,
+ "ghi_chu": "Đăng ở kênh Bi Đến Rồi theo lời chủ kênh 28/12/2026. Không dành cho trẻ em. Bật nhãn nội dung AI.",
+ "handle": "@bidenroi",
+ "lich_dang": "2027-01-03T17:00:00+07:00",
+ "danh_sach_phat": "Bông Đại Tỷ"
 }

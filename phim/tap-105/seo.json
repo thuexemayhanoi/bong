@@ -1,8 +1,8 @@
 {
  "tap": 105,
- "kenh": "Bống Đến Đây",
+ "kenh": "Bi Đến Rồi",
  "tieu_de": "Nếu Nhà Tớ Mất Trọng Lực, Bố Cao Thêm 5 Cm! | Bông Đại Tỷ",
- "mo_ta": "Nếu nhà bạn mất trọng lực đúng một tuần thì chuyện gì xảy ra? Bông ghi nhật ký từng ngày: cơm bay, nước thành bi, bố trôi ra ban công, và cả nhà cao lên thật! Có kiến thức thật về phi hành gia trong phim.\n\nGiọng đọc trong phim là giọng AI. Hình 3D, nhạc và tiếng động do kênh tự làm.\n\n#Shorts #hoathinh #hoathinh3D #haihuoc #BongDaiTy",
+ "mo_ta": "Nếu nhà bạn mất trọng lực đúng một tuần thì chuyện gì xảy ra? Bông ghi nhật ký từng ngày: cơm bay, nước thành bi, bố trôi ra ban công, và cả nhà cao lên thật! Có kiến thức thật về phi hành gia trong phim.\n\nBông Đại Tỷ là loạt phim hoạt hình 3D hài trên kênh Bi Đến Rồi: mỗi tập, phố nhà Bông có một chuyện kỳ quặc. Đăng ký kênh Bi Đến Rồi để xem tập tiếp theo nhé!\n\nGiọng đọc trong phim là giọng AI. Hình 3D, nhạc và tiếng động do kênh tự làm.\n\n#BongDaiTy #BiDenRoi #HoatHinh3D #HaiHuoc #Shorts",
  "tu_khoa": [
   "nếu thì",
   "mất trọng lực",
@@ -11,6 +11,7 @@
   "khoa học vui",
   "trạm vũ trụ",
   "kiến thức cho học sinh",
+  "bi đến rồi",
   "hoạt hình hài",
   "hoạt hình 3D",
   "hoạt hình Việt Nam",
@@ -20,11 +21,11 @@
   "shorts hoạt hình"
  ],
  "hashtag": [
-  "#Shorts",
-  "#hoathinh",
-  "#hoathinh3D",
-  "#haihuoc",
-  "#BongDaiTy"
+  "#BongDaiTy",
+  "#BiDenRoi",
+  "#HoatHinh3D",
+  "#HaiHuoc",
+  "#Shorts"
  ],
  "binh_luan_ghim": "Nếu được cao thêm đúng một tuần, bạn muốn cao thêm bao nhiêu? 📏",
  "dai_giay": 155.3,
@@ -32,6 +33,9 @@
  "phu_de": "phu-de.srt",
  "anh_bia": "anh-bia.jpg",
  "noi_dung_ai": true,
- "danh_cho_tre_em": null,
- "ghi_chu": "danh_cho_tre_em để trống: chủ kênh tự chọn khi đăng. Nhớ bật nhãn nội dung AI."
+ "danh_cho_tre_em": false,
+ "ghi_chu": "Đăng ở kênh Bi Đến Rồi theo lời chủ kênh 28/12/2026. Không dành cho trẻ em. Bật nhãn nội dung AI.",
+ "handle": "@bidenroi",
+ "lich_dang": "2027-01-02T17:00:00+07:00",
+ "danh_sach_phat": "Bông Đại Tỷ"
 }

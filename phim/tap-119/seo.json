@@ -1,8 +1,8 @@
 {
  "tap": 119,
- "kenh": "Bống Đến Đây",
+ "kenh": "Bi Đến Rồi",
  "tieu_de": "Muốn Vào Nhà Phải Chọn Ô Có Đèn Đỏ! | Bông Đại Tỷ",
- "mo_ta": "Bố lắp cánh cửa thông minh, ai muốn vào cũng phải chứng minh mình không phải người máy. Bố chọn sai ba lần, bà ngoại chọn thiếu một góc, cả nhà ngồi ngoài ngõ, còn robot hút bụi thì ra vào thoải mái!\n\nGiọng đọc trong phim là giọng AI. Hình 3D, nhạc và tiếng động do kênh tự làm.\n\n#Shorts #hoathinh #hoathinh3D #haihuoc #BongDaiTy",
+ "mo_ta": "Bố lắp cánh cửa thông minh, ai muốn vào cũng phải chứng minh mình không phải người máy. Bố chọn sai ba lần, bà ngoại chọn thiếu một góc, cả nhà ngồi ngoài ngõ, còn robot hút bụi thì ra vào thoải mái!\n\nBông Đại Tỷ là loạt phim hoạt hình 3D hài trên kênh Bi Đến Rồi: mỗi tập, phố nhà Bông có một chuyện kỳ quặc. Đăng ký kênh Bi Đến Rồi để xem tập tiếp theo nhé!\n\nGiọng đọc trong phim là giọng AI. Hình 3D, nhạc và tiếng động do kênh tự làm.\n\n#BongDaiTy #BiDenRoi #HoatHinh3D #HaiHuoc #Shorts",
  "tu_khoa": [
   "captcha",
   "chọn ô có đèn đỏ",
@@ -10,6 +10,7 @@
   "robot hút bụi",
   "bà ngoại",
   "công nghệ hài hước",
+  "bi đến rồi",
   "hoạt hình hài",
   "hoạt hình 3D",
   "hoạt hình Việt Nam",
@@ -19,11 +20,11 @@
   "shorts hoạt hình"
  ],
  "hashtag": [
-  "#Shorts",
-  "#hoathinh",
-  "#hoathinh3D",
-  "#haihuoc",
-  "#BongDaiTy"
+  "#BongDaiTy",
+  "#BiDenRoi",
+  "#HoatHinh3D",
+  "#HaiHuoc",
+  "#Shorts"
  ],
  "binh_luan_ghim": "Cái góc ô có dính một tí xíu đèn đỏ, bạn có bấm chọn không? 🚦",
  "dai_giay": 152.0,
@@ -31,6 +32,9 @@
  "phu_de": "phu-de.srt",
  "anh_bia": "anh-bia.jpg",
  "noi_dung_ai": true,
- "danh_cho_tre_em": null,
- "ghi_chu": "danh_cho_tre_em để trống: chủ kênh tự chọn khi đăng. Nhớ bật nhãn nội dung AI."
+ "danh_cho_tre_em": false,
+ "ghi_chu": "Đăng ở kênh Bi Đến Rồi theo lời chủ kênh 28/12/2026. Không dành cho trẻ em. Bật nhãn nội dung AI.",
+ "handle": "@bidenroi",
+ "lich_dang": "2027-01-16T17:00:00+07:00",
+ "danh_sach_phat": "Bông Đại Tỷ"
 }

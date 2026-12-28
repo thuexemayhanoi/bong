@@ -1,8 +1,8 @@
 {
  "tap": 111,
- "kenh": "Bống Đến Đây",
+ "kenh": "Bi Đến Rồi",
  "tieu_de": "Nếu Một Ngày Dài 243 Ngày Thì Sao? | Bông Đại Tỷ",
- "mo_ta": "Sao Kim tự quay một vòng mất khoảng 243 ngày Trái Đất. Nếu ngày của mình cũng dài như thế: tiết toán hơn bảy ngày, giờ ra chơi hai ngày rưỡi, ngủ dậy tóc dài thêm một khúc! Có kiến thức thật trong phim.\n\nGiọng đọc trong phim là giọng AI. Hình 3D, nhạc và tiếng động do kênh tự làm.\n\n#Shorts #hoathinh #hoathinh3D #haihuoc #BongDaiTy",
+ "mo_ta": "Sao Kim tự quay một vòng mất khoảng 243 ngày Trái Đất. Nếu ngày của mình cũng dài như thế: tiết toán hơn bảy ngày, giờ ra chơi hai ngày rưỡi, ngủ dậy tóc dài thêm một khúc! Có kiến thức thật trong phim.\n\nBông Đại Tỷ là loạt phim hoạt hình 3D hài trên kênh Bi Đến Rồi: mỗi tập, phố nhà Bông có một chuyện kỳ quặc. Đăng ký kênh Bi Đến Rồi để xem tập tiếp theo nhé!\n\nGiọng đọc trong phim là giọng AI. Hình 3D, nhạc và tiếng động do kênh tự làm.\n\n#BongDaiTy #BiDenRoi #HoatHinh3D #HaiHuoc #Shorts",
  "tu_khoa": [
   "nếu thì",
   "sao kim",
@@ -11,6 +11,7 @@
   "hệ mặt trời",
   "thời gian",
   "kiến thức cho học sinh",
+  "bi đến rồi",
   "hoạt hình hài",
   "hoạt hình 3D",
   "hoạt hình Việt Nam",
@@ -20,11 +21,11 @@
   "shorts hoạt hình"
  ],
  "hashtag": [
-  "#Shorts",
-  "#hoathinh",
-  "#hoathinh3D",
-  "#haihuoc",
-  "#BongDaiTy"
+  "#BongDaiTy",
+  "#BiDenRoi",
+  "#HoatHinh3D",
+  "#HaiHuoc",
+  "#Shorts"
  ],
  "binh_luan_ghim": "Nếu một ngày dài 243 ngày, bạn muốn kéo dài giờ nào nhất? ⏰",
  "dai_giay": 152.2,
@@ -32,6 +33,9 @@
  "phu_de": "phu-de.srt",
  "anh_bia": "anh-bia.jpg",
  "noi_dung_ai": true,
- "danh_cho_tre_em": null,
- "ghi_chu": "danh_cho_tre_em để trống: chủ kênh tự chọn khi đăng. Nhớ bật nhãn nội dung AI."
+ "danh_cho_tre_em": false,
+ "ghi_chu": "Đăng ở kênh Bi Đến Rồi theo lời chủ kênh 28/12/2026. Không dành cho trẻ em. Bật nhãn nội dung AI.",
+ "handle": "@bidenroi",
+ "lich_dang": "2027-01-08T17:00:00+07:00",
+ "danh_sach_phat": "Bông Đại Tỷ"
 }

@@ -1,8 +1,8 @@
 {
  "tap": 117,
- "kenh": "Bống Đến Đây",
+ "kenh": "Bi Đến Rồi",
  "tieu_de": "Thầy Nói \"Trật Tự\", Mây Cũng Xếp Hàng! | Bông Đại Tỷ",
- "mo_ta": "Mỗi lần thầy Nghiêm nói \"trật tự\", không chỉ học sinh mà mọi thứ đều xếp thành hàng: giày dép, ghế đá, xe máy, chim, cả mây trên trời! Nghe thì gọn gàng, cho tới khi hạt cơm cũng đứng xếp hàng chờ vào miệng.\n\nGiọng đọc trong phim là giọng AI. Hình 3D, nhạc và tiếng động do kênh tự làm.\n\n#Shorts #hoathinh #hoathinh3D #haihuoc #BongDaiTy",
+ "mo_ta": "Mỗi lần thầy Nghiêm nói \"trật tự\", không chỉ học sinh mà mọi thứ đều xếp thành hàng: giày dép, ghế đá, xe máy, chim, cả mây trên trời! Nghe thì gọn gàng, cho tới khi hạt cơm cũng đứng xếp hàng chờ vào miệng.\n\nBông Đại Tỷ là loạt phim hoạt hình 3D hài trên kênh Bi Đến Rồi: mỗi tập, phố nhà Bông có một chuyện kỳ quặc. Đăng ký kênh Bi Đến Rồi để xem tập tiếp theo nhé!\n\nGiọng đọc trong phim là giọng AI. Hình 3D, nhạc và tiếng động do kênh tự làm.\n\n#BongDaiTy #BiDenRoi #HoatHinh3D #HaiHuoc #Shorts",
  "tu_khoa": [
   "trật tự",
   "thầy giáo nghiêm khắc",
@@ -10,6 +10,7 @@
   "lớp học",
   "giờ ra chơi",
   "chuyện học đường hài hước",
+  "bi đến rồi",
   "hoạt hình hài",
   "hoạt hình 3D",
   "hoạt hình Việt Nam",
@@ -19,11 +20,11 @@
   "shorts hoạt hình"
  ],
  "hashtag": [
-  "#Shorts",
-  "#hoathinh",
-  "#hoathinh3D",
-  "#haihuoc",
-  "#BongDaiTy"
+  "#BongDaiTy",
+  "#BiDenRoi",
+  "#HoatHinh3D",
+  "#HaiHuoc",
+  "#Shorts"
  ],
  "binh_luan_ghim": "Trong cặp của bạn, thứ gì chắc chắn không bao giờ chịu xếp hàng? 🎒",
  "dai_giay": 157.0,
@@ -31,6 +32,9 @@
  "phu_de": "phu-de.srt",
  "anh_bia": "anh-bia.jpg",
  "noi_dung_ai": true,
- "danh_cho_tre_em": null,
- "ghi_chu": "danh_cho_tre_em để trống: chủ kênh tự chọn khi đăng. Nhớ bật nhãn nội dung AI."
+ "danh_cho_tre_em": false,
+ "ghi_chu": "Đăng ở kênh Bi Đến Rồi theo lời chủ kênh 28/12/2026. Không dành cho trẻ em. Bật nhãn nội dung AI.",
+ "handle": "@bidenroi",
+ "lich_dang": "2027-01-14T17:00:00+07:00",
+ "danh_sach_phat": "Bông Đại Tỷ"
 }

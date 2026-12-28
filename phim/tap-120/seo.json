@@ -1,8 +1,8 @@
 {
  "tap": 120,
- "kenh": "Bống Đến Đây",
+ "kenh": "Bi Đến Rồi",
  "tieu_de": "Ở Chợ Này, Người Bán Xin Giảm Giá! | Bông Đại Tỷ",
- "mo_ta": "Mẹ Bông là cao thủ mặc cả, nhưng ở khu chợ này mọi thứ ngược đời: người bán năn nỉ xin bớt, người mua nhất định đòi trả thêm. Một mớ rau lên tới ba triệu mà vẫn chưa ai chịu thua!\n\nGiọng đọc trong phim là giọng AI. Hình 3D, nhạc và tiếng động do kênh tự làm.\n\n#Shorts #hoathinh #hoathinh3D #haihuoc #BongDaiTy",
+ "mo_ta": "Mẹ Bông là cao thủ mặc cả, nhưng ở khu chợ này mọi thứ ngược đời: người bán năn nỉ xin bớt, người mua nhất định đòi trả thêm. Một mớ rau lên tới ba triệu mà vẫn chưa ai chịu thua!\n\nBông Đại Tỷ là loạt phim hoạt hình 3D hài trên kênh Bi Đến Rồi: mỗi tập, phố nhà Bông có một chuyện kỳ quặc. Đăng ký kênh Bi Đến Rồi để xem tập tiếp theo nhé!\n\nGiọng đọc trong phim là giọng AI. Hình 3D, nhạc và tiếng động do kênh tự làm.\n\n#BongDaiTy #BiDenRoi #HoatHinh3D #HaiHuoc #Shorts",
  "tu_khoa": [
   "mặc cả",
   "đi chợ",
@@ -12,6 +12,7 @@
   "mớ rau",
   "giá đúng",
   "hài hước",
+  "bi đến rồi",
   "hoạt hình hài",
   "hoạt hình 3D",
   "hoạt hình Việt Nam",
@@ -21,11 +22,11 @@
   "shorts hoạt hình"
  ],
  "hashtag": [
-  "#Shorts",
-  "#hoathinh",
-  "#hoathinh3D",
-  "#haihuoc",
-  "#BongDaiTy"
+  "#BongDaiTy",
+  "#BiDenRoi",
+  "#HoatHinh3D",
+  "#HaiHuoc",
+  "#Shorts"
  ],
  "binh_luan_ghim": "Nhà bạn ai là cao thủ mặc cả số một? Kể chiến tích đi! 🥬",
  "dai_giay": 155.2,
@@ -33,6 +34,9 @@
  "phu_de": "phu-de.srt",
  "anh_bia": "anh-bia.jpg",
  "noi_dung_ai": true,
- "danh_cho_tre_em": null,
- "ghi_chu": "danh_cho_tre_em để trống: chủ kênh tự chọn khi đăng. Nhớ bật nhãn nội dung AI."
+ "danh_cho_tre_em": false,
+ "ghi_chu": "Đăng ở kênh Bi Đến Rồi theo lời chủ kênh 28/12/2026. Không dành cho trẻ em. Bật nhãn nội dung AI.",
+ "handle": "@bidenroi",
+ "lich_dang": "2027-01-17T17:00:00+07:00",
+ "danh_sach_phat": "Bông Đại Tỷ"
 }
