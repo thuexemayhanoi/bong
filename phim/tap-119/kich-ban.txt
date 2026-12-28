@@ -1,0 +1,48 @@
+tieude: Muốn Vào Nhà Phải Chọn Ô Có Đèn Đỏ! | Bông Đại Tỷ
+tap: 119
+do: BONG=010
+mota: Bố lắp cánh cửa thông minh, ai muốn vào cũng phải chứng minh mình không phải người máy. Bố chọn sai ba lần, bà ngoại chọn thiếu một góc, cả nhà ngồi ngoài ngõ, còn robot hút bụi thì ra vào thoải mái!
+tukhoa: captcha, chọn ô có đèn đỏ, nhà thông minh, robot hút bụi, bà ngoại, công nghệ hài hước
+ghim: Cái góc ô có dính một tí xíu đèn đỏ, bạn có bấm chọn không? 🚦
+bia: BẠN CÓ PHẢI/NGƯỜI MÁY?
+bia_canh: 1
+# mo
+BBC-018 trung | =367@.35,-.4*1^tinh BONG.meu.keo@-.55 | "Xin chào. Vui lòng chứng minh bạn *không phải người máy*." Trời ơi, tớ chỉ muốn vào nhà đi vệ sinh! !!NHÀ TỚ MÀ!
+ can! | BONG.gian.gio =367@.55,-.5 | "Chọn tất cả các ô có *đèn đỏ*." Rồi. Ô này. Ô này. Còn cái ô kia nó dính có một tí tẹo cái cột đèn... có tính không vậy?
+ trung | =367@0,-.2*1 | "*Sai rồi.* Mời bạn thử lại sau một phút." ~BAT-051@.2
+# vd
+BBC-014 trung | BO.hao.gio =233@.6,-.2^tinh | Tớ là Bông, và tất cả là tại bố. Hôm qua bố đi hội chợ công nghệ, vác về một *cánh cửa thông minh*: "Trộm robot tới cũng chịu nhé!"
+ can | ME.nghi.hong | Mẹ hỏi: "Thế từ trước tới giờ, nhà mình bị *mấy con robot* vào trộm rồi anh?" Bố bảo, phòng xa.
+BBC-018 trung | BI.cuoi.gio =367@.55,-.4*1^tinh | Lần đầu cũng vui. Bi bấm chọn ô có mèo, *ting*, cửa mở. Bi đi ra đi vào mười bảy lần để được cửa khen "Bạn đúng là con người". ~BAT-048@3
+ can | BONG.vui.nghieng | Vui được đúng một buổi sáng. Vì từ trưa, cánh cửa bắt đầu *tự nâng độ khó*.
+# rac
+BBC-018 trung | ME.so.gio =369@.5,-.3*.9^tinh | Mẹ đi chợ về, tay xách nách mang, cá đang nhảy trong túi. Cửa bảo: "Chọn các ô có *cầu vượt*." Mẹ chọn. "Còn sót một góc lan can ạ." ~BAT-051@5
+ can | N30.roi.gai | Chú giao hàng đứng trước cửa hai mươi phút: "Em ơi, cái đốm đen này là xe đạp hay là... *con ruồi đậu trên màn hình*?" Là con ruồi chú ạ.
+ trung | BO.hao.gio =367@.55,-.4*1^tinh | Bố đi làm về, cười khẩy: "Tránh ra, dân công nghệ đây!" Bố bấm nhanh như gió. "*Bạn bấm nhanh quá. Chỉ người máy mới bấm nhanh thế.*" ~BAT-051@5
+ can | BO.Cười_gượng_méo_miệng | Bố bấm chậm lại. "Bạn bấm chậm quá. *Đang chờ lệnh từ máy chủ à?*" Bố sai ba lần. Cửa in ra tờ giấy: "Kính gửi: Người máy." !!BỐ LÀ NGƯỜI MÁY!
+ trung! | =370@-.4,.2*1.5^truot=1^tinh =367@.5,-.5*1 | Đúng lúc đó, cửa mở toang. *Con robot hút bụi* trong nhà đi ra. Hút một vòng sân. Đi vào. Cửa còn nói: "Chào em, vất vả quá!" ~BAT-076@.4 ~BAT-048@5
+ can! | BO.gian.gio | "Sao nó được vào?!" "Vì bạn ấy *thành thật*. Bạn ấy khai luôn mình là người máy."
+ trung | N75.vui.gio =369@.55,-.3*.9^tinh | Bác Ba sang hỏi vay cái thang, cũng bị hỏi. Bác chọn đúng hết! Cửa bảo: "Giỏi quá. *Nhưng bác không phải người nhà này.*"
+ can | BI.hao.gio | Bi nghĩ ra kế: chui qua lỗ mèo. Đầu Bi vào được. Vai Bi thì không. Bi nằm kẹt ở đó, bình thản nói vọng ra: "*Em thấy phòng khách nhà mình rồi!*"
+# nguy
+BBC-018 rong | ME.chan.nga@-.8 BO.chan.nga@-.2,-.3 BI.meu.Ngồi_bệt_ôm_gối@.35 BONG.chan.nga@.9,-.2 | Sáu giờ tối. Cả nhà ngồi ngoài sân, như đang đi cắm trại mà quên mang lều. Muỗi *thì không cần chứng minh gì cả*, muỗi vào thẳng.
+ can! | ME.ha.giat | Bỗng mẹ bật dậy: "Chết rồi! *Nồi thịt kho!* Mẹ đang để trên bếp!" Từ khe cửa bắt đầu có mùi... hơi cháy. ~BAT-207@4:-8 !!NỒI THỊT KHO!
+ trung | BAN.vui.vay@-.4 BONG.so.chay@.4 | Cũng đúng lúc ấy, bà ngoại lên chơi. Bà tám mươi tuổi, *đọc báo còn phải soi kính lúp*. Thôi xong, hết hy vọng!
+# nghi
+BBC-018 can | BONG.suy | Khoan. Nó hỏi đèn, hỏi cầu, hỏi xe. Mấy cái đó thì *máy học thuộc được hết*. Vậy có gì mà chỉ người nhà mới biết, còn máy thì chịu?
+ can | BONG.long.chi BAN.vui@.7,-.3 | Tớ quay sang nhìn bà. Bà đang sờ cánh cửa, *mỉm cười một mình*. !!BÀ BIẾT GÌ ĐÓ!
+# giai
+ trung | BAN.nghi.nghieng =367@.5,-.35*1^tinh | "Chọn các ô có đèn đỏ." Bà lắc đầu: "Bà không thấy rõ con ạ. Nhưng *bà biết con*. Con là cái cửa gỗ cũ, người ta sơn lại, gắn thêm cái màn hình."
+ can | BAN.vui.Há_miệng_nói | "Hồi mẹ con Bông còn bé, hễ trời mưa là con kêu *cót két*. Phải nâng con lên một tí, rồi mới đẩy. Đẩy mạnh là con dỗi."
+ trung | =367@0,-.2*1^run^tinh | Màn hình nhấp nháy. Lâu lắm. Rồi chữ hiện ra, run run: "...*Nâng một tí.* Đúng rồi ạ. Lâu lắm rồi không ai nhớ." ~BAT-182@1
+ rong! | =367@.75,-.5*1 BAN.cuoi.day@.1 ME.ha.chay@-.45,-.2 BI.cuoi.nhao@-.95 *5@.6,-.3/1.2*1.5 | Bà nâng lên một tí. *Cót két...* Cửa mở! Cả nhà ùa vào! Mẹ phóng thẳng tới bếp! ~BAT-047@2 ~BAT-065@4
+BBC-049 trung | ME.Nhẹ_nhõm_thở_phào^cam=072 BO.Tham_ăn_thèm_thuồng@.6 | Nồi thịt cháy cạnh đúng một bên. Bà nếm: "Cháy cạnh mới ngon!" Bố ăn bốn bát cơm. *Người máy mà ăn khỏe thế* thì cũng hiếm.
+BBC-018 can | BONG.vui.gio =367@.55,-.4 | Bố chỉnh lại câu hỏi của cửa. Giờ nó chỉ hỏi một câu thôi: "*Hôm nay của bạn thế nào?*" Trả lời xong thì cửa mở.
+ can | BONG.hao | Có hôm tớ đứng ngoài cửa kể tới *nửa tiếng*. Cửa nghe hết. Cửa còn hỏi lại nữa cơ.
+# lat
+BBC-018 trung toi=.35 | =368@.4,-.4*1^tinh %1@-.4,.1*1.4 | Đêm khuya, Mướp đi chơi về. Màn hình sáng lên. Lần này là một câu hoàn toàn mới: "*Bạn có phải là mèo không?*" ~BAT-048@4
+ can toi=.3 | %1@0*1.6 | Mướp nhìn màn hình. Màn hình nhìn Mướp. Mướp không chọn ô nào hết. Nó thong thả quay sang chậu hoa của mẹ... giơ một chân lên...
+# ket
+ trung! toi=.3 | =224@.3,.1^roi*1.3^tinh %1@-.35*1.4 | *Choang!* ... "*Xác nhận: đúng là mèo.* Mời vào." ~TT-129@.3:-6 ~BAT-048@3 !!CHUẨN MÈO!
+# chao
+BBC-018 can | BONG.cuoi.vay | Chọn tất cả các ô có *bạn đáng yêu*: ô nào cũng có bạn hết! Tạm biệt nhé!

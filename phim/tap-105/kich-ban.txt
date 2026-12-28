@@ -1,0 +1,48 @@
+tieude: Nếu Nhà Tớ Mất Trọng Lực, Bố Cao Thêm 5 Cm! | Bông Đại Tỷ
+tap: 105
+do: BONG=005
+mota: Nếu nhà bạn mất trọng lực đúng một tuần thì chuyện gì xảy ra? Bông ghi nhật ký từng ngày: cơm bay, nước thành bi, bố trôi ra ban công, và cả nhà cao lên thật! Có kiến thức thật về phi hành gia trong phim.
+tukhoa: nếu thì, mất trọng lực, phi hành gia, cao thêm, khoa học vui, trạm vũ trụ, kiến thức cho học sinh
+ghim: Nếu được cao thêm đúng một tuần, bạn muốn cao thêm bao nhiêu? 📏
+bia: NẾU MẤT/TRỌNG LỰC?
+bia_canh: 1
+# mo
+BBC-046 trung | BONG.ha.Lơ_lửng_bơi_trong_không_khí@-.4 =179@.5,-.5/1*.7^xoay=.8^tinh | Nếu sáng mai bạn mở mắt, thấy *cái giường ở dưới, còn mình ở trên trần*, thì bạn làm gì đầu tiên? !!NẾU MẤT TRỌNG LỰC?
+ can | BONG.nguong.gai | Tớ thì cộc đầu. Đấy là việc *đầu tiên* tớ làm.
+ trung | BI.cuoi.Lơ_lửng_bơi_trong_không_khí^lo BONG.vui.vay | Hôm nay Bông với Bi thử tưởng tượng: nếu nhà mình mất trọng lực *đúng một tuần*, thì chuyện gì sẽ xảy ra? Bắt đầu nào!
+# vd
+BBC-051 trung | BI.cuoi.Lơ_lửng_bơi_trong_không_khí@-.3 =308@.45,-.3/1^xoay=1 | *Thứ hai.* Bi thích mê. Nó đạp nhẹ vào tường một cái, bay thẳng từ phòng ngủ sang bếp. Quên mất là chưa có phanh. ~BAT-028@4 ~BAT-031@7
+BBC-015 trung | ME.gian.gio =072@.55,-.3/1.3*.9^xoay=1 =018@-.55,.1/1.5^xoay=2 | Mẹ nấu bữa sáng. Mẹ đập quả trứng. Lòng đỏ *bay ra cửa sổ chào hàng xóm*. Mẹ đuổi theo bằng cái vợt cầu lông.
+BBC-049 rong | BO.ha.Ăn_bằng_đũa@-.6 BI.Tham_ăn_thèm_thuồng.gio@.6 =035@-.2,.2/1.5*2 =035@.15,.1/1.8*2 =035@0,.3/1.2*2 | *Thứ ba.* Ăn cơm. Bố xới một bát, cả bát tản ra thành đàn, bay lượn quanh đèn. Muốn ăn thì phải *há miệng rượt theo từng hạt*.
+ can | BONG.hao.gio =383@.6,.2/.7*1.1^tinh | Đừng hoảng! Tớ đổi hết cơm bát thành *cơm nắm*. Dính vào nhau thì không hạt nào đi lạc được. Trên trạm vũ trụ, người ta cũng chọn món dính với món gói kín đấy!
+BBC-093 trung | BI.ha.gio =391@.5,0/.75^tinh^xoay=1 =358@.2,.4/1.45*.7^xoay=2 | *Thứ tư.* Tắm. Mở vòi ra, nước không chảy xuống, mà đọng thành *quả cầu run rẩy như thạch*. Bi chui đầu vào, rồi chui ra với bộ râu bằng nước.
+BBC-016 trung | BONG.nghi.viet^cam=002 BI.Lơ_lửng_bơi_trong_không_khí.vui | Làm bài tập thì khổ lắm. Bút bi *không ra mực*, vì mực chẳng biết chảy xuống đâu. Bi nói với cô là vở của em... bay mất rồi. Lần đầu tiên nó nói thật.
+# rac
+BBC-014 can! | BO.ha.gio =384@.6,-.1*1.02^tinh | *Thứ năm.* Bố đứng vào cái thước đo, rồi hét lên: "Cả nhà ơi! Bố... *cao thêm năm phân*!" ~BAT-065@4:-4 !!CAO LÊN THẬT!
+ trung | BO.hao.cat ME.nghi.hong | Bố không bịa đâu. Phi hành gia sống ngoài vũ trụ có thể *cao thêm tới ba phần trăm*! Bố cao mét bảy, nhân lên, đúng là năm phân.
+ can | BONG.hao.chi =392@.6,.1/.35^tinh | Vì bình thường, trọng lực ép xương sống mình lại, như *cái lò xo bị ngồi lên*. Không ai ngồi nữa, thì lò xo giãn ra!
+ trung | BI.long.Đếm_ngón_tay BONG.cuoi | Bi đo xong, sướng run người: "Em lùn nhất nhà, mà giờ em... *vẫn lùn nhất nhà*. Ơ?" Thì cả nhà cùng cao mà em!
+BBC-021 trung! | BO.so.Lơ_lửng_bơi_trong_không_khí^lo^truot=1.1@-.3 ME.ha.keo@-.7 | *Thứ sáu.* Bố mải khoe chiều cao với hàng xóm. Một cơn gió nhẹ thổi qua. Và bố... *trôi ra ngoài ban công*! ~TT-081@3:-6 !!BỐ BAY MẤT!
+# nguy
+BBC-160 trung | BO.meu.Lơ_lửng_bơi_trong_không_khí^lo^nang | Bố bay qua nóc nhà, qua cột ăng ten: "Bông ơi! *Nhìn từ đây nhà mình bé lắm*! Mà con cứu bố đi chứ!"
+BBC-021 can | BONG.so.keo =385@.5,.1/.5^tinh | Dây phơi! Không đủ dài. Chăn! Không đủ chắc. Tớ vớ được cuộn *dây chun nhảy của Bi*, quăng một phát...
+ trung! | BO.cuoi.Trượt_dài^truot=-.2@1.2/.6 BONG.hao.keo@-.7 | Móc trúng thắt lưng bố! Tớ buông tay. *Bưng!* Bố bay về nhanh như cái ná bật ngược! ~BAT-187@.2 ~BAT-029@2
+ can | BONG.vui.hong =385@.5,.1/.45^tinh | Từ đó, ra khỏi cửa là phải *buộc dây chun vào bụng*. Nhà tớ trông như bốn con diều có chân.
+ trung | ME.cuoi.gio BI.vui.keo | Mẹ còn nghĩ ra cách phơi quần áo: *thả ra giữa nhà*, tối vớt vào. Có điều, vớt mãi vẫn thiếu một chiếc tất. Không trọng lực hay có trọng lực, tất vẫn cứ mất một chiếc!
+# buon
+BBC-014 trung | BO.chan.nga ME.chan.nga | *Thứ bảy.* Lạ lắm. Bay mãi, chân chẳng phải làm gì, thế là cả nhà *yếu như sợi bún*. Bố cầm cái điều khiển còn run.
+# nghi
+ can | BONG.suy | Đúng rồi! Phi hành gia trên trạm phải *tập thể dục khoảng hai tiếng mỗi ngày*. Không tập thì cơ teo, xương yếu. Bay sướng thế mà cũng phải trả giá!
+# giai
+BBC-014 rong | BONG.hao.keo@-.75 BI.cuoi.nhao@0,-.35 BO.vui.keo@.75 =385@0,.5/.3 | Tớ lôi dây chun ra làm *phòng tập*. Kéo tay! Đạp chân! Một hai, một hai! Bố thở phì phò: "Bố bay về với hàng xóm đây!"
+ trung | ME.cuoi.keo %1@.5/.8*1.3 | Mẹ tập hăng nhất nhà. Mướp thì không cần tập, nó *ngủ trên trần suốt sáu ngày*, chưa rơi một lần nào.
+ trung | BI.hao.gio BO.cuoi | Tập xong, Bi khoe bắp tay. Bố khoe cái bụng, giờ nó *lơ lửng tròn xoe* như quả bóng bay: "Bụng bố không trọng lực, nên không tính là béo!"
+ can | BONG.vui.Ngoái_lại_nhìn =055@.55/.7*2^tinh | Rồi tối chủ nhật tới. Tớ nhìn đồng hồ. Mười hai giờ kém năm giây. Bốn. Ba. Hai... *Ôm lấy cái gối đi!* ~TT-155@3:-8
+ rong! | BO.ha.nga^roi@-.8 BI.ha.nga^roi@0,-.3 ME.ha.nga^roi@.8 =308@.4,.3^roi | *Bịch! Bịch! Bịch!* Trọng lực về đúng giờ quá! Cả nhà rơi xuống đệm, cơm rơi xuống đệm, cả cái đệm cũng rơi. ~BAT-031@.2 ~BAT-031@.7 ~BAT-069@1.2
+ trung | BO.Nhẹ_nhõm_thở_phào.ngoi BONG.cuoi | Bố nằm úp mặt xuống sàn, ôm cái sàn thật chặt: "Sàn nhà ơi... *anh nhớ em* quá."
+# ket
+ trung | BO.meu =384@.6,-.2 BONG.nguong@-.7 | Sáng thứ hai, bố lại ra đo. Rồi bố đứng im rất lâu. Năm phân của bố... *đi đâu mất rồi*. Lò xo bị ngồi lên lại mà bố!
+ can | BI.khoc | Bi khóc to nhất: "Trả em *ba phân*! Em vừa hứa với cả lớp là em cao rồi!"
+ trung | BO.vui.Xoa_đầu BI.vui | Bố xoa đầu Bi: "Không sao. Phân nào mình *tự lớn lên* thì chẳng ai lấy lại được đâu con."
+# chao
+ can | BONG.vay.cuoi | Còn bạn, nếu được mất trọng lực một tuần, bạn sẽ *bay đi đâu đầu tiên*? Kể Bông nghe với!

@@ -1,0 +1,49 @@
+tieude: Tủ Lạnh Nhà Tớ Bắt Đồ Ăn Xếp Hàng! | Bông Đại Tỷ
+tap: 102
+do: BONG=040
+mota: Tủ lạnh nhà Bông có nội quy: món nào vào trước thì ra trước, cấm chen ngang. Bánh sinh nhật của Bi vào sau cùng, trước nó là mười hai món nữa, mà năm giờ chiều khách đến rồi!
+tukhoa: tủ lạnh, bánh sinh nhật, xếp hàng, dưa muối, nhường nhịn, bữa cơm gia đình
+ghim: Tủ lạnh nhà bạn món nào đang đứng "đầu hàng" lâu nhất? Thú nhận đi! 🥒
+bia: CẤM/CHEN NGANG!
+bia_canh: 3
+# mo
+BBC-015 can! | =340*1.7^nhay | "Này cô bé! Tôi đứng đây *từ mùng ba Tết* rồi nhé! Muốn ăn kem thì... xếp hàng!" !!DƯA MUỐI BIẾT NÓI?
+ trung | =338@.62,-.75 BONG.ha.lui@-.45 | Cả nhà không nghe nhầm đâu. *Hũ dưa muối* vừa mắng tớ, ngay trước cửa cái tủ lạnh nhà tớ!
+ rong | =340@-.95*1.5 =341@-.35*1.4 =342@.3*1.4 =339@.92*1.5 | Tủ lạnh nhà Bông có nội quy: món nào *vào trước thì ra trước*. Dưa muối số một, giò số hai, nửa quả bí số ba. Còn kem? Mời đứng cuối!
+# vd
+BBC-049 trung | BONG.nguong.gio =338@.62,-.75 | Bình thường thì chẳng sao. Tớ mở tủ lấy hộp sữa, tủ thò ra hũ dưa. Đóng lại, mở ra. *Vẫn hũ dưa.* Nó còn vẫy tay chào.
+ can | BO.roi.gai^cam=340 | Nửa đêm bố đói, rón rén đi tìm cái đùi gà. Sáng ra, mẹ thấy bố ngồi ôm hũ dưa, mắt thâm quầng: "*Còn ba củ nữa* là đến giò rồi em ạ."
+ trung | ME.vui.gat BI.chan | Mẹ thì thích lắm: "Từ ngày có nội quy, nhà mình *không bỏ phí cọng rau nào*." Bi thì gầy đi vì nhớ kem.
+ can! | BI.gian.keo =338@.62,-.75 | Bi thử thò tay ra tít phía sau lấy kem. *Tít tít tít!* Tủ nháy đèn đỏ, đóng sầm cửa, dán ra tờ giấy: "Chen ngang. Phạt đứng góc bếp." ~BAT-051@2 ~BAT-032@3
+# rac
+BBC-069 trung | BI.cuoi.nhao =202@.6/.7 | Chuyện chỉ to lên vào hôm qua. *Sinh nhật Bi!* Chín giờ sáng, bố mang về cái bánh kem ba tầng, đẹp như lâu đài.
+BBC-015 can | BO.vui.dua^cam=202 | Trời nóng, bố tiện tay cất bánh vào tủ. Cất xong, bố đứng im. Rất lâu. Rồi bố quay ra: "Bông ơi... *bố vừa làm gì thế này*?" !!THÔI XONG!
+ trung | =338@.55,-.75 BONG.ha.Đếm_ngón_tay@-.35 | Tớ lao tới đếm: dưa muối, giò, nửa quả bí, sáu quả trứng, nồi cá kho... *Mười hai món!* Bánh kem đứng số mười ba!
+BBC-049 rong | BO.so@-.8 ME.suy@0,-.3 BONG.meu@.8 | Năm giờ chiều khách tới. Muốn có bánh, cả nhà phải *ăn hết mười hai món* trong sáu tiếng. Bố nới thắt lưng, mặt đầy quyết tâm.
+ trung | BO.Tham_ăn_thèm_thuồng.Ăn_bằng_đũa ME.gian.chi =340@0,.4/.6*.8 | Mười giờ: dưa muối ăn với cơm nguội. Mười một giờ: *giò chấm dưa muối*. Mười hai giờ: canh bí nấu giò, rắc... dưa muối.
+ can | BI.chan.nga | Một giờ, Bi nằm lăn ra sàn: "Em *không cần sinh nhật nữa* đâu. Em cần cái giường."
+ trung | BO.Choáng_váng_mắt_xoáy.nga BONG.so.om | Hai giờ, bố ăn đến quả trứng thứ sáu thì đứng hình. Bố thì thào: "Con gái... nói với cái bánh... là *bố đã cố hết sức*."
+# nguy
+BBC-015 trung! | BONG.ha.gio =338@.62,-.75 | Bốn giờ kém mười. Mới xong món số năm! *Còn bảy món nữa!* Mà bụng ai cũng tròn như cái trống trường. ~BAT-160@1
+ can! | COM.cuoi.vay TEO.vui.gio | Kính coong! Cốm với Tèo tới sớm! Tèo hít hít: "Ơ, nhà cậu có tiệc *dưa muối* à?" !!KHÁCH TỚI RỒI!
+# buon
+ can | BI.meu.Ngồi_bệt_ôm_gối | Bi ngồi thụp xuống trước tủ lạnh, nói khe khẽ: "Bánh ơi, *em xin lỗi* nhé. Chắc năm sau mình gặp nhau."
+# nghi
+ can | BONG.suy | Khoan đã. Tớ đọc lại tờ nội quy. "Cấm *chen ngang*." Đúng rồi. Nhưng ở bến xe, bà bầu vẫn được lên trước mà? Đâu phải nhờ chen...
+ can | BONG.long.gio "XIN_NHƯỜNG!"@0,-.2/2.3 | Là nhờ người ta *nhường*! Mà từ sáng tới giờ, tụi tớ có hỏi các bạn ấy câu nào đâu!
+# giai
+BBC-015 trung | BONG.vui.cui =340@.6*1.5 | Tớ cúi xuống trước hũ dưa, nói nhỏ nhẹ: "Bác dưa ơi, hôm nay sinh nhật em cháu. Bác có thể *cho bạn bánh kem lên trước* được không ạ?"
+ can | =340*1.8 | Hũ dưa im lặng. Nắp khẽ kêu cót két. Rồi bác thở dài: "Ba tháng nay... *chưa ai hỏi tôi một câu tử tế* như thế." ~BAT-047@1:-4
+ rong | =342@-.95*1.3^truot=-1.5 =341@-.2*1.3^truot=-.9 =340@.5*1.4^truot=.1 =202@1.3^truot=.75 | Bác lùi sang bên. Cây giò lùi. Quả bí lăn lùi. Bảy món đứng dẹp thành hai hàng, *nhường đường cho cái bánh* đi ra! ~BAT-059@.6:-6
+ can | =338@0,-.4 *5@0,.1/1*1.4 | Tủ lạnh suy nghĩ một lúc. Đèn đỏ... chuyển sang *đèn xanh*! Cánh cửa mở ra nhẹ nhàng, mát rượi. ~BAT-048@2 ~BAT-039@3
+BBC-069 rong | BI.cuoi.nhao@-.1 TEO.cuoi.vo@-.9,-.3 COM.vui.vo@.75,-.3 =202@.25,.45/.62 *36@0,-.6/.9*1.4 | "*Chúc mừng sinh nhật Bi!*" Đúng năm giờ, nến thắp sáng trưng! Bi thổi một hơi, bay luôn cả lớp kem lên mũi Tèo. ~BAT-072@3:-4
+ rong | =340@-.72,.1*1.5 =341@.62,.2*1.4 BI.vui.vay@0,-.2 | Còn các bạn đã nhường đường thì sao? Bi *mời hết ra ngồi cùng bàn*. Bác dưa muối được ngồi ghế danh dự, cạnh cái bánh.
+ can | BONG.hao.hong | Tớ mới hiểu: chen ngang và được nhường, trông thì giống nhau, mà *khác nhau đúng một câu hỏi*.
+# lat
+BBC-014 trung | BO.ha.gai BONG.nghi | Tối đến, bố ngồi xuống xô pha, xoa bụng: "Chung kết bóng đá đây rồi! Ơ... cái *điều khiển tivi* đâu nhỉ?"
+ can | BONG.ha.che | Bố nhớ ra. Chiều nay bố vừa ăn trứng, vừa cầm điều khiển, rồi bố mở tủ lạnh, rồi bố... *cất luôn vào trong*. !!KHÔNG THỂ NÀO!
+# ket
+BBC-015 trung | =338@.62,-.75 BO.khoc.Quỳ_xin@-.4 | Điều khiển đứng *số mười chín*, ngay sau con cá thu đông lạnh. Bố chắp tay: "Bác dưa ơi... hiệp một bắt đầu rồi ạ..."
+ can | =340*1.8^nhay | Bác dưa vuốt nắp: "Được thôi. Nhưng cho tôi hỏi... *đội nào đá đấy*?"
+# chao
+ can | BONG.vay.cuoi | Tối nay mở tủ lạnh, bạn nhớ chào món *đứng đầu hàng* giúp Bông nhé! Hẹn mai gặp!

@@ -1,0 +1,48 @@
+tieude: Tớ Đeo Kính Râm, Cả Phố Tắt Nắng! | Bông Đại Tỷ
+tap: 101
+do: BONG=032
+mota: Ở phố nhà Bông, ai đeo kính râm thì không phải mắt người đó tối đi, mà là cả khu phố tối đi! Giữa trưa hè, cả ngõ rủ nhau đeo kính cho mát, thế là gà lên chuồng lúc mười hai giờ trưa. Bật nắng lại kiểu gì đây?
+tukhoa: kính râm, mùa hè nắng nóng, giữa trưa trời tối, ngắm sao, nón lá, chuyện hàng xóm
+ghim: Nếu kính râm của bạn tắt được nắng, bạn sẽ đeo vào lúc nào? 😎
+bia: TẮT NẮNG/CẢ PHỐ!
+bia_canh: 1
+bia_luc: .9
+# mo
+PX-1 trung! toi=0>.62 | BONG.ha.giat^kinh | Ơ! Tớ vừa đeo cái kính râm lên, thì... *cả phố tối sầm lại*! !!AI TẮT NẮNG?
+ can toi=.62>0 | BONG.nghi.nghieng^cam=348 | Tớ bỏ kính ra. Nắng chang chang. Đeo vào. Tối om. Bỏ ra. Sáng trưng. Cứ như tớ đang cầm *công tắc của ông mặt trời* vậy!
+ trung | BONG.hong.cuoi =349@.75,-1.2/1.5*.8 | Tớ là Bông, và phố tớ có luật rất lạ: ai đeo kính râm thì mắt người đó vẫn sáng, còn *cả khu phố thì tối đi*. Kính càng đậm, trời càng đen.
+# vd
+PX-1 trung toi=0>.2 | BONG.vui.lac^kinh ME.cuoi.vay | Trưa hè nóng như rang lạc. Tớ đeo kính nhạt màu, trời râm đi một tí, gió hiu hiu. Mẹ khen: "*Mát thế!* Phố mình có điều hòa à?"
+ can toi=.2>.32 | ME.hao.cat^kinh | Mẹ thấy hay, đeo luôn kính của mẹ. Râm thêm một tí. Mẹ bảo: "Trời thế này *phơi quần áo* thì hơi lâu khô, nhưng phơi mẹ thì vừa đẹp."
+ trung toi=.32>.45 | BI.cuoi.nhao^kinh BO.hao.hong^kinh | Bi đeo kính bơi sơn đen. Bố đeo kính đi biển năm ngoái. Trời sẫm lại như *sáu giờ chiều*, mà đồng hồ mới chỉ mười một rưỡi.
+ rong toi=.45>.6 | N75.cuoi.gio@-.8 N76.vui.gat@0,-.35 N41.cuoi.vo@.8 | Bác Ba thò đầu sang: "Nhà cô chú làm gì mà mát thế?" Bí mật bay từ nhà này sang nhà kia, *nhanh hơn cả mùi cá rán*.
+# rac
+PX-2 rong toi=.25 | N75.hao^kinh@-.9 N76.vui.cat^kinh@-.3,-.4 N47.cuoi^kinh@.3 N41.vui.mua^kinh@.9,-.4 | Mười phút sau, *cả phố đeo kính râm*. Bà đi chợ đeo. Bác xe ôm đeo. Ông cụ chín mươi tuổi đeo hai cái, cái dưới là kính lão. ~BAT-029@.3
+ trung | %9@-.4 N116.roi@.5 | Mười hai giờ trưa, trời đen như *mười hai giờ đêm*. Đàn gà ngơ ngác nhìn nhau, rồi lục tục lên chuồng. Có con còn chưa ăn trưa! ~BAT-084@2 !!GÀ ĐI NGỦ!
+ can | BI.roi.gai^kinh | Bi đánh răng, mặc đồ ngủ, trèo lên giường: "Chị ơi, sao hôm nay *ngắn thế*? Em mới dậy có một tí."
+ trung | BO.ha.giat ME.so | Bác tổ trưởng gọi loa: "Mất điện toàn phố!" Cả xóm đi kiểm tra cầu dao. Cầu dao vẫn bật. *Cái bị tắt là mặt trời* cơ mà!
+BBC-018 trung toi=.55 | ME.meu.nhat^cam=025 BONG.nguong | Quần áo của mẹ phơi từ sáng, giờ *ướt lại vì sương*. Mẹ sờ cái tất: "Tất này mẹ giặt để đi tối nay. Mà... tối nay là tối nào?"
+ can toi=.55 | BONG.so.nghieng =BSC-055@.65,-.2*1.2 | Mấy bông hoa mười giờ cụp hết lại. Chúng nó tưởng *đi làm muộn*, xấu hổ quá không dám nở.
+# nguy
+BBC-004 trung! toi=.6 | N44.khoc N13.meu.om | Rồi tớ sững người. Đã mười hai giờ, giờ này *các em lớp một tan học*! Cổng trường tối om, mấy em đứng nép vào nhau, mếu máo gọi mẹ. !!CÁC EM SỢ!
+PX-2 can | BONG.ha.Gọi_loa_tay | Tớ chạy ra giữa phố, hét khản cổ: "Mọi người ơi! *Bỏ kính ra đi*!"
+ rong | N75^kinh.lac@-.8 N76^kinh.Khoanh_tay_hờn_dỗi@0,-.4 N47^kinh.lac@.8 | Bác Ba bảo: "Bác Tư bỏ trước đi." Bác Tư bảo: "Bà Năm bỏ trước đi." Bà Năm bảo: "*Tôi đang mát*. Một mình tôi đeo thì tối thêm được bao nhiêu?"
+ can | BONG.gian.hong | Ai cũng nghĩ kính của mình chỉ *tối một tí*. Mà năm mươi cái một tí cộng lại, là thành... nửa đêm!
+# nghi
+BBC-014 can toi=.4 | BONG.suy | Nghĩ đi Bông. Họ đeo kính vì nóng. Giành kính của họ thì họ giận. Phải có cái gì *cũng mát*, mà chỉ mát phần mình thôi...
+ can toi=.4 | BONG.long.gio^cam=390 | Đúng lúc đó, cái *nón lá của bà* rơi từ trên tủ xuống, úp ngay lên đầu tớ. Mát rượi! Mà ngoài đường... chẳng tối thêm tí nào! ~BAT-031@.8 !!NÓN LÁ!
+# giai
+PX-2 trung+ | BONG.hao.gio^non N75.nghi^kinh | "Đổi đi các bác ơi! *Một kính lấy một nón!* Kính che mát cả phố, nên cả phố phải tối. Nón che mát một mình bác, chẳng phiền ai hết!"
+ can toi=.55>.42 PX-1 | N75.cuoi.gat^non | Bác Ba ngập ngừng tháo kính, đội thử cái nón. *Tách!* Một góc trời sáng lên, như có người bật một bóng đèn. ~BAT-048@3
+ trung toi=.42>.28 | N76.vui^non N47.cuoi.vo^non | Bác Tư đổi. *Tách!* Bà Năm đổi. *Tách!* Trời sáng lên từng ô, từng ô, như ai đang kéo rèm. ~BAT-048@.6 ~BAT-048@1.8
+ rong toi=.28>.1 | N116.ha.nhao@-.7 %9@0,-.3 %10@.6 | Đàn gà mở một mắt. Con trống bối rối quá, *gáy bù ba tiếng*, rồi cả nhà gà xuống chuồng ăn trưa. ~BAT-173@2:-4
+BBC-004 trung toi=.1>0 | N44.cuoi.nhao BONG.vui.vay^non | Cổng trường sáng bừng! Mấy em lớp một *ùa ra như chim sẻ*. Tớ phát cho mỗi em một cái nón, em nào cũng chỉ còn thấy hai cái chân!
+PX-1 rong | BO.cuoi^non@-.8 ME.vui.cat^non@0,-.35 BI.nhao^non@.8 | Nhìn từ trên cao xuống, phố tớ như *một vườn nấm trắng*. Ai cũng mát. Mà trời vẫn cứ sáng, việc ai người nấy làm!
+ can | BONG.hao.gio^non | Bà nội gật gù: "Muốn mát thì cứ mát, miễn *đừng lấy bóng tối ra chia cho cả làng*." Bà nói câu nào là tớ muốn chép câu đó.
+# ket
+BBC-018 trung toi=0>.2 | %1@-.3*1.6 BONG.vui@.55 | Tớ gom hết kính bỏ vào cái thùng sau nhà. Còn mỗi cái *đen nhất, to nhất*, tớ tìm mãi không thấy đâu...
+BBC-160 trung toi=0>.3 | %1@0*1.6/.3^kinh | Bụp! Trời tối đen! Trên nóc nhà, *mèo Mướp đang đeo cái kính đó*, nằm vắt chân, tưởng mình là ngôi sao điện ảnh! ~BAT-080@2 !!MƯỚP!
+BBC-160 rong | BONG.long.nghieng@-.6 BI.ha.chi@.1,-.3 BO.vui@.75 *5@0,-1/2*1.6 | Tớ định trèo lên lấy lại. Nhưng Bi kéo áo tớ: "Chị... nhìn kìa." Trên đầu tụi tớ, *sao nhiều chưa từng thấy*. Đèn phố tắt hết, sao mới dám ra chơi.
+ trung | ME.vui BONG.long | Cả phố bê chiếu ra nằm, chẳng ai nói câu nào. Thế là từ đó, tối thứ bảy nào Mướp cũng được *đeo kính mười phút*.
+# chao
+ can | BONG.vay.cuoi | Tối nay bạn thử tắt bớt đèn, ngẩng lên xem *đếm được mấy ngôi sao*, rồi kể cho Bông với nhé!

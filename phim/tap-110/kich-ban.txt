@@ -1,0 +1,50 @@
+tieude: Em Tớ Ăn Một Bát Cơm, Cao Thêm Một Mét! | Bông Đại Tỷ
+tap: 110
+do: BONG=036
+mota: Nghe chuyện Thánh Gióng xong, Bi ăn một bát cơm là cao thêm một mét thật! Ba bát thì đầu thò lên khỏi mái nhà, năm bát thì chim làm tổ trên tóc. Làm sao để Bi nhỏ lại trước giờ đi ngủ?
+tukhoa: thánh gióng, giỗ tổ hùng vương, cổ tích Việt Nam, em trai, ăn cơm mau lớn, làng quê
+ghim: Nếu mỗi bát cơm cao thêm một mét, bạn sẽ dừng ở bát thứ mấy? 🍚
+bia: MỘT BÁT/MỘT MÉT!
+bia_canh: 1
+# mo
+BBC-056 rong! | BI.cuoi.vay@.4,-1.3*2.6 BONG.ha.lui@-.6 | Đừng nhìn cái nhà! Nhìn *cái đứa đứng cạnh cái nhà* ấy! Đấy là em trai tớ. Sáu tuổi! !!CAO BỐN MÉT!
+ can | BI.hao.hong^cam=372 | Sáng nay nó vẫn còn đứng tới vai tớ. Rồi nó ăn cơm. *Có thế thôi.*
+ trung | BONG.vui.vay BI.cuoi.nhao | Tớ là Bông. Hôm nay cả nhà về quê, đúng dịp *Giỗ Tổ Hùng Vương*. Và em tớ đã nghe một câu chuyện cổ tích hơi quá tập trung.
+# vd
+BBC-019 trung | ONG.vui.Há_miệng_nói BI.long.ngoi | Tối qua ông kể chuyện *Thánh Gióng*. Ba tuổi chưa biết nói biết cười, gặp giặc thì vươn vai, ăn bao nhiêu cơm cũng hết, lớn nhanh như thổi.
+ can | BI.long.gio | Mắt Bi sáng như đèn pin: "*Con cũng muốn lớn như thế!*" Bà cười: "Muốn lớn thì ăn cơm đi con." Bà chỉ nói cho vui thôi mà!
+BBC-112 trung | BA.vui.dua BI.Tham_ăn_thèm_thuồng.Ăn_bằng_đũa | Sáng ra, Bi ăn hết bát cơm thứ nhất. *Bưng!* Nó cao vọt lên một mét. Quần dài thành quần đùi. ~BAT-041@3 ~BAT-142@4.4
+ can! | BA.ha.giat | Bà đánh rơi cái muôi: "Trời đất! Bà nấu *gạo quê* chứ có nấu phân bón đâu!"
+ trung | BI.hao.Ăn_bằng_đũa*1.35 BO.ha.gio@.75,-.2 | Bát thứ hai. *Bưng!* Bằng bố rồi! Bi vỗ vai bố: "Chào anh." Bố suýt nữa thì chào lại. ~BAT-041@1.2
+# rac
+BBC-056 rong! | BI.cuoi.Vẫy_tay@.3,-1.3*2.2^gian=1.3 ONG.ha.lui@-.6 | Bát thứ ba. *Bưng! Rầm!* Đầu Bi thò lên khỏi mái ngói. Ông nội ôm đầu: "Ngói đó ông lợp *từ năm bảy mươi tám*!" ~BAT-041@1 ~BAT-065:-20 ~TT-128@1.8:-8
+PX-4 rong | N99.vui.gio@-.4 BI.cuoi.vay@.5,-2.2*2.8 | Cả làng kéo ra xem. Trong truyện, dân làng *góp gạo nuôi Gióng*. Thế là người bê rổ khoai, người đội thúng xôi: "Ăn đi cháu!"
+ trung | BONG.so.Xua_tay_từ_chối@-.4 BA.long^cam=372@.4 | "Đừng ạ! Đừng cho nó ăn nữa!" Nhưng *các bà* thì bạn biết rồi đấy. Thấy trẻ con ăn được là các bà không dừng lại được đâu.
+BBC-020 rong | BI.Tham_ăn_thèm_thuồng.nga@.2,-1.5*3 %15@-.7,.2*1.2 | Bi ngồi xuống, *cả vườn rau rung lên*. Con trâu ngước nhìn, lần đầu tiên trong đời thấy mình bé.
+ can | BI.roi.gai %6@.35/1.1 | Có đôi chim sẻ bay ngang, thấy tóc Bi rậm rạp, liền *dọn vào ở*. Bi không dám gãi đầu, sợ người ta mất nhà.
+ trung | ME.meu.Gọi_loa_tay BO.so.gio | Mẹ đứng dưới gọi: "Bi ơi! *Đánh răng chưa con*?" Bi lắc đầu. Bố thở dài, vác cái chổi quét sân ra, nối thêm một cây sào.
+BBC-061 trung | BI.meu.Ngồi_bệt_ôm_gối@.1,-1.4*2.6 | Mà ở trên cao, buồn lắm. Bi rủ chơi trốn tìm, nấp sau cây cau, *lòi ra cả hai cái tai*. Trẻ con trong làng chạy hết, sợ bị giẫm phải.
+ can | BI.long.Ngoái_lại_nhìn | Được cái từ trên cao nhìn xa lắm. Bi reo lên: "Chị ơi, em thấy *nhà mình ở Hà Nội* rồi! Bố quên tắt đèn bếp!"
+# nguy
+BBC-061 can | BI.khoc | "Chị Bông ơi..." Giọng Bi như loa phường. "Em *đói nữa rồi*." Thôi chết! Càng to thì càng đói. Mà càng ăn thì lại... càng to! !!VÒNG LUẨN QUẨN!
+ trung | BA.meu.gio BONG.ha | Bà mở chum gạo: "Còn đúng *một nồi cuối*, con ạ." Ăn hết nồi này, Bi sẽ cao bằng cái cột phát sóng.
+# nghi
+BBC-019 can | BONG.suy | Khoan. Cứ một bát *cơm* là một mét. Thế nếu là thứ khác, không phải cơm, thì sao? Trong truyện đâu có nói tới...
+ can | BONG.long.gio =374@.5,.1/.7*1.3^tinh | *Rau luộc!* No mà không cao! Tớ chưa bao giờ biết ơn đĩa rau muống như lúc này!
+# giai
+BBC-020 trung | BONG.hao.dua@-.6 BI.nghi.nga@.55,-1.3*2.5 | Tớ bê ra ba rổ rau. Bi nhăn mặt. Sáu tuổi, cao năm mét, mà vẫn *sợ rau* như thường. "Ăn đi! Gióng còn nhổ cả bụi tre đấy!"
+ trung | BI.cuoi.Ăn_bằng_đũa*2 =373@.9,-1 | Nghe tới tre, Bi ăn sạch ba rổ. Ăn xong, nó đứng dậy, tay chân ngứa ngáy: "Thế *tre đâu ạ*?"
+BBC-036 rong | BI.hao.gio@.2,-1.2*2.4 =373@.35,-1/2.6*.55^xoay=.4 N54.vui.vo@-.8 | Có việc ngay! Bụi tre đổ chắn ngang cầu, cả tuần chưa ai dọn nổi. Bi nhấc lên *nhẹ như nhấc que kem*. ~BAT-129@2
+ trung! | BI.ha.giat*1.9^nho=1 BONG.ha.chi@-.85 | Và... *Xì!* Bi thấp xuống nửa mét! Tớ hiểu rồi! Ăn cơm thì cao lên, mà *làm việc thì vơi đi*! ~BAT-168@.5 !!NHỎ LẠI RỒI!
+BBC-144 rong | BI.hao.day@.1,-1*1.8 N54.cuoi.vo@-.8 N55.vui@.9 | Thế là Bi đi khắp làng. Đẩy cái xe rơm khỏi rãnh. *Xì!* Lợp lại mái ngói cho ông. *Xì!* Bế con trâu lên khỏi vũng bùn. *Xì!* ~BAT-168@2 ~BAT-168@4.4 ~BAT-168@7
+BBC-056 rong | BI.cuoi.vay@.2,-.8*1.4 BA.cuoi.vo@-.7 ONG.vui.gat@.85,-.2 | Che nắng cho các cụ xem văn nghệ. *Xì!* Mặt trời xuống núi thì Bi cũng vừa... *bé lại như cũ*. Đứng tới đúng vai tớ.
+ trung | %6@.4/.9 BI.vui.nghieng | Đôi chim sẻ cũng dọn nhà, sang cây cau. Trước khi đi, chúng để lại cho Bi *một cọng rơm* làm quà.
+ can | BI.Ngái_ngủ.Ngủ_gật | Nó mệt lử, ngủ gục trên vai bố. Cả làng đi qua, ai cũng rón rén. Anh hùng *đang chảy nước dãi*.
+BBC-061 trung | ONG.vui.Xoa_đầu BONG.vui | Ông nội nói khẽ: "Người ta nhớ Gióng đâu phải vì ăn nhiều. Mà vì *ăn của làng xong, thì giúp làng*." Tớ gật đầu. Câu này tớ để dành.
+# lat
+BBC-018 trung | BI.long.chi@-.5 =375@.7,-1.1^tinh | Hôm sau về nhà. Bi đứng dưới gốc xoài, ngước lên. Trên ngọn cây còn *một quả chín vàng*. Cao hơn Bi đúng... một mét.
+ can | BI.Đắc_ý_nhếch_mép.thi | Bi quay sang nhìn tớ, chớp chớp mắt: "Chị ơi... nhà mình... *còn cơm nguội không*?" !!KHÔNG ĐƯỢC!
+# ket
+BBC-015 trung | BONG.so.Dang_tay_che_chắn =338@.6,-.8 | Tớ đứng chặn trước tủ lạnh, tay cầm đĩa rau: "Muốn hái xoài thì *đi lấy cái thang*!"
+# chao
+ can | BONG.vay.cuoi | Hôm nay bạn ăn mấy bát, rồi *giúp nhà được mấy việc*? Kể Bông nghe nhé!

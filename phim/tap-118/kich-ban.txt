@@ -1,0 +1,48 @@
+tieude: Mở Cửa Đầu Tiên, Cả Đàn Vịt Theo Tớ Đi Học! | Bông Đại Tỷ
+tap: 118
+do: BONG=002
+mota: Vịt con mới nở nhìn thấy ai đầu tiên thì tưởng đó là mẹ. Ở nhà Bông thì con nào cũng thế: sáng ra thấy ai trước là theo người đó cả ngày. Bông mở cửa chuồng, thế là vịt, chó, và cả con trâu theo vào lớp!
+tukhoa: vịt con, trâu, thú cưng, đi học, ông bà lên chơi, chuyện học đường, động vật hài hước
+ghim: Nếu cả ngày có một con vật đi theo bạn, bạn chọn con nào? 🦆
+bia: CẢ ĐÀN/ĐI HỌC!
+bia_canh: 1
+# mo
+BBC-001 trung | %3@-.75,.1*1.2 BONG.nguong.ngoi@0 %15@.75,-.7*1.1 | "Thưa thầy, hôm nay lớp mình vắng... không ai ạ. Mà còn *thừa bảy bạn*." !!CÓ TRÂU TRONG LỚP?
+ can | THAY.ha.nghieng %15@.55,-.4*.9 | Thầy Nghiêm tháo kính ra lau. Đeo lại. Con trâu *vẫn ngồi bàn cuối*, mắt nhìn lên bảng, rất tập trung.
+ can | BONG.hong.nguong %4@.4,.1/.55 | Đừng nhìn tớ như thế! Tớ là Bông, và sáng nay tớ chỉ làm đúng *một việc*: mở cái cửa chuồng.
+# vd
+BBC-018 trung | ONG.cuoi.vay BA.vui.gio | Chuyện là ông bà nội lên thành phố chơi một tuần. Ông bà không yên tâm để thú ở quê, nên... *mang lên hết*. ~BAT-181@3:-4
+ rong | %3@-.95*1 %4@-.55,-.3 %4@-.25,.1 %2@.2,-.2*1.2 %15@.85,-.7*1.2 | Một vịt mẹ, bốn vịt con, chó Tương, và *con trâu cái Bóng*. Con trâu đi thang máy, đứng nép vào góc cho người khác vào. Rất lịch sự.
+ can | ONG.vui.gio | Ông dặn: "Vịt con mới nở, *thấy ai đầu tiên thì tưởng là mẹ*, đi theo mãi." Cái này có thật đấy, các nhà khoa học đã thử rồi!
+ trung | BA.nghi.thi BONG.vui | Bà nói thêm, giọng bí hiểm: "Nhưng đàn nhà mình thì con nào cũng thế. Mà *sáng nào cũng làm lại từ đầu*."
+ can | BONG:003.Ngái_ngủ.Ngáp_vươn_vai | Tớ gật gù cho qua. Sáu giờ sáng hôm sau, tớ dậy sớm nhất nhà, ra mở cửa chuồng. *Bảy cặp mắt cùng nhìn tớ.* Lấp lánh. ~BAT-047@3:-4
+# rac
+PX-1 rong | BONG.vui.di@-.3^di=.9 %3@-1.1^di=.3 %4@-1.5,-.1^di=-.1 %4@-1.8,.1^di=-.4 %2@-2.2^di=-.8 | Tớ đi học. Sau lưng có tiếng lạch bạch. Tớ đi nhanh, nó lạch bạch nhanh. Tớ đứng lại. *Nó cũng đứng lại.* Quay ra thì... cả đoàn! ~BAT-123@.6 ~BAT-082@4
+BBC-129 rong | BONG.so.gio@.7 %3@.1,.1 %4@-.3 %4@-.6,.1 %15@-1.2,-.3*1.1 N125.vui@1.1,-.6*.7 | Qua ngã tư, tớ dắt cả đoàn đi đúng vạch, *chờ đúng đèn*. Bác tài xế hạ kính: "Cháu làm phim hoạt hình à?" ...Dạ, cũng gần như thế ạ.
+BBC-001 trung | THAY.roi.viet TEO.cuoi.gio | Vào lớp, thầy điểm danh: "Bông!" "Có ạ!" *"Cạp! Cạp! Cạp! Gâu! Ọ..."* Thầy ghi vào sổ: hôm nay sĩ số bốn mươi bảy. ~BAT-082@4 ~BAT-081@5
+ can | %15@0,-.2*1.1 | Tới giờ kiểm tra miệng, tớ bí. Con Bóng ở bàn cuối gõ móng xuống sàn. Một. Hai. Ba. Bốn. *Đáp án đúng là bốn!* ~BAT-032@4 ~BAT-032@4.7 ~BAT-032@5.4 ~BAT-032@6.1
+ trung | DUY.khoc.gio %15@.65,-.4*1 | Đến giờ kiểm tra giấy thì ngược lại: nó *ăn mất bài của Duy*. Duy khóc: "Thưa thầy, lần này là trâu ăn thật ạ!"
+BBC-004 trung | BONG.so.Nấp_sau_đồ_vật %4@.5,.3 %4@.75,.2 | Ra chơi, tụi tớ chơi trốn tìm. Tớ trốn giỏi nhất trường. Hôm nay thì *bốn con vịt xếp hàng*, đứng ngay trước chỗ tớ trốn, kêu quàng quạc. ~BAT-082@5
+BBC-007 trung | BONG.nguong.Mở_cửa_nhìn_trộm %3@.5,.2*1.1 %2@.9,-.2*1.2 | Tớ đi vệ sinh, cả đoàn *ngồi đợi ngoài cửa*. Bạn nào đi qua cũng hỏi: "Trong đó phát quà à?"
+ can | MIT.cuoi.gio | Chỉ có các em lớp dưới là sướng. Đứa nào cũng xin: "Chị Bông ơi, *cho em mượn một con* đứng cạnh em trong ảnh lớp được không?"
+# nguy
+BBC-005 trung | COM.so.gio BONG.ha | Nguy nhất là chiều nay! Trường có hội diễn, tiết mục của tớ với Cốm là... *kịch câm*. Kịch câm đấy! Không một tiếng động nào! !!KỊCH CÂM!
+ rong! | COM.thuong.mua@-.6 BONG.thuong.mua@0 %3@.55,.3^nhay %4@.8,.4^nhay %4@1,.1^nhay | Tớ vừa đưa tay lên, thật chậm, thật buồn... "*Cạp!*" Tớ quay đi. "*Cạp cạp!*" Khán giả cười lăn. Vở kịch tên là "Nỗi cô đơn". ~BAT-082@4 ~BAT-082@6 ~BAT-073@7
+# nghi
+BBC-018 can | BONG.suy | Tối về, tớ ngồi nghĩ. Đuổi cũng không được. Dỗ cũng không xong. Sáng mai *làm lại từ đầu*. Vậy sáng mai... ai sẽ ra mở cửa đầu tiên?
+BBC-014 trung | BO.hao.Đấm_ngực_tự_hào BONG.long | Bố đập ngực: "Để bố! Sếp vừa bảo bố *thiếu tố chất lãnh đạo*. Đi đâu có người theo, đúng cái bố cần!" !!BỐ XUNG PHONG!
+# giai
+BBC-018 trung toi=.25 | BONG:003.ha.gio =055@.55,-.1/.7*2^tinh | Sáu giờ sáng. Tớ dậy canh cho chắc. Sáu giờ năm. *Bố đâu?* Trong phòng vọng ra tiếng ngáy đều như máy cày. ~BAT-205@4:-2
+ can toi=.2 | BONG:003.nghi^cam=371 | Trong chuồng đã sột soạt. Không kịp nữa rồi! Tớ chộp cái *mặt nạ hình mặt bố*, hôm sinh nhật bố, tụi tớ vẽ cho vui...
+ trung toi=.15 | =371@-.33,.36/.8*1.12 BONG:003.vay@-.3,0 %3@.5*1.2 %4@.85,.1 | Tớ đeo vào, hạ giọng ồm ồm: "*Chào các con, bố đây!*" Cửa mở. Bảy cặp mắt nhìn lên. Chớp chớp. Lấp lánh. ~BAT-047@5:-4
+ can | BONG:003.Nhẹ_nhõm_thở_phào | Tớ tháo mặt nạ, đi ngang qua. Không con nào nhúc nhích. Tớ đi qua đi lại ba vòng. *Tự do rồi!* Tớ sướng tới mức suýt quên đánh răng.
+ rong! | BO:103.ha.giat@-.2 %3@-1.4^di=-.7 %4@-1.7,.2^di=-1 %15@1.6,-.4*1.1^di=.8 %2@1.4,.2^di=.4 | Đúng lúc đó, bố ngái ngủ mở cửa phòng. "*Cạp cạp cạp! Gâu! Ọ...*" Cả đoàn lao tới, ôm chân bố! ~BAT-082@3 ~BAT-081@4
+BBC-005 trung | COM.vui.mua BONG.vui.mua | Hôm đó tớ với Cốm diễn lại vở kịch câm. *Không một tiếng động.* Khán giả xúc động. Có người hỏi: "Thế... đàn vịt hôm qua đâu rồi em?"
+ trung | ME.nghi.gio ONG.cuoi | Mẹ pha cà phê, ngó quanh sân trống trơn: "Ơ, đàn vịt đâu rồi ông?" Ông nội chỉ ra cổng: "*Đi làm rồi.*"
+# lat
+BBC-071 rong | BO.nguong.gio@-.7 N72.ha.nghieng@.0,-.2 %3@.5,.2*1.1 %15@1,-.7*1 | Còn đàn vịt thì đang ở *phòng họp công ty bố*. Bốn vịt con, mỗi con một ghế xoay. Con trâu đứng cạnh máy chiếu.
+# ket
+ can | N72.vui.vo | Sếp nhìn bố. Nhìn cả đoàn. Rồi sếp đứng dậy vỗ tay: "Tốt! Từ hôm nay, anh làm *trưởng phòng*. Tôi chưa thấy ai có đội ngũ trung thành như thế!"
+ trung | BO.hao.hong %15@.7,-.4*1 | Bố nhắn tin về: "Tối mai bố *mở cửa chuồng nữa nhé*!" Con Bóng thì vừa ăn xong bản kế hoạch quý ba.
+# chao
+BBC-018 can | BONG.cuoi.vay | Sáng mai thức dậy, bạn muốn *ai nhìn thấy mình đầu tiên*? Chào bạn, cạp cạp!

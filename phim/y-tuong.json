@@ -1,1002 +1,1202 @@
 [
-{
-"tap": 1,
-"ten": "Đụng hàng là dính nhau",
-"hook": "Bông và Cốm dính ngay cổng hội diễn.",
-"luat": "Mặc giống hệt nhau là dính lưng vào nhau như hai cục nam châm.",
-"tinh_huong": "Bông và Cốm dính ngay cổng hội diễn. Mười hai bạn trong đội múa nhập thành một vòng tròn. Cả đội định đi trái, riêng Tèo đi mua bánh.",
-"cao_trao": "Bông tháo nơ cài lệch bên hông, Cốm lập tức tách ra. Cô bé chia ruy băng cho cả đội, mỗi người buộc một kiểu, vừa kịp bước lên sân khấu.",
-"twist": "Dưới sân, ba ông bố cùng mặc áo kẻ đứng dậy vỗ tay. Cả ba dính thành một hàng, vẫn tỉnh bơ cúi chào.",
-"nhom": "Tủ đồ phép thuật"
-},
-{
-"tap": 2,
-"ten": "Ông nội có phụ đề",
-"hook": "Ông bảo “Ông no rồi”, chữ chạy “Cất cho ông hai cái bánh”.",
-"luat": "Hễ ông đeo kính thì mọi câu ông nói đều có phụ đề… do bà dịch.",
-"tinh_huong": "Ông bảo “Ông no rồi”, chữ chạy “Cất cho ông hai cái bánh”. Ông bảo “Không cần quà”, màn hình hiện số đo giày. Đến lúc ông nói “Bí mật nhé”, bà gõ nhanh hơn.",
-"cao_trao": "Bông định làm tiệc bất ngờ cho bà nên rủ ông diễn kịch câm. Ông chỉ bánh, nến và cửa. Bà cười, phụ đề hoàn toàn trống.",
-"twist": "Bà bước vào tiệc, ôm ông rồi chỉ xuống dòng cuối “Nhạc nền hồi hộp. Hai ông cháu đang nấp sau rèm”.",
-"nhom": "Nhà Bông"
-},
-{
-"tap": 3,
-"ten": "Thầy gọi nhầm tên cái bàn",
-"hook": "Thầy đọc nhầm cột kiểm kê.",
-"luat": "Ở lớp Bông, ai được điểm danh mới cử động được.",
-"tinh_huong": "Thầy đọc nhầm cột kiểm kê. Ba mươi cái bàn đứng lên, quạt trần giơ tay, còn cả lớp ngồi im như ảnh thẻ.",
-"cao_trao": "Bông đã được gọi đầu tiên. Cô bé đưa thầy danh sách đúng, rồi phát hiện bạn mới chưa có tên. Bông mời bạn làm lớp trưởng tạm quyền và đọc cả họ tên.",
-"twist": "Chưa kịp ngồi, bạn mới đã ghi sổ đầu bài “Quạt trần quay cóp suốt tiết”.",
-"nhom": "Sân trường"
-},
-{
-"tap": 4,
-"ten": "Bát phở có một sợi dài hai cây số",
-"hook": "Bông vừa hút một cái, đũa bác hàng xóm nhúc nhích.",
-"luat": "Cả phố ăn chung đúng một sợi phở.",
-"tinh_huong": "Bông vừa hút một cái, đũa bác hàng xóm nhúc nhích. Bác hút lại, miếng thịt của Bông trượt sang bàn bên. Tới giờ cao điểm, cả quán bị kéo ghế chạy vòng quanh nồi.",
-"cao_trao": "Bông buộc một cọng hành làm mốc rồi nhờ mỗi bàn chuyền tới vạch mới cắt. Sáu mươi bát phở cuối cùng đã mang ra được.",
-"twist": "Khách cuối phố nâng bát “Chị ơi, em gọi không hành”. Sáu mươi cái đầu cùng ngoảnh lại nhìn Bông.",
-"nhom": "Ăn gì hôm nay"
-},
-{
-"tap": 5,
-"ten": "Mèo thuê Bông làm người",
-"hook": "Bông tự tin có mười ba năm kinh nghiệm làm người.",
-"luat": "Ở hội chợ thú cưng, vật nuôi được tuyển người chăm mình.",
-"tinh_huong": "Bông tự tin có mười ba năm kinh nghiệm làm người. Mướp chấm cô bé trượt môn mở cửa đúng lúc. Bố trượt vì vừa mở cửa đã hỏi “Vào hay ra?”.",
-"cao_trao": "Bông lắp cánh cửa nhỏ vào tấm bìa. Mướp thích thú đi đi lại lại, Bông được tuyển ngay vào vị trí quản lý cửa.",
-"twist": "Hợp đồng ghi mỗi ngày chỉ mở hai lần. Mướp chỉ vào dòng chữ nhỏ “Một lần từ sáng đến trưa, một lần từ trưa đến tối”.",
-"nhom": "Hội thú cưng"
-},
-{
-"tap": 6,
-"ten": "Bông lỡ nén cả nhà thành một tệp",
-"hook": "Căn nhà co lại bằng hộp diêm.",
-"luat": "Cần gửi ảnh nhà cho bà, Bông bấm nhầm “Nén cả thư mục Nhà”.",
-"tinh_huong": "Căn nhà co lại bằng hộp diêm. Bà nhận được tệp, bấm mở hai lần. Hai căn nhà bung giữa sân, từ mỗi cửa sổ thò ra một ông bố đang hỏi ai gọi đấy.",
-"cao_trao": "Bông kéo khóa hai bản sao, giữ lại bản có đôi dép cọc cạch của mình rồi nhờ bà gửi trả. Màn hình hiện một tệp bé xíu vẫn chưa giải nén.",
-"twist": "Bà bấm mở. Một con mèo ngồi lên bàn. Từ máy tính vọng ra “Đang giải nén 47 con còn lại”.",
-"nhom": "Công nghệ dở khóc dở cười"
-},
-{
-"tap": 7,
-"ten": "Tòa nhà có thang máy đi ngang",
-"hook": "Bông bấm gọi lên thư viện, thang trượt sang tiệm bánh.",
-"luat": "Thang máy phố Bông chỉ đi ngang và dừng đúng bên cạnh thứ gọi nó.",
-"tinh_huong": "Bông bấm gọi lên thư viện, thang trượt sang tiệm bánh. Bố gọi thang ở tầng hai, nó dừng cạnh chậu cây treo. Bác bảo vệ gọi bằng còi, nó chạy ra sân.",
-"cao_trao": "Bông xếp các nút gọi trên xe đẩy, kéo xe sát một dốc thoải để thang bám theo lên từng tầng.",
-"twist": "Thang tới thư viện, cửa mở ra. Bác bánh mì thò đầu “Cháu đặt bánh giao tận kệ sách à?”.",
-"nhom": "Phố xá kỳ quặc"
-},
-{
-"tap": 8,
-"ten": "Trận cầu có bóng trong bóng",
-"hook": "Sân từ một bóng biến thành hai, bốn rồi tám.",
-"luat": "Mỗi cú sút trượt khỏi khung thành sẽ làm quả bóng tách thành hai.",
-"tinh_huong": "Sân từ một bóng biến thành hai, bốn rồi tám. Thủ môn ôm được một quả, bảy quả còn lăn quanh chân. Khán giả giơ biển tỷ số loạn xạ.",
-"cao_trao": "Bông chia đồng đội thành từng cặp, chuyền nhẹ gần khung rồi đưa từng bóng vào lưới để bóng biến mất sau bàn thắng.",
-"twist": "Trọng tài thổi hết trận. Một cầu thủ dự bị khởi động sút trượt quả bóng cuối. Cả đội đồng loạt ôm đầu.",
-"nhom": "Thi đấu mà như diễn hài"
-},
-{
-"tap": 9,
-"ten": "Ma tập dọa nhưng hay bị giật mình",
-"hook": "Ma nhảy ra dọa Bông, nhỏ còn bằng cái ghế.",
-"luat": "Ma ở lâu đài cứ làm ai giật mình là nhỏ đi một nửa, được vỗ tay thì lớn lại.",
-"tinh_huong": "Ma nhảy ra dọa Bông, nhỏ còn bằng cái ghế. Dọa Bi, nhỏ bằng cái cốc. Một con mèo hắt xì vì bất ngờ, ma chỉ còn bằng hạt đậu.",
-"cao_trao": "Bông giải thích muốn lớn lại thì phải làm khách bất ngờ theo cách vui. Ma làm ảo thuật giấu khăn trong tay, được vỗ tay và lớn dần.",
-"twist": "Ma cúi chào, khán giả hét “Ma kìa!” vì quá bất ngờ. Nó nhỏ xíu ngay trong chiếc mũ biểu diễn.",
-"nhom": "Cổ tích bị lỗi"
-},
-{
-"tap": 10,
-"ten": "Người sao Hỏa hiểu nhầm cái nơ",
-"hook": "Bông đeo nơ bị mời chỉ huy lễ thắt dây.",
-"luat": "Ở trạm vũ trụ này, mọi biểu tượng trên quần áo đều được hiểu là chức vụ thật.",
-"tinh_huong": "Bông đeo nơ bị mời chỉ huy lễ thắt dây. Bi mặc áo hình bánh mì, được đưa vào bếp trưởng. Bố mặc áo ngôi sao, phải đứng yên trên nóc trạm.",
-"cao_trao": "Bông cắt bộ huy hiệu bằng giấy minh họa đúng nghề, giúp mọi người chọn nhiệm vụ thực sự làm được. Các cư dân hiểu ra trò nhầm lẫn.",
-"twist": "Bố thay áo trơn. Người ngoài hành tinh nghiêm trang mời ông làm trưởng phòng… không có việc gì.",
-"nhom": "Vũ trụ xàm xí"
-},
-{
-"tap": 11,
-"ten": "Cái nơ điều khiển gió",
-"hook": "Bông cúi chào, lá xếp thành đống gọn ghẽ.",
-"luat": "Nơ tóc Bông nghiêng về đâu, gió trong phố thổi về đấy.",
-"tinh_huong": "Bông cúi chào, lá xếp thành đống gọn ghẽ. Cô bé lắc đầu từ chối ăn hành, cả phố được một màn đảo rau. Một cơn gió hất tung bài thi vẽ của Cốm.",
-"cao_trao": "Bông đứng giữa sân, xoay nơ thật chậm rồi cúi đầu trước giá tranh. Tờ giấy đáp xuống đúng khung, thêm một chiếc lá vàng ở góc.",
-"twist": "Cốm xin giữ nguyên chiếc lá. Bông gật gù cảm ơn. Cả cây trút nốt lá vào khung.",
-"nhom": "Tủ đồ phép thuật"
-},
-{
-"tap": 12,
-"ten": "Bố ơi, con lỡ bấm bỏ qua!",
-"hook": "Bông bấm một cái, hết bài ca dọn phòng.",
-"luat": "Nhà Bông có nút bỏ qua đoạn bố mẹ đang giảng giải.",
-"tinh_huong": "Bông bấm một cái, hết bài ca dọn phòng. Bấm lần nữa, bố đang cầm tua vít bỗng đứng cạnh chiếc quạt thừa tám con ốc. Đến lượt mẹ bỏ qua đoạn Bông xin tiền tiêu vặt.",
-"cao_trao": "Bông giấu điều khiển, dựng lại từng bước lắp quạt bằng hình vẽ. Bố lắp xong, cả nhà ngồi hóng mát. Bông lấy hết can đảm xin tiền lần nữa.",
-"twist": "Bố vỗ tay hai cái. Màn hình hiện “Bạn đang dùng bản miễn phí. Vui lòng nghe bố kể chuyện ngày xưa trong 45 phút”.",
-"nhom": "Nhà Bông"
-},
-{
-"tap": 13,
-"ten": "Bông xin thêm một tờ giấy",
-"hook": "Bông viết chữ to, xin tờ thứ hai.",
-"luat": "Cứ xin thêm giấy thi là đề dài thêm một trang!",
-"tinh_huong": "Bông viết chữ to, xin tờ thứ hai. Đề mọc thêm bài hình. Tèo xin cả xấp, cuộn đề lăn thẳng xuống căng tin.",
-"cao_trao": "Bông lật tờ đầu. Mặt sau trắng tinh! Cô bé rủ cả lớp dùng nốt mặt sau, rồi nhờ cô thu lại những tờ chưa viết. Đề cuộn dần về bàn.",
-"twist": "Thầy Nghiêm vừa thở phào thì máy in của trường báo “Xin thêm giấy”.",
-"nhom": "Sân trường"
-},
-{
-"tap": 14,
-"ten": "Trứng ốp la có nút báo lại",
-"hook": "Bi muốn ăn thêm xúc xích, gõ liên tục.",
-"luat": "Gõ thìa vào lòng đỏ, bữa sáng tự làm lại từ đầu.",
-"tinh_huong": "Bi muốn ăn thêm xúc xích, gõ liên tục. Bố rót cùng một cốc sữa sáu lần. Mẹ mở miệng nói “Hôm nay…” đến khản giọng, còn chú hàng xóm ngoài cổng vẫn đi bộ.",
-"cao_trao": "Bông đưa cho Bi thìa bằng bánh mì. Bi gõ đến đâu thìa mềm đến đấy, cuối cùng ăn cả thìa. Mẹ nói trọn câu đầu tiên.",
-"twist": "“Hôm nay chủ nhật.” Bố lặng lẽ đưa lòng đỏ về phía mình, xin ngủ thêm một vòng.",
-"nhom": "Ăn gì hôm nay"
-},
-{
-"tap": 15,
-"ten": "Đàn vịt có xi nhan",
-"hook": "Bông đưa vịt ra ao.",
-"luat": "Hễ vịt đầu đàn chớp mắt bên nào, cả đàn rẽ bên đó.",
-"tinh_huong": "Bông đưa vịt ra ao. Vịt đầu đàn nháy mắt làm duyên với máy ảnh, cả đàn quẹo vào tiệm tóc. Hai mắt chớp cùng lúc, đàn đứng im nhấp nháy.",
-"cao_trao": "Bông cho vịt soi gương bên bờ ao, tận dụng cú nháy mắt chào chính mình để cả đàn rẽ xuống nước. Từng con lướt qua thẳng tắp.",
-"twist": "Bông nháy mắt với máy quay. Đằng xa, cả đàn vịt quay đầu, bơi vào khung hình lần nữa.",
-"nhom": "Hội thú cưng"
-},
-{
-"tap": 16,
-"ten": "Mẹ ơi, con còn một phần trăm!",
-"hook": "Còn 10%, Bông chỉ nhúc nhích được bàn tay.",
-"luat": "Điện thoại còn bao nhiêu pin, Bông chỉ cử động được bấy nhiêu phần cơ thể.",
-"tinh_huong": "Còn 10%, Bông chỉ nhúc nhích được bàn tay. Còn 2%, hai ngón bò trên bàn. Đến 1%, ngón út cách đầu sạc đúng một đốt.",
-"cao_trao": "Bông dùng ngón út bật cuộc gọi cho mẹ. Mẹ chưa kịp nhấc thì điện thoại rung, trượt tới đế sạc. Cả nhà hồi hộp chờ Bông giơ được ngón cái.",
-"twist": "Máy báo đã sạc đầy. Bông vẫn nằm im. Mẹ ghé sát “À, hóa ra con bật chế độ tiết kiệm việc nhà”.",
-"nhom": "Công nghệ dở khóc dở cười"
-},
-{
-"tap": 17,
-"ten": "Cả phố xếp hàng theo chiều ngang",
-"hook": "Bông mua rau, hàng kéo dài qua ba con ngõ.",
-"luat": "Ở chợ này, hàng người phải xếp ngang để không ai thấy mình đứng cuối.",
-"tinh_huong": "Bông mua rau, hàng kéo dài qua ba con ngõ. Bác bán rau chạy hết chiều dài hàng để đưa một quả cà. Hàng mua cá cắt ngang hàng mua rau thành dấu cộng.",
-"cao_trao": "Bông vẽ các vòng tròn quanh từng sạp, khách cùng hướng vào người bán, cứ trống một chỗ thì điền người mới.",
-"twist": "Bác bán rau cầm chiếc loa hỏi “Ai là người đầu tiên?”. Cả vòng tròn giơ tay.",
-"nhom": "Phố xá kỳ quặc"
-},
-{
-"tap": 18,
-"ten": "Bông thi chạy tiếp sức bằng ghế",
-"hook": "Bông chạy nhanh mà ghế ngồi im.",
-"luat": "Cuộc đua này tính tốc độ của cái ghế vận động viên chạm tay vào.",
-"tinh_huong": "Bông chạy nhanh mà ghế ngồi im. Bi gắn bánh xe đồ chơi, ghế quay vòng. Đội trưởng đẩy cả ghế bành, bị kẹt ở góc cua.",
-"cao_trao": "Bông chọn ghế nhẹ, chuyền bằng cách đặt lên các tấm ván nghiêng nối tiếp, đội đi đúng vạch và giữ ghế ổn định.",
-"twist": "Về đích, trọng tài trao cúp cho ghế. Bông ngồi xuống, ghế bị xướng tên tham dự vòng chung kết.",
-"nhom": "Thi đấu mà như diễn hài"
-},
-{
-"tap": 19,
-"ten": "Bông làm bà tiên tập sự",
-"hook": "Bông định hóa xe thành kiệu, xe biến thành xô.",
-"luat": "Đũa thần của bà tiên tập sự chỉ biến được đồ vật thành thứ có cùng chữ cái đầu tiên.",
-"tinh_huong": "Bông định hóa xe thành kiệu, xe biến thành xô. Vương miện biến thành con vịt. Bà tiên chính thức đứng bên cạnh cứ mở từ điển mãi.",
-"cao_trao": "Bông chọn các vật có chữ đầu giống nhau, biến xô thành xích lô để chở khách. Cô dùng bảng cho khách tự chọn hình minh họa.",
-"twist": "Đến lúc được nhận bằng, bà tiên nôn nóng vung đũa. Bằng biến thành bánh, Bông cắn một miếng “Dạ em tốt nghiệp rồi!”.",
-"nhom": "Cổ tích bị lỗi"
-},
-{
-"tap": 20,
-"ten": "Mặt trăng có dịch vụ giao hàng",
-"hook": "Bông dán mũi tên lên, hộp bánh bay lên trần.",
-"luat": "Trọng lực ở quầy vận chuyển đối xử với kiện hàng theo mũi tên trên hộp.",
-"tinh_huong": "Bông dán mũi tên lên, hộp bánh bay lên trần. Bi dán sang trái, hộp lướt qua phòng. Bố gửi vali hai mũi tên ngược chiều, vali xoay mãi.",
-"cao_trao": "Bông xếp các nhãn theo chặng đường, gửi từng kiện vào vùng nhận có mũi tên xuống; hàng đáp nhẹ vào tay khách.",
-"twist": "Anh giao hàng cúi chào, Bông thấy mũi tên trên mũ anh chỉ lên. Anh vừa bay vừa hỏi đánh giá năm sao.",
-"nhom": "Vũ trụ xàm xí"
-},
-{
-"tap": 21,
-"ten": "Một áo khoác, hai đầu phố",
-"hook": "Thò tay vào túi trái, Bông rút trúng bó rau ở chợ.",
-"luat": "Hai túi chiếc áo khoác của Bông thông với hai đầu phố.",
-"tinh_huong": "Thò tay vào túi trái, Bông rút trúng bó rau ở chợ. Túi phải lôi ra viên phấn của thầy. Một bàn tay từ trường thò sang chợ viết giá lên quả bí.",
-"cao_trao": "Bông kẹp bảng đen bé xíu ở đầu bên trường, đưa đầu bên chợ cho bà bán rau. Cả lớp học tính tiền bằng đơn hàng thật, bà trả lại đủ đồ.",
-"twist": "Bông về nhà, móc túi tìm tiền. Bà bán rau ở đầu kia nắm tay cô bé “Ở lại trông sạp cho bà tí!”.",
-"nhom": "Tủ đồ phép thuật"
-},
-{
-"tap": 22,
-"ten": "Cái nhà bị mặc trái",
-"hook": "Bố thay áo, sofa thò ra vườn.",
-"luat": "Nhà Bông lộn trái mỗi khi ai cởi áo mà không lộn lại.",
-"tinh_huong": "Bố thay áo, sofa thò ra vườn. Bi thay áo, cả nhà chui vào trong. Máy giặt quay một mẻ, ba người ăn cơm ở sáu địa chỉ khác nhau.",
-"cao_trao": "Bông thấy trên dây phơi còn một chiếc áo trái. Cô bé nhờ bà giữ tay áo, kéo gấu áo úp lại như kéo vỏ gối. Các bức tường trở về chỗ cũ.",
-"twist": "Nhìn ra ngoài, bố vẫn ngồi uống trà. Bố thủng thẳng “Bố thích cái ban công ở tầng trệt này”.",
-"nhom": "Nhà Bông"
-},
-{
-"tap": 23,
-"ten": "Bục giảng có số lùi",
-"hook": "Lần đầu cô trở về tiết Văn.",
-"luat": "Mỗi lần cô bảo “Lùi lại một chút”, bục giảng lại lùi về tiết trước.",
-"tinh_huong": "Lần đầu cô trở về tiết Văn. Lần hai, thầy Thể dục đang đứng trên bục khởi động. Bông nhìn thấy mình của tiết trước sắp làm đổ hộp màu.",
-"cao_trao": "Bông không dám nhảy xuống. Cô bé giơ tấm biển cảnh báo cho mình hồi nãy đọc. Bạn Bông kia né gọn hộp màu.",
-"twist": "Cả lớp vừa vỗ tay thì cô bảo “Tiến bộ đấy!”. Bục lao thẳng tới buổi họp phụ huynh.",
-"nhom": "Sân trường"
-},
-{
-"tap": 24,
-"ten": "Bánh mì kẹp nhầm buổi họp",
-"hook": "Bông chụp được con ruồi.",
-"luat": "Gập ổ bánh mì lại là thứ đang nằm giữa hai nửa bánh bị kẹp gọn.",
-"tinh_huong": "Bông chụp được con ruồi. Bi kẹp tiếng khoan nhà bên vào ổ nhỏ. Bác tổ trưởng giơ ổ to trước micro, cả buổi họp biến mất, còn mỗi câu “Tôi xin nói ngắn gọn”.",
-"cao_trao": "Để tìm đoạn có kết quả thi vẽ, Bông nghe từng khúc bánh rồi mở đúng khúc có tiếng vỗ tay. Tên Cốm vang lên, cả ngõ reo hò.",
-"twist": "Bố mang phần đuôi bánh đi làm. Mới cắn một miếng đã nghe “Sau đây là mười bảy ý kiến bổ sung”.",
-"nhom": "Ăn gì hôm nay"
-},
-{
-"tap": 25,
-"ten": "Chó giữ hộ chữ “không”",
-"hook": "Bông hô “Không ngồi lên ghế!”.",
-"luat": "Tương nghe lệnh cấm là chộp mất đúng chữ “không”.",
-"tinh_huong": "Bông hô “Không ngồi lên ghế!”. Tương ngồi. Bố hô “Không tha dép đi!”. Tương tha cả đôi. Đến biển “Không phận sự miễn vào”, Tương đứng nhai chữ, cau mày.",
-"cao_trao": "Bông đổi sang lệnh khẳng định “Đặt dép vào giỏ, ngồi trên thảm”. Chú chó làm đúng hết. Bông xin Tương nhả những chữ đã lấy.",
-"twist": "Tương nhả được một chữ. Bông hỏi “Còn giấu gì nữa không?”. Nó chộp mất chữ cuối rồi lắc đầu rất thật thà.",
-"nhom": "Hội thú cưng"
-},
-{
-"tap": 26,
-"ten": "Biến gà rán thành gà rắn",
-"hook": "Gọi gà rán mà gõ thành gà rắn, một con gà dài ngoằng uốn qua bàn.",
-"luat": "Bộ gõ mới tự sửa cả thế giới theo dấu tiếng Việt Bông vừa gõ.",
-"tinh_huong": "Gọi gà rán mà gõ thành gà rắn, một con gà dài ngoằng uốn qua bàn. Sửa thành gà rận, nó ngồi gãi. Xóa chữ gà, còn mỗi con rận ngơ ngác đeo tạp dề.",
-"cao_trao": "Bông xóa cả dòng, gõ từng chữ thật chậm. Đĩa gà rán xuất hiện. Cô bé kéo bàn phím ra xa bố trước khi bố định gõ thêm món.",
-"twist": "Bố đã kịp gọi “mực”. Cả nhà ngồi nhìn đĩa mực tím. Bông lặng lẽ lấy bút máy ra chấm.",
-"nhom": "Công nghệ dở khóc dở cười"
-},
-{
-"tap": 27,
-"ten": "Băng qua đường được tặng một ô gạch",
-"hook": "Bông có hai ô, chú giao hàng có sáu ô.",
-"luat": "Mỗi lần qua vạch dành cho người đi bộ, một ô gạch biết đi theo người ấy.",
-"tinh_huong": "Bông có hai ô, chú giao hàng có sáu ô. Một bác đi tập thể dục có cả căn phòng gạch bám sau lưng, không thể vào quán trà.",
-"cao_trao": "Bông mời mọi người ghép ô gạch thành lối đi rộng tới công viên để xe đẩy qua dễ hơn. Các ô vui vẻ đứng yên khi thành một con đường.",
-"twist": "Bác tập thể dục quay về, nhìn vạch kẻ đường rồi hỏi “Thế hôm nay tôi lại được phát nền nhà à?”.",
-"nhom": "Phố xá kỳ quặc"
-},
-{
-"tap": 28,
-"ten": "Bàn cờ tự nhấc quân khi buồn ngủ",
-"hook": "Bông đang thắng thì quân xe lăn ra ngáp.",
-"luat": "Ở giải cờ tí hon, quân nào ngáp sẽ tự nhảy về ô nghỉ.",
-"tinh_huong": "Bông đang thắng thì quân xe lăn ra ngáp. Bi kể chuyện dài, ba quân tốt của đối thủ bò ra khỏi bàn. Bàn cờ chỉ còn hai vua cố mở mắt.",
-"cao_trao": "Bông đề nghị mỗi bên đi nhanh theo đồng hồ nhỏ và thay phiên đọc câu đố ngắn, quân cờ tỉnh táo quay lại đúng vị trí.",
-"twist": "Trọng tài vừa đọc kết quả xong thì ghế trọng tài tự nhảy tới ô nghỉ.",
-"nhom": "Thi đấu mà như diễn hài"
-},
-{
-"tap": 29,
-"ten": "Công chúa thuê rồng giữ váy",
-"hook": "Bông gửi váy xanh, rồng đỏ nhất quyết đuổi ra.",
-"luat": "Rồng canh kho báu chỉ nhận ra vật có màu giống mình.",
-"tinh_huong": "Bông gửi váy xanh, rồng đỏ nhất quyết đuổi ra. Đổi váy đỏ, rồng ôm luôn tấm rèm đỏ và cả thảm dưới chân vua.",
-"cao_trao": "Bông làm tủ nhiều ngăn, tô mỗi ô bằng màu vảy rồng để rồng nhận ra từng thứ rồi trả đồ đúng ô.",
-"twist": "Rồng nhận tiền công bằng quả táo đỏ, ôm táo canh cả đêm rồi xin thêm một cái két.",
-"nhom": "Cổ tích bị lỗi"
-},
-{
-"tap": 30,
-"ten": "Bông đặt một mét vuông chân không",
-"hook": "Bông mua một khối để thêm chỗ trong tủ.",
-"luat": "Máy bán hàng vũ trụ đóng gói khoảng trống thành khối vuông.",
-"tinh_huong": "Bông mua một khối để thêm chỗ trong tủ. Bi mở hai khối, phòng dài ra. Bố gom cả thùng vào bếp, đi lấy muối phải đi bằng xe đồ chơi.",
-"cao_trao": "Bông gấp các khối không gian lại như hộp giấy, xếp vào góc cần chứa đồ. Mỗi người chỉ giữ lượng khoảng trống đủ dùng.",
-"twist": "Bố phát hiện bỏ một khối vào ví. Ví rộng rãi hẳn, trong đó vẫn chỉ có đúng một tờ tiền.",
-"nhom": "Vũ trụ xàm xí"
-},
-{
-"tap": 31,
-"ten": "Khóa kéo mở luôn phông trời",
-"hook": "Kéo tới cổ, mặt trời mắc trên nóc nhà.",
-"luat": "Mỗi lần kéo khóa áo, Bông kéo theo đường chân trời.",
-"tinh_huong": "Kéo tới cổ, mặt trời mắc trên nóc nhà. Kéo xuống một gang, nắng lọt đúng vào bàn học. Đến giờ diễn, khóa kẹt, nửa sân khấu là trưa còn nửa kia đã tối.",
-"cao_trao": "Bông đổi tiết mục thành cuộc thi phối đồ ngày và đêm. Cô bé bước qua đường sáng, lật áo hai mặt từ vàng chanh sang xanh đậm.",
-"twist": "Khán giả đòi diễn lại. Bông giơ chiếc áo “Mai nhé, tối nay mẹ em còn giặt trời”.",
-"nhom": "Tủ đồ phép thuật"
-},
-{
-"tap": 32,
-"ten": "Con xin phòng riêng, nhà cho hẳn một toa",
-"hook": "Bông muốn yên tĩnh làm bài, khép cửa lần ba.",
-"luat": "Phòng nào đóng cửa quá ba lần sẽ tự tách thành một toa tàu.",
-"tinh_huong": "Bông muốn yên tĩnh làm bài, khép cửa lần ba. Phòng ngủ lăn ra sân. Bố đi tìm, tiện tay đóng cửa bếp. Bếp hú còi đuổi theo.",
-"cao_trao": "Bông dùng cây bút vạch trên lịch các giờ cả nhà phải gặp nhau. Cô biến bàn ăn thành ga chung, từng phòng ghé lại đúng bữa.",
-"twist": "Bi đặt gối lên bàn rồi chìa vé “Cho em một vé nằm từ bát cơm sang bát canh”.",
-"nhom": "Nhà Bông"
-},
-{
-"tap": 33,
-"ten": "Bài văn có mùi hành",
-"hook": "Bài tả mùa hè thơm mùi xoài.",
-"luat": "Chấm văn ở đây phải mở nắp vở ra ngửi.",
-"tinh_huong": "Bài tả mùa hè thơm mùi xoài. Tèo tả sân bóng, cô mở cửa sổ. Bông tả mẹ, cả phòng thơm nức hành phi, ai cũng xin thêm cơm.",
-"cao_trao": "Bông sợ cô tưởng mình tả quán ăn. Cô bé viết thêm đoạn mẹ tan ca vẫn cặm cụi khâu áo cho con. Mùi vải phơi nắng lẫn vào hành phi.",
-"twist": "Cô cho chín điểm. Tèo chìa bát ra “Cô ơi, cho em xin ít văn mẫu mang về.”",
-"nhom": "Sân trường"
-},
-{
-"tap": 34,
-"ten": "Tô bún tự thắt nơ",
-"hook": "Bông gọi “ít bún nhưng đừng ít quá”, nhận một cái nơ.",
-"luat": "Khách gọi món càng vòng vo, bún càng thắt nhiều nút.",
-"tinh_huong": "Bông gọi “ít bún nhưng đừng ít quá”, nhận một cái nơ. Bố dặn rau để riêng nhưng phải chung bát, bún thành quả cầu. Đoàn khách du lịch đang đợi mà cả rổ đã thành lưới.",
-"cao_trao": "Bông treo tranh từng thành phần và mời khách chỉ tay. Bún thẳng lại. Riêng chiếc nơ đầu tiên cô bé để dành làm mẫu trang trí.",
-"twist": "Một bác ngắm mãi rồi chỉ vào nơ “Cho bác y hệt, nhưng đừng giống quá”. Cả rổ tự đan thành áo len.",
-"nhom": "Ăn gì hôm nay"
-},
-{
-"tap": 35,
-"ten": "Bể cá chiếu ngược nhà Bông",
-"hook": "Bố quên chìa khóa, đi qua đi lại.",
-"luat": "Cá vàng bán vé xem người bên ngoài bể như xem thủy cung.",
-"tinh_huong": "Bố quên chìa khóa, đi qua đi lại. Cá hướng dẫn viên giới thiệu “Loài này bơi theo đường thẳng”. Bi úp mặt vào kính, đàn cá giơ điện thoại chụp.",
-"cao_trao": "Bông phát hiện khách cá đang đợi tiết mục giờ ăn. Cô bé bày biển “Hôm nay biểu diễn theo yêu cầu” rồi bắt chước đúng dáng từng con cá.",
-"twist": "Một cá con kéo vây mẹ “Nhà mình mua bạn đeo nơ về nuôi được không? Con hứa cuối tuần thay nước!”.",
-"nhom": "Hội thú cưng"
-},
-{
-"tap": 36,
-"ten": "Robot dọn sạch đến mức mất cả cửa",
-"hook": "Bông khoanh vết bẩn cạnh cửa, cửa biến mất.",
-"luat": "Robot hút bụi hút luôn những thứ được khoanh tròn trên bản đồ.",
-"tinh_huong": "Bông khoanh vết bẩn cạnh cửa, cửa biến mất. Bi vẽ vòng quanh cái ghế, bố vẫn ngồi giữa không khí. Mèo đặt mông lên màn hình, cả phòng khách trắng xóa.",
-"cao_trao": "Giữa khoảng trắng còn mỗi robot. Bông khoanh nó. Máy cố hút chính mình, lộn trái túi bụi, phun đồ đạc về chỗ cũ theo thứ tự ngược.",
-"twist": "Mọi người vỗ tay. Từ trong túi rơi thêm chiếc tất. Bố ôm lấy “Bố tìm con từ trước khi có robot cơ mà!”.",
-"nhom": "Công nghệ dở khóc dở cười"
-},
-{
-"tap": 37,
-"ten": "Bông mua đúng một mét hàng",
-"hook": "Bông mua một mét rau, cọng rau dài tới sạp cá.",
-"luat": "Mọi món ở chợ được bán theo chiều dài khi người bán đọc con số.",
-"tinh_huong": "Bông mua một mét rau, cọng rau dài tới sạp cá. Bố mua nửa mét nước mắm, chai cao như đèn đường. Bác bán bưởi đưa một quả dài ngoằng như dưa.",
-"cao_trao": "Bông dùng khuôn hình tròn làm thước, đo các món theo đường vòng để chúng cuộn gọn vào giỏ.",
-"twist": "Về tới nhà, mẹ nhờ mua hai mét hành. Bông đưa một búi hành cuộn như bánh xe, bố hỏi có cần bơm hơi không.",
-"nhom": "Phố xá kỳ quặc"
-},
-{
-"tap": 38,
-"ten": "Mỗi lần reo mừng lại thêm một vòng",
-"hook": "Bi giơ tay mừng sớm, phát sinh vòng hai.",
-"luat": "Đường đua xe đạp nở thêm một vòng khi nghe tiếng reo chiến thắng.",
-"tinh_huong": "Bi giơ tay mừng sớm, phát sinh vòng hai. Khán giả hô cố lên, đường cuộn thêm vòng ba. Bông nhìn thấy đích lùi xa dần.",
-"cao_trao": "Bông ra hiệu cả nhóm cổ vũ bằng cờ và nụ cười im lặng, đường ngừng nở, các tay đua chạm đích cùng lúc.",
-"twist": "Trọng tài mừng rỡ reo “Xong rồi!”. Đường đua cuộn một vòng tí hon quanh chân ông.",
-"nhom": "Thi đấu mà như diễn hài"
-},
-{
-"tap": 39,
-"ten": "Vua chỉ ngồi được đúng chữ “vương”",
-"hook": "Vua ngồi lên thì tấm biển rớt chữ, ghế thu nhỏ còn ghế con.",
-"luat": "Ngai vàng biến thành ghế thường nếu trên đó không có chữ “vương”.",
-"tinh_huong": "Vua ngồi lên thì tấm biển rớt chữ, ghế thu nhỏ còn ghế con. Quan thử viết chữ rất to, ngai to kín cửa. Bông thấy vua phải trèo thang.",
-"cao_trao": "Bông viết chữ vừa đủ lên miếng thẻ tháo lắp và treo sát lưng ngai, thử từng cỡ cho vua được ngồi bình thường.",
-"twist": "Vua đánh rơi thẻ xuống bát cháo. Bát cháo mọc tay vịn vàng, vua cầm thìa đứng nghiêm chào nó.",
-"nhom": "Cổ tích bị lỗi"
-},
-{
-"tap": 40,
-"ten": "Cả trạm vũ trụ có một cái chân trái",
-"hook": "Máy nghe yêu cầu giày trái phải, in toàn giày trái.",
-"luat": "Máy phát đồ phi hành gia chỉ in đúng bên được ghi đầu tiên.",
-"tinh_huong": "Máy nghe yêu cầu giày trái phải, in toàn giày trái. In găng, mọi găng đều dành tay trái. Đội chuẩn bị diễn hành bước lệch nhịp vì đồ không vừa.",
-"cao_trao": "Bông đảo mẫu in bằng gương kiểm tra, in hai lượt riêng cho từng phía, phát lại từng đôi đúng cỡ.",
-"twist": "Máy nhận lệnh in hai cái loa đối xứng. Nó in luôn hai MC cùng nói một câu ở hai đầu sân.",
-"nhom": "Vũ trụ xàm xí"
-},
-{
-"tap": 41,
-"ten": "Họa tiết rời áo đi ăn trưa",
-"hook": "Cá trên áo Bi nhảy vào bể.",
-"luat": "Đến trưa, hình in trên áo được nghỉ giải lao mười lăm phút.",
-"tinh_huong": "Cá trên áo Bi nhảy vào bể. Mấy quả dâu đi trốn quầy sinh tố. Đúng giờ chụp ảnh lớp, con hổ trên áo Bông cắp hộp cơm đi mất.",
-"cao_trao": "Bông mượn tấm khăn kẻ, trải thành khu dã ngoại rồi chụp từ trên cao. Người và hình in ngồi xen nhau, con hổ còn chia trứng cho bạn.",
-"twist": "Rửa ảnh xong, đám họa tiết đã về áo. Ảnh lớp chỉ còn mấy đứa đang đút cơm vào khoảng không.",
-"nhom": "Tủ đồ phép thuật"
-},
-{
-"tap": 42,
-"ten": "Bi bán vé vào phòng chị",
-"hook": "Bi mua một vé hỏi “Chị có bận không?” rồi hết lượt.",
-"luat": "Ai gõ cửa phòng Bông cũng phải mua vé theo số câu định hỏi.",
-"tinh_huong": "Bi mua một vé hỏi “Chị có bận không?” rồi hết lượt. Bố mua vé tháng. Mẹ đứng ngoài cửa, xách rổ quần áo, nhất quyết không mua.",
-"cao_trao": "Bông thấy mẹ giơ tờ giấy “Ăn cơm!”. Cô sáng mắt, mở quầy đổi vé lấy việc nhà, Bi gấp áo còn bố lau bàn để dành lượt hỏi.",
-"twist": "Bữa tối, Bông hỏi “Hôm nay ăn gì thế mẹ?”. Mẹ chìa cái rổ “Ba cái áo. Câu vừa rồi tính luôn”.",
-"nhom": "Nhà Bông"
-},
-{
-"tap": 43,
-"ten": "Tổ trưởng của tổ kiến",
-"hook": "Bông vừa nhận chức, đàn kiến trình đơn xin đổi đường đi.",
-"luat": "Ai làm tổ trưởng thì phải quản tất cả các tổ ở trường.",
-"tinh_huong": "Bông vừa nhận chức, đàn kiến trình đơn xin đổi đường đi. Chim sẻ xin sửa mái. Tổ ong mang cả tổ đến dự họp phụ huynh.",
-"cao_trao": "Giờ chào cờ sắp bắt đầu mà kiến vẫn đang điểm danh. Bông trải bản đồ sân trường, giao mỗi tổ một ô tự quản rồi nhận báo cáo theo đàn.",
-"twist": "Kiến trưởng giơ tay “Thưa chị, tổ em vắng một bạn”. Cắt xuống chân Bông. Một con kiến đang giơ biển “Lạc tổ”.",
-"nhom": "Sân trường"
-},
-{
-"tap": 44,
-"ten": "Hội nghị hạt cơm",
-"hook": "Cơm trắng biểu quyết ăn với cá.",
-"luat": "Trong nồi cơm này, việc gì cũng phải được hơn nửa số hạt đồng ý.",
-"tinh_huong": "Cơm trắng biểu quyết ăn với cá. Cơm cháy đòi kho quẹt. Cả nhà đói meo vì một hạt bỏ phiếu trắng, kiểm lại từ đầu ba lượt.",
-"cao_trao": "Bông nhấc vung hỏi “Có ai đồng ý chia thành hai đĩa không?”. Hai phe reo hò. Cô bé úp cơm ra hai đĩa, mỗi bên có món mình thích.",
-"twist": "Bỗng một giọng nhỏ xíu trong nồi “Tôi phản đối!”. Hạt cơm dính ở vung yêu cầu tính cả phiếu từ xa.",
-"nhom": "Ăn gì hôm nay"
-},
-{
-"tap": 45,
-"ten": "Chim sẻ mở sân bay ở ban công",
-"hook": "Bông phơi khăn sọc.",
-"luat": "Ban công nào có vạch kẻ là chim sẻ được phép hạ cánh.",
-"tinh_huong": "Bông phơi khăn sọc. Một con đáp xuống, rồi mười con. Con cuối kéo cả vali hạt kê, cả ban công tắc nghẽn vì không ai chịu rời đường băng.",
-"cao_trao": "Bông trải khăn khác thành bến đỗ, lấy hai chiếc tất làm cờ chỉ đường. Từng chuyến hạ cánh gọn gàng, sân phơi thông thoáng trở lại.",
-"twist": "Bà ra phơi chiếc chăn kẻ ô. Từ trên cao vang tiếng “Chuyến bay chở đoàn ngỗng xin phép hạ cánh”.",
-"nhom": "Hội thú cưng"
-},
-{
-"tap": 46,
-"ten": "Ống kính chỉ nhận diện mỗi cái nơ",
-"hook": "Ảnh lớp hiện 42 chiếc nơ có răng.",
-"luat": "Bộ lọc làm đẹp lấy món nổi bật nhất làm gương mặt của cả nhóm.",
-"tinh_huong": "Ảnh lớp hiện 42 chiếc nơ có răng. Bông tháo nơ, cả lớp biến thành 42 cái răng khểnh của Tèo. Thầy giơ tay che ống kính, ảnh đầy ngón cái đeo kính.",
-"cao_trao": "Bông lót tờ giấy có 42 ô vào trước ống kính. Mỗi bạn đứng vào một ô, máy phải lấy nét riêng từng người. Chỉ còn một ô ở góc bị trống.",
-"twist": "Khi rửa ảnh, ô trống có cái chổi. Bên dưới máy tự ghi “Thành viên có mặt đầy đủ nhất lớp”.",
-"nhom": "Công nghệ dở khóc dở cười"
-},
-{
-"tap": 47,
-"ten": "Ghế công viên có chế độ đặt chỗ",
-"hook": "Bố đặt chỗ ngồi uống trà, ghế có hốc ôm cái bụng.",
-"luat": "Ghế đá dành chỗ bằng cách nở ra đúng hình bóng người đặt.",
-"tinh_huong": "Bố đặt chỗ ngồi uống trà, ghế có hốc ôm cái bụng. Bi đặt chỗ nằm, ghế dài cả lối đi. Chim sẻ đậu lên ghế, một hốc bé bằng quả trứng hiện ra.",
-"cao_trao": "Bông dùng phấn vẽ hình cả nhóm đang ngồi sát nhau, ghế biến thành băng dài vừa đủ chỗ.",
-"twist": "Con mèo ngáp một cái rồi duỗi mình. Ghế kéo dài tới tận cây bên kia hồ.",
-"nhom": "Phố xá kỳ quặc"
-},
-{
-"tap": 48,
-"ten": "Trọng tài có ba cái còi",
-"hook": "Trọng tài nhầm còi, cầu thủ đứng mà bóng vẫn lăn.",
-"luat": "Còi thứ nhất dừng người, còi thứ hai dừng bóng, còi thứ ba dừng mọi thứ mặc áo kẻ sọc.",
-"tinh_huong": "Trọng tài nhầm còi, cầu thủ đứng mà bóng vẫn lăn. Đổi còi, bóng treo giữa trời. Thổi lần ba, chính trọng tài đứng im miệng còn chu ra.",
-"cao_trao": "Bông xếp ba còi vào các ngăn có biểu tượng, cho phát âm ngược từng loại để giải phóng đúng thứ đã bị dừng.",
-"twist": "Trận tiếp tục. Trọng tài mặc áo trơn để tránh nhầm. Ông thổi còi thứ ba, đầu bếp mặc tạp dề sọc bên căng tin đứng im giữa lúc tung bánh.",
-"nhom": "Thi đấu mà như diễn hài"
-},
-{
-"tap": 49,
-"ten": "Cây đèn thần cấp nhầm phiếu thứ tự",
-"hook": "Bông cầm số 8 trong khi thần mới phục vụ số 2.",
-"luat": "Thần đèn đáp ứng điều ước theo số ghi trên phiếu khách đang cầm.",
-"tinh_huong": "Bông cầm số 8 trong khi thần mới phục vụ số 2. Một khách ước ghế, người số 3 xin ghế dài, số 4 xin cả phòng khách. Sảnh đầy ghế.",
-"cao_trao": "Bông sắp lại phiếu theo thứ tự, hỏi ai cần cùng một loại đồ để gom thành một lần thực hiện, nhường người đang cần nhất.",
-"twist": "Đến lượt Bông ước được về nhà, thần rút số 9 “Xin chờ chuyến về, em lấy nhầm số của phòng chờ rồi.”",
-"nhom": "Cổ tích bị lỗi"
-},
-{
-"tap": 50,
-"ten": "Một ngày có hai mặt đất",
-"hook": "Bông cầm bản đồ dựng đứng, đất chạy lên tường.",
-"luat": "Trên hành tinh này mặt đất xuất hiện dưới chân người đang cầm bản đồ.",
-"tinh_huong": "Bông cầm bản đồ dựng đứng, đất chạy lên tường. Bi lật bản đồ, ghế treo ngược. Bố đặt bản đồ cạnh đĩa, nồi canh đứng ngang trước mặt.",
-"cao_trao": "Bông gắn bản đồ lên trục xoay cố định có vạch ngang, cả nhóm đi theo hướng an toàn rồi từ từ chỉnh lại mặt đất.",
-"twist": "Bố định cất bản đồ vào túi. Bông đưa cho ông cái khay “Để yên đây, bố ạ!”.",
-"nhom": "Vũ trụ xàm xí"
-},
-{
-"tap": 51,
-"ten": "Đôi tất giấu chân",
-"hook": "Đầu gối Bông lơ lửng trên giày.",
-"luat": "Đi tất sọc thì chân sẽ tàng hình ở đúng những đoạn có sọc.",
-"tinh_huong": "Đầu gối Bông lơ lửng trên giày. Bi đi tất chấm bi trông như bị bấm lỗ. Đội múa nhìn xuống chân nhau để bắt nhịp, rối thành mớ dây.",
-"cao_trao": "Bông dùng dây giày màu cam buộc nơ ở cổ chân. Tắt đèn sân khấu, cả đội chỉ còn những chiếc nơ nhảy đều tăm tắp.",
-"twist": "Bố xem xong kéo cao tất khoe con. Tivi sau chân bố hiện rõ tỷ số. Bà bảo “Đứng yên, sắp đá phạt!”.",
-"nhom": "Tủ đồ phép thuật"
-},
-{
-"tap": 52,
-"ten": "Đi tìm bố trong ảnh gia đình",
-"hook": "Bố chạy vào lúc máy kêu tách.",
-"luat": "Chụp ảnh hẹn giờ xong, người tới muộn nhất sẽ bị kẹt trong ảnh.",
-"tinh_huong": "Bố chạy vào lúc máy kêu tách. Bố thành người tí hon trong khung, lấy tay gõ kính. Bi bày bánh trước ảnh, bố quay lưng ngồi dỗi.",
-"cao_trao": "Bông đặt khung vào bức ảnh kế tiếp, bảo bố chạy vào hàng đầu tiên. Cả nhà đứng sẵn. Cô kéo con gấu bông vào sau cùng để đổi chỗ cho bố.",
-"twist": "Ảnh mới có đủ nhà. Ở góc dưới, gấu bông giơ hai ngón tay tạo dáng như đã chờ việc này từ lâu.",
-"nhom": "Nhà Bông"
-},
-{
-"tap": 53,
-"ten": "Vở ô ly thành chung cư",
-"hook": "Bông định làm Toán thì tầng ba đang ăn cỗ.",
-"luat": "Mỗi ô trống trong vở Bông đều có một hộ tí hon dọn vào ở.",
-"tinh_huong": "Bông định làm Toán thì tầng ba đang ăn cỗ. Viết dấu cộng, hàng xóm treo quần áo lên phơi. Đặt dấu bằng, họ kê luôn giường tầng.",
-"cao_trao": "Cô bé dành trang cuối vẽ nhà mới có ban công, nối hai trang bằng thước kẻ. Cả khu chuyển nhà, Bông kịp viết đáp số.",
-"twist": "Cô phê “Cần trình bày thoáng hơn”. Một ông tí hon khoanh ngay chữ “thoáng” để mở cửa sổ.",
-"nhom": "Sân trường"
-},
-{
-"tap": 54,
-"ten": "Một viên trân châu không chịu chìm",
-"hook": "Bông gọi cốc cỡ nhỏ, Tèo xin hút thử.",
-"luat": "Trân châu cứ lọt qua ống hút lại phồng thành một quả bóng.",
-"tinh_huong": "Bông gọi cốc cỡ nhỏ, Tèo xin hút thử. Một quả bóng đẩy bật nắp. Ba quả tiếp theo dựng rạp, chắn mất màn chiếu phim ngoài sân.",
-"cao_trao": "Bông trải vải trắng giữa hai chùm bóng, biến chúng thành cột treo màn hình. Khán giả trải chiếu xem phim ngay trước quán.",
-"twist": "Màn hình từ từ nhấc bổng cả hai cột. Từ xa bác chủ quán gọi “Đứa nào gọi thêm topping đấy?”.",
-"nhom": "Ăn gì hôm nay"
-},
-{
-"tap": 55,
-"ten": "Thỏ đặt cà rốt bằng tai",
-"hook": "Bông tập kể chuyện cho thỏ.",
-"luat": "Cứ dựng hai tai lên là thỏ đặt thêm hai củ cà rốt.",
-"tinh_huong": "Bông tập kể chuyện cho thỏ. Hễ đến đoạn hấp dẫn, tai nó bật dậy. Xe giao hàng đến dồn dập. Cô bé kể tới con sói, cả trại dựng tai.",
-"cao_trao": "Bông đọc điều khoản giao hàng, thấy mục “Cụp một tai để hủy một củ”. Cô kể xen kẽ thời khóa biểu với chuyện phiêu lưu, tai dựng rồi cụp vừa đủ cho bữa tối.",
-"twist": "Bác giao hàng ghé tai nói nhỏ “Bác là sói cải trang”. Hai chiếc tai bật phắt lên, bác thở dài quay về lấy hàng.",
-"nhom": "Hội thú cưng"
-},
-{
-"tap": 56,
-"ten": "Con trỏ chuột rơi khỏi màn hình",
-"hook": "Bông rê chuột, mũi tên kéo theo ghế xoay, thùng rác rồi cả cửa phòng.",
-"luat": "Con trỏ trắng dài bằng cái chổi đang kéo nhầm mọi thứ nó chạm vào.",
-"tinh_huong": "Bông rê chuột, mũi tên kéo theo ghế xoay, thùng rác rồi cả cửa phòng. Bố chạy ra giúp, bị quét xanh từ đầu đến chân cùng dòng “Đã chọn cả bố”.",
-"cao_trao": "Bông nhớ muốn bỏ chọn chỉ cần bấm chỗ trống. Phòng chật quá, cô bé mở rèm, đưa mũi tên lên khoảng trời xanh rồi bấm.",
-"twist": "Bố rơi phịch xuống ghế. Mặt trời sáng viền xanh. Bông lí nhí “Bố ơi, đừng bấm xóa”.",
-"nhom": "Công nghệ dở khóc dở cười"
-},
-{
-"tap": 57,
-"ten": "Tiệm cắt tóc cắt luôn đường viền",
-"hook": "Bông nhờ cắt phần tóc xù trên ảnh, ảnh mất tóc.",
-"luat": "Tiệm dùng kéo phép cắt được đường viền của mọi đồ vật trong ảnh khách mang tới.",
-"tinh_huong": "Bông nhờ cắt phần tóc xù trên ảnh, ảnh mất tóc. Bố mang ảnh chiếc ghế, thợ xén nhầm tay vịn đang ngồi. Bác hàng xóm mang ảnh vườn, hàng rào biến mất.",
-"cao_trao": "Bông xếp ảnh theo lớp, che hết những gì không muốn cắt, rồi vẽ đường viền mới bằng bút dạ. Các vật trở lại gọn gàng.",
-"twist": "Thợ khoe ảnh tiệm được sửa đẹp, Bông nhìn ra ngoài “Chú quên vẽ lại cửa!”.",
-"nhom": "Phố xá kỳ quặc"
-},
-{
-"tap": 58,
-"ten": "Cuộc thi nhảy xa tính cả cái nơ",
-"hook": "Bông bật nhảy, nơ tung cao.",
-"luat": "Trọng tài đo khoảng cách từ vật xa nhất thuộc về người nhảy.",
-"tinh_huong": "Bông bật nhảy, nơ tung cao. Đối thủ thả khăn dài tới cuối hố cát. Bi cầm ô bay qua vạch, ô đáp trước người.",
-"cao_trao": "Bông đề xuất đo điểm tiếp đất của giày và dùng thẻ đánh dấu vật rơi để chấm giải phụ vui nhộn.",
-"twist": "Bi không thắng nhảy xa nhưng chiếc ô nhận giải “Vận động viên tự lập”.",
-"nhom": "Thi đấu mà như diễn hài"
-},
-{
-"tap": 59,
-"ten": "Lâu đài bị khóa bằng một câu đố quá dễ",
-"hook": "Ai cũng nói hai cộng hai bằng bốn, cửa im re.",
-"luat": "Cửa lâu đài chỉ mở khi người đứng trước đọc câu trả lời sai.",
-"tinh_huong": "Ai cũng nói hai cộng hai bằng bốn, cửa im re. Quan thử câu đố khó, trả lời đúng hết. Bông nói “bằng con cá”, cửa hé ra một khe.",
-"cao_trao": "Bông tổ chức trò trả lời ngớ ngẩn, quan và vua thay phiên nói sai. Cửa mở rộng đủ để đưa cả đoàn khách qua.",
-"twist": "Cửa hỏi “Ai là vua?”. Vua chỉ chính mình, cửa khóa. Ông chỉ cái ghế, cửa mở và lính đồng thanh chào ghế.",
-"nhom": "Cổ tích bị lỗi"
-},
-{
-"tap": 60,
-"ten": "Nhà hàng ngoài hành tinh nấu bằng biểu cảm",
-"hook": "Bông cười, bánh có hai má.",
-"luat": "Đầu bếp đọc nét mặt khách để quyết định hình dạng món ăn.",
-"tinh_huong": "Bông cười, bánh có hai má. Bi há miệng, súp có lỗ tròn ở giữa. Bố nhăn mày khi đọc giá, bánh mì gấp thành chữ V.",
-"cao_trao": "Bông đưa các thẻ hình thức ăn rồi giữ nét mặt đúng theo món muốn gọi. Đầu bếp sắp thành từng đĩa có hình vui.",
-"twist": "Đầu bếp xin chụp ảnh kỷ niệm, tất cả cười. Từ bếp chạy ra thêm sáu đĩa bánh cười miễn phí.",
-"nhom": "Vũ trụ xàm xí"
-},
-{
-"tap": 61,
-"ten": "Nón rộng vành đến đâu, biển tới đó",
-"hook": "Bông thử mũ, cát lọt vào dép.",
-"luat": "Đội mũ đi biển trong nhà là dưới vành mũ xuất hiện bãi biển.",
-"tinh_huong": "Bông thử mũ, cát lọt vào dép. Mẹ nhờ thử chiếc vành rộng, ghế sofa ra tận mép nước. Bi mượn ô che nắng làm mũ, tủ giày biến thành bến thuyền.",
-"cao_trao": "Bông đặt mũ lên đầu gấu bông, rồi thay bằng mũ tí hon cho búp bê. Bãi biển thu vừa cái khay, cả nhà dựng lâu đài cát bằng thìa.",
-"twist": "Mẹ vẫn nghe tiếng rao. Một bác bán kem bé xíu ngoi lên khỏi cốc “Chị lấy mấy que để em còn về?”.",
-"nhom": "Tủ đồ phép thuật"
-},
-{
-"tap": 62,
-"ten": "Bà ngoại chống phân thân",
-"hook": "Một bà buộc tóc cho Bông.",
-"luat": "Mỗi câu “Bà ơi” gọi ra thêm một bà ngoại.",
-"tinh_huong": "Một bà buộc tóc cho Bông. Hai bà gọt xoài. Bi sang mời cơm, mười sáu bà đuổi theo hỏi có ăn thêm không. Chẳng ai tìm được bà thật để đưa đi xem hội.",
-"cao_trao": "Bông hỏi ai còn nhớ hôm hai bà cháu ăn vụng kem. Mọi bà đều giơ tay. Cô bé đổi ý, thuê hẳn xe buýt đưa cả hội đi chơi.",
-"twist": "Người lái xe kéo kính xuống “Bà lái nhé?”. Mười sáu bà cùng quay sang xem ai vừa gọi.",
-"nhom": "Nhà Bông"
-},
-{
-"tap": 63,
-"ten": "Cô cho lớp nghỉ một dấu phẩy",
-"hook": "Tèo xin đọc bài, lén chèn phẩy sau từng tiếng.",
-"luat": "Đọc tới dấu phẩy, cả lớp được nghỉ đúng một phút.",
-"tinh_huong": "Tèo xin đọc bài, lén chèn phẩy sau từng tiếng. Cả lớp vừa đá cầu vừa nghe hết một câu. Bông chợt nhớ buổi diễn sắp bắt đầu mà bài vẫn còn bốn trang.",
-"cao_trao": "Bông nhận đọc đoạn tiếp. Cô bé gom danh sách dài thành một từ “vân vân”, đưa cả lớp đến dấu chấm cuối đúng lúc mở màn.",
-"twist": "Thầy hiệu trưởng bước ra cầm bài phát biểu. Hàng đầu đồng loạt mở ghế xếp khi thấy trang đầu toàn dấu phẩy.",
-"nhom": "Sân trường"
-},
-{
-"tap": 64,
-"ten": "Đĩa bánh có chế độ chia đều",
-"hook": "Hai chị em định chia đôi.",
-"luat": "Hễ ai nói “chia đều”, đĩa bánh chia cho tất cả những ai đang nhìn.",
-"tinh_huong": "Hai chị em định chia đôi. Mèo nhìn qua cửa, bánh chia ba. Bố bật gọi video cho cả họ, mỗi phần bé bằng hạt vừng.",
-"cao_trao": "Bông xin cả nhà nhắm mắt, chia sẵn hai miếng, rồi nhìn Bi. Nó vẫn nhắm nghiền vì muốn nhường chị. Bông đặt miếng to hơn vào tay em rồi nhắc lại “Chia đều nhé!”.",
-"twist": "Một nghìn cái mắt trên chiếc áo họa tiết của Bi đồng loạt mở ra. Hai chị em lặng lẽ lấy thìa xúc vụn.",
-"nhom": "Ăn gì hôm nay"
-},
-{
-"tap": 65,
-"ten": "Huấn luyện viên tí hon trong vỏ ốc",
-"hook": "Bông đi thi tiếp sức, vừa đặt chân vào đường đua đã mất nửa phút mới chớp xong một mắt.",
-"luat": "Ốc sên bò tới đâu, mọi thứ trên vệt nhớt đều chạy chậm như nó.",
-"tinh_huong": "Bông đi thi tiếp sức, vừa đặt chân vào đường đua đã mất nửa phút mới chớp xong một mắt. Trọng tài định thổi còi, hai má cứ phồng mãi.",
-"cao_trao": "Cô bé quan sát thấy chỉ vệt bóng mới làm chậm. Bông nhảy theo các khoảng khô, quay lại dùng phần đường chậm tập cho bạn cách trao gậy thật chuẩn.",
-"twist": "Đội tập xong mới nghe tiếng “TUÝT!”. Trọng tài vừa phát lệnh xuất phát. Bông cười “Lần này cháu xin đứng chỗ khô!”.",
-"nhom": "Hội thú cưng"
-},
-{
-"tap": 66,
-"ten": "Nhà mất mạng, cả xóm đứng hình",
-"hook": "Cô bán hàng kẹt giữa cái ngáp, chú hàng xóm đứng chu môi, bố giữ nguyên nụ cười chụp ảnh.",
-"luat": "Cứ ai đang kể chuyện qua mạng mà mất sóng thì mắc kẹt ở đúng nét mặt cuối.",
-"tinh_huong": "Cô bán hàng kẹt giữa cái ngáp, chú hàng xóm đứng chu môi, bố giữ nguyên nụ cười chụp ảnh. Bông phải bê bát tới tận miệng bố mà miệng vẫn cười khít.",
-"cao_trao": "Bông thấy một vạch sóng ở ban công. Cô bé bật điểm phát sóng di động, đi khắp khu tập thể, từng khuôn mặt được thả ra đúng chỗ câu nói bị đứt.",
-"twist": "Cả xóm đồng thanh nói nốt hai chữ “Nghe không?”. Bông giật mình đánh rơi máy, kẹt luôn ở tư thế há hốc.",
-"nhom": "Công nghệ dở khóc dở cười"
-},
-{
-"tap": 67,
-"ten": "Bác bảo vệ giữ hộ các cái bóng",
-"hook": "Bố nhận nhầm bóng một con trâu, góc tường mọc sừng.",
-"luat": "Cổng hội làng tự thu bóng của khách để khỏi chen chúc khi đi qua.",
-"tinh_huong": "Bố nhận nhầm bóng một con trâu, góc tường mọc sừng. Bông nhận nhầm bóng bác bán kẹo, đi đâu bóng cũng cầm mẹt. Bi có bóng của cái ghế.",
-"cao_trao": "Bông dùng đèn sân khấu, nhờ mọi người diễn lại dáng đứng lúc vào cổng, từng bóng tìm đúng hình khớp với mình.",
-"twist": "Còn một bóng tròn. Bác bảo vệ giơ chiếc ô, bóng nhảy lên. “May quá, suýt phải nuôi thêm một cái bóng.”",
-"nhom": "Phố xá kỳ quặc"
-},
-{
-"tap": 68,
-"ten": "Vợt cầu lông bắt luôn chữ",
-"hook": "Bình luận viên nói “cao”, cầu lông lao lên trần.",
-"luat": "Vợt mới đánh trúng chữ hiện lên mỗi khi ai bình luận trận đấu.",
-"tinh_huong": "Bình luận viên nói “cao”, cầu lông lao lên trần. Nói “nhanh”, cầu thành vệt trắng. Bông đánh trúng chữ “hỏng”, lưới rơi phịch.",
-"cao_trao": "Bông nhờ khán giả dùng bảng tay để cổ vũ, chỉ để một người nói từ chỉ hướng vừa đủ, khôi phục lưới bằng chữ “lành”.",
-"twist": "Bình luận viên vô tình nói “hết giờ”, đồng hồ trên tường biến mất. Ai cũng xin chơi thêm.",
-"nhom": "Thi đấu mà như diễn hài"
-},
-{
-"tap": 69,
-"ten": "Bông xin mượn cánh của nàng tiên",
-"hook": "Bông chỉ lưng thì cánh mọc ở ba lô.",
-"luat": "Cánh tiên mọc đúng nơi người mượn đang chỉ tay.",
-"tinh_huong": "Bông chỉ lưng thì cánh mọc ở ba lô. Bi chỉ giày, giày bay quanh phòng. Bác nấu bếp chỉ chiếc nồi, nồi bay tới bàn vua.",
-"cao_trao": "Bông tập chỉ vào hình vẽ của chính vật cần cánh, rồi dùng nồi bay làm dịch vụ bưng đồ trên bàn tiệc.",
-"twist": "Vua giơ tay xin thêm món, cánh mọc ở thìa. Chiếc thìa cúi chào rồi bay xuống bếp đặt món hộ vua.",
-"nhom": "Cổ tích bị lỗi"
-},
-{
-"tap": 70,
-"ten": "Bông giặt thử một đám tinh vân",
-"hook": "Bông chọn màu đỏ, cả hội mất màu áo.",
-"luat": "Máy giặt vũ trụ tách các màu đã chọn thành những viên bi màu.",
-"tinh_huong": "Bông chọn màu đỏ, cả hội mất màu áo. Bi chọn xanh, bầu trời nhạt phếch. Bố chọn tất cả, bên trong máy đầy bi cầu vồng.",
-"cao_trao": "Bông phân bi theo từng ngăn màu và bấm xả ngược đúng địa điểm, trả lại từng màu vào áo và phong cảnh.",
-"twist": "Bố còn một viên nâu, bỏ vào túi. Từ xa, ly cacao trong quán biến thành sữa trắng.",
-"nhom": "Vũ trụ xàm xí"
-},
-{
-"tap": 71,
-"ten": "Khăn quàng biết biên tập",
-"hook": "Bông quay clip thi kể chuyện.",
-"luat": "Thắt nơ thì cảnh vừa quay sẽ có cái kết khác.",
-"tinh_huong": "Bông quay clip thi kể chuyện. Thắt nơ bướm, hoàng tử bay mất. Thắt nút kép, xuất hiện hai phù thủy đòi chia tiền công. Hạn nộp chỉ còn một phút.",
-"cao_trao": "Bông thả lỏng khăn, quay cảnh hậu trường hai phù thủy đang đếm tiền xu. Tới đoạn hết tiền, cô bé thắt một nút thật bé.",
-"twist": "Một phù thủy tí hon ló ra khỏi túi “Vai phụ đây, đến lấy nốt hai nghìn”.",
-"nhom": "Tủ đồ phép thuật"
-},
-{
-"tap": 72,
-"ten": "Cả nhà lọt vào cuộc gọi nhóm",
-"hook": "Bố ở ô trên đánh rơi kính xuống bát canh của bà ở ô dưới.",
-"luat": "Cuộc gọi video ở nhà Bông hút cả người vào từng ô bé tí.",
-"tinh_huong": "Bố ở ô trên đánh rơi kính xuống bát canh của bà ở ô dưới. Bi xoay điện thoại, cả nhà trượt dồn một góc. Mèo Mướp bước qua nút tắt tiếng.",
-"cao_trao": "Bông kéo khung của mình sát khung bà, chuyền kính qua đường viền rồi ghép tất cả các ô thành một cửa lớn để chui ra.",
-"twist": "Cả nhà đã an toàn. Chỉ còn Mướp ngồi giữa màn hình họp, bên dưới ghi “Người chủ trì”.",
-"nhom": "Nhà Bông"
-},
-{
-"tap": 73,
-"ten": "Tẩy một nét, mất một tầng",
-"hook": "Bông tẩy vết lem ở cổng, bác bảo vệ bỗng ngồi giữa sân.",
-"luat": "Sơ đồ trường vẽ bằng bút chì. Tẩy chỗ nào, chỗ ấy biến mất!",
-"tinh_huong": "Bông tẩy vết lem ở cổng, bác bảo vệ bỗng ngồi giữa sân. Tèo tẩy đường viền phòng nhạc. Cả dàn đồng ca hát giữa trời.",
-"cao_trao": "Bông thấy vụn tẩy có cả tay nắm cửa bé xíu. Cô bé xếp các mẩu đúng vị trí rồi ép lại bằng quyển từ điển, các phòng bật về chỗ cũ.",
-"twist": "Duy có phòng giám thị dính vào đế dép Tèo. Từ hôm ấy, em đi đâu thầy đi đấy.",
-"nhom": "Sân trường"
-},
-{
-"tap": 74,
-"ten": "Bánh sinh nhật chia tầng theo tuổi",
-"hook": "Tầng mười chạm quạt, tầng hai mươi chọc qua mái.",
-"luat": "Mỗi tuổi thêm một tầng bánh. Hôm nay ông tròn tám mươi.",
-"tinh_huong": "Tầng mười chạm quạt, tầng hai mươi chọc qua mái. Cô bán bánh đến tầng ba mươi đã hỏi nhà còn mấy tầng. Ông vẫn ung dung giữ một cái đĩa con.",
-"cao_trao": "Bông xin xếp các tầng nằm ngang như đoàn tàu, đánh số từng toa bằng kem. Ông đi dọc con ngõ, mỗi nhà góp một que nến và một câu chúc.",
-"twist": "Ông nhìn toa cuối, khẽ hỏi “Lúc đặt bánh, đứa nào khai tuổi mụ đấy?”. Một toa bé xíu lọc cọc chạy tới.",
-"nhom": "Ăn gì hôm nay"
-},
-{
-"tap": 75,
-"ten": "Gà mái đẻ ra mật khẩu",
-"hook": "Bông đặt mật khẩu cho nhật ký.",
-"luat": "Gà mái nghe ai đặt mật khẩu thì đẻ một quả trứng có khóa.",
-"tinh_huong": "Bông đặt mật khẩu cho nhật ký. Bi đọc mật khẩu đồ chơi. Bà ra nhặt một rổ trứng, chiếc nào cũng đòi đăng nhập, có quả còn bắt nhận diện mỏ.",
-"cao_trao": "Bông đưa gà mẹ tới soi từng quả. Nó gật đầu cho cả đàn mở khóa. Một lũ gà con lon ton chạy ra khiến bà quên cả việc đi chợ.",
-"twist": "Con cuối cùng không chịu ra. Vỏ trứng hiện “Vui lòng chọn tất cả hình có gà mẹ.”.",
-"nhom": "Hội thú cưng"
-},
-{
-"tap": 76,
-"ten": "Máy in 3D thiếu mất chiều cao",
-"hook": "Bông in cốc, nước tràn ngang bàn.",
-"luat": "Máy in hết mực chiều cao, in gì ra cũng mỏng đúng một tờ giấy.",
-"tinh_huong": "Bông in cốc, nước tràn ngang bàn. In ghế, bố ngồi luôn xuống nền. Mô hình trường cho hội thi chỉ là một tấm bìa lọt tọt qua khe cửa.",
-"cao_trao": "Bông vẽ từng bức tường nằm ngửa, in rời, gấp các mép rồi cài chúng vào nhau. Ngôi trường dựng đứng, còn gấp gọn vào vở mang đi thi được.",
-"twist": "Giám khảo xin xem căng tin. Bông rút chiếc bánh mì mỏng dính trong ví “Dạ, có cả suất ăn mang đi ạ!”.",
-"nhom": "Công nghệ dở khóc dở cười"
-},
-{
-"tap": 77,
-"ten": "Quầy đổi tiếng ồn lấy đồ yên tĩnh",
-"hook": "Tiếng còi hóa sợi dây thẳng, tiếng trống hóa quả cầu nảy.",
-"luat": "Máy ở lễ hội đổi mỗi âm thanh thành một đồ vật có hình dáng tương ứng.",
-"tinh_huong": "Tiếng còi hóa sợi dây thẳng, tiếng trống hóa quả cầu nảy. Bố ho một tiếng, rơi ra hai cục bông. Cả dàn nhạc biến thành một đống đồ lăn lóc.",
-"cao_trao": "Bông xếp các vật theo thứ tự bản nhạc rồi đưa lại vào máy, âm thanh được phát ra vừa đủ cho tiết mục.",
-"twist": "Bác bán hàng khẽ thở dài, máy nhả ra cái gối. Bác nằm luôn cạnh sân khấu.",
-"nhom": "Phố xá kỳ quặc"
-},
-{
-"tap": 78,
-"ten": "Hội kéo co kéo mất vạch giữa",
-"hook": "Đội Bông kéo qua vạch, vạch chui vào dây.",
-"luat": "Sợi dây kéo co hút mọi vạch màu đỏ nó chạm qua.",
-"tinh_huong": "Đội Bông kéo qua vạch, vạch chui vào dây. Đội kia kéo qua sân kế bên, cả lối chạy mất đường biên. Trọng tài chẳng biết đội nào thắng.",
-"cao_trao": "Bông thay vạch sơn bằng hai cọc đứng, thắt nơ ở giữa dây, cả hai đội thi lại theo vị trí chiếc nơ.",
-"twist": "Dây vừa đặt xuống, Bông nhìn nơ tóc đỏ của mình bị kéo dài thành cờ đích.",
-"nhom": "Thi đấu mà như diễn hài"
-},
-{
-"tap": 79,
-"ten": "Tấm biển đang sửa gọi nhầm ngai vàng",
-"hook": "Cầu gỗ hỏng, biển đang sửa gọi chiếc cầu đồ chơi thay thế.",
-"luat": "Đồ vật được treo biển đang sửa sẽ nhường chỗ cho vật cùng chức năng gần nhất.",
-"tinh_huong": "Cầu gỗ hỏng, biển đang sửa gọi chiếc cầu đồ chơi thay thế. Cổng làng hỏng, nó gọi cổng chuồng gà. Dân làng phải cúi người qua từng chỗ.",
-"cao_trao": "Bông tập hợp đồ thay thế đủ kích cỡ, gỡ biển sai vị trí, dựng một bộ cầu tạm theo nhóm. Thợ có thời gian sửa cầu thật.",
-"twist": "Bác thợ treo biển lên ghế mình nghỉ trưa, ghế được thay bằng ngai vàng từ cung vua.",
-"nhom": "Cổ tích bị lỗi"
-},
-{
-"tap": 80,
-"ten": "Hành tinh có bảng điều khiển quá nhiều nút",
-"hook": "Bi bấm hình ghế, ghế to bằng nhà.",
-"luat": "Nhấn nút có hình một đồ vật sẽ phóng to đồ ấy khắp hành tinh.",
-"tinh_huong": "Bi bấm hình ghế, ghế to bằng nhà. Bố bấm ly, cả quán có cốc khổng lồ. Bông chạm hình nơ trong lúc chỉ tay, cả phố đeo nơ quá khổ.",
-"cao_trao": "Bông nhận ra giữ nút lâu sẽ thu nhỏ, thử trước trên viên sỏi. Cô cùng mọi người khôi phục từng món bằng bảng kiểm tra cỡ.",
-"twist": "Bố cầm bảng lên khoe, nhấn nhầm nút hình ngón cái. Một ngón cái khổng lồ giơ lên khen ông.",
-"nhom": "Vũ trụ xàm xí"
-},
-{
-"tap": 81,
-"ten": "Túi xách đi thi hùng biện",
-"hook": "Bông cần lấy thẻ vào thi.",
-"luat": "Túi xách chỉ được mở sau khi chủ thuyết phục được nó.",
-"tinh_huong": "Bông cần lấy thẻ vào thi. Túi bác đơn vì “lí do chung chung”. Cốm nịnh túi đẹp, nó xin dẫn chứng. Bông trích luôn ba trang nội quy, nó ngủ gật.",
-"cao_trao": "Cô bé thay chiến thuật, hỏi cái túi vì sao nó thích hùng biện mà chưa bao giờ lên sân khấu. Túi há miệng cãi, tấm thẻ rơi ra.",
-"twist": "Bông nhường nó nói câu mở màn. Hai tiếng sau, ban giám khảo đang năn nỉ “Cháu đóng khóa giúp các bác”.",
-"nhom": "Tủ đồ phép thuật"
-},
-{
-"tap": 82,
-"ten": "Chăn chia đôi cả căn phòng",
-"hook": "Bi kéo một phát, bàn học Bông ép sát cửa.",
-"luat": "Kéo chăn về bên nào, bên đó được thêm từng ấy mét phòng.",
-"tinh_huong": "Bi kéo một phát, bàn học Bông ép sát cửa. Bông kéo lại, giường Bi thò sang nhà bên. Hai chị em giành nhau đến khi ở giữa chỉ còn một hành lang mỏng như sợi bún.",
-"cao_trao": "Bông nhớ bà sắp đến ngủ lại. Hai chị em kéo căng hai đầu chăn rồi gấp phần giữa thành nếp, mở ra một phòng khách con con.",
-"twist": "Bà nằm xuống, kéo chăn tới cằm. Cả nhà trượt tới sát bà. “Đấy, ở gần nhau có ấm không!”",
-"nhom": "Nhà Bông"
-},
-{
-"tap": 83,
-"ten": "Cái bảng không cho quay lưng",
-"hook": "Lần đầu là phép cộng.",
-"luat": "Chỉ cần một người quay lưng, bảng đen sẽ đổi đề kiểm tra.",
-"tinh_huong": "Lần đầu là phép cộng. Lần hai là bài tính quãng đường. Bác bảo vệ đi ngang quay lưng, cả lớp phải tính xem bác đi bao giờ tới Huế.",
-"cao_trao": "Bông thấy mặt bảng vẫn giữ đề cũ trong gương. Cô dựng gương trước lớp, cả lớp giải đề đầu qua ảnh phản chiếu.",
-"twist": "Cô cũng chấm qua gương. Bông nhìn con 01 đỏ chót rồi từ từ xoay gương lại.",
-"nhom": "Sân trường"
-},
-{
-"tap": 84,
-"ten": "Bánh cuốn cuốn luôn thực đơn",
-"hook": "Cuộn thứ nhất ăn mất chữ “thịt”, đĩa chỉ còn vỏ.",
-"luat": "Bánh cuốn nhà Bông cuốn được cả chữ trên menu.",
-"tinh_huong": "Cuộn thứ nhất ăn mất chữ “thịt”, đĩa chỉ còn vỏ. Cuộn thứ hai nuốt chữ “nóng”, cả quán nguội ngắt. Bảng giá mất số 0, khách xếp hàng dài tận bờ hồ.",
-"cao_trao": "Bông rắc chữ lên giấy lót từng đĩa. Bánh cuốn lăn qua đâu, nhân và độ nóng xuất hiện đúng đơn đến đó. Cô bé treo bảng giá lên cao.",
-"twist": "Mẻ cuối lăn qua tờ rao “Cần người phụ bếp”. Một cuộn bánh buộc tạp dề bước ra “Lương tính theo cân hay theo đĩa ạ?”.",
-"nhom": "Ăn gì hôm nay"
-},
-{
-"tap": 85,
-"ten": "Cáo đi thi giả giọng… ghế",
-"hook": "Cáo kêu cót két, biến thành ghế.",
-"luat": "Ở rừng này, con vật bắt chước được tiếng gì sẽ hóa thành thứ ấy.",
-"tinh_huong": "Cáo kêu cót két, biến thành ghế. Thỏ giả tiếng chuông, leng keng liên tục. Bông đi tìm bạn mà chỉ thấy một bộ bàn ghế đang cố giấu đuôi.",
-"cao_trao": "Cô bé đặt micro trước từng món, nhắc chúng thử kêu lại tiếng của mình. Đến lượt cáo, ai cũng bí. Bông kể chuyện nó từng bị gà rượt, cáo tức quá bật đúng giọng.",
-"twist": "Cáo hiện nguyên hình, chống nạnh “Tôi chỉ lịch sự về sau con gà một tí thôi!”. Chiếc bàn bên cạnh cục tác.",
-"nhom": "Hội thú cưng"
-},
-{
-"tap": 86,
-"ten": "Mở khóa bằng khuôn mặt hôm qua",
-"hook": "Bông khóa đồ diễn từ tối, sáng ra cười đến mỏi má vẫn sai.",
-"luat": "Chiếc tủ chỉ mở nếu chủ nhân làm lại chính xác vẻ mặt lúc đóng.",
-"tinh_huong": "Bông khóa đồ diễn từ tối, sáng ra cười đến mỏi má vẫn sai. Nheo mắt, phồng má, chun mũi, máy cứ báo “Giống được 3%”. Còn hai phút là lên sân khấu.",
-"cao_trao": "Bông mở video hậu trường tối qua. Đúng lúc khóa tủ, cô bé vừa cắn một miếng chanh. Bông xin lại miếng chanh của bác bán nước rồi cắn thử.",
-"twist": "Tủ bật mở. Bên trong còn một hộp khóa mặt. Bi chìa cả rổ chanh “Lần này chị đặt mật khẩu dài lắm”.",
-"nhom": "Công nghệ dở khóc dở cười"
-},
-{
-"tap": 87,
-"ten": "Xe buýt chỉ mở cửa khi khách đồng ý",
-"hook": "Bông muốn tới trường, bố muốn chợ, bà muốn công viên.",
-"luat": "Cửa xe buýt mở khi tất cả hành khách cùng chọn một điểm xuống.",
-"tinh_huong": "Bông muốn tới trường, bố muốn chợ, bà muốn công viên. Xe chở cả ba vòng qua ba nơi mà cửa vẫn đóng. Con mèo ngồi ghế cuối liên tục chọn quán cá.",
-"cao_trao": "Bông đề nghị từng điểm chung gần nhất, mọi người xuống quảng trường rồi đi bộ về các hướng. Cô đưa hình cá cho mèo chọn cùng.",
-"twist": "Vừa mở cửa, tài xế xuống trước và nói “Mấy bác đi đâu thì đi, tôi tới giờ ăn sáng rồi!”.",
-"nhom": "Phố xá kỳ quặc"
-},
-{
-"tap": 88,
-"ten": "Giải xếp hình không có mặt dưới",
-"hook": "Bông xây tháp, trống vang và tháp lật bên hông.",
-"luat": "Khối thi xếp hình đổi mặt tiếp đất khi nghe tiếng trống.",
-"tinh_huong": "Bông xây tháp, trống vang và tháp lật bên hông. Bi làm hình con vịt, vịt đứng trên mỏ. Giám khảo gõ nhịp, cả bàn quay như chong chóng.",
-"cao_trao": "Bông ghép thành khối cầu có hình đẹp ở mọi phía, mỗi lần xoay lại lộ một mặt của ngôi nhà.",
-"twist": "Giám khảo trao giải, trống vang, bục xoay và chiếc cúp đội lên đầu ông.",
-"nhom": "Thi đấu mà như diễn hài"
-},
-{
-"tap": 89,
-"ten": "Bầy tượng đá rất thích tạo dáng",
-"hook": "Bông vẽ tượng vẫy tay, tượng vẫy cứng đờ.",
-"luat": "Mỗi khi họa sĩ vẽ một bức tượng, tượng phải giữ tư thế được vẽ.",
-"tinh_huong": "Bông vẽ tượng vẫy tay, tượng vẫy cứng đờ. Bi thêm cái bụng phồng, tượng ôm bụng. Họa sĩ làng vẽ cả dãy tượng đứng bằng một chân.",
-"cao_trao": "Bông vẽ lại từng tượng theo dáng thoải mái, nối các tờ tranh thành dãy hướng dẫn tập thể dục chậm cho tượng.",
-"twist": "Tượng đề nghị vẽ tư thế nghỉ. Bông vẽ nó ngồi, trên đùi có dòng “Xin đừng vẽ thêm việc”.",
-"nhom": "Cổ tích bị lỗi"
-},
-{
-"tap": 90,
-"ten": "Bi gửi bưu thiếp vào lỗ sâu vũ trụ",
-"hook": "Bông vẽ ngôi nhà, bưu thiếp xuất hiện ngay trong nhà.",
-"luat": "Bưu thiếp dịch chuyển tới nơi được vẽ trên mặt sau.",
-"tinh_huong": "Bông vẽ ngôi nhà, bưu thiếp xuất hiện ngay trong nhà. Bi vẽ hồ cá, thiếp rơi vào bể. Bố vẽ quán trà quá sơ sài, thiếp hiện dưới cái ấm.",
-"cao_trao": "Bông vẽ mỗi nơi thêm một chi tiết đặc trưng, thử bằng thiếp trống rồi gửi các gói nhỏ có hình đúng địa chỉ.",
-"twist": "Bố vẽ chính cái ghế của mình để nhận trà. Anh giao hàng xuất hiện sau lưng “Đúng địa chỉ, mà bác đang ngồi lên đơn”.",
-"nhom": "Vũ trụ xàm xí"
-},
-{
-"tap": 91,
-"ten": "Váy xếp ly chứa cả khán đài",
-"hook": "Hội diễn thiếu chỗ, Bông xoay một vòng, cả sân có ghế.",
-"luat": "Mỗi nếp váy xòe ra thêm một hàng ghế.",
-"tinh_huong": "Hội diễn thiếu chỗ, Bông xoay một vòng, cả sân có ghế. Cô bé ngồi xuống nghỉ, ba hàng đầu cụp lại như quạt giấy, khán giả ngồi sát rạt cùng ăn một gói bỏng.",
-"cao_trao": "Bông thay váy diễn bằng quần thể thao sau cánh gà rồi treo váy lên khung tròn, dùng kẹp giữ từng nếp. Ghế đứng yên cho đến hết buổi.",
-"twist": "Bà mang chiếc quạt xếp tới đón. Vừa phe phẩy hai cái, trên quạt đã có cả ban phụ huynh ngồi hóng mát.",
-"nhom": "Tủ đồ phép thuật"
-},
-{
-"tap": 92,
-"ten": "Ai giành điều khiển thì lên sóng",
-"hook": "Bố hóa bình luận viên bóng đá.",
-"luat": "Trong nhà này, ai giật điều khiển tivi sẽ biến thành người của kênh đang mở.",
-"tinh_huong": "Bố hóa bình luận viên bóng đá. Bi rao bán nồi cơm. Bông giật lại đúng lúc tivi chiếu thế giới động vật, phải bò theo con ốc và tường thuật thật nhỏ.",
-"cao_trao": "Bông bò tới điều khiển, dùng bút chì bấm chuyển sang kênh hướng dẫn về nhà. Từng người bước ra khỏi tivi như đi qua cửa.",
-"twist": "Cả nhà ngồi im. Con ốc chậm rãi ra sau cùng “Cảm ơn quý vị đã đợi hết phần quảng cáo”.",
-"nhom": "Nhà Bông"
-},
-{
-"tap": 93,
-"ten": "Chỗ trống cuối lớp",
-"hook": "Điền “bà em”, bà mang theo rá rau.",
-"luat": "Điền gì vào chỗ trống, thứ ấy sẽ ngồi ngay bàn cuối.",
-"tinh_huong": "Điền “bà em”, bà mang theo rá rau. Điền “đàn vịt”, cả lớp nhấc chân. Đến câu “Sân trường em có một…”, Tèo hí hửng viết “sân trường”.",
-"cao_trao": "Sân trường lọt trong lớp, trên sân lại có lớp nhỏ hơn. Bông lần tới câu đầu còn bỏ ngỏ và điền “lối ra”. Cả đoàn chui ra qua trang vở.",
-"twist": "Bà quay lại gõ cửa gấp “Đứa nào điền nốt cái rổ cho bà, rau còn ở trong kia!”.",
-"nhom": "Sân trường"
-},
-{
-"tap": 94,
-"ten": "Liếm một cái, hết mùa hè",
-"hook": "Quanh quầy kem là mùa thu.",
-"luat": "Kem tan đến vạch nào, mùa hè lùi về đúng vạch ấy trên bản đồ phố.",
-"tinh_huong": "Quanh quầy kem là mùa thu. Đi ba bước phải mặc áo bông. Bông sắp thi bơi mà hồ giữa phố đóng băng, bác bán kem lại sắp bán hết hàng.",
-"cao_trao": "Cô bé ghép bốn que còn nguyên thành hàng quanh bể, quay đầu kem về phía hồ. Vùng mùa hè co tròn vừa khít làn bơi.",
-"twist": "Bông vừa giành huy chương thì Bi liếm mất một góc. Chân trái cô bé đi dép hè, chân phải đi giày trượt băng.",
-"nhom": "Ăn gì hôm nay"
-},
-{
-"tap": 95,
-"ten": "Con muỗi ăn mất một nốt nhạc",
-"hook": "Đội hát vừa tập đến nốt cao, cả đàn muỗi no căng.",
-"luat": "Muỗi ở đây chỉ hút đúng nốt nhạc chúng thích.",
-"tinh_huong": "Đội hát vừa tập đến nốt cao, cả đàn muỗi no căng. Bông kéo dài một tiếng, ba con căng tròn rơi xuống gối. Tối diễn, cứ tới điệp khúc là cả đội chỉ há miệng.",
-"cao_trao": "Bông nhớ muỗi bay lên là ngân lại nốt vừa hút. Cô bé đứng chỉ huy bằng quạt nan, mỗi nhịp quạt nâng đúng một nhóm muỗi khỏi gối.",
-"twist": "Khán giả vỗ tay đòi hát thêm. Bông lật chiếc gối trống trơn “Dàn bè nhà em bị mẹ mắc màn nhốt hết rồi!”.",
-"nhom": "Hội thú cưng"
-},
-{
-"tap": 96,
-"ten": "Bà ngoại kéo màn hình xuống tưới rau",
-"hook": "Bà muốn xem thời tiết tuần sau, kéo một cái, mây sà xuống tận luống cải.",
-"luat": "Vuốt lên hay xuống trong ứng dụng thời tiết sẽ kéo cả bầu trời theo.",
-"tinh_huong": "Bà muốn xem thời tiết tuần sau, kéo một cái, mây sà xuống tận luống cải. Bà vuốt ngang tìm thứ Năm, một đàn chim trôi ngang hiên như ảnh chạy.",
-"cao_trao": "Bông hướng dẫn bà kéo mây tới đúng mép rau, chạm hai lần cho mưa rồi dùng hai ngón thu nhỏ đám mây để vừa khít chậu cây ngoài cửa.",
-"twist": "Bà nhắn “Chữ bé quá”. Bông vừa phóng to dự báo, một bông tuyết to bằng cái chăn trùm lên ông.",
-"nhom": "Công nghệ dở khóc dở cười"
-},
-{
-"tap": 97,
-"ten": "Cột mốc quay mặt vào người lạc",
-"hook": "Bông đưa em đi tham quan, mọi biển chỉ đường nhìn Bi.",
-"luat": "Cột mốc phố tự quay mặt nhìn người chưa biết mình đang ở đâu.",
-"tinh_huong": "Bông đưa em đi tham quan, mọi biển chỉ đường nhìn Bi. Bố xem bản đồ ngược, cả ngõ đồng loạt quay sang bố. Khách đứng giữa phố chẳng đọc được chữ nào.",
-"cao_trao": "Bông vẽ bản đồ lớn dưới chân, mọi người đứng lên đúng vị trí. Khi ai cũng biết mình ở đâu, biển quay về hướng chuẩn.",
-"twist": "Một con bồ câu đáp xuống bản đồ, mọi biển lập tức ngẩng lên trời.",
-"nhom": "Phố xá kỳ quặc"
-},
-{
-"tap": 98,
-"ten": "Đội múa có một nhịp dư",
-"hook": "Một Bông vỗ tay muộn, hai Bông quay ngược.",
-"luat": "Cứ múa sai một nhịp, sân khấu sinh ra một bản sao chỉ biết múa đúng nhịp ấy.",
-"tinh_huong": "Một Bông vỗ tay muộn, hai Bông quay ngược. Bi đứng dưới nhún chân, sân khấu có thêm bản sao nhún mãi. Cả đội hết chỗ bước.",
-"cao_trao": "Bông biến các bản sao thành dàn phụ họa ở mép sân khấu, ghép những nhịp lẻ thành đoạn nhảy mới kết đồng loạt.",
-"twist": "Màn hạ xuống. Sau rèm còn bản sao của Bi đòi nhận thù lao bằng bánh.",
-"nhom": "Thi đấu mà như diễn hài"
-},
-{
-"tap": 99,
-"ten": "Con ngỗng nhận lệnh của chiếc vương miện",
-"hook": "Vua đi họp, ngỗng đứng đầy bậc.",
-"luat": "Ai đội vương miện thì cả đàn ngỗng đi theo như đoàn hộ vệ.",
-"tinh_huong": "Vua đi họp, ngỗng đứng đầy bậc. Bông thử đội, ngỗng tập đi kiểu sàn diễn. Vương miện rơi lên con ngỗng, đàn còn lại xếp hàng trước nó.",
-"cao_trao": "Bông đặt miện lên giỏ hạt, dẫn đàn ra sân rồi tháo miện khi ngỗng bắt đầu ăn. Vua có thể vào họp.",
-"twist": "Ngỗng đầu đàn mang miếng vỏ hạt trên đầu như vương miện. Đám gà con lập tức hộ tống.",
-"nhom": "Cổ tích bị lỗi"
-},
-{
-"tap": 100,
-"ten": "Trạm cứu hộ cho những cái sạc thất lạc",
-"hook": "Dây trong nhà biến mất.",
-"luat": "Mọi dây sạc bỏ quên sẽ tập hợp thành một sinh vật chỉ muốn tìm đúng ổ.",
-"tinh_huong": "Dây trong nhà biến mất. Bông gặp một con vật dài ngoằng đầy đầu cắm, Bi tưởng là con rết. Nó thử chui qua ổ của máy tính rồi lại lắc đầu.",
-"cao_trao": "Bông lập hàng cổng mẫu bằng biểu tượng thiết bị, dẫn từng dây về đúng chủ. Sinh vật ngắn dần đến khi còn một sợi.",
-"twist": "Sợi cuối cùng tìm được một ổ cắm đồ chơi. Nó nằm cuộn ngủ, trên màn hình hiện “Đang sạc 0% — mơ 100%”.",
-"nhom": "Vũ trụ xàm xí"
-}
+ {
+  "tap": 1,
+  "ten": "Đụng hàng là dính nhau",
+  "hook": "Bông và Cốm dính ngay cổng hội diễn.",
+  "luat": "Mặc giống hệt nhau là dính lưng vào nhau như hai cục nam châm.",
+  "tinh_huong": "Bông và Cốm dính ngay cổng hội diễn. Mười hai bạn trong đội múa nhập thành một vòng tròn. Cả đội định đi trái, riêng Tèo đi mua bánh.",
+  "cao_trao": "Bông tháo nơ cài lệch bên hông, Cốm lập tức tách ra. Cô bé chia ruy băng cho cả đội, mỗi người buộc một kiểu, vừa kịp bước lên sân khấu.",
+  "twist": "Dưới sân, ba ông bố cùng mặc áo kẻ đứng dậy vỗ tay. Cả ba dính thành một hàng, vẫn tỉnh bơ cúi chào.",
+  "nhom": "Tủ đồ phép thuật"
+ },
+ {
+  "tap": 2,
+  "ten": "Ông nội có phụ đề",
+  "hook": "Ông bảo “Ông no rồi”, chữ chạy “Cất cho ông hai cái bánh”.",
+  "luat": "Hễ ông đeo kính thì mọi câu ông nói đều có phụ đề… do bà dịch.",
+  "tinh_huong": "Ông bảo “Ông no rồi”, chữ chạy “Cất cho ông hai cái bánh”. Ông bảo “Không cần quà”, màn hình hiện số đo giày. Đến lúc ông nói “Bí mật nhé”, bà gõ nhanh hơn.",
+  "cao_trao": "Bông định làm tiệc bất ngờ cho bà nên rủ ông diễn kịch câm. Ông chỉ bánh, nến và cửa. Bà cười, phụ đề hoàn toàn trống.",
+  "twist": "Bà bước vào tiệc, ôm ông rồi chỉ xuống dòng cuối “Nhạc nền hồi hộp. Hai ông cháu đang nấp sau rèm”.",
+  "nhom": "Nhà Bông"
+ },
+ {
+  "tap": 3,
+  "ten": "Thầy gọi nhầm tên cái bàn",
+  "hook": "Thầy đọc nhầm cột kiểm kê.",
+  "luat": "Ở lớp Bông, ai được điểm danh mới cử động được.",
+  "tinh_huong": "Thầy đọc nhầm cột kiểm kê. Ba mươi cái bàn đứng lên, quạt trần giơ tay, còn cả lớp ngồi im như ảnh thẻ.",
+  "cao_trao": "Bông đã được gọi đầu tiên. Cô bé đưa thầy danh sách đúng, rồi phát hiện bạn mới chưa có tên. Bông mời bạn làm lớp trưởng tạm quyền và đọc cả họ tên.",
+  "twist": "Chưa kịp ngồi, bạn mới đã ghi sổ đầu bài “Quạt trần quay cóp suốt tiết”.",
+  "nhom": "Sân trường"
+ },
+ {
+  "tap": 4,
+  "ten": "Bát phở có một sợi dài hai cây số",
+  "hook": "Bông vừa hút một cái, đũa bác hàng xóm nhúc nhích.",
+  "luat": "Cả phố ăn chung đúng một sợi phở.",
+  "tinh_huong": "Bông vừa hút một cái, đũa bác hàng xóm nhúc nhích. Bác hút lại, miếng thịt của Bông trượt sang bàn bên. Tới giờ cao điểm, cả quán bị kéo ghế chạy vòng quanh nồi.",
+  "cao_trao": "Bông buộc một cọng hành làm mốc rồi nhờ mỗi bàn chuyền tới vạch mới cắt. Sáu mươi bát phở cuối cùng đã mang ra được.",
+  "twist": "Khách cuối phố nâng bát “Chị ơi, em gọi không hành”. Sáu mươi cái đầu cùng ngoảnh lại nhìn Bông.",
+  "nhom": "Ăn gì hôm nay"
+ },
+ {
+  "tap": 5,
+  "ten": "Mèo thuê Bông làm người",
+  "hook": "Bông tự tin có mười ba năm kinh nghiệm làm người.",
+  "luat": "Ở hội chợ thú cưng, vật nuôi được tuyển người chăm mình.",
+  "tinh_huong": "Bông tự tin có mười ba năm kinh nghiệm làm người. Mướp chấm cô bé trượt môn mở cửa đúng lúc. Bố trượt vì vừa mở cửa đã hỏi “Vào hay ra?”.",
+  "cao_trao": "Bông lắp cánh cửa nhỏ vào tấm bìa. Mướp thích thú đi đi lại lại, Bông được tuyển ngay vào vị trí quản lý cửa.",
+  "twist": "Hợp đồng ghi mỗi ngày chỉ mở hai lần. Mướp chỉ vào dòng chữ nhỏ “Một lần từ sáng đến trưa, một lần từ trưa đến tối”.",
+  "nhom": "Hội thú cưng"
+ },
+ {
+  "tap": 6,
+  "ten": "Bông lỡ nén cả nhà thành một tệp",
+  "hook": "Căn nhà co lại bằng hộp diêm.",
+  "luat": "Cần gửi ảnh nhà cho bà, Bông bấm nhầm “Nén cả thư mục Nhà”.",
+  "tinh_huong": "Căn nhà co lại bằng hộp diêm. Bà nhận được tệp, bấm mở hai lần. Hai căn nhà bung giữa sân, từ mỗi cửa sổ thò ra một ông bố đang hỏi ai gọi đấy.",
+  "cao_trao": "Bông kéo khóa hai bản sao, giữ lại bản có đôi dép cọc cạch của mình rồi nhờ bà gửi trả. Màn hình hiện một tệp bé xíu vẫn chưa giải nén.",
+  "twist": "Bà bấm mở. Một con mèo ngồi lên bàn. Từ máy tính vọng ra “Đang giải nén 47 con còn lại”.",
+  "nhom": "Công nghệ dở khóc dở cười"
+ },
+ {
+  "tap": 7,
+  "ten": "Tòa nhà có thang máy đi ngang",
+  "hook": "Bông bấm gọi lên thư viện, thang trượt sang tiệm bánh.",
+  "luat": "Thang máy phố Bông chỉ đi ngang và dừng đúng bên cạnh thứ gọi nó.",
+  "tinh_huong": "Bông bấm gọi lên thư viện, thang trượt sang tiệm bánh. Bố gọi thang ở tầng hai, nó dừng cạnh chậu cây treo. Bác bảo vệ gọi bằng còi, nó chạy ra sân.",
+  "cao_trao": "Bông xếp các nút gọi trên xe đẩy, kéo xe sát một dốc thoải để thang bám theo lên từng tầng.",
+  "twist": "Thang tới thư viện, cửa mở ra. Bác bánh mì thò đầu “Cháu đặt bánh giao tận kệ sách à?”.",
+  "nhom": "Phố xá kỳ quặc"
+ },
+ {
+  "tap": 8,
+  "ten": "Trận cầu có bóng trong bóng",
+  "hook": "Sân từ một bóng biến thành hai, bốn rồi tám.",
+  "luat": "Mỗi cú sút trượt khỏi khung thành sẽ làm quả bóng tách thành hai.",
+  "tinh_huong": "Sân từ một bóng biến thành hai, bốn rồi tám. Thủ môn ôm được một quả, bảy quả còn lăn quanh chân. Khán giả giơ biển tỷ số loạn xạ.",
+  "cao_trao": "Bông chia đồng đội thành từng cặp, chuyền nhẹ gần khung rồi đưa từng bóng vào lưới để bóng biến mất sau bàn thắng.",
+  "twist": "Trọng tài thổi hết trận. Một cầu thủ dự bị khởi động sút trượt quả bóng cuối. Cả đội đồng loạt ôm đầu.",
+  "nhom": "Thi đấu mà như diễn hài"
+ },
+ {
+  "tap": 9,
+  "ten": "Ma tập dọa nhưng hay bị giật mình",
+  "hook": "Ma nhảy ra dọa Bông, nhỏ còn bằng cái ghế.",
+  "luat": "Ma ở lâu đài cứ làm ai giật mình là nhỏ đi một nửa, được vỗ tay thì lớn lại.",
+  "tinh_huong": "Ma nhảy ra dọa Bông, nhỏ còn bằng cái ghế. Dọa Bi, nhỏ bằng cái cốc. Một con mèo hắt xì vì bất ngờ, ma chỉ còn bằng hạt đậu.",
+  "cao_trao": "Bông giải thích muốn lớn lại thì phải làm khách bất ngờ theo cách vui. Ma làm ảo thuật giấu khăn trong tay, được vỗ tay và lớn dần.",
+  "twist": "Ma cúi chào, khán giả hét “Ma kìa!” vì quá bất ngờ. Nó nhỏ xíu ngay trong chiếc mũ biểu diễn.",
+  "nhom": "Cổ tích bị lỗi"
+ },
+ {
+  "tap": 10,
+  "ten": "Người sao Hỏa hiểu nhầm cái nơ",
+  "hook": "Bông đeo nơ bị mời chỉ huy lễ thắt dây.",
+  "luat": "Ở trạm vũ trụ này, mọi biểu tượng trên quần áo đều được hiểu là chức vụ thật.",
+  "tinh_huong": "Bông đeo nơ bị mời chỉ huy lễ thắt dây. Bi mặc áo hình bánh mì, được đưa vào bếp trưởng. Bố mặc áo ngôi sao, phải đứng yên trên nóc trạm.",
+  "cao_trao": "Bông cắt bộ huy hiệu bằng giấy minh họa đúng nghề, giúp mọi người chọn nhiệm vụ thực sự làm được. Các cư dân hiểu ra trò nhầm lẫn.",
+  "twist": "Bố thay áo trơn. Người ngoài hành tinh nghiêm trang mời ông làm trưởng phòng… không có việc gì.",
+  "nhom": "Vũ trụ xàm xí"
+ },
+ {
+  "tap": 11,
+  "ten": "Cái nơ điều khiển gió",
+  "hook": "Bông cúi chào, lá xếp thành đống gọn ghẽ.",
+  "luat": "Nơ tóc Bông nghiêng về đâu, gió trong phố thổi về đấy.",
+  "tinh_huong": "Bông cúi chào, lá xếp thành đống gọn ghẽ. Cô bé lắc đầu từ chối ăn hành, cả phố được một màn đảo rau. Một cơn gió hất tung bài thi vẽ của Cốm.",
+  "cao_trao": "Bông đứng giữa sân, xoay nơ thật chậm rồi cúi đầu trước giá tranh. Tờ giấy đáp xuống đúng khung, thêm một chiếc lá vàng ở góc.",
+  "twist": "Cốm xin giữ nguyên chiếc lá. Bông gật gù cảm ơn. Cả cây trút nốt lá vào khung.",
+  "nhom": "Tủ đồ phép thuật"
+ },
+ {
+  "tap": 12,
+  "ten": "Bố ơi, con lỡ bấm bỏ qua!",
+  "hook": "Bông bấm một cái, hết bài ca dọn phòng.",
+  "luat": "Nhà Bông có nút bỏ qua đoạn bố mẹ đang giảng giải.",
+  "tinh_huong": "Bông bấm một cái, hết bài ca dọn phòng. Bấm lần nữa, bố đang cầm tua vít bỗng đứng cạnh chiếc quạt thừa tám con ốc. Đến lượt mẹ bỏ qua đoạn Bông xin tiền tiêu vặt.",
+  "cao_trao": "Bông giấu điều khiển, dựng lại từng bước lắp quạt bằng hình vẽ. Bố lắp xong, cả nhà ngồi hóng mát. Bông lấy hết can đảm xin tiền lần nữa.",
+  "twist": "Bố vỗ tay hai cái. Màn hình hiện “Bạn đang dùng bản miễn phí. Vui lòng nghe bố kể chuyện ngày xưa trong 45 phút”.",
+  "nhom": "Nhà Bông"
+ },
+ {
+  "tap": 13,
+  "ten": "Bông xin thêm một tờ giấy",
+  "hook": "Bông viết chữ to, xin tờ thứ hai.",
+  "luat": "Cứ xin thêm giấy thi là đề dài thêm một trang!",
+  "tinh_huong": "Bông viết chữ to, xin tờ thứ hai. Đề mọc thêm bài hình. Tèo xin cả xấp, cuộn đề lăn thẳng xuống căng tin.",
+  "cao_trao": "Bông lật tờ đầu. Mặt sau trắng tinh! Cô bé rủ cả lớp dùng nốt mặt sau, rồi nhờ cô thu lại những tờ chưa viết. Đề cuộn dần về bàn.",
+  "twist": "Thầy Nghiêm vừa thở phào thì máy in của trường báo “Xin thêm giấy”.",
+  "nhom": "Sân trường"
+ },
+ {
+  "tap": 14,
+  "ten": "Trứng ốp la có nút báo lại",
+  "hook": "Bi muốn ăn thêm xúc xích, gõ liên tục.",
+  "luat": "Gõ thìa vào lòng đỏ, bữa sáng tự làm lại từ đầu.",
+  "tinh_huong": "Bi muốn ăn thêm xúc xích, gõ liên tục. Bố rót cùng một cốc sữa sáu lần. Mẹ mở miệng nói “Hôm nay…” đến khản giọng, còn chú hàng xóm ngoài cổng vẫn đi bộ.",
+  "cao_trao": "Bông đưa cho Bi thìa bằng bánh mì. Bi gõ đến đâu thìa mềm đến đấy, cuối cùng ăn cả thìa. Mẹ nói trọn câu đầu tiên.",
+  "twist": "“Hôm nay chủ nhật.” Bố lặng lẽ đưa lòng đỏ về phía mình, xin ngủ thêm một vòng.",
+  "nhom": "Ăn gì hôm nay"
+ },
+ {
+  "tap": 15,
+  "ten": "Đàn vịt có xi nhan",
+  "hook": "Bông đưa vịt ra ao.",
+  "luat": "Hễ vịt đầu đàn chớp mắt bên nào, cả đàn rẽ bên đó.",
+  "tinh_huong": "Bông đưa vịt ra ao. Vịt đầu đàn nháy mắt làm duyên với máy ảnh, cả đàn quẹo vào tiệm tóc. Hai mắt chớp cùng lúc, đàn đứng im nhấp nháy.",
+  "cao_trao": "Bông cho vịt soi gương bên bờ ao, tận dụng cú nháy mắt chào chính mình để cả đàn rẽ xuống nước. Từng con lướt qua thẳng tắp.",
+  "twist": "Bông nháy mắt với máy quay. Đằng xa, cả đàn vịt quay đầu, bơi vào khung hình lần nữa.",
+  "nhom": "Hội thú cưng"
+ },
+ {
+  "tap": 16,
+  "ten": "Mẹ ơi, con còn một phần trăm!",
+  "hook": "Còn 10%, Bông chỉ nhúc nhích được bàn tay.",
+  "luat": "Điện thoại còn bao nhiêu pin, Bông chỉ cử động được bấy nhiêu phần cơ thể.",
+  "tinh_huong": "Còn 10%, Bông chỉ nhúc nhích được bàn tay. Còn 2%, hai ngón bò trên bàn. Đến 1%, ngón út cách đầu sạc đúng một đốt.",
+  "cao_trao": "Bông dùng ngón út bật cuộc gọi cho mẹ. Mẹ chưa kịp nhấc thì điện thoại rung, trượt tới đế sạc. Cả nhà hồi hộp chờ Bông giơ được ngón cái.",
+  "twist": "Máy báo đã sạc đầy. Bông vẫn nằm im. Mẹ ghé sát “À, hóa ra con bật chế độ tiết kiệm việc nhà”.",
+  "nhom": "Công nghệ dở khóc dở cười"
+ },
+ {
+  "tap": 17,
+  "ten": "Cả phố xếp hàng theo chiều ngang",
+  "hook": "Bông mua rau, hàng kéo dài qua ba con ngõ.",
+  "luat": "Ở chợ này, hàng người phải xếp ngang để không ai thấy mình đứng cuối.",
+  "tinh_huong": "Bông mua rau, hàng kéo dài qua ba con ngõ. Bác bán rau chạy hết chiều dài hàng để đưa một quả cà. Hàng mua cá cắt ngang hàng mua rau thành dấu cộng.",
+  "cao_trao": "Bông vẽ các vòng tròn quanh từng sạp, khách cùng hướng vào người bán, cứ trống một chỗ thì điền người mới.",
+  "twist": "Bác bán rau cầm chiếc loa hỏi “Ai là người đầu tiên?”. Cả vòng tròn giơ tay.",
+  "nhom": "Phố xá kỳ quặc"
+ },
+ {
+  "tap": 18,
+  "ten": "Bông thi chạy tiếp sức bằng ghế",
+  "hook": "Bông chạy nhanh mà ghế ngồi im.",
+  "luat": "Cuộc đua này tính tốc độ của cái ghế vận động viên chạm tay vào.",
+  "tinh_huong": "Bông chạy nhanh mà ghế ngồi im. Bi gắn bánh xe đồ chơi, ghế quay vòng. Đội trưởng đẩy cả ghế bành, bị kẹt ở góc cua.",
+  "cao_trao": "Bông chọn ghế nhẹ, chuyền bằng cách đặt lên các tấm ván nghiêng nối tiếp, đội đi đúng vạch và giữ ghế ổn định.",
+  "twist": "Về đích, trọng tài trao cúp cho ghế. Bông ngồi xuống, ghế bị xướng tên tham dự vòng chung kết.",
+  "nhom": "Thi đấu mà như diễn hài"
+ },
+ {
+  "tap": 19,
+  "ten": "Bông làm bà tiên tập sự",
+  "hook": "Bông định hóa xe thành kiệu, xe biến thành xô.",
+  "luat": "Đũa thần của bà tiên tập sự chỉ biến được đồ vật thành thứ có cùng chữ cái đầu tiên.",
+  "tinh_huong": "Bông định hóa xe thành kiệu, xe biến thành xô. Vương miện biến thành con vịt. Bà tiên chính thức đứng bên cạnh cứ mở từ điển mãi.",
+  "cao_trao": "Bông chọn các vật có chữ đầu giống nhau, biến xô thành xích lô để chở khách. Cô dùng bảng cho khách tự chọn hình minh họa.",
+  "twist": "Đến lúc được nhận bằng, bà tiên nôn nóng vung đũa. Bằng biến thành bánh, Bông cắn một miếng “Dạ em tốt nghiệp rồi!”.",
+  "nhom": "Cổ tích bị lỗi"
+ },
+ {
+  "tap": 20,
+  "ten": "Mặt trăng có dịch vụ giao hàng",
+  "hook": "Bông dán mũi tên lên, hộp bánh bay lên trần.",
+  "luat": "Trọng lực ở quầy vận chuyển đối xử với kiện hàng theo mũi tên trên hộp.",
+  "tinh_huong": "Bông dán mũi tên lên, hộp bánh bay lên trần. Bi dán sang trái, hộp lướt qua phòng. Bố gửi vali hai mũi tên ngược chiều, vali xoay mãi.",
+  "cao_trao": "Bông xếp các nhãn theo chặng đường, gửi từng kiện vào vùng nhận có mũi tên xuống; hàng đáp nhẹ vào tay khách.",
+  "twist": "Anh giao hàng cúi chào, Bông thấy mũi tên trên mũ anh chỉ lên. Anh vừa bay vừa hỏi đánh giá năm sao.",
+  "nhom": "Vũ trụ xàm xí"
+ },
+ {
+  "tap": 21,
+  "ten": "Một áo khoác, hai đầu phố",
+  "hook": "Thò tay vào túi trái, Bông rút trúng bó rau ở chợ.",
+  "luat": "Hai túi chiếc áo khoác của Bông thông với hai đầu phố.",
+  "tinh_huong": "Thò tay vào túi trái, Bông rút trúng bó rau ở chợ. Túi phải lôi ra viên phấn của thầy. Một bàn tay từ trường thò sang chợ viết giá lên quả bí.",
+  "cao_trao": "Bông kẹp bảng đen bé xíu ở đầu bên trường, đưa đầu bên chợ cho bà bán rau. Cả lớp học tính tiền bằng đơn hàng thật, bà trả lại đủ đồ.",
+  "twist": "Bông về nhà, móc túi tìm tiền. Bà bán rau ở đầu kia nắm tay cô bé “Ở lại trông sạp cho bà tí!”.",
+  "nhom": "Tủ đồ phép thuật"
+ },
+ {
+  "tap": 22,
+  "ten": "Cái nhà bị mặc trái",
+  "hook": "Bố thay áo, sofa thò ra vườn.",
+  "luat": "Nhà Bông lộn trái mỗi khi ai cởi áo mà không lộn lại.",
+  "tinh_huong": "Bố thay áo, sofa thò ra vườn. Bi thay áo, cả nhà chui vào trong. Máy giặt quay một mẻ, ba người ăn cơm ở sáu địa chỉ khác nhau.",
+  "cao_trao": "Bông thấy trên dây phơi còn một chiếc áo trái. Cô bé nhờ bà giữ tay áo, kéo gấu áo úp lại như kéo vỏ gối. Các bức tường trở về chỗ cũ.",
+  "twist": "Nhìn ra ngoài, bố vẫn ngồi uống trà. Bố thủng thẳng “Bố thích cái ban công ở tầng trệt này”.",
+  "nhom": "Nhà Bông"
+ },
+ {
+  "tap": 23,
+  "ten": "Bục giảng có số lùi",
+  "hook": "Lần đầu cô trở về tiết Văn.",
+  "luat": "Mỗi lần cô bảo “Lùi lại một chút”, bục giảng lại lùi về tiết trước.",
+  "tinh_huong": "Lần đầu cô trở về tiết Văn. Lần hai, thầy Thể dục đang đứng trên bục khởi động. Bông nhìn thấy mình của tiết trước sắp làm đổ hộp màu.",
+  "cao_trao": "Bông không dám nhảy xuống. Cô bé giơ tấm biển cảnh báo cho mình hồi nãy đọc. Bạn Bông kia né gọn hộp màu.",
+  "twist": "Cả lớp vừa vỗ tay thì cô bảo “Tiến bộ đấy!”. Bục lao thẳng tới buổi họp phụ huynh.",
+  "nhom": "Sân trường"
+ },
+ {
+  "tap": 24,
+  "ten": "Bánh mì kẹp nhầm buổi họp",
+  "hook": "Bông chụp được con ruồi.",
+  "luat": "Gập ổ bánh mì lại là thứ đang nằm giữa hai nửa bánh bị kẹp gọn.",
+  "tinh_huong": "Bông chụp được con ruồi. Bi kẹp tiếng khoan nhà bên vào ổ nhỏ. Bác tổ trưởng giơ ổ to trước micro, cả buổi họp biến mất, còn mỗi câu “Tôi xin nói ngắn gọn”.",
+  "cao_trao": "Để tìm đoạn có kết quả thi vẽ, Bông nghe từng khúc bánh rồi mở đúng khúc có tiếng vỗ tay. Tên Cốm vang lên, cả ngõ reo hò.",
+  "twist": "Bố mang phần đuôi bánh đi làm. Mới cắn một miếng đã nghe “Sau đây là mười bảy ý kiến bổ sung”.",
+  "nhom": "Ăn gì hôm nay"
+ },
+ {
+  "tap": 25,
+  "ten": "Chó giữ hộ chữ “không”",
+  "hook": "Bông hô “Không ngồi lên ghế!”.",
+  "luat": "Tương nghe lệnh cấm là chộp mất đúng chữ “không”.",
+  "tinh_huong": "Bông hô “Không ngồi lên ghế!”. Tương ngồi. Bố hô “Không tha dép đi!”. Tương tha cả đôi. Đến biển “Không phận sự miễn vào”, Tương đứng nhai chữ, cau mày.",
+  "cao_trao": "Bông đổi sang lệnh khẳng định “Đặt dép vào giỏ, ngồi trên thảm”. Chú chó làm đúng hết. Bông xin Tương nhả những chữ đã lấy.",
+  "twist": "Tương nhả được một chữ. Bông hỏi “Còn giấu gì nữa không?”. Nó chộp mất chữ cuối rồi lắc đầu rất thật thà.",
+  "nhom": "Hội thú cưng"
+ },
+ {
+  "tap": 26,
+  "ten": "Biến gà rán thành gà rắn",
+  "hook": "Gọi gà rán mà gõ thành gà rắn, một con gà dài ngoằng uốn qua bàn.",
+  "luat": "Bộ gõ mới tự sửa cả thế giới theo dấu tiếng Việt Bông vừa gõ.",
+  "tinh_huong": "Gọi gà rán mà gõ thành gà rắn, một con gà dài ngoằng uốn qua bàn. Sửa thành gà rận, nó ngồi gãi. Xóa chữ gà, còn mỗi con rận ngơ ngác đeo tạp dề.",
+  "cao_trao": "Bông xóa cả dòng, gõ từng chữ thật chậm. Đĩa gà rán xuất hiện. Cô bé kéo bàn phím ra xa bố trước khi bố định gõ thêm món.",
+  "twist": "Bố đã kịp gọi “mực”. Cả nhà ngồi nhìn đĩa mực tím. Bông lặng lẽ lấy bút máy ra chấm.",
+  "nhom": "Công nghệ dở khóc dở cười"
+ },
+ {
+  "tap": 27,
+  "ten": "Băng qua đường được tặng một ô gạch",
+  "hook": "Bông có hai ô, chú giao hàng có sáu ô.",
+  "luat": "Mỗi lần qua vạch dành cho người đi bộ, một ô gạch biết đi theo người ấy.",
+  "tinh_huong": "Bông có hai ô, chú giao hàng có sáu ô. Một bác đi tập thể dục có cả căn phòng gạch bám sau lưng, không thể vào quán trà.",
+  "cao_trao": "Bông mời mọi người ghép ô gạch thành lối đi rộng tới công viên để xe đẩy qua dễ hơn. Các ô vui vẻ đứng yên khi thành một con đường.",
+  "twist": "Bác tập thể dục quay về, nhìn vạch kẻ đường rồi hỏi “Thế hôm nay tôi lại được phát nền nhà à?”.",
+  "nhom": "Phố xá kỳ quặc"
+ },
+ {
+  "tap": 28,
+  "ten": "Bàn cờ tự nhấc quân khi buồn ngủ",
+  "hook": "Bông đang thắng thì quân xe lăn ra ngáp.",
+  "luat": "Ở giải cờ tí hon, quân nào ngáp sẽ tự nhảy về ô nghỉ.",
+  "tinh_huong": "Bông đang thắng thì quân xe lăn ra ngáp. Bi kể chuyện dài, ba quân tốt của đối thủ bò ra khỏi bàn. Bàn cờ chỉ còn hai vua cố mở mắt.",
+  "cao_trao": "Bông đề nghị mỗi bên đi nhanh theo đồng hồ nhỏ và thay phiên đọc câu đố ngắn, quân cờ tỉnh táo quay lại đúng vị trí.",
+  "twist": "Trọng tài vừa đọc kết quả xong thì ghế trọng tài tự nhảy tới ô nghỉ.",
+  "nhom": "Thi đấu mà như diễn hài"
+ },
+ {
+  "tap": 29,
+  "ten": "Công chúa thuê rồng giữ váy",
+  "hook": "Bông gửi váy xanh, rồng đỏ nhất quyết đuổi ra.",
+  "luat": "Rồng canh kho báu chỉ nhận ra vật có màu giống mình.",
+  "tinh_huong": "Bông gửi váy xanh, rồng đỏ nhất quyết đuổi ra. Đổi váy đỏ, rồng ôm luôn tấm rèm đỏ và cả thảm dưới chân vua.",
+  "cao_trao": "Bông làm tủ nhiều ngăn, tô mỗi ô bằng màu vảy rồng để rồng nhận ra từng thứ rồi trả đồ đúng ô.",
+  "twist": "Rồng nhận tiền công bằng quả táo đỏ, ôm táo canh cả đêm rồi xin thêm một cái két.",
+  "nhom": "Cổ tích bị lỗi"
+ },
+ {
+  "tap": 30,
+  "ten": "Bông đặt một mét vuông chân không",
+  "hook": "Bông mua một khối để thêm chỗ trong tủ.",
+  "luat": "Máy bán hàng vũ trụ đóng gói khoảng trống thành khối vuông.",
+  "tinh_huong": "Bông mua một khối để thêm chỗ trong tủ. Bi mở hai khối, phòng dài ra. Bố gom cả thùng vào bếp, đi lấy muối phải đi bằng xe đồ chơi.",
+  "cao_trao": "Bông gấp các khối không gian lại như hộp giấy, xếp vào góc cần chứa đồ. Mỗi người chỉ giữ lượng khoảng trống đủ dùng.",
+  "twist": "Bố phát hiện bỏ một khối vào ví. Ví rộng rãi hẳn, trong đó vẫn chỉ có đúng một tờ tiền.",
+  "nhom": "Vũ trụ xàm xí"
+ },
+ {
+  "tap": 31,
+  "ten": "Khóa kéo mở luôn phông trời",
+  "hook": "Kéo tới cổ, mặt trời mắc trên nóc nhà.",
+  "luat": "Mỗi lần kéo khóa áo, Bông kéo theo đường chân trời.",
+  "tinh_huong": "Kéo tới cổ, mặt trời mắc trên nóc nhà. Kéo xuống một gang, nắng lọt đúng vào bàn học. Đến giờ diễn, khóa kẹt, nửa sân khấu là trưa còn nửa kia đã tối.",
+  "cao_trao": "Bông đổi tiết mục thành cuộc thi phối đồ ngày và đêm. Cô bé bước qua đường sáng, lật áo hai mặt từ vàng chanh sang xanh đậm.",
+  "twist": "Khán giả đòi diễn lại. Bông giơ chiếc áo “Mai nhé, tối nay mẹ em còn giặt trời”.",
+  "nhom": "Tủ đồ phép thuật"
+ },
+ {
+  "tap": 32,
+  "ten": "Con xin phòng riêng, nhà cho hẳn một toa",
+  "hook": "Bông muốn yên tĩnh làm bài, khép cửa lần ba.",
+  "luat": "Phòng nào đóng cửa quá ba lần sẽ tự tách thành một toa tàu.",
+  "tinh_huong": "Bông muốn yên tĩnh làm bài, khép cửa lần ba. Phòng ngủ lăn ra sân. Bố đi tìm, tiện tay đóng cửa bếp. Bếp hú còi đuổi theo.",
+  "cao_trao": "Bông dùng cây bút vạch trên lịch các giờ cả nhà phải gặp nhau. Cô biến bàn ăn thành ga chung, từng phòng ghé lại đúng bữa.",
+  "twist": "Bi đặt gối lên bàn rồi chìa vé “Cho em một vé nằm từ bát cơm sang bát canh”.",
+  "nhom": "Nhà Bông"
+ },
+ {
+  "tap": 33,
+  "ten": "Bài văn có mùi hành",
+  "hook": "Bài tả mùa hè thơm mùi xoài.",
+  "luat": "Chấm văn ở đây phải mở nắp vở ra ngửi.",
+  "tinh_huong": "Bài tả mùa hè thơm mùi xoài. Tèo tả sân bóng, cô mở cửa sổ. Bông tả mẹ, cả phòng thơm nức hành phi, ai cũng xin thêm cơm.",
+  "cao_trao": "Bông sợ cô tưởng mình tả quán ăn. Cô bé viết thêm đoạn mẹ tan ca vẫn cặm cụi khâu áo cho con. Mùi vải phơi nắng lẫn vào hành phi.",
+  "twist": "Cô cho chín điểm. Tèo chìa bát ra “Cô ơi, cho em xin ít văn mẫu mang về.”",
+  "nhom": "Sân trường"
+ },
+ {
+  "tap": 34,
+  "ten": "Tô bún tự thắt nơ",
+  "hook": "Bông gọi “ít bún nhưng đừng ít quá”, nhận một cái nơ.",
+  "luat": "Khách gọi món càng vòng vo, bún càng thắt nhiều nút.",
+  "tinh_huong": "Bông gọi “ít bún nhưng đừng ít quá”, nhận một cái nơ. Bố dặn rau để riêng nhưng phải chung bát, bún thành quả cầu. Đoàn khách du lịch đang đợi mà cả rổ đã thành lưới.",
+  "cao_trao": "Bông treo tranh từng thành phần và mời khách chỉ tay. Bún thẳng lại. Riêng chiếc nơ đầu tiên cô bé để dành làm mẫu trang trí.",
+  "twist": "Một bác ngắm mãi rồi chỉ vào nơ “Cho bác y hệt, nhưng đừng giống quá”. Cả rổ tự đan thành áo len.",
+  "nhom": "Ăn gì hôm nay"
+ },
+ {
+  "tap": 35,
+  "ten": "Bể cá chiếu ngược nhà Bông",
+  "hook": "Bố quên chìa khóa, đi qua đi lại.",
+  "luat": "Cá vàng bán vé xem người bên ngoài bể như xem thủy cung.",
+  "tinh_huong": "Bố quên chìa khóa, đi qua đi lại. Cá hướng dẫn viên giới thiệu “Loài này bơi theo đường thẳng”. Bi úp mặt vào kính, đàn cá giơ điện thoại chụp.",
+  "cao_trao": "Bông phát hiện khách cá đang đợi tiết mục giờ ăn. Cô bé bày biển “Hôm nay biểu diễn theo yêu cầu” rồi bắt chước đúng dáng từng con cá.",
+  "twist": "Một cá con kéo vây mẹ “Nhà mình mua bạn đeo nơ về nuôi được không? Con hứa cuối tuần thay nước!”.",
+  "nhom": "Hội thú cưng"
+ },
+ {
+  "tap": 36,
+  "ten": "Robot dọn sạch đến mức mất cả cửa",
+  "hook": "Bông khoanh vết bẩn cạnh cửa, cửa biến mất.",
+  "luat": "Robot hút bụi hút luôn những thứ được khoanh tròn trên bản đồ.",
+  "tinh_huong": "Bông khoanh vết bẩn cạnh cửa, cửa biến mất. Bi vẽ vòng quanh cái ghế, bố vẫn ngồi giữa không khí. Mèo đặt mông lên màn hình, cả phòng khách trắng xóa.",
+  "cao_trao": "Giữa khoảng trắng còn mỗi robot. Bông khoanh nó. Máy cố hút chính mình, lộn trái túi bụi, phun đồ đạc về chỗ cũ theo thứ tự ngược.",
+  "twist": "Mọi người vỗ tay. Từ trong túi rơi thêm chiếc tất. Bố ôm lấy “Bố tìm con từ trước khi có robot cơ mà!”.",
+  "nhom": "Công nghệ dở khóc dở cười"
+ },
+ {
+  "tap": 37,
+  "ten": "Bông mua đúng một mét hàng",
+  "hook": "Bông mua một mét rau, cọng rau dài tới sạp cá.",
+  "luat": "Mọi món ở chợ được bán theo chiều dài khi người bán đọc con số.",
+  "tinh_huong": "Bông mua một mét rau, cọng rau dài tới sạp cá. Bố mua nửa mét nước mắm, chai cao như đèn đường. Bác bán bưởi đưa một quả dài ngoằng như dưa.",
+  "cao_trao": "Bông dùng khuôn hình tròn làm thước, đo các món theo đường vòng để chúng cuộn gọn vào giỏ.",
+  "twist": "Về tới nhà, mẹ nhờ mua hai mét hành. Bông đưa một búi hành cuộn như bánh xe, bố hỏi có cần bơm hơi không.",
+  "nhom": "Phố xá kỳ quặc"
+ },
+ {
+  "tap": 38,
+  "ten": "Mỗi lần reo mừng lại thêm một vòng",
+  "hook": "Bi giơ tay mừng sớm, phát sinh vòng hai.",
+  "luat": "Đường đua xe đạp nở thêm một vòng khi nghe tiếng reo chiến thắng.",
+  "tinh_huong": "Bi giơ tay mừng sớm, phát sinh vòng hai. Khán giả hô cố lên, đường cuộn thêm vòng ba. Bông nhìn thấy đích lùi xa dần.",
+  "cao_trao": "Bông ra hiệu cả nhóm cổ vũ bằng cờ và nụ cười im lặng, đường ngừng nở, các tay đua chạm đích cùng lúc.",
+  "twist": "Trọng tài mừng rỡ reo “Xong rồi!”. Đường đua cuộn một vòng tí hon quanh chân ông.",
+  "nhom": "Thi đấu mà như diễn hài"
+ },
+ {
+  "tap": 39,
+  "ten": "Vua chỉ ngồi được đúng chữ “vương”",
+  "hook": "Vua ngồi lên thì tấm biển rớt chữ, ghế thu nhỏ còn ghế con.",
+  "luat": "Ngai vàng biến thành ghế thường nếu trên đó không có chữ “vương”.",
+  "tinh_huong": "Vua ngồi lên thì tấm biển rớt chữ, ghế thu nhỏ còn ghế con. Quan thử viết chữ rất to, ngai to kín cửa. Bông thấy vua phải trèo thang.",
+  "cao_trao": "Bông viết chữ vừa đủ lên miếng thẻ tháo lắp và treo sát lưng ngai, thử từng cỡ cho vua được ngồi bình thường.",
+  "twist": "Vua đánh rơi thẻ xuống bát cháo. Bát cháo mọc tay vịn vàng, vua cầm thìa đứng nghiêm chào nó.",
+  "nhom": "Cổ tích bị lỗi"
+ },
+ {
+  "tap": 40,
+  "ten": "Cả trạm vũ trụ có một cái chân trái",
+  "hook": "Máy nghe yêu cầu giày trái phải, in toàn giày trái.",
+  "luat": "Máy phát đồ phi hành gia chỉ in đúng bên được ghi đầu tiên.",
+  "tinh_huong": "Máy nghe yêu cầu giày trái phải, in toàn giày trái. In găng, mọi găng đều dành tay trái. Đội chuẩn bị diễn hành bước lệch nhịp vì đồ không vừa.",
+  "cao_trao": "Bông đảo mẫu in bằng gương kiểm tra, in hai lượt riêng cho từng phía, phát lại từng đôi đúng cỡ.",
+  "twist": "Máy nhận lệnh in hai cái loa đối xứng. Nó in luôn hai MC cùng nói một câu ở hai đầu sân.",
+  "nhom": "Vũ trụ xàm xí"
+ },
+ {
+  "tap": 41,
+  "ten": "Họa tiết rời áo đi ăn trưa",
+  "hook": "Cá trên áo Bi nhảy vào bể.",
+  "luat": "Đến trưa, hình in trên áo được nghỉ giải lao mười lăm phút.",
+  "tinh_huong": "Cá trên áo Bi nhảy vào bể. Mấy quả dâu đi trốn quầy sinh tố. Đúng giờ chụp ảnh lớp, con hổ trên áo Bông cắp hộp cơm đi mất.",
+  "cao_trao": "Bông mượn tấm khăn kẻ, trải thành khu dã ngoại rồi chụp từ trên cao. Người và hình in ngồi xen nhau, con hổ còn chia trứng cho bạn.",
+  "twist": "Rửa ảnh xong, đám họa tiết đã về áo. Ảnh lớp chỉ còn mấy đứa đang đút cơm vào khoảng không.",
+  "nhom": "Tủ đồ phép thuật"
+ },
+ {
+  "tap": 42,
+  "ten": "Bi bán vé vào phòng chị",
+  "hook": "Bi mua một vé hỏi “Chị có bận không?” rồi hết lượt.",
+  "luat": "Ai gõ cửa phòng Bông cũng phải mua vé theo số câu định hỏi.",
+  "tinh_huong": "Bi mua một vé hỏi “Chị có bận không?” rồi hết lượt. Bố mua vé tháng. Mẹ đứng ngoài cửa, xách rổ quần áo, nhất quyết không mua.",
+  "cao_trao": "Bông thấy mẹ giơ tờ giấy “Ăn cơm!”. Cô sáng mắt, mở quầy đổi vé lấy việc nhà, Bi gấp áo còn bố lau bàn để dành lượt hỏi.",
+  "twist": "Bữa tối, Bông hỏi “Hôm nay ăn gì thế mẹ?”. Mẹ chìa cái rổ “Ba cái áo. Câu vừa rồi tính luôn”.",
+  "nhom": "Nhà Bông"
+ },
+ {
+  "tap": 43,
+  "ten": "Tổ trưởng của tổ kiến",
+  "hook": "Bông vừa nhận chức, đàn kiến trình đơn xin đổi đường đi.",
+  "luat": "Ai làm tổ trưởng thì phải quản tất cả các tổ ở trường.",
+  "tinh_huong": "Bông vừa nhận chức, đàn kiến trình đơn xin đổi đường đi. Chim sẻ xin sửa mái. Tổ ong mang cả tổ đến dự họp phụ huynh.",
+  "cao_trao": "Giờ chào cờ sắp bắt đầu mà kiến vẫn đang điểm danh. Bông trải bản đồ sân trường, giao mỗi tổ một ô tự quản rồi nhận báo cáo theo đàn.",
+  "twist": "Kiến trưởng giơ tay “Thưa chị, tổ em vắng một bạn”. Cắt xuống chân Bông. Một con kiến đang giơ biển “Lạc tổ”.",
+  "nhom": "Sân trường"
+ },
+ {
+  "tap": 44,
+  "ten": "Hội nghị hạt cơm",
+  "hook": "Cơm trắng biểu quyết ăn với cá.",
+  "luat": "Trong nồi cơm này, việc gì cũng phải được hơn nửa số hạt đồng ý.",
+  "tinh_huong": "Cơm trắng biểu quyết ăn với cá. Cơm cháy đòi kho quẹt. Cả nhà đói meo vì một hạt bỏ phiếu trắng, kiểm lại từ đầu ba lượt.",
+  "cao_trao": "Bông nhấc vung hỏi “Có ai đồng ý chia thành hai đĩa không?”. Hai phe reo hò. Cô bé úp cơm ra hai đĩa, mỗi bên có món mình thích.",
+  "twist": "Bỗng một giọng nhỏ xíu trong nồi “Tôi phản đối!”. Hạt cơm dính ở vung yêu cầu tính cả phiếu từ xa.",
+  "nhom": "Ăn gì hôm nay"
+ },
+ {
+  "tap": 45,
+  "ten": "Chim sẻ mở sân bay ở ban công",
+  "hook": "Bông phơi khăn sọc.",
+  "luat": "Ban công nào có vạch kẻ là chim sẻ được phép hạ cánh.",
+  "tinh_huong": "Bông phơi khăn sọc. Một con đáp xuống, rồi mười con. Con cuối kéo cả vali hạt kê, cả ban công tắc nghẽn vì không ai chịu rời đường băng.",
+  "cao_trao": "Bông trải khăn khác thành bến đỗ, lấy hai chiếc tất làm cờ chỉ đường. Từng chuyến hạ cánh gọn gàng, sân phơi thông thoáng trở lại.",
+  "twist": "Bà ra phơi chiếc chăn kẻ ô. Từ trên cao vang tiếng “Chuyến bay chở đoàn ngỗng xin phép hạ cánh”.",
+  "nhom": "Hội thú cưng"
+ },
+ {
+  "tap": 46,
+  "ten": "Ống kính chỉ nhận diện mỗi cái nơ",
+  "hook": "Ảnh lớp hiện 42 chiếc nơ có răng.",
+  "luat": "Bộ lọc làm đẹp lấy món nổi bật nhất làm gương mặt của cả nhóm.",
+  "tinh_huong": "Ảnh lớp hiện 42 chiếc nơ có răng. Bông tháo nơ, cả lớp biến thành 42 cái răng khểnh của Tèo. Thầy giơ tay che ống kính, ảnh đầy ngón cái đeo kính.",
+  "cao_trao": "Bông lót tờ giấy có 42 ô vào trước ống kính. Mỗi bạn đứng vào một ô, máy phải lấy nét riêng từng người. Chỉ còn một ô ở góc bị trống.",
+  "twist": "Khi rửa ảnh, ô trống có cái chổi. Bên dưới máy tự ghi “Thành viên có mặt đầy đủ nhất lớp”.",
+  "nhom": "Công nghệ dở khóc dở cười"
+ },
+ {
+  "tap": 47,
+  "ten": "Ghế công viên có chế độ đặt chỗ",
+  "hook": "Bố đặt chỗ ngồi uống trà, ghế có hốc ôm cái bụng.",
+  "luat": "Ghế đá dành chỗ bằng cách nở ra đúng hình bóng người đặt.",
+  "tinh_huong": "Bố đặt chỗ ngồi uống trà, ghế có hốc ôm cái bụng. Bi đặt chỗ nằm, ghế dài cả lối đi. Chim sẻ đậu lên ghế, một hốc bé bằng quả trứng hiện ra.",
+  "cao_trao": "Bông dùng phấn vẽ hình cả nhóm đang ngồi sát nhau, ghế biến thành băng dài vừa đủ chỗ.",
+  "twist": "Con mèo ngáp một cái rồi duỗi mình. Ghế kéo dài tới tận cây bên kia hồ.",
+  "nhom": "Phố xá kỳ quặc"
+ },
+ {
+  "tap": 48,
+  "ten": "Trọng tài có ba cái còi",
+  "hook": "Trọng tài nhầm còi, cầu thủ đứng mà bóng vẫn lăn.",
+  "luat": "Còi thứ nhất dừng người, còi thứ hai dừng bóng, còi thứ ba dừng mọi thứ mặc áo kẻ sọc.",
+  "tinh_huong": "Trọng tài nhầm còi, cầu thủ đứng mà bóng vẫn lăn. Đổi còi, bóng treo giữa trời. Thổi lần ba, chính trọng tài đứng im miệng còn chu ra.",
+  "cao_trao": "Bông xếp ba còi vào các ngăn có biểu tượng, cho phát âm ngược từng loại để giải phóng đúng thứ đã bị dừng.",
+  "twist": "Trận tiếp tục. Trọng tài mặc áo trơn để tránh nhầm. Ông thổi còi thứ ba, đầu bếp mặc tạp dề sọc bên căng tin đứng im giữa lúc tung bánh.",
+  "nhom": "Thi đấu mà như diễn hài"
+ },
+ {
+  "tap": 49,
+  "ten": "Cây đèn thần cấp nhầm phiếu thứ tự",
+  "hook": "Bông cầm số 8 trong khi thần mới phục vụ số 2.",
+  "luat": "Thần đèn đáp ứng điều ước theo số ghi trên phiếu khách đang cầm.",
+  "tinh_huong": "Bông cầm số 8 trong khi thần mới phục vụ số 2. Một khách ước ghế, người số 3 xin ghế dài, số 4 xin cả phòng khách. Sảnh đầy ghế.",
+  "cao_trao": "Bông sắp lại phiếu theo thứ tự, hỏi ai cần cùng một loại đồ để gom thành một lần thực hiện, nhường người đang cần nhất.",
+  "twist": "Đến lượt Bông ước được về nhà, thần rút số 9 “Xin chờ chuyến về, em lấy nhầm số của phòng chờ rồi.”",
+  "nhom": "Cổ tích bị lỗi"
+ },
+ {
+  "tap": 50,
+  "ten": "Một ngày có hai mặt đất",
+  "hook": "Bông cầm bản đồ dựng đứng, đất chạy lên tường.",
+  "luat": "Trên hành tinh này mặt đất xuất hiện dưới chân người đang cầm bản đồ.",
+  "tinh_huong": "Bông cầm bản đồ dựng đứng, đất chạy lên tường. Bi lật bản đồ, ghế treo ngược. Bố đặt bản đồ cạnh đĩa, nồi canh đứng ngang trước mặt.",
+  "cao_trao": "Bông gắn bản đồ lên trục xoay cố định có vạch ngang, cả nhóm đi theo hướng an toàn rồi từ từ chỉnh lại mặt đất.",
+  "twist": "Bố định cất bản đồ vào túi. Bông đưa cho ông cái khay “Để yên đây, bố ạ!”.",
+  "nhom": "Vũ trụ xàm xí"
+ },
+ {
+  "tap": 51,
+  "ten": "Đôi tất giấu chân",
+  "hook": "Đầu gối Bông lơ lửng trên giày.",
+  "luat": "Đi tất sọc thì chân sẽ tàng hình ở đúng những đoạn có sọc.",
+  "tinh_huong": "Đầu gối Bông lơ lửng trên giày. Bi đi tất chấm bi trông như bị bấm lỗ. Đội múa nhìn xuống chân nhau để bắt nhịp, rối thành mớ dây.",
+  "cao_trao": "Bông dùng dây giày màu cam buộc nơ ở cổ chân. Tắt đèn sân khấu, cả đội chỉ còn những chiếc nơ nhảy đều tăm tắp.",
+  "twist": "Bố xem xong kéo cao tất khoe con. Tivi sau chân bố hiện rõ tỷ số. Bà bảo “Đứng yên, sắp đá phạt!”.",
+  "nhom": "Tủ đồ phép thuật"
+ },
+ {
+  "tap": 52,
+  "ten": "Đi tìm bố trong ảnh gia đình",
+  "hook": "Bố chạy vào lúc máy kêu tách.",
+  "luat": "Chụp ảnh hẹn giờ xong, người tới muộn nhất sẽ bị kẹt trong ảnh.",
+  "tinh_huong": "Bố chạy vào lúc máy kêu tách. Bố thành người tí hon trong khung, lấy tay gõ kính. Bi bày bánh trước ảnh, bố quay lưng ngồi dỗi.",
+  "cao_trao": "Bông đặt khung vào bức ảnh kế tiếp, bảo bố chạy vào hàng đầu tiên. Cả nhà đứng sẵn. Cô kéo con gấu bông vào sau cùng để đổi chỗ cho bố.",
+  "twist": "Ảnh mới có đủ nhà. Ở góc dưới, gấu bông giơ hai ngón tay tạo dáng như đã chờ việc này từ lâu.",
+  "nhom": "Nhà Bông"
+ },
+ {
+  "tap": 53,
+  "ten": "Vở ô ly thành chung cư",
+  "hook": "Bông định làm Toán thì tầng ba đang ăn cỗ.",
+  "luat": "Mỗi ô trống trong vở Bông đều có một hộ tí hon dọn vào ở.",
+  "tinh_huong": "Bông định làm Toán thì tầng ba đang ăn cỗ. Viết dấu cộng, hàng xóm treo quần áo lên phơi. Đặt dấu bằng, họ kê luôn giường tầng.",
+  "cao_trao": "Cô bé dành trang cuối vẽ nhà mới có ban công, nối hai trang bằng thước kẻ. Cả khu chuyển nhà, Bông kịp viết đáp số.",
+  "twist": "Cô phê “Cần trình bày thoáng hơn”. Một ông tí hon khoanh ngay chữ “thoáng” để mở cửa sổ.",
+  "nhom": "Sân trường"
+ },
+ {
+  "tap": 54,
+  "ten": "Một viên trân châu không chịu chìm",
+  "hook": "Bông gọi cốc cỡ nhỏ, Tèo xin hút thử.",
+  "luat": "Trân châu cứ lọt qua ống hút lại phồng thành một quả bóng.",
+  "tinh_huong": "Bông gọi cốc cỡ nhỏ, Tèo xin hút thử. Một quả bóng đẩy bật nắp. Ba quả tiếp theo dựng rạp, chắn mất màn chiếu phim ngoài sân.",
+  "cao_trao": "Bông trải vải trắng giữa hai chùm bóng, biến chúng thành cột treo màn hình. Khán giả trải chiếu xem phim ngay trước quán.",
+  "twist": "Màn hình từ từ nhấc bổng cả hai cột. Từ xa bác chủ quán gọi “Đứa nào gọi thêm topping đấy?”.",
+  "nhom": "Ăn gì hôm nay"
+ },
+ {
+  "tap": 55,
+  "ten": "Thỏ đặt cà rốt bằng tai",
+  "hook": "Bông tập kể chuyện cho thỏ.",
+  "luat": "Cứ dựng hai tai lên là thỏ đặt thêm hai củ cà rốt.",
+  "tinh_huong": "Bông tập kể chuyện cho thỏ. Hễ đến đoạn hấp dẫn, tai nó bật dậy. Xe giao hàng đến dồn dập. Cô bé kể tới con sói, cả trại dựng tai.",
+  "cao_trao": "Bông đọc điều khoản giao hàng, thấy mục “Cụp một tai để hủy một củ”. Cô kể xen kẽ thời khóa biểu với chuyện phiêu lưu, tai dựng rồi cụp vừa đủ cho bữa tối.",
+  "twist": "Bác giao hàng ghé tai nói nhỏ “Bác là sói cải trang”. Hai chiếc tai bật phắt lên, bác thở dài quay về lấy hàng.",
+  "nhom": "Hội thú cưng"
+ },
+ {
+  "tap": 56,
+  "ten": "Con trỏ chuột rơi khỏi màn hình",
+  "hook": "Bông rê chuột, mũi tên kéo theo ghế xoay, thùng rác rồi cả cửa phòng.",
+  "luat": "Con trỏ trắng dài bằng cái chổi đang kéo nhầm mọi thứ nó chạm vào.",
+  "tinh_huong": "Bông rê chuột, mũi tên kéo theo ghế xoay, thùng rác rồi cả cửa phòng. Bố chạy ra giúp, bị quét xanh từ đầu đến chân cùng dòng “Đã chọn cả bố”.",
+  "cao_trao": "Bông nhớ muốn bỏ chọn chỉ cần bấm chỗ trống. Phòng chật quá, cô bé mở rèm, đưa mũi tên lên khoảng trời xanh rồi bấm.",
+  "twist": "Bố rơi phịch xuống ghế. Mặt trời sáng viền xanh. Bông lí nhí “Bố ơi, đừng bấm xóa”.",
+  "nhom": "Công nghệ dở khóc dở cười"
+ },
+ {
+  "tap": 57,
+  "ten": "Tiệm cắt tóc cắt luôn đường viền",
+  "hook": "Bông nhờ cắt phần tóc xù trên ảnh, ảnh mất tóc.",
+  "luat": "Tiệm dùng kéo phép cắt được đường viền của mọi đồ vật trong ảnh khách mang tới.",
+  "tinh_huong": "Bông nhờ cắt phần tóc xù trên ảnh, ảnh mất tóc. Bố mang ảnh chiếc ghế, thợ xén nhầm tay vịn đang ngồi. Bác hàng xóm mang ảnh vườn, hàng rào biến mất.",
+  "cao_trao": "Bông xếp ảnh theo lớp, che hết những gì không muốn cắt, rồi vẽ đường viền mới bằng bút dạ. Các vật trở lại gọn gàng.",
+  "twist": "Thợ khoe ảnh tiệm được sửa đẹp, Bông nhìn ra ngoài “Chú quên vẽ lại cửa!”.",
+  "nhom": "Phố xá kỳ quặc"
+ },
+ {
+  "tap": 58,
+  "ten": "Cuộc thi nhảy xa tính cả cái nơ",
+  "hook": "Bông bật nhảy, nơ tung cao.",
+  "luat": "Trọng tài đo khoảng cách từ vật xa nhất thuộc về người nhảy.",
+  "tinh_huong": "Bông bật nhảy, nơ tung cao. Đối thủ thả khăn dài tới cuối hố cát. Bi cầm ô bay qua vạch, ô đáp trước người.",
+  "cao_trao": "Bông đề xuất đo điểm tiếp đất của giày và dùng thẻ đánh dấu vật rơi để chấm giải phụ vui nhộn.",
+  "twist": "Bi không thắng nhảy xa nhưng chiếc ô nhận giải “Vận động viên tự lập”.",
+  "nhom": "Thi đấu mà như diễn hài"
+ },
+ {
+  "tap": 59,
+  "ten": "Lâu đài bị khóa bằng một câu đố quá dễ",
+  "hook": "Ai cũng nói hai cộng hai bằng bốn, cửa im re.",
+  "luat": "Cửa lâu đài chỉ mở khi người đứng trước đọc câu trả lời sai.",
+  "tinh_huong": "Ai cũng nói hai cộng hai bằng bốn, cửa im re. Quan thử câu đố khó, trả lời đúng hết. Bông nói “bằng con cá”, cửa hé ra một khe.",
+  "cao_trao": "Bông tổ chức trò trả lời ngớ ngẩn, quan và vua thay phiên nói sai. Cửa mở rộng đủ để đưa cả đoàn khách qua.",
+  "twist": "Cửa hỏi “Ai là vua?”. Vua chỉ chính mình, cửa khóa. Ông chỉ cái ghế, cửa mở và lính đồng thanh chào ghế.",
+  "nhom": "Cổ tích bị lỗi"
+ },
+ {
+  "tap": 60,
+  "ten": "Nhà hàng ngoài hành tinh nấu bằng biểu cảm",
+  "hook": "Bông cười, bánh có hai má.",
+  "luat": "Đầu bếp đọc nét mặt khách để quyết định hình dạng món ăn.",
+  "tinh_huong": "Bông cười, bánh có hai má. Bi há miệng, súp có lỗ tròn ở giữa. Bố nhăn mày khi đọc giá, bánh mì gấp thành chữ V.",
+  "cao_trao": "Bông đưa các thẻ hình thức ăn rồi giữ nét mặt đúng theo món muốn gọi. Đầu bếp sắp thành từng đĩa có hình vui.",
+  "twist": "Đầu bếp xin chụp ảnh kỷ niệm, tất cả cười. Từ bếp chạy ra thêm sáu đĩa bánh cười miễn phí.",
+  "nhom": "Vũ trụ xàm xí"
+ },
+ {
+  "tap": 61,
+  "ten": "Nón rộng vành đến đâu, biển tới đó",
+  "hook": "Bông thử mũ, cát lọt vào dép.",
+  "luat": "Đội mũ đi biển trong nhà là dưới vành mũ xuất hiện bãi biển.",
+  "tinh_huong": "Bông thử mũ, cát lọt vào dép. Mẹ nhờ thử chiếc vành rộng, ghế sofa ra tận mép nước. Bi mượn ô che nắng làm mũ, tủ giày biến thành bến thuyền.",
+  "cao_trao": "Bông đặt mũ lên đầu gấu bông, rồi thay bằng mũ tí hon cho búp bê. Bãi biển thu vừa cái khay, cả nhà dựng lâu đài cát bằng thìa.",
+  "twist": "Mẹ vẫn nghe tiếng rao. Một bác bán kem bé xíu ngoi lên khỏi cốc “Chị lấy mấy que để em còn về?”.",
+  "nhom": "Tủ đồ phép thuật"
+ },
+ {
+  "tap": 62,
+  "ten": "Bà ngoại chống phân thân",
+  "hook": "Một bà buộc tóc cho Bông.",
+  "luat": "Mỗi câu “Bà ơi” gọi ra thêm một bà ngoại.",
+  "tinh_huong": "Một bà buộc tóc cho Bông. Hai bà gọt xoài. Bi sang mời cơm, mười sáu bà đuổi theo hỏi có ăn thêm không. Chẳng ai tìm được bà thật để đưa đi xem hội.",
+  "cao_trao": "Bông hỏi ai còn nhớ hôm hai bà cháu ăn vụng kem. Mọi bà đều giơ tay. Cô bé đổi ý, thuê hẳn xe buýt đưa cả hội đi chơi.",
+  "twist": "Người lái xe kéo kính xuống “Bà lái nhé?”. Mười sáu bà cùng quay sang xem ai vừa gọi.",
+  "nhom": "Nhà Bông"
+ },
+ {
+  "tap": 63,
+  "ten": "Cô cho lớp nghỉ một dấu phẩy",
+  "hook": "Tèo xin đọc bài, lén chèn phẩy sau từng tiếng.",
+  "luat": "Đọc tới dấu phẩy, cả lớp được nghỉ đúng một phút.",
+  "tinh_huong": "Tèo xin đọc bài, lén chèn phẩy sau từng tiếng. Cả lớp vừa đá cầu vừa nghe hết một câu. Bông chợt nhớ buổi diễn sắp bắt đầu mà bài vẫn còn bốn trang.",
+  "cao_trao": "Bông nhận đọc đoạn tiếp. Cô bé gom danh sách dài thành một từ “vân vân”, đưa cả lớp đến dấu chấm cuối đúng lúc mở màn.",
+  "twist": "Thầy hiệu trưởng bước ra cầm bài phát biểu. Hàng đầu đồng loạt mở ghế xếp khi thấy trang đầu toàn dấu phẩy.",
+  "nhom": "Sân trường"
+ },
+ {
+  "tap": 64,
+  "ten": "Đĩa bánh có chế độ chia đều",
+  "hook": "Hai chị em định chia đôi.",
+  "luat": "Hễ ai nói “chia đều”, đĩa bánh chia cho tất cả những ai đang nhìn.",
+  "tinh_huong": "Hai chị em định chia đôi. Mèo nhìn qua cửa, bánh chia ba. Bố bật gọi video cho cả họ, mỗi phần bé bằng hạt vừng.",
+  "cao_trao": "Bông xin cả nhà nhắm mắt, chia sẵn hai miếng, rồi nhìn Bi. Nó vẫn nhắm nghiền vì muốn nhường chị. Bông đặt miếng to hơn vào tay em rồi nhắc lại “Chia đều nhé!”.",
+  "twist": "Một nghìn cái mắt trên chiếc áo họa tiết của Bi đồng loạt mở ra. Hai chị em lặng lẽ lấy thìa xúc vụn.",
+  "nhom": "Ăn gì hôm nay"
+ },
+ {
+  "tap": 65,
+  "ten": "Huấn luyện viên tí hon trong vỏ ốc",
+  "hook": "Bông đi thi tiếp sức, vừa đặt chân vào đường đua đã mất nửa phút mới chớp xong một mắt.",
+  "luat": "Ốc sên bò tới đâu, mọi thứ trên vệt nhớt đều chạy chậm như nó.",
+  "tinh_huong": "Bông đi thi tiếp sức, vừa đặt chân vào đường đua đã mất nửa phút mới chớp xong một mắt. Trọng tài định thổi còi, hai má cứ phồng mãi.",
+  "cao_trao": "Cô bé quan sát thấy chỉ vệt bóng mới làm chậm. Bông nhảy theo các khoảng khô, quay lại dùng phần đường chậm tập cho bạn cách trao gậy thật chuẩn.",
+  "twist": "Đội tập xong mới nghe tiếng “TUÝT!”. Trọng tài vừa phát lệnh xuất phát. Bông cười “Lần này cháu xin đứng chỗ khô!”.",
+  "nhom": "Hội thú cưng"
+ },
+ {
+  "tap": 66,
+  "ten": "Nhà mất mạng, cả xóm đứng hình",
+  "hook": "Cô bán hàng kẹt giữa cái ngáp, chú hàng xóm đứng chu môi, bố giữ nguyên nụ cười chụp ảnh.",
+  "luat": "Cứ ai đang kể chuyện qua mạng mà mất sóng thì mắc kẹt ở đúng nét mặt cuối.",
+  "tinh_huong": "Cô bán hàng kẹt giữa cái ngáp, chú hàng xóm đứng chu môi, bố giữ nguyên nụ cười chụp ảnh. Bông phải bê bát tới tận miệng bố mà miệng vẫn cười khít.",
+  "cao_trao": "Bông thấy một vạch sóng ở ban công. Cô bé bật điểm phát sóng di động, đi khắp khu tập thể, từng khuôn mặt được thả ra đúng chỗ câu nói bị đứt.",
+  "twist": "Cả xóm đồng thanh nói nốt hai chữ “Nghe không?”. Bông giật mình đánh rơi máy, kẹt luôn ở tư thế há hốc.",
+  "nhom": "Công nghệ dở khóc dở cười"
+ },
+ {
+  "tap": 67,
+  "ten": "Bác bảo vệ giữ hộ các cái bóng",
+  "hook": "Bố nhận nhầm bóng một con trâu, góc tường mọc sừng.",
+  "luat": "Cổng hội làng tự thu bóng của khách để khỏi chen chúc khi đi qua.",
+  "tinh_huong": "Bố nhận nhầm bóng một con trâu, góc tường mọc sừng. Bông nhận nhầm bóng bác bán kẹo, đi đâu bóng cũng cầm mẹt. Bi có bóng của cái ghế.",
+  "cao_trao": "Bông dùng đèn sân khấu, nhờ mọi người diễn lại dáng đứng lúc vào cổng, từng bóng tìm đúng hình khớp với mình.",
+  "twist": "Còn một bóng tròn. Bác bảo vệ giơ chiếc ô, bóng nhảy lên. “May quá, suýt phải nuôi thêm một cái bóng.”",
+  "nhom": "Phố xá kỳ quặc"
+ },
+ {
+  "tap": 68,
+  "ten": "Vợt cầu lông bắt luôn chữ",
+  "hook": "Bình luận viên nói “cao”, cầu lông lao lên trần.",
+  "luat": "Vợt mới đánh trúng chữ hiện lên mỗi khi ai bình luận trận đấu.",
+  "tinh_huong": "Bình luận viên nói “cao”, cầu lông lao lên trần. Nói “nhanh”, cầu thành vệt trắng. Bông đánh trúng chữ “hỏng”, lưới rơi phịch.",
+  "cao_trao": "Bông nhờ khán giả dùng bảng tay để cổ vũ, chỉ để một người nói từ chỉ hướng vừa đủ, khôi phục lưới bằng chữ “lành”.",
+  "twist": "Bình luận viên vô tình nói “hết giờ”, đồng hồ trên tường biến mất. Ai cũng xin chơi thêm.",
+  "nhom": "Thi đấu mà như diễn hài"
+ },
+ {
+  "tap": 69,
+  "ten": "Bông xin mượn cánh của nàng tiên",
+  "hook": "Bông chỉ lưng thì cánh mọc ở ba lô.",
+  "luat": "Cánh tiên mọc đúng nơi người mượn đang chỉ tay.",
+  "tinh_huong": "Bông chỉ lưng thì cánh mọc ở ba lô. Bi chỉ giày, giày bay quanh phòng. Bác nấu bếp chỉ chiếc nồi, nồi bay tới bàn vua.",
+  "cao_trao": "Bông tập chỉ vào hình vẽ của chính vật cần cánh, rồi dùng nồi bay làm dịch vụ bưng đồ trên bàn tiệc.",
+  "twist": "Vua giơ tay xin thêm món, cánh mọc ở thìa. Chiếc thìa cúi chào rồi bay xuống bếp đặt món hộ vua.",
+  "nhom": "Cổ tích bị lỗi"
+ },
+ {
+  "tap": 70,
+  "ten": "Bông giặt thử một đám tinh vân",
+  "hook": "Bông chọn màu đỏ, cả hội mất màu áo.",
+  "luat": "Máy giặt vũ trụ tách các màu đã chọn thành những viên bi màu.",
+  "tinh_huong": "Bông chọn màu đỏ, cả hội mất màu áo. Bi chọn xanh, bầu trời nhạt phếch. Bố chọn tất cả, bên trong máy đầy bi cầu vồng.",
+  "cao_trao": "Bông phân bi theo từng ngăn màu và bấm xả ngược đúng địa điểm, trả lại từng màu vào áo và phong cảnh.",
+  "twist": "Bố còn một viên nâu, bỏ vào túi. Từ xa, ly cacao trong quán biến thành sữa trắng.",
+  "nhom": "Vũ trụ xàm xí"
+ },
+ {
+  "tap": 71,
+  "ten": "Khăn quàng biết biên tập",
+  "hook": "Bông quay clip thi kể chuyện.",
+  "luat": "Thắt nơ thì cảnh vừa quay sẽ có cái kết khác.",
+  "tinh_huong": "Bông quay clip thi kể chuyện. Thắt nơ bướm, hoàng tử bay mất. Thắt nút kép, xuất hiện hai phù thủy đòi chia tiền công. Hạn nộp chỉ còn một phút.",
+  "cao_trao": "Bông thả lỏng khăn, quay cảnh hậu trường hai phù thủy đang đếm tiền xu. Tới đoạn hết tiền, cô bé thắt một nút thật bé.",
+  "twist": "Một phù thủy tí hon ló ra khỏi túi “Vai phụ đây, đến lấy nốt hai nghìn”.",
+  "nhom": "Tủ đồ phép thuật"
+ },
+ {
+  "tap": 72,
+  "ten": "Cả nhà lọt vào cuộc gọi nhóm",
+  "hook": "Bố ở ô trên đánh rơi kính xuống bát canh của bà ở ô dưới.",
+  "luat": "Cuộc gọi video ở nhà Bông hút cả người vào từng ô bé tí.",
+  "tinh_huong": "Bố ở ô trên đánh rơi kính xuống bát canh của bà ở ô dưới. Bi xoay điện thoại, cả nhà trượt dồn một góc. Mèo Mướp bước qua nút tắt tiếng.",
+  "cao_trao": "Bông kéo khung của mình sát khung bà, chuyền kính qua đường viền rồi ghép tất cả các ô thành một cửa lớn để chui ra.",
+  "twist": "Cả nhà đã an toàn. Chỉ còn Mướp ngồi giữa màn hình họp, bên dưới ghi “Người chủ trì”.",
+  "nhom": "Nhà Bông"
+ },
+ {
+  "tap": 73,
+  "ten": "Tẩy một nét, mất một tầng",
+  "hook": "Bông tẩy vết lem ở cổng, bác bảo vệ bỗng ngồi giữa sân.",
+  "luat": "Sơ đồ trường vẽ bằng bút chì. Tẩy chỗ nào, chỗ ấy biến mất!",
+  "tinh_huong": "Bông tẩy vết lem ở cổng, bác bảo vệ bỗng ngồi giữa sân. Tèo tẩy đường viền phòng nhạc. Cả dàn đồng ca hát giữa trời.",
+  "cao_trao": "Bông thấy vụn tẩy có cả tay nắm cửa bé xíu. Cô bé xếp các mẩu đúng vị trí rồi ép lại bằng quyển từ điển, các phòng bật về chỗ cũ.",
+  "twist": "Duy có phòng giám thị dính vào đế dép Tèo. Từ hôm ấy, em đi đâu thầy đi đấy.",
+  "nhom": "Sân trường"
+ },
+ {
+  "tap": 74,
+  "ten": "Bánh sinh nhật chia tầng theo tuổi",
+  "hook": "Tầng mười chạm quạt, tầng hai mươi chọc qua mái.",
+  "luat": "Mỗi tuổi thêm một tầng bánh. Hôm nay ông tròn tám mươi.",
+  "tinh_huong": "Tầng mười chạm quạt, tầng hai mươi chọc qua mái. Cô bán bánh đến tầng ba mươi đã hỏi nhà còn mấy tầng. Ông vẫn ung dung giữ một cái đĩa con.",
+  "cao_trao": "Bông xin xếp các tầng nằm ngang như đoàn tàu, đánh số từng toa bằng kem. Ông đi dọc con ngõ, mỗi nhà góp một que nến và một câu chúc.",
+  "twist": "Ông nhìn toa cuối, khẽ hỏi “Lúc đặt bánh, đứa nào khai tuổi mụ đấy?”. Một toa bé xíu lọc cọc chạy tới.",
+  "nhom": "Ăn gì hôm nay"
+ },
+ {
+  "tap": 75,
+  "ten": "Gà mái đẻ ra mật khẩu",
+  "hook": "Bông đặt mật khẩu cho nhật ký.",
+  "luat": "Gà mái nghe ai đặt mật khẩu thì đẻ một quả trứng có khóa.",
+  "tinh_huong": "Bông đặt mật khẩu cho nhật ký. Bi đọc mật khẩu đồ chơi. Bà ra nhặt một rổ trứng, chiếc nào cũng đòi đăng nhập, có quả còn bắt nhận diện mỏ.",
+  "cao_trao": "Bông đưa gà mẹ tới soi từng quả. Nó gật đầu cho cả đàn mở khóa. Một lũ gà con lon ton chạy ra khiến bà quên cả việc đi chợ.",
+  "twist": "Con cuối cùng không chịu ra. Vỏ trứng hiện “Vui lòng chọn tất cả hình có gà mẹ.”.",
+  "nhom": "Hội thú cưng"
+ },
+ {
+  "tap": 76,
+  "ten": "Máy in 3D thiếu mất chiều cao",
+  "hook": "Bông in cốc, nước tràn ngang bàn.",
+  "luat": "Máy in hết mực chiều cao, in gì ra cũng mỏng đúng một tờ giấy.",
+  "tinh_huong": "Bông in cốc, nước tràn ngang bàn. In ghế, bố ngồi luôn xuống nền. Mô hình trường cho hội thi chỉ là một tấm bìa lọt tọt qua khe cửa.",
+  "cao_trao": "Bông vẽ từng bức tường nằm ngửa, in rời, gấp các mép rồi cài chúng vào nhau. Ngôi trường dựng đứng, còn gấp gọn vào vở mang đi thi được.",
+  "twist": "Giám khảo xin xem căng tin. Bông rút chiếc bánh mì mỏng dính trong ví “Dạ, có cả suất ăn mang đi ạ!”.",
+  "nhom": "Công nghệ dở khóc dở cười"
+ },
+ {
+  "tap": 77,
+  "ten": "Quầy đổi tiếng ồn lấy đồ yên tĩnh",
+  "hook": "Tiếng còi hóa sợi dây thẳng, tiếng trống hóa quả cầu nảy.",
+  "luat": "Máy ở lễ hội đổi mỗi âm thanh thành một đồ vật có hình dáng tương ứng.",
+  "tinh_huong": "Tiếng còi hóa sợi dây thẳng, tiếng trống hóa quả cầu nảy. Bố ho một tiếng, rơi ra hai cục bông. Cả dàn nhạc biến thành một đống đồ lăn lóc.",
+  "cao_trao": "Bông xếp các vật theo thứ tự bản nhạc rồi đưa lại vào máy, âm thanh được phát ra vừa đủ cho tiết mục.",
+  "twist": "Bác bán hàng khẽ thở dài, máy nhả ra cái gối. Bác nằm luôn cạnh sân khấu.",
+  "nhom": "Phố xá kỳ quặc"
+ },
+ {
+  "tap": 78,
+  "ten": "Hội kéo co kéo mất vạch giữa",
+  "hook": "Đội Bông kéo qua vạch, vạch chui vào dây.",
+  "luat": "Sợi dây kéo co hút mọi vạch màu đỏ nó chạm qua.",
+  "tinh_huong": "Đội Bông kéo qua vạch, vạch chui vào dây. Đội kia kéo qua sân kế bên, cả lối chạy mất đường biên. Trọng tài chẳng biết đội nào thắng.",
+  "cao_trao": "Bông thay vạch sơn bằng hai cọc đứng, thắt nơ ở giữa dây, cả hai đội thi lại theo vị trí chiếc nơ.",
+  "twist": "Dây vừa đặt xuống, Bông nhìn nơ tóc đỏ của mình bị kéo dài thành cờ đích.",
+  "nhom": "Thi đấu mà như diễn hài"
+ },
+ {
+  "tap": 79,
+  "ten": "Tấm biển đang sửa gọi nhầm ngai vàng",
+  "hook": "Cầu gỗ hỏng, biển đang sửa gọi chiếc cầu đồ chơi thay thế.",
+  "luat": "Đồ vật được treo biển đang sửa sẽ nhường chỗ cho vật cùng chức năng gần nhất.",
+  "tinh_huong": "Cầu gỗ hỏng, biển đang sửa gọi chiếc cầu đồ chơi thay thế. Cổng làng hỏng, nó gọi cổng chuồng gà. Dân làng phải cúi người qua từng chỗ.",
+  "cao_trao": "Bông tập hợp đồ thay thế đủ kích cỡ, gỡ biển sai vị trí, dựng một bộ cầu tạm theo nhóm. Thợ có thời gian sửa cầu thật.",
+  "twist": "Bác thợ treo biển lên ghế mình nghỉ trưa, ghế được thay bằng ngai vàng từ cung vua.",
+  "nhom": "Cổ tích bị lỗi"
+ },
+ {
+  "tap": 80,
+  "ten": "Hành tinh có bảng điều khiển quá nhiều nút",
+  "hook": "Bi bấm hình ghế, ghế to bằng nhà.",
+  "luat": "Nhấn nút có hình một đồ vật sẽ phóng to đồ ấy khắp hành tinh.",
+  "tinh_huong": "Bi bấm hình ghế, ghế to bằng nhà. Bố bấm ly, cả quán có cốc khổng lồ. Bông chạm hình nơ trong lúc chỉ tay, cả phố đeo nơ quá khổ.",
+  "cao_trao": "Bông nhận ra giữ nút lâu sẽ thu nhỏ, thử trước trên viên sỏi. Cô cùng mọi người khôi phục từng món bằng bảng kiểm tra cỡ.",
+  "twist": "Bố cầm bảng lên khoe, nhấn nhầm nút hình ngón cái. Một ngón cái khổng lồ giơ lên khen ông.",
+  "nhom": "Vũ trụ xàm xí"
+ },
+ {
+  "tap": 81,
+  "ten": "Túi xách đi thi hùng biện",
+  "hook": "Bông cần lấy thẻ vào thi.",
+  "luat": "Túi xách chỉ được mở sau khi chủ thuyết phục được nó.",
+  "tinh_huong": "Bông cần lấy thẻ vào thi. Túi bác đơn vì “lí do chung chung”. Cốm nịnh túi đẹp, nó xin dẫn chứng. Bông trích luôn ba trang nội quy, nó ngủ gật.",
+  "cao_trao": "Cô bé thay chiến thuật, hỏi cái túi vì sao nó thích hùng biện mà chưa bao giờ lên sân khấu. Túi há miệng cãi, tấm thẻ rơi ra.",
+  "twist": "Bông nhường nó nói câu mở màn. Hai tiếng sau, ban giám khảo đang năn nỉ “Cháu đóng khóa giúp các bác”.",
+  "nhom": "Tủ đồ phép thuật"
+ },
+ {
+  "tap": 82,
+  "ten": "Chăn chia đôi cả căn phòng",
+  "hook": "Bi kéo một phát, bàn học Bông ép sát cửa.",
+  "luat": "Kéo chăn về bên nào, bên đó được thêm từng ấy mét phòng.",
+  "tinh_huong": "Bi kéo một phát, bàn học Bông ép sát cửa. Bông kéo lại, giường Bi thò sang nhà bên. Hai chị em giành nhau đến khi ở giữa chỉ còn một hành lang mỏng như sợi bún.",
+  "cao_trao": "Bông nhớ bà sắp đến ngủ lại. Hai chị em kéo căng hai đầu chăn rồi gấp phần giữa thành nếp, mở ra một phòng khách con con.",
+  "twist": "Bà nằm xuống, kéo chăn tới cằm. Cả nhà trượt tới sát bà. “Đấy, ở gần nhau có ấm không!”",
+  "nhom": "Nhà Bông"
+ },
+ {
+  "tap": 83,
+  "ten": "Cái bảng không cho quay lưng",
+  "hook": "Lần đầu là phép cộng.",
+  "luat": "Chỉ cần một người quay lưng, bảng đen sẽ đổi đề kiểm tra.",
+  "tinh_huong": "Lần đầu là phép cộng. Lần hai là bài tính quãng đường. Bác bảo vệ đi ngang quay lưng, cả lớp phải tính xem bác đi bao giờ tới Huế.",
+  "cao_trao": "Bông thấy mặt bảng vẫn giữ đề cũ trong gương. Cô dựng gương trước lớp, cả lớp giải đề đầu qua ảnh phản chiếu.",
+  "twist": "Cô cũng chấm qua gương. Bông nhìn con 01 đỏ chót rồi từ từ xoay gương lại.",
+  "nhom": "Sân trường"
+ },
+ {
+  "tap": 84,
+  "ten": "Bánh cuốn cuốn luôn thực đơn",
+  "hook": "Cuộn thứ nhất ăn mất chữ “thịt”, đĩa chỉ còn vỏ.",
+  "luat": "Bánh cuốn nhà Bông cuốn được cả chữ trên menu.",
+  "tinh_huong": "Cuộn thứ nhất ăn mất chữ “thịt”, đĩa chỉ còn vỏ. Cuộn thứ hai nuốt chữ “nóng”, cả quán nguội ngắt. Bảng giá mất số 0, khách xếp hàng dài tận bờ hồ.",
+  "cao_trao": "Bông rắc chữ lên giấy lót từng đĩa. Bánh cuốn lăn qua đâu, nhân và độ nóng xuất hiện đúng đơn đến đó. Cô bé treo bảng giá lên cao.",
+  "twist": "Mẻ cuối lăn qua tờ rao “Cần người phụ bếp”. Một cuộn bánh buộc tạp dề bước ra “Lương tính theo cân hay theo đĩa ạ?”.",
+  "nhom": "Ăn gì hôm nay"
+ },
+ {
+  "tap": 85,
+  "ten": "Cáo đi thi giả giọng… ghế",
+  "hook": "Cáo kêu cót két, biến thành ghế.",
+  "luat": "Ở rừng này, con vật bắt chước được tiếng gì sẽ hóa thành thứ ấy.",
+  "tinh_huong": "Cáo kêu cót két, biến thành ghế. Thỏ giả tiếng chuông, leng keng liên tục. Bông đi tìm bạn mà chỉ thấy một bộ bàn ghế đang cố giấu đuôi.",
+  "cao_trao": "Cô bé đặt micro trước từng món, nhắc chúng thử kêu lại tiếng của mình. Đến lượt cáo, ai cũng bí. Bông kể chuyện nó từng bị gà rượt, cáo tức quá bật đúng giọng.",
+  "twist": "Cáo hiện nguyên hình, chống nạnh “Tôi chỉ lịch sự về sau con gà một tí thôi!”. Chiếc bàn bên cạnh cục tác.",
+  "nhom": "Hội thú cưng"
+ },
+ {
+  "tap": 86,
+  "ten": "Mở khóa bằng khuôn mặt hôm qua",
+  "hook": "Bông khóa đồ diễn từ tối, sáng ra cười đến mỏi má vẫn sai.",
+  "luat": "Chiếc tủ chỉ mở nếu chủ nhân làm lại chính xác vẻ mặt lúc đóng.",
+  "tinh_huong": "Bông khóa đồ diễn từ tối, sáng ra cười đến mỏi má vẫn sai. Nheo mắt, phồng má, chun mũi, máy cứ báo “Giống được 3%”. Còn hai phút là lên sân khấu.",
+  "cao_trao": "Bông mở video hậu trường tối qua. Đúng lúc khóa tủ, cô bé vừa cắn một miếng chanh. Bông xin lại miếng chanh của bác bán nước rồi cắn thử.",
+  "twist": "Tủ bật mở. Bên trong còn một hộp khóa mặt. Bi chìa cả rổ chanh “Lần này chị đặt mật khẩu dài lắm”.",
+  "nhom": "Công nghệ dở khóc dở cười"
+ },
+ {
+  "tap": 87,
+  "ten": "Xe buýt chỉ mở cửa khi khách đồng ý",
+  "hook": "Bông muốn tới trường, bố muốn chợ, bà muốn công viên.",
+  "luat": "Cửa xe buýt mở khi tất cả hành khách cùng chọn một điểm xuống.",
+  "tinh_huong": "Bông muốn tới trường, bố muốn chợ, bà muốn công viên. Xe chở cả ba vòng qua ba nơi mà cửa vẫn đóng. Con mèo ngồi ghế cuối liên tục chọn quán cá.",
+  "cao_trao": "Bông đề nghị từng điểm chung gần nhất, mọi người xuống quảng trường rồi đi bộ về các hướng. Cô đưa hình cá cho mèo chọn cùng.",
+  "twist": "Vừa mở cửa, tài xế xuống trước và nói “Mấy bác đi đâu thì đi, tôi tới giờ ăn sáng rồi!”.",
+  "nhom": "Phố xá kỳ quặc"
+ },
+ {
+  "tap": 88,
+  "ten": "Giải xếp hình không có mặt dưới",
+  "hook": "Bông xây tháp, trống vang và tháp lật bên hông.",
+  "luat": "Khối thi xếp hình đổi mặt tiếp đất khi nghe tiếng trống.",
+  "tinh_huong": "Bông xây tháp, trống vang và tháp lật bên hông. Bi làm hình con vịt, vịt đứng trên mỏ. Giám khảo gõ nhịp, cả bàn quay như chong chóng.",
+  "cao_trao": "Bông ghép thành khối cầu có hình đẹp ở mọi phía, mỗi lần xoay lại lộ một mặt của ngôi nhà.",
+  "twist": "Giám khảo trao giải, trống vang, bục xoay và chiếc cúp đội lên đầu ông.",
+  "nhom": "Thi đấu mà như diễn hài"
+ },
+ {
+  "tap": 89,
+  "ten": "Bầy tượng đá rất thích tạo dáng",
+  "hook": "Bông vẽ tượng vẫy tay, tượng vẫy cứng đờ.",
+  "luat": "Mỗi khi họa sĩ vẽ một bức tượng, tượng phải giữ tư thế được vẽ.",
+  "tinh_huong": "Bông vẽ tượng vẫy tay, tượng vẫy cứng đờ. Bi thêm cái bụng phồng, tượng ôm bụng. Họa sĩ làng vẽ cả dãy tượng đứng bằng một chân.",
+  "cao_trao": "Bông vẽ lại từng tượng theo dáng thoải mái, nối các tờ tranh thành dãy hướng dẫn tập thể dục chậm cho tượng.",
+  "twist": "Tượng đề nghị vẽ tư thế nghỉ. Bông vẽ nó ngồi, trên đùi có dòng “Xin đừng vẽ thêm việc”.",
+  "nhom": "Cổ tích bị lỗi"
+ },
+ {
+  "tap": 90,
+  "ten": "Bi gửi bưu thiếp vào lỗ sâu vũ trụ",
+  "hook": "Bông vẽ ngôi nhà, bưu thiếp xuất hiện ngay trong nhà.",
+  "luat": "Bưu thiếp dịch chuyển tới nơi được vẽ trên mặt sau.",
+  "tinh_huong": "Bông vẽ ngôi nhà, bưu thiếp xuất hiện ngay trong nhà. Bi vẽ hồ cá, thiếp rơi vào bể. Bố vẽ quán trà quá sơ sài, thiếp hiện dưới cái ấm.",
+  "cao_trao": "Bông vẽ mỗi nơi thêm một chi tiết đặc trưng, thử bằng thiếp trống rồi gửi các gói nhỏ có hình đúng địa chỉ.",
+  "twist": "Bố vẽ chính cái ghế của mình để nhận trà. Anh giao hàng xuất hiện sau lưng “Đúng địa chỉ, mà bác đang ngồi lên đơn”.",
+  "nhom": "Vũ trụ xàm xí"
+ },
+ {
+  "tap": 91,
+  "ten": "Váy xếp ly chứa cả khán đài",
+  "hook": "Hội diễn thiếu chỗ, Bông xoay một vòng, cả sân có ghế.",
+  "luat": "Mỗi nếp váy xòe ra thêm một hàng ghế.",
+  "tinh_huong": "Hội diễn thiếu chỗ, Bông xoay một vòng, cả sân có ghế. Cô bé ngồi xuống nghỉ, ba hàng đầu cụp lại như quạt giấy, khán giả ngồi sát rạt cùng ăn một gói bỏng.",
+  "cao_trao": "Bông thay váy diễn bằng quần thể thao sau cánh gà rồi treo váy lên khung tròn, dùng kẹp giữ từng nếp. Ghế đứng yên cho đến hết buổi.",
+  "twist": "Bà mang chiếc quạt xếp tới đón. Vừa phe phẩy hai cái, trên quạt đã có cả ban phụ huynh ngồi hóng mát.",
+  "nhom": "Tủ đồ phép thuật"
+ },
+ {
+  "tap": 92,
+  "ten": "Ai giành điều khiển thì lên sóng",
+  "hook": "Bố hóa bình luận viên bóng đá.",
+  "luat": "Trong nhà này, ai giật điều khiển tivi sẽ biến thành người của kênh đang mở.",
+  "tinh_huong": "Bố hóa bình luận viên bóng đá. Bi rao bán nồi cơm. Bông giật lại đúng lúc tivi chiếu thế giới động vật, phải bò theo con ốc và tường thuật thật nhỏ.",
+  "cao_trao": "Bông bò tới điều khiển, dùng bút chì bấm chuyển sang kênh hướng dẫn về nhà. Từng người bước ra khỏi tivi như đi qua cửa.",
+  "twist": "Cả nhà ngồi im. Con ốc chậm rãi ra sau cùng “Cảm ơn quý vị đã đợi hết phần quảng cáo”.",
+  "nhom": "Nhà Bông"
+ },
+ {
+  "tap": 93,
+  "ten": "Chỗ trống cuối lớp",
+  "hook": "Điền “bà em”, bà mang theo rá rau.",
+  "luat": "Điền gì vào chỗ trống, thứ ấy sẽ ngồi ngay bàn cuối.",
+  "tinh_huong": "Điền “bà em”, bà mang theo rá rau. Điền “đàn vịt”, cả lớp nhấc chân. Đến câu “Sân trường em có một…”, Tèo hí hửng viết “sân trường”.",
+  "cao_trao": "Sân trường lọt trong lớp, trên sân lại có lớp nhỏ hơn. Bông lần tới câu đầu còn bỏ ngỏ và điền “lối ra”. Cả đoàn chui ra qua trang vở.",
+  "twist": "Bà quay lại gõ cửa gấp “Đứa nào điền nốt cái rổ cho bà, rau còn ở trong kia!”.",
+  "nhom": "Sân trường"
+ },
+ {
+  "tap": 94,
+  "ten": "Liếm một cái, hết mùa hè",
+  "hook": "Quanh quầy kem là mùa thu.",
+  "luat": "Kem tan đến vạch nào, mùa hè lùi về đúng vạch ấy trên bản đồ phố.",
+  "tinh_huong": "Quanh quầy kem là mùa thu. Đi ba bước phải mặc áo bông. Bông sắp thi bơi mà hồ giữa phố đóng băng, bác bán kem lại sắp bán hết hàng.",
+  "cao_trao": "Cô bé ghép bốn que còn nguyên thành hàng quanh bể, quay đầu kem về phía hồ. Vùng mùa hè co tròn vừa khít làn bơi.",
+  "twist": "Bông vừa giành huy chương thì Bi liếm mất một góc. Chân trái cô bé đi dép hè, chân phải đi giày trượt băng.",
+  "nhom": "Ăn gì hôm nay"
+ },
+ {
+  "tap": 95,
+  "ten": "Con muỗi ăn mất một nốt nhạc",
+  "hook": "Đội hát vừa tập đến nốt cao, cả đàn muỗi no căng.",
+  "luat": "Muỗi ở đây chỉ hút đúng nốt nhạc chúng thích.",
+  "tinh_huong": "Đội hát vừa tập đến nốt cao, cả đàn muỗi no căng. Bông kéo dài một tiếng, ba con căng tròn rơi xuống gối. Tối diễn, cứ tới điệp khúc là cả đội chỉ há miệng.",
+  "cao_trao": "Bông nhớ muỗi bay lên là ngân lại nốt vừa hút. Cô bé đứng chỉ huy bằng quạt nan, mỗi nhịp quạt nâng đúng một nhóm muỗi khỏi gối.",
+  "twist": "Khán giả vỗ tay đòi hát thêm. Bông lật chiếc gối trống trơn “Dàn bè nhà em bị mẹ mắc màn nhốt hết rồi!”.",
+  "nhom": "Hội thú cưng"
+ },
+ {
+  "tap": 96,
+  "ten": "Bà ngoại kéo màn hình xuống tưới rau",
+  "hook": "Bà muốn xem thời tiết tuần sau, kéo một cái, mây sà xuống tận luống cải.",
+  "luat": "Vuốt lên hay xuống trong ứng dụng thời tiết sẽ kéo cả bầu trời theo.",
+  "tinh_huong": "Bà muốn xem thời tiết tuần sau, kéo một cái, mây sà xuống tận luống cải. Bà vuốt ngang tìm thứ Năm, một đàn chim trôi ngang hiên như ảnh chạy.",
+  "cao_trao": "Bông hướng dẫn bà kéo mây tới đúng mép rau, chạm hai lần cho mưa rồi dùng hai ngón thu nhỏ đám mây để vừa khít chậu cây ngoài cửa.",
+  "twist": "Bà nhắn “Chữ bé quá”. Bông vừa phóng to dự báo, một bông tuyết to bằng cái chăn trùm lên ông.",
+  "nhom": "Công nghệ dở khóc dở cười"
+ },
+ {
+  "tap": 97,
+  "ten": "Cột mốc quay mặt vào người lạc",
+  "hook": "Bông đưa em đi tham quan, mọi biển chỉ đường nhìn Bi.",
+  "luat": "Cột mốc phố tự quay mặt nhìn người chưa biết mình đang ở đâu.",
+  "tinh_huong": "Bông đưa em đi tham quan, mọi biển chỉ đường nhìn Bi. Bố xem bản đồ ngược, cả ngõ đồng loạt quay sang bố. Khách đứng giữa phố chẳng đọc được chữ nào.",
+  "cao_trao": "Bông vẽ bản đồ lớn dưới chân, mọi người đứng lên đúng vị trí. Khi ai cũng biết mình ở đâu, biển quay về hướng chuẩn.",
+  "twist": "Một con bồ câu đáp xuống bản đồ, mọi biển lập tức ngẩng lên trời.",
+  "nhom": "Phố xá kỳ quặc"
+ },
+ {
+  "tap": 98,
+  "ten": "Đội múa có một nhịp dư",
+  "hook": "Một Bông vỗ tay muộn, hai Bông quay ngược.",
+  "luat": "Cứ múa sai một nhịp, sân khấu sinh ra một bản sao chỉ biết múa đúng nhịp ấy.",
+  "tinh_huong": "Một Bông vỗ tay muộn, hai Bông quay ngược. Bi đứng dưới nhún chân, sân khấu có thêm bản sao nhún mãi. Cả đội hết chỗ bước.",
+  "cao_trao": "Bông biến các bản sao thành dàn phụ họa ở mép sân khấu, ghép những nhịp lẻ thành đoạn nhảy mới kết đồng loạt.",
+  "twist": "Màn hạ xuống. Sau rèm còn bản sao của Bi đòi nhận thù lao bằng bánh.",
+  "nhom": "Thi đấu mà như diễn hài"
+ },
+ {
+  "tap": 99,
+  "ten": "Con ngỗng nhận lệnh của chiếc vương miện",
+  "hook": "Vua đi họp, ngỗng đứng đầy bậc.",
+  "luat": "Ai đội vương miện thì cả đàn ngỗng đi theo như đoàn hộ vệ.",
+  "tinh_huong": "Vua đi họp, ngỗng đứng đầy bậc. Bông thử đội, ngỗng tập đi kiểu sàn diễn. Vương miện rơi lên con ngỗng, đàn còn lại xếp hàng trước nó.",
+  "cao_trao": "Bông đặt miện lên giỏ hạt, dẫn đàn ra sân rồi tháo miện khi ngỗng bắt đầu ăn. Vua có thể vào họp.",
+  "twist": "Ngỗng đầu đàn mang miếng vỏ hạt trên đầu như vương miện. Đám gà con lập tức hộ tống.",
+  "nhom": "Cổ tích bị lỗi"
+ },
+ {
+  "tap": 100,
+  "ten": "Trạm cứu hộ cho những cái sạc thất lạc",
+  "hook": "Dây trong nhà biến mất.",
+  "luat": "Mọi dây sạc bỏ quên sẽ tập hợp thành một sinh vật chỉ muốn tìm đúng ổ.",
+  "tinh_huong": "Dây trong nhà biến mất. Bông gặp một con vật dài ngoằng đầy đầu cắm, Bi tưởng là con rết. Nó thử chui qua ổ của máy tính rồi lại lắc đầu.",
+  "cao_trao": "Bông lập hàng cổng mẫu bằng biểu tượng thiết bị, dẫn từng dây về đúng chủ. Sinh vật ngắn dần đến khi còn một sợi.",
+  "twist": "Sợi cuối cùng tìm được một ổ cắm đồ chơi. Nó nằm cuộn ngủ, trên màn hình hiện “Đang sạc 0% — mơ 100%”.",
+  "nhom": "Vũ trụ xàm xí"
+ },
+ {
+  "tap": 101,
+  "ten": "Tớ đeo kính râm, cả phố tắt nắng",
+  "hook": "",
+  "luat": "Ai đeo kính râm thì cả khu phố tối đi theo độ đậm của kính",
+  "tinh_huong": "",
+  "cao_trao": "Đổi mỗi cái kính lấy một cái nón lá, chỉ che mát phần mình",
+  "twist": "Mướp đeo cái kính đen nhất, cả phố được ngắm sao",
+  "nhom": "Tủ đồ phép thuật"
+ },
+ {
+  "tap": 102,
+  "ten": "Tủ lạnh nhà tớ bắt đồ ăn xếp hàng",
+  "hook": "",
+  "luat": "Tủ lạnh chỉ đưa món theo thứ tự cho vào trước ra trước",
+  "tinh_huong": "",
+  "cao_trao": "Xin các món đứng trước nhường cho bánh sinh nhật",
+  "twist": "Bố cất nhầm điều khiển tivi vào cuối hàng",
+  "nhom": "Nhà Bông"
+ },
+ {
+  "tap": 103,
+  "ten": "Sân trường tớ là cái bập bênh khổng lồ",
+  "hook": "",
+  "luat": "Sân nghiêng về phía đông học sinh hơn",
+  "tinh_huong": "",
+  "cao_trao": "Dời xe kem ra đúng giữa sân",
+  "twist": "Thầy ôm chồng vở bài tập, sân tính mỗi quyển là một học sinh",
+  "nhom": "Sân trường"
+ },
+ {
+  "tap": 104,
+  "ten": "Úp một gói mì, cả ngõ ngập sợi",
+  "hook": "",
+  "luat": "Đồ khô gặp nước nở gấp trăm lần",
+  "tinh_huong": "",
+  "cao_trao": "Rắc muối hút nước, mì co lại",
+  "twist": "Mướp dính mưa nở bằng cái ô tô",
+  "nhom": "Ăn gì hôm nay"
+ },
+ {
+  "tap": 105,
+  "ten": "Nếu nhà tớ mất trọng lực, bố cao thêm 5 cm",
+  "hook": "",
+  "luat": "Nếu nhà mất trọng lực một tuần",
+  "tinh_huong": "",
+  "cao_trao": "Cơm nắm, dây chun buộc bụng, tập thể dục",
+  "twist": "Hết tuần cả nhà lùn lại",
+  "nhom": "Nếu thì"
+ },
+ {
+  "tap": 106,
+  "ten": "Mèo nhà tớ kêu một tiếng là đồ rơi",
+  "hook": "",
+  "luat": "Mỗi tiếng meo làm món đồ gần mèo nhất rơi xuống",
+  "tinh_huong": "",
+  "cao_trao": "Đặt bát cơm sát bên để thứ rơi là bữa ăn",
+  "twist": "Meo một tiếng, nơ của Bông rơi",
+  "nhom": "Hội thú cưng"
+ },
+ {
+  "tap": 107,
+  "ten": "Bật xóa phông, cả nhà tớ mờ thật",
+  "hook": "",
+  "luat": "Bật chế độ chân dung thì mọi thứ quanh người được chụp mờ thật",
+  "tinh_huong": "",
+  "cao_trao": "Đưa máy cho người bị mờ, đổi người được nét",
+  "twist": "Chụp chung một khung thì ai cũng nét",
+  "nhom": "Công nghệ dở khóc dở cười"
+ },
+ {
+  "tap": 108,
+  "ten": "Chim đậu dây điện, cả phố thành dàn nhạc",
+  "hook": "",
+  "luat": "Chim đậu ở đâu là nốt nhạc phát ra loa cả phố",
+  "tinh_huong": "",
+  "cao_trao": "Rắc thóc đúng chỗ để chim đậu thành bài hát",
+  "twist": "Con quạ đậu thêm một nốt cuối",
+  "nhom": "Phố xá kỳ quặc"
+ },
+ {
+  "tap": 109,
+  "ten": "Cứ nói \"sắp tới rồi\" là đích chạy mất",
+  "hook": "",
+  "luat": "Mỗi lần ai nói sắp tới thì vạch đích lùi mười mét",
+  "tinh_huong": "",
+  "cao_trao": "Hô còn xa lắm, vạch đích tự chạy lại",
+  "twist": "Bố nói sắp tới nhà rồi, cái nhà chạy mất",
+  "nhom": "Thi đấu mà như diễn hài"
+ },
+ {
+  "tap": 110,
+  "ten": "Em tớ ăn một bát cơm, cao thêm một mét",
+  "hook": "",
+  "luat": "Mỗi bát cơm Bi cao thêm một mét",
+  "tinh_huong": "",
+  "cao_trao": "Ăn rau trước cho no, rồi chạy nhảy cho tiêu bớt",
+  "twist": "Bi xin thêm một thìa để hái xoài",
+  "nhom": "Cổ tích bị lỗi"
+ },
+ {
+  "tap": 111,
+  "ten": "Nếu một ngày dài 243 ngày",
+  "hook": "",
+  "luat": "Nếu Trái Đất tự quay chậm như Sao Kim",
+  "tinh_huong": "",
+  "cao_trao": "Chia buổi chiều thành từng năm học",
+  "twist": "Bi đòi ăn sinh nhật hai lần một ngày",
+  "nhom": "Nếu thì"
+ },
+ {
+  "tap": 112,
+  "ten": "Sao chổi đỗ trước cửa nhà tớ",
+  "hook": "",
+  "luat": "Đuôi sao chổi luôn bị thổi dạt về phía ngược gió",
+  "tinh_huong": "",
+  "cao_trao": "Bật quạt đổi hướng gió cho đuôi dạt sang bên",
+  "twist": "Sao chổi gửi vé xe, bảy mươi sáu năm nữa quay lại lấy",
+  "nhom": "Vũ trụ xàm xí"
+ },
+ {
+  "tap": 113,
+  "ten": "Máy giặt nhà tớ giặt co cả bố",
+  "hook": "",
+  "luat": "Cái gì gặp nước nóng cũng co lại",
+  "tinh_huong": "",
+  "cao_trao": "Ngâm nước lạnh cho giãn ra",
+  "twist": "Bố ngâm hơi lâu nên dài quá",
+  "nhom": "Tủ đồ phép thuật"
+ },
+ {
+  "tap": 114,
+  "ten": "Mẹ gọi mãi, cầu thang dài tới mây",
+  "hook": "",
+  "luat": "Mẹ gọi bao nhiêu lần, cầu thang thêm bấy nhiêu bậc",
+  "tinh_huong": "",
+  "cao_trao": "Dạ ngay tiếng đầu tiên thì bậc thừa biến mất",
+  "twist": "Mẹ gọi Mướp, cầu thang dẫn lên mái nhà",
+  "nhom": "Nhà Bông"
+ },
+ {
+  "tap": 115,
+  "ten": "Cãi nhau một câu, nồi lẩu trào tung",
+  "hook": "",
+  "luat": "Nồi lẩu sôi theo độ to của tiếng nói",
+  "tinh_huong": "",
+  "cao_trao": "Khen nhau thật khẽ",
+  "twist": "Bàn bên cạnh chẳng ai nói gì, nồi lẩu đóng băng",
+  "nhom": "Ăn gì hôm nay"
+ },
+ {
+  "tap": 116,
+  "ten": "Nếu Trái Đất phanh gấp một giây",
+  "hook": "",
+  "luat": "Nếu Trái Đất dừng quay đột ngột",
+  "tinh_huong": "",
+  "cao_trao": "Xoay lại quả địa cầu mô hình",
+  "twist": "Bi quay hơi mạnh, một ngày còn mười phút",
+  "nhom": "Nếu thì"
+ },
+ {
+  "tap": 117,
+  "ten": "Thầy nói trật tự, mây cũng xếp hàng",
+  "hook": "",
+  "luat": "Thầy nói trật tự thì mọi thứ tự xếp thành hàng",
+  "tinh_huong": "",
+  "cao_trao": "Nhờ thầy nói câu ra chơi",
+  "twist": "Tóc thầy đứng thành hàng",
+  "nhom": "Sân trường"
+ },
+ {
+  "tap": 118,
+  "ten": "Mở cửa đầu tiên, cả đàn vịt theo tớ đi học",
+  "hook": "",
+  "luat": "Con vật thấy ai đầu tiên buổi sáng thì đi theo người đó cả ngày",
+  "tinh_huong": "",
+  "cao_trao": "Đeo mặt nạ hình bố ra mở cửa chuồng",
+  "twist": "Cả đàn theo bố đến phòng họp",
+  "nhom": "Hội thú cưng"
+ },
+ {
+  "tap": 119,
+  "ten": "Muốn vào nhà phải chọn ô có đèn đỏ",
+  "hook": "",
+  "luat": "Cửa nhà bắt người ta chứng minh không phải robot",
+  "tinh_huong": "",
+  "cao_trao": "Kể một chuyện chỉ người nhà mới biết",
+  "twist": "Cửa hỏi bạn có phải mèo không",
+  "nhom": "Công nghệ dở khóc dở cười"
+ },
+ {
+  "tap": 120,
+  "ten": "Ở chợ này, người bán xin giảm giá",
+  "hook": "",
+  "luat": "Người bán đòi bớt, người mua đòi trả thêm",
+  "tinh_huong": "",
+  "cao_trao": "Hỏi giá đúng của món hàng",
+  "twist": "Bi mua kẹo được trả tiền ngược",
+  "nhom": "Phố xá kỳ quặc"
+ }
 ]

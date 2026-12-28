@@ -1,0 +1,49 @@
+tieude: Nếu Trái Đất Phanh Gấp Một Giây Thì Sao? | Bông Đại Tỷ
+tap: 116
+do: BONG=018
+mota: Ngay lúc này, ở xích đạo mọi thứ đang quay cùng Trái Đất với tốc độ khoảng 1.670 km/giờ. Nếu Trái Đất phanh gấp đúng một giây thì sao? Bông thử bằng quả địa cầu mô hình, và hơi hối hận. Tưởng tượng thôi, có kiến thức thật!
+tukhoa: nếu thì, trái đất ngừng quay, trái đất quay nhanh bao nhiêu, quán tính, khoa học vui, kiến thức cho học sinh
+ghim: Bạn muốn Trái Đất quay nhanh hơn hay chậm lại? Vì sao? 🌏
+bia: TRÁI ĐẤT/PHANH GẤP!
+bia_canh: 1
+bia_luc: .7
+# mo
+BBC-079 trung! nghieng=0>9 | =364@.0,-.1/.1*1.5^tinh^run | *Kíííít!* Bạn vừa nghe tiếng gì không? Đó là tiếng *Trái Đất đạp phanh*! ~BAT-029@.1 !!PHANH GẤP!
+BBC-003 can | BONG.long.gio^cam=366 | Yên tâm, chuyện này chỉ có trong tưởng tượng thôi. Trong phòng thí nghiệm của Bông, với *một quả địa cầu*, và một câu hỏi rất nguy hiểm.
+ trung | BI.long.gio =365@.55,-.1*1.3^tinh | Bi chỉ vào cái cần màu đỏ: "Chị ơi, nếu mình kéo cái này, *cho Trái Đất đứng lại một giây*, thì có sao không?" Một giây thôi mà?
+# vd
+BBC-003 trung | BONG.hao.gio DUY.vui.gat | Đầu tiên phải biết mình đang đi nhanh cỡ nào. Bạn tưởng bạn đang ngồi yên hả? *Nhầm to!*
+ can | DUY.hao.Đếm_ngón_tay | Trái Đất đang quay tròn. Ở vùng xích đạo, mặt đất chạy khoảng *một nghìn sáu trăm bảy mươi cây số một giờ*. Nhanh hơn cả máy bay chở khách!
+BBC-047 trung | BI.ha.nghieng N24.vui.gat@.6 | "Thế sao em không thấy gió?" Vì bầu không khí cũng *quay cùng*. Như ngồi trong xe buýt ấy: xe chạy êm thì mình chẳng thấy gì cả.
+ trung! nghieng=0>-8 | N24.so.Phản_ứng_giật_mình@.55 BI.ha.Trượt_dài@-.4^truot=.1 | Nhưng khi xe *phanh gấp* thì sao? Xe đứng lại, còn người thì vẫn lao tới. Cái đó gọi là *quán tính*. Cái trán của Bi hiểu rõ lắm. ~BAT-031@4
+ can | BI.nghi.Đếm_ngón_tay | Bi nhẩm tính: "Vậy lúc em ngủ trưa hai tiếng, em đã *đi được hơn ba nghìn cây số*?" Đúng rồi. Mà không cần đánh răng trước khi đi luôn.
+# rac
+BBC-003 trung | BONG.nghi.keo@-.5 =365@.35,0*1.4^tinh | Rồi. Ba. Hai. Một. Tớ kéo cần. *Trái Đất đứng lại... đúng một giây!* ~TT-155@.6:-6 ~BAT-029@4
+PX-1 rong! nghieng=0>-12 | N75.ha.Trượt_dài@-1^truot=.7 =BSC-081@-.6,-.3^truot=1.2 =114@-1.3,-.2^truot=.5 %1@-.9,.4^truot=1.1 | *Vèo!* Trái Đất dừng, mà mọi thứ trên đó thì không! Bàn, ghế, xe, bác Ba, tất cả *lao về phía đông*! ~TT-084@.1:-4 !!BAY HẾT RỒI!
+ trung nghieng=-10 | N22.khoc.keo@-.3^truot=.4 =031@.5,.1/1.1*1.3^truot=1.2 | Bác bán phở đuổi theo nồi nước dùng. Bát phở bay trước, hành bay sau, *miếng chanh vắt giữa không trung*.
+BBC-004 rong nghieng=-10 | THAY.so.Trượt_dài@-.9^truot=.8 TEO.cuoi.Trượt_dài@-1.4,-.4^truot=.3 | Thầy Nghiêm bay ngang, tay vẫn ôm sổ điểm. Tèo bay theo sau, tranh thủ: "Thầy ơi, thế hôm nay *có kiểm tra không ạ*?"
+BBC-032 rong nghieng=0>-8 | =144@-.3,.2*2^nhay %3@.4,.3^truot=1.3 MIT.ha.Bám_víu_trên_dốc@-.8,-.2 | Biển thì sao? Nước cũng có quán tính, nên cả đại dương *đứng dậy chạy bộ*. Mấy con vịt lần đầu tiên được lướt sóng. ~TT-187@.4:-6
+BBC-021 trung nghieng=-6 | BO.khoc.Bám_víu_trên_dốc@-.2 =385@.5,.2/.6^truot=1.3 | Bố ôm lan can: "Bông ơi! *Phơi quần áo cho mẹ*, mà giờ quần áo đang ở... bên Lào rồi!" Bố ơi, bên Lào là phía tây mà. Nó bay sang phía biển cơ!
+ can | COM.cuoi.mua | Riêng Cốm bay ngang vẫn kịp xoay hai vòng, chân duỗi thẳng tắp: "Bông ơi, *động tác này tên là gì* thế?" Tớ cũng không biết nữa. Chắc là "thiên nga hết phanh".
+# nguy
+BBC-003 can | BONG.ha.Vò_đầu_bứt_tóc | Mới có *một giây* thôi đấy! May mà cái Trái Đất trong phòng tớ chỉ to bằng quả bóng, và người trên đó là đồ chơi. !!MAY QUÁ!
+ trung | BI.khoc =364@.5,-.2/.1*1^tinh | Bi rưng rưng nhìn quả địa cầu: "Chị ơi, các bạn tí hon ngã hết rồi. *Dựng các bạn ấy dậy đi!*"
+ can | BONG.meu.keo | Tớ đẩy mạnh cho nó quay lại. Thế là... *vèo!* Tất cả lại bay ngược về phía tây! Đứng dậy đột ngột cũng ngã, y như dừng đột ngột vậy! ~BAT-029@3
+# nghi
+BBC-003 can | BONG.suy | Dừng gấp thì ngã. Chạy gấp cũng ngã. Vậy cái gì mới là *không ngã*?
+ can | BONG.long.gio | Bác tài xe buýt! Bác giỏi nhất là *đi từ từ*. Tăng ga nhẹ, nhả phanh nhẹ, cốc nước trên xe không sánh một giọt! !!TỪ TỪ THÔI!
+# giai
+BBC-003 trung | BONG.hao.gio@-.45 =366@.4,.1/.55*1.2^xoay=.5^tinh | Tớ đặt một ngón tay lên quả địa cầu. Đẩy nhẹ... *như ru em bé*. Nhanh hơn một chút. Một chút nữa.
+ trung | =366@0,0/.4*1.5^xoay=1.6^tinh *5@0,.3/.7*1.2 | Quay rồi! Các bạn tí hon đứng vững. Nồi phở về bếp. Biển *nằm xuống ngủ tiếp*. ~BAT-039@1
+PX-1 rong | N75.Nhẹ_nhõm_thở_phào@-.75 N22.cuoi.vay@-.05,-.3 N41.vui.mua@.7 | Trong tưởng tượng của tớ, cả phố lồm cồm bò dậy, phủi quần. Bác Ba sờ đầu: "Ai vừa *phanh* đấy? Lần sau báo trước cho tôi buộc cái ghế!"
+BBC-003 can | DUY.vui.gio | Mà bạn đừng lo nhé! Trái Đất thật *không hề có phanh*. Nó đã quay êm như thế hơn bốn tỉ năm nay, chưa xóc một lần nào.
+ can | DUY.long.nghieng^cam=130 | Thật ra nó cũng đang chậm lại, vì Mặt Trăng níu nhẹ. Nhưng chậm lắm: một trăm năm, một ngày mới dài thêm *khoảng hai phần nghìn giây*. Khỏi cần thắt dây an toàn.
+BBC-003 trung | BI.nghi.gio BONG.vui.gat | Bi hỏi: "Thế ở nhà mình cũng nhanh như ở xích đạo ạ?" Chậm hơn một tí thôi. Hà Nội mình quay khoảng *một nghìn năm trăm sáu mươi cây số một giờ*.
+BBC-061 trung | BONG.vui.Khoác_vai BI.vui | Tớ với Bi ra hiên ngồi, thử *ngồi thật im*. Im thế mà hai chị em vẫn đang bay vù vù. Nghĩ tới là thấy oách.
+# lat
+BBC-016 trung toi=.1 | BI.Đắc_ý_nhếch_mép.Đi_rón_rén@-.2 =366@.55,-.1/.5*1.1^tinh | Tối, tớ đang ngủ thì nghe tiếng *vù vù vù*. Bi lén dậy, thấy quả địa cầu quay chậm quá, nên... đẩy giúp một cái. Một cái hơi mạnh.
+ can! toi=0>.6 | =366@0,0/.4*1.6^xoay=14 | Sáng! Tối! Sáng! Tối! Sáng! Một ngày giờ *còn đúng mười giây*! ~BAT-030@.2 ~BAT-030@2 !!BI ƠI!
+# ket
+BBC-015 rong! | ME.Choáng_váng_mắt_xoáy.chay@-.7 BO.Choáng_váng_mắt_xoáy.Ăn_bằng_đũa@.05 BONG.ha.Chạy_tại_chỗ@.75 | "Dậy ăn sáng! À không, ăn trưa! À thôi, *ngủ đi*! Ơ, dậy!" Mẹ tớ quay như chong chóng. !!CỨU MẸ!
+# chao
+ can | BONG.cuoi.vay | Bạn muốn Trái Đất *quay nhanh hay quay chậm*? Nói Bông nghe, để Bông giữ tay Bi lại!

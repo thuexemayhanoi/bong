@@ -1,0 +1,47 @@
+tieude: Chim Đậu Dây Điện, Cả Phố Thành Dàn Nhạc! | Bông Đại Tỷ
+tap: 108
+do: BONG=064
+mota: Dây điện phố nhà Bông là khuông nhạc thật: chim đậu ở đâu, loa phường phát ra nốt ở đó. Năm giờ sáng, hai trăm con sẻ họp chợ, cả phố bật dậy, em bé mới sinh khóc ngất. Đuổi chim đi hay dạy chim hát?
+tukhoa: chim sẻ, dây điện, khuông nhạc, loa phường, bài hát ru, em bé, phố cổ Hà Nội
+ghim: Nếu dây điện trước nhà bạn cũng phát nhạc, sáng mai bạn muốn nghe bài gì? 🎵
+bia: CHIM ĐẬU/RA NHẠC!
+bia_canh: 1
+# mo
+BBC-102 trung | =351@.6,-.5 %6@-.45,-.4/1.72*1.5 %6@-.1,-.4/2*1.5 %6@.25,-.4/2.28*1.5 %6@.6,-.4/2*1.5 | Đồ... rê... mi... rê... Bạn vừa nghe thấy không? Đó là bốn con chim sẻ, *vừa đậu xuống dây điện*! ~BAT-083@.2 !!CHIM BIẾT ĐÁNH ĐÀN?
+ can | BONG.hong.vui | Phố nhà Bông có năm sợi dây điện chạy song song, y như *năm dòng kẻ trong vở nhạc*. Chim đậu ở dòng nào, loa phường phát ra nốt ở dòng ấy.
+ trung | =352@.55,-.2*1.2^tinh BONG.vui.chi@-.4 | Một con chim là một nốt. Hai con là một hợp âm. Còn nếu cả đàn cùng đậu xuống thì... *bịt tai lại đi*!
+# vd
+PX-1 trung | %14@-.35/1.7*1.3 N41.vui.mua@.4 | Sáng nào cũng có bác bồ câu béo ú, đậu dây dưới cùng. *Ùmmm.* Nốt trầm nhất phố. Bà cụ tập dưỡng sinh cứ theo đó mà hít thở.
+ trung | COM.cuoi.mua TEO.vui.nhao | Cốm múa theo chim. Tèo thì huýt sáo rủ chim đổi bài. Chim đổi thật, nhưng đổi sang bài *nhạc chờ điện thoại*. ~BAT-175@5
+ can | THAY.hao.gio^cam=126 | Thầy Nghiêm còn đứng dưới cột điện chấm điểm: "Con thứ ba *vào sai nhịp*. Trừ nửa điểm." Con chim nhìn thầy, rồi thả xuống... thôi, bỏ qua đoạn này.
+# rac
+BBC-160 trung! | =351@.6,-.5 %6@-.5,-.4/1.72*1.3^nhay %6@-.3,-.4/2.5*1.3^nhay %6@-.1,-.4/2*1.3^nhay %6@.1,-.4/2.76*1.3^nhay %6@.3,-.4/1.72*1.3^nhay %6@.5,-.4/2.26*1.3^nhay %6@.7,-.4/2.5*1.3^nhay | Nhưng tuần này thì hỏng rồi. Đúng *năm giờ sáng*, hai trăm con sẻ rủ nhau về họp chợ! Cả năm sợi dây kín đặc! ~BAT-083@.3 ~BAT-063@1.5 ~BAT-063@2.4 !!NĂM GIỜ SÁNG!
+BBC-016 can toi=.35 | BONG:039.Choáng_váng_mắt_xoáy.Trùm_chăn | Loa phường gầm lên như ba mươi cái nồi rơi xuống cầu thang. Tớ bật dậy, tưởng *trống trường vào nhà mình*. ~TT-128@.3:-8
+PX-2 trung toi=.2 | N75.gian.Gọi_loa_tay N76.Ngái_ngủ.Vò_đầu_bứt_tóc | Bác Ba mở cửa sổ hét: "Im đi!" Đàn chim giật mình, *bay lên rồi đậu xuống lại*. Lần này thành nhạc rốc. ~BAT-154@3 ~BAT-063@4.6
+ trung | BO.hao.nem =314@.5,.1/.6 BI.vui.gio@.7,-.4 | Bố đuổi bằng cái quạt mo. Chim né. Bố quạt nhanh, *nhạc cũng nhanh theo*. Bố trông như ông nhạc trưởng mặc quần đùi.
+ can | N117.gian.gio | Bác tổ trưởng ba đêm không ngủ, mắt đỏ như mắt cá: "Tôi quyết rồi! Mai *căng lưới*! Căng kín hết! Không cho con nào đậu nữa!"
+ trung | %6@-.25/.0*1.6 %6@.3,.1/.0*1.4 | Lũ chim nghe thấy, co rúm lại. Dây điện này là *nhà nghỉ chân duy nhất* của tụi nó, từ ngày phố chặt mất hàng cây sấu.
+# nguy
+PX-2 trung toi=.15 | N42.meu^cam=394 BONG.so.thi | Mà tối nay còn có chuyện to hơn. Nhà cô Hoa đầu ngõ vừa đón *em bé mới sinh* về. Bé khóc từ chiều, dỗ kiểu gì cũng không nín. ~BAT-200@3:-6
+ can toi=.15 | N42.khoc^cam=394 | Cô Hoa mệt quá, cũng khóc theo: "Chim mà kêu nữa là *hai mẹ con tôi thức trắng* mất..." !!EM BÉ KHÓC!
+ trung toi=.15 | BONG.roi.Đếm_ngón_tay BI.vui.gio | Bi đề nghị nhét bông vào tai cả phố. Tớ đếm: phố có sáu trăm cái tai. *Mà bông thì chỉ còn nửa túi.* Không ổn.
+# nghi
+PX-1 can | BONG.suy | Đuổi chim thì ác. Để chim thì ồn. Khoan... ồn là vì *nốt lộn xộn* thôi. Nếu nốt đậu đúng chỗ, thì đâu còn là ồn nữa?
+ can | BONG.long.gio^cam=074 | Mà chim thì đậu ở đâu? Ở đâu *có thóc* thì tụi nó đậu ở đấy! !!RẮC THÓC!
+# giai
+BBC-019 trung | BA.vui.Há_miệng_nói BONG.vui.viet^cam=002 | Tớ chạy sang bà nội, nhờ bà hát lại bài *ru ngày xưa bà ru bố*. Bà hát tới đâu, tớ chấm nốt vào vở tới đó. ~BAT-166@2:-4
+PX-1 rong | BO.nghi.nang@-.75 BONG.hao.chi@0,.1 =241@.7,-.4^tinh | Rồi tớ nhờ chú thợ điện, đứng trên thang, gắn lên dây *từng nhúm thóc bé xíu*. Nhúm này nốt sol. Nhúm này nốt mi. Đúng y như trong vở!
+ trung | N51.cuoi.gio BI.long.Đếm_ngón_tay | Bi đứng dưới soát lại: "Chị ơi, chỗ này thiếu *một nốt lặng*." Nốt lặng thì đừng rắc thóc là được. Nhạc cũng cần chỗ để thở mà.
+PX-2 can toi=.15 | BONG.so.thi | Năm giờ sáng hôm sau. Cả phố nín thở sau cánh cửa. Đàn chim bay về... Lượn một vòng... Rồi *từng con, từng con* đáp xuống. ~BAT-154@6:-6
+BBC-102 trung | =351@.6,-.5 %6@-.5,-.4/2.28*1.4 %6@-.25,-.4/2*1.4 %6@0,-.4/2.28*1.4 %6@.25,-.4/2.55*1.4 %6@.5,-.4/2.28*1.4 %6@.75,-.4/1.72*1.4 *5@.1,-.2/2.2*1.3 | Và loa phường cất tiếng. Khe khẽ. Dịu ơi là dịu. *Bài hát ru của bà*, do hai trăm con chim sẻ cùng chơi. ~BAT-166@.4:2
+PX-2 trung toi=.12 | N42.Xúc_động_mím_môi^cam=395 BONG.vui.thi | Em bé đang khóc bỗng ngừng. Mắt mở tròn. Rồi mắt lim dim. Rồi... *ngủ*. Cô Hoa cũng ngủ, ngay trên bậc cửa.
+ can | N117.Ngái_ngủ.Ngủ_gật | Bác tổ trưởng vác cuộn lưới ra tới nơi, nghe được nửa bài, thì *gục đầu lên cuộn lưới ngáy khò khò*. ~BAT-205@4:-6
+PX-1 rong | N75.cuoi.vay@-.8 N76.vui@-.1,-.35 N41.cuoi.mua@.7 | Từ đó, cứ tối đến, mỗi nhà lại góp một nắm thóc và *một bài hát*. Tối thứ hai dân ca. Tối thứ ba nhạc phim. Tối thứ tư bài của bác Ba, chẳng ai biết bài gì.
+# lat
+PX-1 can | BONG.nghi.nghieng | Hôm nay bài hát ru sắp hết. Chỉ còn một nốt cuối. Cả phố đang mơ màng, thì từ trên trời... *một bóng đen* sà xuống. ~BAT-154@5
+BBC-102 trung! | =351@.6,-.5 %6@-.5,-.4/2.28*1.4 %6@-.2,-.4/2*1.4 =393@.4,-.35/1.74*1.7^tinh | Bác quạ! To đùng! Đậu phịch một cái ngay sợi dây dưới cùng! "*Quạaaa!*" Loa phường rung bần bật! ~BAT-026@3 ~TT-009@4:-8 !!SAI MẤT RỒI!
+# ket
+PX-1 trung | N42.ha^cam=395 BI.long.nghieng | Thôi xong! Cả phố quay lại nhìn em bé. Em bé mở mắt. Nhìn con quạ. Rồi em... *cười nắc nẻ*! Tiếng cười đầu tiên trong đời! ~BAT-073@5
+ can | BONG.cuoi.vo | Từ đó, bản nhạc nào của phố tớ cũng kết thúc bằng *một nốt quạ*.
+# chao
+ can | BONG.vay.vui | Bạn thử ngẩng lên dây điện nhà mình, xem chim đang chơi *bài gì* nhé! Là lá la, chào bạn!

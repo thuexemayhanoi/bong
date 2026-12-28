@@ -1,0 +1,52 @@
+tieude: Cãi Nhau Một Câu, Nồi Lẩu Trào Tung! | Bông Đại Tỷ
+tap: 115
+do: BONG=029
+mota: Quán lẩu này không có nút chỉnh lửa: nói càng to thì nồi càng sôi. Bi với Tèo tranh nhau viên cá cuối cùng, nồi lẩu phun như núi lửa! Nhưng nói khẽ quá thì sao? Bàn bên cạnh có câu trả lời.
+tukhoa: lẩu, ăn lẩu, cãi nhau, anh em tranh nhau, viên cá, quán ăn, nói khẽ, mùa đông
+ghim: Miếng cuối cùng trong nồi lẩu, bạn gắp hay bạn nhường? 🍲
+bia: CÃI NHAU/LẨU TRÀO!
+bia_canh: 1
+# mo
+BBC-156 trung! | =362@0,0/.35*1.25^run^tinh | *Tránh ra! Nó sắp phun!* Viên cá, viên bò, nấm, rau, bay hết lên trời! ~BAT-165@.2:4 ~BAT-063@1.6 !!LẨU PHUN TRÀO!
+ can | BONG.ha.lui =362@.6,-.3/.5 | Xin thề, một phút trước nó còn sôi lăn tăn. Rồi *em tớ nói đúng một câu*.
+ trung | BONG.nguong.vay =361@.6,-.1/.5^tinh | Tớ là Bông. Quán này có loại nồi rất kén khách: không có nút chỉnh lửa. *Bạn nói to cỡ nào, nó sôi cỡ đó!*
+# vd
+BBC-062 trung | BO.cuoi.gio ME.vui.gat | Trời mười độ, cả nhà rủ nhau đi ăn lẩu, có cả Tèo. Bố khen: "Quán này ấm cúng nhỉ!" Nồi nghe thấy, *lục bục* một cái, nước vừa sôi tới. ~BAT-062@6:-6
+ trung | BO.hao.Há_miệng_nói =361@.6,-.1/.5^tinh^nhay | Bố thử nói to hơn: "*Thêm rau!*" Ục ục ục! Rau chín trong ba giây. Bố sướng quá, vừa ăn vừa thuyết trình.
+ can | ME.vui.thi | Mẹ thì nói nhỏ nhẹ: "Ăn từ từ thôi các con." Lửa riu riu. Thịt mềm. Mẹ mới là người *biết nấu lẩu*.
+ trung | BI.long.gio TEO.cuoi.gio | Bi với Tèo thì phát hiện ra trò mới: hét "A!" một tiếng, *trứng cút nhảy lên* đúng tầm miệng. Há ra là xong. ~BAT-024@4
+ can | TEO.Đắc_ý_nhếch_mép.Ăn_bằng_đũa | Tèo còn luyện được tuyệt chiêu: hắt xì một cái, *ba viên cá tự nhảy vào bát*. Không ai chứng minh được là Tèo cố ý.
+# rac
+BBC-062 can | =361@0,0/.4*1.4 | Mọi chuyện đang vui. Cho tới khi trong nồi chỉ còn... *một viên cá*. Tròn. Trắng. Lững lờ trôi. !!MỘT VIÊN THÔI!
+ trung | BI.gian.gio TEO.gian.gio | Hai đôi đũa hạ xuống cùng một lúc. "*Của em!*" "*Của anh!*" "Em thấy trước!" "Anh nhúng nó mà!"
+ trung! | =362@0,0/.35*1.2^run^tinh | Ục! Ục! *Ùng ục!* Nước dâng lên miệng nồi. Mặt nồi đỏ như mặt Tèo. ~BAT-165@.2:2
+ trung! | BI.gian.Đẩy TEO.gian.chi | Bi hét: "Anh ăn *mười bảy viên* rồi!" Tèo hét: "Mới mười sáu! Viên kia rơi xuống đất!"
+ rong! | =362@.1,-.5/.3*1.2^tinh BO.ha.Dang_tay_che_chắn@-.8 ME.so.lui@.95,-.2 *22@.1,-.2/1*1.8 | *Phụt!* Viên bò bay lên quạt trần. Quạt quay một vòng, *chia đều cho sáu bàn*. Bàn số bốn vỗ tay cảm ơn. ~BAT-063@.3 ~BAT-076@2.4
+ trung | N25.so.chay =362@.6,-.4/.4*.9 | Chú đầu bếp chạy ra: "Quý khách ơi, *nói khẽ thôi ạ*! Tuần trước có bàn kia cãi nhau chuyện bóng đá, tôi phải sơn lại cái trần!"
+ can | BO.gian.gio | Bố đứng phắt dậy, quát thật to: "*Hai đứa! Trật tự ngay!*" ... Bố ơi. Bố vừa hét to nhất phòng đấy ạ.
+ trung! | =362@.55,-.2/.35*1.1^run^tinh BO.nguong.lui@-.55 | Nồi lẩu nghe lời bố lắm. Nó *trật tự phun thẳng lên trời* một cột nước cao hai mét. Bố ướt từ kính tới tất. ~BAT-063@.8
+# nguy
+BBC-156 rong! nghieng=0>5 | =362@0,-.4/.3*1.5^gian=1.25^tinh BI.so.om@-.85 TEO.so.om@.85 | *Ầm!* Nồi lẩu trào khỏi bàn, chảy thành sông! Nấm trôi. Đậu phụ trôi. *Một chú tôm bơi ngược dòng*, cương quyết không chịu chín! ~TT-142@.2:-6 !!LŨ LẨU!
+ can | BI.khoc.Gọi_loa_tay | Bi sợ quá khóc ré lên. Mà *khóc cũng là to tiếng*. Nồi càng sôi dữ. Càng sôi càng khóc!
+# nghi
+BBC-062 can | BONG.suy.che | Suỵt. Nghĩ trong bụng thôi. Bảo "im đi" thì ai cũng phải hét mới nghe. *Càng dập càng cháy.* Có cách nào nói mà người ta phải ghé sát lại không?
+ can | BONG.long.thi | Có chứ. *Nói thầm.* Mà nói thầm chuyện gì để hai đứa đang giận nhau chịu nghe? !!CHUYỆN HAY HAY!
+# giai
+BBC-062 trung | BONG.vui.thi BI.nghi.nghieng | Tớ ghé tai Bi, thì thầm: "Hôm em sốt, *anh Tèo đạp xe ba vòng* tìm mua cháo cho em đấy. Ảnh dặn chị đừng kể."
+ trung | BONG.vui.thi TEO.nghi.nghieng | Tớ ghé tai Tèo: "Ở lớp mẫu giáo, cô hỏi siêu nhân của con là ai. *Bi vẽ cậu*. Vẽ cả cái bụng."
+ can | TEO.Xúc_động_mím_môi | Hai đứa đỏ mặt, quay đi chỗ khác. Trong nồi, tiếng ục ục *nhỏ dần*... nhỏ dần...
+ trung | TEO.nguong.thi BI.nguong.thi | Tèo thì thào: "Em... em *cười trông cũng được*." Bi thì thào lại: "Anh sút bóng dở, mà *anh không bao giờ bỏ em lại*."
+ can | ME.Xúc_động_mím_môi.thi | Mẹ ngồi cạnh nghe thấy hết. Mẹ quay sang bố, thì thào: "Anh à... *hôm nay anh cũng đẹp trai*." Bố nghẹn luôn miếng đậu.
+ trung | =361@0,0/.35*1.3^tinh *24@0,.1/.7*1.2 | Lẩu rút xuống. Sóng lặng. Nồi thở ra một làn khói thơm phức, mặt mũi *hiền khô*. ~BAT-062@.4:-6 ~BAT-133@2:-6
+ trung | BI.vui.dua TEO.cuoi.dua | Còn viên cá? Bi gắp cho Tèo. Tèo gắp lại cho Bi. Bi gắp lại. *Nó đi qua đi lại chín lần*, nguội ngắt.
+ trung | BO.Tham_ăn_thèm_thuồng.Ăn_bằng_đũa@.3 BI.ha@-.7,-.3 | Tới lần thứ mười thì... *bố ăn mất*. "Ủa, tưởng không ai ăn?"
+ trung | N25.Nhẹ_nhõm_thở_phào.vo BONG.vui | Chú đầu bếp lau mồ hôi, gỡ con tôm khỏi quạt trần: "Bàn này được *giảm mười phần trăm*, vì có người chịu nói khẽ trước."
+ can | BONG.cuoi.che | Lạ ghê. Lúc hét vào mặt nhau thì chẳng ai nghe ai. *Nói khẽ một cái, nghe rõ từng chữ.*
+# lat
+BBC-062 trung toi=0>.15 | BONG.nghi.Ngoái_lại_nhìn BI.nghi@.6 | Đang ăn, tự nhiên tớ thấy *lạnh toát sau gáy*. Có gió từ bàn bên cạnh thổi sang. ~TT-082@3:-8
+ trung | =363@0,0/.35*1.3^tinh | Trời đất! Nồi lẩu bàn bên... *đóng băng*! Đôi đũa dựng đứng trong đá. Con tôm giơ tay, đông cứng. !!LẨU ĐÓNG ĐÁ?
+# ket
+BBC-062 trung | N42.Trung_tính.Gõ_điện_thoại N43.Trung_tính.Gõ_điện_thoại =363@0,.5/.3*.7 | Hai anh chị ngồi đối diện nhau, mỗi người ôm một cái điện thoại. *Từ lúc vào quán, chưa ai nói câu nào.*
+ can | BI.vui.thi | Bi rón rén đi sang, ghé tai anh, thì thầm đúng ba chữ: "*Hỏi chị đi.*" ... Tách. Mặt băng nứt một đường nhỏ xíu. ~TT-130@6:-8
+# chao
+ can | BONG.vay.vui | Tối nay ngồi ăn, bạn nhớ nói với nhau vài câu cho *cơm nóng* nhé! Chào bạn, thật khẽ thôi...

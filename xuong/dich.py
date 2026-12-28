@@ -2,7 +2,7 @@
 Chưa có giọng: ra loi.txt và phim.json với giờ ước lượng. Có giong.flac + giong.json: canh từng cảnh theo giọng thật, ra thêm phu-de.srt, seo.json.
 Cú pháp: xuong/README.md. Cách gộp cụm đọc và canh chữ theo quãng lặng lấy từ xưởng của kênh Bi (cùng chủ), phần còn lại viết riêng cho Bông."""
 import json, math, pathlib, re, sys
-G = pathlib.Path(__file__).resolve().parent.parent; K = G / 'tai-san'; PH = json.loads((K / 'danh-muc-phim.json').read_text('utf8')); DM = {d['ma']: d['ten'] for d in json.loads((K / 'danh-muc.json').read_text('utf8')) + PH} | {'BDC-901': 'Cái chổi'}; FPS = 24
+G = pathlib.Path(__file__).resolve().parent.parent; K = G / 'tai-san'; PH = json.loads((K / 'danh-muc-phim.json').read_text('utf8')) + json.loads((K / 'danh-muc-mua-2.json').read_text('utf8')); DM = {d['ma']: d['ten'] for d in json.loads((K / 'danh-muc.json').read_text('utf8')) + PH} | {'BDC-901': 'Cái chổi'}; FPS = 24
 js = lambda f, a: (lambda s: set(re.findall(r"(?:^|[,{]\s*)'([^']+)':", s[s.index(a):s.index('\n};', s.index(a)) if '\n};' in s[s.index(a):] and a != 'BIEUCAM={' else s.index('};', s.index(a))], re.M)))((K / 'kho' / f).read_text('utf8'))
 DIEN, MAT = js('dien.js', 'DONGTAC={'), js('nguoi.js', 'BIEUCAM={'); DIEN |= {d['ten'] for d in PH if 'BMD-139' <= d['ma'] <= 'BMD-183'}; MAT |= {d['ten'] for d in PH if 'BMD-184' <= d['ma'] <= 'BMD-197'}
 DOI = {'Xoa đầu', 'Ôm nhau', 'Bắt tay', 'Đập tay ăn mừng', 'Khoác vai', 'Kéo tay nhau chạy', 'Cõng', 'Bế em'}  # động tác hai người: người ghi ngay sau trong dòng là bạn diễn
@@ -11,8 +11,9 @@ VAI = dict(BONG=1, BI=2, ME=3, BO=4, ONG=5, BA=6, ONGN=7, BAN=8, COM=9, TEO=10, 
 PX = {'PX-1': 'Phố nhà ống', 'PX-2': 'Phố nhà ống ban đêm', 'PX-3': 'Phố nhà ống dãy khác', 'PX-4': 'Làng quê mái ngói'}
 CHO = {1: [(0, 0)], 2: [(-.42, 0), (.42, 0)], 3: [(-.72, 0), (0, -.35), (.72, 0)], 4: [(-.78, .1), (-.28, -.45), (.28, .1), (.78, -.45)], 5: [(-.95, 0), (-.48, -.5), (0, .1), (.48, -.5), (.95, 0)]}
 NHAC = dict(mo=31, vd=1, rac=2, nguy=37, buon=44, nghi=42, giai=3, ket=48, lat=49, chao=50)  # 1, 2, 3 = bài của nhóm chủ đề
-NHOM = ['Tủ đồ phép thuật', 'Nhà Bông', 'Sân trường', 'Ăn gì hôm nay', 'Hội thú cưng', 'Công nghệ dở khóc dở cười', 'Phố xá kỳ quặc', 'Thi đấu mà như diễn hài', 'Cổ tích bị lỗi', 'Vũ trụ xàm xí']
-THUOC = {'di', 'nhay', 'run', 'xoay', 'to', 'nho', 'roi', 'nang', 'lo', 'm2', 'd2', 'cham', 'noi', 'lat', 'cam'}
+MUA2 = dict(mo=[31, 114, 115, 116], nguy=[37, 117, 118], ket=[48, 119, 120], chao=[50, 121, 122])  # từ tập 101: đổi nhạc luân phiên cho khỏi giống nhau; nhóm Nếu thì dùng NBG-111, 112, 113
+NHOM = ['Tủ đồ phép thuật', 'Nhà Bông', 'Sân trường', 'Ăn gì hôm nay', 'Hội thú cưng', 'Công nghệ dở khóc dở cười', 'Phố xá kỳ quặc', 'Thi đấu mà như diễn hài', 'Cổ tích bị lỗi', 'Vũ trụ xàm xí', 'Nếu thì']
+THUOC = {'di', 'nhay', 'run', 'xoay', 'to', 'nho', 'roi', 'nang', 'lo', 'm2', 'd2', 'cham', 'noi', 'lat', 'cam', 'kinh', 'non', 'mao', 'net', 'mo', 'gian', 'truot', 'tinh'}
 TAT = {k: v.replace('_', ' ') for k, v in (p.split('=') for p in ('vui=Cười_nhẹ cuoi=Cười_hết_cỡ nguong=Cười_ngượng so=Sợ_nhẹ ha=Há_hốc khoc=Khóc_toon meu=Mếu gian=Giận_dỗi nghi=Nheo_mắt_nghi_ngờ suy=Nhíu_mày_suy_nghĩ long=Mắt_long_lanh hao=Tự_hào nhay=Nháy_mắt chan=Chán_nản roi=Bối_rối thuong=Trung_tính '
     'vay=Vẫy_tay chi=Chỉ_tay hong=Chống_nạnh gio=Giơ_tay_phát_biểu vo=Vỗ_tay nhao=Nhảy chay=Chạy_tại_chỗ di=Đi_thường giat=Phản_ứng_giật_mình gai=Gãi_đầu lac=Lắc_đầu gat=Gật_đầu nga=Ngã_ngồi_toon truot=Trượt_chân_toon om=Ôm_đồ mua=Múa_nhịp_đơn keo=Kéo day=Đẩy cui=Cúi_chào che=Che_miệng_cười viet=Cầm_bút_viết dt=Gõ_điện_thoại ngoi=Ngồi_xuống nghieng=Nghiêng_đầu thi=Thì_thầm nem=Ném_nhẹ da=Đá_bóng dua=Đưa_nhận_đồ nang=Nâng_đồ nhat=Cúi_nhặt cat=Tạo_dáng_catwalk coi=Thổi_còi lui=Bật_lui dap=Đạp_xe').split())}
 # khi kịch bản không ghi: máy tự chọn góc quay, nét mặt, động tác theo đoạn truyện
@@ -75,6 +76,8 @@ def doc(f):
                 if m: q['may'], q['mv'] = m[1], m[2]; continue
                 ma, _, neo = t.partition('@')
                 if t in THOITIET: q['troi'] = THOITIET[t]; continue
+                m = re.fullmatch(r'(toi|nghieng)=(-?[\d.]+)(?:>(-?[\d.]+))?', t)  # trời tối dần, khung cảnh nghiêng dần
+                if m: q[m[1]] = [float(m[2]), float(m[3] or m[2])]; continue
                 if t.startswith('>>') and t[2:] in CHUYEN: q['chuyen'] = CHUYEN[t[2:]]; continue
                 if ma not in PX and not (ma in DM and ma.startswith('BBC')): raise Loi(f'bối cảnh hoặc góc máy lạ: {t}')
                 canh = dict(ma=ma, neo=[float(x or 0) for x in neo.split(',')] if neo else None)
@@ -86,6 +89,10 @@ def doc(f):
                     o['f'] = {}
                     if o.get('tu'): o.pop('d', None); o.pop('m', None)
                     if o['loai'] == 'coche': e = o.get('u', [0, 1])[1]; o['u'] = [e, min(1., e + .2)]
+            for o in q['mon']:  # do: BONG=032 BI=046 — mặc cả tập một bộ, cảnh nào ghi riêng thì theo cảnh
+                if o['loai'] == 'nv' and not o['mac']:
+                    for k_, m_ in re.findall(r'([A-Z]+)=(\d+)', D.get('do', '')):
+                        if VAI[k_] == int(o['ma']): o['mac'] = m_.zfill(3)
             ng = [o for o in q['mon'] if o['loai'] == 'nv']
             for a_, b_ in zip(ng, ng[1:]):
                 if a_.get('d') in DOI and not a_.get('ban'): a_['doi'] = 1; b_['ban'] = 1; b_['d'] = a_['d']
@@ -198,10 +205,10 @@ def main(thu, tam):
     dat, het = canh_giong(C, R, tam) if co else uoc(C); dai = math.ceil(max(het + float(D.get('duoi', 1.6)), float(D.get('toi_thieu', 0 if D.get('khung') == 'ngang' else 150.5))) * FPS) / FPS  # kênh chốt 2:30–2:55, tập đọc nhanh thì giữ cảnh cuối thêm cho đủ
     for i, q in enumerate(C): q['t'] = 0. if i == 0 else round(max(0, q['bd'] - .08) * FPS) / FPS; q['wipe'] = bool(i and q['doan'] != C[i - 1]['doan'] and q['canh']['ma'] != C[i - 1]['canh']['ma'])
     for i, q in enumerate(C): q['giay'] = round((C[i + 1]['t'] if i + 1 < len(C) else dai) - q['t'], 4)
-    nh = NHOM.index(D['nhom']) * 3 if 'nhom' in D else 0; NH = dict(NHAC); NH |= dict(vd=nh + 1, rac=nh + 2, giai=nh + 3); ng_ = D.get('khung') == 'ngang'; NH |= {a: CHUDE[D['phim']] for a in ('mo', 'ket', 'chao')} if D.get('phim') in CHUDE else {}; NH |= {a: int(b) for a, b in re.findall(r'(\w+)=(\d+)', D.get('nhac', ''))}; doan = []
+    nh = NHOM.index(D['nhom']) * 3 if 'nhom' in D else 0; NH = dict(NHAC); nh = 110 if nh == 30 else nh; NH |= dict(vd=nh + 1, rac=nh + 2, giai=nh + 3); t_ = int(D['tap']); NH |= {a: L[t_ % len(L)] for a, L in MUA2.items()} if t_ > 100 else {}; ng_ = D.get('khung') == 'ngang'; NH |= {a: CHUDE[D['phim']] for a in ('mo', 'ket', 'chao')} if D.get('phim') in CHUDE else {}; NH |= {a: int(b) for a, b in re.findall(r'(\w+)=(\d+)', D.get('nhac', ''))}; doan = []
     for q in C:
         if not doan or doan[-1][0] != q['doan']: doan.append([q['doan'], q['t'], NH[q['doan']]])
-    P = dict(tap=int(D['tap']), ten=D['ten'], dai=dai, fps=FPS, rong=1920 if ng_ else 1080, cao=1080 if ng_ else 1920, canh=[{k: q.get(k) for k in ('canh', 'may', 'mv', 'mon', 't', 'giay', 'wipe', 'nhan', 'troi', 'chuyen')} for q in C], chu=phu_de(C), tieng=tieng(C), doan=doan, giong=dat, bia=dict(dong=D['bia'].split('/'), canh=int(D.get('bia_canh', 1)) - 1, luc=float(D.get('bia_luc', .6)))); (tam / 'phim.json').write_text(json.dumps(P, ensure_ascii=False), 'utf8')
+    P = dict(tap=int(D['tap']), ten=D['ten'], dai=dai, fps=FPS, rong=1920 if ng_ else 1080, cao=1080 if ng_ else 1920, canh=[{k: q.get(k) for k in ('canh', 'may', 'mv', 'mon', 't', 'giay', 'wipe', 'nhan', 'troi', 'chuyen', 'toi', 'nghieng')} for q in C], chu=phu_de(C), tieng=tieng(C), doan=doan, giong=dat, bia=dict(dong=D['bia'].split('/'), canh=int(D.get('bia_canh', 1)) - 1, luc=float(D.get('bia_luc', .6)))); (tam / 'phim.json').write_text(json.dumps(P, ensure_ascii=False), 'utf8')
     chu = sum(len([w for w in q['loi'].split() if am(w)]) for q in C); print(f"tập {P['tap']} {P['ten']}: {len(C)} cảnh, {chu} chữ, {dai:.1f} giây{'' if co else ' (ước lượng)'}, {len(P['tieng'])} tiếng, {len(R)} cụm đọc")
     if ng_ and D.get('thu') != '1' and not 600 <= dai <= 900: print(f'  CHÚ Ý: phim dài phải 10–15 phút, đang {dai / 60:.1f} phút.')
     if not ng_ and D.get('thu') != '1' and not 150 <= dai <= 175: print(f'  CHÚ Ý: phải dài 150–175 giây, đang {dai:.0f}. Cắt hoặc thêm chữ, đừng đổi tốc độ giọng.')

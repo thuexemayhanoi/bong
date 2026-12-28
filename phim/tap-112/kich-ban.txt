@@ -1,0 +1,48 @@
+tieude: Sao Chổi Đỗ Trước Cửa Nhà Tớ! | Bông Đại Tỷ
+tap: 112
+do: BONG=088
+mota: Một ngôi sao chổi mệt quá, đỗ luôn trước cửa nhà Bông. Cái đuôi dài chắn kín cả ngõ, xe không qua, chợ không họp, mà sao chổi thì đang tan dần vì trời Hà Nội nóng! Có kiến thức thật về sao chổi trong phim.
+tukhoa: sao chổi, đuôi sao chổi, sao chổi halley, vũ trụ, hàng xóm, khoa học vui, hoạt hình vũ trụ
+ghim: Nếu 76 năm nữa sao chổi quay lại, bạn muốn nhắn gì cho nó? ☄️
+bia: SAO CHỔI/ĐỖ SAI CHỖ!
+bia_canh: 1
+bia_luc: .7
+# mo
+BBC-023 rong! | =353@-.5,-.8*1.1^tinh BONG.ha.gio@.3,.2 | "Cái gì đỗ trước cửa nhà tôi thế kia? *Xe tải à?*" Không phải xe tải đâu bác ơi... !!SAO CHỔI!
+ trung | =353@0,0/.45*1.5^nhay | "Dạ... em xin lỗi. Em mệt quá. Em đỗ nhờ *năm phút* thôi ạ."
+ trung | BONG.nguong.vay BI.long.nhao | Tớ là Bông. Sáng nay nhà tớ có một vị khách *hơi dài*. Đầu ở trước cửa nhà tớ, còn cái đuôi thì đang ở... cuối phố.
+# vd
+BBC-073 trung | BI.long.gio@-.5 =353@.35,-.7*.9^tinh | Bi hỏi liền một hơi: "Bạn tên gì? Bạn ăn gì? *Bạn có đi học không*?" Sao chổi lí nhí: "Mình đi một vòng quanh Mặt Trời. Đi mãi mà chưa hết bài."
+BBC-023 trung | BONG.hao.gio^cam=279 DUY.long.gat | Duy mang sách sang, đọc vanh vách: "Sao chổi là *cục băng trộn với bụi*. Người ta hay gọi là quả cầu tuyết bẩn." Sao chổi tủi thân: "Mình tắm rồi mà."
+ trung | COM.long.mua@-.5 =353@.4,-.8*.9^tinh | Cốm vuốt cái đuôi, mê tít. Nó lấp lánh, mát lạnh, dài hơn mọi cái váy Cốm từng mặc. *Cốm xin một mét về may nơ.* Tất nhiên là không được.
+# rac
+BBC-023 rong | N40.roi.gai@-.75 =245@-.35,-.4 N76.gian.hong@.6 | Nhưng năm phút thành năm tiếng. Cái đuôi *chắn kín ngõ*! Xe ôm không ra. Xe rác không vào. Bác Tư muốn đi đánh răng cũng phải trèo qua. ~BAT-181@2:-4
+ trung | N21.meu.gio N75.gian.Vò_đầu_bứt_tóc | Cô bán rau gánh hàng tới, trượt chân, ngồi phịch lên đuôi, *trôi tuột từ đầu ngõ tới cuối ngõ*. Bán được luôn sáu mớ rau dọc đường. ~BAT-042@4
+ can | N75.gian.gio | Bác Ba định cầm cái đuôi gấp lại như gấp chăn. Gấp xong nó lại *bung ra*, trùm luôn lên đầu bác.
+ trung | TEO.hao.keo BI.cuoi.keo | Tèo với Bi rủ nhau kéo cái đuôi sang bên. Hây dô! Vừa buông tay, *phựt*, nó lại quay về chỗ cũ, như cái kim la bàn.
+ can | N65.hao.viet^cam=355 | Có cô đi thu phí vỉa hè dừng lại, đo đo đếm đếm: "Đỗ xe dài... *chín trăm mét*. Xin mời thanh toán." Sao chổi lục túi. Sao chổi không có túi.
+BBC-031 trung | %3@-.4*1.3 %4@.1,-.4*1.2 %4@.5,.1*1.2 | Đàn vịt ngoài hồ thấy cái đuôi mát quá, leo lên *trượt cầu trượt*. Trượt xong xếp hàng trượt tiếp. Vịt chưa bao giờ trật tự như thế.
+ can | BO.nghi.Gõ_điện_thoại | Bố lên mạng hỏi: "Sao chổi đỗ trước nhà thì *gọi cho ai*?" Có người trả lời: gọi thợ khóa. Bố gọi thật. Chú thợ khóa đến, nhìn một lúc, rồi chụp ảnh chung.
+# nguy
+BBC-023 trung! | =397@0,0/.45*1.5^run | Rồi tớ nghe tí tách, tí tách. Nước chảy từ má sao chổi. "Bạn khóc à?" "Không... mình đang... *tan*." !!NÓ ĐANG TAN!
+ trung | BONG.ha.Vò_đầu_bứt_tóc DUY.so.gio | Trời Hà Nội ba mươi tám độ! Mà nó là *cục băng*! Không đi ngay, chiều nay nhà tớ chỉ còn một vũng nước... có mắt.
+ trung | =397@0,0/.45*1.5 | "Mình phải bay lên. Mà đuôi *vướng dây điện, vướng cổng, vướng cả nồi phở*, mình không nhấc lên được..."
+# nghi
+BBC-014 can | BONG.suy | Kéo thì nó bật lại. Gấp thì nó bung ra. Vì sao cái đuôi cứ *chỉ về một hướng* thế nhỉ?
+ can | BONG.long.gio^cam=279 | Đây rồi, trang bốn mươi! "Đuôi sao chổi bị *ánh nắng và gió từ Mặt Trời* thổi dạt đi, nên luôn chĩa ra phía xa Mặt Trời."
+ can! | BONG.cuoi.nhao =354@.55,-.2*.95^tinh | Gió à? Gió thổi hướng nào thì đuôi dạt hướng đó à? Thế thì... *nhà tớ có quạt*! !!BẬT QUẠT!
+# giai
+BBC-023 rong | N75.vui.keo@-.8 =354@-.4,-.3*.95 =354@.2,-.1*.95 =354@.75,-.3*.95 BONG.hao.Gọi_loa_tay@.45,.35 | Cả ngõ khuân quạt ra! Quạt cây, quạt bàn, quạt trần tháo xuống, bà Năm góp *cái máy sấy tóc*. Tất cả ngửa mặt lên trời! ~BAT-076@2:4
+ can | BI.vui.dua^cam=040 | Trong lúc chờ, Bi chạy đi xin đá của cô bán nước mía, đắp đầy lên trán sao chổi. Rồi Bi *nhường luôn que kem của nó*. Que kem duy nhất.
+ rong! | =396@0,-.7/.35*1.15^to^tinh BONG.ha.gio@-.75,.3 BI.cuoi.nhao@.75,.3 *6@0,-.3/.6*1.6 | Ba! Hai! Một! *Vù ù ù!* Cái đuôi run run... rồi từ từ dựng lên, *thẳng đứng*, như cột cầu vồng giữa phố! ~BAT-076@.2:6 ~TT-083@1.4:-4
+ trung | N40.cuoi.Đạp_xe N21.cuoi.vay | Ngõ thông rồi! Xe ôm chạy. Xe rác chạy. Nồi phở *được trả tự do*. Cả phố vỗ tay như xem pháo hoa. ~BAT-072@3:-4
+ trung | =396@.35,-.7/.75*1 BI.vui.vay@-.45,.2 BONG.vui@.55,.3 | "Cảm ơn cả nhà. Mình đi nhiều nơi, thấy nhiều ngôi sao rồi... mà *chưa ai cho mình kem* bao giờ."
+BBC-160 rong toi=.15 | =353@-.6,-1/1*1.2^truot=.9^nang^tinh BI.cuoi.vay@-.3 BONG.vui.vay@.35 | Rồi nó lấy đà, vút lên! Nhỏ dần, nhỏ dần, thành một vệt sáng mảnh như *sợi chỉ khâu trên trời*. ~BAT-054@.6
+# buon
+ can toi=.15 | BI.meu | Bi nhìn theo mãi: "Chị ơi, bao giờ bạn ấy *quay lại*?" Tớ mở sách ra. Tớ đọc. Tớ không biết nói sao.
+# ket
+BBC-160 can toi=.1 | BONG.Xúc_động_mím_môi.nghieng^cam=355 | Trên bậc cửa có một mảnh giấy còn lạnh. Vé gửi xe. Phía sau ghi: "*Bảy mươi sáu năm nữa*, mình quay lại lấy. Giữ hộ mình que kem nhé."
+ trung toi=.1 | BI.long.Đếm_ngón_tay BONG.vui.Khoác_vai | Bi đếm ngón tay, đếm cả ngón chân. Lúc đó Bi *tám mươi hai tuổi*. Nó gật đầu cái rụp: "Được. Em sẽ đợi ở đúng cái cổng này."
+ can toi=.1 | BONG.vui.gio | Có sao chổi như thế thật đấy nhé! Tên nó là *Halley*, cứ khoảng bảy mươi sáu năm lại ghé thăm Trái Đất một lần. Lần tới là năm hai nghìn không trăm sáu mốt.
+# chao
+ can toi=.1 | BONG.vay.cuoi | Bạn thử tính xem, năm đó *bạn bao nhiêu tuổi*? Hẹn cùng ra ngõ đón nhé!

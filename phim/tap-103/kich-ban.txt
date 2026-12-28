@@ -1,0 +1,51 @@
+tieude: Sân Trường Tớ Là Cái Bập Bênh Khổng Lồ! | Bông Đại Tỷ
+tap: 103
+do: BONG=033
+mota: Sân trường của Bông luôn nghiêng về phía đông học sinh hơn. Một cái xe kem đỗ ở góc sân, thế là cả trường kéo tới, ghế đá trượt, chậu cây trượt, thầy hiệu trưởng cũng trượt! Làm sao cho sân phẳng lại?
+tukhoa: sân trường, giờ ra chơi, xe kem, bập bênh, thăng bằng, trọng tâm, chuyện học đường
+ghim: Bạn sẽ chạy về phía xe kem hay ở lại giữ thăng bằng cho sân? 🍦
+bia: SÂN TRƯỜNG/BỊ LẬT!
+bia_canh: 1
+bia_luc: .8
+# mo
+BBC-004 trung nghieng=0>13 | N19.ha.nga@-.5^truot=.9 =BSC-068@-.5,-.1^truot=.9 | Vèo! Vừa rồi là *thầy hiệu trưởng*, đang ngồi trên ghế, trượt ngang qua sân trường tớ! ~BAT-029@.3 !!THẦY ƠI!
+ trung nghieng=13>-13 | BONG.ha.Bám_víu_trên_dốc BI.cuoi | Ba giây sau, thầy trượt ngược trở lại. Vẫn cầm chén trà. *Không đổ giọt nào.*
+ can nghieng=-6>0 | BONG.hong.cuoi | Đừng lo, thầy quen rồi. Sân trường của Bông là *cái bập bênh khổng lồ*: bên nào đông học sinh hơn, sân nghiêng về bên đó!
+# vd
+BBC-052 trung nghieng=0>4 | TEO.cuoi.gio DUY.vui BONG.vui@.95,-.3 | Bình thường thì vui lắm. Ba đứa đứng bên trái, sân dốc nhẹ. Quả bóng *tự lăn về chân*, khỏi phải nhặt!
+BBC-008 trung nghieng=0>-5 | TEO.hao.da =046@.45^truot=1.6 | Tèo sút bóng rất dở. Nhưng nhờ rủ được hai mươi bạn đứng sau khung thành, nó sút kiểu gì *bóng cũng lăn vào*.
+BBC-004 can | DUY.suy.viet^cam=002 | Duy mê toán, tính ra công thức: "Cứ lệch mười bạn thì *nghiêng một độ*." Tớ gật gù. Tớ chẳng hiểu, nhưng gật cho nó vui.
+ can nghieng=3>-3 | COM.cuoi.mua | Cốm thì phát hiện ra chỗ *múa trượt* đẹp nhất trường. Nó đứng giữa sân, nhờ bạn bè chạy qua chạy lại, thế là lướt đi như trên băng.
+ trung | BV.vui.gat THAY.thuong | Ngày nào bác bảo vệ cũng đi buộc chậu cây, chèn ghế đá. Thầy Nghiêm dặn: "Đứng tản ra! *Cấm tụ tập* quá ba mươi bạn một chỗ!"
+# rac
+BBC-004 trung! | N29.cuoi.vay@.55 =BSC-044@-.2,-.2 | Rồi trưa hôm đó, có một *xe kem* đỗ ngay góc sân bên phải. Kem dâu. Kem dừa. Kem cốm. *Giảm nửa giá!* !!KEM!
+ can! | TEO.Tham_ăn_thèm_thuồng.gio "KEEEM!"@0,-.2/2.2 | Tèo hít một hơi rồi gào lên. Bốn trăm học sinh *quay đầu cùng một lúc*.
+ rong! nghieng=0>-9 | TEO@-1.1^di=1 COM@-1.4,-.4^di=.35 DUY@-1.7^di=-.3 MIT@-1.9,-.4^di=-.95 | Ầm ầm ầm! Cả trường đổ về bên phải. Sân bắt đầu nghiêng. Mười độ. Hai mươi độ. Cái sân kêu *kẽo kẹt* như con thuyền. ~BAT-070@.2 ~BAT-131@2
+ trung nghieng=-9>-14 | =BSC-081@-1^truot=.8 =BSC-055@-.5,-.4^truot=1.1 =BDC-189@-1.4,-.3^truot=.3 | Ghế đá trượt. Chậu cây trượt. *Trống trường cũng lăn xuống*, vừa lăn vừa tự đánh báo hết giờ. Tùng, tùng, tùng! ~TT-128@.2:-8
+ can nghieng=-14 | N29.so.om | Cô bán kem ôm chặt cái xe, thấy bốn trăm đứa lao tới: "Ơ, ơ, *từ từ các cháu ơi*!"
+ rong! nghieng=-14>14 | TEO.ha@1^di=-.95 COM.so@1.4,-.4^di=-.3 DUY.ha@1.7^di=.35 | Thầy Nghiêm thổi còi: "Tất cả chạy sang trái!" Thế là bốn trăm đứa *chạy ngược lại*. Rầm! Sân lật sang bên kia! ~BAT-192@.2
+ trung nghieng=14 | =BSC-044@-.9^truot=1.4 N29.khoc.chay@.4 | Xe kem trượt theo. Kem đuổi học sinh, *học sinh lại đuổi kem*. Phải, trái, phải, trái. Bập bênh, bập bênh!
+ can nghieng=10>-6 | BONG.roi.Đếm_ngón_tay | Giày của tớ ở bên phải, cặp của tớ ở bên trái, còn hộp cơm trưa thì... *đang trượt qua trượt lại giữa hai đứa nó*, chào tớ mỗi lần đi ngang.
+# nguy
+BBC-052 trung! nghieng=-12>12 | BV.so.keo =BSC-006@.7,-1.2^run | "Nguy rồi!" bác bảo vệ kêu. Càng chạy, sân càng lắc mạnh. *Cổng trường bật khỏi bản lề* một bên rồi! ~BAT-129@1 !!SẮP LẬT!
+ can nghieng=12>-12 | MIT.khoc.Bám_víu_trên_dốc | Bé Mít lớp dưới ôm cột cờ, hai chân bay lơ lửng: "Chị Bông ơi! *Em không ăn kem nữa* đâu!"
+ can nghieng=-10>8 | BONG.meu.gio | Tớ hét: "Đứng im đi!" Nhưng đứng im bên nào, thì sân *nghiêng luôn bên đó*. Chẳng ai chịu đứng bên không có kem cả.
+# nghi
+BBC-004 can nghieng=8>0 | BONG.suy | Bình tĩnh. Bảo bốn trăm bạn đừng thích kem là *không thể được*. Đến tớ còn thích nữa là. Vậy thì đổi cái gì bây giờ?
+ can | BONG.long.chi =BSC-044@.75,-.6*.8 | Người thì chạy theo kem. Mà kem thì... *đứng ở góc sân*! Nếu cái xe không đứng ở góc thì sao? !!À HÁ!
+# giai
+BBC-004 trung nghieng=0>-3 | BONG.hao.Gọi_loa_tay TEO.nghi | "Nghe Bông đây! Bên phải, *bước sang trái ba bước*! Một! Hai! Ba! Dừng!"
+ rong nghieng=-3>0 | =BSC-044@-1.1^truot=0 N29.ha@-1.6,-.3^truot=-.55 | Sân dốc nhè nhẹ. Cái xe kem từ từ lăn, lăn, lăn... rồi dừng lại *đúng chính giữa sân*! Kít! ~BAT-059@.3:-8 ~BAT-048@3
+ can | DUY.long.gio^cam=115 | Duy giơ thước đo: "Độ nghiêng... *bằng không*! Bông ơi, xe kem thành cái chốt bập bênh rồi!"
+ rong | TEO.cuoi.gio@-1 COM.vui.vo@-.55,-.4 =BSC-044@0,-.2 DUY.vui@.6,-.4 MIT.cuoi.nhao@1 | Bây giờ, hàng bên trái một trăm. Hàng bên phải một trăm. Trước một trăm, sau một trăm. Ai cũng đứng *cách kem đúng bằng nhau*!
+ trung | N19.cuoi.Uống_nước THAY.vui.gat | Thầy hiệu trưởng nhấp ngụm trà, nhìn xuống sân: "Cả đời làm thầy, *hôm nay tôi mới thấy học sinh xếp hàng thẳng* thế."
+ trung nghieng=0>1 | TEO.nghi.gio COM.cuoi | Tèo lén nhích lên nửa bước. Sân nghiêng *một tí xíu*. Cả bốn trăm đứa cùng quay lại nhìn Tèo. Nó vội lùi về, mặt đỏ như kem dâu.
+ can | BONG.hao.gio^cam=040 | Tớ được cô bán kem tặng cây kem cốm to nhất. Muốn sân khỏi nghiêng, đừng kéo người. *Cứ dời que kem!*
+# lat
+BBC-004 can | DUY.nghi.nghieng =BSC-055@.7,-.5 | Đang ăn ngon, tự nhiên cây kem của tớ... *nhỏ giọt sang một bên*. Duy nhìn thước: "Ơ, lệch rồi. Mà có ai chạy đâu?"
+ rong! nghieng=0>-12 | THAY.vui.di@1.1^di=.4 BONG.ha.lui@-.7 TEO.so.Bám_víu_trên_dốc@-1.1,-.3 | Cả sân từ từ nghiêng về phía cầu thang. Ở đó chỉ có *một mình thầy Nghiêm*. Thầy ôm một chồng vở cao tới cằm. !!MỘT MÌNH THẦY?
+# ket
+ can nghieng=-8 | THAY.vui.Ôm_đồ "BÀI_TẬP!"@0,-.2/2.4 | "Bốn trăm quyển vở bài tập đây! *Thầy vừa giao thêm* cho cả trường." Hóa ra sân trường tính... mỗi quyển là một học sinh!
+ rong! nghieng=-8>10 | TEO.ha@.7^di=-.7 COM.so@1.2,-.4^di=-.1 DUY.vui@.75,-.2 | Tèo buông luôn que kem, chạy tít sang bên kia: "Ai *cân hộ* với! Thiếu người trầm trọng!"
+# chao
+ can | BONG.cuoi.vay | Nếu trường bạn cũng nghiêng, bạn đứng *bên kem hay bên bài tập*? Viết cho Bông biết nha!

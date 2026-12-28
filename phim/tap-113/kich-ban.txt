@@ -1,0 +1,50 @@
+tieude: Máy Giặt Nhà Tớ Giặt Co Cả Bố! | Bông Đại Tỷ
+tap: 113
+do: BONG=063
+mota: Từ ngày máy giặt bật chế độ co rút, cái gì gặp nước nóng cũng co lại. Áo len bằng áo búp bê, chăn bằng khăn tay, và bố thì vừa tắm nước nóng xong! Bố chỉ còn bằng cái cốc, mà chín giờ bố phải đi họp!
+tukhoa: máy giặt, áo len bị co, giặt nước nóng, bố tí hon, mèo mướp, chuyện gia đình hài hước
+ghim: Nếu bị co lại bằng cái cốc trong một ngày, bạn sẽ đi đâu chơi trước? 🧦
+bia: BỐ BÉ BẰNG/CÁI CỐC!
+bia_canh: 2
+# mo
+BBC-093 can! | =358*1.9 | "Bông ơi! Cứu bố! *Đừng có ai uống cái cốc này!*" !!BỐ Ở TRONG CỐC?
+ trung | BO.so.vay@0,.1/.0*.42 BONG.ha.nga@.75,-.4 | Bạn không nhìn nhầm đâu. Cái ông bé tí đang nhảy tưng tưng kia *là bố tớ*. Hôm qua bố còn cao mét bảy!
+ can | BONG.nguong.vay =356@.55,-.3^tinh | Tớ là Bông. Thủ phạm là cái máy giặt này. Từ hôm nó bị kẹt ở chế độ *co rút*, cả nhà tớ dính luật mới: cái gì gặp nước nóng là co lại!
+# vd
+BBC-018 trung | ME.ha.gio^cam=357 BI.cuoi.che | Mở màn là cái áo len của mẹ. Vào thì áo người lớn, ra thì... *áo búp bê*. Mẹ ướm lên người, che được đúng cái rốn.
+ can | BI.hao.cat^cam=357 | Bi mặc thử cho con gấu bông. Vừa in! Từ đó con gấu của Bi có *tủ quần áo đẹp hơn cả tớ*.
+BBC-015 trung | ME.suy.gio =072@.55,-.2/.0*.5^tinh | Mẹ nấu canh, tay lỡ nhúng cái muôi. Muôi thành thìa. Nhúng cái thìa. Thìa thành *cái tăm*. Bữa đó cả nhà húp canh bằng tăm.
+BBC-016 trung | BONG.chan.nga =023@.55,.2*1.2 | Cái chăn hai mét của tớ giờ đắp được *một bàn chân*. Tớ phải chọn: tối nay chân trái ấm, hay chân phải ấm.
+ trung | ONG.vui.gio BONG.cuoi | Ông nội thì khen: "Tiện! *Ti vi mà co được*, ông bỏ túi mang ra công viên xem." Không, ông ơi. Ti vi mà nhúng nước là hỏng luôn đấy ạ.
+# rac
+BBC-093 trung | BO.vui.mua BI.nghi@.7,-.5 | Mẹ dặn cả nhà: "*Tắm nước lạnh thôi nhé!*" Ai cũng gật. Riêng bố đang vừa gật vừa nghe điện thoại.
+ can | BO.Cười_chảy_nước_mắt.mua | Trời se lạnh. Bố bật bình nóng lạnh. Bố hát. Bố hát càng hay, thì *giọng bố càng cao*, càng cao, càng cao... như con muỗi. ~BAT-168@5
+BBC-014 trung | ME.nghi.Ngoái_lại_nhìn BONG.nghi | Mẹ ngoài phòng khách ngạc nhiên: "Bố mày hôm nay hát giọng *nữ cao* à?" ...Rồi im bặt.
+ rong! | BO.meu.Chạy_tại_chỗ@-.1,.5*.38 BONG.ha.nhat@.7,-.3 ME.ha.giat@-.75,-.3 | Từ khe cửa phòng tắm, một cái khăn mặt *tự chạy ra ngoài*. Dưới cái khăn, là bố! !!BỐ ĐÂY MÀ!
+ can | BO.gian.gio*.45 | "Nhìn cái gì mà nhìn! *Chín giờ bố họp với sếp tổng!* Bây giờ là tám giờ mười!"
+BBC-015 trung | BO.so.chay@-.3,.2*.4 %1@.55,-.1*1.5 | Chưa hết. Mèo Mướp vừa ngủ dậy. Nó nhìn thấy một thứ nhỏ nhỏ, chạy nhanh nhanh, *kêu chít chít*. Mắt Mướp tròn xoe. ~BAT-080@5
+ rong! | BO.khoc.Chạy@.9,.2*.4^di=-1.1 %1@1.6,.1*1.4^di=-.3 | "Mướp! *Bố đây! Bố mua hạt cho mày đấy!*" Mướp không nghe. Vòng quanh gầm bàn! Vòng quanh chân ghế! ~BAT-139@.3 ~BAT-029@2
+ trung | BI.cuoi.dua =255@.35,.2*1.6^truot=-.4 BO.Nhẹ_nhõm_thở_phào@.35,.3/.25*.3^truot=-.4 | May quá, Bi có *ô tô đồ chơi*! Bố nhảy lên, đạp ga, phóng một mạch chui vào gầm tủ. Bố đỗ xe chuẩn chưa từng thấy. ~BAT-181@3
+ can | BI.long.thi | Bi nằm bò ra sàn, thì thào vào gầm tủ: "Bố ơi, trong đó *có gì hay không*?" Bố đáp: "Có! Ba cái nắp bút, hai đồng xu, và cái tất mẹ con tìm từ năm ngoái!"
+# nguy
+BBC-014 trung | BONG.so.gio =055@.6,-.1/.7*2^tinh | Tám rưỡi rồi! Bố thử thắt cà vạt. *Cái cà vạt dài gấp ba lần bố.* Bố thử đi giày. Bố ngã lọt thỏm vào trong giày. ~BAT-160@1:-4
+ can | BO.meu*.45 | Bố ngồi bệt trong chiếc giày, thở dài: "Hay là bố... gửi bố *qua đường bưu điện* cho nhanh?" !!CHÍN GIỜ HỌP!
+# nghi
+BBC-093 can | BONG.suy =356@.55,-.3^tinh | Nước nóng thì co. Bố tắm nước nóng nên bố co. Thế thì... ngược lại với nước nóng là cái gì? *Dễ thế mà mình không nghĩ ra!*
+ can | BONG.long.gio =359@.4,.2/.45^tinh | *Nước lạnh!* Co được thì phải giãn được chứ! !!NGÂM NƯỚC LẠNH!
+# giai
+BBC-018 trung | =359@.3,0*1.3^tinh BONG.hao.chi@-.6 | Tớ đổ đầy chậu, thả thêm mấy viên đá. Bố đứng trên mép chậu, run cầm cập như *vận động viên nhảy cầu*.
+ can | BO.so.Run_cầm_cập*.6 | "Có... có cách nào *ấm hơn* không con?" Không ạ. "Thế có..." Không ạ. *Tõm!* ~BAT-138@4:-4
+ trung! | BO.ha.nhao@.2^gian=1 =359@.2,.3*1.2 BONG.vui.vo@-.65 | Phụt! Bố to bằng con mèo. *Phụt!* Bằng Bi. *Phụt!* Bằng tớ! Cái chậu vỡ vành, bố đứng dậy, vẫn nguyên cái khăn mặt! ~BAT-063@.4 ~BAT-063@1.6 ~BAT-063@2.8
+ trung | BO.hao.hong %1@.65*1.4 | Mướp ngước lên, ngước mãi, ngước mãi... rồi *lùi lại hai bước*, giả vờ đang rửa mặt. Từ nãy đến giờ em có đuổi ai đâu ạ.
+ trung | ME.cuoi.dua BO.vui.nhao | Tám giờ bốn mươi lăm! Mẹ ném áo, Bi ném giày, tớ ném cặp. Bố mặc đồ *nhanh như thay lốp xe đua*.
+BBC-071 trung | BO.hao.gio N72.vui.gat | Chín giờ đúng, bố đứng trước phòng họp. Hôm đó bố nói to, rõ, tự tin lạ thường. Bố kể lại: đã từng *bị mèo rượt*, thì sếp tổng có là gì!
+BBC-093 can | BONG.vui.hong =356@.55,-.3^tinh | Tớ dán lên máy giặt tờ giấy: "Đọc nhãn trước khi giặt. *Áo cũng vậy. Bố cũng vậy.*"
+ trung | BONG.vui.gio ME.cuoi.gat | Mẹ còn viết thêm một dòng: "*Nước nóng để pha trà.*" Từ đó nhà tớ tắm nước lạnh, hát cũng nhanh hơn hẳn, bài nào cũng chỉ còn mỗi điệp khúc.
+# lat
+BBC-014 trung | ME.nghi.gio BONG.nghi.nghieng | Chiều về, mẹ gọi: "Anh ơi, *cúi đầu xuống kẻo cộc*." Cúi đầu? Cửa nhà mình cao hai mét cơ mà?
+ rong! | BO.nguong.gai@.3,-.3*1.45 BI.ha.gio@-.65 | Tớ quay lại. Bố đang khom lưng chui qua cửa. Tớ quên mất... *bố ngâm nước lạnh hơi lâu*! Bố dài bằng cái cột cờ! !!DÀI QUÁ RỒI!
+# ket
+ trung | BO.Cười_gượng_méo_miệng*1.35 ME.suy.hong@-.7 | Mẹ thở dài, đi bật bình nóng lạnh: "Vào tắm đi anh. *Hai phút thôi đấy.* Em bấm giờ."
+# chao
+ can | BONG.cuoi.vay | Nhà bạn có cái áo nào *bị co* không? Áo co thôi thì vẫn còn may đấy nhé!

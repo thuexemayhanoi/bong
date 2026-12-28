@@ -1,0 +1,52 @@
+tieude: Cứ Nói "Sắp Tới Rồi" Là Đích Chạy Mất! | Bông Đại Tỷ
+tap: 109
+do: BONG=094
+mota: Giải chạy trường Lá Xanh có cái vạch đích biết đi. Mỗi lần có ai hô "sắp tới rồi", nó lùi thêm mười mét! Khán giả càng cổ vũ, đích càng chạy xa. Tụi Bông chạy từ sáng tới chiều, ra tận bờ đê!
+tukhoa: chạy bộ, chạy việt dã, vạch đích, hội khỏe phù đổng, cổ vũ, thể thao học đường
+ghim: Câu "sắp tới rồi" ai nói với bạn nhiều nhất? Có phải bố lúc chở đi chơi không? 🏁
+bia: VẠCH ĐÍCH/BỎ CHẠY!
+bia_canh: 1
+bia_luc: .5
+# mo
+BBC-135 rong! | =388@.6,-.8^truot=1.2^tinh BONG.ha.Chạy_tại_chỗ@-.5 | Đứng lại! *Cái vạch đích kia, đứng lại ngay!* !!ĐÍCH BỎ CHẠY!
+ trung | TEO.Choáng_váng_mắt_xoáy.Chạy_tại_chỗ BONG.gian.Chạy_tại_chỗ | Tụi tớ chạy được *ba tiếng* rồi. Đường đua dài có một cây số!
+ can | BONG.nguong.gio | Vừa chạy vừa kể nhé: tớ là Bông, còn kia là vạch đích của trường tớ. Nó có một tật xấu: hễ nghe ai nói câu "*sắp tới rồi*", là nó lùi thêm mười mét.
+# vd
+BBC-004 trung | N19.vui.gio =388@.75,-.9*.75^tinh | Sáng nay thầy hiệu trưởng khai mạc *giải chạy Lá Xanh*. Giải nhất là một thùng kem. Cả trường bỗng nhiên yêu thể thao.
+BBC-010 rong | TEO.hao@-.9 COM.vui@-.3,-.3 DUY.suy@.3 BONG.vui@.9,-.3 | Chuẩn bị! Tèo xoay cổ chân. Cốm buộc tóc. Duy tính tốc độ gió. Còn tớ thì nhìn chằm chằm vào *thùng kem*.
+ trung! | TEO.cuoi.Chạy_tại_chỗ COM.cuoi.Chạy_tại_chỗ | *Đoàng!* Xuất phát! Vèo vèo vèo! Năm trăm mét đầu nhẹ như bay. Tớ nhìn thấy cái vạch đích đỏ chót rồi! ~BAT-029@.6
+# rac
+BBC-135 trung | ME.cuoi.Gọi_loa_tay BI.cuoi.nhao | Trên khán đài, mẹ tớ mừng quá, đứng bật dậy hô: "Cố lên con ơi! *Sắp tới rồi!*"
+ trung! | =388@-.2,-.3^truot=1.3 | Cái vạch đích giật mình. Nó mọc ra hai cái chân, xỏ đôi giày xanh, *xách váy lên chạy mười mét*. ~BAT-026@.6 ~BAT-070@2
+ rong | BA.vui.gio@-.8 ONG.cuoi.Gọi_loa_tay@-.1,-.3 N47.cuoi.vay@.65 | Cả khán đài thấy tụi tớ chưa tới, liền hô to hơn: "Sắp tới rồi! *Sắp tới rồi! Sắp tới rồi!*" Ba lần. Ba mươi mét!
+ can | N79.cuoi.Há_miệng_nói | Bác bình luận viên cầm loa: "Thưa quý vị, các em *chỉ còn một chút xíu nữa* thôi!" Cái đích hiểu luôn. Một chút xíu cũng là sắp tới. Chạy!
+BBC-129 rong | =388@.8,-.8^truot=1.7 TEO.ha@-1.4^di=.1 COM.so@-1.7,-.3^di=-.6 | Nó phóng ra khỏi sân vận động, qua ngã tư, *dừng đèn đỏ rất nghiêm chỉnh*, rồi chạy tiếp. Tụi tớ phải đuổi theo! ~BAT-181@2
+BBC-025 trung | TEO.khoc.Chạy_tại_chỗ N21.vui.dua | Chạy qua chợ. Cô bán rau dúi cho Tèo củ cà rốt: "Ăn đi con! *Sắp tới rồi!*" "Cô ơi, đừng nói mà!" Muộn rồi. Vèo!
+BBC-036 rong | BO.cuoi.gio@.7 =251@.85,-.4 DUY.Choáng_váng_mắt_xoáy@-1.1^di=-.2 | Qua cầu. Bố tớ phóng xe máy theo, tay cầm chai nước: "Bố tính rồi! Còn có hai trăm mét! *Sắp tới*..." "*Bố!!!*" ...Vèo!
+BBC-008 can | DUY.suy.gio^cam=115 | Duy vừa chạy vừa tính: cả làng có hai trăm người, mỗi người nói một câu, là hai cây số. "Bông ơi, theo công thức thì tụi mình *về đích vào thứ năm tuần sau*."
+BBC-020 trung | COM.chan.nga MIT.khoc.nga | Ra tới bờ ruộng. Cốm ngồi thụp xuống: "Tớ không cần kem nữa. Tớ chỉ cần... *một cái ghế*." Con trâu bên cạnh gật đầu thông cảm.
+# nguy
+BBC-061 trung | TEO.chan.Ngồi_bệt_ôm_gối BONG.meu@.45 | Mặt trời sắp lặn. Tụi tớ bốn đứa, tám cái chân, *không cái nào còn nghe lời*. Mà cái đích vẫn đứng đằng kia, lấp ló sau đống rơm.
+ trung! | =388@0,0^nhay | Nó còn ngó ra, nháy mắt một cái. *Nó đang chờ có người nói câu đó!* !!ĐỪNG AI NÓI!
+ can | TEO.khoc.Chắp_tay_cầu_nguyện | Tèo thều thào: "Tớ chịu hết nổi... Sao ai cũng bảo *sắp tới*, mà chạy mãi chẳng thấy tới?"
+# nghi
+BBC-061 can | BONG.suy | Ừ nhỉ. Câu đó nghe thì động viên, mà thật ra toàn làm mình *sốt ruột*. Cứ ngóng cái đích, là quên mất cái chân.
+ can | BONG.long.gio =389@.55,.1/.35*1.1^tinh | Nó thích trêu người nóng ruột. Vậy nếu mình... *chẳng vội gì cả* thì sao? !!THỬ XEM!
+# giai
+BBC-061 rong | BONG.hao.Gọi_loa_tay@-.7 TEO.nghi@-.05,-.3 COM.vui@.6 | Tớ hít một hơi, nói thật to, giọng thật nhàn: "*Còn xa lắm các cậu ơi!* Tối mai mới tới. Đi thong thả, ngắm hoàng hôn cái đã!"
+ trung | =388@.35,-.5^truot=.0 | Cái vạch đích khựng lại. Nó nghiêng đầu. Nó rón rén... *bước lại gần một bước*. ~BAT-123@3
+ trung | COM.cuoi.mua TEO.vui.Ngáp_vươn_vai | Tụi tớ hiểu ý ngay. Cốm hô: "Xa thế! Hay mình *dựng lều ngủ* luôn?" Tèo phụ họa: "Ừ, sáng mai chạy tiếp, *còn xa lắm*!"
+ trung! | =388@1.1,-.5^truot=.1 =389@-.5,-.1*1 | Vạch đích sốt ruột quá! Lạch bạch, lạch bạch, nó chạy ngược lại, *mười mét, hai mươi mét, năm mươi mét*! ~BAT-123@.6 ~BAT-123@2.4
+ rong | N19.cuoi.Gọi_loa_tay@-.85 THAY.vui.gio@-.2,-.3 ME.cuoi.Gọi_loa_tay@.45 BO.cuoi.gio@.95,-.3 | Cả khán đài vừa đuổi tới nơi. Mẹ lấy hơi định hô, tớ xua tay lia lịa. Mẹ hiểu, liền hô: "*Còn xa lắm con ơi! Cứ từ từ!*"
+ rong! | =388@1.4,-.4^truot=.1 TEO.ha.nga *36@0,-.3/.8*1.3 | Cái đích nóng ruột hết chịu nổi. Nó phi một mạch, *đâm sầm vào Tèo*, đúng lúc Tèo đang ngồi buộc dây giày! ~BAT-031@2 ~BAT-065@3 !!TÈO VỀ NHẤT!
+ trung | N79.ha.gio TEO.cuoi.nhao | Bác bình luận viên hét lạc giọng: "Lần đầu tiên trong lịch sử, *đích về nhất, và về trúng em Tèo*!"
+BBC-135 rong | TEO.hao@-.8 COM.cuoi.vo@-.25,-.3 DUY.vui@.3,-.3 BONG.cuoi@.85 =040@-.55,.4/.6*1.3 | Kem thì chia đều. Cái vạch đích cũng được *một que*, nó liếm bằng cách nào thì tớ không biết.
+ trung | DUY.vui.gat MIT.cuoi.gio | Mít hỏi: "Vậy lúc mệt thì phải cổ vũ thế nào ạ?" Duy nghĩ rồi đáp: "Cứ hô là *bạn đang chạy đẹp lắm*!" Cái đó thì đích không cãi được.
+ can | BONG.hao.hong | Tớ rút ra rồi: muốn tới nơi thì đừng hỏi "*còn bao xa*". Cứ bước cho xong bước này đã.
+# lat
+BBC-132 trung | BO.vui.lac =239@.6,-.3^tinh BONG.cuoi | Tối, bố chở tớ về. Tớ ngồi sau, lim dim ngủ. Bố ngoái lại, dịu dàng: "Dậy đi con. *Sắp tới nhà rồi!*" ...
+ can! | BONG.ha.giat | Bố ơi, đừng nói câu... Tớ mở bừng mắt. Phía cuối ngõ, *cái nhà của tớ*... đang xỏ giày. !!KHÔNG!
+# ket
+BBC-132 rong! | =109@.8,-.7*1.1^truot=1.7^tinh BO.ha.Chạy_tại_chỗ@-.7 BONG.so.Chạy_tại_chỗ@-.1,-.3 | "*Đứng lại! Nhà ơi, đứng lại! Mẹ đang nấu cơm trong đó!*" ~BAT-070@.2 ~BAT-029@2
+# chao
+ can | BONG.cuoi.vay | Lần tới ngồi xe bố, bạn nhớ nhắc bố câu này nhé: "*Còn xa lắm bố ạ!*"

@@ -1,0 +1,48 @@
+tieude: Thầy Nói "Trật Tự", Mây Cũng Xếp Hàng! | Bông Đại Tỷ
+tap: 117
+do: BONG=009
+mota: Mỗi lần thầy Nghiêm nói "trật tự", không chỉ học sinh mà mọi thứ đều xếp thành hàng: giày dép, ghế đá, xe máy, chim, cả mây trên trời! Nghe thì gọn gàng, cho tới khi hạt cơm cũng đứng xếp hàng chờ vào miệng.
+tukhoa: trật tự, thầy giáo nghiêm khắc, xếp hàng, lớp học, giờ ra chơi, chuyện học đường hài hước
+ghim: Trong cặp của bạn, thứ gì chắc chắn không bao giờ chịu xếp hàng? 🎒
+bia: MÂY CŨNG/XẾP HÀNG!
+bia_canh: 1
+# mo
+BBC-102 trung | =399@-.55,-.7/2.1*.8^tinh =399@0,-.7/2.1*.8 =399@.55,-.7/2.1*.8^tinh BONG.ha.gio@0,.1 | Bạn nhìn lên trời hộ tớ cái. Mây hôm nay có hơi... *thẳng hàng* quá không? !!MÂY XẾP HÀNG?
+ trung | BONG.nguong.thi %6@.5/.2*1.3 | Suỵt, nói khẽ thôi. Chim cũng đang xếp hàng đấy. *Con thứ ba vừa bị nhắc vì đứng lệch.*
+BBC-001 can | THAY.hao.hong | Tất cả là tại thầy Nghiêm lớp tớ. Thầy có một câu thần chú hai chữ. Thầy mà nói ra, là cả thế giới *đứng nghiêm*.
+# vd
+BBC-001 rong | TEO.cuoi.nhao@-.9 COM.cuoi.mua@-.3,-.3 MIT.cuoi.nhao@.35 DUY.ha@.95,-.2 | Lớp 7A của Bông thì bạn biết rồi. Vắng thầy năm phút là thành *cái chợ có mái che*. Tèo đứng trên bàn. Cốm đứng trên Tèo.
+ can! | THAY.gian.Há_miệng_nói "TRẬT_TỰ!"@0,-.2/2.4 | Cửa mở. Thầy bước vào. Thầy hít một hơi: "*Trật tự!*" ~BAT-047@1 ~BAT-032@4
+ rong | TEO.Đơ_cứng@-.9 COM.Đơ_cứng@-.3 DUY.Đơ_cứng@.3 MIT.Đơ_cứng@.9 | *Xoạch!* Cả lớp thẳng tắp. Bút chì trong hộp xếp theo chiều cao. Vở xếp theo màu. Đến con ruồi cũng *đậu ngay ngắn sau lưng con ruồi trước*. ~BAT-179@.2
+ trung | THAY.vui.gat BV.ha.gai | Thầy hài lòng lắm. Bác bảo vệ còn hài lòng hơn: sáng nay *lá rụng tự xếp thành luống*, bác quét đúng một nhát là xong.
+BBC-129 rong | =245@-.75,-.6^tinh =251@-.1,-.6 =239@.55,-.6 =251@1.1,-.6^tinh N40.ha.gat@-.75,.5 | Tiếng thầy vang qua cửa sổ, ra tới đường. Xe máy ngoài phố rùng mình, rồi *nối đuôi nhau thành một hàng* dài tới tận cầu Long Biên. Lần đầu tiên không ai bóp còi!
+# rac
+BBC-068 trung | TEO.khoc.Ăn_bằng_đũa MIT.meu.Đếm_ngón_tay | Nhưng tới giờ ăn trưa thì... có chuyện. Tèo xúc một thìa cơm. *Hạt cơm đứng xếp hàng*, chờ vào miệng từng hạt một. Một bát cơm, ăn ba tiếng.
+BBC-008 rong | TEO.gian@-.9 DUY.Trung_tính@-.4,-.2 =046@.1,.1*1.3 N14.Trung_tính@.5,-.2 N78.roi@1,-.6*.6 | Ra sân bóng. Hai mươi hai cầu thủ đứng một hàng dọc, lần lượt chào quả bóng. *Không ai đá.* Tỉ số: không ai biết.
+BBC-107 trung | COM.meu.gio *22@.45,.1/.6*1.3 | Vòi nước cũng xếp hàng. Từng giọt. Từng giọt. *Mời giọt tiếp theo.* Cốm rửa cái tay mất nguyên giờ ra chơi. ~BAT-061@2 ~BAT-061@3 ~BAT-061@4
+BBC-001 can | BONG.Choáng_váng_mắt_xoáy^cam=002 | Tệ nhất là sách. Chữ trong bài thơ rủ nhau *xếp theo bảng chữ cái*. Tớ đọc to: "A, à, anh, ánh, bà, bay, biển..." Cô bảo đọc lại cho diễn cảm.
+ trung | N18.meu.gio BONG.nguong | Cô chủ nhiệm mang bình hoa vào, hoa đứng *thẳng đơ như cán chổi*. Cô thở dài: "Cô cắm hoa mười năm, chưa thấy lọ nào buồn như lọ này."
+BBC-105 can | N102.khoc | Bác trống trường thì đau khổ: "Tùng tùng tùng mà phải đánh *đều tăm tắp* thế này, nghe như máy khoan. Ai mà muốn ra chơi nữa?"
+ can | BONG.nguong.Cầm_bút_viết | Tớ viết văn tả con mèo. Câu nào cũng *dài đúng chín chữ*. Cô phê: "Bài gọn. Nhưng con mèo của em đâu mất rồi?"
+# nguy
+BBC-004 trung | BONG.ha.gio@-.4 TEO.Đơ_cứng.thuong@.4 | Rồi tớ nhận ra một chuyện đáng sợ hơn hết. Giữa giờ ra chơi. Sân trường bốn trăm bạn. *Im phăng phắc.* Không một tiếng cười. ~BAT-098 !!SAO IM THẾ NÀY?
+ can | TEO.meu | Tèo thì thào qua kẽ răng: "Bông ơi... tớ vừa nghĩ ra chuyện cười hay lắm. Mà *tiếng cười của tớ nó đang xếp hàng*, chưa tới lượt."
+# nghi
+BBC-004 can | BONG.suy | Thầy nói "trật tự" thì mọi thứ co vào. Vậy phải có một câu nào đó làm mọi thứ *bung ra*. Mà câu đó thì... thầy chưa nói bao giờ.
+ can | BONG.long.gio | Đúng rồi! Từ hồi đi dạy tới giờ, toàn là *trống* cho nghỉ. Chính miệng thầy chưa từng nói! !!CÂU ĐÓ!
+# giai
+BBC-066 trung | BONG.vui.cui THAY.nghi.hong | Tớ gõ cửa phòng giáo viên. "Thưa thầy, em xin thầy nói hộ một câu thôi ạ." Thầy đẩy kính: "Nói gì? *Lại lộn xộn thì sao?*"
+ can | BONG.vui.dua^cam=313 | Tớ đưa thầy xem tranh của bé Mít, vẽ hôm qua. Cây nghiêng. Nhà méo. Ông mặt trời có mười bảy cái chân. "Thầy ơi, *cái này mà kẻ thẳng lại*, thì có còn đẹp không ạ?"
+ can | THAY.suy | Thầy nhìn bức tranh rất lâu. Rồi thầy nhìn lọ hoa đứng nghiêm. Thầy nói nhỏ: "Ngày xưa đi học, thầy cũng hay... *trèo cây phượng*."
+BBC-004 trung | THAY.Xúc_động_mím_môi.gio =BSC-055@.55,-.4 | Thầy bước ra giữa sân. Thầy nới cà vạt. Thầy hít một hơi, *dài hơn mọi lần*...
+ rong! | THAY.cuoi.nhao@0,-.2 TEO.cuoi.nhao@-.9 COM.cuoi.nhao@.6 MIT.cuoi.nhao@1.1,-.2 *36@0,-.6/.9*1.6 | "*Cả lớp... ra chơi!*" Bùm! Bốn trăm tiếng cười xếp hàng từ sáng, giờ nổ ra cùng một lúc! ~BAT-065@.6 ~BAT-097@1.4 !!RA CHƠI!
+BBC-102 trung | =399@-.6,-.8/2^truot=-1.3 =399@0,-.7/2.3^truot=.4 =399@.5,-.8/1.9^truot=1.4 %6@-.2,.1/1.4^truot=.6 BONG.cuoi.nhao@0,.2 | Mây tản ra, có đám hóa con thỏ, có đám hóa *cái bánh bao*. Chim bay lung tung, đâm cả vào nhau, sướng quá trời!
+BBC-001 trung | N18.vui.vo THAY.vui.gat | Từ đó, thầy có hai câu. "Trật tự" để *nghe nhau nói*. "Ra chơi" để nghe nhau cười. Câu nào dùng đúng lúc ấy, không để lâu quá.
+# lat
+BBC-001 can | THAY.vui.gio | Sáng nay lớp lại ồn. Thầy cười, nói rất nhẹ thôi: "Các em... *trật tự* nào." Cả lớp ngồi ngay ngắn. Mọi thứ yên vị.
+ can! | BONG.ha.che | Nhưng sao Tèo lại đang bịt miệng? Sao Cốm lại run bần bật? Tớ ngước lên, và... trời ơi. *Tóc của thầy.* !!TÓC THẦY KÌA!
+# ket
+ can | THAY.thuong.gio^mao | Tóc thầy đã *đứng dậy, xếp thành một hàng thẳng*, từ trán ra sau gáy. Trông thầy như chuẩn bị lên sân khấu nhạc rốc!
+ trung | THAY.hao.cat^mao TEO.Cười_chảy_nước_mắt.Ôm_bụng_cười_lăn@.7 | Thầy soi vào cửa kính. Thầy nghiêng trái, nghiêng phải. Rồi thầy chỉnh cổ áo: "Ừm... *cũng được đấy chứ*."
+# chao
+ can | BONG.cuoi.vay | Cả lớp... à không, cả nhà mình *ra chơi* thôi! Hẹn gặp bạn tập sau!

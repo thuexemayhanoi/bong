@@ -1,0 +1,51 @@
+tieude: Úp Một Gói Mì, Cả Ngõ Ngập Sợi! | Bông Đại Tỷ
+tap: 104
+do: BONG=031
+mota: Ở nhà Bông, đồ khô gặp nước thì nở gấp một trăm lần. Bố đói bụng úp vội một gói mì, thế là mì tràn bếp, tràn sân, tràn kín cả con ngõ. Mà trời thì sắp mưa!
+tukhoa: mì gói, mì tôm, ngập sợi mì, muối dưa, hàng xóm, bữa khuya, hoạt hình ăn uống
+ghim: Một gói mì cho cả ngõ ăn, bạn góp thêm trứng hay góp thêm rau? 🍜
+bia: MÌ NGẬP/CẢ NGÕ!
+bia_canh: 1
+bia_luc: .8
+# mo
+BBC-023 rong! | =345@.35,-1.1*1.35 BONG.ha.lui@-.55 | Cứu với! Có một *ngọn núi mì* đang đuổi theo tớ, và nó còn... thơm nữa chứ! !!NÚI MÌ!
+ trung | BO.nguong.gai | Thủ phạm đứng đây. Bố tớ. Bố chỉ úp *đúng một gói*. Một gói thôi!
+BBC-015 can | BONG.hong.vui | Chào mọi người, Bông đây! Nhà tớ có cái luật khổ lắm: đồ khô mà gặp nước, thì *nở to gấp một trăm lần*.
+# vd
+BBC-093 trung | BI.cuoi.nhao =023@.55,-.2/.5*3 | Bi rửa mặt, làm rơi cái khăn tay khô vào chậu. Phụt! Khăn tay thành... *cái chăn đôi*. Bi cuộn vào ngủ luôn trong nhà tắm.
+BBC-015 trung | ME.suy.gat BONG.vui | Mẹ thì quen rồi. Nấu canh cho bốn người, mẹ chỉ cần thả *đúng một cái nấm hương*. Nhiều hơn là phải mời cả họ.
+ can | ME.gian.gio =343@.5,.1/.75*.9^tinh | Mẹ dặn đi dặn lại: "Mì gói là hàng *cực kỳ nguy hiểm*. Muốn ăn thì bẻ một sợi. Một sợi thôi nghe chưa?"
+# rac
+BBC-049 trung toi=.35 | BO.Tham_ăn_thèm_thuồng.Đi_rón_rén | Nhưng đêm đó, mẹ về quê. Bố đi rón rén xuống bếp. Bụng bố kêu *to hơn cả tiếng tủ lạnh*. ~BAT-098
+ can toi=.2 | BO.Đắc_ý_nhếch_mép^cam=343 | Bố nhìn trước, nhìn sau. Bố thì thầm: "Một sợi thì bõ dính răng. Bố làm *nguyên gói* cho nó hoành tráng."
+ trung! | =072*1.6 *24@0,.1/.5*1.4 | Nước sôi. Vắt mì rơi xuống. Tõm! Một giây. Hai giây. Cái nồi bắt đầu... *rùng mình*. ~BAT-061@1.6 ~BAT-165@3:-4
+ trung! | =345@.1,-.6*.9^gian=1.9 BO.ha.lui@-.6 | *Phụt!* Mì trào khỏi nồi, đẩy vung lên trần, trườn qua bàn ăn, thò ra cửa sổ như bạch tuộc đi dạo! ~BAT-063@.1 !!TRÀN RỒI!
+ can | BO.so.Ăn_bằng_đũa | Bố ăn. Ăn thật nhanh. Bố ăn một bát thì *nồi mọc thêm mười bát*. Bố mếu máo: "Sao càng ăn nó càng nhiều thế này?"
+BBC-018 trung | BONG.Ngái_ngủ.Ngáp_vươn_vai BI.ha.chi | Tớ ngủ dậy, mở cửa ra sân. Sân đâu mất rồi? Chỉ thấy một *biển sợi vàng óng*, bốc khói nghi ngút.
+BBC-023 rong | =346@0,-.3*1.1^gian=1.3 N75.ha.nhao@-.6,-.9 N76.so.lui@.6,-1 | Mì tràn ra ngõ! Bác Ba mở cổng đi tập thể dục, bước một bước, *ngập đến đầu gối*. Bác Tư phải bơi qua. ~BAT-138@4:-6
+ trung | =251@-.3,-.3 =346@.1,.5*.8 N40.roi.gai@.6 | Xe máy của chú xe ôm bị sợi mì cuốn chặt hai bánh. Chú thở dài: "Đi ship phở bao năm, *giờ bị mì bắt*."
+ can | %1@0*1.6 | Riêng mèo Mướp thì rất hài lòng. Nó nằm giữa đống mì, *kéo một sợi lên chơi*, y như cuộn len khổng lồ.
+# nguy
+BBC-023 trung | BONG.so.chi@-.4 BI.so@.4 | Đúng lúc đó, *ùng oàng*! Mây đen kéo tới. Bi run run: "Chị ơi... mì mà gặp thêm nước mưa... thì sao?" ~TT-092@2:-6 !!SẮP MƯA!
+ can | BONG.ha.Vò_đầu_bứt_tóc | Thì nở gấp trăm lần nữa! Mì sẽ tràn hết phường, tràn sang quận bên, cả Hà Nội thành *một bát mì có nắp*!
+ rong | BO.khoc.Ôm_đồ@-.7 N75.so.chay@0,-.4 N76.ha.chay@.7 | Bố ôm rổ, bác Ba cầm xẻng, bác Tư cầm chổi. Xúc được một xẻng thì *mì trườn lại hai xẻng*.
+# nghi
+BBC-015 can | BONG.suy | Nước vào thì nó nở. Vậy phải lôi được *nước ra*. Vắt thì không xuể. Phơi thì không có nắng. Còn cách nào nhỉ?
+ can | BONG.long.gio =340@.6,.1/.5*1.2^tinh | Mắt tớ dừng lại ở hũ dưa của bà. Lá cải to đùng, bà rắc nắm muối vào, hôm sau *tóp lại bằng ngón tay*. Vì muối hút nước ra! !!MUỐI!
+# giai
+BBC-023 rong | BONG.hao.Gọi_loa_tay@-.5 =347@.5*1.7^tinh | "Cả ngõ ơi! Nhà ai có *muối* thì mang hết ra đây!" Bà Năm mang một lọ. Bác Tư mang một túi. Quán phở vác hẳn một bao.
+ trung | BI.cuoi.nem@-.6 BONG.vui.nem@0,-.3 N75.vui.nem@.65 *5@0,.2/.9*1.3 | Một, hai, ba, rắc! Muối bay *trắng xóa như tuyết*. Lần đầu tiên ngõ tớ có tuyết, mà lại là tuyết mặn. ~BAT-039@1.5
+ rong | =345@0,-1*1.6^gian=.35 *22@0,-.4/.5*1.5 | Ngọn núi mì khựng lại. Nước chảy ròng ròng ra rãnh. Rồi nó *xẹp, xẹp, xẹp*... như quả bóng xì hơi! ~BAT-168@2 ~BAT-062@4:-6
+ can! | BONG.cuoi.nhao | Mưa rơi đúng lúc ấy. Nhưng muộn rồi mưa ơi! Mì đã co lại, *vừa đúng một bát*, nằm ngoan trên bậc cửa. ~BAT-199@.3:-8
+ can | BO.vui.Ăn_bằng_đũa | Bố nếm thử, mặt nhăn như quả táo tàu: "Mặn! *Mặn quá trời ơi!*" Đấy là muối của cả ngõ mà bố.
+ rong | BO.cuoi@-.9 N75.cuoi.Ăn_bằng_đũa@-.3,-.4 N76.vui.Ăn_bằng_đũa@.35,-.4 BONG.cuoi@.9 =344@0,.5*1.2 | Thế là mỗi nhà góp một gáo nước sôi, một nắm rau, một quả trứng. Bát mì mặn chát thành *nồi mì vừa miệng* cho cả ngõ!
+ can | N75.Cười_chảy_nước_mắt.Ăn_bằng_đũa | Bác Ba vừa húp vừa cười: "Ba mươi năm ở ngõ này, hôm nay mới biết nhà ai cũng *cất muối nhiều thế*."
+# lat
+BBC-014 trung | ME.nghi.hong BO.nguong.gai | Chiều, mẹ về. Nhà sạch bong. Bố cười tươi như hoa. Mẹ hít một hơi: "Sao nhà mình... *thơm mùi tôm chua cay* thế?"
+ can | BO.so.lac | "Có... có gì đâu em!" Bố vừa nói vừa lấy chân đẩy một sợi mì *vào gầm ghế*.
+# ket
+BBC-018 trung Mưa_rào | BI.ha.chi@-.5 BONG.vui.nghieng@.4 | Bi chạy vào, thở không ra hơi: "Chị! *Mướp khô hay Mướp ướt*?" Hả? Mèo thì tất nhiên là khô rồi. Mà nó đang ở đâu?
+ rong! Mưa_rào | %1@.3,-1.3*1.6^gian=3 BONG.ha.nga@-.75 | Ngoài mưa! Mèo khô... gặp nước! "*Méooooo!*" Mướp thò đầu qua mái nhà, to bằng cái ô tô! ~BAT-080@4:4 !!MƯỚP NỞ RỒI!
+ can Mưa_rào | BONG.nguong.gai | Tớ nhìn lọ muối. Còn đúng... *một thìa*. Mẹ ơi, cho con vay ít muối được không ạ?
+# chao
+ can | BONG.cuoi.vay | Nhà bạn mà úp mì thì nhớ *bẻ từng sợi* thôi nhé! Bông đi tìm muối đây!

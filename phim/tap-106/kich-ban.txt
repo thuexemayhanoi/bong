@@ -1,0 +1,49 @@
+tieude: Mèo Nhà Tớ Kêu Một Tiếng Là Đồ Rơi! | Bông Đại Tỷ
+tap: 106
+do: BONG=006
+mota: Mèo Mướp cứ kêu "meo" một tiếng là món đồ gần nó nhất rơi xuống. Cốc rơi, bình hoa rơi, hôm nay đến lượt cái laptop có báo cáo cả tháng của bố! Phải bịt miệng mèo, hay phải hiểu mèo?
+tukhoa: mèo mướp, mèo phá đồ, mèo kêu meo meo, laptop của bố, thú cưng hài hước
+ghim: Mèo nhà bạn đã làm rơi món gì đắt nhất? Kể Bông nghe cho đỡ tủi! 🐱
+bia: MÈO KÊU/LÀ ĐỒ RƠI!
+bia_canh: 1
+# mo
+BBC-014 can! | %1@-.25,0*1.6 =224@.6,-.1^roi*1.3^tinh | "*Meo.*" Choang! ... "Meo." Choang! Đấy, bạn nghe thấy chưa? Con mèo nhà tớ có *điều khiển từ xa*! ~BAT-080@.1 ~TT-129@.9:-6 ~BAT-080@2.2 ~TT-130@2.8:-6 !!MEO LÀ RƠI!
+ trung | BONG.hong.nguong %1@.65*1.3 | Đây là Mướp. Mướp không đụng tay vào cái gì hết. Nó chỉ kêu một tiếng, là *món đồ gần nó nhất tự rơi xuống*.
+ can | BONG.vui.vay^cam=901 | Còn tớ là Bông, *người quét mảnh vỡ* của gia đình. Tuần này tớ đã quét hai cái bát, một lọ hoa, và một... tớ không nói đâu, mẹ chưa biết.
+# vd
+BBC-015 trung | %1@-.35/.4*1.2 =036@.4/.4^roi*1.6^tinh | Meo! Cốc sữa rơi. Meo! Cái thìa rơi. Mướp nhìn xuống, mắt tròn xoe, kiểu như *không phải em*. ~BAT-080@.1 ~BAT-033@1.4 ~BAT-080@2
+ trung | ONG.ha.gai BONG.che.cuoi | Ông nội đang đọc báo. Mướp đi ngang, kêu khẽ. *Hàm răng giả của ông* rơi tõm vào chén trà. Ông uống luôn một ngụm, không biết gì. ~BAT-061@4
+ can | COM.ha.gio | Cốm sang chơi, khen: "Mèo nhà cậu ngoan ghê, chẳng cào ai bao giờ." Mướp đáp lại một tiếng lịch sự. *Cái kẹp tóc của Cốm* rơi luôn vào bát canh. ~BAT-080@5 ~BAT-061@7
+BBC-018 trung | BI.long.gio@-.4 =375@.6,-1*.95 %1@.1,.3 | Nhưng cũng có lúc được việc! Bi bế Mướp ra gốc xoài. "Meo!" *Bộp!* Một quả. "Meo!" Bộp! Hai quả. ~BAT-080@4.4 ~BAT-031@5.6
+ can | BI.cuoi.nhao | Bi mê quá: "Chị ơi, mình cho Mướp ra *cây dừa* đi!" Không được! Cái đó rơi xuống là mình đi viện luôn.
+# rac
+BBC-014 trung | BO.hao.dt =386@.65,0/.7*1.2^tinh | Sáng nay, bố làm việc ở nhà. Bố viết *báo cáo cả tháng trời*. Tám mươi trang. Bố chưa lưu. Bố luôn luôn chưa lưu.
+ can | =386/.6*1.7 | Chỉ còn một câu cuối. Bố gõ: "*Trân trọng cảm ơn*"...
+ can! | %1/.4*1.7 | Và Mướp nhảy lên bàn. Ngồi ngay cạnh cái máy. Hít một hơi. *Há miệng ra*... !!ĐỪNG KÊU!
+ trung! | BO.so.Dang_tay_che_chắn %1@.7/.5 | Bố lao tới bịt miệng Mướp! Phù. Nhưng mà bố cũng chỉ có hai tay. Bịt mèo thì *không gõ được phím*.
+ can | BO.Cười_gượng_méo_miệng.thi | Bố thì thầm: "Mướp ngoan. Bố xin. *Bố nuôi con năm năm*. Con đừng nói gì hết nhé."
+ trung | BONG.nghi.dua %1@.6*1.3 | Tớ thử đưa cuộn len. Mướp quay đi. Đưa hộp các tông. *Quay đi.* Đưa hẳn con cá đồ chơi. Nó thở dài như người lớn.
+ trung | BI.hao.gio^cam=134 %1@.6*1.3 | Bi mang cuộn băng dính ra. *Không được dán mèo!* Cả nhà quát cùng một lúc. Bi giấu cuộn băng ra sau lưng.
+ trung | ME.suy.gio ONG.vui | Mẹ gọi điện về chỉ đạo: "Thả nó ra sân!" Ông nội can: "Đừng! Sân có *mười hai chậu cây cảnh của tôi*!" Thế là không ai được đi đâu hết.
+ can | BO.khoc.Vò_đầu_bứt_tóc | Mướp cựa quậy. Bố toát mồ hôi. Bố hỏi tớ, giọng run run: "Bông ơi, *nút lưu nằm ở đâu* ấy nhỉ?" ~BAT-160@2:-4
+# nguy
+BBC-014 can! | %1^run*1.8 | Rồi mũi Mướp nhăn lại. Nó sắp... hắt xì? Không! *Nó sắp kêu thật to!* Mà gần nó nhất là cái laptop! !!NGUY RỒI!
+ trung! | BONG.ha.chay =386@.65,0/.7*1.2^run^tinh | Đẩy laptop ra thì *bình cá gần nhất*. Đẩy bình cá ra thì *cái tivi gần nhất*. Trong phòng này cái gì cũng rơi được hết!
+ can | BI.so.thi | Bi thì thào: "Chị ơi, hay mình *kêu meo trước nó*, cho nó khỏi kêu?" Tớ nhìn Bi. Mướp nhìn Bi. Cái quạt trần cũng rung rung. Thôi, đừng thử!
+# nghi
+ can | BONG.suy | Khoan. Từ sáng tới giờ, nó kêu mấy lần? Bảy giờ. Tám giờ. Chín giờ. *Lần nào cũng đứng ở bếp*. Lần nào cũng nhìn lên cái tủ...
+ can | BONG.long =387@.6,.1/.6*1.5^tinh | Trời ơi! Mướp đâu có phá. *Nó đang nói chuyện!* Mà cả nhà chỉ lo hứng đồ rơi, không ai nghe nó nói gì. !!RA LÀ THẾ!
+# giai
+BBC-015 trung | BONG.hao.chay | Bát cơm cá của Mướp để tít trên nóc tủ, mẹ cất từ tối qua. Tớ chộp lấy, *chạy nhanh nhất đời mình*! ~BAT-070@1
+BBC-014 trung | =387@.35,.15/.6*1.2 %1@-.35/.5*1.4 BO.so@.9,-.5 | Đặt xuống! Sát ngay cạnh Mướp! Gần hơn cái laptop *đúng một đốt ngón tay*!
+ can! | =387^roi*1.6 | "*MEOOO!*" ... Cả nhà nhắm tịt mắt. ... Cạch. Thứ rơi xuống là... bát cơm! Rơi ngay ngắn trước mũi Mướp! ~BAT-080@.1:4 ~BAT-032@3.4
+ trung | %1@0*1.6 =387@.05,.45*1.1 | Mướp ăn. Chóp chép. Chóp chép. Ăn xong, nó liếm mép, dụi đầu vào chân bố, và... *im lặng tuyệt đối*.
+ trung | BO.Nhẹ_nhõm_thở_phào.dt BONG.cuoi.gio | Bố bấm lưu. Bố bấm lưu *mười bảy lần*. Rồi bố bế Mướp lên: "Bố xin lỗi. Con đói mà con nói lịch sự thế, bố chẳng hiểu."
+ trung | BI.vui.Cúi_nhặt %1@.55*1.3 | Bi vuốt ve Mướp: "Lần sau em đói, em *kéo gấu quần anh* nhé, đừng kéo cái tivi." Mướp chớp mắt một cái, coi như đã ký hợp đồng.
+ can | BONG.hao.hong | Từ hôm đó, nhà tớ có luật mới: nghe tiếng meo, đừng hỏi *cái gì sắp rơi*. Hãy hỏi... *em cần gì*?
+ rong | ME.vui@-.8 BI.cuoi@0,-.3 BO.cuoi@.8 %1@.1,.4 | Mướp được ăn đúng giờ. Cả tuần không vỡ cái cốc nào. *Mẹ phải ra chợ mua cốc, vì... nhớ.*
+# ket
+BBC-016 can | BONG.vui.nghieng %1@.6,.1/.35 | Tối nay Mướp nhảy lên bàn học của tớ. Ăn rồi. Uống rồi. Chải lông rồi. Thế mà nó vẫn nhìn tớ, rồi *kêu khẽ một tiếng*...
+ can! | BONG:013.ha.giat =021@.35,.4^roi*1.3 | Meo. ... *Bịch!* Cái nơ trên đầu tớ rơi xuống! Mướp ngoạm lấy, đội lên đầu mình, đi mất. ~BAT-080@.1 ~BAT-031@1.4 !!NƠ CỦA TỚ!
+# chao
+ can | BONG:013.cuoi.vay | À... hóa ra lần này nó cần *cái nơ*. Bạn dịch hộ Bông xem mèo nhà bạn đang nói gì nhé!

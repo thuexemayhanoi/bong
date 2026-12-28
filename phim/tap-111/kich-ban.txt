@@ -1,0 +1,47 @@
+tieude: Nếu Một Ngày Dài 243 Ngày Thì Sao? | Bông Đại Tỷ
+tap: 111
+do: BONG=002
+mota: Sao Kim tự quay một vòng mất khoảng 243 ngày Trái Đất. Nếu ngày của mình cũng dài như thế: tiết toán hơn bảy ngày, giờ ra chơi hai ngày rưỡi, ngủ dậy tóc dài thêm một khúc! Có kiến thức thật trong phim.
+tukhoa: nếu thì, sao kim, một ngày dài bao lâu, khoa học vui, hệ mặt trời, thời gian, kiến thức cho học sinh
+ghim: Nếu một ngày dài 243 ngày, bạn muốn kéo dài giờ nào nhất? ⏰
+bia: MỘT NGÀY/243 NGÀY?
+bia_canh: 2
+nhac: nguy=36
+# mo
+BBC-001 trung | BONG.chan.Ngủ_gật TEO.Ngái_ngủ.Ngáp_vươn_vai | Tiết toán này bắt đầu từ *thứ hai tuần trước*. Hôm nay là thứ ba. Thầy vẫn đang chữa câu một. !!TIẾT HỌC GÌ KỲ VẬY?
+BBC-079 trung | =380@.35,-.3*1.4^tinh BONG.vui.gio@-.6 | Tại Sao Kim cả đấy! Các nhà khoa học đo được: Sao Kim tự quay một vòng mất khoảng *hai trăm bốn mươi ba ngày* của Trái Đất. Lười nhất hệ Mặt Trời!
+ can | BONG.long.hong | Còn nếu một ngày của *tụi mình* cũng dài bằng hai trăm bốn mươi ba ngày thì sao? Bông đã tính giúp bạn rồi. Đi thôi!
+# vd
+BBC-016 trung | BI.Ngái_ngủ.Ngáp_vươn_vai BONG:039.vui.Đứng_dậy | *Buổi sáng.* Bình minh kéo dài cả tuần. Cái ông mặt trời nhô lên từng tí, từng tí, như người *không muốn chui ra khỏi chăn*.
+BBC-093 trung | BO.nguong.Uống_nước ME.nghi.hong@.6 | Bố bảo: "Anh đánh răng *một tí* rồi ra." *Mười hai tiếng sau* bố mới ra. Mẹ khoanh tay chờ ngoài cửa. Oan cho bố quá, bố đánh đúng ba phút thôi, tại nhân lên nó thế!
+BBC-001 can | DUY.suy.Đếm_ngón_tay | *Đi học.* Duy bấm máy tính: tiết toán bốn mươi lăm phút, nhân lên, thành *hơn bảy ngày rưỡi*. Cả lớp nghe xong, có ba bạn xỉu.
+BBC-004 rong | TEO.cuoi.nhao@-.8 COM.cuoi.mua@-.2,-.3 MIT.cuoi.nhao@.35 BONG.cuoi.nhao@.9,-.2 | Nhưng khoan! *Giờ ra chơi* mười lăm phút cũng được nhân lên! Thành hai ngày rưỡi! Chơi đuổi bắt xong vẫn còn kịp mở giải bóng đá, có cả vòng loại! ~BAT-002@1:-6
+BBC-068 trung | N70.vui.dua TEO.Tham_ăn_thèm_thuồng.Ăn_bằng_đũa | Giờ ăn trưa kéo dài năm ngày. Tèo ăn trưa, rồi ăn trưa, rồi *ăn trưa*. Đấy là năm ngày hạnh phúc nhất đời Tèo.
+# rac
+PX-1 trung toi=0>0 | N75.Choáng_váng_mắt_xoáy.gai =349@.65,-1.2/1.5*1 | *Buổi trưa.* Hỏng rồi. Mặt trời đứng trên đỉnh đầu, đứng mãi, không chịu đi. Nắng *hai tháng liền*, nhựa đường mềm như kẹo kéo.
+BBC-018 can | ME.ha.gio^cam=025 | Quần áo phơi một tiếng là khô cong. Mẹ gập đôi cái khăn, nó *gãy rắc* như bánh đa. ~BAT-117@4
+BBC-065 trung | BO.meu.gio =381@.55,-.2*.9^tinh | Bố đi làm. Sếp dặn: "Cuối ngày nộp báo cáo nhé." Bố mừng rỡ: "Thế là còn *bảy tháng*!" Rồi bố nhớ ra: lương thì cuối tháng mới có. Mà tháng này dài... bằng cả đời bố.
+BBC-014 trung | BI.long.gio ME.vui | Bi xin mua ô tô đồ chơi. Mẹ ngọt ngào: "*Mai mẹ mua cho.*" Bi vỗ tay. Tớ bấm máy tính. Tớ quyết định không nói cho Bi biết.
+BBC-016 trung toi=0>.6 | BI.so.Trùm_chăn BONG.so.om@.5 | *Buổi tối.* Đêm dài bốn tháng! Không có nắng, trời lạnh dần, lạnh dần. Cây ngoài vườn *rụng hết lá* mà chưa thấy sáng.
+ can toi=.5 | BONG:039.ha.gio =159@.5,-.1*.9^tinh | Ngủ tám tiếng nhân lên thành *tám mươi mốt ngày*. Ngủ dậy, tóc tớ dài thêm gần ba phân. Bi thì thò chân ra khỏi quần, vì nó lớn mất rồi!
+# nguy
+PX-2 trung toi=.45 | N116.khoc.gio@-.4 N117.gian@.45 | Con gà trống nhà bác tổ trưởng *thất nghiệp*. Cả năm được gáy đúng một lần. Nó gáy sai luôn, tại lâu quá quên mất bài.
+BBC-001 trung toi=.3 | THAY.Ngái_ngủ.Ngủ_gật TEO.Ngái_ngủ.Ngủ_gật MIT.Ngái_ngủ.Ngủ_gật | Mệt nhất là không ai biết khi nào nên ngủ, khi nào nên ăn. Người thì ăn sáng, người thì ăn tối. Cả lớp *lơ mơ như cá trong chậu*. !!LOẠN HẾT GIỜ!
+# buon
+BBC-019 can toi=.35 | BA.meu | Bà nội ngồi bên cửa: "Bà nhớ *buổi chiều*. Ngày xưa ngày nào bà cũng có một buổi chiều."
+# nghi
+BBC-016 can toi=.3 | BONG.suy | Bà nói làm tớ sốt ruột quá. Có ai từng sống mà *không theo mặt trời* chưa nhỉ? ... Có! Phi hành gia!
+ can toi=.3 | BONG.long.gio^cam=130 | Trên trạm vũ trụ, mỗi ngày họ thấy mặt trời mọc tới *mười sáu lần*. Thế mà họ vẫn ăn, vẫn ngủ đều. Vì họ sống theo... cái đồng hồ! !!ĐỒNG HỒ!
+# giai
+BBC-014 rong toi=0 | BO.vui.keo@-.8 ME.vui.keo@-.2,-.3 BONG.hao.chi@.4 =055@.9,-.1/.9*2.6^tinh | Tụi tớ họp gia đình. Từ nay, cứ hai mươi bốn tiếng thì gọi là *một hồi*. Đến giờ ngủ thì kéo rèm, dù ngoài kia nắng chang chang.
+BBC-018 trung | BI.cuoi.Đá_cầu BO.cuoi.Đá_cầu | Hết hồi lại mở rèm: "*Chào buổi sáng giả vờ!*" Ăn đúng giờ, học đúng giờ, chơi đúng giờ. Người khỏe hẳn ra.
+BBC-001 rong | THAY.vui.gio@-.75 TEO.cuoi.gio@-.1,-.2 DUY.vui@.4 =382@.95,-.2*1.1^tinh | Còn một ngày dài như thế thì tính là gì? Thầy hiệu trưởng ký luôn: *mỗi buổi chiều là một học kỳ*. Trưa thi giữa kỳ, chiều tà là bế giảng!
+BBC-061 trung | BA.Xúc_động_mím_môi BONG.vui.Khoác_vai | Và tới lúc hoàng hôn... *hoàng hôn dài tận mười ngày*. Bà nội ngồi đó, uống hết bao nhiêu là ấm trà. Bà bảo: "Đủ bù cho cả năm rồi con ạ."
+ can | BONG.vui.nghieng | Tớ ngồi cạnh bà. Tự nhiên thấy một ngày dài hay ngắn, là do mình *có để ý tới nó* hay không thôi.
+# lat
+BBC-014 can! | BI.ha.nhao | Bỗng Bi hét ầm lên. Nó cầm cái máy tính của Duy, mặt đỏ bừng: "Chị ơi! Em tính rồi! Một năm giờ chỉ còn... *một ngày rưỡi*!" !!THẬT À?
+ trung | BI.hao.gio BO.ha.gai | Đúng thật! Ba trăm sáu mươi lăm chia cho hai trăm bốn mươi ba, *được một phẩy năm*. Thì sao hả Bi?
+# ket
+BBC-069 rong | BI.cuoi.nhao@0 =202@.75,.1/.6^tinh BO.khoc.Đếm_ngón_tay@-.75 | "Thì cứ một ngày rưỡi là *tới sinh nhật em*!" Bi đã viết xong thiệp mời. Bố lẳng lặng mở ví ra đếm.
+# chao
+ can | BONG.vay.cuoi | Thôi, một ngày hai mươi bốn tiếng là vừa đẹp rồi! Bạn đã làm được *điều gì vui* trong ngày hôm nay chưa?

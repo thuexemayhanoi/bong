@@ -1,0 +1,49 @@
+tieude: Bật Xóa Phông, Cả Nhà Tớ Mờ Thật! | Bông Đại Tỷ
+tap: 107
+do: BONG=034
+mota: Điện thoại mới của bố có chế độ xóa phông rất lạ: bật lên là mọi thứ xung quanh người được chụp mờ thật ngoài đời! Bi đứng phía sau, thế là Bi mờ đến mức không ai tìm thấy. Đố bạn ai là người hay bị thiếu nhất trong ảnh gia đình?
+tukhoa: xóa phông, chụp ảnh chân dung, điện thoại mới, ảnh gia đình, hậu cảnh mờ, mèo mướp
+ghim: Trong ảnh gia đình bạn, ai là người hay bị thiếu nhất? Gợi ý: người cầm máy đó! 📸
+bia: MỜ THẬT/NGOÀI ĐỜI!
+bia_canh: 1
+# mo
+BBC-030 trung | BONG.ha.gio^net@-.35 BI.so.gio@.45,-.35 | Bạn có thấy tớ không? Thấy, đúng không! Thế bạn có thấy *em trai tớ* không? ... Nó đang đứng ngay cạnh đấy! !!BI ĐÂU RỒI?
+ can | BONG.nguong.gio^cam=062 | Chuyện là thế này. Điện thoại mới của bố có nút *xóa phông*. Bấm một cái, người được chụp thì nét căng, còn mọi thứ xung quanh thì... *mờ đi thật*!
+ trung | BONG.vui.vay^net COM.cuoi.nhao@.6,-.4 | Không phải mờ trong ảnh đâu. Mờ *ngoài đời* cơ! À quên, chào cả nhà, tớ là Bông, đang rất nét.
+# vd
+BBC-014 trung | ME.hao.cat^net@-.35 BO.cuoi.gio@.5,-.4 | Hôm đầu tiên, bố chụp mẹ. Tách! Mẹ đẹp lung linh, thấy rõ *từng sợi tóc*. Còn cái tủ, cái ghế, cái tivi đằng sau thì nhòe như kẹo bông.
+BBC-015 can | BO.Choáng_váng_mắt_xoáy.Uống_nước^mo | Mẹ chụp lại bố. À không, mẹ chụp *đĩa nem*. Bố đứng cạnh đĩa nem nên bố mờ. Bố mò mẫm rót cốc nước, uống một hơi. Đó là nước mắm. ~BAT-078@4
+BBC-001 trung | THAY.vui.gio^net@-.35 TEO.Đắc_ý_nhếch_mép.thi@.5,-.5 | Tèo thì khoái lắm. Hôm nào chưa học bài, nó rủ người chụp thầy, rồi *đứng ngay sau lưng thầy*. Thầy tìm cả tiết không thấy ai tên Tèo.
+ can | TEO.nguong^mo | Được đúng hai hôm. Hôm thứ ba, thầy gọi: "*Cái vệt màu cam* ở góc lớp, lên bảng!" !!LỘ RỒI!
+# rac
+BBC-063 trung | ME.vui.gio BO.cuoi.hong | Rồi tới chủ nhật. Nhà tớ chụp *ảnh gia đình*. Mẹ ủi áo từ sáng. Bố cạo râu hai lần. Bi chải tóc bằng nước, dựng lên như cái chổi.
+ rong | BONG.nghi.dt@-.95,.2 BO.vui@-.1,-.1 ME.cuoi@.45,-.1 BI.long.nhao@.95,-.8 | Tớ cầm máy. "Bố mẹ ngồi xuống! Bi nhích ra sau một tí! *Một tí nữa!* Xong! Hai, ba..." Tách! ~BAT-038@5
+ rong | BO.vui^net@-.3 ME.cuoi^net@.25 BI.ha.gio@.85,-.8 | Bố mẹ nét như đi thảm đỏ. Còn Bi... vì đứng tít đằng sau, nên Bi mờ. *Mờ lắm.* Mờ hơn cả ông trăng hôm có mây.
+ trung | ME.nghi.Ngoái_lại_nhìn BO.roi.gai | Mẹ gọi: "Bi ơi, vào ăn dưa!" Không thấy ai. Chỉ có một *vệt xanh xanh* nhảy tưng tưng trong góc phòng.
+BBC-018 can | BI.meu.gio^mo | "Em đây mà! Em đây!" Nhưng người mờ thì *giọng cũng mờ*. Nghe cứ như gió thổi qua khe cửa. ~TT-082@3:-8
+BBC-023 rong | BO.so.Gọi_loa_tay@-.7 ME.so.chay@0,-.3 N75.nghi@.75 | Bố chạy ra ngõ: "Bác có thấy *cháu Bi nhà tôi* không?" Bác Ba dụi mắt: "Có cái gì cam cam vừa đi qua... Tôi tưởng con mèo."
+BBC-020 trung | BA.long.om BI.khoc@.5,-.2^mo | Bi chạy sang bà. Bà tưởng khói bếp, lấy quạt nan *phẩy phẩy*. Bi càng khóc, bà càng phẩy.
+ can | N48.nghi.gai | Ông dắt chó đi qua còn lịch sự *nhường đường cho cái vệt*. Con chó thì sủa mãi. Chó nhận ra mùi Bi, chỉ có người là không nhận ra.
+# buon
+BBC-018 can | BI.khoc.Ngồi_bệt_ôm_gối^mo | Bi ngồi bệt xuống góc sân, nói một câu làm tớ đứng tim: "*Lúc nào em cũng ở đằng sau* mà. Ảnh nào cũng thế."
+BBC-016 can | BONG.meu.nhat^cam=029 | Tớ mở hộp ảnh cũ. Sinh nhật tớ, Bi bị che nửa mặt. Tết năm ngoái, Bi chỉ có *một cái tai*. Đi biển, Bi là hai bàn chân thò ra khỏi khung.
+# nguy
+BBC-018 trung | BONG.ha.gio@-.4 BI.meu@.45,-.3^mo^run | Mà nguy hơn: *càng để lâu càng mờ*! Áo Bi nhạt dần. Tóc Bi nhạt dần. Chỉ còn mỗi hai hàng nước mắt là rõ! !!BI SẮP BIẾN MẤT!
+# nghi
+ can | BONG.suy | Nghĩ đi. Máy làm nét *người mà mình ngắm tới*. Bi mờ, đâu phải vì Bi nhỏ, hay Bi đứng xa. Mà vì từ sáng đến giờ... *chưa ai ngắm Bi cả*.
+ can | BONG.long.gio^cam=061 | Vậy thì dễ quá! Tớ chộp lấy điện thoại, chạy ra giữa sân. !!NGẮM BI THÔI!
+# giai
+ trung | BI.nghi.Lau_nước_mắt^mo | "Đứng yên nào! Hôm nay em là *nhân vật chính*! Cười lên! Không phải kiểu đó, kiểu lúc em ăn trộm kẹo ấy!"
+ can! | BI.cuoi.nhao^net | *Tách!* Bi hiện ra! Nét từng cái răng sún, nét từng cọng tóc, nét cả *hạt cơm dính trên má*! ~BAT-038@.2 ~BAT-065@1
+ trung | BI.vui.Ôm_nhau BONG.vui^mo | Bi nhào tới ôm tớ. Mà lần này tớ lại là người mờ. Lạ ghê, đứng mờ một tí để em mình được nét, cũng *chẳng mất miếng nào*.
+BBC-014 can | BI.nghi.nghieng^cam=029 | Bi lật tiếp hộp ảnh, rồi hỏi: "Chị ơi, sao ảnh nào cũng *không có mẹ*?" Cả nhà im phăng phắc. Ừ nhỉ. Vì mẹ toàn cầm máy.
+BBC-063 trung | ME.Xúc_động_mím_môi^net@0 BI.cuoi.dt@-.6,.3 BO.cuoi.vo@.7,-.3 | Thế là hôm đó, Bi *làm thợ ảnh*. Chụp mẹ một trăm tấm. Chín mươi chín tấm có ngón tay cái của Bi che mất một góc.
+ rong | BONG.hao@-.8 BI.cuoi@-.3 BO.vui@.25 ME.cuoi@.8 | Cuối cùng, tớ đặt máy hẹn giờ. Cả nhà đứng *sát vào nhau, thẳng một hàng*. Không ai trước, không ai sau. Mười, chín, tám...
+ can | BI.hao.gio | Bi ra lệnh: "Mẹ đứng giữa! Bố hóp bụng vào! Chị Bông... *thôi chị sao cũng được*." Mới làm thợ ảnh một ngày mà ra dáng ghê.
+# lat
+ rong! | BONG.ha@-.8 BI.ha@-.3 BO.ha@.25 ME.ha@.8 %1@.1,.75*1.1^net | Ba, hai, một... *Meo!* Một cục lông vàng phóng ngang qua, ngồi xuống chính giữa, ngước lên nhìn ống kính. Tách! ~BAT-080@2 ~BAT-038@7 !!MƯỚP ƠI!
+# ket
+BBC-014 trung | BO.Cười_chảy_nước_mắt.nga ME.cuoi.che | Bây giờ trên tường nhà tớ treo tấm ảnh gia đình đẹp nhất: *một con mèo cực kỳ nét*, và bốn vệt màu đang cười.
+ can | BI.hao.chi | Bi chỉ vào vệt màu thứ hai, tự hào khoe với khách: "*Vệt này là cháu đấy!*"
+# chao
+BBC-030 can | BONG.vay.cuoi | Hôm nay bạn thử chụp cho người *hay cầm máy* nhất nhà một tấm nhé! Bông chào bạn, thật nét!

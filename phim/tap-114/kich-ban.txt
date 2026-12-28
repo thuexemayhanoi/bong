@@ -1,0 +1,50 @@
+tieude: Mẹ Gọi Mãi, Cầu Thang Dài Tới Mây! | Bông Đại Tỷ
+tap: 114
+do: BONG=004
+mota: Ở nhà Bông, mẹ gọi bao nhiêu lần thì cầu thang mọc thêm bấy nhiêu bậc. Bi mải chơi, "dạ, một tí nữa", và sau hai mươi lần gọi thì cầu thang đã chui vào mây. Cơm thì nguội, Bi thì tụt mãi chưa tới nhà bếp!
+tukhoa: mẹ gọi, cầu thang, vâng dạ, em trai lề mề, giờ ăn cơm, chuyện gia đình
+ghim: Mẹ bạn phải gọi mấy lần thì bạn mới xuống ăn cơm? Khai thật nào! 🍚
+bia: CẦU THANG/TỚI MÂY!
+bia_canh: 1
+# mo
+BBC-119 rong | =360@.3,-.2*1^tinh BI.so.Vẫy_tay@-.7,.3 | Alo alo, có ai nghe không? Đây là Bi, đang ở *bậc thang thứ tám trăm*, xin hỏi còn bao nhiêu bậc nữa thì tới... bếp? !!CẦU THANG GÌ KỲ VẬY?
+BBC-015 trung | ME.gian.Gọi_loa_tay =072@.6,-.3/.75 | Còn dưới này, canh thì nguội, cá thì khô, và mẹ tớ thì *hết hơi*.
+ can | BONG.nguong.vay | Tớ là Bông, đang ngồi ăn một mình. Cái cầu thang nhà tớ có tật thế này: mẹ gọi thêm một lần, nó *mọc thêm một bậc*.
+# vd
+BBC-014 trung | BONG.vui.di | Tớ thì khôn lắm. Mẹ mới gọi "Bông..." là tớ "*Dạ!*" luôn, xuống luôn. Mười hai bậc, đi vèo cái là tới. ~BAT-068@3
+ trung | BO.nguong.gai ME.nghi.hong@.6 | Bố thì hôm nào cũng ba lần. "Ừ, anh xuống đây." Mười lăm bậc. *Vẫn trong khả năng đầu gối của bố.*
+BBC-017@-1.75,0,.9 trung | BI.vui.nga =255@.5,.3*1.4 | Riêng Bi thì khác. Bi có một câu thần chú, dùng cho mọi trường hợp: "Dạ, *một tí nữa* ạ!"
+ can | BI.Đắc_ý_nhếch_mép.gio | Tớ từng đo thử rồi. Một tí của Bi dài bằng *hai tập phim hoạt hình*.
+# rac
+BBC-015 trung | ME.vui.Gọi_loa_tay =089@.55,-.2/.7*.9 | Hôm qua, mẹ nấu món cá kho Bi thích nhất. Mẹ gọi: "Bi ơi, xuống ăn cơm con!" "*Một tí nữa ạ!*" Cộp. Mười ba bậc. ~BAT-032@6
+BBC-017@-1.75,0,.9 trung | BI.long.nga =255@.5,.3*1.4^truot=-.3 | Trên phòng, đoàn xe của Bi đang tới khúc cua nguy hiểm. Mẹ gọi lần hai. Lần ba. Lần bốn. Cộp. Cộp. Cộp. *Bi không nghe thấy gì hết.* ~BAT-032@4.8 ~BAT-032@5.6 ~BAT-032@6.4
+BBC-014 trung nghieng=0>4 | BO.ha.gio@-.45 BONG.ha@.1 =360@1,-1.4*.62^gian=1.3 | Dưới nhà, tớ với bố đứng nhìn. Cái cầu thang *rung rung, rồi cao thêm một đoạn*, đẩy tầng hai lên ngang ngọn cây.
+BBC-015 can | ME.gian.gio | Lần thứ mười. Mẹ gọi cả họ cả tên: "*Nguyễn Văn Bi!*" Gọi cả họ tên thì được tính thành ba bậc.
+BBC-018 rong | =360@.35,-1.2*.9^gian=1.3^tinh BONG.ha.lui@-.65 | Lần thứ hai mươi! Mái nhà tớ bay lên, *chui tọt vào đám mây*. Mấy con chim đang bay phải dừng lại nhường đường. ~BAT-041@.5 ~BAT-156@3
+BBC-017@-1.75,0,.9 can | BI.roi.nghieng | Lúc này Bi mới thấy đói. Bi đứng dậy, mở cửa phòng, thò chân ra... và *thấy sao trời*. !!ỦA?
+BBC-119 trung | BI.so.Đếm_ngón_tay %14@.6/.3*1.3 | Bi bắt đầu đi xuống. Mười bậc. Một trăm bậc. Tới bậc hai trăm thì gặp bác bồ câu đang nghỉ chân. Bác hỏi: "*Cháu cũng bị mẹ gọi à?*"
+ can | BI.khoc.nga | Bậc ba trăm. Chân Bi run như thạch. Bi ngồi xuống, mếu máo: "Mẹ ơi, con *xuống ngay đây*!" Nhưng ở trên mây thì ai mà nghe được.
+ trung | BONG.ha.gio@-.45 BO.nghi.Đếm_ngón_tay | Dưới nhà, bố tính nhẩm: mỗi bậc hai mươi phân, tám trăm bậc là *một trăm sáu mươi mét*. Bố gật gù: "Nhà mình giờ có tầng thượng nhìn ra biển." Không ai cười hết.
+# nguy
+BBC-015 trung | ME.so.gio BO.so.Dang_tay_che_chắn | Mẹ lo quá, định hét thật to: "Bi..." Cả nhà nhào tới bịt miệng mẹ! *Đừng gọi nữa! Gọi là dài thêm đấy!* ~BAT-160@5:-4 !!ĐỪNG GỌI!
+ can | ME.meu | Mẹ ôm bát cơm, mắt đỏ hoe: "Thế thì *làm sao mà mẹ đưa cơm cho nó* bây giờ?"
+# nghi
+BBC-014 can | BONG.suy | Mỗi tiếng gọi là một bậc. Bậc nào mọc ra cũng nằm đó, chờ mãi. *Chờ cái gì nhỉ?*
+ can | BONG.long.gio "DẠ!"@0,-.2/2.3 | Trời ơi, nó chờ một tiếng "*dạ*"! Hai mươi lần mẹ gọi, có lần nào Bi trả lời tử tế đâu! !!NÓ CHỜ TIẾNG DẠ!
+# giai
+BBC-018 trung | BONG.hao.viet =398@.55,.1/.55*1.2^tinh | Nhưng làm sao nhắn cho Bi? Tớ viết vào tờ giấy, gấp thành *máy bay*, nhờ gió đưa lên. Trên giấy có đúng ba chữ.
+BBC-119 trung | BI.nghi^cam=398 | Máy bay đâm trúng trán Bi. Bi mở ra, đánh vần: "*Dạ... mẹ... đi.*" Bi gãi đầu. Mẹ có gọi nữa đâu mà dạ?
+ can | BI.suy.Đếm_ngón_tay | Rồi Bi nhớ lại. Lần mẹ gọi lúc xe qua cầu. Lần mẹ gọi lúc xe đổ dốc. Thật ra *Bi có nghe hết*. Bi chỉ giả vờ thôi.
+ can! | BI.meu.Gọi_loa_tay | Bi chụm tay, nói to hết cỡ: "*Dạ!* Con nghe rồi ạ! Dạ! Con xin lỗi mẹ! *Dạ! Dạ! Dạ!*"
+ rong | =360@.2,-1*1.2^gian=.45^tinh BI.cuoi.nhao@-.6 | Cộp, cộp, cộp! Cứ một tiếng dạ là *một bậc rút lại*! Mây tụt xuống. Chim tụt xuống. Mái nhà về đúng chỗ của mái nhà! ~BAT-032@.4 ~BAT-032@1 ~BAT-032@1.6 ~BAT-168@2.4
+BBC-014 trung! | BI.cuoi.nhao@-.35 BO.ha.Dang_tay_che_chắn@.4,-.2 =360@-1,-1.5*.55 | Còn đúng mười hai bậc. Bi *trượt tay vịn*, bay thẳng vào lòng bố. Bố ngã ngửa, tay vẫn giơ ngón cái. ~BAT-155@.3 ~BAT-031@2.6
+BBC-015 trung | ME.vui.Ôm_nhau BI.khoc | Mẹ không mắng câu nào. Mẹ chỉ ôm Bi, rồi hỏi một câu quen lắm: "*Có đói không con?*"
+BBC-049 rong | BI.Tham_ăn_thèm_thuồng.Ăn_bằng_đũa@-.8 BO.vui.Ăn_bằng_đũa@-.1,-.2 BONG.cuoi@.55 =089@.1,.5/.35*.8 | Cơm hâm lại lần hai. Bi ăn ba bát. Nó bảo: *cơm nguội một tí, mà mẹ vẫn chờ*, là ngon nhất.
+ can | BONG.vui.hong | Từ đó Bi chỉ cần mẹ gọi một lần. Thật ra là *một lần rưỡi*. Nhưng thôi, thế là tiến bộ lắm rồi.
+# lat
+BBC-015 trung | ME.vui.gio =387@.55,.1/.6*1.4^tinh | Tối nay, mẹ xúc cơm cá, gọi: "*Mướp ơi! Mướp! Mướp ơi! Mướp về ăn cơm!*" ... Cộp. Cộp. Cộp. Cộp. ~BAT-032@5 ~BAT-032@5.6 ~BAT-032@6.2 ~BAT-032@6.8
+ can! | BONG.ha.Ngoái_lại_nhìn | Tớ với Bi nhìn nhau. Mèo thì... *có bao giờ dạ đâu*! !!THÔI CHẾT!
+# ket
+BBC-119 rong | =360@.4,-1*1^tinh %1@-.45,.2*1.7 | Cái cầu thang vươn cao, cao mãi, vượt cả nóc nhà. Trên bậc cao nhất, *Mướp nằm liếm chân*, ngắm trăng. Nó nghe hết đấy. ~BAT-080@6
+# chao
+BBC-016 can | BONG.vay.cuoi | Lát nữa mẹ gọi, bạn thử "*dạ*" ngay tiếng đầu tiên xem. Biết đâu nhà mình gần lại một chút!
