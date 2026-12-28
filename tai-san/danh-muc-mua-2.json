@@ -1265,5 +1265,257 @@
   "con": "Đồ vật, đạo cụ",
   "ten": "Điều khiển điều hòa hiện 20°",
   "dot": "M2"
+ },
+ {
+  "ma": "BDC-519",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Cái đuôi xù màu vàng có nơ",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-520",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Cái đuôi dài màu xanh cuộn tròn",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-521",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Cái đuôi thỏ cụt tròn vo",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-522",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Quả bóng con mới nở, đội vỏ trứng (có mặt)",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-523",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Ổ rơm ấp đủ thứ: bóng, ấm trà, tất",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-524",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Khung gương soi chậm 5 giây",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-525",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Căn nhà bật chế độ máy bay, có cánh (có mặt)",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-526",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Điện thoại to: chế độ máy bay",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-527",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Điện thoại to: chế độ im lặng",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-528",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Cây đa bay lên trời (có mặt)",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-529",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Chai nước rửa bát (có mặt)",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-530",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Hai Mặt Trời sinh đôi (có mặt)",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-531",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Cái bóng cầm chổi làm việc nhà (có mặt)",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-532",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Cột đèn có chân đi theo người (có mặt)",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-533",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Biển làn chạy sân trường 7A 7B",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-534",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Mặt Trời thiếu ngủ đội mũ ngủ (có mặt)",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-535",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Đôi dép của mẹ biết tự đi (có mặt)",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-536",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Cầu vồng có chân, có bậc thang (có mặt)",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-537",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Mảng đêm tròn có trăng sao",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-538",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Đồng hồ đeo tay ra lệnh đứng dậy (có mặt)",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-539",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Bánh gối biến thành cái gối bông (có mặt)",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-540",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Con bò bằng bánh bò xốp (có mặt)",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-541",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Cuộn vạch kẻ đường bóc ra như băng dính",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-542",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Ổ bánh mì vừa được sét nướng (có mặt)",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-543",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Đám mây đầu bếp cầm tia sét (có mặt)",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-544",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Quân quan nặng 10 điểm (có mặt)",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-545",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Bàn ô ăn quan vẽ phấn có sỏi",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-546",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Đồ đạc tự xếp chồng tránh nước (có mặt)",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-547",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Sao Thổ, vành đai là đường chạy (có mặt)",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-548",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Vòng lắc nhỏ cắt từ vành Sao Thổ (có mặt)",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-549",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Con đường biến thành cầu trượt (có mặt)",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-550",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Biển báo dốc trượt vui vẻ",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-551",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Cái đuôi bông màu hồng",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-552",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Cái đuôi sọc nâu ngoe nguẩy",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-553",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Đĩa nem rán nóng tính (có mặt)",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-554",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Miếng băng dính vạch trắng trong tay (có mặt)",
+  "dot": "M2"
  }
 ]

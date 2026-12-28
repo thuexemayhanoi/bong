@@ -1,0 +1,43 @@
+tieude: Ăn Được Quan Mà Bê Không Nổi! | Bông Đại Tỷ
+tap: 197
+do: BONG=094
+mota: Giải ô ăn quan toàn trường có luật lạ: quân quan nặng đúng bằng số điểm nó mang! Mười điểm là mười cân. Bông ăn được cả hai quan... rồi không nhấc nổi về phía mình. Thắng mà như thua!
+tukhoa: ô ăn quan, trò chơi dân gian, trò chơi tuổi thơ, luật chơi ô ăn quan, thi đấu, học sinh, hài hước
+ghim: Bạn có biết chơi ô ăn quan không? Ai dạy bạn thế? 🪨
+bia: ĂN ĐƯỢC QUAN/BÊ KHÔNG NỔI!
+bia_canh: 1
+# mo
+BBC-004 trung! | BONG.roi.keo@-.35 =544@.35,-.1*1.5^run^tinh | Hự! Tớ ăn được quan rồi. Tớ thắng rồi! Chỉ còn mỗi việc *bê nó về nhà mình*. Hự... Hự!... Nó nhích được... một hạt cát. ~BAT-101@.3 !!NẶNG QUÁ!
+ can | BONG.roi | Luật giải này nói rõ lắm: phải mang quân về ô của mình *trước khi trống đánh* thì mới tính điểm. Còn bảy phút. Quan thì đang ngồi vắt chân.
+# vd
+BBC-004 trung | =545@0,.2/.02*2^tinh COM.vui.ngoi@-.5,-.35 BONG.vui.ngoi@.5,-.35 | Cho bạn nào chưa biết: ô ăn quan có mười ô dân, hai ô quan. Nhặt sỏi, rải từng ô, *gặp ô trống thì ăn ô kế tiếp*. Ăn được quan là to nhất!
+BBC-004 trung | THAY.vui.gio@.4 =544@-.35,-.1*1.3^tinh | Năm nay thầy Nghiêm mang ra bộ sỏi cổ, đào được dưới gốc bàng. Thầy dặn: "Dân một điểm nặng một lạng. *Quan mười điểm thì nặng... các em tự thử.*"
+ can | =544@0,-.1*1.8^tinh | Quan mở mắt, ngáp: "Ta là quan. Ta không đi bộ. *Có kiệu không?*" Cả lớp tớ nhìn nhau. Không ai chuẩn bị kiệu. ~BAT-159@4
+# rac
+BBC-105 trung! | TEO.hao.nang@-.4 DUY.nghi.nghieng@.4 | Vòng loại đã loạn. Tèo ăn được năm mươi dân, nhét hết vào túi quần. *Quần Tèo không đồng ý.* Tèo về nhất, nhưng phải mặc cờ của lớp đi về.
+BBC-004 trung | COM.roi.keo@-.4 =544@.4,-.1*1.3^tinh | Cốm ăn được một quan, bọc nó vào khăn, kéo lê. Cốm vừa kéo vừa hát ru. Quan ngủ. *Quan ngủ thì nặng gấp đôi.* ~BAT-095@5:-8
+BBC-004 trung! | %1@.35,-.3/.8*1.2 =544@.35,-.1*1.4^tinh BI.gian.gio@-.45 | Quan của lớp 7B đang nằm yên thì Mướp thấy ấm, leo lên nằm. *Cộng thêm bốn cân mèo.* Trọng tài cân lại, ghi vào sổ: "Mười bốn điểm." ~BAT-080@6
+BBC-105 trung | MIT.vui.ngoi@-.4 =544@.35,-.1*1.2^tinh | Mít thì không kéo. Mít ngồi xuống nói chuyện với quan suốt mười phút. Quan kể chuyện đời quan. *Hết giờ, quan khóc, Mít cũng khóc.* Hai bên cùng thua.
+BBC-009 trung | N14:xanh.hao.Đấm_ngực_tự_hào@.4 BONG.nghi.hong@-.4 | Vào chung kết, tớ gặp đội trưởng lớp 7B. Tay bạn ấy to bằng cái đùi tớ. Bạn ấy bẻ khớp tay rắc rắc: "*Cậu cứ ăn đi. Tớ bê hộ cho.*"
+BBC-034 trung | BONG.suy.cui@-.35 =545@.25,.2/.02*1.6^tinh | Tớ tính. Rải năm viên từ ô thứ hai. Trống. Ăn. Lại trống. Lại ăn. Rồi... quan bên trái! *Rồi quan bên phải!* Một lượt, ăn cả hai! ~BAT-072@5 !!ĂN CẢ HAI QUAN!
+# nguy
+BBC-034 rong! | =544@-.55,-.1*1.3^tinh =544@.55,-.1*1.3^tinh BONG.ha.Vò_đầu_bứt_tóc@0,.1 | Cả sân ồ lên. Rồi cả sân im. Hai quan. Mỗi quan mười cân. Một mình tớ. Bảy phút. *Hai ông còn đòi ngồi cạnh nhau cho vui.*
+ trung! | BONG.roi.day@-.35 =544@.35,-.1*1.5^tinh | Tớ kéo. Tớ đẩy. Tớ nịnh: "Quan ơi quan đẹp trai lắm." Quan cười tít mắt, *mà vẫn ngồi nguyên*. Còn ba phút. Tay tớ đỏ lựng lên rồi. ~BAT-101@.3
+ trung | N79.ha.Gọi_loa_tay@.35 N148.so.dt@-.4 | "Thưa quý vị, vận động viên áo số bảy đã di chuyển được... *một gang tay!* Với tốc độ này thì thứ năm tuần sau sẽ tới!" Khán đài ôm đầu.
+ can | BONG.khoc | Thắng trên bàn cờ mà *thua vì không nhấc nổi phần thưởng*. Có ai từng bị thế chưa? Tham quá. Biết thế tớ ăn dân cho nhẹ.
+# nghi
+BBC-034 trung | ONG.vui.gio@.4 BONG.long@-.4 | Ông nội ngồi hàng ghế khán giả, thong thả nói to: "Ngày xưa ấy à, *thiếu dân thì người ta bán quan*." Ông chỉ nói thế, rồi uống trà tiếp.
+ can | BONG.suy.gio | Bán quan? Luật cũ có mà: *một quan đổi được mười dân*! Hoặc năm, tùy làng. Mười viên sỏi bé... thì mỗi viên chỉ có một lạng thôi! !!ĐỔI QUAN LẤY DÂN!
+# giai
+BBC-034 trung | THAY.nghi.gat@.4 BONG.vui.dua@-.4 | Tớ chạy lại chỗ thầy: "Thưa thầy, em xin *đổi quan lấy dân*!" Thầy lật quyển luật cũ, bụi bay mù. Thầy gật: "Trang bốn. Được đổi."
+BBC-034 trung! | =544@.35,-.1*1.4^nho^tinh BONG.ha@-.4 | Bụp! Quan vỡ ra thành mười viên sỏi con, nhảy lách tách. Viên nào cũng có mắt, *viên nào cũng nói giọng quan*: "Kiệu đâu? Kiệu đâu?" ~BAT-060@.3
+BBC-034 rong! | BONG.vui.Chạy@-.2 COM.cuoi.cui@-.8 TEO.cuoi.cui@.35 DUY.cuoi.cui@.9 *21 | Nhưng hai mươi viên, hai phút, một mình tớ vẫn không kịp. Tớ hét: "*7A ơi! Mỗi đứa một viên!*" Cả lớp ùa xuống sân, mỗi người nâng một viên bằng hai tay. ~BAT-070@.3
+ rong! | MIT.cuoi.Chạy@-.9 N148.cuoi.Chạy@-.4 BONG.cuoi.Chạy@.1 N14:xanh.cuoi.Chạy@.6 THAY.cuoi.Chạy@1 | Mười viên. Mười lăm. Mười chín. Viên cuối cùng rơi lăn về phía 7B. Đội trưởng cúi xuống nhặt, chạy tới, *đặt vào ô của tớ*. Tùng tùng tùng! ~BAT-032@5 !!KỊP RỒI!
+BBC-034 trung | N14:xanh.cuoi.Bắt_tay@-.35 BONG.cuoi@.35 | Tớ hỏi sao cậu lại giúp? Bạn ấy gãi đầu: "Tớ khỏe thế này mà *cả năm chưa ai nhờ tớ bê cái gì*. Tự nhiên thấy viên sỏi, ngứa tay." ~BAT-184@5
+ can | BONG.long | Phần thưởng to quá thì một người ôm không nổi. *Chia nhỏ ra thì ai cũng cầm được, mà vẫn đủ hai mươi điểm.*
+# lat
+BBC-105 trung | ONG.hao.ngoi@-.35 =545@.3,.1/.02*1.7^tinh | Hết giải, bộ sỏi về ở gốc phượng. Ra chơi là các ông quan con ngồi xếp hàng, *tranh nhau xem hôm nay ai được làm dân*. Làm dân vui hơn. Được đi khắp nơi.
+# ket
+BBC-014 trung! | BI.hao.hong@-.4 =544@.4,-.1*1.3^tinh | Bi thì mang một quan về nhà, chặn cửa phòng mình. Mẹ vào không nổi, bố vào không nổi. *Quan bảo: "Muốn vào thì có kiệu không?"* ~BAT-062@7
+# chao
+BBC-004 can | BONG.cuoi.vay | Rủ ông bà chơi một ván ô ăn quan nhé. *Coi chừng, ông bà cao thủ lắm đấy.* Bông chào bạn!

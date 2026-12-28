@@ -1,0 +1,44 @@
+tieude: Nếu Cả Thành Phố Là Cầu Trượt Thì Sao? | Bông Đại Tỷ
+tap: 200
+do: BONG=033
+mota: Tập 200 rồi! Hôm nay Bông mời bạn tới một thành phố không có xe, không tắc đường, vì... con đường nào cũng là cầu trượt! Đi học trượt vèo một cái là tới. Chỉ có mỗi vấn đề: lúc về thì leo kiểu gì?
+tukhoa: nếu thì, cầu trượt, con dốc dốc nhất thế giới, baldwin street, thành phố, tập đặc biệt, khoa học vui
+ghim: Bạn xem Bông từ tập nào thế? Kể cho Bông nghe với! 🎉
+bia: CẢ THÀNH PHỐ/LÀ CẦU TRƯỢT!
+bia_canh: 1
+# mo
+BBC-023 rong! nghieng=-10 | BONG.cuoi.Trượt_dài@-.3 BI.cuoi.Trượt_dài@.5 *21 | *Víuuuuu!* Chào bạn! Tớ đang đi học đây! Không đạp xe, không đi bộ! *Tớ ngồi xuống, và tớ tới trường!* Xin tránh đường giùm tớ! ~BAT-155@.2 !!TRƯỢT ĐI HỌC!
+BBC-129 trung | BONG.cuoi.gio@-.4 =549@.35,-.3*1.4^tinh | Nếu con đường nào cũng là cầu trượt thì sao nhỉ? Không kẹt xe. Không khói. Không ai hỏi "đi đường nào". *Đường nào cũng là đi xuống.*
+BBC-003 trung | BONG.vui.chi@-.4 =550@.4,-.1*1.4^tinh | Ngoài đời có một con phố gần được như thế! Phố Baldwin ở New Zealand, dốc nhất thế giới: *đi ba mét là lên cao hẳn một mét*. Dân ở đấy bắp chân to lắm. !!CÓ THẬT ĐẤY!
+# vd
+BBC-018 trung | ME.vui.dua@-.4 BI.cuoi.nhao@.4 | Buổi sáng nhà tớ bây giờ nhàn tênh. Mẹ mở cửa, đặt Bi ngồi xuống, đẩy nhẹ một cái. *Víu.* Ba mươi giây sau cô giáo nhắn: "Em nhận được cháu rồi ạ." ~BAT-155@5
+PX-1 rong! nghieng=-8 | BO.ha.Trượt_dài@-.75 N42.cuoi.Trượt_dài@.0 N30.cuoi.Trượt_dài@.75 | Bố trượt đi làm, ôm cặp, cà vạt bay ngược ra sau. *Tới khúc cua thì bố rẽ nhầm vào tiệm cắt tóc.* Bố đành cắt luôn. ~BAT-155@.3
+BBC-026 trung! | N22.ha.dua@.4 N117.cuoi.vay@-.4 | Hàng phở phục vụ cũng nhanh. Bác bán phở thả bát từ đầu dốc. *Khách ngồi giữa dốc thì húp, khách ngồi cuối dốc thì nhặt bát.*
+BBC-004 trung nghieng=-6 | THAY.ha.Trượt_dài@.2 DUY.vui.dt@-.55 | Thầy Nghiêm trượt vào cổng, tay vẫn cầm phấn, mặt vẫn nghiêm. Duy bấm giờ: *mười một giây, từ nhà thầy tới bảng đen*. Kỷ lục ngành giáo dục.
+# rac
+BBC-129 rong! nghieng=-8 | TEO.ha.Trượt_dài@-.7 N24.roi.gio@.1 COM.cuoi.Trượt_dài@.8 | Có mỗi chuyện này: dừng kiểu gì? Tèo trượt qua trường. Trượt qua chợ. *Trượt qua luôn cái hồ.* Mười giờ, trường gọi điện hỏi em Tèo đang ở tỉnh nào.
+BBC-025 trung! | N21.roi.gio@.4 =470@-.4,-.2*1.4^tinh | Cô bán rau vừa bày xong sạp cam. Cam nhìn cái dốc. *Cái dốc nhìn cam.* Thôi khỏi kể đoạn sau nữa nhé. Cô bán rau giờ bán nước cam.
+ trung | %1@.35,.1*1.6^tinh %2@-.4,.1*1.5^tinh | Mướp với Tương thì nằm ở đỉnh dốc nhìn xuống, không chịu trượt. *Tương sợ. Mướp thì bảo mèo không việc gì phải vội.*
+BBC-023 trung | N132.meu.gai@-.4 N96.meu@.4 | Bà cụ đứng ở cửa, xách cái làn, nhìn con dốc trơn bóng: "Đi chợ thì tới ngay. *Nhưng mà bà về kiểu gì, hả cháu?*"
+ can | BONG.ha | Ơ. Ừ nhỉ. *Về kiểu gì?* Sáng giờ cả thành phố ai cũng trượt xuống. Chưa thấy ai... đi lên cả.
+BBC-129 rong | N117.meu.gio@-.9 BO.meu.Bò_trườn@-.35 THAY.roi.Bám_víu_trên_dốc@.35 N75.meu.ngoi@.95 | Năm giờ chiều, cả thành phố dồn hết xuống chân dốc. Leo ba bước, tuột bốn bước. Bố leo suốt một tiếng. *Bố đang ở thấp hơn lúc bắt đầu.* ~BAT-101@5
+# nguy
+PX-1 rong! toi=0>.35 | N96.so.gio@-.85 COM.meu@-.35 TEO.khoc@.1 N24.meu.gai@.55 MIT.khoc@1 | Trời tối dần. Nhà ai cũng ở trên cao, sáng đèn, có người đang đợi. *Mà dưới này là cả ngàn người, không ai về được.* !!KHÔNG VỀ ĐƯỢC!
+ trung toi=.35 | BI.khoc.nghieng@-.4 BONG.meu@.4 | Bi kéo áo tớ: "Chị ơi, em không thích cầu trượt nữa đâu. *Em thích cái cầu trượt có bậc thang ở phía sau cơ.*"
+# nghi
+PX-1 can toi=.35 | BONG.suy | Có bậc thang ở phía sau. Đúng rồi! *Cầu trượt nào mà chẳng có cái thang!* Có xuống thì phải có lên chứ. Mà thành phố này ai xây... quên mất phần lên.
+ can toi=.3 | BONG.long.gio | Nhưng xây thang cho cả thành phố thì tới bao giờ? Khoan... Chỗ này là một nghìn người. *Người này đứng trên vai dốc, kéo người kia...* !!CÓ XUỐNG CÓ LÊN!
+# giai
+PX-1 rong! toi=.3 | BO.vui.keo@-.95 N75.vui.keo@-.5 THAY.vui.keo@0 N24.vui.keo@.5 N40.vui.keo@.95 | "*Hai, ba... lên!*" Người khỏe nhất ngồi xuống làm bậc đầu tiên. Rồi tới người thứ hai. Rồi thứ ba. Một cái thang bằng người, dài hết con dốc. ~BAT-101@.3:-4
+ rong toi=.25 | N132.cuoi.Leo_cầu_thang@-.6 MIT.cuoi.Leo_cầu_thang@0 COM.cuoi.Leo_cầu_thang@.6 | Bà cụ đi trước, em bé đi trước. *Tay nọ chuyền tay kia, có cả giỏ cam, cả bát phở.* Ai lên tới nơi lại cúi xuống, kéo người sau. ~BAT-184@4
+ can toi=.25 | N132.long | Bà cụ ngoái lại nhìn cái thang người dài hun hút: "Bảy mươi tám năm bà ở phố này. *Hôm nay mới biết hết tay của hàng xóm ấm hay lạnh.*"
+BBC-023 trung toi=.2 | BA.vui.dua@-.4 BO.cuoi.nga@.4 | Tám rưỡi tối, người cuối cùng lên tới đỉnh. Là bố. Bà nội đứng đầu ngõ chờ sẵn, đưa bố cốc nước: "*Đi làm về muộn thế con.*" ~BAT-184@5
+BBC-129 trung | BONG.vui.gio@-.4 =360@.35,-.4*1.2^tinh | Từ hôm sau, dốc nào cũng có thêm một cái thang ở bên cạnh. Có chỗ nghỉ chân, có ghế, có cả vòi nước. *Trượt xuống thì vui. Leo lên thì khỏe.* Đủ cả đôi đường.
+BBC-129 can | BONG.long | Tớ để ý, lúc trượt xuống thì ai cũng một mình. *Còn lúc leo lên, ai cũng nắm tay một người.*
+# lat
+BBC-014 rong | BO.cuoi@-.95 ME.cuoi.dua@-.5 ONG.cuoi.ngoi@0 BA.cuoi@.45 BI.cuoi.nhao@.9 | Nhà tớ thì nằm đúng lưng chừng dốc. Người xuống ghé uống nước, người lên ghé nghỉ chân. *Tối nào nhà cũng chật khách.* Mẹ mua thêm mười hai cái ghế.
+# ket
+BBC-018 trung! | ONG.hao.Trượt_dài@-.3 =549@.35,-.3*1.2^tinh | Riêng ông nội thì đêm đêm lại lén ra ngoài. *Trượt. Leo lên. Trượt. Leo lên.* Bà hỏi quần sao thủng hết đít. Ông bảo: "Tại vải." ~BAT-062@7
+# chao
+BBC-034 rong! | BONG.cuoi.vay@0 BI.cuoi.nhao@.45 COM.cuoi.nhao@-.45 TEO.cuoi.nhao@-.9 DUY.cuoi.vo@.9 *36 | Bạn ơi, thế là tròn hai trăm tập rồi đấy! Cảm ơn bạn đã ngồi trượt cùng tụi tớ từ đó tới giờ. ~BAT-072@.3 !!TẬP 200!
+ can | BONG.cuoi.vay | Lên dốc hay xuống dốc, *nhớ nắm tay nhau nhé*. Bông chào bạn! Víuuu!

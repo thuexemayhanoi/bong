@@ -1,0 +1,46 @@
+tieude: Tưới Nhầm Nước Rửa Bát, Cây Đa Bay Lên Trời! | Bông Đại Tỷ
+tap: 185
+do: BONG=012
+mota: Trong chuyện xưa, tưới cây đa phải tưới nước sạch. Bi thì tưới nhầm... nước rửa bát! Thế là cây đa của ông nội bay lên trời, mang theo cả ông nội đang ngủ trên cành.
+tukhoa: chú cuội cây đa, cổ tích việt nam, cây đa bay, chuyện cổ tích hài, nước rửa bát, ông nội, mặt trăng
+ghim: Chú Cuội trong truyện mà gọi điện, bạn hỏi gì đầu tiên? 🌙
+bia: CÂY ĐA/BAY MẤT RỒI!
+bia_canh: 1
+# mo
+BBC-020 trung! | =528@.25,-.7/.5*1.4^lo^tinh BI.ha.gio@-.55 | "Ông ơi! *Ông xuống đi ông ơi!*" Bi gào khản cổ. Ông nội vẫn ngủ. Ngủ trên cành cây đa. Cái cây đa... đang ở trên mái nhà hàng xóm. ~BAT-155@.2:-4 !!CÂY ĐA BAY!
+ can | BONG.ha.gio | Bạn từng nghe chuyện chú Cuội rồi đúng không? Người ta tưới nhầm nước, cây đa bay lên cung trăng. *Thì đây. Phiên bản nhà tớ.*
+# vd
+BBC-019 trung | ONG.hao.chi@-.4 =528@.4,-.4/.02*1.2^tinh | Cây đa này ông nội trồng trong chậu, cưng như con. Ông dặn cả nhà: "Tưới nước sạch thôi. *Sách viết rồi đấy, tưới bậy là nó đi.*"
+ trung | ONG:ngu.Ngái_ngủ.Ngủ_gật@.35 BI.vui.gat@-.4 | Trưa nay ông trèo lên cành thấp nhất mắc võng, giao cho Bi việc tưới cây. Bi giơ tay chào kiểu chú bộ đội. *Ông yên tâm nhắm mắt.*
+BBC-015 trung | BI.hao.Rửa_bát@-.4 =529@.4,-.1*1.2^tinh | Bi vừa rửa bát xong. Trong chậu còn nguyên nước, thơm mùi chanh, đầy bọt. Bi nghĩ: "*Đổ đi thì phí.*" Bi được dạy tiết kiệm mà.
+BBC-020 trung | BI.vui.nem@-.4 =528@.35,-.4/.05*1.2^run^tinh | Ào! Cây đa ho sặc sụa. Nó phồng má. Từ dưới gốc, bong bóng xà phòng sủi lên, *mỗi cái rễ ôm một quả bong bóng*. ~BAT-060@1 ~BAT-060@3
+# rac
+BBC-018 rong! | =528@0,-.6/.7*1.4^lo^tinh BO.ha.gio@-.8 ME.ha.gio@.8 *26 | Phựt! Rễ bật khỏi chậu. Cây đa bay lên, xoay một vòng, *mang theo cái võng, mang theo ông nội*, mang luôn dây phơi có quần đùi của bố. ~BAT-155@.5
+BBC-021 trung | N75.ha.vay@-.4 =528@.35,-.6/.5*1.1^lo^di=-.3^tinh | Bác Ba đang tưới lan trên ban công. Ông nội bay ngang, vẫn ngáy. Bác Ba giơ tay chào theo phép lịch sự. *Bác không hỏi gì cả.*
+BBC-057 trung | %6@-.4,.1*1.4^tinh =528@.35,-.5/.6*1.1^lo^tinh | Lũ chim sẻ mừng rơn: "Cây tự đến tận nơi! *Giao hàng miễn phí!*" Chúng nó dọn đồ lên ở luôn. Có đôi còn xin làm sổ đỏ.
+BBC-004 trung | THAY.ha.nghieng@-.4 =528@.35,-.6/.6*1.1^lo^tinh | Nó bay qua trường. Thầy Nghiêm đang dạy tới đoạn "cây xanh nhờ rễ mà đứng vững". Cả lớp nhìn ra cửa sổ. *Thầy xóa câu vừa viết trên bảng.*
+BBC-020 trung | BO.hao.nem@-.4 =180@.4,.1*1.4 N117.roi.gio@.45 | Bố ném dây lên, định buộc lại. Trượt. Bác tổ trưởng mang thang ra. Ngắn. Chú thợ điện bảo: "*Cái này không thuộc ngành điện.*"
+BBC-102 trung | ONG.vui.Ngáp_vươn_vai@-.1 =528@.1,-.5/.05*1.7 | Lên tới tầng mây thì ông dậy. Ông ngáp, nhìn xuống. Thấy mái nhà, thấy con sông. Ông vuốt râu: "*Thằng Bi tưới nước rửa bát đây mà.*"
+# nguy
+BBC-020 trung! toi=0>.35 | BONG.so.gio@-.4 BI.khoc@.4 | Mà cây vẫn lên. Cao hơn cột điện. Cao hơn diều. Trời thì sẩm tối. Trên đó *trăng rằm đã mọc sẵn, tròn vo, chờ*. !!CÒN LÊN NỮA!
+ can | BI.khoc | Bi khóc: "Lên tới trăng là ông *thành chú Cuội luôn đúng không chị*? Rồi mỗi năm mình chỉ gặp ông có một lần đúng không chị?"
+BBC-020 can toi=.35 | BONG.meu | Tớ định bảo truyện cổ tích thôi. Nhưng mà cây đa bay cũng là truyện cổ tích thôi, *và nó đang bay*. ~BAT-184@4:-6
+ trung toi=.35 | ME.meu.gio@-.4 BA.long.dua@.4 | Mẹ bật đèn sân cho sáng, để ông thấy đường về. Bà để phần ông bát cơm, úp cái đĩa lên trên. *Bà bảo: "Tối nay có cà pháo, thể nào ông ấy cũng về."*
+# nghi
+BBC-020 trung toi=.35 | BA.long.nghieng@.4 BONG.suy@-.4 | Bà nội thì bình tĩnh nhất. Bà nhìn lên, hỏi đúng một câu: "Nó bay nhờ cái gì?" Tớ bảo: "Bong bóng ạ." Bà gật: "*Thế thì xì ra.*"
+ can toi=.35 | BONG.long.gio | Phải rồi! Kéo xuống thì không nổi. Nhưng bong bóng xà phòng sợ nhất cái gì? *Sợ bị chạm vào!* Mà cái gì bay lên được tận đó? Diều! !!DIỀU!
+# giai
+PX-4 trung toi=.3 | DUY.vui.keo@-.8 COM.vui.keo@-.2 TEO.vui.keo@.4 =403@.8,-.6/.9*1.2^lo^tinh | Tụi tớ gọi nhau. Mười đứa, mười con diều. Diều cá, diều sáo, diều dán bằng vở bài tập. *Cả xóm chạy một hàng dọc bờ ruộng.* ~BAT-070@.3
+ can toi=.3 | BONG.hao.Gọi_loa_tay | Tớ hô: "Con nào có đuôi dài lên trước! Con nào biết hát thì hát to lên! *Nhẹ tay thôi nhé, ông nội đang ở trên đó!*"
+BBC-102 rong! toi=.25 | =403@-.7,-.3/.7*1.1^lo^tinh =528@.1,-.6/.4*1.4^lo^run^tinh =398@.8,-.2/.9*1.2^lo *26 | Diều sáo vút lên trước, u u u. Nó lượn vòng quanh gốc đa, lấy cái đuôi quệt nhẹ. *Bụp. Bụp. Bụp.* Từng quả bong bóng vỡ. ~BAT-060@4 ~BAT-060@5 ~BAT-060@6
+ trung toi=.25 | ONG.cuoi.vay@-.05 =528@.1,-.5/.05*1.6 | Ông nội đứng trên cành, chỉ huy: "Bên trái một tí! Đừng vỡ hết, để lại ba quả! *Vỡ hết là ông xuống nhanh quá!*"
+BBC-020 rong toi=.25>0 | =528@0,-.5/.5*1.3^lo^roi^tinh BO.vui.gio@-.85 BI.cuoi.gio@.85 | Cây đa đung đưa, hạ dần, hạ dần, như thang máy. Nó đặt rễ xuống đúng chỗ cũ. *Phịch.* Ông nội bước xuống, chỉnh lại quần áo. ~BAT-026@6:-6
+ trung | BI.khoc.om@-.3 ONG.long.Xoa_đầu@.3 | Bi ôm chặt chân ông. Ông xoa đầu Bi: "Ông đi có một tí. Trên đó đẹp lắm, *mà không có ai gọi ông ăn cơm*." ~BAT-184@5
+ trung | BA.gian.hong@.4 ONG.nguong.gai@-.4 | Bà nội không nói gì. Bà nhìn đồng hồ, nhìn ông: "*Muộn cơm mười bảy phút.*" Rồi bà quay đi. Tớ thấy bà lau mắt bằng cái tạp dề.
+# lat
+BBC-160 trung | N161@0,-1.2*1.2 ONG.long.nghieng@-.4 BI.vui.ngoi@.35 | Tối ấy, ông rủ Bi ngồi lên cành đa ngắm trăng. Có buộc dây đàng hoàng, tận ba vòng. Ông nhỏ một giọt xà phòng thôi. *Cây nhích lên đúng một gang tay.*
+ can | ONG.cuoi | Ông thì thầm: "Đừng kể bà. *Ông xin chú Cuội cho mượn chỗ, mỗi tuần một buổi.*"
+# ket
+BBC-015 trung! | BA.gian.hong@.4 =529@-.4,-.1*1.2^tinh | Bà nội dán lên chai nước rửa bát một tờ giấy to: "*Chỉ rửa bát. Không rửa cây. Không rửa ông.*" ~BAT-062@6
+# chao
+BBC-020 can | BONG.cuoi.vay | Tưới cây nhớ tưới nước sạch nhé. *Còn ông bà thì tưới bằng... một câu hỏi thăm.* Bông chào bạn!

@@ -1,0 +1,45 @@
+tieude: Sân Trường Tớ Có Đèn Giao Thông! | Bông Đại Tỷ
+tap: 188
+do: BONG=002
+mota: Vì học sinh chạy nhảy va nhau suốt, sân trường Bông được lắp... đèn giao thông! Chạy nhanh là đèn đỏ, chân dính chặt xuống sân. Từ giờ ra chơi có kẹt đường, có làn riêng, và có cả thầy giáo vượt đèn đỏ.
+tukhoa: đèn giao thông, sân trường, ra chơi, an toàn trường học, luật giao thông, chuyện học đường
+ghim: Trường bạn giờ ra chơi chỗ nào đông nhất? 🚦
+bia: SÂN TRƯỜNG/CÓ ĐÈN ĐỎ!
+bia_canh: 1
+# mo
+BBC-004 trung! | N124.gian.gio@.4 TEO.ha.Chạy@-.4 | "Em áo cam! *Vượt đèn đỏ! Đứng lại!*" Tèo đứng lại. Một chân trên không. Miệng còn đang há. Trên tay là cái bánh mì cắn dở. ~BAT-181@.2 !!ĐÈN ĐỎ KÌA!
+ can | BONG.nguong.gio | Đây không phải ngã tư đâu. *Đây là sân trường tớ.* Còn người thổi còi kia, bạn không nhìn nhầm, là cái đèn giao thông.
+# vd
+BBC-004 rong! | TEO.ha.Chạy@-.9 DUY.ha.nga@-.4,-.3 COM.ha.lui@.1 MIT.khoc@.5,-.3 N148.gian.gio@.95 | Trước đây giờ ra chơi trường tớ thế này này. Ba trăm đứa cùng chạy. Bảy đứa đâm nhau. *Bốn ổ bánh mì hy sinh.* Tuần nào phòng y tế cũng hết bông.
+BBC-007 trung | HT.nghi.Đếm_ngón_tay@.4 THAY.nghi.nghieng@-.4 | Thầy hiệu trưởng họp cả buổi sáng. Cấm chạy thì tội. Không cấm thì hết bông băng. Cuối cùng thầy đập bàn: "*Lắp đèn!*"
+BBC-004 trung | N124.hao.hong@.4 BONG.ha.nghieng@-.4 | Thế là bạn này về trường tớ. Đèn đỏ: chân dính chặt xuống sân. Đèn vàng: đi nhón. Đèn xanh: tha hồ. *Bạn ấy có bằng cấp hẳn hoi, treo cả huy hiệu.*
+# rac
+BBC-004 rong | TEO.roi@-.95 COM.meu@-.5,-.3 DUY.nghi.dt@-.05 MIT.meu@.4,-.3 N14.gian.hong@.9 | Ngày đầu tiên, trống vừa đánh, đèn bật đỏ. Cả sân đứng im như tượng. Tắc từ cầu thang tới tận nhà vệ sinh. *Có bạn đang vội lắm.* ~BAT-181@4
+BBC-068 trung | N70.nghi.hong@.4 TEO.khoc.gio@-.4 | Đèn xanh dài mười giây. Tới được căng tin thì vừa hết giờ. Tèo giơ tay về phía cái xúc xích, *cách đúng một gang*, và đèn chuyển đỏ. ~BAT-062@6
+BBC-009 trung | N14.roi.Đá_bóng@-.4 N27.nghi.coi@.4 | Đá bóng thì khỏi nói. Đang dẫn bóng, đèn đỏ. Thủ môn đang bay người, đèn đỏ. Thủ môn *treo lơ lửng giữa trời*, hỏi vọng xuống: "Bao giờ xanh ạ?"
+BBC-004 trung | COM.vui.mua@-.4 N148.nghi.viet@.4 | Nhảy dây thì tính là đi hay đứng? Lò cò thì mất nửa lượt à? Lớp trưởng ghi được ba trang câu hỏi. *Đèn đọc xong thì nóng cả đầu.*
+BBC-004 trung | %14@-.4,.1*1.5^tinh N124.roi.gai@.4 | Đến lượt đàn bồ câu. Chúng nó đi bộ, chậm, dàn hàng ngang, *đi vào đúng vạch, đúng luật*. Đèn phải để xanh cho chúng nó đi hết. Bảy phút.
+BBC-002 trung | MIT.nguong.viet@-.35 CO.vui.nghieng@.4 | Mít vẽ hẳn một tấm bằng lái đi bộ, phát cho từng bạn. *Hạng A là đi bộ. Hạng B là đi bộ có cầm bánh mì.* Tèo thi ba lần mới đỗ hạng B.
+BBC-004 trung! | THAY.ha.Chạy@.35 N124.gian.gio@-.4 | Và rồi, chuyện động trời. Thầy Nghiêm đang ôm chồng vở, sải bước tới lớp. *Tuýt!* Đèn đỏ. Thầy khựng lại, một chân giơ lên, cặp kính trễ xuống mũi. !!THẦY VƯỢT ĐÈN!
+ can | THAY.nguong | Cả sân nhìn thầy. Thầy nhìn đèn. Đèn hỏi: "Anh có biết anh đi *nhanh hơn mức cho phép* không?" Thầy đáp lí nhí: "Dạ... biết ạ." ~BAT-062@6
+# nguy
+BBC-004 trung! | MIT.khoc.nga@-.35 BONG.so.Chạy@.4 | Thứ sáu, Mít trượt chân ở góc sân, ngã, ôm đầu gối khóc. Tớ nhìn thấy. Tớ chạy ngay tới. *Tuýt!* Đèn đỏ. Chân tớ dính chặt. ~BAT-181@5 !!DÍNH CHÂN RỒI!
+ rong | MIT.khoc.ngoi@-.9 COM.so.gio@-.35 BONG.so.keo@.1 TEO.gian.keo@.5 DUY.so.gio@.95 | Cốm dính. Tèo dính. Duy dính. Ai cũng muốn chạy tới, mà ai cũng đứng như trồng cây. *Mít ngồi khóc một mình, cách tụi tớ bốn bước.*
+BBC-004 trung | N124.roi.gai@.4 BONG.gian.gio@-.4 | Tớ hét: "Bật xanh đi! Bạn tớ đau!" Đèn cuống lên, mặt tái mét: "Nhưng... còn hai mươi hai giây nữa. *Luật là hai mươi hai giây.*"
+# nghi
+ trung | THAY.so.keo@.4 COM.khoc.gio@-.4 | Thầy Nghiêm từ hành lang chạy ra, cũng dính nốt. *Một trường toàn người muốn giúp*, và không ai nhấc nổi chân.
+BBC-004 can | BONG.suy | Ngoài đường, khi nào thì được vượt đèn đỏ? Tớ nhớ rồi. Tớ thấy hoài mà. *Xe cứu thương!* !!XE CỨU THƯƠNG!
+ can | BONG.vui.Gọi_loa_tay | Tớ ngẩng cổ, lấy hết hơi, kêu thật to: "*Ò í e! Ò í e! Ò í e!*" ~BAT-184@3
+# giai
+BBC-004 rong! | BONG.vui.Gọi_loa_tay@-.3 COM.vui.Gọi_loa_tay@.2 TEO.vui.Gọi_loa_tay@.65 DUY.vui.Gọi_loa_tay@1.05 N124.ha.gio@-.95 | Cốm hiểu ngay. "Ò í e!" Tèo hiểu. Duy hiểu. Cả ba trăm đứa cùng kêu còi. *Đèn giật mình, bật xanh cả bốn mặt!* ~BAT-181@.3 ~BAT-181@3
+ rong | MIT.long.ngoi@0 BONG.long.cui@-.45 COM.long.cui@.45 TEO.vui.Chạy@-.95 N86.vui.Chạy@1 | Mọi người dạt sang hai bên, chừa đúng một lối ở giữa. *Không ai xô ai.* Cô y tá chạy vào. Đầu gối Mít được dán một miếng băng hình con vịt.
+BBC-004 trung | N124.khoc.gai@.4 BONG.vui.vo@-.4 | Đèn cúi đầu, đèn vàng rưng rưng: "Tớ học luật giỏi lắm. *Mà tớ chưa học bài này.*" Tớ bảo: "Thì tụi tớ cũng vừa mới nghĩ ra."
+BBC-004 trung | BONG.vui.gio@-.4 =533@.35,-.2*1.2^tinh | Thứ hai, sân trường có vạch kẻ. Làn chạy một bên. Làn đi bộ một bên. Góc kia cho nhảy dây. *Và một làn để trống, ai đau thì đi trước.*
+ rong | TEO.cuoi.Chạy@-.95 N14.cuoi.Đá_bóng@-.4 COM.cuoi.Nhảy_dây@.1 DUY.cuoi.di@.55 THAY.vui.di@1 *36 | Lạ lắm. Vẫn ba trăm đứa đó. Vẫn cái sân đó. *Mà không ai đâm vào ai nữa.* Cái đèn giờ chỉ đứng cho vui, thỉnh thoảng nháy vàng chào tụi tớ. ~BAT-072@4
+ can | BONG.hao | Phòng y tế tháng này dư hẳn hai cuộn bông. *Cô y tá lấy làm người tuyết để bàn.*
+# lat
+BBC-007 trung | THAY.nguong.viet@-.35 N124.hao.nghieng@.4 | Riêng thầy Nghiêm vẫn chưa xong. Thầy phải chép phạt mười lần: "*Em không đi nhanh trong hành lang.*" Chữ thầy đẹp. Đèn chấm chín điểm. ~BAT-191@5
+# ket
+BBC-014 trung! | BI.gian.gio@-.35 =248@.4,-.1*1.4^tinh | Bi học theo, vẽ cái đèn dán trước cửa nhà vệ sinh. Bố ôm bụng chạy tới. *Đèn đỏ. Chín mươi giây.* Bố nhìn Bi. Bi lắc đầu: "Luật là luật bố ạ." ~BAT-062@6
+# chao
+BBC-004 can | BONG.cuoi.vay | Ra chơi nhớ nhìn trước ngó sau nhé. *Và thấy ai đau thì... ò í e!* Bông chào bạn!

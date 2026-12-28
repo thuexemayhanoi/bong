@@ -1,0 +1,45 @@
+tieude: Xỏ Nhầm Dép Mẹ, Tớ Phải Sống Một Ngày Của Mẹ! | Bông Đại Tỷ
+tap: 190
+do: BONG=032
+mota: Đi dép của ai thì chân tự đi làm việc của người đó tới tối! Bông xỏ nhầm dép mẹ lúc năm giờ sáng, và không tài nào dừng lại được. Còn mẹ thì xỏ nhầm dép của Bi, đi đá bóng cả ngày.
+tukhoa: dép của mẹ, một ngày của mẹ, việc nhà, thương mẹ, đổi vai, chuyện gia đình, hài hước cảm động
+ghim: Mẹ bạn dậy lúc mấy giờ? Biết không? 🩴
+bia: XỎ NHẦM/DÉP MẸ!
+bia_canh: 1
+# mo
+BBC-025 trung! | BONG.ha.Chạy@-.35 =535@.35,-.1*1.2^nhay^tinh | "Dừng lại! Dừng lại giùm tớ!" Chân tớ không nghe. Nó đang tự đi. Nó rẽ hàng cá, vòng hàng rau, *mặc cả bớt hai nghìn, rồi lại đi tiếp*. ~BAT-070@.2 !!CHÂN TỰ CHẠY!
+ can | BONG.roi | Mới năm giờ sáng. Tớ còn chưa đánh răng. Tớ chỉ định ra sân uống ngụm nước thôi. *Ai ngờ tớ xỏ nhầm đôi dép của mẹ.*
+# vd
+BBC-018 trung | =535@.35,-.1*1.3^tinh BONG:ngu.Ngái_ngủ.nghieng@-.4 | Đôi dép hồng, mòn vẹt một bên gót, để ngay bậc cửa. Tớ thò chân vào. *Nó ôm lấy chân tớ, khít lịm*, rồi nói nhỏ: "Đi nào. Muộn rồi."
+BBC-015 trung | BONG.ha.cat@-.4 =204@.4,.1*1.4^tinh | Ở chợ về, chân tớ rẽ vào bếp. Tay vo gạo, tay kia chiên trứng, *miệng tự động hô: "Bi ơi, dậy chưa con?"* Tớ có định hô đâu! Nó tự ra!
+BBC-017 trung | BONG.gian.hong@.4 BI:ngu.Ngái_ngủ.Trùm_chăn@-.35 | Bi trùm chăn: "Năm phút nữa." Tớ gọi lần hai. Lần ba. Lần bảy. Tới lần thứ chín, *tớ nghe thấy giọng mình y hệt giọng mẹ*. Tớ nổi da gà.
+# rac
+BBC-014 rong! | BONG.roi.Quét_nhà@-.6 BO.vui.gai@0 ONG.vui.gio@.45 BI.vui.gio@.95 | "Em ơi, cái tất của anh đâu?" "Con ơi, kính của ông?" "Mẹ ơi, vở của con?" *Ba câu cùng lúc.* Mà chân tớ biết hết! Nó dẫn tớ tới đúng từng chỗ.
+BBC-070 trung | BONG.ha.viet@-.35 N72.vui.dua@.4 | Bảy rưỡi, đôi dép chở tớ tới cơ quan mẹ. Sếp đặt xuống bàn một chồng giấy cao ngang mũi: "Chị làm giúp em trước chín giờ nhé." *Tớ học lớp bảy chú ơi!*
+BBC-065 trung | BONG.meu.di@-.4 N65.vui.dua@.4 | Trưa, người ta ngủ. Tớ đi đóng tiền điện, mua thuốc cho bà, *xếp hàng lấy sữa cho Mướp*. Bụng réo. Trong túi mẹ có đúng nửa cái bánh mì từ hôm qua.
+BBC-064 trung | BONG.so.gio@-.4 THAY.nghi.nghieng@.4 | Hai giờ chiều, đôi dép dẫn tớ vào... họp phụ huynh. Của chính tớ. Thầy Nghiêm nói một tràng về em Bông hay nói chuyện riêng. *Tớ phải gật đầu, hứa về nhà bảo ban.*
+BBC-008 trung! | ME.cuoi.Đá_bóng@-.35 N14.ha.lui@.4 | Còn mẹ tớ thì sao á? Mẹ xỏ nhầm dép của Bi. Thế là mẹ *đi đá bóng*. Mẹ đá từ sáng. Mẹ ghi năm bàn. Đội trưởng xin chữ ký mẹ. ~BAT-155@4
+ trung | ME.cuoi.Trượt_dài@-.3 TEO.cuoi.vo@.45 | Xong mẹ ăn kem, chơi bắn bi, trèo xà đơn, rồi trượt cầu trượt. *Mẹ cười tới mức búi tóc bung hết ra.* Tớ chưa thấy mẹ như thế bao giờ. ~BAT-065@4
+BBC-015 trung! | BONG.roi.Rửa_bát@-.4 =121@.4,.1*1.5^tinh | Năm giờ chiều. Bát. Quần áo. Rau. Rác. Tớ vừa rửa xong một chồng, quay đi, quay lại, *nó lại đầy*. Có ai thò tay vào đặt thêm à? ~BAT-059@4
+# nguy
+BBC-014 trung! | BONG.khoc.Lau_nước_mắt@-.35 BI.meu.keo@.4 | Bảy giờ tối. Bi đòi kể chuyện, bố hỏi áo mai mặc, bà đau lưng, *cơm trong nồi thì khê*. Đôi dép vẫn kéo tớ đi. Tớ hết pin thật rồi. !!HẾT PIN RỒI!
+BBC-015 can! | BONG.khoc | Tớ ngồi bệt xuống sàn bếp. "*Cho tớ nghỉ một tí thôi, được không?*" Đôi dép ngập ngừng. Nó bảo: "Chủ tớ... chưa xin câu đó bao giờ." ~BAT-184@6
+# buon
+BBC-015 can | BONG.long | Chưa bao giờ. Mười bốn năm. Tớ nhớ sáng nào mẹ cũng bảo: "*Mẹ không mệt.*" Mà tớ thì tin. Tớ tin ngon lành.
+ trung | =535@0,-.1*1.6^tinh | Tớ nhìn xuống. Gót dép bên trái mòn hơn bên phải. *Vì tay phải mẹ lúc nào cũng xách đồ, còn tay trái thì... dắt tớ.*
+# nghi
+BBC-015 can | BONG.suy | Đi dép ai thì làm việc người đó. Tới tối mới thôi. Vậy nếu *mỗi người trong nhà đều xỏ thử* một tí thì sao nhỉ?
+ can | BONG.vui.Gọi_loa_tay | "Bố ơi! Ông ơi! Bi ơi! *Ra đây con nhờ một chân!*" !!NHỜ MỘT CHÂN!
+# giai
+BBC-014 trung | BO.nghi.nghieng@-.4 =535@.35,-.1*1.2^nhay^tinh | Tớ tháo dép, bố xỏ vào chiếc trái. Chân bố đi thẳng ra bếp, tự rửa bát. Bố ngạc nhiên: "Ơ, *cái giẻ để ở đây à*?" Mười lăm năm mới biết.
+BBC-015 rong | BO.vui.Rửa_bát@-.9 ONG.vui.cat@-.35 BI.vui.Lau_bàn@.2 BA.cuoi.gat@.75 | Bi xỏ chiếc phải, nhảy lò cò đi cất quần áo. Ông không xỏ dép cũng tự đứng dậy nhặt rau. *Hai mươi phút, xong hết.* Hai mươi phút! ~BAT-044@5
+BBC-014 rong! | ME.cuoi.Chạy@-.6 BONG.cuoi.Chạy@.2 BI.cuoi.nhao@.8 | Tám giờ, cửa mở. Mẹ về, mặt lấm lem, đầu gối dính cỏ, ôm quả bóng. "Mẹ thắng năm một!" Tớ lao ra, *ôm mẹ chặt chưa từng thấy*. ~BAT-050@4
+ trung | ME.long.Xoa_đầu@.3 BONG.khoc.om@-.3 | Mẹ hỏi: "Sao đấy con?" Tớ bảo không sao. Rồi tớ nghĩ lại. Tớ nói: "*Mẹ ơi, hôm nay con mệt. Mẹ thì ngày nào cũng mệt, đúng không?*"
+ can | ME.khoc | Mẹ không trả lời. Mẹ quay đi, bảo là *có hạt cỏ bay vào mắt*. Hai mắt luôn. ~BAT-184@4
+# lat
+ trung | BO.nguong.gai@-.4 ONG.nguong@.4 | Bố với ông đứng nhìn nhau. Bố hắng giọng: "*Hóa ra cái nhà nó không tự sạch, bố ạ.*" Ông gật gù: "Ừ. Bảy mươi năm rồi, tao mới nghe."
+BBC-014 trung | BO.vui.dua@-.4 =140@.4,-.2/.1*1.6^tinh | Giờ nhà tớ có lịch: mỗi tháng một ngày, cả nhà đổi dép cho nhau. Tháng này bố đi dép Mướp. *Bố ngủ hai mươi tiếng, liếm tay một lần.*
+# ket
+BBC-008 trung! | ME.hao.Đá_bóng@-.35 N27.vui.coi@.4 | Còn mẹ thì... hôm qua tớ thấy mẹ lén nhìn trước ngó sau, *rồi cố tình xỏ nhầm dép của Bi*. Chủ nhật có trận chung kết mà. ~BAT-155@5
+# chao
+BBC-018 can | BONG.cuoi.vay | Tối nay bạn nhìn thử đôi dép của mẹ xem, *mòn bên nào*. Rồi ôm mẹ một cái nhé. Bông chào bạn!

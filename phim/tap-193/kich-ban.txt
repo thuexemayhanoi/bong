@@ -1,0 +1,45 @@
+tieude: Đồng Hồ Kêu "Đứng Dậy!", Cả Phố Đứng Dậy! | Bông Đại Tỷ
+tap: 193
+do: BONG=005
+mota: Đồng hồ thông minh của bố nhắc "Đứng dậy đi!" là ai ở gần cũng đứng bật dậy theo. Đang ăn phở, đang cắt tóc, đang chờ khám răng... Một tiếng một lần, cả phố đứng lên ngồi xuống như đồng diễn.
+tukhoa: đồng hồ thông minh, nhắc đứng dậy, ngồi lâu, sức khỏe văn phòng, công nghệ, chuyện hài hước, tập thể dục
+ghim: Bạn ngồi xem từ nãy tới giờ lâu chưa? Đứng dậy vươn vai cái nào! ⌚
+bia: ĐỨNG DẬY!/CẢ PHỐ ĐỨNG!
+bia_canh: 1
+# mo
+BBC-026 rong! | =538@0,-.3/.7*1.2^lo^run^tinh N22.ha.giat@-.9 BO.nguong.gio@-.4 N24.ha.giat@.4 N40.ha.giat@.9 | "*ĐỨNG DẬY!*" Cả quán phở đứng dậy. Mười hai người, mười hai cái thìa đang tới miệng. Sợi phở vẫn còn lủng lẳng. Không ai hiểu vì sao. ~BAT-205@.2 !!ĐỨNG DẬY!
+ can | BO.nguong.che | Chỉ có bố tớ là hiểu. *Tại cái đồng hồ của bố.* Bố từ từ giấu cổ tay xuống gầm bàn, huýt sáo, nhìn lên quạt trần.
+# vd
+BBC-070 trung | BO.hao.gio@-.4 N72.nghi.nghieng@.4 | Bố đi khám, bác sĩ dặn ngồi nhiều quá không tốt. Thế là bố mua cái đồng hồ, *cứ một tiếng nó nhắc đứng dậy vận động*. Tốt quá còn gì!
+ trung! | =538@.35,-.1*1.4^run^tinh BO.ha.giat@-.4 | Đúng chín giờ. "Đứng dậy!" Bố đứng. *Cả phòng cũng đứng.* Chị kế toán đứng. Anh bảo vệ đứng. Sếp đang ngủ gật cũng đứng, mắt vẫn nhắm. ~BAT-205@.3
+ can | N72.ha | Sếp mở mắt, thấy cả phòng đang đứng nghiêm nhìn mình. Sếp cảm động lắm. *Sếp tưởng hôm nay là sinh nhật sếp.*
+# rac
+BBC-047 trung! | N24.ha.giat@.4 N42.roi.giat@-.4 =538@0,-.6/.5*1 | Lên xe buýt, chưa ai kịp ngồi cho ấm chỗ. "Đứng dậy!" Cả xe đứng. "Ngồi xuống!" Cả xe ngồi. *Bác tài hỏi hôm nay có đoàn đồng diễn à.*
+BBC-029 trung! | N26.so.gai@.4 N92.khoc.giat@-.4 | Tới tiệm tóc. Bác thợ đang cạo gáy cho khách, tay đưa rất êm. "Đứng dậy!" *Xoẹt.* Giờ khách có một con đường mòn, chạy thẳng lên đỉnh đầu. ~BAT-205@4
+BBC-005 trung | HT.nghi.gio@.4 =538@-.35,-.2*1.2^run^tinh | Hôm bố đi họp phụ huynh, thầy hiệu trưởng hỏi: "Có ai xung phong *đóng góp quỹ* không ạ?" Mười giờ đúng. "Đứng dậy!" Ba trăm người đứng dậy. ~BAT-205@5
+ can | HT.khoc | Thầy hiệu trưởng lau nước mắt: "Ba mươi năm làm nghề, *tôi chưa từng thấy tinh thần nào như thế này*."
+BBC-030 trung | ONG.roi.giat@-.4 ONGN.ha@.4 =266@0,.4*1.3 | Hai ông đang đánh cờ ở công viên. Ông ngoại sắp chiếu tướng. "Đứng dậy!" Cả bàn cờ cũng đứng, *quân tượng còn vươn vai*. Ván ấy hòa.
+BBC-001 trung! | THAY.ha.giat@.4 DUY.roi.giat@-.4 | Bố ghé trường đưa tớ cái áo mưa. "Đứng dậy!" Cả lớp đứng dậy chào. Thầy Nghiêm cúi chào lại. *Ngồi xuống, đứng lên, chào nhau bốn lượt mới xong.*
+BBC-083 trung! | N86.ha.gio@.4 TEO.cuoi.giat@-.4 | Tèo đang nằm chờ nhổ răng, run cầm cập. "Đứng dậy!" Tèo bật dậy, chạy một mạch về nhà. *Cái răng tự rụng dọc đường.* Tèo cảm ơn bố tớ mãi.
+# nguy
+BBC-014 trung | BO.meu.keo@-.4 =538@.4,-.1*1.4^run^tinh | Bố tháo ra không được. Khóa nó kẹt. Bố tắt, nó không tắt: "*Bạn mới đứng có bốn lần. Tôi lo cho bạn lắm.*" Nó lo thật, giọng nó run run.
+BBC-016 trung! toi=.45 | BO:ngu.so.giat@-.35 ME:ngu.gian.giat@.4 =538@0,-.6/.7*1 | Ba giờ sáng. "*ĐỨNG DẬY!*" Cả nhà bật dậy. Bà Bảy bật dậy. Cả ngõ đứng bên giường, trong bóng tối, *không ai biết đứng để làm gì*. ~BAT-205@.3 !!3 GIỜ SÁNG!
+ trung toi=.45 | %1@-.35,.1*1.6^run^tinh ONG:ngu.ha.giat@.35 | Con Mướp đứng dậy, dựng lông. Con Tương đứng dậy, sủa cái tủ. *Ông nội đứng dậy, chào cờ luôn cho chắc.*
+BBC-022 rong toi=.35 | N96:ngu.gian.hong@-.9 N75:ngu.gian.hong@-.4 N117:ngu.gian@.1 N76:ngu.gian.hong@.55 BO:ngu.nguong@1.05 | Sáng ra, cả xóm đứng trước cửa nhà tớ. Mắt thâm quầng. *Lần này họ tự đứng, không cần ai nhắc.* Bố thò đầu ra, thụt vào.
+# buon
+BBC-014 trung | BO.meu.ngoi@-.35 BONG.long.nghieng@.4 | Bố ngồi thừ ra: "Bố chỉ muốn khỏe để *còn cõng được Bi thêm vài năm nữa* thôi mà. Ai ngờ làm phiền cả phố."
+# nghi
+BBC-014 can | BONG.suy | Tớ nhìn cái đồng hồ. Nó đang vẽ một trái tim nhỏ xíu, đếm nhịp tim của bố. *Nó có ác ý gì đâu.* Nó chỉ nhắc không đúng chỗ, không đúng lúc.
+ can | BONG.long.gio | Mà khoan. Một tiếng, cả phố đứng dậy cùng một lúc. Vậy thì... *đứng dậy rồi làm gì tiếp*? Từ nãy đã ai trả lời câu đó đâu! !!ĐỨNG RỒI LÀM GÌ?
+# giai
+BBC-023 trung | BONG.vui.noi@-.4 =538@.4,-.1*1.4^nhay^tinh | Tớ thương lượng với cái đồng hồ: ban đêm ngủ, giờ ăn nghỉ, giờ cắt tóc miễn. *Mỗi ngày chỉ hô đúng một lần, năm giờ chiều.* Nó gật cái rụp.
+BBC-034 rong! | N117.cuoi.nhao@-.95 N96.cuoi.Múa_nhịp_đơn@-.5 BO.cuoi.nhao@0 N75.cuoi.Múa_nhịp_đơn@.5 ONG.cuoi.nhao@.95 *79 | Năm giờ. "Đứng dậy!" Cả phố đứng dậy, ùa ra sân. Bác tổ trưởng mở nhạc. *Vươn vai! Cúi người! Lắc hông!* Bà Bảy lắc hăng nhất. ~BAT-205@.3 ~BAT-174@3:-6
+ trung | N75.vui.Bắt_tay@-.35 N76.vui@.35 | Lạ lắm nhé. Người ta ở cạnh nhau mười năm, *tới lúc cùng đứng dậy mới biết mặt nhau*. Bác Ba hóa ra cao hơn bác Tư nửa cái đầu.
+BBC-018 rong | BO.cuoi.Cõng@-.2 COM.cuoi.nhao@.5 TEO.cuoi.Đá_cầu@.95 BONG.cuoi.nhao@-.85 | Ba tháng sau, bụng bố xẹp đi một lỗ thắt lưng. Bố cõng Bi chạy ba vòng sân, *không thở dốc*. Bi trên lưng làm phi công. ~BAT-065@4
+ can | BO.long | Bố vỗ vỗ cái đồng hồ: "Cảm ơn mày. *Lần sau nhắc nhỏ thôi nhé.*" Nó hiện lên một cái mặt cười. ~BAT-184@4
+# lat
+BBC-014 trung | ONG.hao.gio@-.35 =254@.4,.1*1.5^tinh | Ông nội thì không cần đồng hồ. Cứ mỗi lần ông đứng dậy khỏi ghế, cả nhà nghe thấy tiếng *rắc rắc rắc*. Đủ to cho hai tầng cùng tỉnh.
+# ket
+BBC-017 trung! | BI.hao.Trùm_chăn@-.35 =538@.4,-.1*1.3^run^tinh | Bi đeo trộm cái đồng hồ, chỉnh lại lời nhắc. Tám giờ tối, giờ rửa bát, nó hô vang nhà: "*Nằm xuống! Tôi lo cho bạn lắm!*" ~BAT-062@6
+# chao
+BBC-023 can | BONG.cuoi.vay | Nào, xem hết tập này rồi thì... *đứng dậy! Vươn vai! Uống nước!* Giỏi lắm. Bông chào bạn!

@@ -1,0 +1,42 @@
+tieude: Bi Bóc Vạch Kẻ Đường Như Bóc Băng Dính! | Bông Đại Tỷ
+tap: 195
+do: BONG=091
+mota: Vạch kẻ đường ở phố Bông là... băng dính, bóc được! Bi bóc thử một góc, và nó cứ thế bong ra, dài mãi, dài mãi. Cả thành phố không còn vạch nào, xe cộ không biết đi đâu. Dán lại kiểu gì bây giờ?
+tukhoa: vạch kẻ đường, vạch sang đường, an toàn giao thông, băng dính, phố xá, trẻ em qua đường, chuyện hài hước
+ghim: Đường bạn đi học có vạch sang đường không? 🚸
+bia: BÓC MẤT/VẠCH KẺ ĐƯỜNG!
+bia_canh: 1
+# mo
+BBC-023 trung! | BI.hao.keo@-.4 =541@.35,-.1*1.4^tinh | *Xoạttttt!* Bạn nghe tiếng này sướng tai chưa? Tiếng bóc băng dính đấy. Có điều cái Bi đang bóc không phải băng dính. *Là vạch kẻ đường.* ~BAT-045@.3 !!BÓC MẤT ĐƯỜNG!
+ can | BONG.ha.gio | Tớ xin nói rõ: đây là đoạn ngõ cấm xe, có bác tổ trưởng đứng canh. *Lòng đường thì không phải chỗ chơi đâu nhé.* Rồi, kể tiếp.
+# vd
+BBC-023 trung | BI.nghi.cui@-.35 N117.vui.gat@.4 | Bi ngồi xổm buộc dây giày, thấy một góc vạch trắng hơi vênh lên. Bạn biết cảm giác đấy mà. *Cái góc vênh. Nó gọi tên mình.* Bi đưa móng tay ra...
+ rong! | BI.cuoi.keo@-.5 =541@.4,-.2*1.5^xoay=2^tinh | Bong ra thật! Trắng tinh, dẻo, dính nhẹ, kêu xoạt xoạt. Bi cuộn lại như cuộn len. Bi bóc hết ngõ. *Bi không dừng được.* ~BAT-045@.3 ~BAT-045@3
+BBC-129 rong | COM.vui.keo@-.8 TEO.cuoi.keo@-.3 DUY.vui.dt@.25 =541@.8,-.2*1.4^tinh | Vạch nối vạch, phố nối phố. Mỗi cái kéo là *một con đường biến mất ở đầu bên kia*. Lúc tụi tớ ngẩng lên thì cuộn băng đã to bằng cái nhà tắm.
+# rac
+BBC-129 rong! | N124.roi.gai@0 N24.roi.gio@-.85 N40.roi@-.4 N30.roi.gai@.45 N128.nghi@.95 | Đường không còn vạch thì chuyện gì xảy ra? *Xe không biết mình ở bên nào.* Bác tài nhường chú xe ôm. Chú xe ôm nhường bác tài. Nhường tới trưa. ~BAT-181@4
+BBC-023 trung | N132.meu.gio@-.35 N125@.4,-.1*1.5 | Bà cụ đứng bên này đường, không biết sang chỗ nào. Bác rùa cũng đứng. *Bác rùa bảo bác không vội*, nhưng mà mọi khi có vạch bác vẫn thấy yên tâm hơn.
+BBC-008 trung! | N14.roi.Đá_bóng@-.4 N27.roi.coi@.4 | Băng dính trên phố nối luôn vào sân bóng. Hết vạch biên! Hết vòng cấm! Bóng bay ra tới tận chợ *mà trọng tài vẫn bảo: "Chưa ra ngoài."*
+BBC-009 trung | DUY.khoc.gai@-.4 COM.meu@.4 | Sân cầu lông mất vạch. Sân trường mất ô lò cò. *Cái thước kẻ của Duy cũng tự dưng trơn tuột*, không còn vạch nào. Duy ôm thước, ngồi xuống.
+BBC-131 trung | N127.roi.gio@.4 =246@-.4,.1*1.5^tinh | Bãi gửi xe thì khỏi bàn. Không còn ô. Ô tô đỗ chéo, xe máy đỗ ngang, *có cái xe đạp đỗ luôn trên nóc*. Cô trông xe bán vé theo cảm hứng.
+BBC-093 trung | BO.khoc.nghieng@0 | Ghê nhất là ngựa vằn trong sở thú... thành ngựa trắng. Còn cái áo kẻ của bố, *sáng ra thành áo trơn*. Bố đứng trước gương, cảm thấy mất một phần con người mình.
+# nguy
+BBC-023 trung! | N27.gian.gio@.4 BI.so.Nấp_sau_đồ_vật@-.4 | Chú trật tự cầm còi đi tìm: "Ai? *Ai cầm cái thành phố của tôi?*" Cuộn băng thì to quá, giấu sau lưng Bi không vừa. Nó thò ra bốn phía. !!LỘ RỒI!
+BBC-129 trung! | =541@0,-.4*1.8^run^tinh | Mà nó lại đang lăn. Tụi tớ để nó đầu dốc. *Nó bắt đầu lăn xuống*, vừa lăn vừa bóc nốt những vạch còn sót. ~BAT-070@.3
+ can! | BI.khoc | Bi mếu máo: "Em chỉ bóc có một tí. Em định dừng rồi. *Mà nó cứ... một tí nữa, một tí nữa.*" Tớ biết. Tớ bóc sơn móng tay cũng thế.
+# nghi
+ trung | BONG.so.keo@-.4 TEO.so.keo@.4 | Bốn đứa ghì lại. Giày trượt ken két. *Cuộn băng dừng đúng trước mũi giày chú trật tự.* Chú nhìn nó. Chú nhìn Bi. Bi tắt nụ cười.
+BBC-023 trung | BONG.suy@-.4 =541@.4,-.1*1.4^tinh | Tớ sờ thử mặt dưới. Vẫn còn dính. Băng dính mà! *Bóc ra được thì dán lại được chứ!* Có điều... dán vào đâu? Đường nào cũng trơn thui như nhau.
+ trung | N132.long.gio@.4 BONG.long@-.4 | Bà cụ giơ gậy lên: "Bà nhớ này. Chỗ sang đường ở ngay trước cổng trường. *Sáu mươi năm bà dắt cháu qua đấy mà.*" !!HỎI NGƯỜI NHỚ!
+# giai
+BBC-129 rong | N27.vui.coi@0 BONG.vui.gio@-.45 N24.vui.gat@.45 BI.vui.keo@-.95 N117.vui.gio@.95 | Chú trật tự chặn hai đầu đường, dựng cọc hẳn hoi. Lúc ấy tụi tớ mới được xuống. *Ai nhớ đoạn nào thì chỉ đoạn ấy.* Bác tài nhớ làn xe. Chú xe ôm nhớ khúc cua.
+ rong! | TEO.vui.cui@-.9 COM.vui.cui@-.35 DUY.vui.cui@.2 BI.vui.cui@.75 | Tụi tớ dán, vuốt cho hết bọt khí. Duy đo từng gang. Tới cổng trường, Bi tự tay dán, *thẳng tắp, tám vạch, không vạch nào lệch*. ~BAT-045@4
+ trung | N27.nghi.nghieng@.4 =554@-.35,-.1*1.3^nhay^tinh | Miếng cuối cùng thì không ai nhớ của đâu. Nó giơ tay xin nói: "*Em ở chỗ đường tàu ạ.*" Chú trật tự cảm ơn nó, đích thân đưa nó về.
+BBC-004 trung | BI.long.gio@-.32 N132.cuoi.di@.32 | Bi dắt bà cụ đi qua trước tiên. Xe dừng hết. Nhìn trái, nhìn phải, giơ tay. Bà bảo: "*Chắc chắn thế này thì bà đi thêm sáu mươi năm nữa.*" ~BAT-184@5
+BBC-023 can | BONG.long | Hóa ra mấy cái vạch trắng ấy không phải là sơn. *Nó là lời hứa của cả thành phố: chỗ này, mọi người chờ nhau.*
+# lat
+BBC-129 trung | N24.ha.gai@-.35 =237@.4,-.1*1.5^tinh | Có điều... ở góc cuối phố còn dư một đoạn. Tèo dán bừa. Giờ ở đó có một mũi tên chỉ thẳng *lên trời*. Bác tài nào tới đấy cũng dừng lại, ngắm mây một lúc.
+# ket
+BBC-014 trung! | %1@0,.1*1.8^tinh ME.gian.hong@.6 | Tối, Mướp về nhà, chân dính một vạch, đi tới đâu dán tới đó. Giờ từ phòng khách vào bếp nhà tớ có làn đường. *Bố đi nhầm làn, bị mẹ phạt rửa bát.* ~BAT-062@7
+# chao
+BBC-023 can | BONG.cuoi.vay | Sang đường nhớ đi đúng vạch, nhìn hai bên nhé. *Và đừng bóc.* Bông chào bạn! Xoạttt!

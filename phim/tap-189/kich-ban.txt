@@ -1,0 +1,45 @@
+tieude: Ai Dậy Sớm Nhất, Mặt Trời Mọc Ở Nhà Người Đó! | Bông Đại Tỷ
+tap: 189
+do: BONG=003
+mota: Ở phố Bông, Mặt Trời mọc ở cửa sổ nhà người dậy sớm nhất! Cả phố thi nhau đặt báo thức: năm giờ, bốn giờ, ba giờ... Ông nội dậy lúc ba giờ sáng, thế là Mặt Trời cũng phải lóp ngóp bò dậy theo.
+tukhoa: dậy sớm, mặt trời mọc, bình minh, báo thức, ngủ đủ giấc, ông nội, hàng xóm, chuyện hài hước
+ghim: Sáng nay bạn dậy lúc mấy giờ? Thú thật đi! ⏰
+bia: DẬY SỚM/ĐƯỢC MẶT TRỜI!
+bia_canh: 1
+# mo
+BBC-126 trung toi=.35 | =534@.35,-.3/.1*1.4^lo^tinh ONG:ngu.hao.hong@-.4 | "Bác ơi... mới ba giờ sáng." Mặt Trời nói, mắt nhắm tịt, mũ ngủ còn chưa bỏ. Ông nội chống nạnh: "*Mọc đi. Tôi dậy rồi.*" ~BAT-205@.2:-4 !!3 GIỜ SÁNG!
+ can toi=.2 | BONG.Ngái_ngủ.gio | Còn tớ thì chưa dậy. Bạn đang nói chuyện với một người *ngủ đứng*. Để tớ kể cho nghe vì sao phố tớ ra nông nỗi này.
+# vd
+BBC-016 trung | =349@.35,-.4/.1*1.2^lo^tinh BONG.ha.Ngáp_vươn_vai@-.4 | Sáng chủ nhật tuần trước, tớ tự nhiên tỉnh lúc năm rưỡi. Mở mắt ra, Mặt Trời đang ngồi ngay trên bậu cửa sổ phòng tớ: "*Chào cháu! Cháu dậy đầu tiên!*"
+BBC-022 trung | N75:ngu.roi.gai@-.4 N76:ngu.nghi.nghieng@.4 | Nắng vàng óng, chỉ có ở nhà tớ. Nhà bác Ba bên cạnh *vẫn tối om tới tám giờ*. Bác tưởng mình hỏng mắt. Bác đi khám luôn.
+BBC-018 rong | ME.cuoi.gio@-.8 BO.vui.Ngáp_vươn_vai@-.3 BA.cuoi@.25 BI.cuoi.nhao@.8 *7 | Nhà tớ được phơi chăn trước, cây nhà tớ nở hoa trước, *gà nhà tớ đẻ trước*. Mẹ hát cả buổi. Tớ kể chuyện này cho Cốm. Tớ không nên kể.
+# rac
+BBC-023 rong toi=.3 | COM:ngu.hao.dt@-.9 N96:ngu.hao.gio@-.45 N117:ngu.hao.gio@0 TEO:ngu.Ngái_ngủ@.45 N21:ngu.hao@.9 | Sáng hôm sau, bốn rưỡi, cả phố sáng đèn. Nhà Cốm được nắng. Hôm sau nữa, bốn giờ, nhà bà Bảy. *Hôm sau nữa, ba rưỡi, bác tổ trưởng.* ~BAT-205@.3:-4
+BBC-050 trung | TEO.Ngái_ngủ.Ngủ_gật@-.4 THAY.Ngái_ngủ.Ngủ_gật@.4 | Tới lớp thì thầy trò cùng gục. Thầy Nghiêm viết bảng được nửa chữ A thì *trán tựa luôn vào bảng*. Cả lớp không ai đánh thức ai. ~BAT-095@4:-8
+BBC-025 trung | N21.Ngái_ngủ.dua@.4 ME.Ngái_ngủ@-.4 | Ngoài chợ, cô bán rau cân cho mẹ một cân... *cái cân*. Mẹ trả tiền bằng chìa khóa nhà. Hai người cảm ơn nhau rất lịch sự.
+BBC-020 trung | %9@.4,-.1*1.6^tinh BI.roi.nghieng@-.4 | Con gà trống phố bên tự ái, dọn đi. Con gà mái nhà tớ thì rối, đẻ trứng lúc nửa đêm, *gáy lúc giữa trưa*. Tương thì sủa Mặt Trời. ~BAT-083@5
+BBC-014 trung toi=.4 | ONG:ngu.hao.cat@-.35 =310@.4,.1*1.5^tinh | Rồi ông nội tham chiến. Ông bảo: "Tuổi này thì cần gì báo thức." Mười giờ đi nằm, *ba giờ ông dậy*. Không ai địch nổi. Nhà tớ lại thắng.
+BBC-047 trung | N24.Ngái_ngủ.Ngủ_gật@.4 N42.Ngái_ngủ.Ngáp_vươn_vai@-.4 | Bác tài xe buýt lái qua cả bến cuối. Không ai nhắc bác. Vì *cả xe cũng đang ngủ*, dựa vào vai nhau thành một hàng domino.
+BBC-126 trung toi=.35 | =534@0,-.4/.1*1.6^lo^run^tinh | Có mỗi Mặt Trời là khổ. Ba giờ sáng nó lết lên, *đụng vào cột ăng ten*, mọc lệch, phải xuống mọc lại. Quầng mắt nó tím bầm.
+# nguy
+BBC-004 trung! toi=0>.4 | =534@.3,-.5/.5*1.3^lo^tinh BONG:truong.ha.gio@-.5 | Trưa thứ sáu, đang giờ thể dục, trời tự nhiên tối sầm. Tớ nhìn lên. *Mặt Trời ngủ gật.* Nó gục xuống ngay giữa trưa, ngáy khe khẽ. ~BAT-095@.3:-6 !!NGỦ GẬT RỒI!
+BBC-023 rong toi=.45 | N75.so.gio@-.85 N40.roi@-.3 N24.gian@.3 N96.so.lui@.85 | Xe bật đèn. Hoa cụp lại. Chim bay về tổ lúc mười hai giờ. Bác tổ trưởng gọi loa: "*Đề nghị bà con bình tĩnh! Trời sẽ sáng... khi nào trời dậy!*" ~BAT-174@.3:-6
+BBC-004 trung toi=.4 | THAY.meu.nghieng@.4 BONG:truong.meu@-.4 | Thầy Nghiêm kiễng chân sờ thử: "Nó sốt nhẹ. *Thiếu ngủ sáu hôm rồi còn gì.*" Mặt Trời nói mơ: "Dạ cháu mọc ngay đây ạ... năm phút nữa thôi ạ..."
+# buon
+BBC-004 can toi=.4 | BONG:truong.long | Tớ nghe quen lắm. *Năm phút nữa thôi.* Câu đó sáng nào tớ chẳng nói. Mà mẹ vẫn cho tớ thêm năm phút. Còn nó thì... chưa ai cho bao giờ.
+ trung toi=.4 | COM.long.gio@-.35 =534@.35,-.4/.2*1.2^lo^tinh | Cốm cởi áo khoác, đắp lên cho nó. Áo bé xíu, che được mỗi cái má. *Vậy mà nó thở đều hẳn ra.*
+# nghi
+BBC-023 trung toi=.4 | BONG:truong.suy@-.4 N96.nguong@.4 | Tớ hỏi bà Bảy: "Bà dậy sớm thế để làm gì ạ?" Bà nghĩ mãi: "Để... phơi cái khăn." Tớ hỏi bác Ba. Bác bảo: "*Để hơn nhà bà Bảy.*"
+ can toi=.4 | BONG:truong.long.gio | Hóa ra chẳng ai cần nắng sớm đến thế. *Người ta chỉ không muốn nắng tới nhà bên trước thôi.* !!RA LÀ THẾ!
+# giai
+BBC-034 rong toi=.35 | N117.vui.gio@0 N96.nghi@-.9 N75.nghi@-.45,-.3 COM.vui.gat@.45,-.3 ONG.meu.gai@.95 | Tối đó cả phố họp ngoài sân. Tớ đề nghị: chia lịch. Thứ hai mọc nhà Cốm, thứ ba nhà bà Bảy, thứ tư nhà bác Ba... *Và luôn luôn là sáu giờ sáng.*
+ trung toi=.35 | BI.vui.gio@-.4 N117.vui.gat@.4 | Bi giơ tay: "Thế chủ nhật?" Mọi người nhìn nhau. Rồi bác tổ trưởng viết vào lịch, chữ to nhất: "*Chủ nhật: cho nó ngủ đến bảy giờ.*" ~BAT-184@6
+BBC-126 trung | =349@0,-.4/.2*1.5^lo^nhay^tinh | Sáng thứ hai, sáu giờ đúng, Mặt Trời mọc. Má hồng, mắt sáng, *mũ ngủ đã giặt và cất*. Nắng của nó hôm ấy thơm như bánh mới ra lò. ~BAT-117@3
+BBC-022 rong | COM.cuoi.vay@-.85 ME.cuoi.dua@-.3 N96.cuoi.dua@.25 N75.cuoi@.8 *7 | Nhà nào có nắng thì gọi nhà bên sang phơi nhờ. Chăn bác Ba treo trên dây nhà bà Bảy. *Hai người còn mời nhau ấm trà.* Lần đầu từ hồi có phố.
+ can | BONG.long | Tớ thấy nắng nhà mình hay nắng nhà người ta *thì nó cũng ấm y như nhau*.
+# lat
+BBC-126 trung toi=.35 | ONG:ngu.nguong.ngoi@-.4 %1@.35,.1*1.4^tinh | Chỉ có ông nội là vẫn dậy lúc ba giờ. Quen rồi. Ông ngồi hiên, uống trà, không gọi ai. *Mặt Trăng ghé xuống, chơi với ông ván cờ.*
+# ket
+BBC-017 trung! | BI:ngu.hao.Trùm_chăn@-.35 ME.gian.hong@.4 | Sáng thứ hai, tới lượt nhà tớ. Mẹ gọi Bi dậy. Bi ló đầu ra: "Mẹ ơi, *hôm nay con nhường Mặt Trời ngủ thêm*. Con là người tốt." ~BAT-062@6
+# chao
+BBC-016 can | BONG.cuoi.vay | Tối nay ngủ sớm, mai dậy vừa đủ nhé. *Không cần hơn ai đâu.* Bông chào bạn! Khò...

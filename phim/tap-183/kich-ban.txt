@@ -1,0 +1,47 @@
+tieude: Gương Nhà Tớ Soi Chậm 5 Giây! | Bông Đại Tỷ
+tap: 183
+do: BONG=031
+mota: Bạn giơ tay, năm giây sau cái gương mới giơ tay theo! Gương nhà Bông bị chậm, và nó làm lộ hết những chuyện vừa xảy ra trong nhà. Cho tới hôm Bông nhìn thấy trong gương một nụ cười của năm giây trước...
+tukhoa: gương soi, gương chậm, soi gương, chuyện gia đình hài hước, nụ cười, chụp ảnh gia đình
+ghim: Năm giây trước bạn đang làm gì? Cười chưa? 🪞
+bia: GƯƠNG CHẬM/5 GIÂY!
+bia_canh: 1
+# mo
+BBC-014 trung | =524@.35,-.3*1.05^tinh BONG.nghi.vay@-.4 | Tớ vẫy tay. Cái gương không vẫy. Một. Hai. Ba. Bốn. Năm. *Giờ nó mới vẫy.* Mà lúc này tớ đang ngoáy mũi rồi! ~BAT-086@4 !!CHẬM 5 GIÂY!
+ can | BONG.nguong.che | Năm giây nữa là nó chiếu cái đoạn ngoáy mũi. Tớ không đứng đây nữa đâu. *Bạn cũng đừng xem.*
+# vd
+BBC-133 trung | N129.vui.gio@.4 BO.hao.nghieng@-.4 | Bố mua cái gương ở chợ đêm, giá rẻ một nửa. Người bán nói thật: "*Nó hơi chậm hiểu.*" Bố bảo không sao, bố cũng thế.
+BBC-014 trung | =524@.35,-.3*1.05^tinh BO.hao.Khoanh_tay_hờn_dỗi@-.4 | Bố treo lên, đứng tạo dáng. Gương trống trơn. Bố ghé sát nhìn. Rồi bố bỏ đi. *Năm giây sau, trong gương có bố, tạo dáng, một mình.*
+ can | ONG.cuoi.gio | Ông nội chạy vụt qua gương, quay đầu lại xem. Chưa thấy ai! Ông khoái chí: "Đấy! *Ông nhanh hơn cả cái bóng của ông!*" Bảy mươi tuổi, ông tự phá kỷ lục.
+# rac
+BBC-014 trung! | ME.nghi.hong@.4 BI.nguong@-.4 | Rồi rắc rối bắt đầu. Mẹ hỏi ai ăn cái bánh trên bàn. Bi lắc đầu, chùi mép. Mẹ không nói gì. *Mẹ quay sang nhìn gương, và chờ.*
+ trung | =524@0,-.3*1.1^tinh BI.hao.Ăn_bằng_đũa@.02,-.75 | Ba. Bốn. Năm. Trong gương, Bi đang nhai. Nhai rất nhiệt tình. Lại còn *vái cái gương một cái*. ~BAT-062@5 !!LỘ RỒI!
+BBC-014 trung | BO.nguong.Đi_rón_rén@-.4 ME.gian.hong@.4 | Tối, bố rón rén về muộn, cởi giày, lên giường, ngáy. Mẹ đi ngang gương. Bố trong gương *vừa mới mở cửa*. Bố nằm trên giường toát mồ hôi.
+BBC-014 trung | BA.vui.hong@-.4 =524@.4,-.3*1^tinh | Bà nội thì tập múa quạt. Bà múa xong, ngồi xuống uống nước, *xem lại chính mình như xem ti vi*. Bà chấm: tám điểm, tay hơi cứng.
+BBC-093 trung | BONG.roi.Vò_đầu_bứt_tóc@0 | Tớ chải đầu trước gương. Chải trái, nó chưa chải. Đợi nó chải, tớ lại chải phải. Tới trường, đầu tớ có *hai mái rẽ ngược nhau*.
+BBC-014 trung | %1@-.35,.1*1.7^tinh =524@.4,-.3*1 | Mướp thì mê lắm. Nó gầm gừ với con mèo trong gương. Con kia không gầm. Nó bỏ đi. Con kia gầm. *Nó quay lại, con kia đã bỏ đi.* Nó thức cả đêm. ~BAT-080@7
+BBC-014 rong | N117.ha.nghieng@-.8 N75.cuoi.chi@-.3 =524@.3,-.5*1 N96.nguong.che@.9 | Hàng xóm sang chơi, ai cũng muốn thử. Bà Bảy vừa chê cái rèm nhà tớ xong thì mẹ bê nước lên. Bà cười. *Gương thì đang bĩu môi.*
+# nguy
+BBC-014 trung! | BO.gian.gio@-.4 ME.gian.hong@.4 | Hôm chủ nhật, cả nhà cãi nhau. Chuyện bé xíu thôi, ai quên tắt bình nóng lạnh. *Câu này gọi câu kia.* Mặt ai cũng đỏ bừng. ~BAT-174@5:-4
+ rong | BO.gian.Quay_lưng_bỏ_đi@-.9 ME.gian.Quay_lưng_bỏ_đi@.9 BONG.meu@-.3 BI.khoc@.3 | Bố ra ban công. Mẹ vào bếp. Ông bà về phòng, đóng cửa. *Cạch.* Phòng khách còn mỗi hai chị em, với cái tivi đang tự cười.
+ can | BI.khoc | Bi hỏi: "Chị ơi, *nhà mình hết vui rồi à*?" Tớ định nói không. Mà tớ không chắc.
+# buon
+BBC-014 trung | =524@.35,-.3*1.05^tinh BONG.meu@-.4 | Tớ quay đi, đúng lúc nhìn vào gương. Trong gương, *cả nhà vẫn đang ngồi với nhau*. Bố đang gắp cho mẹ. Ông đang cười hở cả lợi. ~BAT-184@4
+ can | BONG.meu | Rồi năm giây trôi hết. Từng người một trong gương đứng dậy, *quay lưng, đi khỏi khung*. Còn lại cái ghế. Còn lại tớ.
+# nghi
+BBC-014 can | BONG.long | Mới năm giây thôi. Năm giây trước khi câu cãi nhau đầu tiên bật ra, *nhà tớ vui đến thế cơ mà*. Nó có đi đâu đâu.
+ can | BONG.suy.gio | Mà nếu gương chiếu năm giây trước... thì năm giây nữa, nó sẽ chiếu bây giờ. Vậy thì *bây giờ phải có gì cho nó chiếu chứ*! !!5 GIÂY NỮA!
+# giai
+BBC-014 trung! | BONG.vui.Gọi_loa_tay@-.35 BI.vui.nhao@.35 | "Cả nhà ơi! Ra đây! *Cái gương nó bảo chụp ảnh! Năm giây thôi!*" Bi đi gõ từng cửa, kéo từng người. ~BAT-174@.3:-6
+BBC-063 rong | BO.nghi.Khoanh_tay_hờn_dỗi@-.9 ME.nghi.Khoanh_tay_hờn_dỗi@.9 ONG.nghi@-.35,-.3 BA.nghi@.35,-.3 BONG.vui.gio@0 | Mọi người đứng thành hàng, mặt vẫn hầm hầm. Bố nhìn trần. Mẹ nhìn sàn. Tớ đếm: "Năm giây nữa nó mới soi. *Ai cười trước thì cười đi!*"
+ trung! | ONG.cuoi.Xoa_đầu@-.35 =158@.35,.2/.5*2^tinh | Năm. Ông nội định cười, răng giả rơi bộp xuống đất. Bốn. Mướp tha răng chạy. Ba. *Bố với mẹ cùng đuổi theo con mèo.* ~BAT-026@3
+ rong! | BO.cuoi.Ôm_bụng_cười_lăn@-.8 ME.cuoi.vo@-.2 ONG.cuoi.che@.35 BI.cuoi.nhao@.85 %1@1.1,.3*1.1 | Hai. Bố trượt chân, ôm luôn mẹ. Một. *Cả nhà lăn ra cười.* Không ai còn nhớ bình nóng lạnh ở đâu nữa. ~BAT-065@3
+BBC-014 rong | =524@0,-.4*1.2 BO.cuoi@-.18,-1 ME.cuoi@.18,-1 BI.cuoi.nhao@0,-.9 | Và rồi, trong gương, cả nhà tớ bắt đầu cười. Đúng lúc ngoài này vừa cười xong. *Thế là được cười hai lần.* ~BAT-184@5
+ can | BONG.long | Gương chậm thì có cái hay của nó. *Nó giữ hộ mình thêm được năm giây.*
+ trung | ONG.nguong.dua@.4 BO.cuoi.gat@-.4 | Hỏi ra thì người quên tắt bình nóng lạnh là... ông nội. Ông thú nhận xong còn dặn thêm: "*Nhưng mà ông quên nhanh hơn cái gương.*" Hòa cả làng.
+# lat
+BBC-014 trung | BO.nguong.gai@-.4 ME.vui.nghieng@.4 | Từ đó mỗi lần sắp cãi nhau, bố lại nhìn gương, đếm tới năm. Đếm xong thì... *quên mất định nói gì rồi*. Mẹ bảo cái gương đáng tiền nhất nhà.
+# ket
+BBC-017 trung! | BI.hao.nhao@-.35 =524@.4,-.3*.95^tinh | Bi đứng trước gương, thè lưỡi, rồi chạy vụt đi. Mẹ đi tới. Năm giây sau, *mẹ được cái gương thè lưỡi vào mặt*. ~BAT-062@6
+# chao
+BBC-014 can | BONG.cuoi.vay | Năm, bốn, ba, hai, một... Cười đi nào! *Để lát nữa còn có cái mà xem.* Bông chào bạn!

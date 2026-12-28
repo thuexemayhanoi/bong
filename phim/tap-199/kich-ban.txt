@@ -1,0 +1,44 @@
+tieude: Chạy Bộ Trên Vành Đai Sao Thổ! | Bông Đại Tỷ
+tap: 199
+do: BONG=017
+mota: Lớp Bông được mời đi chạy bộ trên vành đai Sao Thổ! Đường chạy đẹp nhất hệ Mặt Trời, làm bằng băng, rộng mênh mông, mà mỏng dính. Có điều một vòng dài quá, chạy mãi, chạy mãi không thấy vạch đích...
+tukhoa: sao thổ, vành đai sao thổ, hệ mặt trời, chạy bộ, vũ trụ, hành tinh, khoa học vui, thiên văn
+ghim: Nếu được chạy bộ trên một hành tinh, bạn chọn hành tinh nào? 🪐
+bia: CHẠY BỘ TRÊN/SAO THỔ!
+bia_canh: 1
+# mo
+BBC-167 trung | =547@0,-.4*1.7^tinh | Mời các vận động viên vào vị trí! Đường chạy hôm nay làm bằng băng, lấp lánh, *lơ lửng quanh một quả bóng khổng lồ*. Đừng nhìn xuống. Không có "xuống" đâu. ~BAT-032@.2 !!ĐƯỜNG CHẠY SAO THỔ!
+ can | BONG.vui.Chạy | Tớ đang khởi động đây. Một hai, một hai. *Mỗi bước của tớ bay xa bằng cái sân trường.* Còn dây giày thì cứ bay lên mặt.
+# vd
+BBC-165 trung | N165.vui.dua@.4 BONG.ha.nghieng@-.4 | Thứ hai, robot đưa thư mang tới một phong bì đóng băng: "Sao Thổ kính mời lớp 7A *dự giải chạy thường niên. Có nước uống miễn phí. Đá thì vô hạn.*"
+BBC-003 trung | BONG.vui.chi@-.4 =325@.4,-.1*1.4^tinh | Vành đai Sao Thổ là hàng tỉ mẩu băng và đá, bé như hạt cát, to như cái nhà. Nó rộng hàng trăm nghìn cây số, *mà nhiều chỗ chỉ dày chừng mười mét*! !!CHUYỆN CÓ THẬT!
+ can | BONG.vui | Mỏng như tờ giấy trải lên cả sân vận động. *Thế mà nó chở được cả lớp tớ, với bốn thùng bánh mì.*
+# rac
+BBC-167 rong | TEO:vutru.cuoi.Chạy@-.85 COM:vutru.vui.Chạy@-.35 DUY:vutru.nghi.dt@.15 MIT:vutru.cuoi.nhao@.6 THAY:vutru.vui.gio@1.05 | Đoàng! Xuất phát! Tèo phóng lên trước, vẫy tay: "Hẹn gặp lại ở vạch đích!" Duy bấm máy tính, *mặt từ từ trắng ra*. ~BAT-070@.3
+ trung | DUY:vutru.so.dt@-.35 BONG.nghi.nghieng@.4 | Duy bảo: "Bông ơi. Một vòng dài *hơn tám trăm nghìn cây số*. Chạy không nghỉ, không ngủ, mười cây một giờ thì... chín năm nữa mình về đích." !!CHÍN NĂM NỮA!
+ can! | BONG.ha | Chín năm? Lúc đó tớ hai mươi ba tuổi. Tớ tốt nghiệp ở giữa đường chạy à? *Mà tối nay nhà tớ có món cá kho.*
+BBC-167 trung | =547@.35,-.4*1.2^tinh COM:vutru.meu.gio@-.45 | May mà ở đây có luật lạ: đứng lên dải nào, *dải ấy tự chở mình đi một vòng, hết đúng một ngày*. Cốm đứng lên. Ghế không có. Nhà vệ sinh cũng không.
+BBC-167 trung | THAY:vutru.roi.gai@.4 TEO:vutru.meu.Uống_nước@-.4 | Dải trong thì chạy nhanh, dải ngoài thì chạy chậm. Tèo đứng một chân dải này, một chân dải kia. *Tèo từ từ xoạc ra.* Thầy Nghiêm phải kéo lại. ~BAT-062@6
+BBC-044 trung | N165.vui.dua@.4 MIT:vutru.cuoi.nhat@-.4 | Trạm nước uống giữa đường thì phát... nước đá. Nguyên cục. Muốn uống phải ngậm. *Mít ngậm một cục, nói ngọng cả tiếng đồng hồ.*
+BBC-045 rong | BONG.cuoi.vay@-.4 N58.vui.vay@.1 N38.vui.vay@.6 | Dọc đường có khán giả ngoài hành tinh đứng cổ vũ. Lần đầu qua, họ vỗ tay. Mười hai tiếng sau quay lại, *họ vẫn đang vỗ cùng một cái vỗ tay đó*.
+# nguy
+BBC-167 trung! | MIT:vutru.khoc.gio@-.4 =547@.4,-.4*1.2^tinh | Rồi Mít giơ tay: "Thưa thầy... em nhớ mẹ." Cả lớp quay nhìn Trái Đất. Nó là *một chấm xanh bé tí*, bé hơn đầu bút chì. ~BAT-184@6
+ can! | BONG.meu | Tớ cũng nhìn. Trong cái chấm ấy có nhà tớ, có con Mướp, có nồi cá kho. Mà tàu về chỉ đón ở vạch đích. *Vạch đích thì còn nửa vòng nữa.* !!CÒN NỬA VÒNG!
+ trung! toi=0>.35 | TEO:vutru.khoc.Ngồi_bệt_ôm_gối@-.4 COM:vutru.khoc@.4 | Ngày ở Sao Thổ ngắn lắm, hơn mười tiếng là hết. Trời tối sầm. Tèo ngồi thụp xuống: "*Giá mà cái vòng này bé thôi...*"
+# nghi
+ trung toi=.35 | THAY:vutru.long.Xoa_đầu@.35 MIT:vutru.khoc@-.3 | Thầy Nghiêm đeo cho Mít cái găng tay của thầy. Thầy bảo: "Thầy cũng nhớ nhà." Rồi thầy nói nhỏ hơn: "*Thầy quên tắt bếp nữa.*"
+BBC-167 can toi=.2 | BONG.suy | Bé thôi. Khoan. Cái vành đai này làm bằng gì? Toàn những mẩu băng bé tí *đứng cạnh nhau, nắm tay nhau*. Đâu có ai bắt nó phải to thế này.
+ trung | BONG.long.cui@-.4 =547@.35,-.3*1.3^tinh | Tớ cúi xuống hỏi Sao Thổ: "Bác ơi, *cho cháu mượn một vòng bé được không ạ?* Bé bằng cái sân trường cháu thôi." !!MƯỢN VÒNG BÉ!
+# giai
+BBC-167 trung! | =547@-.35,-.4*1.2^tinh =548@.45,-.1*1.3^nhay^tinh | Bác Sao Thổ cười rung cả vành: "Tưởng gì. Ta có cả nghìn cái." Bác gỡ ra một dải mỏng nhất, *buộc hai đầu lại*, đặt xuống trước mặt tớ. ~BAT-184@5
+BBC-167 rong! | TEO:vutru.cuoi.Chạy@-.9 COM:vutru.cuoi.Chạy@-.45 BONG.cuoi.Chạy@0 MIT:vutru.cuoi.Chạy@.45 DUY:vutru.cuoi.Chạy@.9 =548@0,-.6*2 *36 | Một vòng, hai mươi giây! Vạch đích ngay kia! Chạy một vòng, mười vòng, *vòng nào cũng được về nhất*. Tèo về nhất bốn lần liền. ~BAT-070@.3 ~BAT-072@4
+ trung | THAY:vutru.cuoi.vo@.4 N165.vui.dua@-.4 | Tàu đón đỗ xịch. Robot phát huy chương, làm bằng băng thật: "*Mang về nhanh kẻo chảy.*" Thầy Nghiêm đeo hẳn ba cái.
+ can | BONG.cuoi.gio | Bác Sao Thổ vẫy vành chào, cả một dải bụi băng lấp lánh bay theo. *Tính ra từ lúc mượn được vòng nhỏ, tụi tớ chỉ chạy hết có ba phút.*
+BBC-004 rong | ME.cuoi.vay@-.8 MIT.cuoi.Chạy@-.3 N47.cuoi.vay@.25 BONG.cuoi.gio@.8 | Tối đó, về tới cổng trường, Mít chạy ào vào lòng mẹ. Tấm huy chương đã chảy hết, *chỉ còn cái dây ướt*. Mít bảo vẫn đẹp nhất đời.
+BBC-160 can | BONG:ngu.long | Vòng to thì đẹp, để ngắm. *Còn vòng để chạy thì phải vừa chân mình, và kịp giờ cơm.*
+# lat
+BBC-018 trung | BI.cuoi.Nhảy_dây@-.35 =548@.4,-.1*1.2^nhay^tinh | Cái vòng nhỏ thì theo tớ về. Bi mang ra lắc hông. Lắc phát đầu tiên, *Bi bay lên nửa mét*. Bi lắc cả buổi chiều. ~BAT-155@5
+# ket
+BBC-014 trung! | =548@-.35,.1*1.1^nhay^tinh ONG.hao.gio@.4 | Ông nội cũng thử. Lắc đúng một cái. *Rắc.* Ông đứng nguyên tư thế ấy tới tối. Bà dán cao, hỏi: "Ông lên tới Sao Thổ chưa?" ~BAT-062@6
+# chao
+BBC-160 can | BONG:ngu.cuoi.vay | Tối nay nhìn lên trời nhé, *biết đâu có người đang chạy bộ trên đó*. Bông chào bạn!

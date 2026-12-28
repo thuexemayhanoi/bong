@@ -1,0 +1,44 @@
+tieude: Gọi Bánh Gối, Quán Bưng Ra Cái Gối Thật! | Bông Đại Tỷ
+tap: 194
+do: BONG=040
+mota: Ở cái quán lạ này, món ăn tên gì thì ra đúng cái đó! Bánh gối là cái gối, bánh bò là con bò, bánh tai heo... thì thôi khỏi nói. Cả nhà Bông đói meo mà không biết gọi món gì cho ăn được.
+tukhoa: bánh gối, bánh bò, tên món ăn việt nam, món ngon hà nội, quán ăn, cá tháng tư, chuyện hài hước
+ghim: Kể tên một món ăn mà nếu ra đồ thật thì bạn khóc luôn? 🥟
+bia: GỌI BÁNH GỐI/RA CÁI GỐI!
+bia_canh: 1
+# mo
+BBC-049 trung | BO.meu.Ăn_bằng_đũa@-.4 =539@.35,-.1*1.4^tinh | Bố tớ đang cắn một cái gối. Gối thật. Có vỏ, có ruột bông, có cả mùi nước xả vải. *Bố nhai được ba phút rồi.* ~BAT-062@5 !!BỐ ĂN CÁI GỐI!
+ can | BONG.nguong | Đừng cười bố tớ. Bố gọi đúng tên món đấy chứ. Bố gọi "*một bánh gối, nóng, chấm mắm chua ngọt*". Quán đưa cả bát mắm ra thật.
+# vd
+BBC-133 trung | N129.vui.gio@.4 BO.vui.nghieng@-.4 | Hôm đó là mồng một tháng tư. Cả nhà ra chợ đêm, thấy cái quán mới, biển ghi: "*Món nào ra món nấy. Nói là làm.*" Bố bảo: quán này được, giữ chữ tín!
+BBC-049 trung | N25.vui.dua@.4 BI.ha.lui@-.4 | Mở hàng là Bi. Bi gọi bánh bò. Chú đầu bếp gật đầu, vào bếp, một lát sau... *cộp cộp cộp cộp*. Bốn cái chân bước ra, có đuôi, đeo chuông.
+ trung! | =540@.35,-.2*1.4^tinh BI.ha.gio@-.45 | *Ụm bò.* Nó trắng muốt, xốp, thơm mùi nước cốt dừa. Nó ngồi xuống cạnh Bi, liếm Bi một cái. Bi hỏi khẽ: "Thế... *con có phải ăn nó không ạ*?" !!CON BÒ THẬT!
+# rac
+BBC-049 rong | ME.ha.giat@-.85 ONG.cuoi.nghieng@-.35 BA.nghi.hong@.2 TEO.hao.gio@.75 | Mẹ gọi bánh khoái. Bánh ra, *cả bàn cười không dừng được*, cười đau cả bụng, chẳng ai ăn được miếng nào. Đúng là khoái thật.
+BBC-049 trung | TEO.hao.Đấm_ngực_tự_hào@-.4 N25.nghi.gat@.4 | Tèo láu lắm. Tèo gọi "cơm bụi". Chú đầu bếp bưng ra một bát cơm trắng, rồi cẩn thận *rắc lên trên một nắm bụi*. Bụi gầm giường, loại lâu năm.
+BBC-015 trung | COM.so.lui@-.4 =374@.4,.1*1.4^tinh | Cốm nghĩ gọi rau cho lành. Cốm gọi rau má. Đĩa rau bưng ra, *hai má nó hồng hồng*, nó nhìn Cốm, nó thẹn. Cốm không nỡ gắp.
+BBC-049 trung! | ONG.ha.lui@-.35 =553@.35,-.1/.15*.85^run^tinh | Ông nội xua tay: "Để ông. Cho ông đĩa nem rán nóng hổi!" Nem ra thật. Ông mừng quá, cắn một miếng. *Nó... nóng tính.* Nó quát ông luôn. ~BAT-174@6:-4
+BBC-049 trung | ME.meu.nghieng@-.4 =022@.4,.1/.3*2.4^tinh | Mẹ thử lại: "Thôi, cho chị cái bánh cuốn." Bánh ra, cuốn lấy tay mẹ, *cuốn luôn cả cái khăn trải bàn*. Mẹ phải quay ngược mười hai vòng mới gỡ được.
+ can | BA.nguong.che | Bà nội thì định gọi "chè bà cốt". Bà nghĩ một lúc. Bà nhìn quanh quán. *Bà gấp thực đơn lại.* Có những thứ không nên thử buổi tối.
+BBC-049 rong | =539@-.85,-.1*1 =540@-.2,-.4*1.2 BO.meu.ngoi@.35 BI.meu.Ngồi_bệt_ôm_gối@.85 | Chín giờ. Trên bàn có một cái gối, một con bò, một đĩa rau biết thẹn, và nửa cân bụi. *Sáu cái bụng réo thành dàn hợp xướng.* ~BAT-062@6
+# nguy
+BBC-049 trung! | DUY.vui.gio@-.4 N25.vui.gat@.4 | Duy đẩy kính: "Theo tính toán, gọi món tên dài thì an toàn hơn." Rồi Duy hô thật to: "Cho cháu một đĩa... *bánh xèo Nhật Bản siêu to khổng lồ núi lửa phun trào*!"
+ can! | BONG.ha.Vò_đầu_bứt_tóc | Tớ nghe tới chữ "núi lửa" là tớ đã thấy có gì sai sai. Trong bếp có tiếng *ùng ục*. Sàn nhà ấm dần lên. !!NÚI LỬA Á?!
+BBC-049 rong! nghieng=0>8 | =465@0,-.6/.3*2^run^tinh DUY.so.Chạy@-.8 N25.so.gio@.85 *21 | Ầm! Cái bánh xèo to bằng cái mái nhà trồi lên khỏi bếp, xèo xèo, *phun giá đỗ lên tận trần*! Cả quán ôm bát chạy vòng quanh. ~BAT-154@.3
+BBC-049 trung | N25.khoc.gai@.4 BONG.long@-.4 | Chú đầu bếp ngồi phịch xuống, bột dính đầy mũ: "Tôi chỉ muốn làm *đúng ý khách* thôi mà. Từ hôm mở quán, chưa ai ăn hết được món nào..."
+# nghi
+BBC-049 can | BONG.suy | Đúng tên thì ra đúng thứ đó. Vậy cái mình cần là một món mà tên của nó... *chính là điều mình muốn*. Có món nào như thế không nhỉ?
+ trung | BA.long.nghieng@.4 BONG.long@-.4 | Bà nội cười: "Có chứ. Hồi bé, cả nhà hết gạo, *bà cố con vẫn nấu được một nồi mà ai cũng no*. Con gọi thử xem." Bà ghé tai tớ, nói tên món. !!GỌI ĐÚNG TÊN!
+# giai
+BBC-049 trung | BONG.vui.Gọi_loa_tay@-.4 N25.nghi.nghieng@.4 | Tớ đứng thẳng, gọi thật rõ: "Chú ơi, cho nhà cháu một nồi... *cháo hành nhà làm, cả nhà cùng ăn*." Chú đầu bếp ngẩng lên. Mắt chú sáng.
+BBC-015 trung | N25.vui.Thổi_nguội@.35 =072@-.3,-.1/.1*2.4^tinh | Lần đầu tiên, trong bếp thơm. Thơm hành, thơm gạo mới. Nắp nồi mở ra, khói trắng bay lên, *khói cũng xếp thành hình cái nhà*. ~BAT-059@.3:-6
+BBC-049 rong | BO.cuoi.Ăn_bằng_đũa@-.95 ME.cuoi.Ăn_bằng_đũa@-.5,-.3 BONG.cuoi.Uống_nước@-.05 N25.cuoi.Ăn_bằng_đũa@.4,-.3 ONG.cuoi.Ăn_bằng_đũa@.85 | "Cả nhà cùng ăn." Thế nên chú đầu bếp cũng bị *kéo xuống ngồi cùng*. Có thêm cái ghế, thêm cái bát. Con bò được phần rau.
+ can | N25.khoc | Chú húp một thìa, rồi hai thìa. Chú bảo từ hồi ra thành phố, *đây là lần đầu tiên chú được ngồi xuống ăn*. ~BAT-184@4
+ trung | TEO.cuoi.Ăn_bằng_đũa@-.4 COM.cuoi.Uống_nước@.4 | Tèo ăn ba bát, quên cả chuyện láu cá. Đĩa rau má cũng thôi thẹn, *tự nhảy vào nồi cho thơm*.
+BBC-049 can | BONG.long | Nồi cháo múc mãi không hết. Tớ đếm rồi: *cứ thêm một người ngồi vào là nó lại đầy thêm một bát*.
+# lat
+BBC-133 trung | N25.vui.dua@.4 BONG.cuoi.vay@-.4 | Quán giờ đông nghịt. Món đắt khách nhất là "*cơm mẹ nấu*". Gọi món này thì phải chờ hơi lâu, vì mẹ của khách phải đi xe tới.
+# ket
+BBC-018 trung! | BI.hao.gio@-.45 =540@.35,-.2*1.3^tinh | Con bò bánh thì theo Bi về, ở luôn ngoài sân. Mẹ hỏi nuôi nó bằng gì. Bi nói tỉnh bơ: "*Bằng nước cốt dừa.*" Mẹ ngồi xuống bậc thềm. ~BAT-062@6
+# chao
+BBC-049 can | BONG.cuoi.vay | Tối nay nhà bạn ăn món gì? *Gọi tên nó cẩn thận nhé.* Bông chào bạn! Ụm bò!

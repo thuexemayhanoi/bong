@@ -1,0 +1,44 @@
+tieude: Nếu Trái Đất Có Hai Mặt Trời Thì Sao? | Bông Đại Tỷ
+tap: 186
+do: BONG=037
+mota: Một Mặt Trời đã nóng, hai Mặt Trời thì sao? Ngoài vũ trụ có hành tinh như thế thật! Nếu bầu trời có hai Mặt Trời thì ai cũng có hai cái bóng, và hai cái bóng của Bông thì... không chịu làm việc giống nhau.
+tukhoa: nếu thì, hai mặt trời, mặt trời, kepler 16b, cái bóng, vũ trụ, thiên văn học, khoa học vui
+ghim: Nếu có thêm một cái bóng, bạn nhờ nó làm việc gì? ☀️☀️
+bia: NẾU CÓ HAI/MẶT TRỜI!
+bia_canh: 1
+# mo
+BBC-018 trung | =530@0,-.7/.4*1.5^lo^tinh | "Chào buổi sáng!" "Chào buổi sáng!" Bạn nghe hai lần không phải do loa hỏng đâu. *Trên trời có hai ông Mặt Trời thật.* Và hai ông không ưa nhau lắm. ~BAT-117@4 !!HAI MẶT TRỜI!
+ can | BONG.hao.gio | Tưởng tượng một chút nhé! Nếu ngày mai mở mắt ra, *bầu trời có tận hai Mặt Trời*, thì chúng mình sống kiểu gì?
+BBC-003 trung | BONG.vui.chi@-.4 =325@.4,-.1*1.4^tinh | Chuyện này có thật ngoài kia đấy! Năm hai nghìn không trăm mười một, kính Kepler tìm ra một hành tinh *quay quanh hai ngôi sao cùng lúc*. !!CÓ THẬT ĐẤY!
+ can | BONG.vui.gio | Nó tên là Kepler mười sáu bê, cách mình chừng hai trăm năm ánh sáng. Đứng ở đó, bạn được *ngắm hoàng hôn hai lần một buổi chiều*.
+# vd
+BBC-014 trung | BO.nghi.lac@-.4 ME.nghi.hong@.4 | Còn ở nhà tớ thì sao? Ông thứ nhất mọc lúc sáu giờ. Ông thứ hai mọc lúc chín giờ. Bố hỏi: "Thế *giờ nào thì tính là sáng*?" Bố muốn chọn ông thứ hai.
+BBC-018 trung! | BONG.ha.Ngoái_lại_nhìn@0 =531@-.55,-.2*.95^tinh =531@.55,-.25*.95^tinh | Tớ ra sân, quay lại, giật bắn mình. Sau lưng tớ có hai cái bóng! Một cái ngả sang trái. Một cái ngả sang phải. *Và chúng nó đang nhìn nhau.* ~BAT-159@4
+BBC-032 rong | BI.cuoi.nhao@-.85 COM.vui.vay@-.3 BAN.vui@.3 N29.cuoi.dua@.85 | Buổi trưa dài gấp đôi. Kem tan nhanh gấp đôi. Áo phơi mười phút là khô, *mười một phút là giòn*. Cô bán kem mua được nhà.
+# rac
+BBC-030 trung | BONG.meu.gio@-.35 =049@.35,.1/.3*2.2^tinh | Rắc rối là che ô. Che ông bên này thì ông bên kia chiếu vào. *Đi đâu cũng phải cầm hai cái ô*, nghiêng hai phía, trông như con bướm đi chợ.
+BBC-004 rong | TEO.gian.hong@-.85 =531@-.5,-.3*.9 DUY.nghi.gai@.1 =531@.45,-.3*.9 MIT.khoc@.95 | Trốn tìm thì hỏng hẳn. Trốn sau gốc cây, giấu được người, giấu được một cái bóng. *Cái bóng thứ hai thò ra vẫy tay.* Tèo thua mười hai ván.
+BBC-001 trung | THAY.roi.gai@.4 =191@-.4,.1*1.4^tinh | Đồng hồ mặt trời của thầy Nghiêm chỉ hai giờ khác nhau. Lớp tớ vừa vào học, *vừa tan học, cùng một lúc*. Thầy ngồi xuống bậc thềm.
+BBC-020 trung | %9@.4,-.1*1.5^tinh BA.nghi.nghieng@-.4 | Gà mái gáy hai lượt. Hoa hướng dương quay trái, quay phải, *tới trưa thì trẹo cổ*. Bà nội phải đắp cho nó miếng cao dán.
+BBC-014 trung | ME.vui.hong@.4 =531@-.35,-.1*1^tinh | Được cái hai cái bóng rảnh rỗi. Mẹ bảo: "Đứng không làm gì? *Quét nhà đi!*" Thế là từ đó nhà nào cũng sạch, mà người thì không mỏi tay.
+BBC-016 trung! | =531@-.45,-.1*1^run^tinh =531@.45,-.1*1^run^tinh BONG.ha@0,.1 | Cho tới khi hai cái bóng của tớ bắt đầu cãi nhau. "Hôm qua tao rửa bát rồi!" "Tao gấp chăn hai hôm liền!" *Tớ đứng giữa, không biết bênh ai.* ~BAT-174@5:-4
+# nguy
+BBC-018 trung! | =530@0,-.6/.3*1.5^lo^run^tinh | Mà trên kia còn to chuyện hơn. Hai ông Mặt Trời giành nhau chỗ giữa trưa. "*Tôi mọc trước!*" "*Tôi to hơn!*" Ông nào cũng cố sáng hơn ông kia. ~BAT-174@5:-4 !!CÃI NHAU RỒI!
+BBC-023 trung | N75.roi.Vò_đầu_bứt_tóc@.4 N96.meu.gio@-.4 | Nhựa đường mềm như kẹo kéo. Dép dính, chân đi, dép ở lại. Bà Bảy đập quả trứng lên nắp cống, định đùa thôi. *Nó chín thật, chín đều hai mặt.*
+BBC-031 trung | %3@-.35,.1*1.5^tinh ONGN.meu@.4 | Hồ cạn dần. Đàn vịt đứng nhìn xuống bùn. Mà tối thì không tới, vì *ông này vừa lặn, ông kia lại mọc*. Sáu ngày rồi, chưa ai thấy một ngôi sao.
+# buon
+BBC-016 trung | BI.khoc.Ngái_ngủ@-.4 BONG.long@.4 | Bi nằm lăn qua lăn lại: "Chị ơi, em buồn ngủ mà *trời không chịu tắt*." Tớ lấy tay che mắt cho Bi. Tay tớ mỏi rồi mà trời vẫn trắng lóa.
+# nghi
+BBC-016 trung | BONG.suy@0 =531@-.5,-.2*.95^tinh =531@.5,-.2*.95^tinh | Tớ nhìn hai cái bóng của mình. Từ nãy chúng nó thôi cãi rồi. Một cái đang ngồi nghỉ. *Cái kia đứng quạt cho nó.* Rồi đổi lượt.
+ can | BONG.long.gio | Ơ... *đổi lượt*! Đâu cần tranh nhau cùng một lúc. Người này làm thì người kia nghỉ. Đơn giản thế mà sáu ngày không ai nói với hai ông! !!ĐỔI LƯỢT!
+# giai
+BBC-021 trung | BONG.vui.Gọi_loa_tay@-.4 =530@.35,-.6/.6*1.1^lo^tinh | Tớ định trèo lên mái nhà... à thôi, nguy hiểm. Tớ đứng ngoài ban công, gọi thật to: "Hai ông ơi! *Mỗi ông một ngày được không ạ?* Ông kia ngủ bù!"
+ trung | =530@0,-.4/.2*1.4^lo^tinh | Hai ông nhìn nhau. Ông to ngáp trước. Hóa ra ông ấy *chưa được ngủ từ hồi có Trái Đất*. Ông nhỏ hỏi khẽ: "Thế... bác ngủ đi, em trông cho."
+BBC-016 rong toi=0>.55 | BI:ngu.Ngái_ngủ.Trùm_chăn@-.4 BONG:ngu.long.Trùm_chăn@.4 | Và rồi, lần đầu tiên sau sáu ngày, trời tối. *Tối thật là tối.* Có sao. Có dế kêu. Cả thành phố cùng thở ra một cái. ~BAT-098@3:-6
+ can toi=.55 | BONG:ngu.long | Hóa ra buổi tối không phải là lúc hết nắng. *Buổi tối là quà của ai đó chịu nhường mình nghỉ.*
+# lat
+BBC-014 trung | =531@-.35,-.1*1^tinh BO.nguong.ngoi@.4 | Còn hai cái bóng thì chia việc xong đâu vào đấy, có lịch dán tủ lạnh. Mỗi tội trong lịch có thêm một dòng: "*Thứ bảy: người thật rửa bát.*"
+# ket
+BBC-018 trung! | BI.hao.Nhảy_dây@0 =531@-.55,-.2*.9^nhay^tinh =531@.55,-.2*.9^nhay^tinh | Bi thì khoái nhất. Từ giờ Bi chơi nhảy dây *khỏi cần rủ ai*. Hai cái bóng quay dây, Bi nhảy. Vấp thì đổ tại bóng.
+# chao
+BBC-018 can | BONG.cuoi.vay | Ra nắng nhớ đội mũ nhé, dù chỉ có một ông thôi. *Mà một ông cũng đủ ấm rồi.* Bông chào bạn!

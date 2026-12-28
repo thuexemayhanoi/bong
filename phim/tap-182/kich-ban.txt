@@ -1,0 +1,46 @@
+tieude: Gà Nhà Tớ Ấp Quả Bóng, Nở Ra Bóng Con! | Bông Đại Tỷ
+tap: 182
+do: BONG=034
+mota: Gà mái nhà Bông ấp cái gì là cái đó nở ra con! Ấp bóng nở bóng con, ấp ấm trà nở chén con, ấp tất nở một đàn tất. Cả nhà tranh nhau đưa đồ cho gà. Nhưng có một thứ gà chờ mãi mà chẳng ai đưa...
+tukhoa: gà mái, gà ấp trứng, thú cưng, gà con, quả bóng, chuyện hài hước gia đình, vật nuôi
+ghim: Nếu gà nhà bạn ấp gì nở nấy, bạn nhờ nó ấp gì? 🐔
+bia: GÀ ẤP BÓNG/NỞ BÓNG CON!
+bia_canh: 1
+# mo
+BBC-020 trung | =522@-.35,.1*1.2^nhay^tinh %9@.4,-.1*1.5^tinh | "Chíp." Nó vừa nói "chíp". Quả bóng này... vừa chui ra khỏi trứng, đội cái vỏ trên đầu, *và nó gọi con gà là mẹ*. ~BAT-083@.2 !!BÓNG CON À?!
+ can | BONG.ha | Mà khổ nỗi con gà cũng nhận! Nó xòe cánh ra, *ủ quả bóng vào nách*, rồi nhìn tớ như thể: đi nhẹ thôi, cháu ngủ.
+# vd
+BBC-020 trung | BI.nguong.gai@-.4 =523@.4,.1*1.4^tinh | Thủ phạm là Bi. Tuần trước Bi đá bóng lọt vào ổ gà, sợ mẹ mắng nên giấu luôn. *Bi quên. Con gà thì không quên.* Nó ấp đủ hai mốt ngày.
+BBC-018 trung! | =522@.35,-.1*1.1^nhay^tinh BI.cuoi.Đá_bóng@-.4 | Bóng con lăn lon ton khắp sân. Ai đá nó, nó khóc. Ai xoa nó, nó phồng lên. Bi mê tít: "*Con gà nhà mình ấp gì nở nấy!*" ~BAT-083@5
+ can | BONG.hao.gio | Khoan. Ấp gì nở nấy á? *Ấp... cái gì... cũng được á?* Tớ nhìn Bi. Bi nhìn tớ. Hai chị em chạy vào nhà lấy đồ. !!ẤP GÌ NỞ NẤY!
+# rac
+BBC-015 trung | ONG.hao.dua@-.4 =268@.4,.1*1.4^tinh | Ông nội đi trước cả tụi tớ. Ông đặt vào ổ cái ấm trà. Ba hôm sau, "chíp chíp": *sáu cái chén con*, đi hàng một, biết tự rót.
+BBC-014 trung | BO.hao.dua@-.4 =061@.4,.2/.3*2^tinh | Bố đưa cái điện thoại. Nở ra một đàn điện thoại con. Đứa nào cũng *pin yếu, đứa nào cũng đòi sạc*, kêu suốt đêm. ~BAT-174@6:-4
+BBC-017 trung! | BI.ha.lui@-.4 =025@.2,.2/.1*1.4^nhay^tinh =025@.6,0/.3*1.4^nhay^tinh | Bi nhét vào một chiếc tất. Chỉ một chiếc. Nở ra ba mươi chiếc, *không chiếc nào giống chiếc nào*. Mẹ nhìn đống tất, phải ngồi xuống.
+BBC-023 trung | N117.nghi.dua@.4 N96.hao.dua@-.4 | Rồi cả ngõ xếp hàng. Bác tổ trưởng ôm cái loa. Bà Bảy ôm cái nồi. Có người ôm nguyên *cái tủ lạnh*, hỏi gà ngồi lên có vừa không.
+BBC-020 trung | %9@.35,-.1*1.7^tinh ME.nghi.Đếm_ngón_tay@-.4 | Mẹ phải phát số thứ tự. Gà ấp ca sáng, ca chiều, ca đêm. Nó ngồi trên cái bàn là, *mặt không cảm xúc, như nhân viên lâu năm*.
+BBC-004 trung | THAY.nghi.nghieng@.4 BONG.nguong.dua@-.4 | Thầy Nghiêm nghe đồn cũng tìm tới, đưa ra tập bài kiểm tra của lớp tớ: "Em nhờ nó ấp hộ thầy, *xem có nở ra điểm mười không*." Nở ra toàn điểm hai con.
+BBC-018 rong! | =522@-.7,0*.9^nhay =522@.1,-.3*.7^nhay =268@.55,-.1*1^nhay BA.ha.Quét_nhà@-.2,-.5 =025@.95,.1/.2*1.2^nhay | Sân nhà tớ thành nhà trẻ. Bóng con, chén con, nồi con, loa con. Loa con *biết khóc, và khóc rất to*. Cả xóm đeo nút bịt tai. ~BAT-174@.2:-6
+# nguy
+BBC-020 trung! | %9@.35,-.1*1.7^run^tinh BONG.so.nghieng@-.4 | Sáng thứ bảy, tớ mang cái bút chì bốn màu ra ổ. Gà không quay lại. Nó gục đầu. *Lông nó rụng thành một vòng quanh ổ.* ~BAT-083@4:-8 !!GÀ ỐM RỒI!
+ can | BONG.meu | Mắt nó lờ đờ. Nó khẽ đẩy cái bàn là ra khỏi ổ, *rồi lại quay vào, ngồi lên chỗ trống*. Ngồi như đang ấp một cái gì... mà không có.
+BBC-020 trung | BA.long.cui@.4 BONG.long@-.4 | Bà nội sờ lưng gà, thở dài: "Tội nghiệp. Ấp cho cả làng, đứa nào nở ra cũng *lăn đi mất*. Có đứa nào biết nằm trong cánh nó đâu."
+# buon
+BBC-020 can | BONG.suy | Tớ nhớ lại. Ba tuần nay ai cũng hỏi: gà ấp cho tôi cái này được không? *Chưa ai hỏi nó muốn ấp cái gì.*
+# nghi
+BBC-015 trung | BONG.suy.gat@-.4 =042@.4,.2/.4*2.4^tinh | Tớ chạy vào bếp, mở tủ. Bút không phải. Nồi không phải. Rồi tớ nhìn thấy cái vỉ ở góc trong cùng. *Trứng!* Trời ơi, trứng gà! !!TRỨNG THẬT!
+ can | BONG.nguong | Mấy quả này là trứng của chính nó đẻ. Nhà tớ... *định rán với hành*. Mà thôi. Chuyện đó đừng kể cho gà nghe.
+# giai
+BBC-020 trung | BONG.long.cui@-.4 %9@.4,-.1*1.6^tinh | Tớ đặt năm quả trứng vào ổ, thật nhẹ. Gà mở một mắt. Nó hích hích. Nó áp tai vào nghe. Rồi *nó xòe cánh ra, rộng chưa từng thấy*. ~BAT-184@6
+BBC-018 rong | BONG.vui.vay@-.8 ME.nghi.Xua_tay_từ_chối@-.2 N117.long.dua@.35 N96.long@.85 | Cả ngõ được thông báo: "Gà nghỉ thai sản." Bác tổ trưởng ôm loa về. Ai đi qua cũng *đi nhón chân*. Ba tuần liền, ngõ tớ im phăng phắc.
+ can | BONG.hao | Bi còn làm hẳn cái biển: "*Xin đừng hỏi gà bao giờ xong.*" Tớ thì mỗi ngày mang ra một nắm ngô, một bát nước, và không xin xỏ gì cả.
+BBC-020 trung toi=.3 | BI.long.Ngồi_bệt_ôm_gối@-.4 BONG.long.ngoi@.4 | Đêm thứ hai mốt, hai chị em ngồi canh. Trong ổ có tiếng *cốc, cốc, cốc*. Nhỏ xíu. Từ bên trong gõ ra. ~BAT-061@4:-8
+BBC-020 rong! | %9@0,-.1*1.6 %9@-.55,.2*.6^nhay %9@-.25,.35*.55^nhay %9@.3,.3*.6^nhay %9@.6,.15*.55^nhay | Chíp! Chíp chíp! Năm cục bông vàng! Không lăn đi, không đòi sạc. *Chúng nó chui thẳng vào cánh mẹ*, nằm im. ~BAT-083@.2 ~BAT-065@4 !!NỞ RỒI!
+ can | BONG.khoc | Con gà nhìn tớ. Lần đầu tiên sau ba tuần, nó kêu một tiếng dài: "*Cục... tác.*" Bà nội bảo câu đó nghĩa là cảm ơn. ~BAT-083@5
+# lat
+BBC-018 trung | =522@.4,.1*1.1^nhay^tinh BI.long.cui@-.4 | Còn quả bóng con thì sao? Tối đến, nó lăn về, đứng ngoài ổ, không dám vào. Gà nhìn nó. Rồi *gà nhấc nốt cái cánh bên kia lên*.
+ can | BONG.long | Sáu đứa. Năm đứa có lông, một đứa có đường may. *Mẹ nào mà thèm đếm mấy chuyện đó.*
+# ket
+BBC-016 trung! | BONG.ha.gio@-.4 =021@.4,.2/.3*2.4^nhay^tinh | Sáng ra tớ không thấy cái nơ đâu. Ra ổ thì... chíp chíp. *Bảy cái nơ con*, xếp hàng, gọi tớ là bà ngoại. ~BAT-062@6
+# chao
+BBC-020 can | BONG.cuoi.vay | Bạn có đang nhờ ai làm giúp nhiều quá không? *Hỏi xem họ thích gì nữa nhé.* Bông chào bạn! Chíp!

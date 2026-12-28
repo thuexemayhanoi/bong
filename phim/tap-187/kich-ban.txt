@@ -1,0 +1,44 @@
+tieude: Cột Đèn Đường Đi Theo Tớ Về Nhà! | Bông Đại Tỷ
+tap: 187
+do: BONG=088
+mota: Đèn đường ở phố Bông chỉ sáng ở chỗ có người. Và nó... đi theo luôn! Bông có một cái đèn riêng, đi học về, đi mua dấm, đi đổ rác cũng có đèn. Cho tới tối mưa, cả phố tối om vì mỗi người đi một mình một đèn.
+tukhoa: đèn đường, cột đèn, đi học về buổi tối, phố cổ, mèo hoang, chuyện phố xá, hài hước
+ghim: Tối về muộn, bạn hay đi cùng ai? 🏮
+bia: CỘT ĐÈN/ĐI THEO TỚ!
+bia_canh: 1
+# mo
+PX-2 trung> | BONG.so.Đi_rón_rén@-.35 =532@.35,-.2*1.5^nhay^tinh | Cộp. Cộp. Cộp. Đừng quay lại. Có ai đó đang đi sau tớ. Cao hơn hai mét, gầy nhẳng, *đi giày đỏ, và nó phát sáng*. ~BAT-098@.2:-8 !!AI ĐI SAU TỚ?
+ can | BONG.nguong | Nó là... cái cột đèn đầu ngõ. Tớ dừng, nó dừng. Tớ chạy, nó chạy. *Tớ đi vào nhà, nó đứng ngoài cửa sổ, ngó vào.*
+# vd
+BBC-117 trung | N51.vui.gio@.4 BONG.vui.nghieng@-.4 | Hôm thứ ba, phường lắp đèn kiểu mới. Chú thợ điện giới thiệu: "Loại này tiết kiệm lắm. *Chỗ nào có người nó mới sáng.*" Chú quên không nói nốt câu sau.
+PX-2 trung | BONG.ha.lui@-.4 =532@.4,-.2*1.5^di=.2^tinh | Câu sau là: nếu chỗ ấy không có người, *nó đi tìm người*. Tối đó cả phố tớ, mỗi người được phát một cái cột đèn. Miễn phí. Không trả lại được.
+BBC-023 trung toi=.35 | BONG.cuoi.di@-.35 =532@.35,-.2*1.4^nhay^tinh | Ban đầu thích mê! Tớ đi mua dấm, đèn soi tận quầy. Tớ đi đổ rác, *đèn soi như đang quay phim*. Tớ tập đi kiểu người nổi tiếng.
+# rac
+BBC-016 trung toi=.5 | BONG:ngu.Trùm_chăn@-.35 =532@.4,-.4*1.4^run^tinh | Nhưng lúc đi ngủ thì sao? Tớ tắt đèn phòng. *Đèn kia vẫn sáng.* Nó đứng sát cửa kính, nhìn tớ, cười hiền. Tớ kéo rèm. Nó gõ cửa kính. ~BAT-061@6
+PX-2 trung | TEO.so.Đi_rón_rén@-.4 =532@.35,-.2*1.4^tinh | Tèo thì chơi trốn tìm buổi tối. Tèo nấp sau thùng rác, nín thở, giấu cả chân. *Trên đầu là một cái đèn sáng trưng, chỉ xuống đúng chỗ Tèo.*
+BBC-019 trung toi=.3 | ONG.hao.gio@-.35 =532@.35,-.3*1.35^tinh | Ông nội thì tận dụng triệt để. Ông rủ cái đèn vào nhà, cho đứng cạnh ghế, soi báo cho ông đọc. *Ông còn đắp cho nó cái khăn, sợ nó lạnh.*
+BBC-117 trung | BO.nguong.gai@-.4 =532@.35,-.2*1.4^tinh | Bố trốn mẹ ra ăn bún đêm. Bố đi rất khẽ, men theo tường. Đèn đi theo, *rọi vào bát bún, rọi vào mặt bố*. Từ ban công, mẹ vẫy tay chào.
+BBC-023 trung! toi=.4 | =532@-.45,-.2*1.3^run^tinh =532@.45,-.2*1.3^run^tinh N75.gian.hong@0,.1 | Hai bác hàng xóm đứng nói chuyện thì hai cái đèn đứng gần nhau. Chúng nó ganh nhau xem ai sáng hơn. *Đang mười giờ đêm mà gà gáy.* ~BAT-083@6
+PX-2 rong | N40.roi@-.85 =532@-.5,-.3*1.3 N42.so.di@0 =532@.35,-.3*1.3 N24.roi@.75 =532@1.05,-.3*1.3 | Và ra đường thì tắc. Không tắc xe. *Tắc cột đèn.* Mỗi người một cái, chen vai nhau, va vào nhau leng keng cả phố. ~BAT-181@5
+ trung | BV.ha.gio@-.4 =532@.4,-.2*1.4^tinh | Bác bảo vệ đi tuần đêm thì ngược lại. Bác muốn bí mật rình trộm. Trộm chưa thấy đâu, *chỉ thấy cả xóm chào: "Bác đi tuần ạ?"*
+# nguy
+PX-2 trung! Mưa_rào | BONG.so.Chạy@-.35 =532@.35,-.2*1.4^run^tinh | Rồi tối thứ sáu, trời mưa to. Tớ đi học thêm về muộn. Điện yếu. Đèn của tớ nhấp nháy: sáng, tắt, sáng... *rồi mờ như que diêm*. ~BAT-046@.3 !!ĐÈN SẮP TẮT!
+ rong toi=.45 Mưa_rào | COM.so.Run_cầm_cập@-.85 =532@-.5,-.3*1.2 MIT.khoc@.05 =532@.4,-.3*1.2 N132.meu.di@.95 | Không phải mình tớ. Cả phố đèn nào cũng yếu xìu. Cốm đứng co ro dưới một đốm. Mít dưới một đốm. *Mỗi người một đốm, đốm nào cũng sắp tắt.*
+ can toi=.5 Mưa_rào | BONG.khoc | Tớ gọi: "Có ai không?" Ai cũng nghe thấy. Mà ai cũng sợ bước ra khỏi cái đốm của mình. *Giữa hai cái đèn là một khoảng đen thui.*
+ trung toi=.45 Mưa_rào | TEO.so.Gọi_loa_tay@-.35 =532@.35,-.2*1.35^run^tinh | Xa xa có tiếng Tèo hét: "Tớ ở đây! Đừng đứa nào đi đâu nhé! *Tớ không sợ đâu, tớ chỉ thông báo thế thôi!*" Giọng Tèo run như cái lá.
+# nghi
+PX-2 trung toi=.45 Mưa_rào | BONG.long.nghieng@-.35 =532@.35,-.2*1.4^tinh | Đèn của tớ run run, nghiêng xuống, cố che mưa cho tớ. Nó nhìn sang phía đèn của Mít. Nó nhích nửa bước, *rồi nhìn tớ như xin phép*.
+ can toi=.4 Mưa_rào | BONG.suy | Ơ. Một đèn yếu thì mờ. Hai đèn yếu đứng cạnh nhau... thì hai người *được một chỗ sáng gấp đôi*. Sao từ nãy mỗi đứa ôm một cái làm gì? !!ĐI CHUNG ĐI!
+# giai
+PX-2 trung toi=.35 Mưa_rào | BONG.vui.keo@-.4 MIT.vui.Chạy@.35 =532@0,-.4*1.4^tinh | Tớ hít một hơi, chạy ù qua khoảng đen, nắm tay Mít. Hai cái đèn chụm đầu. *Bừng!* Sáng lên một nửa con ngõ. ~BAT-051@6 ~BAT-184@6
+ rong toi=.2 Mưa_rào | COM.cuoi.di@-.9 MIT.cuoi.di@-.45 BONG.cuoi.gio@0 N132.cuoi.di@.45 N40.vui.di@.9 =532@-.3,-.5*1.3 =532@.3,-.5*1.3 | Tụi tớ đi đón từng người một. Đón Cốm. Đón bà cụ. Đón cả chú xe ôm. *Cứ thêm một người là thêm một đèn.* Đi tới đâu, phố sáng tới đấy.
+PX-2 rong | ONG.vui.dt@-.8 BA.vui.vay@-.35 ME.cuoi.Chạy@.1 BO.cuoi.vay@.55 BI.cuoi.nhao@1 *79 | Đầu ngõ, cả nhà đang cầm ô chạy ra. Mẹ thấy cả đoàn người, cả đoàn đèn, *sáng như rước Trung thu*. Mẹ quên luôn câu định mắng. ~BAT-065@5
+ can | BONG.long | Bà cụ nắm tay tớ: "Bà đi con đường này bốn mươi năm. *Hôm nay mới thấy nó sáng.*" ~BAT-184@4
+ trung | TEO.hao.hong@-.4 BONG.cuoi@.4 | Tèo là người cuối cùng được đón. Tèo phủi quần, tỉnh bơ: "*Tớ đứng đấy trông phố cho mọi người đấy chứ.*" Đèn của Tèo lắc đầu quầy quậy.
+# lat
+PX-2 trung toi=.25 | %1@-.3,.2*1.4^tinh =532@.35,-.3*1.4^tinh | Khuya, ai về nhà nấy. Còn một cái đèn không đi theo ai cả. Nó cúi xuống nhìn dưới chân. *Một con mèo hoang, ướt sũng, đang nhìn nó.*
+ trung toi=.15 | =532@.25,-.2*1.4^nhay^tinh %1@-.25,.2*1.4^di=.1^tinh | Con mèo đi, đèn đi theo. Con mèo dừng ở cửa nhà tớ, đèn dừng. Nó gõ cộc cộc. *Mẹ mở cửa, nhìn cả hai, thở dài: "Vào đi."* ~BAT-061@6
+# ket
+BBC-014 trung! | ME.gian.hong@.45 =532@-.3,-.1*1.35^tinh | Mèo thì ngủ dưới gầm ghế. Còn cái đèn thì đứng giữa phòng khách, không chịu ra. Mẹ hỏi: "*Thế tiền điện tháng này ai trả?*" ~BAT-062@6
+# chao
+PX-2 can | BONG.cuoi.vay | Tối nay đi đâu về muộn, rủ nhau đi chung nhé. *Hai người là sáng gấp đôi đấy.* Bông chào bạn!

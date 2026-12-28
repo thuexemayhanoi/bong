@@ -1,0 +1,45 @@
+tieude: Mưa Rào, Đồ Đạc Nhà Tớ Tự Trèo Lên Cao! | Bông Đại Tỷ
+tap: 198
+do: BONG=029
+mota: Ngày xưa nước dâng bao nhiêu, núi cao bấy nhiêu. Còn nhà Bông thì nước dâng tới đâu, đồ đạc tự xếp chồng cao tới đó! Trên đỉnh cái tháp bàn ghế ấy là con mèo Mướp, giờ được gọi là... Sơn Tinh.
+tukhoa: sơn tinh thủy tinh, mưa rào, ngập nước, cổ tích việt nam, đồ đạc trong nhà, mèo mướp, chuyện hài hước
+ghim: Nhà bạn mà nước dâng, bạn cứu cái gì đầu tiên? 🌧️
+bia: MƯA NGẬP!/ĐỒ TỰ TRÈO!
+bia_canh: 1
+# mo
+BBC-014 trung! toi=.2 | =546@0,-.3*1.5^run^tinh %1@.05,-.3/2.5*.9^lo | Cái tủ đứng trên cái ghế. Cái nồi đứng trên cái tủ. Cái ti vi đứng trên cái nồi. *Và trên cùng là con mèo nhà tớ, đội vương miện.* ~BAT-101@.3 !!TỰ TRÈO LÊN!
+ can | BONG.ha.gio | Không ai xếp đâu nhé! Tớ thề! Chúng nó *tự trèo*. Mưa ngoài kia lớn thêm một tí, chúng nó lại chồng cao thêm một tầng.
+# vd
+BBC-019 trung | ONG.hao.gio@-.4 BI.vui.ngoi@.4 | Chuyện là tối qua ông nội kể Sơn Tinh Thủy Tinh. "*Nước dâng lên bao nhiêu, núi cao lên bấy nhiêu!*" Ông kể hăng quá, tay chỉ thẳng vào bộ bàn ghế.
+ trung toi=.3 | =546@0,-.2*1.3^tinh | Bàn ghế nằm im, nghe. Cái tủ nghe. Cái nồi cơm hé vung ra nghe. *Có lẽ chúng nó tưởng ông đang dặn mình.* ~BAT-159@5:-6
+BBC-023 rong! Mưa_rào | N75.so.Chạy@-.8 N96.ha.gio@-.2 N30.roi.Chạy@.35 N117.so.Gọi_loa_tay@.95 | Sáng nay trời đổ mưa rào. Cống nghẹn. Nước tràn vào ngõ, đục ngầu, kéo theo ba chiếc dép và một quả bóng. *Rồi nó thò một ngón chân qua cửa nhà tớ.*
+BBC-014 trung! | ME.ha.nhat@-.4 BO.ha.lui@.4 | Mẹ vừa định cúi xuống kê cái tủ lạnh thì... nó tự co chân lên. *Cả phòng khách rùng mình một cái.* Rồi chúng nó bắt đầu trèo. !!CHÚNG NÓ TRÈO!
+# rac
+BBC-014 rong! | =546@0,-.4*1.6^nhay^tinh BONG.ha.lui@-.85 BI.cuoi.nhao@.9 | Nước dâng một phân, bàn trèo lên ghế. Nước dâng hai phân, tủ trèo lên bàn. *Cái giường của ông trèo lên tủ, ông vẫn đang nằm trên giường.*
+BBC-015 trung | ME.roi.gio@-.4 =072@.4,.6/1.2*1.6^lo^tinh | Mẹ đang nấu dở nồi canh. Bếp trèo mất. Mẹ phải bắc thang để nếm. Nồi canh nói vọng xuống: "*Mặn vừa rồi chị ạ!*"
+BBC-014 trung | BO.meu.Trèo_tường@-.35 =056@.4,.2*1.3 | Bố muốn đi vệ sinh. Cái cửa nhà vệ sinh... *cũng trèo lên rồi*. Bố nhìn nó, ở trên cao, cách ba mét. Bố quyết định nhịn.
+BBC-014 trung | =338@.35,-.2*1.2^tinh =204@-.35,-.1/.2*1.2^gian^tinh | Trên tháp thì cãi nhau. Tủ lạnh nặng nhất mà đòi đứng trên cùng vì sợ ướt chân. Nồi cơm điện đứng dưới, mặt bẹp dí: "*Bác thử đứng vào chỗ em xem!*" ~BAT-174@6:-4
+BBC-016 trung | BONG.so.keo@-.4 =131@.4,.1*1.5^tinh | Quần áo của tớ thì bám nhau thành một sợi dây, leo lên quạt trần. Cái váy hét: "*Đừng nhìn xuống! Đừng nhìn xuống!*" Đôi tất nhìn xuống. Đôi tất ngất.
+BBC-014 can | %1@0,.1*2 | Riêng Mướp chọn đúng nóc cao nhất, ngồi thẳng lưng, nhìn xuống mặt nước, ngáp một cái khinh bỉ. *Từ giây phút đó, nó là Sơn Tinh.* ~BAT-080@6
+# nguy
+BBC-014 rong! nghieng=0>10 | =546@0,-.4*1.8^run^tinh ME.so.gio@-.9 BO.so.Dang_tay_che_chắn@.9 | Nước dâng thêm một gang. Tháp cao tới trần rồi, mà vẫn đòi chồng nữa. *Cọt kẹt. Cọt kẹt.* Nó nghiêng sang trái. Nó nghiêng sang phải. ~BAT-101@.3 !!SẮP ĐỔ!
+ can! | BONG.so.Gọi_loa_tay | "Đừng trèo nữa! Hết trần rồi!" Không đứa nào nghe. Vì sợ quá, *ai cũng chỉ muốn cao hơn đứa khác một tí*.
+BBC-014 trung! | ONG.vui.vay@-.2 =029@.5,.1/.2*2^nhay^tinh | Trong đống lộn xộn ấy, có một thứ rơi tõm xuống nước. Không ai để ý. *Quyển ảnh cưới của ông bà.* Nó bé quá. Nó trèo không nổi. ~BAT-101@4
+# buon
+BBC-014 can | BONG.long | Cái tủ thì to, cái ti vi thì đắt. Nhưng nếu hỏi ông bà *cái gì trong nhà này không mua lại được*... thì nó đang trôi kia kìa.
+# nghi
+BBC-014 trung | BONG.suy@-.4 BA.long.nhat@.4 | Bà nội lội xuống, vớt quyển ảnh lên, ôm vào ngực. Bà không mắng cái tủ. Bà chỉ hỏi: "Các con ơi, *ai cần lên trước*?" Cả tháp im bặt.
+ can | BONG.long.gio | Ừ nhỉ. Từ nãy chúng nó xếp theo thứ tự ai nhanh, ai khỏe. Chứ *chưa ai xếp theo thứ tự ai cần* cả! !!AI CẦN LÊN TRƯỚC?
+# giai
+BBC-014 rong | BONG.vui.Gọi_loa_tay@-.5 =546@.2,-.4*1.4^tinh BI.vui.gio@.95 | Tớ hô: "Xếp lại! Nặng xuống dưới! Đứa nào có điện lên giữa! *Còn trên cùng: ảnh, thuốc của bà, sách vở, và em bé!*" Lộc cộc, lộc cộc. ~BAT-101@5
+ trung | =338@.35,-.2*1.2^tinh BO.vui.gat@-.4 | Tủ lạnh nhìn nồi cơm, đỏ mặt. Nó bước xuống tầng một, dạng chân ra cho vững: "*Lên vai tôi đi. Chân tôi sắt mà.*" ~BAT-184@5
+BBC-023 rong Mưa_rào | N117.vui.keo@-.8 N75.vui.keo@-.3 BO.vui.keo@.2 N96.vui.dua@.8 | Ngoài ngõ, bác tổ trưởng với mọi người móc rác ra khỏi cống. *Ba túi ni lông, một cái gối, và một cái dép của Bi.* Ọc ọc ọc... nước rút. ~BAT-059@5
+ trung toi=.2 | ME.long.nghieng@-.4 =204@.4,-.1*1.4^tinh | Mẹ đi một vòng, vỗ vai từng đứa. Tới nồi cơm, mẹ hỏi: "Nặng không em?" Nồi cơm sụt sịt: "*Giờ thì hết nặng rồi ạ.*"
+BBC-014 rong | ME.cuoi.Quét_nhà@-.9 BO.cuoi.Lau_bàn@-.4 BONG.cuoi.Lau_bàn@.15 BI.cuoi.nhao@.65 =546@1.1,-.7*1 | Mưa tạnh. Đồ đạc xuống dần, xếp hàng, chùi chân trước khi về chỗ. *Cái ghế còn quay lại đỡ cái quạt.* Nhà tớ sạch hơn cả hôm Tết.
+ trung | ONG.long.nghieng@-.35 BA.cuoi@.35 | Ông bà lật quyển ảnh ra hong. Mép hơi nhòe. Ông chỉ một tấm: "*Hôm cưới cũng mưa to thế này.*" Bà cười: "Ông cũng ướt như chuột." ~BAT-184@5
+# lat
+BBC-014 trung | %1@0,.1*1.9^tinh | Còn Sơn Tinh thì nhất định không chịu xuống. Nó ngồi trên nóc tủ ba ngày, *chờ người ta mang sính lễ*. Cả nhà dâng lên một con cá khô. Nó duyệt.
+# ket
+BBC-015 trung! | BI.hao.nghieng@-.4 =143@.35,-.1/1.1*2.6^lo^tinh | Bi đứng dưới cái tủ cao, thì thầm với gói bim bim mẹ cất trên nóc: "*Nước rút hết rồi em ơi. Xuống được rồi. Anh đỡ.*" ~BAT-062@6
+# chao
+BBC-014 can | BONG.cuoi.vay | Đừng vứt rác xuống cống nhé, Thủy Tinh lại tới đấy. *Và nhớ: ai cần thì lên trước.* Bông chào bạn!

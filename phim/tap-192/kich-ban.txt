@@ -1,0 +1,44 @@
+tieude: Mèo Ngủ Ở Đâu, Chỗ Đó Thành Buổi Tối! | Bông Đại Tỷ
+tap: 192
+do: BONG=039
+mota: Mèo Mướp ngủ chỗ nào là chỗ đó thành buổi tối: có trăng, có sao, có cả dế kêu. Mướp ngủ giữa bàn ăn, giữa lớp học, giữa trận bóng... Cả nhà phải đi nhón chân theo một con mèo.
+tukhoa: mèo ngủ, mèo mướp, thú cưng, buổi tối, trăng sao, mèo lười, chuyện hài hước về mèo
+ghim: Thú cưng nhà bạn hay ngủ ở chỗ nào kỳ cục nhất? 🐱
+bia: MÈO NGỦ/LÀ TRỜI TỐI!
+bia_canh: 1
+# mo
+BBC-014 trung | =537@0,-.5/.1*1.7^tinh %1@0,.2*1.6 | Suỵt... Bây giờ là mười hai giờ trưa. Ngoài kia nắng chang chang. Nhưng ở chỗ con mèo này đang nằm, *thì là mười hai giờ đêm*. ~BAT-098@.2:-8 !!NGỦ LÀ TỐI!
+ can | BONG.gio.vui | Nói nhỏ thôi nhé. Nó mà tỉnh thì trời sáng. Nó mà ngủ thì trời tối. *Cả nhà tớ sống theo giờ của con mèo.*
+# vd
+BBC-018 trung | %1@.35,.1*1.6^tinh BONG.vui.nghieng@-.4 | Tuần trước, Mướp nằm phơi nắng ngoài sân. Nó duỗi chân, ngáp, cuộn tròn, thở phì phì. Rồi quanh người nó, *nắng tắt dần, như có ai vặn nhỏ lại*.
+ trung toi=0>.4 | =537@.35,-.5/.1*1.5^tinh %1@.35,.1*1.4 BI.ha.chi@-.45 | Một vòng tròn đêm! Có trăng lưỡi liềm. Có tám ngôi sao. Có một con dế kêu, chẳng biết từ đâu ra. Bi thò tay vào, rụt lại: "*Trong này mát, chị ơi!*" ~BAT-098@2:-8
+BBC-018 can | BONG.hao | Trời đất ơi. *Mèo nhà tớ biết làm buổi tối!* Cả tuần đó, trưa nào tớ cũng ra nằm ké. Ngủ trưa mà như ngủ đêm, đã gì đâu.
+# rac
+BBC-014 rong | =537@0,-.6/.2*1.6 %1@0,.35*1.3 BO.roi.Ăn_bằng_đũa@-.85 ME.nghi.gai@-.4 ONG.ha@.45 BI.cuoi@.9 | Rồi rắc rối tới. Mướp thích ngủ giữa mâm cơm. Cả nhà ăn trưa mà phải *thắp nến*. Bố gắp một miếng, nhai mãi, hóa ra là cái giẻ rửa bát.
+BBC-001 rong toi=.3 | =537@0,-.5/.4*1.5 THAY.meu.Đi_rón_rén@-.8 TEO.Ngái_ngủ.Ngủ_gật@.35 DUY.Ngái_ngủ.Ngủ_gật@.85 | Nó theo tớ tới lớp, ngủ trên bàn giáo viên. Cả lớp tối thui. *Bốn mươi đứa gục xuống, ngáy theo đợt.* Thầy Nghiêm viết bảng bằng cách sờ. ~BAT-095@4:-8
+BBC-008 trung! | N27.roi.coi@.4 =537@-.35,-.4/.1*1.4^tinh %1@-.35,.1*1.2 | Trận chung kết liên phố. Mướp đi ngang, chọn đúng chấm phạt đền, nằm xuống. Trọng tài rút còi, nghĩ mãi, *rồi thổi: "Hết ngày!"* Trận đấu hoãn.
+BBC-025 trung | N21.gian.Gọi_loa_tay@.4 =537@-.35,-.4/.1*1.4^tinh %1@-.35,.1*1.2 | Nó ngủ trên sạp rau, cả chợ tưởng hết phiên, *dọn hàng về hết*. Cô bán rau đứng một mình với hai mươi mớ rau muống và một con dế.
+BBC-070 trung toi=.35 | BO.Ngái_ngủ.Ngủ_gật@-.4 N72.vui.vay@.4 | Nó ngủ trên bàn phím của bố. Cả công ty tắt đèn, chào nhau ra về lúc mười giờ sáng. *Sếp khen: "Hôm nay làm nhanh thế!"*
+BBC-029 trung toi=.4 | N26.so.gai@.4 N92.ha@-.4 | Nó ngủ trên ghế tiệm tóc. Bác thợ đang cắt dở mái cho khách. Đèn trời tắt phụt. *Xoẹt.* Trời sáng lại. Bác nhìn khách. Bác xin lỗi rất lâu.
+# nguy
+BBC-023 rong toi=0>.5 | =537@0,-.7/.1*2^tinh %1@0,.1*1.4 N124.roi@-.85 N24.roi.gio@.9 | Hôm qua thì to chuyện thật. Mướp nằm ngay giữa ngã tư, đúng giờ tan tầm. Nó ngủ say quá, *vòng đêm cứ nở ra, nở ra*. Nửa phố tối mò! ~BAT-181@4 !!TỐI NỬA PHỐ!
+ trung toi=.5 | N117.so.Gọi_loa_tay@-.4 N96.gian.gio@.4 | Bác tổ trưởng gọi loa nhờ nó dậy. Bà Bảy gõ nồi. Có người mang cả trống trường ra. *Mướp trở mình, quay lưng lại, ngủ tiếp.* Đêm dày thêm một lớp. ~BAT-174@.3:-4
+ trung! toi=.5 | N75.gian.hong@.4 BONG.so.Dang_tay_che_chắn@-.35 | Có bác bực quá: "Bế vứt nó đi chỗ khác!" Bác vừa đụng vào, Mướp giật mình. *Trời chớp sáng, chớp tối, chớp sáng.* Xe phanh loạn cả lên. ~BAT-181@4
+ can toi=.5 | BONG.meu | Tớ đứng chắn trước Mướp. Nó run. Tớ sờ thử: bốn cái đệm chân *vừa khô vừa nóng*. Nó đi cả tuần nay, chỗ nào nằm xuống cũng bị đuổi.
+# nghi
+ trung toi=.5 | BI.khoc.Dang_tay_che_chắn@-.35 %1@.35,.1*1.5^run^tinh | Bi cũng chạy tới, dang tay đứng cạnh tớ. Bi hét: "*Nó chỉ buồn ngủ thôi mà! Các bác không buồn ngủ bao giờ à?*" Cả ngã tư im re.
+BBC-023 can toi=.45 | BONG.suy | Nó có muốn làm phiền ai đâu. Nó chỉ đi tìm chỗ ngủ. Mà sao dạo này nó không ngủ ở nhà nhỉ? *Cái giỏ của nó đâu rồi?*
+BBC-014 trung | =356@.4,-.1*1.4^tinh ME.nguong.gai@-.4 | Tớ chạy về. Chỗ để giỏ mèo, dưới cửa sổ, giờ là... cái máy giặt mới. Mẹ vỗ trán: "Thôi chết. *Mẹ dọn cái giỏ lên gác từ thứ hai.*" !!MẤT CHỖ NGỦ!
+ can | BONG.long | Ra là thế. Cả thành phố tối mất một nửa, *vì một con mèo không có chỗ nằm*.
+# giai
+BBC-088 trung toi=.3 | BONG.vui.nhat@-.4 =221@.4,.1*1.6^tinh | Tớ leo lên gác, tìm được cái giỏ. Bà nội vá lại đệm. Bi bỏ vào cái tất của Bi. *Bi bảo mùi này nó quen.* Tớ thì hơi lo cho nó.
+BBC-023 trung toi=.45 | BONG.long.cui@-.35 %1@.35,.1*1.5^tinh | Tớ không gọi to. Tớ đặt cái giỏ xuống cạnh nó, *rồi ngồi chờ*. Mướp hé một mắt. Ngửi. Nó bước vào giỏ, xoay ba vòng, thả mình cái phịch.
+ rong toi=.45>.1 | BONG.vui.Đi_rón_rén@-.2 BI.vui.Đi_rón_rén@.35 N117.vui.Đi_rón_rén@-.85 N96.vui.Đi_rón_rén@.95 =221@.1,.4*1.2 | Hai chị em khiêng cái giỏ về, bước thật êm. Cả phố dạt ra nhường đường. *Đêm đi tới đâu, nắng nở ra tới đó.* Không ai bấm còi.
+BBC-016 trung toi=.5 | =537@.3,-.6/.2*1.6^tinh =221@.3,.1*1.4 BONG.long.nghieng@-.45 | Cái giỏ giờ để trong phòng tớ, dưới chân giường. Tối nào nó ngủ thì *phòng tớ được thêm một ông trăng*. ~BAT-098@2:-8
+ can toi=.4 | BONG.long | Đêm đầu tiên có giỏ, nó ngủ một mạch mười bốn tiếng. Tớ nằm nghe nó thở. *Ngoài kia, cả thành phố sáng trưng, đúng giờ.*
+# lat
+BBC-117 trung | N117.nguong.dua@-.4 =221@.4,.1*1.5^tinh | Phường còn dán hẳn một tấm biển đầu ngõ: "Khu vực mèo ngủ. *Xin đi nhẹ, nói khẽ, cười duyên.*" Từ hồi đó ngõ tớ lịch sự hẳn.
+# ket
+BBC-014 trung! toi=.35 | BI.hao.Ngủ_gật@-.4 %1@.35,.1*1.5^tinh | Bi thì tìm ra mẹo. Cứ tới giờ làm bài tập là Bi bế Mướp đặt lên bàn học: "Mẹ ơi, *tối rồi, con đi ngủ đây ạ*." Bốn giờ chiều. ~BAT-062@6
+# chao
+BBC-016 can | BONG.vui.vay | Khẽ thôi nhé, nó vừa thiu thiu. *Ai cũng cần một chỗ để cuộn tròn mà.* Bông chào bạn... suỵt.

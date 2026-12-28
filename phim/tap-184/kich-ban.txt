@@ -1,0 +1,46 @@
+tieude: Bật Chế Độ Máy Bay, Nhà Tớ Cất Cánh! | Bông Đại Tỷ
+tap: 184
+do: BONG=006
+mota: Điện thoại bật chế độ gì thì cả nhà theo chế độ đó! Im lặng thì cả nhà mất tiếng, tiết kiệm pin thì cả nhà đi chậm như ốc... Rồi Bi bấm trúng chế độ máy bay. Mời quý khách thắt dây an toàn!
+tukhoa: chế độ máy bay, điện thoại, chế độ im lặng, ăn cơm cùng gia đình, công nghệ, hồ gươm, chuyện gia đình
+ghim: Điện thoại bạn đang ở chế độ gì? Nhà bạn thì sao? ✈️
+bia: CHẾ ĐỘ/MÁY BAY!
+bia_canh: 1
+# mo
+BBC-102 trung | =525@0,-.2/.2*1.5^lo^tinh | "Xin chào quý khách. Căn nhà số bốn mươi mốt đang bay ở độ cao... *hai trăm mái ngói*. Đề nghị quý khách ngồi yên, giữ chặt bát canh." ~BAT-154@.2:-6 !!NHÀ BIẾT BAY!
+ can | BONG.nguong | Dạ vâng, người nói là tớ. Còn căn nhà là nhà tớ. Còn lý do thì... *hỏi em trai tớ ấy*.
+# vd
+BBC-014 trung | BO.hao.dt@-.4 ME.nghi.hong@.4 | Chuyện là bố mới cài cái ứng dụng "Nhà Thông Minh". Bố khoe: "Từ giờ *cả nhà nghe lời cái điện thoại* này!" Mẹ hỏi: "Thế nó có nghe lời em không?"
+BBC-014 trung | =527@.4,-.1*1.2^tinh BO.vui.chi@-.4 | Bố thử bật chế độ im lặng. Bố nói tiếp, miệng mấp máy, *không ra tiếng nào*. Ti vi cũng câm. Con chó sủa ra không khí.
+ rong | ONG.ha.gio@-.8 BA.gian.Xua_tay_từ_chối@-.25 ME.vui.vo@.3 BI.ha.Gọi_loa_tay@.85 | Ông gọi bà, bà không nghe. Bi khóc đòi kẹo, không ai biết là Bi đang khóc. *Mẹ bảo... à, mẹ viết ra giấy: "Cứ để thế một lúc nữa."*
+# rac
+BBC-015 trung | ME.chan.cat@-.4 BO.Ngái_ngủ.di@.4 | Chế độ tiết kiệm pin thì cả nhà đi chậm như ốc. Mẹ thái một củ cà rốt *hết bốn mươi phút*. Bố chớp mắt một cái, trời tối luôn.
+BBC-016 trung | BI.hao.nhao@-.35 =526@.35,-.1*1.2^tinh | Chế độ ban đêm thì tự tắt đèn, tự kéo chăn lên cổ từng người. *Lúc đó là ba giờ chiều.* Bi thì được nghỉ học bài. Bi thích lắm.
+BBC-014 trung! | BI.cuoi.dt@-.4 BO.ha.gio@.4 | Thế là Bi cầm điện thoại, vuốt lên, vuốt xuống. Bố kêu: "Con ơi, đừng bấm cái hình máy..." *Tách.* Muộn rồi bố ạ. ~BAT-051@6 !!BẤM MẤT RỒI!
+BBC-018 rong! nghieng=0>9 | =525@0,-.6/.2*1.6^lo^run^tinh *21 | Sàn nhà rung lên. Hai bên hông thò ra hai cái cánh. Ống khói thành động cơ. Cái nhà lấy đà dọc ngõ... *và rời khỏi mặt đất*! ~BAT-154@2:-4
+BBC-030 trung | =525@.2,-.8/.9*1^lo^di^tinh ONGN.ha.nghieng@-.6 | Nhà tớ bay qua hồ Gươm. Cụ Rùa ngoi lên nhìn, rồi *lặn xuống lại cho lành*. Mấy người đang chụp ảnh cưới được thêm một căn nhà ở phông nền.
+BBC-014 rong nghieng=6>-6 | BA.vui.ngoi@-.8 ONG.cuoi.gio@-.25 ME.ha.giat@.3 BO.roi.gai@.85 | Bên trong, bát đũa trượt sang trái, rồi trượt sang phải. Bà nội buộc nồi cơm vào lưng ghế. Ông nội *xin ngồi cạnh cửa sổ*.
+BBC-160 trung | =525@.35,-.6/.3*1.1^lo^tinh N75:ngu.ha.nghieng@-.45 | Bác Ba đang phơi chăn trên mái, thấy nhà tớ lướt ngang. Bác hét với theo: "*Còn nợ tôi cái thang đấy nhé!*" Bố thò tay qua cửa sổ, vẫy vẫy.
+BBC-102 trung | %14@.4,.1/.8*1.6^lo^tinh BONG.vui.vay@-.4 | Một đàn bồ câu bay ngang, hỏi đây là chuyến đi đâu. Tớ bảo tớ cũng không biết. *Chúng nó lắc đầu, bay làn khác.*
+# nguy
+BBC-014 trung! | BO.roi.dt@-.4 =526@.4,-.1*1.2^run^tinh | Bố bấm tắt. Không được! Bố bấm "trợ giúp". Nó hiện lên: "*Không có mạng. Vui lòng tắt chế độ máy bay để tắt chế độ máy bay.*" ~BAT-051@7:-4
+ can! | BO.so | Bố đọc đi đọc lại ba lần. Rồi bố nhìn vạch pin. *Còn hai phần trăm.* Hết pin thì nhà rơi à? Hay là... bay mãi? !!PIN CÒN 2%!
+BBC-102 rong toi=0>.45 | =525@0,-.4/.5*1.1^lo^di=-.3^tinh | Trời tối dần. Dưới kia, ngõ nhà tớ bé bằng cái kẹo. Ở chỗ nhà tớ là một ô đất trống. *Con Tương vẫn ngồi đó, giữ chỗ.* ~BAT-081@6
+# buon
+BBC-014 can | BI.khoc | Bi mếu: "Em muốn về nhà." Mẹ ôm Bi: "Con đang ở trong nhà mà." Bi lắc đầu: "Không phải. *Nhà là phải có cái ngõ ở ngoài cơ.*"
+ trung | ME.long.Xoa_đầu@.3 BONG.meu@-.35 | Mẹ xem lại cái điện thoại. Sáng nay cả nhà năm người, năm cái màn hình, ngồi cùng một phòng. *Có khi nhà tớ bay đi từ lâu rồi*, chỉ là chưa ai để ý.
+# nghi
+BBC-015 trung | BA.long.dua@.4 BONG.suy@-.4 | Đúng lúc ấy bà nội bê mâm cơm ra. Bà không biết điện thoại là gì. Bà chỉ nói câu bà vẫn nói mỗi tối: "*Ăn cơm. Cất hết máy đi.*"
+ can | BONG.long.gio | Cất máy? Khoan. Cả nhà theo chế độ của cái điện thoại. Vậy nếu... *không còn cái điện thoại nào* thì sao? !!TẮT MÁY ĐI!
+# giai
+BBC-014 rong | BO.nghi.dua@-.85 ME.vui.dua@-.3 ONG.vui.dua@.3 BI.meu.dua@.85 =074@0,.35*1.6^tinh | Bà chìa cái rổ ra. Bố bỏ điện thoại vào. Rồi mẹ. Rồi ông, ông có hai cái. Bi bỏ cái máy tính bảng, *hôn nó một cái rồi mới bỏ*.
+ trung | BA.hao@-.35 =231@.4,-.1*1.2^tinh | Bà lấy cái khăn đậy lại. Tạch. Tạch. Tạch. *Tất cả các màn hình tắt.* Im lặng. Lần này là im lặng thật, nghe được cả tiếng gió.
+BBC-102 rong | =525@0,-.4/.7*1.2^lo^roi^tinh *23 | Rồi căn nhà... thở ra. Nó cụp cánh lại, chao nhẹ như chiếc lá, *hạ xuống đúng cái ô đất của mình*. Con Tương vẫy đuôi, nhích ra một tí. ~BAT-155@6:-8
+BBC-014 rong | BA.cuoi.Ăn_bằng_đũa@-.9 ONG.cuoi.Ăn_bằng_đũa@-.45,-.3 ME.cuoi.Ăn_bằng_đũa@0 BO.cuoi.Ăn_bằng_đũa@.45,-.3 BI.cuoi.Ăn_bằng_đũa@.9 | Bữa cơm hôm đó dài một tiếng rưỡi. Ông kể chuyện hồi đi bộ đội. Bố mới biết là *bố chưa nghe chuyện này bao giờ*.
+ can | BONG.long | Ông kể nó mười năm rồi. *Tại toàn kể lúc bố đang xem điện thoại.*
+# lat
+BBC-014 trung | BO.hao.dua@-.4 ME.vui.gat@.4 | Bố xóa ứng dụng. Bố làm chế độ mới, bằng giấy, dán lên tường: "*Chế độ ăn cơm. Bật lúc bảy giờ tối. Không tắt được.*"
+# ket
+BBC-018 trung! | BI.nguong.gai@-.4 =525@.35,-.2/.3*.9^lo^run^tinh | Có điều... cái nhà bay một lần, nó nghiện. Đêm nào nó cũng *nhấc mái lên một tí*, ngó ra phía hồ Gươm, thở dài. ~BAT-155@6:-8
+# chao
+BBC-014 can | BONG.cuoi.vay | Tối nay nhà bạn thử bật chế độ ăn cơm xem nhé. *Xin quý khách tắt điện thoại.* Bông chào bạn!

@@ -1,0 +1,45 @@
+tieude: Nếu Tia Sét Nướng Được Bánh Mì Thì Sao? | Bông Đại Tỷ
+tap: 196
+do: BONG=018
+mota: Tia sét nóng gấp khoảng năm lần bề mặt Mặt Trời! Nếu nó chịu nướng bánh mì thì mùa giông thành mùa mở tiệm bánh. Có điều có một luật không ai được quên: nghe thấy sấm là phải vào trong nhà ngay.
+tukhoa: nếu thì, tia sét, sấm sét, an toàn khi có giông, bánh mì, thời tiết, khoa học vui, mùa giông
+ghim: Khi có giông, việc đầu tiên bạn làm là gì? ⛈️
+bia: SÉT NƯỚNG/BÁNH MÌ!
+bia_canh: 1
+# mo
+BBC-027 trung! | =542@0,-.1*1.6^nhay^tinh | *Đoàng!* Ổ này chín rồi. Vỏ giòn, ruột mềm, thơm phức, còn bốc khói xèo xèo. Thời gian nướng: *không phẩy không không không hai giây*. ~BAT-154@.2 !!SÉT NƯỚNG BÁNH!
+ can | BONG.hao.gio | Xin chào! Tớ là Bông, hôm nay tớ mặc áo thí nghiệm, đứng *trong nhà, cửa đóng kín*. Bạn nhớ chi tiết này nhé, lát nữa tớ hỏi lại.
+BBC-003 trung | BONG.vui.chi@-.4 =349@.4,-.2*1.2^tinh | Sét nóng cỡ nào? Không khí chỗ tia sét đi qua nóng gấp *khoảng năm lần bề mặt Mặt Trời*! Nóng thế thì nướng con voi còn cháy, nói gì ổ bánh. !!NÓNG GẤP 5 LẦN!
+ can | BONG.suy.gio | Nhưng tưởng tượng nhé: nếu tia sét biết nhẹ tay, chỉ *nướng vừa chín tới*, thì mùa giông sẽ thành mùa gì?
+# vd
+BBC-027 trung | N23.vui.dua@.4 BONG.vui.gat@-.4 | Mùa mở tiệm bánh! Chú thợ bánh bán luôn cái lò điện. Dự báo thời tiết giờ đọc thế này: "*Chiều nay có giông, bánh ra lò lúc bốn giờ mười.*"
+BBC-018 rong toi=.35 Mưa_rào | =543@0,-.7/.6*1.8^lo^tinh =032@-.5,.1*1.6 =032@0,.2*1.6 =032@.5,.1*1.6 | Nhà nào cũng để một cái khay ngoài sân, *rồi vào nhà đóng cửa ngay*. Đám mây đầu bếp bay qua, nhìn từng khay, xắn tay áo. ~BAT-154@5:-4
+ rong! toi=.2 Mưa_rào | =542@-.6,0*1.1^nhay^tinh =542@0,.1*1.1^nhay =542@.6,0*1.1^nhay^tinh *26 | *Đoàng! Đoàng! Đoàng!* Ba phát, ba khay. Cả phố thơm lừng mùi bơ. Có người đứng trong cửa sổ, hít một hơi, no luôn. ~BAT-154@.2 ~BAT-154@1.2 ~BAT-154@2.2
+# rac
+BBC-014 trung | BO.hao.gio@-.4 ME.nghi.hong@.4 | Rắc rối là sét nướng tất, không phân biệt. Mẹ quên con gà ngoài sân... à không, *con gà quay đi chợ về*, chín hai lần. Bố khen giòn. Mẹ khóc.
+BBC-018 trung Mưa_rào | %1@0,.1*1.8^run^tinh | Mướp thì chạy vào chậm đúng nửa giây. Nó không sao cả. Chỉ là *toàn thân nó xoăn tít*, như vừa đi làm tóc về. Nó soi gương. Nó thích. ~BAT-080@6
+BBC-015 trung | BA.gian.Xua_tay_từ_chối@.4 =543@-.35,-.5/.4*1.1^lo^tinh | Đám mây còn hay sáng tạo. Hôm thì bánh vị dưa muối. Hôm thì bánh vị dép. Bà nội gửi thư góp ý: "*Bớt cháy một bên. Và đừng nướng cái thảm chùi chân.*"
+BBC-023 trung toi=.2 | N117.hao.Gọi_loa_tay@-.4 =542@.4,-.1*1.3^nhay^tinh | Bác tổ trưởng đọc loa lịch nướng từng nhà. Nhà thích ruột đặc, nhà thích vỏ dày. *Đám mây ghi hết vào sổ, rồi đánh rơi sổ.* Hôm ấy cả phố ăn nhầm bánh của nhau.
+BBC-025 trung | N23.meu.gai@-.4 N21.hao.gio@.4 | Có hôm trời nắng, cả thành phố không có bánh. Người ta nhìn trời, thở dài. *Trẻ con tan học hỏi nhau: "Bao giờ thì giông hả mày?"*
+BBC-004 trung! toi=.3 | TEO.hao.Chạy@-.35 BONG.so.gio@.4 | Thế rồi Tèo nghĩ ra cách "nướng nhanh hơn". Tèo cầm ổ bánh mì, *định chạy ra giữa sân*, giơ lên trời cho gần mây. !!ĐỪNG RA!
+# nguy
+BBC-004 can! toi=.35 | BONG.gian.Gọi_loa_tay | "TÈO! VÀO NHÀ NGAY!" Tớ hét to hơn cả sấm. Tớ chưa bao giờ hét Tèo to như thế. *Tèo khựng lại, quay vào liền.* ~BAT-154@5
+BBC-007 trung! toi=.2 | TEO.so.Run_cầm_cập@-.35 BONG.gian.hong@.4 | Tèo vừa vào tới hành lang thì... *Đoàng!* Ngoài sân, cái lon nước Tèo đánh rơi biến thành một cái bánh quy đen thui, dẹt lép. ~BAT-154@2.5
+BBC-007 trung | THAY.long.nghieng@.4 TEO.khoc@-.4 | Thầy Nghiêm ngồi xuống bên Tèo, nói rất chậm: "Mây có nhẹ tay tới đâu cũng *không nhìn thấy em đâu*. Từ trên đó, em với ổ bánh giống hệt nhau."
+# nghi
+BBC-007 can | BONG.long | Tớ đếm thử. Thấy chớp, một, hai, ba... rồi mới tới tiếng sấm. *Nghe được sấm nghĩa là sét đã đủ gần để đánh tới mình.* Đừng chờ. Vào nhà!
+ trung | COM.vui.gio@-.4 DUY.vui.viet@.4 | Cốm hỏi: "Thế nướng thì ai canh?" Duy bảo: "*Không ai canh hết.* Để khay đấy. Trời nướng. Mình ở trong nhà chơi cờ."
+ can | BONG.vui.gio | Đơn giản thế thôi đấy! Bánh ở ngoài, người ở trong. *Đảo ngược lại là hỏng cả bánh lẫn người.*
+# giai
+BBC-005 rong | BONG.vui.noi.gio@0 HT.vui.gat@-.6 N117.vui.gat@.6 | Tối đó cả phố họp, chốt ba điều dán khắp nơi. Một: nghe sấm là *vào nhà, đóng cửa*. Hai: không đứng dưới cây to. Ba: chờ ba mươi phút sau tiếng sấm cuối.
+BBC-001 trung | MIT.vui.gio@-.4 THAY.vui.vo@.4 | Mít vẽ hẳn một tấm tranh: đám mây đeo tạp dề, bên dưới chú thích: "*Bạn mây rất tốt. Nhưng bạn mây bị cận.*" Thầy cho mười điểm. ~BAT-184@6
+BBC-014 rong toi=.2 | BO.cuoi.ngoi@-.9 ME.cuoi.vo@-.45,-.3 ONG.cuoi.ngoi@0 BA.cuoi@.45,-.3 BI.cuoi.nhao@.9 | Chiều giông hôm sau, đường vắng tanh. Nhà nào nhà nấy ngồi quây quần bên trong, *đếm sấm như đếm chuông lò*. Vui chưa từng thấy.
+ trung | TEO.nghi.dt@-.4 BI.vui.gio@.4 | Tèo xung phong bấm đồng hồ. Hai mươi tám phút, Bi nắm tay nắm cửa. Tèo lắc đầu: "*Chưa. Còn hai phút. Tớ học khôn rồi.*"
+BBC-018 rong | TEO.cuoi.dua@-.8 COM.cuoi.dua@-.3 BONG.cuoi.gio@.2 N23.cuoi.dua@.75 *7 | Ba mươi phút sau, trời quang, nắng lên. Cửa bật mở, cả phố ùa ra bê khay. *Bánh vẫn còn nóng.* Hóa ra chờ một tí có mất gì đâu.
+ can | BONG.long | Đám mây nhìn xuống sân. Không thấy ai. *Nó thở phào một cái, thành cơn gió mát.* ~BAT-155@4:-8
+# lat
+BBC-027 trung | TEO.hao.dua@-.4 N23.cuoi.nghieng@.4 | Cái lon nước hôm nọ, Tèo đóng khung, treo giữa tiệm bánh. Bên dưới đề: "*Món duy nhất không bán.*"
+# ket
+BBC-014 trung! | %1@-.4,.1*1.6^tinh N92.hao.nghieng@.4 | Còn Mướp, từ hôm có bộ lông xoăn, nó thành mèo mẫu. *Khách tiệm tóc cầm ảnh nó tới, bảo: "Làm cho tôi kiểu này."* ~BAT-080@7
+# chao
+BBC-018 can | BONG.cuoi.vay | Đố bạn: nghe sấm thì làm gì? *Đúng rồi, vào nhà ngay!* Bánh thì để mua ở tiệm nhé. Bông chào bạn!

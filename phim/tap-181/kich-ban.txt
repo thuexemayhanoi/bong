@@ -1,0 +1,46 @@
+tieude: Nếu Con Người Có Đuôi Thì Sao? | Bông Đại Tỷ
+tap: 181
+do: BONG=013
+mota: Mèo có đuôi, chó có đuôi, sao người lại không? Thật ra bạn từng có đuôi đấy! Nếu cái đuôi ấy còn tới giờ thì chẳng ai giấu được chuyện gì: vui là vẫy, sợ là xù, nói dối là... lộ ngay.
+tukhoa: nếu thì, nếu người có đuôi, xương cụt, khoa học vui, cơ thể người, cảm xúc, nói dối
+ghim: Nếu có đuôi, bạn muốn đuôi của con gì? 🐾
+bia: NẾU NGƯỜI/CÓ ĐUÔI!
+bia_canh: 1
+# mo
+BBC-014 trung | =520@.26,-.3*1.15^tinh BO.hao.hong@-0.17 | "Anh có ăn vụng đâu!" Bố nói tỉnh bơ. Mặt rất thật. Giọng rất thật. Nhưng *cái đuôi của bố thì đang vẫy tít*. ~BAT-059@4 !!LỘ RỒI!
+ can | BONG.cuoi.gio | Chào mừng bạn tới thế giới nơi *ai cũng có một cái đuôi*! Ở đây không cần máy phát hiện nói dối đâu. Nhìn phía sau là đủ.
+BBC-003 trung | BONG.vui.chi@-.14 =519@.2,-.28*.95^tinh | Bạn biết không, ai cũng từng có đuôi thật! Hồi mới vài tuần trong bụng mẹ, bạn có một cái đuôi bé xíu. Rồi nó lặn đi, *để lại cái xương cụt*. !!CHUYỆN CÓ THẬT!
+# vd
+BBC-016 trung | BONG.vui.gio@-.14 =519@.2,-.28*1.05^tinh | Vậy nếu nó không lặn đi thì sao? Sáng dậy, tớ có một cái đuôi vàng, xù, chóp trắng. Đẹp mê! *Tớ buộc ngay cho nó cái nơ.*
+BBC-014 trung | BI.ha.Ngoái_lại_nhìn@-.14 =521@.2,-.2/.1*.9^tinh | Bi thì có cái đuôi cụt tròn vo như cục bông. Bi quay lại nhìn. Quay nữa. Quay mãi. *Bi đuổi theo đuôi mình hết buổi sáng.* ~BAT-080@7
+BBC-014 rong | ME.nghi.hong@-.8 =551@-.56,-.28*.95 ONG.cuoi.gio@-.05 =520@.2,-.3*.95 BA.nghi.gio@.65 =552@.88,-.28*.95 | Quần nào cũng phải khoét một lỗ. Ghế nào cũng phải có khe. Còn cửa thang máy thì có thêm biển: "*Xin quý khách thu đuôi vào.*"
+# rac
+BBC-001 trung! | THAY.nghi.gio@.4 TEO.nguong.gai@-.42 =552@-.2,-.25*.9 | Tới lớp. Thầy Nghiêm hỏi: "Ai chưa làm bài tập?" Không ai nói gì. Nhưng *mười bảy cái đuôi cụp xuống cùng một lúc*. ~BAT-062@6
+ trung | TEO.so.lac@-.16 =552@.18,-.25*1^run^tinh | Tèo nói cứng: "Em làm rồi ạ!" Đuôi Tèo quấn quanh chân ghế, thắt nút, *giơ cờ trắng*.
+BBC-004 trung | COM.nguong.che@-.42 =551@-.18,-.25*.95 DUY.nguong.gai@.42 =520@.2,-.35*.8 | Ra chơi, Duy chỉ hỏi mượn Cốm cục tẩy thôi. Bình thường lắm. Mỗi tội hai cái đuôi ở phía sau *tự động nắm lấy nhau*. Cả lớp "ồ" lên. ~BAT-184@6
+BBC-070 trung | N72.nghi.hong@.42 BO.vui.nghieng@-.42 =520@-.16,-.28*1 | Ở cơ quan, sếp kể chuyện cười. Bố cười to: "Ha ha, hay quá sếp ơi!" *Đuôi bố nằm im như sợi dây phơi.* Sếp nhìn cái đuôi rất lâu.
+BBC-025 trung | N21.vui.gio@.45 ME.nghi.lac@-.45 =551@-.16,-.2*1.05 | Đi chợ, mẹ mặc cả: "Đắt thế, thôi chị không lấy." Đuôi mẹ đã *thò sang ôm mớ rau từ bao giờ*. Cô bán rau không giảm một đồng.
+BBC-115 trung | N75.gian.hong@-.45 =552@-.2,-.25*1 N76.gian.hong@.45 =520@.7,-.25*1 | Hai bác hàng xóm giận nhau từ Tết, gặp là quay đi. Mặt thì lạnh tanh. *Đuôi thì vẫy chào nhau rõ là thân.* Quê quá, hai bác phải làm lành.
+BBC-047 trung | N24.roi.gai@.42 =552@.66,-.25*1 N42.gian.lac@-.42 =551@-.16,-.25*1 | Xe buýt thì khỏi nói. Bốn mươi người, bốn mươi cái đuôi. Tới bến, tháo mãi mới ra. *Có người xuống xe với đuôi của người khác.*
+# nguy
+BBC-005 trung | BONG.so.gio@-.4 HT.vui.vay@.4 | Hôm nay tớ phải lên sân khấu, dẫn chương trình trước cả trường. Tớ tập rồi. Tớ thuộc rồi. Tớ mỉm cười thật tươi. *Ổn hết!*
+ trung! | =519@.22,-.3*1.3^run^tinh BONG.nguong@-.14 | Trừ cái đuôi. Nó xù lên như cái chổi lông gà, *run bần bật*, rung cả phông màn. Bốn trăm người nhìn thấy hết. !!XÙ ĐUÔI RỒI!
+ can! | BONG.khoc.che | Tớ ngồi thụp xuống, lấy hai tay đè lên. Tớ giấu được nét mặt, giấu được giọng nói. *Mà cái này thì tớ không giấu được.*
+BBC-006 trung | BONG.meu.Ngồi_bệt_ôm_gối@0 | Tớ chạy vào cánh gà, tìm cái kéo... tìm sợi dây, định buộc nó lại. *Giá mà mình không có đuôi, thì đâu ai biết mình sợ.*
+# nghi
+BBC-006 trung | COM.vui.Quay_lưng_bỏ_đi@.35 =551@.52,.2*.95^run BONG.long@-.4 | Cốm chui vào, ngồi cạnh. Cốm không nói gì. Cốm quay lưng lại cho tớ xem. *Đuôi Cốm cũng đang xù.* Cốm bảo: "Tớ còn chưa lên mà đã thế này."
+ can | BONG.suy | Ơ. Tớ ló ra nhìn xuống hội trường. Hàng ghế đầu, đuôi Duy xù. Đuôi Mít xù. *Đuôi thầy hiệu trưởng cũng xù.* Ai cũng đang lo hộ tớ.
+ can | BONG.long.gio | Hóa ra người ta sợ nhiều lắm. Chỉ là ở thế giới kia, *chẳng ai nhìn thấy đuôi của ai* thôi. !!AI CŨNG XÙ!
+# giai
+BBC-005 trung | BONG.vui.noi.Gọi_loa_tay@-.14 =519@.2,-.28*1.05^tinh | Tớ bước ra. Tớ nói vào micro: "Xin chào cả trường! *Đuôi mình đang run, mình cho nó run tí nhé!*" ~BAT-184@4
+BBC-053 rong! | TEO.cuoi.nhao@-.9 COM.cuoi.vo@-.45,-.2 THAY.cuoi.vo@0 DUY.cuoi.vo@.45,-.2 MIT.cuoi.nhao@.9 | Cả hội trường cười ồ. Rồi bốn trăm cái đuôi cùng vẫy lên. *Gió mát rượi.* Tự nhiên đuôi tớ xẹp xuống, rồi vẫy theo. ~BAT-072@4
+BBC-005 trung | BONG.hao.gio@-.14 =519@.2,-.28*.95^tinh | Tớ dẫn trọn chương trình, vấp đúng ba lần. Lần nào vấp, *cả trường cũng vẫy đuôi cho tớ đi tiếp*. Chưa bao giờ tớ thấy dễ thở thế.
+# lat
+BBC-014 trung | BO.hao.gat@-.42 =520@-.16,-.28*1.1 ME.vui.nghieng@.45 | Tối, bố khen: "Món này... cũng được." Mẹ lườm. Rồi mẹ nhìn ra sau. *Đuôi bố đang vẫy tới mức quét sạch cả phòng khách.* Mẹ gắp thêm.
+ can | ME.cuoi | Mẹ bảo: "Lấy nhau mười lăm năm, *giờ mới biết là anh thích canh cua*." Mười lăm năm bố toàn nói "cũng được".
+# giai
+BBC-016 trung | BONG.long.nghieng@0 | Tỉnh dậy, sờ ra sau. Không có gì. Chỉ có cái xương cụt bé xíu. *Vậy là mình phải tự nói ra bằng miệng thôi.*
+# ket
+BBC-018 trung! | BI.cuoi.Chạy@-.4 %1@.4,.1*1.6 | Bi thì không chịu thua. Bi buộc cái chổi vào lưng quần, vẫy lia lịa. Mướp nhìn cái chổi, nhìn đuôi mình, *rồi đi ra chỗ khác cho đỡ ngượng*. ~BAT-080@7
+# chao
+BBC-014 can | BONG.cuoi.vay | Hôm nay có gì vui, nói với ai đó nhé. *Vì họ đâu có thấy đuôi bạn đang vẫy.* Bông chào bạn!

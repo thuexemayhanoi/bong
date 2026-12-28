@@ -1,0 +1,45 @@
+tieude: Nếu Cầu Vồng Là Cây Cầu Đi Được? | Bông Đại Tỷ
+tap: 191
+do: BONG=085
+mota: Bạn có biết cầu vồng thật ra là hình tròn không? Từ dưới đất mình chỉ thấy có một nửa! Nếu cầu vồng là cây cầu đi được thì cả phố rủ nhau lên... rồi mới nhớ ra: cầu vồng chỉ hiện có một lúc thôi!
+tukhoa: nếu thì, cầu vồng, cầu vồng hình tròn, sau cơn mưa, bảy sắc cầu vồng, khoa học vui, khúc xạ ánh sáng
+ghim: Bạn muốn đi trên dải màu nào của cầu vồng? 🌈
+bia: ĐI BỘ TRÊN/CẦU VỒNG!
+bia_canh: 1
+# mo
+BBC-032 rong | =536@0,-.7*2.2^tinh BONG.cuoi.gio@-.3,.2 BI.cuoi.nhao@.3,.2 | Mời bạn bước lên! Vịn tay vào dải đỏ nhé. Dải vàng hơi trơn. Dải tím thì đang sơn lại. *Và làm ơn đừng ăn dải cam*, nó không phải kẹo đâu. ~BAT-065@.2:-6 !!CẦU VỒNG ĐI ĐƯỢC!
+ can | BONG.hao | Vừa mưa xong, trời hửng nắng, là có cầu ngay. *Không cần xi măng, không thu phí.* Nếu cầu vồng đi được thì bạn định đi đâu trước?
+BBC-003 trung | BONG.vui.chi@-.4 =325@.4,-.1*1.4^tinh | Kể bạn nghe bí mật này: cầu vồng thật ra *hình tròn* cơ! Đứng dưới đất thì mặt đất che mất một nửa. Ngồi máy bay, có người nhìn thấy trọn cả vòng. !!CHUYỆN CÓ THẬT!
+ can | BONG.vui.gio | Nó là nắng chui vào giọt mưa, bẻ cong, rồi chui ra thành bảy màu. *Nên muốn thấy thì phải quay lưng lại Mặt Trời.* Mẹo đấy, nhớ nhé!
+# vd
+BBC-023 trung | =536@.2,-.7*1.8^di=.15^tinh BI.ha.chi@-.6 | Còn cái cầu vồng này thì mọc hẳn hai cái chân. Nó bước cộp cộp vào ngõ, *đặt một chân trước cửa nhà tớ*, hỏi: "Có ai qua sông không ạ?" ~BAT-159@6
+BBC-018 rong | BI.cuoi.Leo_cầu_thang@-.5 =536@0,-.7*2^tinh COM.cuoi.gio@.1,.2 TEO.cuoi.nhao@.6,.2 DUY.nghi.gai@1,.1 | Tụi tớ trèo lên. Đi chân nào màu nấy! Cốm đi dải đỏ, má đỏ hồng. Duy đi dải chàm, *nói chuyện tự nhiên buồn buồn*. Bi chạy dải tím, tím luôn cả áo.
+BBC-102 trung | TEO.cuoi.Trượt_dài@-.2 BONG.cuoi.gio@.45 | Lên tới đỉnh thì nhìn thấy cả thành phố bé như bàn cờ. Rồi sao nữa? *Rồi trượt xuống chứ sao!* Víuuuu! Mông Tèo bảy màu. ~BAT-155@4
+# rac
+BBC-023 rong | N117.hao.gio@-.9 N96.vui.di@-.45 N24.vui.vay@0 N21.vui.dua@.45 N75.vui.di@.9 | Tin lan ra. Hôm sau trời mưa, *cả phố ôm ghế ra ngồi chờ tạnh*. Chưa bao giờ người ta mong mưa đến thế. Có người còn tắm cho mây.
+BBC-129 trung | N24.ha.dt@-.4 N124.gian.gio@.4 | Kẹt xe à? Đi cầu vồng! Bác tài chở nguyên một xe khách lên dải vàng. Đèn giao thông phải lên theo, *đứng ở dải lục cho nó hợp màu*.
+BBC-025 trung | N21.hao.gio@.4 ME.nghi.hong@-.4 | Cô bán rau gánh hàng lên đỉnh cầu: "Rau trên mây đây! *Rau gần trời, sạch hơn hai mươi phần trăm!*" Giá thì đắt hơn bốn mươi phần trăm.
+BBC-102 trung | BO.hao.dt@-.4 ME.vui.gio@.4 | Bố chụp ảnh. Bố lùi, bố lùi nữa cho đủ bảy màu. Mẹ bảo thôi đủ rồi anh ơi. *Bố lùi thêm đúng một bước.* May mà dải tím nó đỡ kịp.
+BBC-030 trung | ONG.hao.Khoác_vai@-.3 ONGN.hao@.3 | Ông nội với ông ngoại hẹn nhau ở giữa cầu, mỗi ông đi từ một nhà. Trải chiếu, pha trà, bày bàn cờ. *Hai ông tuyên bố: ở đây luôn.*
+# nguy
+BBC-004 trung | THAY.vui.gio@.4 MIT.vui.gat@-.4 | Thầy Nghiêm dạy luôn tiết Mỹ thuật trên dải lục. Mít chấm bút xuống chân, *khỏi cần mang màu*. Bức tranh nào cũng được mười.
+BBC-102 trung! | DUY.so.dt@-.4 BONG.ha.nghieng@.4 | Đúng bốn giờ, Duy tái mặt, giơ quyển sổ ra: "Bông ơi. Cầu vồng cần *cả nắng lẫn mưa*. Mà... mưa thì tạnh rồi. Nắng cũng sắp tắt." !!SẮP TAN RỒI!
+ rong! | =536@0,-.7*2^run^mo^tinh N96.so.nga@-.7,.2 N117.so.gio@.7,.2 | Dưới chân tớ, dải tím nhạt đi. Rồi dải chàm. Nhìn xuyên qua thấy cả mái nhà. *Trên cầu còn hơn một trăm người, một xe buýt, và một gánh rau.* ~BAT-046@.3
+BBC-102 trung! | N117.so.Gọi_loa_tay@-.4 N75.so.Chạy@.4 | Ai cũng đòi xuống trước. Người đẩy, người kéo. Người thì quay lại nhặt dép. *Cầu càng rung thì màu càng rụng.* ~BAT-174@.3:-4
+# buon
+BBC-102 trung | =536@0,-.4*1.6^run^tinh | Cây cầu mím môi, gồng hết sức, mồ hôi rơi từng giọt bảy màu. Nó thì thầm: "*Từ từ thôi... tớ giữ được mà... tớ giữ được...*" Mà chân nó run lắm rồi.
+# nghi
+BBC-102 can | BONG.suy | Nó cần nắng, và cần mưa. Nắng thì còn một vệt cuối phía đằng tây. Còn mưa... mưa thì lấy ở đâu ra bây giờ?
+ trung | BI.vui.Uống_nước@-.35 BONG.long@.4 | Bi đang uống nước. Bi sặc. *Phụt!* Một đám bụi nước bay ra. Ngay chỗ ấy, dải tím... *đậm lại một tí*. !!PHUN NƯỚC!
+# giai
+BBC-018 rong! | BO.vui.nem@-.9 COM.vui.nem@-.4 TEO.vui.nem@.1 ME.vui.nem@.55 N51.vui.nem@1 | "Cả nhà ơi! Mang vòi nước ra sân!" Vòi tưới cây, bình xịt tóc, súng nước. *Cả phố đứng quay lưng về phía Mặt Trời*, phun lên trời mù mịt! ~BAT-059@.3
+BBC-102 rong | =536@0,-.7*2.1^nhay^tinh BONG.vui.gio@-.6,.2 *79 | Bảy màu bừng trở lại! Tớ đứng giữa cầu, giơ tay: "Người già đi trước! Rồi tới em bé! *Rồi tới gánh rau!*" ~BAT-184@.3
+ rong | N132.vui.di@-.9 N44.cuoi.di@-.45 ONG.cuoi.di@0 N24.vui.di@.45 N117.vui.gat@.9 | Không ai chen nữa. Một hàng, vịn vai nhau, đi xuống. Bốn mươi. Bảy mươi. Một trăm linh ba. *Người cuối cùng chạm đất, thì vệt nắng cũng tắt.*
+BBC-018 trung toi=0>.25 | =536@0,-.5*1.7^mo^tinh | Cầu vồng nhìn lại một lượt, thấy đủ cả rồi mới thở ra. Nó cúi chào, *mờ dần từ tím đến đỏ*. Cả phố cúi chào lại nó. ~BAT-184@5
+ can toi=.25 | BONG.long | Có những thứ đẹp mà không ở lâu được. *Nhưng nó đã cố ở lại tới lúc mình an toàn.*
+# lat
+BBC-160 trung | ONG.nguong.gai@-.35 ONGN.nguong.gai@.35 | Tối, kiểm lại quân số: thiếu hai ông. Hai ông vẫn ngồi đánh cờ, *trên không, không có cầu nào cả*. Tại ván cờ căng quá, chưa ai nhìn xuống. ~BAT-062@6
+# ket
+BBC-015 trung! | ME.gian.hong@.4 BI:do.nguong.gai@-.4 | Còn bộ quần áo của Bi, mỗi lần giặt lại ra một màu khác. Hôm qua tím. Hôm nay đỏ. *Mẹ đang phơi, và mẹ không dám đoán ngày mai.* ~BAT-062@7
+# chao
+BBC-018 can | BONG.cuoi.vay | Lần tới tạnh mưa, nhớ quay lưng lại Mặt Trời nhé. *Nó đang đứng chờ bạn đấy.* Bông chào bạn!
