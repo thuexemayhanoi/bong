@@ -1201,12 +1201,12 @@
  },
  {
   "tap": 121,
-  "ten": "Nếu sét nướng bánh mì, mùa giông thành tiệm bánh",
+  "ten": "Nếu ông bà đi học cùng lớp tớ",
   "hook": "",
-  "luat": "Nếu tia sét nào cũng nướng chín đồ ăn ngoài trời",
+  "luat": "Nếu ông bà đi học lại cùng lớp Bông",
   "tinh_huong": "",
-  "cao_trao": "Mọi người ở yên trong nhà, chỉ để khay bánh ngoài sân",
-  "twist": "Mướp xoăn hết lông. Thật: sét nóng gấp khoảng 5 lần bề mặt Mặt Trời (NOAA). Phải nhắc an toàn khi có giông",
+  "cao_trao": "Bông ngồi cạnh giúp ông dùng máy chiếu",
+  "twist": "Ông dạy thầy một bài thơ cũ. Thật: học sinh tiểu học lớn tuổi nhất là cụ Kimani Maruge, Kenya, vào lớp một năm 84 tuổi (Guinness)",
   "nhom": "Nếu thì"
  },
  {
@@ -1231,7 +1231,7 @@
  },
  {
   "tap": 124,
-  "ten": "Ngày lễ, đĩa bay xếp hàng gửi xe ngõ tớ",
+  "ten": "Đĩa bay xếp hàng gửi xe ngõ tớ",
   "hook": "",
   "luat": "Ai gửi xe ở ngõ cũng phải lấy vé, kể cả đĩa bay",
   "tinh_huong": "",
@@ -1311,22 +1311,22 @@
  },
  {
   "tap": 132,
-  "ten": "Gõ sai một chữ, đồ thật đổi theo",
+  "ten": "Bố mua sofa 99 nghìn, giao tới bé bằng hộp diêm",
   "hook": "",
-  "luat": "Gõ sai chữ trên điện thoại thì đồ thật đổi theo chữ bị sửa",
+  "luat": "Hàng mua trên mạng to đúng bằng số tiền đã trả",
   "tinh_huong": "",
-  "cao_trao": "Gõ đúng tên, đủ dấu, từng món",
-  "twist": "Ông gõ thành ống, hiện ra cái ống",
+  "cao_trao": "Bố bấm thừa số 0 khi mua con vịt nhựa, vịt chắn kín ngõ",
+  "twist": "Trả lại từng nghìn thì vịt co lại; sofa bé thành ghế cho Mướp",
   "nhom": "Công nghệ dở khóc dở cười"
  },
  {
   "tap": 133,
-  "ten": "Ai góp ý, tấm thiệp tặng mẹ đổi hình",
+  "ten": "Kể xấu nhau, cá chép ông Táo chìm nghỉm",
   "hook": "",
-  "luat": "Ai góp ý gì về món đồ đang làm thì món đồ đổi theo",
+  "luat": "Cá chép chở ông Táo bay cao theo điều tốt, chìm xuống theo điều xấu nhà mình kể",
   "tinh_huong": "",
-  "cao_trao": "Hỏi thẳng người nhận là mẹ",
-  "twist": "Con làm gì mẹ cũng thích, thiệp thành hình Bông",
+  "cao_trao": "Cả nhà đang cãi nhau vì dọn nhà, cá nằm đáy chậu",
+  "twist": "23 tháng Chạp. Ông Táo xin ở lại ăn cơm",
   "nhom": "Cổ tích bị lỗi"
  },
  {
@@ -1381,52 +1381,52 @@
  },
  {
   "tap": 139,
-  "ten": "Bấm điều hòa 16 độ, phòng thành Bắc Cực",
+  "ten": "Giao thừa, năm cũ ngồi lì nhà tớ",
   "hook": "",
-  "luat": "Chỉnh bao nhiêu độ thì phòng thành nơi có nhiệt độ đó",
+  "luat": "Năm cũ chỉ chịu đi khi nhà mình cảm ơn đủ những chuyện của năm",
   "tinh_huong": "",
-  "cao_trao": "Bấm 26 độ, phòng thành vườn quê của ông",
-  "twist": "Mướp nằm đè lên điều khiển",
+  "cao_trao": "Còn năm phút, ngựa năm cũ ôm chặt chân bàn, dê năm mới đứng ngoài cửa",
+  "twist": "Đêm 29 Tết. Ngựa quên mũ, sang năm quay lại lấy",
   "nhom": "Nhà Bông"
  },
  {
   "tap": 140,
-  "ten": "Há miệng to bao nhiêu, quán bưng ra bấy nhiêu",
+  "ten": "Mùng một, chúc Tết câu nào thành thật câu đó",
   "hook": "",
-  "luat": "Quán mang ra lượng đồ ăn đúng bằng độ há miệng",
+  "luat": "Sáng mùng một, chúc câu gì là câu đó thành thật y nguyên từng chữ",
   "tinh_huong": "",
-  "cao_trao": "Há vừa phải",
-  "twist": "Ông chủ ngáp, bếp bưng ra con trâu",
+  "cao_trao": "Tiền vào như nước làm ngập nhà",
+  "twist": "Chúc điều nho nhỏ và thật lòng",
   "nhom": "Ăn gì hôm nay"
  },
  {
   "tap": 141,
-  "ten": "Nếu hạt gạo to bằng quả bưởi",
+  "ten": "Nếu tin nhắn phải đi bộ đến người nhận",
   "hook": "",
-  "luat": "Nếu hạt gạo to bằng quả bưởi",
+  "luat": "Nếu tin nhắn phải tự đi bộ",
   "tinh_huong": "",
-  "cao_trao": "Mỗi người ăn một hạt",
-  "twist": "Kiến gọi cả họ đến khiêng một hạt",
+  "cao_trao": "Gửi tin ngắn nhất, chạy nhanh nhất",
+  "twist": "Tin chúc Tết năm ngoái giờ mới tới. Thật: đi bộ 5 km/giờ thì Hà Nội vào TP.HCM khoảng 1.700 km mất hơn 14 ngày không nghỉ",
   "nhom": "Nếu thì"
  },
  {
   "tap": 142,
-  "ten": "Lau bảng một cái, lớp có tuyết rơi",
+  "ten": "Ổ gà trên đường có gà thật",
   "hook": "",
-  "luat": "Lau bảng thì bụi phấn thành tuyết trong lớp",
+  "luat": "Mỗi ổ gà trên đường đều có gà ở",
   "tinh_huong": "",
-  "cao_trao": "Viết ít chữ, lau nhẹ, tuyết vừa đủ mát",
-  "twist": "Giữa mùa nóng cả trường xin lau bảng",
-  "nhom": "Sân trường"
+  "cao_trao": "Dụ gà về vườn bằng thóc",
+  "twist": "Gà sang đẻ trứng ở ổ voi",
+  "nhom": "Phố xá kỳ quặc"
  },
  {
   "tap": 143,
-  "ten": "Con ốc sên bò qua, cả nhà chậm như phim",
+  "ten": "Nhìn cá vàng một cái, quên luôn đang định làm gì",
   "hook": "",
-  "luat": "Ốc bò qua đâu thì mọi thứ ở đó chậm lại",
+  "luat": "Ai nhìn vào mắt cá vàng thì quên việc đang định làm",
   "tinh_huong": "",
-  "cao_trao": "Đặt ốc lên chiếc lá, đưa ra vườn",
-  "twist": "Bi đặt ốc lên bài kiểm tra",
+  "cao_trao": "Cả nhà đứng quanh bể cá, không ai nhớ mình ra đó làm gì",
+  "twist": "Cá vàng nhớ hết, vì cá vàng nhớ lâu hơn 3 giây nhiều",
   "nhom": "Hội thú cưng"
  },
  {
@@ -1451,12 +1451,12 @@
  },
  {
   "tap": 146,
-  "ten": "Nếu tin nhắn phải đi bộ đến người nhận",
+  "ten": "Nếu hạt gạo to bằng quả bưởi",
   "hook": "",
-  "luat": "Nếu tin nhắn phải tự đi bộ",
+  "luat": "Nếu hạt gạo to bằng quả bưởi",
   "tinh_huong": "",
-  "cao_trao": "Gửi tin ngắn nhất, chạy nhanh nhất",
-  "twist": "Tin chúc mừng năm mới tới vào mùa hè",
+  "cao_trao": "Mỗi người ăn một hạt",
+  "twist": "Kiến gọi cả họ đến khiêng một hạt. Thật: 1.000 hạt gạo chỉ nặng khoảng 20 gam",
   "nhom": "Nếu thì"
  },
  {
@@ -1491,13 +1491,13 @@
  },
  {
   "tap": 150,
-  "ten": "Đội mũ lưỡi trai, che nắng cả phố",
+  "ten": "Lau bảng một cái, lớp có tuyết rơi",
   "hook": "",
-  "luat": "Vành mũ đổ bóng dài cả cây số",
+  "luat": "Lau bảng thì bụi phấn thành tuyết trong lớp",
   "tinh_huong": "",
-  "cao_trao": "Xoay mũ ra sau",
-  "twist": "Cả lớp đội mũ làm giàn che lễ tổng kết. Gần tập 101: phải đổi cách gỡ",
-  "nhom": "Tủ đồ phép thuật"
+  "cao_trao": "Bốn mươi bạn cùng lau, lớp có bão tuyết",
+  "twist": "Viết chữ to, lau bằng khăn ẩm thì hết bụi. Cả trường xin nặn người tuyết",
+  "nhom": "Sân trường"
  },
  {
   "tap": 151,
@@ -1521,12 +1521,12 @@
  },
  {
   "tap": 153,
-  "ten": "Cuối năm, ngăn bàn trả đồ 10 năm trước",
+  "ten": "Bàn cuối lớp tớ cách bảng hai cây số",
   "hook": "",
-  "luat": "Ngăn bàn trả lại mọi đồ học sinh từng bỏ quên",
+  "luat": "Càng ít phát biểu, bàn càng trôi xa bảng",
   "tinh_huong": "",
-  "cao_trao": "Tổ chức trả đồ cho chủ",
-  "twist": "Bố nhận lại lá thư hồi đi học",
+  "cao_trao": "Tèo ngồi xa quá phải đi xe buýt lên bảng",
+  "twist": "Hỏi một câu ngây ngô cũng được kéo lại gần",
   "nhom": "Sân trường"
  },
  {
@@ -1535,7 +1535,7 @@
   "hook": "",
   "luat": "Món nào chín thì hô tên mình, càng ngon càng to",
   "tinh_huong": "",
-  "cao_trao": "Nấu món tên ngắn, hô nhỏ",
+  "cao_trao": "Rằm tháng Giêng, cả mâm cỗ cùng hô",
   "twist": "Món của Bi hô chưa ngon",
   "nhom": "Ăn gì hôm nay"
  },
@@ -1621,13 +1621,13 @@
  },
  {
   "tap": 163,
-  "ten": "Đồng phục in nhầm cỡ, trùm cả trường",
+  "ten": "Bấm điều hòa 16 độ, phòng thành Bắc Cực",
   "hook": "",
-  "luat": "Đồng phục đặt nhầm cỡ, mặc vào che cả tòa nhà",
+  "luat": "Chỉnh bao nhiêu độ thì phòng thành nơi có nhiệt độ đó",
   "tinh_huong": "",
-  "cao_trao": "Dùng áo làm phông chụp ảnh tổng kết",
-  "twist": "Cả trường ký lưu bút lên áo",
-  "nhom": "Tủ đồ phép thuật"
+  "cao_trao": "Bấm 26 độ, phòng thành vườn quê của ông",
+  "twist": "Mướp nằm đè lên điều khiển",
+  "nhom": "Nhà Bông"
  },
  {
   "tap": 164,
@@ -1661,13 +1661,13 @@
  },
  {
   "tap": 167,
-  "ten": "Hàng thể dục co lại như lò xo",
+  "ten": "Há miệng to bao nhiêu, quán bưng ra bấy nhiêu",
   "hook": "",
-  "luat": "Hô nhìn trước thẳng thì nén lại, giải tán thì bật tung",
+  "luat": "Quán mang ra lượng đồ ăn đúng bằng độ há miệng",
   "tinh_huong": "",
-  "cao_trao": "Xin thầy hô nghỉ trước khi giải tán",
-  "twist": "Thầy hô nhầm, chính thầy bật lên. Gần tập 117: phải đổi cách gỡ",
-  "nhom": "Sân trường"
+  "cao_trao": "Há vừa phải",
+  "twist": "Ông chủ ngáp, bếp bưng ra con trâu",
+  "nhom": "Ăn gì hôm nay"
  },
  {
   "tap": 168,
@@ -1691,13 +1691,13 @@
  },
  {
   "tap": 170,
-  "ten": "Ổ gà trên đường có gà thật",
+  "ten": "Ai góp ý, tấm thiệp 8/3 tặng mẹ đổi hình",
   "hook": "",
-  "luat": "Mỗi ổ gà trên đường đều có gà ở",
+  "luat": "Ai góp ý gì về món đồ đang làm thì món đồ đổi theo",
   "tinh_huong": "",
-  "cao_trao": "Dụ gà về vườn bằng thóc",
-  "twist": "Gà sang đẻ trứng ở ổ voi",
-  "nhom": "Phố xá kỳ quặc"
+  "cao_trao": "Hỏi thẳng người nhận là mẹ",
+  "twist": "Con làm gì mẹ cũng thích, thiệp thành hình Bông",
+  "nhom": "Cổ tích bị lỗi"
  },
  {
   "tap": 171,
@@ -1741,7 +1741,7 @@
  },
  {
   "tap": 175,
-  "ten": "Ngày của Cha, bố lắp tủ thành ô tô",
+  "ten": "Bố lắp tủ theo tờ hướng dẫn, ra cái ô tô",
   "hook": "",
   "luat": "Đồ lắp đúng y chữ trong tờ hướng dẫn, kể cả lỗi in",
   "tinh_huong": "",
@@ -1751,12 +1751,12 @@
  },
  {
   "tap": 176,
-  "ten": "Nếu một phút có 100 giây thì sao?",
+  "ten": "Nếu cả nhà ngủ đông như gấu",
   "hook": "",
-  "luat": "Nếu một phút có một trăm giây",
+  "luat": "Nếu người ngủ đông như gấu",
   "tinh_huong": "",
-  "cao_trao": "Dùng đồng hồ mới để nấu mì đúng giờ",
-  "twist": "Bi xin thêm bốn mươi giây mỗi phút chơi. Gần tập 111: phải đổi góc kể",
+  "cao_trao": "Tỉnh dậy: hộp thư đầy, cây mọc trong phòng, bài tập nợ cả mùa",
+  "twist": "Thật: gấu ngủ đông có thể hơn 100 ngày không ăn không uống (NPS)",
   "nhom": "Nếu thì"
  },
  {
@@ -1791,12 +1791,12 @@
  },
  {
   "tap": 180,
-  "ten": "Cây phượng trường tớ bị trừ điểm thi đua",
+  "ten": "Cây gạo trường tớ bị trừ điểm thi đua",
   "hook": "",
   "luat": "Cờ đỏ chấm thi đua mọi thứ trên sân, kể cả cây",
   "tinh_huong": "",
   "cao_trao": "Cộng điểm cho phượng vì đẹp",
-  "twist": "Phượng được khen, đỏ thêm cả trường",
+  "twist": "Cây gạo được khen, nở đỏ cả trường (tháng 3 mùa hoa gạo)",
   "nhom": "Sân trường"
  },
  {
@@ -1831,12 +1831,12 @@
  },
  {
   "tap": 184,
-  "ten": "Nói bật quạt, loa bật quả lạc",
+  "ten": "Bật chế độ máy bay, nhà tớ cất cánh",
   "hook": "",
-  "luat": "Loa làm đúng lệnh nhưng nghe sai một dấu",
+  "luat": "Điện thoại bật chế độ gì thì cả nhà theo chế độ đó",
   "tinh_huong": "",
-  "cao_trao": "Nói chậm, rõ từng dấu",
-  "twist": "Cảm ơn thành cám, loa tự đi nấu cám",
+  "cao_trao": "Bi bấm chế độ máy bay, nhà bay qua hồ Gươm",
+  "twist": "Chế độ im lặng, chế độ ban đêm; tắt điện thoại thì cả nhà mới ngồi ăn cơm được",
   "nhom": "Công nghệ dở khóc dở cười"
  },
  {
@@ -1891,12 +1891,12 @@
  },
  {
   "tap": 190,
-  "ten": "Mặc áo mưa, tiếng ồn trượt khỏi người",
+  "ten": "Xỏ nhầm dép mẹ, tớ sống nguyên một ngày của mẹ",
   "hook": "",
-  "luat": "Mặc áo mưa thì mọi âm thanh trượt khỏi người",
+  "luat": "Đi dép của ai thì chân tự đi làm việc của người đó tới tối",
   "tinh_huong": "",
-  "cao_trao": "Bỏ mũ áo ra, chỉ nghe tiếng cần nghe",
-  "twist": "Mướp mặc áo mưa, không nghe gọi ăn",
+  "cao_trao": "Bông xỏ dép mẹ, một mình làm ba việc; mẹ xỏ dép Bi đi đá bóng",
+  "twist": "Cả nhà đổi dép cho nhau mỗi tháng một ngày",
   "nhom": "Tủ đồ phép thuật"
  },
  {
@@ -1951,12 +1951,12 @@
  },
  {
   "tap": 196,
-  "ten": "Nếu ông bà đi học cùng lớp tớ",
+  "ten": "Nếu sét nướng bánh mì, mùa giông thành tiệm bánh",
   "hook": "",
-  "luat": "Nếu ông bà đi học lại cùng lớp Bông",
+  "luat": "Nếu tia sét nào cũng nướng chín đồ ăn ngoài trời",
   "tinh_huong": "",
-  "cao_trao": "Bông ngồi cạnh giúp ông dùng máy chiếu",
-  "twist": "Ông dạy thầy một bài thơ cũ",
+  "cao_trao": "Mọi người ở yên trong nhà, chỉ để khay bánh ngoài sân",
+  "twist": "Mướp xoăn hết lông. Thật: sét nóng gấp khoảng 5 lần bề mặt Mặt Trời (NOAA). Phải nhắc an toàn khi có giông",
   "nhom": "Nếu thì"
  },
  {

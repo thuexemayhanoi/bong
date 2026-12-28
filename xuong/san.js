@@ -4,6 +4,7 @@ const {L,vai,NG,BC,SV,BLU,H,K2,dien,dienDoi,DOI,mon}=K,{THREE,gop,kep,tron,em,na
 // đồ thêm riêng cho phim, ngoài 75 đạo cụ gốc
 import {DO} from '../tai-san/kho/do-vat.js';DO['BDC-901']='t .022,1,.022,8 @0,.3,0 #go;k .2,.34,12,.05 @0,0,0 #nghe;t .07,.09,.06,10 @0,.3,0 #gach;b .06:no:.16 @0,.42,.07 #gach';
 import '../tai-san/kho/do-vat-5.js';
+import '../tai-san/kho/do-vat-6.js';
 const KINH={1:'h .235,.15,.05,.03 @.138,.0,0 x2 #den;h .08,.03,.04,.01 @0,.09,0 #den;h .025,.035,.34 @.262,.09,-.17 x2 #den;h .07,.018,.052 @.1,.105,.004 x2 r0,0,-24 #xam+',2:'o .09,.02 @.138,.075,0 x2 #gach;h .08,.025,.03,.01 @0,.09,0 #gach;h .022,.03,.34 @.24,.09,-.17 x2 #gach'};// kính râm, gọng không tròng
 const TENPX={'PX-1':'Phố nhà ống','PX-2':'Phố nhà ống ban đêm','PX-3':'Phố nhà ống dãy khác','PX-4':'Làng quê mái ngói'};
 // chỗ đứng [x,y,z] và phần che trước mặt cần ẩn, cho bối cảnh mà chỗ tự tính không hợp
