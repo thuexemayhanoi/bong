@@ -2,7 +2,7 @@
 import http from 'node:http';import fs from 'node:fs';import path from 'node:path';
 const {chromium}=await import(process.env.PLAYWRIGHT||'/opt/npm-tools/node_modules/playwright/index.mjs');
 const goc=path.resolve(import.meta.dirname,'../tai-san');const [ra='tai-san/anh-mau',loc='']=process.argv.slice(2);const T=loc.split(',').filter(Boolean);
-const doc=f=>JSON.parse(fs.readFileSync(path.join(goc,f),'utf8'));const dm=[...doc('danh-muc.json'),...doc('danh-muc-phim.json'),...doc('danh-muc-mua-2.json')].filter(d=>!/^(BAT|BGI|NBG)/.test(d.ma)&&(!T.length||T.some(t=>t.includes('..')?d.ma>=t.split('..')[0]&&d.ma<=t.split('..')[1]:d.ma.startsWith(t))));
+const doc=f=>JSON.parse(fs.readFileSync(path.join(goc,f),'utf8'));const dm=[...doc('danh-muc.json'),...doc('danh-muc-phim.json'),...doc('danh-muc-mua-2.json'),...doc('danh-muc-phim-2.json')].filter(d=>!/^(BAT|BGI|NBG)/.test(d.ma)&&(!T.length||T.some(t=>t.includes('..')?d.ma>=t.split('..')[0]&&d.ma<=t.split('..')[1]:d.ma.startsWith(t))));
 const ty={'.html':'text/html','.js':'text/javascript','.json':'application/json','.woff2':'font/woff2'};
 const srv=http.createServer((q,s)=>{const f=path.join(goc,decodeURIComponent(q.url.split('?')[0]));if(!f.startsWith(goc)){s.writeHead(403);return s.end();}fs.readFile(f,(e,d)=>{if(e){s.writeHead(404);return s.end();}s.writeHead(200,{'content-type':ty[path.extname(f)]||'application/octet-stream'});s.end(d);});}).listen(0,'127.0.0.1');
 fs.mkdirSync(ra,{recursive:true});const b=await chromium.launch({executablePath:process.env.CHROME||'/usr/bin/google-chrome',args:['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']});

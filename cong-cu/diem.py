@@ -1,7 +1,7 @@
 """Ghi điểm QA (0-10) sau khi nhìn bảng ảnh: python3 cong-cu/diem.py BDC-076..BDC-337=8 BDC-210=7 …  (món ghi sau đè món ghi trước)"""
 import json, sys
 from pathlib import Path
-G = Path(__file__).resolve().parent.parent / 'tai-san'; f = G / 'diem-phim.json'; D = json.loads(f.read_text('utf8')) if f.exists() else {}; M = [d['ma'] for d in json.loads((G / 'danh-muc-phim.json').read_text('utf8'))]
+G = Path(__file__).resolve().parent.parent / 'tai-san'; f = G / 'diem-phim.json'; D = json.loads(f.read_text('utf8')) if f.exists() else {}; M = [d['ma'] for t in ('danh-muc-phim.json', 'danh-muc-phim-2.json') for d in json.loads((G / t).read_text('utf8'))]
 for a in sys.argv[1:]:
     k, v = a.split('='); x, _, y = k.partition('..'); y = y or x
     for m in M:

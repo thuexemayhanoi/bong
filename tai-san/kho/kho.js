@@ -1,10 +1,10 @@
 // Cửa vào của kho: danh mục, dựng theo mã, ảnh mẫu, đo kiểm.
-import * as L from './loi.js';import {vat,mon} from './do-vat.js';import './do-vat-2.js';import './do-vat-3.js';import './do-vat-4.js';import './do-vat-5.js';import './do-vat-6.js';import {VAI,TRANGPHUC,BONG,vai} from './dan-vai.js';import './dan-vai-2.js';import './trang-phuc-2.js';import * as NG from './nguoi.js';import {SV} from './con-vat.js';import {BC,phongKin} from './boi-canh.js';import './boi-canh-2.js';import './boi-canh-3.js';import {BLU,NHIN,FOV} from './co-che.js';import './co-che-2.js';import './co-che-3.js';import * as H from './hieu-ung.js';import './hieu-ung-2.js';import * as K2 from './khung-2.js';import {DONGTAC,DOI,dien,dienDoi,nghi} from './dien.js';import './dong-tac-2.js';
+import * as L from './loi.js';import {vat,mon} from './do-vat.js';import './do-vat-2.js';import './do-vat-3.js';import './do-vat-4.js';import './do-vat-5.js';import './do-vat-6.js';import './do-vat-7.js';import './do-vat-8.js';import './do-vat-9.js';import {VAI,TRANGPHUC,BONG,vai} from './dan-vai.js';import './dan-vai-2.js';import './dan-vai-3.js';import './trang-phuc-2.js';import './con-vat-2.js';import './trang-phuc-3.js';import * as NG from './nguoi.js';import {SV} from './con-vat.js';import {BC,phongKin} from './boi-canh.js';import './boi-canh-2.js';import './boi-canh-3.js';import {BLU,NHIN,FOV} from './co-che.js';import './co-che-2.js';import './co-che-3.js';import * as H from './hieu-ung.js';import './hieu-ung-2.js';import * as K2 from './khung-2.js';import {DONGTAC,DOI,dien,dienDoi,nghi} from './dien.js';import './dong-tac-2.js';
 const {THREE,dung,dat,gop}=L;
 export {L,vat,mon,vai,BONG,NG,SV,BC,BLU,H,K2,dien,dienDoi,DOI,DONGTAC};
 const nap=t=>fetch(new URL('../'+t,import.meta.url)).then(r=>r.json());
-// 700 mã gốc + 1.020 mã của bộ 50 phim dài
-export const DM=(await Promise.all(['danh-muc.json','danh-muc-phim.json'].map(nap))).flat();
+// 700 mã gốc + 1.020 mã của phim dài 1–50 + 1.282 mã của phim dài 51–110
+export const DM=(await Promise.all(['danh-muc.json','danh-muc-phim.json','danh-muc-phim-2.json'].map(nap))).flat();
 const theo=new Map(DM.map(d=>[d.ma,d]));const so=m=>m.slice(4);
 const ma=(o={})=>({khung:'be_nu',toc:['Không'],ao:['Áo trơn','kem'],duoi:['quan','cat','cat-'],giay:['Giày bệt','cat-'],mat:{mieng:'cuoi'},...o});
 const khung=(k,o)=>{const p=NG.nguoi(ma({khung:k,...o}));for(const j of['vT','vP','kT','kP','hT','hP','gT','gP','co','bT','bP']){const q=dung('q .045 #gach !s');p.J[j].add(q);q.traverse(m=>{if(m.isMesh){m.material=m.material.clone();m.material.depthTest=false;m.renderOrder=9;}});}p.J.vT.rotation.z=.5;p.J.vP.rotation.z=-.5;return p.g;};

@@ -13,4 +13,4 @@ def bang(ds, ra, cot=10, w=170, nh=30, anh=G / 'anh-mau'):
         d.text((x + 2, y + w + 15), t, font=F(10), fill='#2d2529')
     Path(ra).parent.mkdir(parents=True, exist_ok=True); im.save(ra, quality=86); print(ra, im.size, len(I))
 if __name__ == '__main__':
-    a, b, ra, *k = sys.argv[1:]; DM = json.loads((G / 'danh-muc-phim.json').read_text('utf8')); bang([d for d in DM if a <= d['ma'] <= b], ra, *map(int, k))
+    a, b, ra, *k = sys.argv[1:]; DM = [d for t in ('danh-muc-phim.json', 'danh-muc-phim-2.json') for d in json.loads((G / t).read_text('utf8'))]; bang([d for d in DM if a <= d['ma'] <= b], ra, *map(int, k))

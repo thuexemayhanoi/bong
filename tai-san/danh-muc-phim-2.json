@@ -1,0 +1,11540 @@
+[
+{
+"ma": "BAT-217",
+"nhom": "Tiếng động",
+"ten": "Nền phường giờ làm việc",
+"phim": "chung",
+"dung": "53, 60, 62, 69",
+"dot": 1,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-218",
+"nhom": "Tiếng động",
+"ten": "Nền họp tổ dân phố",
+"phim": "chung",
+"dung": "57, 62, 66, 71",
+"dot": 1,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-219",
+"nhom": "Tiếng động",
+"ten": "Nền đám đông bàn tán",
+"phim": "chung",
+"dung": "Tất cả phim",
+"dot": 1,
+"muc": "da dang"
+},
+{
+"ma": "BAT-220",
+"nhom": "Tiếng động",
+"ten": "Nền bờ sông",
+"phim": "chung",
+"dung": "64, 79, 92, 93",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-221",
+"nhom": "Tiếng động",
+"ten": "Nền bãi biển",
+"phim": "chung",
+"dung": "64, 88, 94",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-222",
+"nhom": "Tiếng động",
+"ten": "Nền cánh đồng gió",
+"phim": "chung",
+"dung": "76, 81, 82, 85, 92",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-223",
+"nhom": "Tiếng động",
+"ten": "Nền thành phố từ trên cao",
+"phim": "chung",
+"dung": "65, 78, 83, 86, 93",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BAT-224",
+"nhom": "Tiếng động",
+"ten": "Nền hội làng đông",
+"phim": "chung",
+"dung": "68, 85, 96",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BAT-225",
+"nhom": "Tiếng động",
+"ten": "Đám đông ồ ngạc nhiên",
+"phim": "chung",
+"dung": "Tất cả phim",
+"dot": 1,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-226",
+"nhom": "Tiếng động",
+"ten": "Đám đông thở phào",
+"phim": "chung",
+"dung": "Tất cả phim",
+"dot": 1,
+"muc": "da dang"
+},
+{
+"ma": "BAT-227",
+"nhom": "Tiếng động",
+"ten": "Tiếng leo thang ba nấc",
+"phim": "chung",
+"dung": "Tất cả phim",
+"dot": 1,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-228",
+"nhom": "Tiếng động",
+"ten": "Tiếng sang chương",
+"phim": "chung",
+"dung": "Tất cả phim",
+"dot": 1,
+"muc": "da dang"
+},
+{
+"ma": "BAT-229",
+"nhom": "Tiếng động",
+"ten": "Tiếng in hóa đơn rẹt rẹt",
+"phim": "51",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-230",
+"nhom": "Tiếng động",
+"ten": "Tiếng đồ vật đồng thanh phản đối",
+"phim": "51",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BAT-231",
+"nhom": "Tiếng động",
+"ten": "Tiếng cả phố phanh khựng",
+"phim": "52",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-232",
+"nhom": "Tiếng động",
+"ten": "Tiếng chợ mấp máy không ra lời",
+"phim": "52",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BAT-233",
+"nhom": "Tiếng động",
+"ten": "Tiếng dấu cộp ba cỡ",
+"phim": "53",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-234",
+"nhom": "Tiếng động",
+"ten": "Tiếng hàng người đọc truyện",
+"phim": "53",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BAT-235",
+"nhom": "Tiếng động",
+"ten": "Tiếng mở hộp ngày",
+"phim": "54",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-236",
+"nhom": "Tiếng động",
+"ten": "Tiếng gác xép oằn xuống",
+"phim": "54",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BAT-237",
+"nhom": "Tiếng động",
+"ten": "Tiếng bóng thì thào",
+"phim": "55",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-238",
+"nhom": "Tiếng động",
+"ten": "Tiếng dây chun bật đất",
+"phim": "55",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BAT-239",
+"nhom": "Tiếng động",
+"ten": "Tiếng bút đỏ gạch roẹt",
+"phim": "56",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-240",
+"nhom": "Tiếng động",
+"ten": "Tiếng tờ đề vỗ cánh",
+"phim": "56",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BAT-241",
+"nhom": "Tiếng động",
+"ten": "Tiếng đông cứng cạch",
+"phim": "57",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-242",
+"nhom": "Tiếng động",
+"ten": "Tiếng tan băng lách tách",
+"phim": "57",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BAT-243",
+"nhom": "Tiếng động",
+"ten": "Tiếng thùng thăm quay",
+"phim": "58",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-244",
+"nhom": "Tiếng động",
+"ten": "Tiếng cả phố đọc thơ",
+"phim": "58",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BAT-245",
+"nhom": "Tiếng động",
+"ten": "Tiếng máy đo thật lòng",
+"phim": "59",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-246",
+"nhom": "Tiếng động",
+"ten": "Tiếng bảng nổ tung",
+"phim": "59",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BAT-247",
+"nhom": "Tiếng động",
+"ten": "Tiếng máy in phiếu",
+"phim": "60",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-248",
+"nhom": "Tiếng động",
+"ten": "Tiếng máy khen đều đều",
+"phim": "60",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BAT-249",
+"nhom": "Tiếng động",
+"ten": "Tiếng chuông Đồng Hồ Ngõ",
+"phim": "61",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-250",
+"nhom": "Tiếng động",
+"ten": "Tiếng nhà trượt ầm ì",
+"phim": "61",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BAT-251",
+"nhom": "Tiếng động",
+"ten": "Tiếng loa gọi số cho ma",
+"phim": "62",
+"dung": "",
+"dot": 1,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-252",
+"nhom": "Tiếng động",
+"ten": "Tiếng ma thì thầm lịch sự",
+"phim": "62",
+"dung": "",
+"dot": 1,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-253",
+"nhom": "Tiếng động",
+"ten": "Tiếng mèo ma rừ rừ",
+"phim": "62",
+"dung": "",
+"dot": 1,
+"muc": "da dang"
+},
+{
+"ma": "BAT-254",
+"nhom": "Tiếng động",
+"ten": "Tiếng biển đèn bật tạch",
+"phim": "63",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-255",
+"nhom": "Tiếng động",
+"ten": "Tiếng cá quẫy tràn phố",
+"phim": "63",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BAT-256",
+"nhom": "Tiếng động",
+"ten": "Tiếng ngõ trôi nước vỗ gạch",
+"phim": "64",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-257",
+"nhom": "Tiếng động",
+"ten": "Tiếng cả ngõ chào theo nhịp chèo",
+"phim": "64",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BAT-258",
+"nhom": "Tiếng động",
+"ten": "Tiếng bão đồ vật",
+"phim": "65",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-259",
+"nhom": "Tiếng động",
+"ten": "Tiếng hát cũ qua đài rè",
+"phim": "65",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BAT-260",
+"nhom": "Tiếng động",
+"ten": "Tiếng diễn thuyết toàn meo",
+"phim": "66",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-261",
+"nhom": "Tiếng động",
+"ten": "Tiếng cả phố ngáy đồng loạt",
+"phim": "66",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BAT-262",
+"nhom": "Tiếng động",
+"ten": "Tiếng hít hà phóng to",
+"phim": "67",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-263",
+"nhom": "Tiếng động",
+"ten": "Tiếng mùi lướt qua",
+"phim": "67",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BAT-264",
+"nhom": "Tiếng động",
+"ten": "Tiếng gà hô khẩu hiệu",
+"phim": "68",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-265",
+"nhom": "Tiếng động",
+"ten": "Tiếng trâu gật gù đồng ý",
+"phim": "68",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BAT-266",
+"nhom": "Tiếng động",
+"ten": "Tiếng triệu bước chân kiến",
+"phim": "69",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-267",
+"nhom": "Tiếng động",
+"ten": "Tiếng kiến đồng thanh",
+"phim": "69",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BAT-268",
+"nhom": "Tiếng động",
+"ten": "Tiếng tổ ong làm việc",
+"phim": "70",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-269",
+"nhom": "Tiếng động",
+"ten": "Tiếng còi vào ca của ong",
+"phim": "70",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BAT-270",
+"nhom": "Tiếng động",
+"ten": "Tiếng bình luận đổ rác VÀOOO",
+"phim": "71",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-271",
+"nhom": "Tiếng động",
+"ten": "Tiếng khán giả ngõ ồ lên",
+"phim": "71",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BAT-272",
+"nhom": "Tiếng động",
+"ten": "Tiếng cài đặt xong",
+"phim": "72",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-273",
+"nhom": "Tiếng động",
+"ten": "Tiếng báo hết bộ nhớ",
+"phim": "72",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BAT-274",
+"nhom": "Tiếng động",
+"ten": "Tiếng sóng lên từng vạch",
+"phim": "73",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-275",
+"nhom": "Tiếng động",
+"ten": "Tiếng ghế lăn hàng loạt",
+"phim": "73",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BAT-276",
+"nhom": "Tiếng động",
+"ten": "Tiếng tin nhắn rúc rích",
+"phim": "74",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-277",
+"nhom": "Tiếng động",
+"ten": "Tiếng đàn tin chạy trong ngõ",
+"phim": "74",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BAT-278",
+"nhom": "Tiếng động",
+"ten": "Tiếng khóa xiêu lòng",
+"phim": "75",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-279",
+"nhom": "Tiếng động",
+"ten": "Tiếng khóa kẹt hậm hực",
+"phim": "75",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BAT-280",
+"nhom": "Tiếng động",
+"ten": "Tiếng đẽo gỗ cộc cộc",
+"phim": "76",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-281",
+"nhom": "Tiếng động",
+"ten": "Tiếng diều phần phật",
+"phim": "76",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-282",
+"nhom": "Tiếng động",
+"ten": "Tiếng đồ phồng phụt",
+"phim": "77",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-283",
+"nhom": "Tiếng động",
+"ten": "Tiếng xì hơi co lại",
+"phim": "77",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BAT-284",
+"nhom": "Tiếng động",
+"ten": "Tiếng đồng dao ngân nga không lời",
+"phim": "78",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-285",
+"nhom": "Tiếng động",
+"ten": "Tiếng hàng người đứt phựt",
+"phim": "78",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BAT-286",
+"nhom": "Tiếng động",
+"ten": "Tiếng sàng thóc",
+"phim": "79",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-287",
+"nhom": "Tiếng động",
+"ten": "Tiếng giọng nói lẫn người",
+"phim": "79",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BAT-288",
+"nhom": "Tiếng động",
+"ten": "Tiếng cọc rào mọc phập phập",
+"phim": "80",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-289",
+"nhom": "Tiếng động",
+"ten": "Tiếng bò gọi xa",
+"phim": "80",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BAT-290",
+"nhom": "Tiếng động",
+"ten": "Tiếng nhắc thành giọt tí tách",
+"phim": "81",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-291",
+"nhom": "Tiếng động",
+"ten": "Tiếng mái chèo khua chữ",
+"phim": "81",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BAT-292",
+"nhom": "Tiếng động",
+"ten": "Tiếng cua bò lách cách",
+"phim": "82",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-293",
+"nhom": "Tiếng động",
+"ten": "Tiếng vật chưa có tan",
+"phim": "82",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BAT-294",
+"nhom": "Tiếng động",
+"ten": "Tiếng gió rì rầm lời trêu",
+"phim": "83",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-295",
+"nhom": "Tiếng động",
+"ten": "Tiếng bão bốn cấp",
+"phim": "83",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BAT-296",
+"nhom": "Tiếng động",
+"ten": "Tiếng sách rơi bộp ba cỡ",
+"phim": "84",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-297",
+"nhom": "Tiếng động",
+"ten": "Tiếng câu nói tan",
+"phim": "84",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BAT-298",
+"nhom": "Tiếng động",
+"ten": "Tiếng mâm cỗ đông người",
+"phim": "85",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-299",
+"nhom": "Tiếng động",
+"ten": "Tiếng người làm ra món hiện ra",
+"phim": "85",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BAT-300",
+"nhom": "Tiếng động",
+"ten": "Tiếng trong trạm ù nhẹ",
+"phim": "86",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-301",
+"nhom": "Tiếng động",
+"ten": "Tiếng gà gáy loạn giờ",
+"phim": "86",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BAT-302",
+"nhom": "Tiếng động",
+"ten": "Tiếng bước chân của chữ",
+"phim": "87",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-303",
+"nhom": "Tiếng động",
+"ten": "Tiếng trống đến muộn",
+"phim": "87",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BAT-304",
+"nhom": "Tiếng động",
+"ten": "Tiếng dàn nhạc lệch nhau",
+"phim": "87",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BAT-305",
+"nhom": "Tiếng động",
+"ten": "Tiếng trăng tách một nấc",
+"phim": "88",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-306",
+"nhom": "Tiếng động",
+"ten": "Tiếng thủy triều rút nhầm giờ",
+"phim": "88",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BAT-307",
+"nhom": "Tiếng động",
+"ten": "Tiếng hành tinh rơi tõm",
+"phim": "89",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-308",
+"nhom": "Tiếng động",
+"ten": "Tiếng bọt lục bục",
+"phim": "89",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BAT-309",
+"nhom": "Tiếng động",
+"ten": "Tiếng thìa xuyên ba tầng",
+"phim": "90",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-310",
+"nhom": "Tiếng động",
+"ten": "Tiếng tên lửa phóng",
+"phim": "90",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BAT-311",
+"nhom": "Tiếng động",
+"ten": "Tiếng đồng hồ hai nhịp",
+"phim": "91",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-312",
+"nhom": "Tiếng động",
+"ten": "Tiếng robot gửi tin về",
+"phim": "91",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BAT-313",
+"nhom": "Tiếng động",
+"ten": "Tiếng Chín cười long lanh",
+"phim": "92",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-314",
+"nhom": "Tiếng động",
+"ten": "Tiếng giọt rơi về ruộng",
+"phim": "92",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BAT-315",
+"nhom": "Tiếng động",
+"ten": "Tiếng tín hiệu vệ tinh",
+"phim": "93",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-316",
+"nhom": "Tiếng động",
+"ten": "Tiếng bản đồ tính lại",
+"phim": "93",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BAT-317",
+"nhom": "Tiếng động",
+"ten": "Tiếng sóng nói",
+"phim": "94",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-318",
+"nhom": "Tiếng động",
+"ten": "Tiếng phù du lấp lánh",
+"phim": "94",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BAT-319",
+"nhom": "Tiếng động",
+"ten": "Tiếng gió tàu trong phố",
+"phim": "95",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-320",
+"nhom": "Tiếng động",
+"ten": "Tiếng cốc chén trượt",
+"phim": "95",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BAT-321",
+"nhom": "Tiếng động",
+"ten": "Tiếng khách nói ba giọng một lúc",
+"phim": "96",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-322",
+"nhom": "Tiếng động",
+"ten": "Tiếng phi thuyền lùi bíp bíp",
+"phim": "96",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BAT-323",
+"nhom": "Tiếng động",
+"ten": "Tiếng thư 2046 rơi ra",
+"phim": "97",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-324",
+"nhom": "Tiếng động",
+"ten": "Tiếng phố tương lai",
+"phim": "97",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BAT-325",
+"nhom": "Tiếng động",
+"ten": "Tiếng thuyết minh tự động",
+"phim": "98",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-326",
+"nhom": "Tiếng động",
+"ten": "Tiếng kính hạ xuống",
+"phim": "98",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BAT-327",
+"nhom": "Tiếng động",
+"ten": "Tiếng bật nắp ngày mai",
+"phim": "99",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-328",
+"nhom": "Tiếng động",
+"ten": "Tiếng búa đấu giá",
+"phim": "99",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BAT-329",
+"nhom": "Tiếng động",
+"ten": "Tiếng bật micro vàng",
+"phim": "100",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-330",
+"nhom": "Tiếng động",
+"ten": "Tiếng cả phố cùng đọc",
+"phim": "100",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BAT-331",
+"nhom": "Tiếng động",
+"ten": "Tiếng phép ngân như chiêng nhỏ",
+"phim": "chung",
+"dung": "101, 102, 103, 104, 105, 106, 107, 108, 109, 110",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-332",
+"nhom": "Tiếng động",
+"ten": "Tiếng Cụ Cóc nghiến răng",
+"phim": "chung",
+"dung": "59, 81, 88, 92, 101, 103, 105, 106",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-333",
+"nhom": "Tiếng động",
+"ten": "Tiếng cả phố mất điện rồi ồ lên",
+"phim": "chung",
+"dung": "101, 103, 110",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BAT-334",
+"nhom": "Tiếng động",
+"ten": "Tiếng Bóng Điện dỗi rè rè",
+"phim": "101",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BAT-335",
+"nhom": "Tiếng động",
+"ten": "Tiếng phép gật gù đồng ý",
+"phim": "102",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-336",
+"nhom": "Tiếng động",
+"ten": "Tiếng cả phố xin phép nhau",
+"phim": "102",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BAT-337",
+"nhom": "Tiếng động",
+"ten": "Tiếng phép tắt lịm hàng loạt",
+"phim": "103",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-338",
+"nhom": "Tiếng động",
+"ten": "Tiếng đồ bị dời vụt đi",
+"phim": "104",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-339",
+"nhom": "Tiếng động",
+"ten": "Tiếng túi xẹp lép",
+"phim": "104",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BAT-340",
+"nhom": "Tiếng động",
+"ten": "Tiếng rồng con sụt sịt",
+"phim": "105",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-341",
+"nhom": "Tiếng động",
+"ten": "Tiếng mưa trong phòng khách",
+"phim": "105",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BAT-342",
+"nhom": "Tiếng động",
+"ten": "Tiếng chiếu phất gió",
+"phim": "106",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-343",
+"nhom": "Tiếng động",
+"ten": "Tiếng kẹt chiếu trên trời",
+"phim": "106",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BAT-344",
+"nhom": "Tiếng động",
+"ten": "Tiếng Mướp đọc bài kiểu meo",
+"phim": "107",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-345",
+"nhom": "Tiếng động",
+"ten": "Tiếng bùa dính phạch",
+"phim": "107",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BAT-346",
+"nhom": "Tiếng động",
+"ten": "Tiếng ếch giảng bài",
+"phim": "108",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-347",
+"nhom": "Tiếng động",
+"ten": "Tiếng bụp đổi hình",
+"phim": "108",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BAT-348",
+"nhom": "Tiếng động",
+"ten": "Tiếng cười ác hụt hơi",
+"phim": "109",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-349",
+"nhom": "Tiếng động",
+"ten": "Tiếng giám khảo thở dài",
+"phim": "109",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BAT-350",
+"nhom": "Tiếng động",
+"ten": "Tiếng giấy báo tự gõ cửa",
+"phim": "110",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BAT-351",
+"nhom": "Tiếng động",
+"ten": "Tiếng bố reo như trẻ con",
+"phim": "110",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BBC-168",
+"nhom": "Bối cảnh",
+"ten": "Trụ sở phường, quầy một cửa",
+"phim": "chung",
+"dung": "53, 56, 60, 62, 66, 69",
+"dot": 1,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-169",
+"nhom": "Bối cảnh",
+"ten": "Phòng họp của phường",
+"phim": "chung",
+"dung": "52, 57, 62, 66, 69, 94",
+"dot": 1,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-170",
+"nhom": "Bối cảnh",
+"ten": "Sân nhà văn hóa tổ dân phố",
+"phim": "chung",
+"dung": "62, 66, 78, 100",
+"dot": 1,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-171",
+"nhom": "Bối cảnh",
+"ten": "Bờ sông đoạn qua phố",
+"phim": "chung",
+"dung": "64, 79, 92, 93",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-172",
+"nhom": "Bối cảnh",
+"ten": "Cánh đồng lúa",
+"phim": "chung",
+"dung": "76, 81, 82, 85, 92",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-173",
+"nhom": "Bối cảnh",
+"ten": "Toàn cảnh thành phố từ trên cao",
+"phim": "chung",
+"dung": "Tất cả phim",
+"dot": 1,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-174",
+"nhom": "Bối cảnh",
+"ten": "Quảng trường thành phố đông người",
+"phim": "chung",
+"dung": "52, 58, 69, 71, 77, 83, 98",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BBC-175",
+"nhom": "Bối cảnh",
+"ten": "Đình làng ngày hội",
+"phim": "chung",
+"dung": "68, 85, 96",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-176",
+"nhom": "Bối cảnh",
+"ten": "Bờ biển rộng lúc chiều",
+"phim": "chung",
+"dung": "64, 88, 94",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BBC-177",
+"nhom": "Bối cảnh",
+"ten": "Ngân hàng Đồ Vật ở chợ",
+"phim": "51",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-178",
+"nhom": "Bối cảnh",
+"ten": "Tiệm cầm đồ của cả phố",
+"phim": "51",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BBC-179",
+"nhom": "Bối cảnh",
+"ten": "Phòng họp hội đồng thành phố",
+"phim": "52",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-180",
+"nhom": "Bối cảnh",
+"ten": "Chợ câm không tiếng rao",
+"phim": "52",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BBC-181",
+"nhom": "Bối cảnh",
+"ten": "Văn phòng Bi trong phòng ngủ",
+"phim": "53",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-182",
+"nhom": "Bối cảnh",
+"ten": "Bữa trưa bị xóa giữa bếp",
+"phim": "53",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BBC-183",
+"nhom": "Bối cảnh",
+"ten": "Gác xép ba nghìn hộp ngày",
+"phim": "54",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-184",
+"nhom": "Bối cảnh",
+"ten": "Chợ đổi ngày",
+"phim": "54",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BBC-185",
+"nhom": "Bối cảnh",
+"ten": "Thành phố ngừng giữa hai ngày",
+"phim": "54",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BBC-186",
+"nhom": "Bối cảnh",
+"ten": "Sân thượng lúc nắng xiên",
+"phim": "55",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-187",
+"nhom": "Bối cảnh",
+"ten": "Lớp 7 của các bóng",
+"phim": "55",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BBC-188",
+"nhom": "Bối cảnh",
+"ten": "Phòng hội đồng thi",
+"phim": "56",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-189",
+"nhom": "Bối cảnh",
+"ten": "Lớp Viết Rõ buổi tối",
+"phim": "56",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BBC-190",
+"nhom": "Bối cảnh",
+"ten": "Phố đông cứng giờ tan tầm",
+"phim": "57",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-191",
+"nhom": "Bối cảnh",
+"ten": "Phố nhà khối hình học",
+"phim": "58",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-192",
+"nhom": "Bối cảnh",
+"ten": "Bệnh viện giờ học hát",
+"phim": "58",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BBC-193",
+"nhom": "Bối cảnh",
+"ten": "Phố giờ ra chơi",
+"phim": "58",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-194",
+"nhom": "Bối cảnh",
+"ten": "Nhà Bơ ngăn nắp tuyệt đối",
+"phim": "59",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-195",
+"nhom": "Bối cảnh",
+"ten": "Phòng của Bơ dán kín giấy khen",
+"phim": "59",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BBC-196",
+"nhom": "Bối cảnh",
+"ten": "Ngân hàng lời khen",
+"phim": "60",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-197",
+"nhom": "Bối cảnh",
+"ten": "Phố phá sản cảm xúc",
+"phim": "60",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BBC-198",
+"nhom": "Bối cảnh",
+"ten": "Nhà bà cụ cuối ngõ",
+"phim": "61",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-199",
+"nhom": "Bối cảnh",
+"ten": "Nhà số 5 đông con trai",
+"phim": "61",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-200",
+"nhom": "Bối cảnh",
+"ten": "Nhà số 7 đầy nhạc cụ",
+"phim": "61",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-201",
+"nhom": "Bối cảnh",
+"ten": "Nhà số 9 toàn cây cảnh",
+"phim": "61",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-202",
+"nhom": "Bối cảnh",
+"ten": "Ngõ nhà chồng lên nhau",
+"phim": "61",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BBC-203",
+"nhom": "Bối cảnh",
+"ten": "Nhà văn hóa đêm ma xếp hàng",
+"phim": "62",
+"dung": "",
+"dot": 1,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-204",
+"nhom": "Bối cảnh",
+"ten": "Kho hồ sơ cũ của phường",
+"phim": "62",
+"dung": "",
+"dot": 1,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-205",
+"nhom": "Bối cảnh",
+"ten": "Hành lang bố mẹ trải chiếu ngủ",
+"phim": "62",
+"dung": "",
+"dot": 1,
+"muc": "da dang"
+},
+{
+"ma": "BBC-206",
+"nhom": "Bối cảnh",
+"ten": "Dãy phố toàn biển hiệu",
+"phim": "63",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-207",
+"nhom": "Bối cảnh",
+"ten": "Phố trống không sau tấm biển",
+"phim": "63",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BBC-208",
+"nhom": "Bối cảnh",
+"ten": "Ngõ nổi trên sông",
+"phim": "64",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-209",
+"nhom": "Bối cảnh",
+"ten": "Ngõ giữa biển",
+"phim": "64",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-210",
+"nhom": "Bối cảnh",
+"ten": "Ngõ đâm vào phố khác",
+"phim": "64",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BBC-211",
+"nhom": "Bối cảnh",
+"ten": "Bầu trời kín đồ bay về",
+"phim": "65",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-212",
+"nhom": "Bối cảnh",
+"ten": "Kho đồ thất lạc",
+"phim": "65",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BBC-213",
+"nhom": "Bối cảnh",
+"ten": "Phố ngập đồ cũ",
+"phim": "65",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BBC-214",
+"nhom": "Bối cảnh",
+"ten": "Sân khấu tranh luận tổ dân phố",
+"phim": "66",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-215",
+"nhom": "Bối cảnh",
+"ten": "Văn phòng tổ trưởng của Mướp",
+"phim": "66",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-216",
+"nhom": "Bối cảnh",
+"ten": "Chợ cá đầu phố",
+"phim": "66",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BBC-217",
+"nhom": "Bối cảnh",
+"ten": "Thế giới nhìn bằng mũi",
+"phim": "67",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-218",
+"nhom": "Bối cảnh",
+"ten": "Trạm đổi mũi ở quảng trường",
+"phim": "67",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BBC-219",
+"nhom": "Bối cảnh",
+"ten": "Chuồng gà họp kín",
+"phim": "68",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-220",
+"nhom": "Bối cảnh",
+"ten": "Chợ huyện hết trứng",
+"phim": "68",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-221",
+"nhom": "Bối cảnh",
+"ten": "Làng chia hai phe bằng vạch vôi",
+"phim": "68",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BBC-222",
+"nhom": "Bối cảnh",
+"ten": "Bếp nhìn ngang tầm kiến",
+"phim": "69",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-223",
+"nhom": "Bối cảnh",
+"ten": "Hội trường trong tổ kiến",
+"phim": "69",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-224",
+"nhom": "Bối cảnh",
+"ten": "Quảng trường tượng đài kiến",
+"phim": "69",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BBC-225",
+"nhom": "Bối cảnh",
+"ten": "Trong tổ ong lục giác",
+"phim": "70",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-226",
+"nhom": "Bối cảnh",
+"ten": "Đường bay tìm hoa",
+"phim": "70",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-227",
+"nhom": "Bối cảnh",
+"ten": "Phố hoa hai bên đường",
+"phim": "70",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-228",
+"nhom": "Bối cảnh",
+"ten": "Vườn không đậu quả",
+"phim": "70",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BBC-229",
+"nhom": "Bối cảnh",
+"ten": "Phòng điều khiển đài truyền hình",
+"phim": "71",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-230",
+"nhom": "Bối cảnh",
+"ten": "Ngõ nhìn qua ống kính",
+"phim": "71",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-231",
+"nhom": "Bối cảnh",
+"ten": "Khán đài dựng trong ngõ",
+"phim": "71",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BBC-232",
+"nhom": "Bối cảnh",
+"ten": "Bên trong bộ nhớ của ông",
+"phim": "72",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-233",
+"nhom": "Bối cảnh",
+"ten": "Phòng khách lúc hai giờ sáng",
+"phim": "72",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BBC-234",
+"nhom": "Bối cảnh",
+"ten": "Thành phố co cụm quanh cột sóng",
+"phim": "73",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-235",
+"nhom": "Bối cảnh",
+"ten": "Căn gác mất mạng",
+"phim": "73",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-236",
+"nhom": "Bối cảnh",
+"ten": "Trại cứu hộ tin nhắn",
+"phim": "74",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-237",
+"nhom": "Bối cảnh",
+"ten": "Hội nghị tin nhắn cả thành phố",
+"phim": "74",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-238",
+"nhom": "Bối cảnh",
+"ten": "Đường hầm mạng giữa hai điện thoại",
+"phim": "74",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BBC-239",
+"nhom": "Bối cảnh",
+"ten": "Phòng két ngân hàng",
+"phim": "75",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-240",
+"nhom": "Bối cảnh",
+"ten": "Phòng Bông khóa trái từ trong",
+"phim": "75",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BBC-241",
+"nhom": "Bối cảnh",
+"ten": "Thành phố đứng trước cửa",
+"phim": "75",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BBC-242",
+"nhom": "Bối cảnh",
+"ten": "Xưởng diều giữa phố",
+"phim": "76",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-243",
+"nhom": "Bối cảnh",
+"ten": "Cánh đồng thả diều",
+"phim": "76",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-244",
+"nhom": "Bối cảnh",
+"ten": "Đường làng có bác đẽo cày",
+"phim": "76",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BBC-245",
+"nhom": "Bối cảnh",
+"ten": "Phố kẹt cứng đồ khoe",
+"phim": "77",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-246",
+"nhom": "Bối cảnh",
+"ten": "Phòng khách bị đồ khoe ép dẹt",
+"phim": "77",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BBC-247",
+"nhom": "Bối cảnh",
+"ten": "Trên lưng mây nhìn xuống phố",
+"phim": "78",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-248",
+"nhom": "Bối cảnh",
+"ten": "Bến đỗ rồng trên nóc nhà văn hóa",
+"phim": "78",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BBC-249",
+"nhom": "Bối cảnh",
+"ten": "Sân xưa của ông bà",
+"phim": "78",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-250",
+"nhom": "Bối cảnh",
+"ten": "Sông đầy xe buýt",
+"phim": "79",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-251",
+"nhom": "Bối cảnh",
+"ten": "Phố bốn mùa trộn nhau",
+"phim": "79",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-252",
+"nhom": "Bối cảnh",
+"ten": "Thành phố ngăn ô cứng đờ",
+"phim": "79",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BBC-253",
+"nhom": "Bối cảnh",
+"ten": "Phố thành mê cung hàng rào",
+"phim": "80",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-254",
+"nhom": "Bối cảnh",
+"ten": "Bãi cỏ mất bò",
+"phim": "80",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BBC-255",
+"nhom": "Bối cảnh",
+"ten": "Phòng Bông ngập tới trần",
+"phim": "81",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-256",
+"nhom": "Bối cảnh",
+"ten": "Phố thành kênh",
+"phim": "81",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-257",
+"nhom": "Bối cảnh",
+"ten": "Ruộng nứt của bà ngoại",
+"phim": "81",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BBC-258",
+"nhom": "Bối cảnh",
+"ten": "Xóm già khô hạn",
+"phim": "81",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-259",
+"nhom": "Bối cảnh",
+"ten": "Bờ ruộng đầy lỗ cua",
+"phim": "82",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-260",
+"nhom": "Bối cảnh",
+"ten": "Khách sạn mờ chờ khách",
+"phim": "82",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-261",
+"nhom": "Bối cảnh",
+"ten": "Trong lỗ cua nhìn ra",
+"phim": "82",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BBC-262",
+"nhom": "Bối cảnh",
+"ten": "Lớp học trong gió xoáy",
+"phim": "83",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-263",
+"nhom": "Bối cảnh",
+"ten": "Phố sơ tán trong bão chữ",
+"phim": "83",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-264",
+"nhom": "Bối cảnh",
+"ten": "Giữa mắt bão yên lặng",
+"phim": "83",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BBC-265",
+"nhom": "Bối cảnh",
+"ten": "Thư viện quá tải tràn ra phố",
+"phim": "84",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-266",
+"nhom": "Bối cảnh",
+"ten": "Phòng Bông sập vì sách bịa",
+"phim": "84",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BBC-267",
+"nhom": "Bối cảnh",
+"ten": "Phố im lặng đầy câu bị xóa",
+"phim": "84",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BBC-268",
+"nhom": "Bối cảnh",
+"ten": "Mâm cơm dài xuyên nhà ra phố",
+"phim": "85",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-269",
+"nhom": "Bối cảnh",
+"ten": "Ruộng muối",
+"phim": "85",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BBC-270",
+"nhom": "Bối cảnh",
+"ten": "Nhà Bông hình trạm vũ trụ",
+"phim": "86",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-271",
+"nhom": "Bối cảnh",
+"ten": "Phòng khách không trọng lực",
+"phim": "86",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-272",
+"nhom": "Bối cảnh",
+"ten": "Cửa sổ vòm nhìn Trái Đất",
+"phim": "86",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-273",
+"nhom": "Bối cảnh",
+"ten": "Lớp học trên quỹ đạo",
+"phim": "86",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BBC-274",
+"nhom": "Bối cảnh",
+"ten": "Bình minh thứ mười sáu",
+"phim": "86",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-275",
+"nhom": "Bối cảnh",
+"ten": "Phố chữ đi bộ",
+"phim": "87",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-276",
+"nhom": "Bối cảnh",
+"ten": "Nhà hát hòa nhạc",
+"phim": "87",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BBC-277",
+"nhom": "Bối cảnh",
+"ten": "Quán trọ dọc đường của lời nói",
+"phim": "87",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BBC-278",
+"nhom": "Bối cảnh",
+"ten": "Làng chài thủy triều lệch",
+"phim": "88",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-279",
+"nhom": "Bối cảnh",
+"ten": "Sân rước đèn không trăng",
+"phim": "88",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-280",
+"nhom": "Bối cảnh",
+"ten": "Gốc đa trên Mặt Trăng",
+"phim": "88",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BBC-281",
+"nhom": "Bối cảnh",
+"ten": "Bể bơi hành tinh",
+"phim": "89",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-282",
+"nhom": "Bối cảnh",
+"ten": "Đáy chậu nhìn lên mặt nước",
+"phim": "89",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BBC-283",
+"nhom": "Bối cảnh",
+"ten": "Hồ thi thả hành tinh",
+"phim": "89",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BBC-284",
+"nhom": "Bối cảnh",
+"ten": "Ba tầng nhà thủng hình thìa",
+"phim": "90",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-285",
+"nhom": "Bối cảnh",
+"ten": "Bãi phóng tên lửa",
+"phim": "90",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-286",
+"nhom": "Bối cảnh",
+"ten": "Phố lún hình phễu",
+"phim": "90",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BBC-287",
+"nhom": "Bối cảnh",
+"ten": "Phố chia hai múi giờ",
+"phim": "91",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-288",
+"nhom": "Bối cảnh",
+"ten": "Trường vắng lúc đã tan",
+"phim": "91",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BBC-289",
+"nhom": "Bối cảnh",
+"ten": "Phòng điều khiển xe tự hành",
+"phim": "91",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-290",
+"nhom": "Bối cảnh",
+"ten": "Trong lòng đám mây",
+"phim": "92",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-291",
+"nhom": "Bối cảnh",
+"ten": "Dòng sông nhìn từ giọt nước",
+"phim": "92",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-292",
+"nhom": "Bối cảnh",
+"ten": "Thành phố hạn hán",
+"phim": "92",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BBC-293",
+"nhom": "Bối cảnh",
+"ten": "Ngăn tủ lạnh nhà của Chín",
+"phim": "92",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BBC-294",
+"nhom": "Bối cảnh",
+"ten": "Nhà Bông giữa sông trên bản đồ",
+"phim": "93",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-295",
+"nhom": "Bối cảnh",
+"ten": "Quỹ đạo vệ tinh nhìn xuống phố",
+"phim": "93",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-296",
+"nhom": "Bối cảnh",
+"ten": "Gốc đa làm mốc đường",
+"phim": "93",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-297",
+"nhom": "Bối cảnh",
+"ten": "Phố của ngày hôm qua",
+"phim": "93",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BBC-298",
+"nhom": "Bối cảnh",
+"ten": "Phòng đàm phán ở mép sóng",
+"phim": "94",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-299",
+"nhom": "Bối cảnh",
+"ten": "Vườn phù du dưới nước",
+"phim": "94",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-300",
+"nhom": "Bối cảnh",
+"ten": "Bãi biển đầy rác rồi sạch",
+"phim": "94",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-301",
+"nhom": "Bối cảnh",
+"ten": "Phố nghiêng như toa tàu",
+"phim": "95",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-302",
+"nhom": "Bối cảnh",
+"ten": "Toa tàu Trái Đất",
+"phim": "95",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-303",
+"nhom": "Bối cảnh",
+"ten": "Vùng cực yên ả",
+"phim": "95",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BBC-304",
+"nhom": "Bối cảnh",
+"ten": "Mặt Trăng đứng yên",
+"phim": "95",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BBC-305",
+"nhom": "Bối cảnh",
+"ten": "Sân đình có đĩa bay đậu",
+"phim": "96",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-306",
+"nhom": "Bối cảnh",
+"ten": "Khoang tiệc trên phi thuyền",
+"phim": "96",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-307",
+"nhom": "Bối cảnh",
+"ten": "Hội nghị lệ hai thiên hà",
+"phim": "96",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BBC-308",
+"nhom": "Bối cảnh",
+"ten": "Phố năm 2046",
+"phim": "97",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-309",
+"nhom": "Bối cảnh",
+"ten": "Căn hộ của Bông năm 2046",
+"phim": "97",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-310",
+"nhom": "Bối cảnh",
+"ten": "Thành phố 2046 rối tung",
+"phim": "97",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BBC-311",
+"nhom": "Bối cảnh",
+"ten": "Thành phố 2046 trống rỗng",
+"phim": "97",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-312",
+"nhom": "Bối cảnh",
+"ten": "Bưu điện hai thời",
+"phim": "97",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BBC-313",
+"nhom": "Bối cảnh",
+"ten": "Sảnh bảo tàng vũ trụ",
+"phim": "98",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-314",
+"nhom": "Bối cảnh",
+"ten": "Phố Bông trong tủ kính",
+"phim": "98",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-315",
+"nhom": "Bối cảnh",
+"ten": "Quầy quà lưu niệm phố Bông",
+"phim": "98",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BBC-316",
+"nhom": "Bối cảnh",
+"ten": "Tiệm ngày mai đóng hộp",
+"phim": "99",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-317",
+"nhom": "Bối cảnh",
+"ten": "Sàn đấu giá ngày mai",
+"phim": "99",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-318",
+"nhom": "Bối cảnh",
+"ten": "Thành phố không có ngày mai",
+"phim": "99",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BBC-319",
+"nhom": "Bối cảnh",
+"ten": "Làng nửa nắng nửa mưa",
+"phim": "99",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-320",
+"nhom": "Bối cảnh",
+"ten": "Phòng thu của người kể",
+"phim": "100",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-321",
+"nhom": "Bối cảnh",
+"ten": "Phố câm lặng không lời kể",
+"phim": "100",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-322",
+"nhom": "Bối cảnh",
+"ten": "Sân khấu cả phố cùng kể",
+"phim": "100",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BBC-323",
+"nhom": "Bối cảnh",
+"ten": "Lớp phép trong đình làng",
+"phim": "chung",
+"dung": "101, 102, 103, 104, 107, 108, 109, 110",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-324",
+"nhom": "Bối cảnh",
+"ten": "Sân đình lúc cả phố mất điện",
+"phim": "chung",
+"dung": "101, 103, 110",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-325",
+"nhom": "Bối cảnh",
+"ten": "Cổng đình chỉ hiện khi trời tối",
+"phim": "chung",
+"dung": "101, 105, 110",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BBC-326",
+"nhom": "Bối cảnh",
+"ten": "Phố một giờ tắt đèn ngồi chung",
+"phim": "101",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-327",
+"nhom": "Bối cảnh",
+"ten": "Bầu trời đầy sao trên phố tối",
+"phim": "101",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BBC-328",
+"nhom": "Bối cảnh",
+"ten": "Phố kẹt vì nhường nhau",
+"phim": "102",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-329",
+"nhom": "Bối cảnh",
+"ten": "Phòng khách đồ vật quay lưng",
+"phim": "102",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BBC-330",
+"nhom": "Bối cảnh",
+"ten": "Nhà bà phù thủy sau lũy tre",
+"phim": "103",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-331",
+"nhom": "Bối cảnh",
+"ten": "Phố ngày không còn phép",
+"phim": "103",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BBC-332",
+"nhom": "Bối cảnh",
+"ten": "Phố bên thiếu nắng",
+"phim": "104",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-333",
+"nhom": "Bối cảnh",
+"ten": "Phố hết vui màu xám",
+"phim": "104",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BBC-334",
+"nhom": "Bối cảnh",
+"ten": "Vòng tròn cả phố trao nhau",
+"phim": "104",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-335",
+"nhom": "Bối cảnh",
+"ten": "Gác xép phòng trọ của rồng",
+"phim": "105",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-336",
+"nhom": "Bối cảnh",
+"ten": "Phòng khách có mưa riêng",
+"phim": "105",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-337",
+"nhom": "Bối cảnh",
+"ten": "Nóc nhà rồng nằm phơi",
+"phim": "105",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-338",
+"nhom": "Bối cảnh",
+"ten": "Sân tập lái chiếu",
+"phim": "106",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-339",
+"nhom": "Bối cảnh",
+"ten": "Đường chiếu bay giờ tan tầm",
+"phim": "106",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-340",
+"nhom": "Bối cảnh",
+"ten": "Bến chiếu trên nóc chợ",
+"phim": "106",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BBC-341",
+"nhom": "Bối cảnh",
+"ten": "Lớp học thêm của mèo",
+"phim": "107",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-342",
+"nhom": "Bối cảnh",
+"ten": "Bên trong đầu Bông trống trơn",
+"phim": "107",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BBC-343",
+"nhom": "Bối cảnh",
+"ten": "Lớp học hóa ao sen",
+"phim": "108",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-344",
+"nhom": "Bối cảnh",
+"ten": "Đầm ếch nhìn ngang mặt nước",
+"phim": "108",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BBC-345",
+"nhom": "Bối cảnh",
+"ten": "Phòng thi môn Ác",
+"phim": "109",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-346",
+"nhom": "Bối cảnh",
+"ten": "Hang ác treo rèm hoa",
+"phim": "109",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-347",
+"nhom": "Bối cảnh",
+"ten": "Phố xếp hàng nhờ làm ác giúp",
+"phim": "109",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BBC-348",
+"nhom": "Bối cảnh",
+"ten": "Buổi họp phụ huynh ngược",
+"phim": "110",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BBC-349",
+"nhom": "Bối cảnh",
+"ten": "Phòng bố hồi nhỏ ngồi đợi thư",
+"phim": "110",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BDC-555",
+"nhom": "Đạo cụ",
+"ten": "Máy in hóa đơn tí hon",
+"phim": "51",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-556",
+"nhom": "Đạo cụ",
+"ten": "Hóa đơn dài hai mét",
+"phim": "51",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-557",
+"nhom": "Đạo cụ",
+"ten": "Sổ ghi công từng món đồ",
+"phim": "51",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-558",
+"nhom": "Đạo cụ",
+"ten": "Biểu ngữ đình công của đồ vật",
+"phim": "51",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BDC-559",
+"nhom": "Đạo cụ",
+"ten": "Thẻ công chăm sóc",
+"phim": "51",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BDC-560",
+"nhom": "Đạo cụ",
+"ten": "Hóa đơn cuối của mẹ",
+"phim": "51",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BDC-561",
+"nhom": "Đạo cụ",
+"ten": "Bản đồ các luật của mẹ",
+"phim": "52",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-562",
+"nhom": "Đạo cụ",
+"ten": "Búa nghị viện",
+"phim": "52",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-563",
+"nhom": "Đạo cụ",
+"ten": "Biển cấm tự mọc",
+"phim": "52",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-564",
+"nhom": "Đạo cụ",
+"ten": "Dãy khóa cửa quên gài",
+"phim": "52",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-565",
+"nhom": "Đạo cụ",
+"ten": "Hũ kẹo ngậm cho mẹ đỡ khản",
+"phim": "52",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-566",
+"nhom": "Đạo cụ",
+"ten": "Con dấu khổng lồ",
+"phim": "53",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-567",
+"nhom": "Đạo cụ",
+"ten": "Bàn làm việc mini của Bi",
+"phim": "53",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-568",
+"nhom": "Đạo cụ",
+"ten": "Hộp mực dấu đỏ",
+"phim": "53",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BDC-569",
+"nhom": "Đạo cụ",
+"ten": "Chồng hồ sơ cao tới trần",
+"phim": "53",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BDC-570",
+"nhom": "Đạo cụ",
+"ten": "Truyện tranh làm lệ phí",
+"phim": "53",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BDC-571",
+"nhom": "Đạo cụ",
+"ten": "Dấu giả khắc khoai tây",
+"phim": "53",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BDC-572",
+"nhom": "Đạo cụ",
+"ten": "Tờ ủy quyền cho người thương nhau",
+"phim": "53",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BDC-573",
+"nhom": "Đạo cụ",
+"ten": "Bộ hộp ngày bảy màu",
+"phim": "54",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-574",
+"nhom": "Đạo cụ",
+"ten": "Lịch nổi biết xáo trộn",
+"phim": "54",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-575",
+"nhom": "Đạo cụ",
+"ten": "Thang kéo gác xép",
+"phim": "54",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-576",
+"nhom": "Đạo cụ",
+"ten": "Hộp sinh nhật Bi giấu",
+"phim": "54",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-577",
+"nhom": "Đạo cụ",
+"ten": "Hộp cuối để dành cho cháu",
+"phim": "54",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-578",
+"nhom": "Đạo cụ",
+"ten": "Sổ kiểm kê ngày của ông",
+"phim": "54",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-579",
+"nhom": "Đạo cụ",
+"ten": "Vé xiếc hết hạn",
+"phim": "54",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-580",
+"nhom": "Đạo cụ",
+"ten": "Đèn pin soi bóng",
+"phim": "55",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-581",
+"nhom": "Đạo cụ",
+"ten": "Rèm đen che cả phố",
+"phim": "55",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-582",
+"nhom": "Đạo cụ",
+"ten": "Dây chun nhảy của bà",
+"phim": "55",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-583",
+"nhom": "Đạo cụ",
+"ten": "Sổ lớp 7 thời xưa",
+"phim": "55",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-584",
+"nhom": "Đạo cụ",
+"ten": "Đề bài thầy được 3 điểm",
+"phim": "56",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-585",
+"nhom": "Đạo cụ",
+"ten": "Biển báo bị gạch đỏ",
+"phim": "56",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-586",
+"nhom": "Đạo cụ",
+"ten": "Văn bản phường bị trả lại",
+"phim": "56",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-587",
+"nhom": "Đạo cụ",
+"ten": "Sổ vì sao của Bi",
+"phim": "56",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-588",
+"nhom": "Đạo cụ",
+"ten": "Tờ hỏi thật lòng 10 điểm",
+"phim": "56",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-589",
+"nhom": "Đạo cụ",
+"ten": "Tượng Tèo đang giơ tay",
+"phim": "57",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-590",
+"nhom": "Đạo cụ",
+"ten": "Bảng luật chỉ được hỏi",
+"phim": "57",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BDC-591",
+"nhom": "Đạo cụ",
+"ten": "Thực đơn toàn câu hỏi",
+"phim": "57",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BDC-592",
+"nhom": "Đạo cụ",
+"ten": "Biên bản họp toàn dấu hỏi",
+"phim": "57",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BDC-593",
+"nhom": "Đạo cụ",
+"ten": "Phiếu bài tập một câu hỏi",
+"phim": "57",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BDC-594",
+"nhom": "Đạo cụ",
+"ten": "Bộ mười lá thăm môn học",
+"phim": "58",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-595",
+"nhom": "Đạo cụ",
+"ten": "Thời khóa biểu to bằng mặt phố",
+"phim": "58",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BDC-596",
+"nhom": "Đạo cụ",
+"ten": "Cân hàng chia phân số",
+"phim": "58",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BDC-597",
+"nhom": "Đạo cụ",
+"ten": "Phiếu điểm của người lớn",
+"phim": "58",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BDC-598",
+"nhom": "Đạo cụ",
+"ten": "Com-pa khổng lồ",
+"phim": "58",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BDC-599",
+"nhom": "Đạo cụ",
+"ten": "Máy đo thật lòng",
+"phim": "59",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-600",
+"nhom": "Đạo cụ",
+"ten": "Cúp úp ngược",
+"phim": "59",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-601",
+"nhom": "Đạo cụ",
+"ten": "Huy hiệu ngoan quá hạn",
+"phim": "59",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-602",
+"nhom": "Đạo cụ",
+"ten": "Tờ tự thú",
+"phim": "59",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-603",
+"nhom": "Đạo cụ",
+"ten": "Chiếc dép Tương gặm",
+"phim": "59",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-604",
+"nhom": "Đạo cụ",
+"ten": "Chổi vàng phạt danh dự",
+"phim": "59",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-605",
+"nhom": "Đạo cụ",
+"ten": "Bảng Lớn Lên",
+"phim": "59",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-606",
+"nhom": "Đạo cụ",
+"ten": "Máy in phiếu bé ngoan",
+"phim": "60",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-607",
+"nhom": "Đạo cụ",
+"ten": "Két sắt lời khen",
+"phim": "60",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-608",
+"nhom": "Đạo cụ",
+"ten": "Cọc phiếu mệnh giá một nghìn",
+"phim": "60",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BDC-609",
+"nhom": "Đạo cụ",
+"ten": "Bảng giá rau bằng lời khen",
+"phim": "60",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BDC-610",
+"nhom": "Đạo cụ",
+"ten": "Máy khen tự động",
+"phim": "60",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-611",
+"nhom": "Đạo cụ",
+"ten": "Kính soi khen giả",
+"phim": "60",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BDC-612",
+"nhom": "Đạo cụ",
+"ten": "Xe kem Bi mua",
+"phim": "60",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BDC-613",
+"nhom": "Đạo cụ",
+"ten": "Biển số nhà biết nhảy",
+"phim": "61",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-614",
+"nhom": "Đạo cụ",
+"ten": "Quà để lại cho nhà kế",
+"phim": "61",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-615",
+"nhom": "Đạo cụ",
+"ten": "Bàn chải lạc nhà",
+"phim": "61",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-616",
+"nhom": "Đạo cụ",
+"ten": "Hộp cơm ghi tên nhà lạ",
+"phim": "61",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-617",
+"nhom": "Đạo cụ",
+"ten": "Sơ đồ đổi nhà cả ngõ",
+"phim": "61",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-618",
+"nhom": "Đạo cụ",
+"ten": "Máy bấm số thứ tự",
+"phim": "62",
+"dung": "",
+"dot": 1,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-619",
+"nhom": "Đạo cụ",
+"ten": "Dấu TẠM TRÚ",
+"phim": "62",
+"dung": "",
+"dot": 1,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-620",
+"nhom": "Đạo cụ",
+"ten": "Sổ phường cũ",
+"phim": "62",
+"dung": "",
+"dot": 1,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-621",
+"nhom": "Đạo cụ",
+"ten": "Bảng ký ức của phố",
+"phim": "62",
+"dung": "",
+"dot": 1,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-622",
+"nhom": "Đạo cụ",
+"ten": "Ảnh thẻ trống không có mặt",
+"phim": "62",
+"dung": "",
+"dot": 1,
+"muc": "da dang"
+},
+{
+"ma": "BDC-623",
+"nhom": "Đạo cụ",
+"ten": "Tờ khai tạm trú 47 bản",
+"phim": "62",
+"dung": "",
+"dot": 1,
+"muc": "da dang"
+},
+{
+"ma": "BDC-624",
+"nhom": "Đạo cụ",
+"ten": "Đèn ngủ cho ma sợ tối",
+"phim": "62",
+"dung": "",
+"dot": 1,
+"muc": "da dang"
+},
+{
+"ma": "BDC-625",
+"nhom": "Đạo cụ",
+"ten": "Hộ khẩu giả",
+"phim": "62",
+"dung": "",
+"dot": 1,
+"muc": "da dang"
+},
+{
+"ma": "BDC-626",
+"nhom": "Đạo cụ",
+"ten": "Biển PHỞ NGON NHẤT VŨ TRỤ",
+"phim": "63",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-627",
+"nhom": "Đạo cụ",
+"ten": "Biển CẤM ĐỖ",
+"phim": "63",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-628",
+"nhom": "Đạo cụ",
+"ten": "Biển GIẢM 50%",
+"phim": "63",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-629",
+"nhom": "Đạo cụ",
+"ten": "Biển MỞ 24/7",
+"phim": "63",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-630",
+"nhom": "Đạo cụ",
+"ten": "Biển KẸO MIỄN PHÍ",
+"phim": "63",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-631",
+"nhom": "Đạo cụ",
+"ten": "Biển chỉ còn chữ CÁ",
+"phim": "63",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-632",
+"nhom": "Đạo cụ",
+"ten": "Biển KHÔNG CÓ CHUYỆN GÌ XẢY RA",
+"phim": "63",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-633",
+"nhom": "Đạo cụ",
+"ten": "Biển NHÀ CÓ NGƯỜI THƯƠNG NHAU",
+"phim": "63",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-634",
+"nhom": "Đạo cụ",
+"ten": "Thùng chữ cái rời",
+"phim": "63",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-635",
+"nhom": "Đạo cụ",
+"ten": "Mái chèo khổng lồ",
+"phim": "64",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-636",
+"nhom": "Đạo cụ",
+"ten": "Mỏ neo lời chào",
+"phim": "64",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-637",
+"nhom": "Đạo cụ",
+"ten": "Bảng đếm lời chào",
+"phim": "64",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-638",
+"nhom": "Đạo cụ",
+"ten": "Bản đồ trống tên ngõ",
+"phim": "64",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-639",
+"nhom": "Đạo cụ",
+"ten": "Phao mang tên nhà",
+"phim": "64",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-640",
+"nhom": "Đạo cụ",
+"ten": "La bàn của bà cụ",
+"phim": "64",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-641",
+"nhom": "Đạo cụ",
+"ten": "Lá thư cũ của bà ngoại",
+"phim": "65",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-642",
+"nhom": "Đạo cụ",
+"ten": "Đàn ô bay về",
+"phim": "65",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-643",
+"nhom": "Đạo cụ",
+"ten": "Đàn chìa khóa bay về",
+"phim": "65",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BDC-644",
+"nhom": "Đạo cụ",
+"ten": "Răng sữa bay về",
+"phim": "65",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BDC-645",
+"nhom": "Đạo cụ",
+"ten": "Hai trăm cuộn len của Mướp",
+"phim": "65",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BDC-646",
+"nhom": "Đạo cụ",
+"ten": "Quả cầu đồ thất lạc che mặt trời",
+"phim": "65",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-647",
+"nhom": "Đạo cụ",
+"ten": "Giỏ đồ đem tặng",
+"phim": "65",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BDC-648",
+"nhom": "Đạo cụ",
+"ten": "Áp phích NGỦ NHIỀU LO ÍT",
+"phim": "66",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-649",
+"nhom": "Đạo cụ",
+"ten": "Bục phát biểu cỡ mèo",
+"phim": "66",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-650",
+"nhom": "Đạo cụ",
+"ten": "Tờ chữ ký bằng dấu chân",
+"phim": "66",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BDC-651",
+"nhom": "Đạo cụ",
+"ten": "Hộp các-tông phát từng nhà",
+"phim": "66",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BDC-652",
+"nhom": "Đạo cụ",
+"ten": "Sổ ngân sách cạn sạch",
+"phim": "66",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BDC-653",
+"nhom": "Đạo cụ",
+"ten": "Chuông giờ ngủ trưa",
+"phim": "66",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BDC-654",
+"nhom": "Đạo cụ",
+"ten": "Áp phích phe đối lập của Tương",
+"phim": "66",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BDC-655",
+"nhom": "Đạo cụ",
+"ten": "Vòng cổ sáng của Tương",
+"phim": "67",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-656",
+"nhom": "Đạo cụ",
+"ten": "Mũi Tương trên mặt Bông",
+"phim": "67",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-657",
+"nhom": "Đạo cụ",
+"ten": "Mũi Bông trên mặt Tương",
+"phim": "67",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BDC-658",
+"nhom": "Đạo cụ",
+"ten": "Kẹp mũi bằng gỗ",
+"phim": "67",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BDC-659",
+"nhom": "Đạo cụ",
+"ten": "Giá đổi mũi",
+"phim": "67",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BDC-660",
+"nhom": "Đạo cụ",
+"ten": "Con chuột ảo bằng mùi",
+"phim": "67",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BDC-661",
+"nhom": "Đạo cụ",
+"ten": "Biểu ngữ 8 GIỜ NGỦ 8 GIỜ BỚI",
+"phim": "68",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-662",
+"nhom": "Đạo cụ",
+"ten": "Hợp đồng ba bên",
+"phim": "68",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-663",
+"nhom": "Đạo cụ",
+"ten": "Bàn đàm phán thấp cỡ gà",
+"phim": "68",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-664",
+"nhom": "Đạo cụ",
+"ten": "Rổ trứng trống không",
+"phim": "68",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-665",
+"nhom": "Đạo cụ",
+"ten": "Loa tay cỡ gà",
+"phim": "68",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-666",
+"nhom": "Đạo cụ",
+"ten": "Hòm phiếu mini",
+"phim": "69",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-667",
+"nhom": "Đạo cụ",
+"ten": "Lá phiếu que kem",
+"phim": "69",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-668",
+"nhom": "Đạo cụ",
+"ten": "Tượng đài kiến",
+"phim": "69",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-669",
+"nhom": "Đạo cụ",
+"ten": "Thùng đường mua phiếu",
+"phim": "69",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-670",
+"nhom": "Đạo cụ",
+"ten": "Bảng kiểm phiếu dài vô tận",
+"phim": "69",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-671",
+"nhom": "Đạo cụ",
+"ten": "Biển KHU TỰ TRỊ BẾP",
+"phim": "69",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-672",
+"nhom": "Đạo cụ",
+"ten": "Áp phích thua cuộc của Mướp",
+"phim": "69",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-673",
+"nhom": "Đạo cụ",
+"ten": "Lọ mật mười hai cuộc đời",
+"phim": "70",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-674",
+"nhom": "Đạo cụ",
+"ten": "Thìa mật",
+"phim": "70",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-675",
+"nhom": "Đạo cụ",
+"ten": "Thẻ chấm công ong",
+"phim": "70",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-676",
+"nhom": "Đạo cụ",
+"ten": "Giỏ phấn hoa",
+"phim": "70",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-677",
+"nhom": "Đạo cụ",
+"ten": "Bản đồ hoa vẽ bằng điệu nhảy",
+"phim": "70",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-678",
+"nhom": "Đạo cụ",
+"ten": "Gói hạt giống hoa",
+"phim": "70",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-679",
+"nhom": "Đạo cụ",
+"ten": "Cúp cầu thủ xuất sắc nhất ngõ",
+"phim": "71",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-680",
+"nhom": "Đạo cụ",
+"ten": "Bảng xếp hạng ngõ",
+"phim": "71",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-681",
+"nhom": "Đạo cụ",
+"ten": "Màn hình chiếu chậm",
+"phim": "71",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-682",
+"nhom": "Đạo cụ",
+"ten": "Băng rôn cổ động viên",
+"phim": "71",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-683",
+"nhom": "Đạo cụ",
+"ten": "Micro lông xù của camera",
+"phim": "71",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-684",
+"nhom": "Đạo cụ",
+"ten": "Thanh tiến trình trên đầu ông",
+"phim": "72",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-685",
+"nhom": "Đạo cụ",
+"ten": "Nút khôi phục cài đặt gốc",
+"phim": "72",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-686",
+"nhom": "Đạo cụ",
+"ten": "Thông báo phiên bản mới",
+"phim": "72",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-687",
+"nhom": "Đạo cụ",
+"ten": "Thùng rác kỷ niệm",
+"phim": "72",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-688",
+"nhom": "Đạo cụ",
+"ten": "Sổ tay sao lưu đời ông",
+"phim": "72",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-689",
+"nhom": "Đạo cụ",
+"ten": "Thanh dung lượng đầy",
+"phim": "72",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-690",
+"nhom": "Đạo cụ",
+"ten": "Thanh sóng nổi trên nóc nhà",
+"phim": "73",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-691",
+"nhom": "Đạo cụ",
+"ten": "Ăng-ten bằng ảnh gia đình",
+"phim": "73",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-692",
+"nhom": "Đạo cụ",
+"ten": "Ghế lăn của bố",
+"phim": "73",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BDC-693",
+"nhom": "Đạo cụ",
+"ten": "Bàn học chung cả trường",
+"phim": "73",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BDC-694",
+"nhom": "Đạo cụ",
+"ten": "Sofa chồng ba tầng",
+"phim": "73",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BDC-695",
+"nhom": "Đạo cụ",
+"ten": "Bản đồ sóng của phố",
+"phim": "73",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BDC-696",
+"nhom": "Đạo cụ",
+"ten": "Cửa nhỏ cho tin nhắn gõ",
+"phim": "74",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-697",
+"nhom": "Đạo cụ",
+"ten": "Vòng cổ ghi tên người nhận",
+"phim": "74",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BDC-698",
+"nhom": "Đạo cụ",
+"ten": "Bát ăn toàn chữ cái",
+"phim": "74",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BDC-699",
+"nhom": "Đạo cụ",
+"ten": "Điện thoại cũ của bố mười năm trước",
+"phim": "74",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BDC-700",
+"nhom": "Đạo cụ",
+"ten": "Nút thu hồi khổng lồ",
+"phim": "74",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BDC-701",
+"nhom": "Đạo cụ",
+"ten": "Chìa khóa hình trái tim",
+"phim": "75",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-702",
+"nhom": "Đạo cụ",
+"ten": "Lỗ khóa nhìn trộm khổng lồ",
+"phim": "75",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BDC-703",
+"nhom": "Đạo cụ",
+"ten": "Sổ lời khen mẫu",
+"phim": "75",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BDC-704",
+"nhom": "Đạo cụ",
+"ten": "Kim đo khen thật khen giả",
+"phim": "75",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BDC-705",
+"nhom": "Đạo cụ",
+"ten": "Khay cơm luồn khe cửa",
+"phim": "75",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BDC-706",
+"nhom": "Đạo cụ",
+"ten": "Con diều to bằng tòa nhà",
+"phim": "76",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-707",
+"nhom": "Đạo cụ",
+"ten": "Cái cày đẽo dở",
+"phim": "76",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-708",
+"nhom": "Đạo cụ",
+"ten": "Đuôi diều dài cả phố",
+"phim": "76",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BDC-709",
+"nhom": "Đạo cụ",
+"ten": "Bộ đồ đẽo gỗ bo tròn",
+"phim": "76",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BDC-710",
+"nhom": "Đạo cụ",
+"ten": "Cuộn dây diều to bằng bánh xe",
+"phim": "76",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BDC-711",
+"nhom": "Đạo cụ",
+"ten": "Bảng phân việc trăm dòng",
+"phim": "76",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BDC-712",
+"nhom": "Đạo cụ",
+"ten": "Đôi giày to bằng chiếc xuồng",
+"phim": "77",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-713",
+"nhom": "Đạo cụ",
+"ten": "Cặp sách to chắn cổng trường",
+"phim": "77",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-714",
+"nhom": "Đạo cụ",
+"ten": "Thước đo độ khoe",
+"phim": "77",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-715",
+"nhom": "Đạo cụ",
+"ten": "Vé tháng đi rồng",
+"phim": "78",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-716",
+"nhom": "Đạo cụ",
+"ten": "Biển bến đỗ rồng",
+"phim": "78",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-717",
+"nhom": "Đạo cụ",
+"ten": "Thang mây hạ cánh",
+"phim": "78",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-718",
+"nhom": "Đạo cụ",
+"ten": "Trống nhỏ giữ nhịp",
+"phim": "78",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-719",
+"nhom": "Đạo cụ",
+"ten": "Sàng thóc khổng lồ",
+"phim": "79",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-720",
+"nhom": "Đạo cụ",
+"ten": "Đống thóc lẫn gạo",
+"phim": "79",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-721",
+"nhom": "Đạo cụ",
+"ten": "Nhãn phân loại dán khắp nơi",
+"phim": "79",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BDC-722",
+"nhom": "Đạo cụ",
+"ten": "Xe buýt có mái chèo",
+"phim": "79",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BDC-723",
+"nhom": "Đạo cụ",
+"ten": "Hộp giọng nói bị tráo",
+"phim": "79",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BDC-724",
+"nhom": "Đạo cụ",
+"ten": "Giỏ LẪN VUI",
+"phim": "79",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BDC-725",
+"nhom": "Đạo cụ",
+"ten": "Hàng rào tự mọc",
+"phim": "80",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-726",
+"nhom": "Đạo cụ",
+"ten": "Lồng bảo vệ nhốt ông",
+"phim": "80",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-727",
+"nhom": "Đạo cụ",
+"ten": "Cây cầu mọc ra giữa hai nhà",
+"phim": "80",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-728",
+"nhom": "Đạo cụ",
+"ten": "Bao điện thoại mọc trễ",
+"phim": "80",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BDC-729",
+"nhom": "Đạo cụ",
+"ten": "Khóa xe đạp khổng lồ",
+"phim": "80",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BDC-730",
+"nhom": "Đạo cụ",
+"ten": "Lá khoai khổng lồ",
+"phim": "81",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-731",
+"nhom": "Đạo cụ",
+"ten": "Thuyền chở lời nhắc",
+"phim": "81",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-732",
+"nhom": "Đạo cụ",
+"ten": "Chậu lướt sóng của Bi",
+"phim": "81",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BDC-733",
+"nhom": "Đạo cụ",
+"ten": "Vòi nhắc nhở",
+"phim": "81",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BDC-734",
+"nhom": "Đạo cụ",
+"ten": "Cột đo mực nước nhắc",
+"phim": "81",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BDC-735",
+"nhom": "Đạo cụ",
+"ten": "Bè tre của phố",
+"phim": "81",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BDC-736",
+"nhom": "Đạo cụ",
+"ten": "Hộp quà sinh nhật mờ",
+"phim": "82",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-737",
+"nhom": "Đạo cụ",
+"ten": "Sổ đếm trước",
+"phim": "82",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BDC-738",
+"nhom": "Đạo cụ",
+"ten": "Giỏ tre đựng cua",
+"phim": "82",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BDC-739",
+"nhom": "Đạo cụ",
+"ten": "Nồi bún riêu",
+"phim": "82",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BDC-740",
+"nhom": "Đạo cụ",
+"ten": "Bảng việc đã xong",
+"phim": "82",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BDC-741",
+"nhom": "Đạo cụ",
+"ten": "Mũ của Bơ bị thổi bay",
+"phim": "83",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-742",
+"nhom": "Đạo cụ",
+"ten": "Máy đo gió lời nói",
+"phim": "83",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-743",
+"nhom": "Đạo cụ",
+"ten": "Điện thoại thổi gió",
+"phim": "83",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-744",
+"nhom": "Đạo cụ",
+"ten": "Bảng tin bão lời trêu",
+"phim": "83",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-745",
+"nhom": "Đạo cụ",
+"ten": "Con diều đầu tiên của Bơ",
+"phim": "83",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-746",
+"nhom": "Đạo cụ",
+"ten": "Bao cát chằng mái",
+"phim": "83",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-747",
+"nhom": "Đạo cụ",
+"ten": "Bộ tám cuốn sách làm chứng",
+"phim": "84",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-748",
+"nhom": "Đạo cụ",
+"ten": "Cuốn sách phố của ông",
+"phim": "84",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-749",
+"nhom": "Đạo cụ",
+"ten": "Sách bịa ruột trắng",
+"phim": "84",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-750",
+"nhom": "Đạo cụ",
+"ten": "Truyện tranh Bi đem làm chứng",
+"phim": "84",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-751",
+"nhom": "Đạo cụ",
+"ten": "Thẻ TỚ ĐOÁN",
+"phim": "84",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-752",
+"nhom": "Đạo cụ",
+"ten": "Con dấu nguồn",
+"phim": "84",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-753",
+"nhom": "Đạo cụ",
+"ten": "Mâm cơm năm mươi chỗ",
+"phim": "85",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-754",
+"nhom": "Đạo cụ",
+"ten": "Thẻ tên người làm ra món",
+"phim": "85",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-755",
+"nhom": "Đạo cụ",
+"ten": "Quả xoài cát",
+"phim": "85",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-756",
+"nhom": "Đạo cụ",
+"ten": "Hạt cơm phát sáng",
+"phim": "85",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-757",
+"nhom": "Đạo cụ",
+"ten": "Bó mạ",
+"phim": "85",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-758",
+"nhom": "Đạo cụ",
+"ten": "Đồng hồ quả lắc của ông",
+"phim": "86",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-759",
+"nhom": "Đạo cụ",
+"ten": "Bảng đếm bình minh của Bi",
+"phim": "86",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BDC-760",
+"nhom": "Đạo cụ",
+"ten": "Lá phiếu bình minh chính thức",
+"phim": "86",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BDC-761",
+"nhom": "Đạo cụ",
+"ten": "Bữa sáng trôi lơ lửng",
+"phim": "86",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BDC-762",
+"nhom": "Đạo cụ",
+"ten": "Cần tăng tốc của nhà",
+"phim": "86",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BDC-763",
+"nhom": "Đạo cụ",
+"ten": "Rèm cửa sổ quỹ đạo",
+"phim": "86",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BDC-764",
+"nhom": "Đạo cụ",
+"ten": "Vạch đường cho tiếng nói",
+"phim": "87",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-765",
+"nhom": "Đạo cụ",
+"ten": "Đồng hồ hẹn giờ nói trước",
+"phim": "87",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-766",
+"nhom": "Đạo cụ",
+"ten": "Ống nghe chờ tiếng",
+"phim": "87",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-767",
+"nhom": "Đạo cụ",
+"ten": "Xe cứu thương chờ còi",
+"phim": "87",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-768",
+"nhom": "Đạo cụ",
+"ten": "Ghế nghỉ chân của chữ",
+"phim": "87",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-769",
+"nhom": "Đạo cụ",
+"ten": "Thước đo khoảng cách Mặt Trăng",
+"phim": "88",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-770",
+"nhom": "Đạo cụ",
+"ten": "Sổ lời hứa của phố",
+"phim": "88",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-771",
+"nhom": "Đạo cụ",
+"ten": "Thư trách của chú Cuội",
+"phim": "88",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BDC-772",
+"nhom": "Đạo cụ",
+"ten": "Dây kéo trăng bện bằng lời hứa",
+"phim": "88",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-773",
+"nhom": "Đạo cụ",
+"ten": "Bánh trung thu ghi lời hứa",
+"phim": "88",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BDC-774",
+"nhom": "Đạo cụ",
+"ten": "Đèn lồng cá chép",
+"phim": "88",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BDC-775",
+"nhom": "Đạo cụ",
+"ten": "Chậu tắm thử nghiệm",
+"phim": "89",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-776",
+"nhom": "Đạo cụ",
+"ten": "Vịt cao su trọng tài",
+"phim": "89",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-777",
+"nhom": "Đạo cụ",
+"ten": "Bảng mật độ hành tinh",
+"phim": "89",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-778",
+"nhom": "Đạo cụ",
+"ten": "Phao vành đai",
+"phim": "89",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-779",
+"nhom": "Đạo cụ",
+"ten": "Vợt vớt hành tinh",
+"phim": "89",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-780",
+"nhom": "Đạo cụ",
+"ten": "Hũ đường lẫn sao",
+"phim": "90",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-781",
+"nhom": "Đạo cụ",
+"ten": "Tên lửa gửi thìa",
+"phim": "90",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-782",
+"nhom": "Đạo cụ",
+"ten": "Cốc trà nặng như núi",
+"phim": "90",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-783",
+"nhom": "Đạo cụ",
+"ten": "Cần cẩu bất lực",
+"phim": "90",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-784",
+"nhom": "Đạo cụ",
+"ten": "Đòn bẩy của ông",
+"phim": "90",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-785",
+"nhom": "Đạo cụ",
+"ten": "Cân gãy kim",
+"phim": "90",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-786",
+"nhom": "Đạo cụ",
+"ten": "Biển CẨN THẬN VẬT RẤT NHỎ",
+"phim": "90",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-787",
+"nhom": "Đạo cụ",
+"ten": "Đồng hồ hai mặt",
+"phim": "91",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-788",
+"nhom": "Đạo cụ",
+"ten": "Lịch sol",
+"phim": "91",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-789",
+"nhom": "Đạo cụ",
+"ten": "Hộp đựng 39 phút",
+"phim": "91",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-790",
+"nhom": "Đạo cụ",
+"ten": "Bữa sáng lúc nửa đêm",
+"phim": "91",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-791",
+"nhom": "Đạo cụ",
+"ten": "Vạch chia múi giờ giữa phố",
+"phim": "91",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-792",
+"nhom": "Đạo cụ",
+"ten": "Bảng hẹn gặp nhau 15 phút",
+"phim": "91",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-793",
+"nhom": "Đạo cụ",
+"ten": "Lịch đếm chín ngày",
+"phim": "92",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-794",
+"nhom": "Đạo cụ",
+"ten": "Hũ thủy tinh đựng Chín",
+"phim": "92",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-795",
+"nhom": "Đạo cụ",
+"ten": "Ba lô bình nước chở Chín",
+"phim": "92",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-796",
+"nhom": "Đạo cụ",
+"ten": "Khăn quàng cho giọt nước",
+"phim": "92",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-797",
+"nhom": "Đạo cụ",
+"ten": "Cửa sập trên trời",
+"phim": "92",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-798",
+"nhom": "Đạo cụ",
+"ten": "Dây buộc giữ mây",
+"phim": "92",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-799",
+"nhom": "Đạo cụ",
+"ten": "Bản đồ nổi lệch phố",
+"phim": "93",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-800",
+"nhom": "Đạo cụ",
+"ten": "Chồng kiện hàng giao nhầm",
+"phim": "93",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BDC-801",
+"nhom": "Đạo cụ",
+"ten": "Đồng hồ vệ tinh",
+"phim": "93",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-802",
+"nhom": "Đạo cụ",
+"ten": "Núm chỉnh 38",
+"phim": "93",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BDC-803",
+"nhom": "Đạo cụ",
+"ten": "Sổ nhớ đường của ông",
+"phim": "93",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-804",
+"nhom": "Đạo cụ",
+"ten": "Hóa đơn ướt",
+"phim": "94",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-805",
+"nhom": "Đạo cụ",
+"ten": "Máy đếm hơi thở",
+"phim": "94",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BDC-806",
+"nhom": "Đạo cụ",
+"ten": "Bàn đàm phán nửa nước nửa cạn",
+"phim": "94",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BDC-807",
+"nhom": "Đạo cụ",
+"ten": "Bao gom rác biển",
+"phim": "94",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BDC-808",
+"nhom": "Đạo cụ",
+"ten": "Biên nhận vỏ sò",
+"phim": "94",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BDC-809",
+"nhom": "Đạo cụ",
+"ten": "Cốc trà tự nghiêng",
+"phim": "95",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-810",
+"nhom": "Đạo cụ",
+"ten": "Tay vịn mọc khắp phố",
+"phim": "95",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BDC-811",
+"nhom": "Đạo cụ",
+"ten": "Quả địa cầu có toa tàu",
+"phim": "95",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-812",
+"nhom": "Đạo cụ",
+"ten": "Đồng hồ tốc độ 1.675",
+"phim": "95",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BDC-813",
+"nhom": "Đạo cụ",
+"ten": "Quầy bán dây an toàn",
+"phim": "95",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BDC-814",
+"nhom": "Đạo cụ",
+"ten": "Mâm cỗ sáu người",
+"phim": "96",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-815",
+"nhom": "Đạo cụ",
+"ten": "Mâm hình xoắn ốc",
+"phim": "96",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-816",
+"nhom": "Đạo cụ",
+"ten": "Sổ lệ làng",
+"phim": "96",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-817",
+"nhom": "Đạo cụ",
+"ten": "Bát lạc luộc",
+"phim": "96",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-818",
+"nhom": "Đạo cụ",
+"ten": "Đũa cho người tám tay",
+"phim": "96",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-819",
+"nhom": "Đạo cụ",
+"ten": "Thư đóng dấu 2046",
+"phim": "97",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-820",
+"nhom": "Đạo cụ",
+"ten": "Hộp thư hai thời",
+"phim": "97",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-821",
+"nhom": "Đạo cụ",
+"ten": "Thư trách móc",
+"phim": "97",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BDC-822",
+"nhom": "Đạo cụ",
+"ten": "Điện thoại trong suốt 2046",
+"phim": "97",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BDC-823",
+"nhom": "Đạo cụ",
+"ten": "Bảng tương lai đổi từng dòng",
+"phim": "97",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-824",
+"nhom": "Đạo cụ",
+"ten": "Thư Bi viết bằng sáp màu",
+"phim": "97",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BDC-825",
+"nhom": "Đạo cụ",
+"ten": "Khung kính khổng lồ",
+"phim": "98",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-826",
+"nhom": "Đạo cụ",
+"ten": "Thẻ hiện vật",
+"phim": "98",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-827",
+"nhom": "Đạo cụ",
+"ten": "Dây chắn nhung đỏ",
+"phim": "98",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-828",
+"nhom": "Đạo cụ",
+"ten": "Hợp đồng gia hạn",
+"phim": "98",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-829",
+"nhom": "Đạo cụ",
+"ten": "Album mỗi năm một tấm",
+"phim": "98",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-830",
+"nhom": "Đạo cụ",
+"ten": "Vé tham quan phố",
+"phim": "98",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-831",
+"nhom": "Đạo cụ",
+"ten": "Máy ảnh trăm năm",
+"phim": "98",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-832",
+"nhom": "Đạo cụ",
+"ten": "Bộ hộp ngày mai (nắng, mưa, thi, lễ)",
+"phim": "99",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-833",
+"nhom": "Đạo cụ",
+"ten": "Biển NGÀY MAI CÒN 3 HỘP",
+"phim": "99",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-834",
+"nhom": "Đạo cụ",
+"ten": "Phiếu mua trước",
+"phim": "99",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BDC-835",
+"nhom": "Đạo cụ",
+"ten": "Kệ hàng trống trơn",
+"phim": "99",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BDC-836",
+"nhom": "Đạo cụ",
+"ten": "Micro vàng",
+"phim": "100",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-837",
+"nhom": "Đạo cụ",
+"ten": "Kịch bản tự viết",
+"phim": "100",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-838",
+"nhom": "Đạo cụ",
+"ten": "Mưa kẹo",
+"phim": "100",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-839",
+"nhom": "Đạo cụ",
+"ten": "Biển VAI PHỤ",
+"phim": "100",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-840",
+"nhom": "Đạo cụ",
+"ten": "Micro chia nhiều nhánh",
+"phim": "100",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-841",
+"nhom": "Đạo cụ",
+"ten": "Bút sửa chuyện",
+"phim": "100",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-842",
+"nhom": "Đạo cụ",
+"ten": "Sách phép giấy dó",
+"phim": "chung",
+"dung": "56, 72, 84, 93, 101, 102, 104, 107, 108, 109, 110",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-843",
+"nhom": "Đạo cụ",
+"ten": "Chiếu cói bay",
+"phim": "chung",
+"dung": "78, 85, 86, 95, 101, 103, 106",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-844",
+"nhom": "Đạo cụ",
+"ten": "Quạt mo gọi gió",
+"phim": "chung",
+"dung": "64, 66, 76, 83, 101, 103, 106",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-845",
+"nhom": "Đạo cụ",
+"ten": "Quang gánh đựng phép",
+"phim": "chung",
+"dung": "68, 96, 103, 104",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BDC-846",
+"nhom": "Đạo cụ",
+"ten": "Nơ phép của Bông phát sáng",
+"phim": "chung",
+"dung": "51, 55, 57, 70, 87, 98, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-847",
+"nhom": "Đạo cụ",
+"ten": "Đèn bão lớp phép",
+"phim": "chung",
+"dung": "54, 62, 91, 101, 103, 110",
+"dot": 1,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-848",
+"nhom": "Đạo cụ",
+"ten": "Bút lông vẽ phép",
+"phim": "chung",
+"dung": "53, 63, 97, 102, 107, 108",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-849",
+"nhom": "Đạo cụ",
+"ten": "Bảng nội quy lớp phép",
+"phim": "chung",
+"dung": "101, 102, 110",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BDC-850",
+"nhom": "Đạo cụ",
+"ten": "Sổ điểm danh lớp phép",
+"phim": "101",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-851",
+"nhom": "Đạo cụ",
+"ten": "Bài phép dở dang treo lơ lửng",
+"phim": "101",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-852",
+"nhom": "Đạo cụ",
+"ten": "Biển XIN TẮT ĐÈN MỘT GIỜ",
+"phim": "101",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BDC-853",
+"nhom": "Đạo cụ",
+"ten": "Lịch cúp điện bí ẩn",
+"phim": "101",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BDC-854",
+"nhom": "Đạo cụ",
+"ten": "Rổ khoai nướng của Cụ Cóc",
+"phim": "101",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BDC-855",
+"nhom": "Đạo cụ",
+"ten": "Lọ kẹo khóa trong tủ",
+"phim": "102",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-856",
+"nhom": "Đạo cụ",
+"ten": "Phiếu xin phép viết tay",
+"phim": "102",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BDC-857",
+"nhom": "Đạo cụ",
+"ten": "Chuông treo cửa để xin phép",
+"phim": "102",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BDC-858",
+"nhom": "Đạo cụ",
+"ten": "Thước đo lễ phép",
+"phim": "102",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BDC-859",
+"nhom": "Đạo cụ",
+"ten": "Đơn xin nghỉ phép",
+"phim": "103",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-860",
+"nhom": "Đạo cụ",
+"ten": "Vali đựng phép",
+"phim": "103",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BDC-861",
+"nhom": "Đạo cụ",
+"ten": "Đống rơm hạ cánh",
+"phim": "103",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BDC-862",
+"nhom": "Đạo cụ",
+"ten": "Bảng chia việc cả phố",
+"phim": "103",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BDC-863",
+"nhom": "Đạo cụ",
+"ten": "Nồi phép nguội ngắt",
+"phim": "103",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BDC-864",
+"nhom": "Đạo cụ",
+"ten": "Kẹo phép ghi tên chủ cũ",
+"phim": "104",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-865",
+"nhom": "Đạo cụ",
+"ten": "Cân cho và nhận",
+"phim": "104",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-866",
+"nhom": "Đạo cụ",
+"ten": "Sổ tìm chủ cũ",
+"phim": "104",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BDC-867",
+"nhom": "Đạo cụ",
+"ten": "Mảng nắng bị dời",
+"phim": "104",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BDC-868",
+"nhom": "Đạo cụ",
+"ten": "Gối ngủ của bố bay mất",
+"phim": "104",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BDC-869",
+"nhom": "Đạo cụ",
+"ten": "Hợp đồng thuê gác xép",
+"phim": "105",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-870",
+"nhom": "Đạo cụ",
+"ten": "Mây đóng gói trả tiền nhà",
+"phim": "105",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-871",
+"nhom": "Đạo cụ",
+"ten": "Khăn tay cỡ rồng",
+"phim": "105",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BDC-872",
+"nhom": "Đạo cụ",
+"ten": "Bảng tâm trạng của rồng",
+"phim": "105",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BDC-873",
+"nhom": "Đạo cụ",
+"ten": "Bát cháo cho rồng",
+"phim": "105",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BDC-874",
+"nhom": "Đạo cụ",
+"ten": "Dàn ô treo trong phòng khách",
+"phim": "105",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BDC-875",
+"nhom": "Đạo cụ",
+"ten": "Bằng lái chiếu bay",
+"phim": "106",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-876",
+"nhom": "Đạo cụ",
+"ten": "Mâm cơm có đai giữ",
+"phim": "106",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-877",
+"nhom": "Đạo cụ",
+"ten": "Biển báo cắm trên mây",
+"phim": "106",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BDC-878",
+"nhom": "Đạo cụ",
+"ten": "Búp bê độn chỗ",
+"phim": "106",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BDC-879",
+"nhom": "Đạo cụ",
+"ten": "Trạm thu phí bằng món ăn",
+"phim": "106",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BDC-880",
+"nhom": "Đạo cụ",
+"ten": "Chiếu tập lái có bánh phụ",
+"phim": "106",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BDC-881",
+"nhom": "Đạo cụ",
+"ten": "Xấp bùa chăm học",
+"phim": "107",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-882",
+"nhom": "Đạo cụ",
+"ten": "Bảng điểm của Mướp",
+"phim": "107",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BDC-883",
+"nhom": "Đạo cụ",
+"ten": "Bài giải bằng dấu chân",
+"phim": "107",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BDC-884",
+"nhom": "Đạo cụ",
+"ten": "Cúp học sinh giỏi cỡ mèo",
+"phim": "107",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BDC-885",
+"nhom": "Đạo cụ",
+"ten": "Sách giải phép mất trang cuối",
+"phim": "108",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-886",
+"nhom": "Đạo cụ",
+"ten": "Bục giảng cỡ ếch",
+"phim": "108",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BDC-887",
+"nhom": "Đạo cụ",
+"ten": "Kính của thầy cỡ ếch",
+"phim": "108",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BDC-888",
+"nhom": "Đạo cụ",
+"ten": "Từ điển tiếng ếch",
+"phim": "108",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BDC-889",
+"nhom": "Đạo cụ",
+"ten": "Lá sen làm bàn giáo viên",
+"phim": "108",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BDC-890",
+"nhom": "Đạo cụ",
+"ten": "Phiếu điểm môn Ác",
+"phim": "109",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-891",
+"nhom": "Đạo cụ",
+"ten": "Bằng khen tử tế bất đắc dĩ",
+"phim": "109",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BDC-892",
+"nhom": "Đạo cụ",
+"ten": "Bản kế hoạch ác vẽ sai",
+"phim": "109",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BDC-893",
+"nhom": "Đạo cụ",
+"ten": "Vạc phép nấu ra canh chua",
+"phim": "109",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BDC-894",
+"nhom": "Đạo cụ",
+"ten": "Giấy báo học phép",
+"phim": "110",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BDC-895",
+"nhom": "Đạo cụ",
+"ten": "Sổ liên lạc của bố",
+"phim": "110",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BDC-896",
+"nhom": "Đạo cụ",
+"ten": "Bàn học tí hon bố ngồi",
+"phim": "110",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BDC-897",
+"nhom": "Đạo cụ",
+"ten": "Bài phép 3 điểm của bố",
+"phim": "110",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BDC-898",
+"nhom": "Đạo cụ",
+"ten": "Cặp sách trẻ con của bố",
+"phim": "110",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BFX-088",
+"nhom": "Hiệu ứng",
+"ten": "Đám đông nhân nhẹ (nhiều người, máy không nặng)",
+"phim": "chung",
+"dung": "Tất cả phim",
+"dot": 1,
+"muc": "bat buoc"
+},
+{
+"ma": "BFX-089",
+"nhom": "Hiệu ứng",
+"ten": "Mũi tên hệ quả nối cảnh",
+"phim": "chung",
+"dung": "Tất cả phim",
+"dot": 1,
+"muc": "bat buoc"
+},
+{
+"ma": "BFX-090",
+"nhom": "Hiệu ứng",
+"ten": "Bụi nắng trong phòng",
+"phim": "chung",
+"dung": "Tất cả phim",
+"dot": 1,
+"muc": "da dang"
+},
+{
+"ma": "BFX-091",
+"nhom": "Hiệu ứng",
+"ten": "Đèn phố bật theo hàng",
+"phim": "chung",
+"dung": "61, 62, 71, 88",
+"dot": 1,
+"muc": "da dang"
+},
+{
+"ma": "BFX-092",
+"nhom": "Hiệu ứng",
+"ten": "Nước ngập dâng dần",
+"phim": "chung",
+"dung": "64, 79, 81, 94",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BFX-093",
+"nhom": "Hiệu ứng",
+"ten": "Giấy hóa đơn cuộn khắp phòng",
+"phim": "51",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BFX-094",
+"nhom": "Hiệu ứng",
+"ten": "Vòng sóng lời dặn lan ra phố",
+"phim": "52",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BFX-095",
+"nhom": "Hiệu ứng",
+"ten": "Vết dấu đỏ in lên không khí",
+"phim": "53",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BFX-096",
+"nhom": "Hiệu ứng",
+"ten": "Chữ CHƯA DUYỆT chặn giữa chừng",
+"phim": "53",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BFX-097",
+"nhom": "Hiệu ứng",
+"ten": "Hai bầu trời chồng nhau",
+"phim": "54",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BFX-098",
+"nhom": "Hiệu ứng",
+"ten": "Bóng bong khỏi mặt đất",
+"phim": "55",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BFX-099",
+"nhom": "Hiệu ứng",
+"ten": "Nét gạch đỏ tự chạy",
+"phim": "56",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BFX-100",
+"nhom": "Hiệu ứng",
+"ten": "Chữ mơ hồ nhòe thành sương",
+"phim": "56",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BFX-101",
+"nhom": "Hiệu ứng",
+"ten": "Lớp băng mỏng bọc người",
+"phim": "57",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BFX-102",
+"nhom": "Hiệu ứng",
+"ten": "Dấu hỏi móc vào nhau thành xích",
+"phim": "57",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BFX-103",
+"nhom": "Hiệu ứng",
+"ten": "Công thức bay quanh người",
+"phim": "58",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BFX-104",
+"nhom": "Hiệu ứng",
+"ten": "Điểm cộng rơi lộn đầu",
+"phim": "59",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BFX-105",
+"nhom": "Hiệu ứng",
+"ten": "Bảng nổ thành hoa giấy số",
+"phim": "59",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BFX-106",
+"nhom": "Hiệu ứng",
+"ten": "Mưa phiếu bé ngoan",
+"phim": "60",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BFX-107",
+"nhom": "Hiệu ứng",
+"ten": "Giá nhảy số trên đầu hàng hóa",
+"phim": "60",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BFX-108",
+"nhom": "Hiệu ứng",
+"ten": "Nhà trượt kéo vệt gạch",
+"phim": "61",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BFX-109",
+"nhom": "Hiệu ứng",
+"ten": "Ma mờ dần từng mảng",
+"phim": "62",
+"dung": "",
+"dot": 1,
+"muc": "bat buoc"
+},
+{
+"ma": "BFX-110",
+"nhom": "Hiệu ứng",
+"ten": "Vệt sáng dẫn ma về nhà",
+"phim": "62",
+"dung": "",
+"dot": 1,
+"muc": "da dang"
+},
+{
+"ma": "BFX-111",
+"nhom": "Hiệu ứng",
+"ten": "Chữ rời khỏi biển bay ra",
+"phim": "63",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BFX-112",
+"nhom": "Hiệu ứng",
+"ten": "Mặt đường gợn sóng",
+"phim": "64",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BFX-113",
+"nhom": "Hiệu ứng",
+"ten": "Vệt đồ bay về như sao băng",
+"phim": "65",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BFX-114",
+"nhom": "Hiệu ứng",
+"ten": "Dấu chân mèo hiện khắp giấy tờ",
+"phim": "66",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BFX-115",
+"nhom": "Hiệu ứng",
+"ten": "Dải mùi cảm xúc sáu màu",
+"phim": "67",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BFX-116",
+"nhom": "Hiệu ứng",
+"ten": "Lông gà bay kín sân",
+"phim": "68",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BFX-117",
+"nhom": "Hiệu ứng",
+"ten": "Dòng kiến chảy thành chữ",
+"phim": "69",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BFX-118",
+"nhom": "Hiệu ứng",
+"ten": "Phấn hoa vàng bay",
+"phim": "70",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BFX-119",
+"nhom": "Hiệu ứng",
+"ten": "Khung tường thuật tỷ số chạy",
+"phim": "71",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BFX-120",
+"nhom": "Hiệu ứng",
+"ten": "Vệt quay chậm",
+"phim": "71",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BFX-121",
+"nhom": "Hiệu ứng",
+"ten": "Điểm ảnh vỡ quanh người",
+"phim": "72",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BFX-122",
+"nhom": "Hiệu ứng",
+"ten": "Ký ức bay ra từng khung hình",
+"phim": "72",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BFX-123",
+"nhom": "Hiệu ứng",
+"ten": "Vòng sóng nối người với người",
+"phim": "73",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BFX-124",
+"nhom": "Hiệu ứng",
+"ten": "Hình vỡ ô khi ngồi xa",
+"phim": "73",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BFX-125",
+"nhom": "Hiệu ứng",
+"ten": "Chữ ĐÃ THU HỒI rã thành lông",
+"phim": "74",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BFX-126",
+"nhom": "Hiệu ứng",
+"ten": "Ổ khóa đỏ mặt phát sáng",
+"phim": "75",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BFX-127",
+"nhom": "Hiệu ứng",
+"ten": "Vỏ bào bay",
+"phim": "76",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BFX-128",
+"nhom": "Hiệu ứng",
+"ten": "Dây kéo người vào việc",
+"phim": "76",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BFX-129",
+"nhom": "Hiệu ứng",
+"ten": "Vòng phồng to lan ra",
+"phim": "77",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BFX-130",
+"nhom": "Hiệu ứng",
+"ten": "Câu hát thành bậc mây",
+"phim": "78",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BFX-131",
+"nhom": "Hiệu ứng",
+"ten": "Hạt thóc cuộn thành lốc",
+"phim": "79",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BFX-132",
+"nhom": "Hiệu ứng",
+"ten": "Hàng rào trồi lên bụi đất",
+"phim": "80",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BFX-133",
+"nhom": "Hiệu ứng",
+"ten": "Nước có hình chữ",
+"phim": "81",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BFX-134",
+"nhom": "Hiệu ứng",
+"ten": "Chữ bốc hơi thành mây",
+"phim": "81",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BFX-135",
+"nhom": "Hiệu ứng",
+"ten": "Viền chấm chấm của vật chưa có",
+"phim": "82",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BFX-136",
+"nhom": "Hiệu ứng",
+"ten": "Gió có hình chữ",
+"phim": "83",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BFX-137",
+"nhom": "Hiệu ứng",
+"ten": "Chữ trêu va nhau tóe sáng",
+"phim": "83",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BFX-138",
+"nhom": "Hiệu ứng",
+"ten": "Câu nói tan thành bụi chữ",
+"phim": "84",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BFX-139",
+"nhom": "Hiệu ứng",
+"ten": "Sợi chỉ vàng nối món ăn với người",
+"phim": "85",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BFX-140",
+"nhom": "Hiệu ứng",
+"ten": "Viền bình minh quét qua Trái Đất",
+"phim": "86",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BFX-141",
+"nhom": "Hiệu ứng",
+"ten": "Đồ vật trôi lơ lửng",
+"phim": "86",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BFX-142",
+"nhom": "Hiệu ứng",
+"ten": "Chữ rời miệng rồi bước đi",
+"phim": "87",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BFX-143",
+"nhom": "Hiệu ứng",
+"ten": "Vạch 3,8 cm hiện trên trời",
+"phim": "88",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BFX-144",
+"nhom": "Hiệu ứng",
+"ten": "Ánh trăng nhạt dần",
+"phim": "88",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BFX-145",
+"nhom": "Hiệu ứng",
+"ten": "Bọt xà phòng hình vành đai",
+"phim": "89",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BFX-146",
+"nhom": "Hiệu ứng",
+"ten": "Sóng nước quanh hành tinh",
+"phim": "89",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BFX-147",
+"nhom": "Hiệu ứng",
+"ten": "Không gian lõm quanh thìa",
+"phim": "90",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BFX-148",
+"nhom": "Hiệu ứng",
+"ten": "Vết nứt chạy dọc sàn",
+"phim": "90",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BFX-149",
+"nhom": "Hiệu ứng",
+"ten": "Nửa khung đêm nửa khung ngày",
+"phim": "91",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BFX-150",
+"nhom": "Hiệu ứng",
+"ten": "Giọt nước đổi trạng thái",
+"phim": "92",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BFX-151",
+"nhom": "Hiệu ứng",
+"ten": "Cầu vồng trong giọt",
+"phim": "92",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BFX-152",
+"nhom": "Hiệu ứng",
+"ten": "Phố lệch đôi như in nhòe",
+"phim": "93",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BFX-153",
+"nhom": "Hiệu ứng",
+"ten": "Đường chỉ sai chạy đỏ",
+"phim": "93",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BFX-154",
+"nhom": "Hiệu ứng",
+"ten": "Hơi thở thành bong bóng xanh",
+"phim": "94",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BFX-155",
+"nhom": "Hiệu ứng",
+"ten": "Cảnh kéo vệt sang ngang",
+"phim": "95",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BFX-156",
+"nhom": "Hiệu ứng",
+"ten": "Tóc và áo thổi một chiều",
+"phim": "95",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BFX-157",
+"nhom": "Hiệu ứng",
+"ten": "Luồng sáng đĩa bay quét mâm cỗ",
+"phim": "96",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BFX-158",
+"nhom": "Hiệu ứng",
+"ten": "Tương lai xóa rồi vẽ lại",
+"phim": "97",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BFX-159",
+"nhom": "Hiệu ứng",
+"ten": "Ánh kính loang trên trời",
+"phim": "98",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BFX-160",
+"nhom": "Hiệu ứng",
+"ten": "Tóc mọc lại trong nháy mắt",
+"phim": "98",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BFX-161",
+"nhom": "Hiệu ứng",
+"ten": "Ánh sáng ngày mai lọt khe hộp",
+"phim": "99",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BFX-162",
+"nhom": "Hiệu ứng",
+"ten": "Dòng chữ kể chạy ngang trời",
+"phim": "100",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BFX-163",
+"nhom": "Hiệu ứng",
+"ten": "Cảnh bị gạch đi vẽ lại",
+"phim": "100",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BFX-164",
+"nhom": "Hiệu ứng",
+"ten": "Vòng phép hoa văn trống đồng",
+"phim": "chung",
+"dung": "52, 58, 67, 73, 80, 89, 94, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BFX-165",
+"nhom": "Hiệu ứng",
+"ten": "Nét bút phép bay trong không trung",
+"phim": "chung",
+"dung": "53, 63, 97, 102, 107, 108",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BFX-166",
+"nhom": "Hiệu ứng",
+"ten": "Khói phép ba màu",
+"phim": "chung",
+"dung": "60, 75, 82, 99, 104, 108, 109",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BFX-167",
+"nhom": "Hiệu ứng",
+"ten": "Phép dở dang đứng hình lấp lánh",
+"phim": "101",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BFX-168",
+"nhom": "Hiệu ứng",
+"ten": "Đồ vật quay lưng phồng má",
+"phim": "102",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BFX-169",
+"nhom": "Hiệu ứng",
+"ten": "Đốm phép xếp hàng đi nghỉ",
+"phim": "103",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BFX-170",
+"nhom": "Hiệu ứng",
+"ten": "Vệt đồ bị dời có tên chủ",
+"phim": "104",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BFX-171",
+"nhom": "Hiệu ứng",
+"ten": "Cột mưa chỉ rơi một nhà",
+"phim": "105",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BFX-172",
+"nhom": "Hiệu ứng",
+"ten": "Vảy rồng đổi màu theo lòng",
+"phim": "105",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BFX-173",
+"nhom": "Hiệu ứng",
+"ten": "Vệt chiếu bay rắc hạt cơm",
+"phim": "106",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BFX-174",
+"nhom": "Hiệu ứng",
+"ten": "Chữ chảy từ Bông sang Mướp",
+"phim": "107",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BFX-175",
+"nhom": "Hiệu ứng",
+"ten": "Nổ bụp đổi hình",
+"phim": "108",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BFX-176",
+"nhom": "Hiệu ứng",
+"ten": "Tia ác rẽ thành hoa",
+"phim": "109",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BFX-177",
+"nhom": "Hiệu ứng",
+"ten": "Phép của bố bắn lệch tứ phía",
+"phim": "110",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BLU-201",
+"nhom": "Phép và luật lạ",
+"ten": "Dùng một lần là in một hóa đơn",
+"phim": "51",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-202",
+"nhom": "Phép và luật lạ",
+"ten": "Công chăm sóc bù trừ hết nợ",
+"phim": "51",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-203",
+"nhom": "Phép và luật lạ",
+"ten": "Mẹ nói đừng là không ai làm được",
+"phim": "52",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-204",
+"nhom": "Phép và luật lạ",
+"ten": "Quyền dặn chuyền sang người khác",
+"phim": "52",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-205",
+"nhom": "Phép và luật lạ",
+"ten": "Chưa có dấu thì việc không xảy ra",
+"phim": "53",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-206",
+"nhom": "Phép và luật lạ",
+"ten": "Dấu giả làm việc bị hủy ngược",
+"phim": "53",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-207",
+"nhom": "Phép và luật lạ",
+"ten": "Ngày không dùng hóa thành hộp",
+"phim": "54",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-208",
+"nhom": "Phép và luật lạ",
+"ten": "Mở hộp là ngày chồng lên ngày",
+"phim": "54",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-209",
+"nhom": "Phép và luật lạ",
+"ten": "Nắng lên thì bóng tách ra",
+"phim": "55",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-210",
+"nhom": "Phép và luật lạ",
+"ten": "Hai bóng gặp nhau dưới đèn pin",
+"phim": "55",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-211",
+"nhom": "Phép và luật lạ",
+"ten": "Câu hỏi mơ hồ trừ điểm người hỏi",
+"phim": "56",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-212",
+"nhom": "Phép và luật lạ",
+"ten": "Câu hỏi thật lòng được cộng điểm",
+"phim": "56",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-213",
+"nhom": "Phép và luật lạ",
+"ten": "Nói khẳng định là đứng hình",
+"phim": "57",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-214",
+"nhom": "Phép và luật lạ",
+"ten": "Hỏi lại thì luật đảo chiều",
+"phim": "57",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-215",
+"nhom": "Phép và luật lạ",
+"ten": "Bốc trúng môn nào cả phố học môn ấy",
+"phim": "58",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-216",
+"nhom": "Phép và luật lạ",
+"ten": "Nhà cửa đổi thành hình khối",
+"phim": "58",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BLU-217",
+"nhom": "Phép và luật lạ",
+"ten": "Bảng thi đua đổi dấu cộng trừ",
+"phim": "59",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-218",
+"nhom": "Phép và luật lạ",
+"ten": "Nhận lỗi thật thì kim máy sáng xanh",
+"phim": "59",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-219",
+"nhom": "Phép và luật lạ",
+"ten": "Khen là in ra tiền",
+"phim": "60",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-220",
+"nhom": "Phép và luật lạ",
+"ten": "Khen có chi tiết thật mới có giá",
+"phim": "60",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-221",
+"nhom": "Phép và luật lạ",
+"ten": "Chín giờ tối cả ngõ trượt nhà",
+"phim": "61",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-222",
+"nhom": "Phép và luật lạ",
+"ten": "Vòng quà khép kín thì luật dừng",
+"phim": "61",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-223",
+"nhom": "Phép và luật lạ",
+"ten": "Thiếu giấy thì mờ đủ giấy thì rõ",
+"phim": "62",
+"dung": "",
+"dot": 1,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-224",
+"nhom": "Phép và luật lạ",
+"ten": "Được nhớ tên là ma về đúng chỗ",
+"phim": "62",
+"dung": "",
+"dot": 1,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-225",
+"nhom": "Phép và luật lạ",
+"ten": "Chữ trên biển thành sự thật",
+"phim": "63",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-226",
+"nhom": "Phép và luật lạ",
+"ten": "Thêm một chữ là luật rẽ hướng",
+"phim": "63",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BLU-227",
+"nhom": "Phép và luật lạ",
+"ten": "Không chào thì ngõ trôi trăm mét",
+"phim": "64",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-228",
+"nhom": "Phép và luật lạ",
+"ten": "Chào đúng nhịp thì lái được ngõ",
+"phim": "64",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-229",
+"nhom": "Phép và luật lạ",
+"ten": "Đồ mất bay về với chủ",
+"phim": "65",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-230",
+"nhom": "Phép và luật lạ",
+"ten": "Tặng đi thì đồ thôi bay về",
+"phim": "65",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-231",
+"nhom": "Phép và luật lạ",
+"ten": "Nhiều chữ ký nhất thì làm tổ trưởng",
+"phim": "66",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-232",
+"nhom": "Phép và luật lạ",
+"ten": "Cả phố ngủ trưa theo lệnh",
+"phim": "66",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BLU-233",
+"nhom": "Phép và luật lạ",
+"ten": "Đeo vòng cổ là ngửi ra cảm xúc",
+"phim": "67",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-234",
+"nhom": "Phép và luật lạ",
+"ten": "Hỏi thẳng thì mùi tan",
+"phim": "67",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-235",
+"nhom": "Phép và luật lạ",
+"ten": "Chưa ký thì gà không đẻ",
+"phim": "68",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-236",
+"nhom": "Phép và luật lạ",
+"ten": "Ký xong trứng lăn thành hàng",
+"phim": "68",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BLU-237",
+"nhom": "Phép và luật lạ",
+"ten": "Mỗi con kiến một phiếu",
+"phim": "69",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-238",
+"nhom": "Phép và luật lạ",
+"ten": "Đổi thành mỗi tổ một phiếu",
+"phim": "69",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-239",
+"nhom": "Phép và luật lạ",
+"ten": "Ăn mật là bị kéo vào ca ong",
+"phim": "70",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-240",
+"nhom": "Phép và luật lạ",
+"ten": "Nhảy số tám là chỉ ra đường",
+"phim": "70",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BLU-241",
+"nhom": "Phép và luật lạ",
+"ten": "Việc thường thành trận đấu",
+"phim": "71",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-242",
+"nhom": "Phép và luật lạ",
+"ten": "Camera quay đi tìm việc tử tế",
+"phim": "71",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-243",
+"nhom": "Phép và luật lạ",
+"ten": "Hai giờ sáng ông nhận bản cập nhật",
+"phim": "72",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-244",
+"nhom": "Phép và luật lạ",
+"ten": "Kể lại cuộc đời là nạp lại bộ nhớ",
+"phim": "72",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-245",
+"nhom": "Phép và luật lạ",
+"ten": "Ngồi gần thì sóng đầy",
+"phim": "73",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-246",
+"nhom": "Phép và luật lạ",
+"ten": "Thêm người cô đơn vào thì sóng phủ cả phố",
+"phim": "73",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-247",
+"nhom": "Phép và luật lạ",
+"ten": "Thu hồi là tin thành sinh vật",
+"phim": "74",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-248",
+"nhom": "Phép và luật lạ",
+"ten": "Nói trực tiếp thì tin nhắn ngủ yên",
+"phim": "74",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-249",
+"nhom": "Phép và luật lạ",
+"ten": "Khen thật thì mở khen giả thì kẹt",
+"phim": "75",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-250",
+"nhom": "Phép và luật lạ",
+"ten": "Người khác khen hộ thì mở được",
+"phim": "75",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-251",
+"nhom": "Phép và luật lạ",
+"ten": "Góp ý phần nào bị kéo vào phần ấy",
+"phim": "76",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-252",
+"nhom": "Phép và luật lạ",
+"ten": "Hỏi muốn làm phần nào thì việc tự chia",
+"phim": "76",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-253",
+"nhom": "Phép và luật lạ",
+"ten": "Khoe một lần to gấp đôi",
+"phim": "77",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-254",
+"nhom": "Phép và luật lạ",
+"ten": "Khen người khác thì đồ co lại",
+"phim": "77",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-255",
+"nhom": "Phép và luật lạ",
+"ten": "Nắm áo hát thì bay buông tay thì rơi",
+"phim": "78",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-256",
+"nhom": "Phép và luật lạ",
+"ten": "Đuôi giữ nhịp thì cả hàng vững",
+"phim": "78",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-257",
+"nhom": "Phép và luật lạ",
+"ten": "Bà kêu lẫn là lẫn thật",
+"phim": "79",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-258",
+"nhom": "Phép và luật lạ",
+"ten": "Sàng một vòng thì tách ra",
+"phim": "79",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-259",
+"nhom": "Phép và luật lạ",
+"ten": "Mất rồi thì chuồng mới mọc",
+"phim": "80",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-260",
+"nhom": "Phép và luật lạ",
+"ten": "Mất thói xấu thì mọc ra cầu",
+"phim": "80",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-261",
+"nhom": "Phép và luật lạ",
+"ten": "Lời bị lờ đi hóa thành nước",
+"phim": "81",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-262",
+"nhom": "Phép và luật lạ",
+"ten": "Nghe và làm thì nước bốc hơi",
+"phim": "81",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-263",
+"nhom": "Phép và luật lạ",
+"ten": "Đếm trước thì hiện tạm đếm sai thì bỏ đi",
+"phim": "82",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-264",
+"nhom": "Phép và luật lạ",
+"ten": "Xong một việc được một con cua thật",
+"phim": "82",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-265",
+"nhom": "Phép và luật lạ",
+"ten": "Lời nói cộng dồn thành thời tiết",
+"phim": "83",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-266",
+"nhom": "Phép và luật lạ",
+"ten": "Lời tốt thành gió nâng diều",
+"phim": "83",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-267",
+"nhom": "Phép và luật lạ",
+"ten": "Không có sách thì câu nói tan",
+"phim": "84",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-268",
+"nhom": "Phép và luật lạ",
+"ten": "Nói kèm tớ đoán thì câu ở lại",
+"phim": "84",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-269",
+"nhom": "Phép và luật lạ",
+"ten": "Ăn món nào người làm ra ngồi cạnh",
+"phim": "85",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-270",
+"nhom": "Phép và luật lạ",
+"ten": "Góp món thì mâm tự nở",
+"phim": "85",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-271",
+"nhom": "Phép và luật lạ",
+"ten": "Chín mươi phút một ngày mới",
+"phim": "86",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-272",
+"nhom": "Phép và luật lạ",
+"ten": "Đồng hồ quả lắc giữ giờ chung",
+"phim": "86",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-273",
+"nhom": "Phép và luật lạ",
+"ten": "Tiếng nói đi bộ tới tai",
+"phim": "87",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-274",
+"nhom": "Phép và luật lạ",
+"ten": "Nói sớm thì tới kịp",
+"phim": "87",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-275",
+"nhom": "Phép và luật lạ",
+"ten": "Thất hứa thì trăng lùi 3,8 cm",
+"phim": "88",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-276",
+"nhom": "Phép và luật lạ",
+"ten": "Giữ lời hứa nhỏ thì trăng nhích về",
+"phim": "88",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-277",
+"nhom": "Phép và luật lạ",
+"ten": "Nhẹ hơn nước thì nổi",
+"phim": "89",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-278",
+"nhom": "Phép và luật lạ",
+"ten": "Vành đai thành phao cứu",
+"phim": "89",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-279",
+"nhom": "Phép và luật lạ",
+"ten": "Thìa nhỏ nặng một tỷ tấn",
+"phim": "90",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-280",
+"nhom": "Phép và luật lạ",
+"ten": "Thìa hút đồ xung quanh",
+"phim": "90",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-281",
+"nhom": "Phép và luật lạ",
+"ten": "Mỗi ngày dài thêm 39 phút",
+"phim": "91",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-282",
+"nhom": "Phép và luật lạ",
+"ten": "Gom phút dư thành giờ chung",
+"phim": "91",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-283",
+"nhom": "Phép và luật lạ",
+"ten": "Đủ chín ngày thì phải rơi",
+"phim": "92",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-284",
+"nhom": "Phép và luật lạ",
+"ten": "Rơi rồi bốc hơi để gặp lại",
+"phim": "92",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-285",
+"nhom": "Phép và luật lạ",
+"ten": "Sai một chút cộng dồn lệch cả phố",
+"phim": "93",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-286",
+"nhom": "Phép và luật lạ",
+"ten": "Bù đúng 38 thì khớp lại",
+"phim": "93",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-287",
+"nhom": "Phép và luật lạ",
+"ten": "Nợ biển thì hóa đơn tự dài ra",
+"phim": "94",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-288",
+"nhom": "Phép và luật lạ",
+"ten": "Nhặt rác là trả nợ",
+"phim": "94",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-289",
+"nhom": "Phép và luật lạ",
+"ten": "Ai cũng cảm thấy Trái Đất quay",
+"phim": "95",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-290",
+"nhom": "Phép và luật lạ",
+"ten": "Cùng quay thì thấy đứng yên",
+"phim": "95",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-291",
+"nhom": "Phép và luật lạ",
+"ten": "Sai lệ là phi thuyền lùi lại",
+"phim": "96",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-292",
+"nhom": "Phép và luật lạ",
+"ten": "Giải thích gốc lệ thì phi thuyền hạ xuống",
+"phim": "96",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-293",
+"nhom": "Phép và luật lạ",
+"ten": "Khuyên một câu là tương lai đổi ngay",
+"phim": "97",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-294",
+"nhom": "Phép và luật lạ",
+"ten": "Thư đi xuyên hai thời",
+"phim": "97",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-295",
+"nhom": "Phép và luật lạ",
+"ten": "Đổi gì cũng trở lại như cũ",
+"phim": "98",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-296",
+"nhom": "Phép và luật lạ",
+"ten": "Chụp mỗi năm một tấm thì phố được lớn",
+"phim": "98",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-297",
+"nhom": "Phép và luật lạ",
+"ten": "Ai mua thì giữ ngày mai ấy",
+"phim": "99",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-298",
+"nhom": "Phép và luật lạ",
+"ten": "Mở chung thì ngày mai pha vào nhau",
+"phim": "99",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-299",
+"nhom": "Phép và luật lạ",
+"ten": "Kể gì thì xảy ra nấy",
+"phim": "100",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-300",
+"nhom": "Phép và luật lạ",
+"ten": "Nhiều người kể thì chuyện rẽ nhánh",
+"phim": "100",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-301",
+"nhom": "Phép và luật lạ",
+"ten": "Cả phố tối thì phép chạy",
+"phim": "101",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-302",
+"nhom": "Phép và luật lạ",
+"ten": "Có điện lại thì phép đứng giữa chừng",
+"phim": "101",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-303",
+"nhom": "Phép và luật lạ",
+"ten": "Xin phép đúng người thì phép chạy",
+"phim": "102",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-304",
+"nhom": "Phép và luật lạ",
+"ten": "Xin cho có thì phép dỗi",
+"phim": "102",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-305",
+"nhom": "Phép và luật lạ",
+"ten": "Phù thủy nghỉ thì phép cũng nghỉ",
+"phim": "103",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-306",
+"nhom": "Phép và luật lạ",
+"ten": "Chia việc thì phép hồi lại",
+"phim": "103",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-307",
+"nhom": "Phép và luật lạ",
+"ten": "Phép chỉ dời chứ không tạo ra",
+"phim": "104",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-308",
+"nhom": "Phép và luật lạ",
+"ten": "Cho đi thì phép dời ngược",
+"phim": "104",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-309",
+"nhom": "Phép và luật lạ",
+"ten": "Rồng buồn thì chỉ nhà mình mưa",
+"phim": "105",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-310",
+"nhom": "Phép và luật lạ",
+"ten": "Có người ngồi cùng thì mưa tạnh",
+"phim": "105",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-311",
+"nhom": "Phép và luật lạ",
+"ten": "Đủ mâm thì chiếu bay",
+"phim": "106",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-312",
+"nhom": "Phép và luật lạ",
+"ten": "Thiếu người thì chiếu nằm ì",
+"phim": "106",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-313",
+"nhom": "Phép và luật lạ",
+"ten": "Bùa dán ai thì người ấy học thay",
+"phim": "107",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-314",
+"nhom": "Phép và luật lạ",
+"ten": "Tự học thì bùa rụng",
+"phim": "107",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-315",
+"nhom": "Phép và luật lạ",
+"ten": "Biến được mà không biết biến lại",
+"phim": "108",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-316",
+"nhom": "Phép và luật lạ",
+"ten": "Nghe được nhau thì phép giải",
+"phim": "108",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-317",
+"nhom": "Phép và luật lạ",
+"ten": "Định hại thì hóa giúp",
+"phim": "109",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-318",
+"nhom": "Phép và luật lạ",
+"ten": "Định giúp thì hóa hỏng",
+"phim": "109",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-319",
+"nhom": "Phép và luật lạ",
+"ten": "Cầm giấy báo là phải đi học",
+"phim": "110",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BLU-320",
+"nhom": "Phép và luật lạ",
+"ten": "Con ký sổ cho bố",
+"phim": "110",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BMD-239",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Xếp hàng cầm số",
+"phim": "chung",
+"dung": "53, 62",
+"dot": 1,
+"muc": "bat buoc"
+},
+{
+"ma": "BMD-240",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Đóng dấu",
+"phim": "chung",
+"dung": "53, 62",
+"dot": 1,
+"muc": "bat buoc"
+},
+{
+"ma": "BMD-241",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Đọc thư run tay",
+"phim": "chung",
+"dung": "65, 74, 88, 97",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BMD-242",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Chèo thuyền",
+"phim": "chung",
+"dung": "64, 79, 81",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BMD-243",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Hít hà ngửi",
+"phim": "chung",
+"dung": "67",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BMD-244",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Nắm áo đi thành hàng dài",
+"phim": "chung",
+"dung": "78",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BMD-245",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Lội nước",
+"phim": "chung",
+"dung": "81, 92",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BMD-246",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Bơi",
+"phim": "chung",
+"dung": "64, 89, 94",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BMD-247",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Cấy lúa, bới đất",
+"phim": "chung",
+"dung": "82, 85",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BMD-248",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Gánh quang gánh",
+"phim": "chung",
+"dung": "68, 85, 99",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BMD-249",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Kéo dây cả nhóm",
+"phim": "chung",
+"dung": "64, 76, 88",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BMD-250",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Đẽo gỗ",
+"phim": "chung",
+"dung": "76",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BMD-251",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Thả diều",
+"phim": "chung",
+"dung": "76, 83",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BMD-252",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Trèo thang dựng",
+"phim": "chung",
+"dung": "54, 63, 76",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BMD-253",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Đi ngược gió",
+"phim": "chung",
+"dung": "83",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BMD-254",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Lảo đảo say xe",
+"phim": "chung",
+"dung": "95",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BMD-255",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Lăn ghế",
+"phim": "chung",
+"dung": "73",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BMD-256",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Ngồi chồng lên nhau",
+"phim": "chung",
+"dung": "73",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BMD-257",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Đánh răng",
+"phim": "chung",
+"dung": "61, 86",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BMD-258",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Giơ máy chụp ảnh chung",
+"phim": "chung",
+"dung": "62, 98",
+"dot": 1,
+"muc": "da dang"
+},
+{
+"ma": "BMD-259",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Cầm micro kể chuyện",
+"phim": "chung",
+"dung": "66, 71, 100",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BMD-260",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Phát biểu trên bục",
+"phim": "chung",
+"dung": "52, 66, 69",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BMD-261",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Bỏ phiếu vào hòm",
+"phim": "chung",
+"dung": "66, 69, 86",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BMD-262",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Bóc hộp",
+"phim": "chung",
+"dung": "54, 99",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BMD-263",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Bịt tai",
+"phim": "chung",
+"dung": "81, 87",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BMD-264",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Ghé tai vào cửa",
+"phim": "chung",
+"dung": "75",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BMD-265",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Giằng nhau món đồ",
+"phim": "chung",
+"dung": "54, 60, 99",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BMD-266",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Mời nhau nhiều lần",
+"phim": "chung",
+"dung": "96",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BMD-267",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Ngước trời chỉ trỏ",
+"phim": "chung",
+"dung": "65, 78, 86, 88",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BMD-268",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Ôm mèo",
+"phim": "chung",
+"dung": "61, 62, 66",
+"dot": 1,
+"muc": "da dang"
+},
+{
+"ma": "BMD-269",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Nhảy số tám kiểu ong",
+"phim": "chung",
+"dung": "70",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BMD-270",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Trôi lơ lửng không trọng lực",
+"phim": "chung",
+"dung": "86",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BMD-271",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Mặt nghiêm kiểu thủ tục",
+"phim": "chung",
+"dung": "53, 62",
+"dot": 1,
+"muc": "da dang"
+},
+{
+"ma": "BMD-272",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Mắt đảo tìm cớ",
+"phim": "chung",
+"dung": "59, 88",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BMD-273",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Ngẩn ngơ thương nhớ",
+"phim": "chung",
+"dung": "65, 72, 97",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BMD-274",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Hốt hoảng mà vẫn lịch sự",
+"phim": "chung",
+"dung": "62, 75",
+"dot": 1,
+"muc": "da dang"
+},
+{
+"ma": "BMD-275",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Phồng má tự đắc",
+"phim": "chung",
+"dung": "77, 100",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BMD-276",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Gió giật mạnh",
+"phim": "chung",
+"dung": "83",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BMD-277",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Nắng xiên bóng dài",
+"phim": "chung",
+"dung": "55",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BMD-278",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Đêm không trăng",
+"phim": "chung",
+"dung": "88",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BMD-279",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Nắng vàng sau mưa",
+"phim": "chung",
+"dung": "81, 92, 99",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BMD-280",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Bám theo vật bay",
+"phim": "chung",
+"dung": "63, 65, 76",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BMD-281",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Cắt ngang căn nhà như nhà búp bê",
+"phim": "chung",
+"dung": "61, 73, 90",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BMD-282",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Trượt dọc hàng người",
+"phim": "chung",
+"dung": "53, 62, 78",
+"dot": 1,
+"muc": "da dang"
+},
+{
+"ma": "BMD-283",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Rơi thẳng theo vật",
+"phim": "chung",
+"dung": "90",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BMD-284",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Khung nghiêng dần",
+"phim": "chung",
+"dung": "95",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BMD-285",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Xuyên cửa sổ vào nhà",
+"phim": "chung",
+"dung": "61, 74",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BMD-286",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Đóng dấu che màn",
+"phim": "chung",
+"dung": "53, 62",
+"dot": 1,
+"muc": "da dang"
+},
+{
+"ma": "BMD-287",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Kéo rèm chuyển cảnh",
+"phim": "chung",
+"dung": "55, 100",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BMD-288",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Lật tờ biên bản",
+"phim": "chung",
+"dung": "56, 62, 68",
+"dot": 1,
+"muc": "da dang"
+},
+{
+"ma": "BMD-289",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Mở phim kiểu biên bản phường",
+"phim": "chung",
+"dung": "53, 62",
+"dot": 1,
+"muc": "da dang"
+},
+{
+"ma": "BMD-290",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Mở phim kiểu thư tay",
+"phim": "chung",
+"dung": "74, 88, 97",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BMD-291",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Mở phim kiểu bản đồ phố",
+"phim": "chung",
+"dung": "64, 93",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BMD-292",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Bìa ngang kiểu hàng dài nhân vật",
+"phim": "chung",
+"dung": "62, 78, 85",
+"dot": 1,
+"muc": "da dang"
+},
+{
+"ma": "BMD-293",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Bìa ngang kiểu chữ nằm trên đồ vật",
+"phim": "chung",
+"dung": "51, 63, 99",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BMD-294",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Thẻ CON SỐ THẬT kèm tên nguồn",
+"phim": "chung",
+"dung": "69, 70, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BMD-295",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Thẻ CHỈ LÀ TƯỞNG TƯỢNG",
+"phim": "chung",
+"dung": "86, 87, 88, 89, 90, 91, 92, 93, 94, 95",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BMD-296",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Vẽ phép trong không trung",
+"phim": "chung",
+"dung": "101, 102, 107, 108",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BMD-297",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Ngồi chiếu bay nghiêng mình",
+"phim": "chung",
+"dung": "101, 106",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BMD-298",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Khoanh tay xin phép",
+"phim": "chung",
+"dung": "102, 110",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BMD-299",
+"nhom": "Động tác, nét mặt, máy quay",
+"ten": "Bật lùi vì phép dội lại",
+"phim": "chung",
+"dung": "104, 108, 109",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BNV-168",
+"nhom": "Nhân vật",
+"ten": "Bơ, bạn ngoan sợ sai",
+"phim": "chung",
+"dung": "57, 59, 62, 83, 100",
+"dot": 1,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-169",
+"nhom": "Nhân vật",
+"ten": "Cô văn thư một cửa",
+"phim": "chung",
+"dung": "53, 56, 60, 62, 69",
+"dot": 1,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-170",
+"nhom": "Nhân vật",
+"ten": "Chủ tịch phường",
+"phim": "chung",
+"dung": "53, 60, 62, 66, 69, 94",
+"dot": 1,
+"muc": "da dang"
+},
+{
+"ma": "BNV-171",
+"nhom": "Nhân vật",
+"ten": "Chị phóng viên thành phố",
+"phim": "chung",
+"dung": "54, 65, 71, 83, 94, 98",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BNV-172",
+"nhom": "Nhân vật",
+"ten": "Người phố nhóm A (6 người)",
+"phim": "chung",
+"dung": "Tất cả phim",
+"dot": 1,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-173",
+"nhom": "Nhân vật",
+"ten": "Người phố nhóm B (6 người)",
+"phim": "chung",
+"dung": "Tất cả phim",
+"dot": 1,
+"muc": "da dang"
+},
+{
+"ma": "BNV-174",
+"nhom": "Nhân vật",
+"ten": "Các cụ trong phố (nhóm 5)",
+"phim": "chung",
+"dung": "61, 66, 72, 73, 81, 88",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BNV-175",
+"nhom": "Nhân vật",
+"ten": "Học sinh trường Bông (nhóm 8)",
+"phim": "chung",
+"dung": "56, 57, 59, 67, 73, 78, 82, 83, 87, 95",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BNV-176",
+"nhom": "Nhân vật",
+"ten": "Ghế đẩu của ông đòi lãi (có mặt)",
+"phim": "51",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-177",
+"nhom": "Nhân vật",
+"ten": "Tủ lạnh thủ quỹ (có mặt)",
+"phim": "51",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-178",
+"nhom": "Nhân vật",
+"ten": "Gối ôm đòi nợ (có mặt)",
+"phim": "51",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BNV-179",
+"nhom": "Nhân vật",
+"ten": "Quạt cây dẫn đầu đình công (có mặt)",
+"phim": "51",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BNV-180",
+"nhom": "Nhân vật",
+"ten": "Chữ ĐỪNG khổng lồ (có mặt)",
+"phim": "52",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-181",
+"nhom": "Nhân vật",
+"ten": "Ông chủ tọa hội đồng thành phố",
+"phim": "52",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BNV-182",
+"nhom": "Nhân vật",
+"ten": "Con dấu Cộp (có mặt)",
+"phim": "53",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-183",
+"nhom": "Nhân vật",
+"ten": "Chảo chưa được duyệt (có mặt)",
+"phim": "53",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BNV-184",
+"nhom": "Nhân vật",
+"ten": "Trợ lý Văn phòng Bi",
+"phim": "53",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BNV-185",
+"nhom": "Nhân vật",
+"ten": "Hộp Chủ nhật ngái ngủ (có mặt)",
+"phim": "54",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-186",
+"nhom": "Nhân vật",
+"ten": "Ngày Thứ Hai cau có (có mặt)",
+"phim": "54",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BNV-187",
+"nhom": "Nhân vật",
+"ten": "Người gom ngày ở chợ",
+"phim": "54",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BNV-188",
+"nhom": "Nhân vật",
+"ten": "Bóng của bố năm 13 tuổi",
+"phim": "55",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-189",
+"nhom": "Nhân vật",
+"ten": "Bóng của mẹ năm 13 tuổi",
+"phim": "55",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-190",
+"nhom": "Nhân vật",
+"ten": "Bóng của ông nội năm 13 tuổi",
+"phim": "55",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-191",
+"nhom": "Nhân vật",
+"ten": "Bóng của bà nội năm 13 tuổi",
+"phim": "55",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-192",
+"nhom": "Nhân vật",
+"ten": "Bóng của thầy Nghiêm năm 13 tuổi",
+"phim": "55",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-193",
+"nhom": "Nhân vật",
+"ten": "Bóng của bác tổ trưởng năm 13 tuổi",
+"phim": "55",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BNV-194",
+"nhom": "Nhân vật",
+"ten": "Tờ đề khó tính (có mặt)",
+"phim": "56",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-195",
+"nhom": "Nhân vật",
+"ten": "Bút đỏ khổng lồ (có mặt)",
+"phim": "56",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-196",
+"nhom": "Nhân vật",
+"ten": "Bà chấm thi thành phố",
+"phim": "56",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BNV-197",
+"nhom": "Nhân vật",
+"ten": "Dấu Chấm gác cổng (có mặt)",
+"phim": "57",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-198",
+"nhom": "Nhân vật",
+"ten": "Dấu Hỏi gỡ băng (có mặt)",
+"phim": "57",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BNV-199",
+"nhom": "Nhân vật",
+"ten": "Thùng thăm lắc lư (có mặt)",
+"phim": "58",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-200",
+"nhom": "Nhân vật",
+"ten": "Bác sĩ học hát",
+"phim": "58",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BNV-201",
+"nhom": "Nhân vật",
+"ten": "Chú cảnh sát đọc thơ",
+"phim": "58",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BNV-202",
+"nhom": "Nhân vật",
+"ten": "Bảng thi đua đổi dấu (có mặt)",
+"phim": "59",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-203",
+"nhom": "Nhân vật",
+"ten": "Mẹ của Bơ",
+"phim": "59",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BNV-204",
+"nhom": "Nhân vật",
+"ten": "Lỗi Giả đeo mặt nạ (có mặt)",
+"phim": "59",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BNV-205",
+"nhom": "Nhân vật",
+"ten": "Phiếu Ngoan (có mặt)",
+"phim": "60",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-206",
+"nhom": "Nhân vật",
+"ten": "Thống đốc ngân hàng lời khen",
+"phim": "60",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-207",
+"nhom": "Nhân vật",
+"ten": "Tờ Khen Giả (có mặt)",
+"phim": "60",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BNV-208",
+"nhom": "Nhân vật",
+"ten": "Đồng Hồ Ngõ (có mặt)",
+"phim": "61",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-209",
+"nhom": "Nhân vật",
+"ten": "Chú nhạc công nhà số 7",
+"phim": "61",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BNV-210",
+"nhom": "Nhân vật",
+"ten": "Gia đình năm cậu con trai nhà số 5",
+"phim": "61",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BNV-211",
+"nhom": "Nhân vật",
+"ten": "Ma Sợ Tối",
+"phim": "62",
+"dung": "",
+"dot": 1,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-212",
+"nhom": "Nhân vật",
+"ten": "Ma Cụ Đồ viết chữ",
+"phim": "62",
+"dung": "",
+"dot": 1,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-213",
+"nhom": "Nhân vật",
+"ten": "Ma Ru Ngủ",
+"phim": "62",
+"dung": "",
+"dot": 1,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-214",
+"nhom": "Nhân vật",
+"ten": "Ma Canh Cổng",
+"phim": "62",
+"dung": "",
+"dot": 1,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-215",
+"nhom": "Nhân vật",
+"ten": "Ma Học Sinh cuối lớp",
+"phim": "62",
+"dung": "",
+"dot": 1,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-216",
+"nhom": "Nhân vật",
+"ten": "Mèo ma của ông nội",
+"phim": "62",
+"dung": "",
+"dot": 1,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-217",
+"nhom": "Nhân vật",
+"ten": "Đàn ma nhỏ xếp hàng (nhóm 12)",
+"phim": "62",
+"dung": "",
+"dot": 1,
+"muc": "da dang"
+},
+{
+"ma": "BNV-218",
+"nhom": "Nhân vật",
+"ten": "Thợ vẽ biển hiệu",
+"phim": "63",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-219",
+"nhom": "Nhân vật",
+"ten": "Khách vũ trụ xếp hàng ăn phở (nhóm)",
+"phim": "63",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BNV-220",
+"nhom": "Nhân vật",
+"ten": "Khách bị giảm một nửa",
+"phim": "63",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BNV-221",
+"nhom": "Nhân vật",
+"ten": "Con Ngõ hòn đảo (có mặt)",
+"phim": "64",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-222",
+"nhom": "Nhân vật",
+"ten": "Ông lái đò",
+"phim": "64",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BNV-223",
+"nhom": "Nhân vật",
+"ten": "Bà ngoại lúc hay quên",
+"phim": "65",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-224",
+"nhom": "Nhân vật",
+"ten": "Cô giữ kho đồ thất lạc",
+"phim": "65",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BNV-225",
+"nhom": "Nhân vật",
+"ten": "Chiếc dép lớp 2 (có mặt)",
+"phim": "65",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BNV-226",
+"nhom": "Nhân vật",
+"ten": "Lời hứa bị quên (có mặt)",
+"phim": "65",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BNV-227",
+"nhom": "Nhân vật",
+"ten": "Người dẫn tranh luận",
+"phim": "66",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-228",
+"nhom": "Nhân vật",
+"ten": "Đoàn thành phố đến học tập (nhóm 4)",
+"phim": "66",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BNV-229",
+"nhom": "Nhân vật",
+"ten": "Hội mèo cử tri (nhóm)",
+"phim": "66",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BNV-230",
+"nhom": "Nhân vật",
+"ten": "Mùi Buồn (có mặt)",
+"phim": "67",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-231",
+"nhom": "Nhân vật",
+"ten": "Mùi Vui (có mặt)",
+"phim": "67",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-232",
+"nhom": "Nhân vật",
+"ten": "Mùi Ngại (có mặt)",
+"phim": "67",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BNV-233",
+"nhom": "Nhân vật",
+"ten": "Lái buôn trứng chợ huyện",
+"phim": "68",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-234",
+"nhom": "Nhân vật",
+"ten": "Ông trưởng thôn",
+"phim": "68",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BNV-235",
+"nhom": "Nhân vật",
+"ten": "Camera Ngõ (có mặt)",
+"phim": "71",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-236",
+"nhom": "Nhân vật",
+"ten": "Camera đối thủ đầu phố (có mặt)",
+"phim": "71",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BNV-237",
+"nhom": "Nhân vật",
+"ten": "Camera điệu đà của cửa hàng (có mặt)",
+"phim": "71",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BNV-238",
+"nhom": "Nhân vật",
+"ten": "Biên tập viên truyền hình",
+"phim": "71",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BNV-239",
+"nhom": "Nhân vật",
+"ten": "Ông nội bản 78.1",
+"phim": "72",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-240",
+"nhom": "Nhân vật",
+"ten": "Ông nội chế độ tối",
+"phim": "72",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BNV-241",
+"nhom": "Nhân vật",
+"ten": "Lỗi Nói Ngược (con bọ có mặt)",
+"phim": "72",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BNV-242",
+"nhom": "Nhân vật",
+"ten": "Các cụ được cập nhật (nhóm 4)",
+"phim": "72",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BNV-243",
+"nhom": "Nhân vật",
+"ten": "Vạch Sóng ba anh em (có mặt)",
+"phim": "73",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-244",
+"nhom": "Nhân vật",
+"ten": "Người sống một mình trên gác",
+"phim": "73",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BNV-245",
+"nhom": "Nhân vật",
+"ten": "Tin Xin Lỗi (lông xù)",
+"phim": "74",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-246",
+"nhom": "Nhân vật",
+"ten": "Tin Nói Xấu (gai nhọn)",
+"phim": "74",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-247",
+"nhom": "Nhân vật",
+"ten": "Tin Con Thương Bố (cũ mèm)",
+"phim": "74",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-248",
+"nhom": "Nhân vật",
+"ten": "Tin Khoe Khoang",
+"phim": "74",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-249",
+"nhom": "Nhân vật",
+"ten": "Tin Mặt Cười của Bi",
+"phim": "74",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BNV-250",
+"nhom": "Nhân vật",
+"ten": "Tin Viết Dở (cụt đuôi)",
+"phim": "74",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BNV-251",
+"nhom": "Nhân vật",
+"ten": "Ổ Khóa hay ngượng (có mặt)",
+"phim": "75",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-252",
+"nhom": "Nhân vật",
+"ten": "Két Sắt kiêu kỳ (có mặt)",
+"phim": "75",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-253",
+"nhom": "Nhân vật",
+"ten": "Cổng Trường khó chiều (có mặt)",
+"phim": "75",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BNV-254",
+"nhom": "Nhân vật",
+"ten": "Cánh Cửa lòng bà cụ (có mặt)",
+"phim": "75",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BNV-255",
+"nhom": "Nhân vật",
+"ten": "Bác thợ đẽo cày",
+"phim": "76",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-256",
+"nhom": "Nhân vật",
+"ten": "Chuyên gia trên mạng",
+"phim": "76",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BNV-257",
+"nhom": "Nhân vật",
+"ten": "Cô thợ dán giấy diều",
+"phim": "76",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BNV-258",
+"nhom": "Nhân vật",
+"ten": "Anh lợn cưới",
+"phim": "77",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-259",
+"nhom": "Nhân vật",
+"ten": "Anh áo mới",
+"phim": "77",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-260",
+"nhom": "Nhân vật",
+"ten": "Bông phồng to như bóng bay",
+"phim": "77",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-261",
+"nhom": "Nhân vật",
+"ten": "Mướp to như đám mây",
+"phim": "77",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BNV-262",
+"nhom": "Nhân vật",
+"ten": "Rồng người trăm khúc",
+"phim": "78",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-263",
+"nhom": "Nhân vật",
+"ten": "Mây Trắng hay cãi (có mặt)",
+"phim": "78",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-264",
+"nhom": "Nhân vật",
+"ten": "Mây Xám nóng tính (có mặt)",
+"phim": "78",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BNV-265",
+"nhom": "Nhân vật",
+"ten": "Thầy thuốc trong trò chơi",
+"phim": "78",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BNV-266",
+"nhom": "Nhân vật",
+"ten": "Phở Kem (món lẫn có mặt)",
+"phim": "79",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-267",
+"nhom": "Nhân vật",
+"ten": "Bông lẫn Bi (nửa nọ nửa kia)",
+"phim": "79",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-268",
+"nhom": "Nhân vật",
+"ten": "Cái Chuồng đến muộn (có mặt)",
+"phim": "80",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-269",
+"nhom": "Nhân vật",
+"ten": "Ổ Khóa rơi trễ (có mặt)",
+"phim": "80",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BNV-270",
+"nhom": "Nhân vật",
+"ten": "Anh bán đồ phòng mất",
+"phim": "80",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BNV-271",
+"nhom": "Nhân vật",
+"ten": "Giọt Lời Nhắc (có mặt)",
+"phim": "81",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-272",
+"nhom": "Nhân vật",
+"ten": "Điểm 100 chưa có (mờ, có mặt)",
+"phim": "82",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-273",
+"nhom": "Nhân vật",
+"ten": "Con Số đếm trước (biết đi)",
+"phim": "82",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-274",
+"nhom": "Nhân vật",
+"ten": "Khách cỗ chưa đến (nhóm mờ)",
+"phim": "82",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BNV-275",
+"nhom": "Nhân vật",
+"ten": "Cơn Gió Trêu (có mặt)",
+"phim": "83",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-276",
+"nhom": "Nhân vật",
+"ten": "Mắt Bão (có mặt)",
+"phim": "83",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-277",
+"nhom": "Nhân vật",
+"ten": "Gió Ấm (có mặt)",
+"phim": "83",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BNV-278",
+"nhom": "Nhân vật",
+"ten": "Sách Khí Tượng khó tính (có mặt)",
+"phim": "84",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-279",
+"nhom": "Nhân vật",
+"ten": "Tin Đồn (mờ, có mặt)",
+"phim": "84",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BNV-280",
+"nhom": "Nhân vật",
+"ten": "Cô thủ thư thành phố",
+"phim": "84",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BNV-281",
+"nhom": "Nhân vật",
+"ten": "Bác trồng xoài",
+"phim": "85",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-282",
+"nhom": "Nhân vật",
+"ten": "Cô cấy lúa",
+"phim": "85",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-283",
+"nhom": "Nhân vật",
+"ten": "Chú đánh cá",
+"phim": "85",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-284",
+"nhom": "Nhân vật",
+"ten": "Bác xay bột",
+"phim": "85",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-285",
+"nhom": "Nhân vật",
+"ten": "Chị hái rau",
+"phim": "85",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-286",
+"nhom": "Nhân vật",
+"ten": "Chú lái xe chở rau quả",
+"phim": "85",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-287",
+"nhom": "Nhân vật",
+"ten": "Bác làm muối",
+"phim": "85",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-288",
+"nhom": "Nhân vật",
+"ten": "Cô nuôi gà lấy trứng",
+"phim": "85",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-289",
+"nhom": "Nhân vật",
+"ten": "Mặt Trời mọc vội (có mặt)",
+"phim": "86",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-290",
+"nhom": "Nhân vật",
+"ten": "Phi hành gia hàng xóm",
+"phim": "86",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BNV-291",
+"nhom": "Nhân vật",
+"ten": "Chữ Ăn Cơm biết đi",
+"phim": "87",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-292",
+"nhom": "Nhân vật",
+"ten": "Chữ Xin Lỗi đi lạc",
+"phim": "87",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-293",
+"nhom": "Nhân vật",
+"ten": "Chữ Cháu Giỏi Lắm tới muộn",
+"phim": "87",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-294",
+"nhom": "Nhân vật",
+"ten": "Chữ Chúc Tết tháng Ba",
+"phim": "87",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BNV-295",
+"nhom": "Nhân vật",
+"ten": "Dàn nhạc lệch nhịp (nhóm 4)",
+"phim": "87",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BNV-296",
+"nhom": "Nhân vật",
+"ten": "Chú Cuội viết thư",
+"phim": "88",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-297",
+"nhom": "Nhân vật",
+"ten": "Lời Hứa Hão (có mặt)",
+"phim": "88",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-298",
+"nhom": "Nhân vật",
+"ten": "Mặt Trăng nhỏ dần (bộ 4 cỡ)",
+"phim": "88",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-299",
+"nhom": "Nhân vật",
+"ten": "Sao Thổ cỡ quả bưởi (có mặt)",
+"phim": "89",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-300",
+"nhom": "Nhân vật",
+"ten": "Sao Mộc chìm nghỉm (có mặt)",
+"phim": "89",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-301",
+"nhom": "Nhân vật",
+"ten": "Trái Đất cỡ quả cam (có mặt)",
+"phim": "89",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-302",
+"nhom": "Nhân vật",
+"ten": "Năm hành tinh mini còn lại",
+"phim": "89",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BNV-303",
+"nhom": "Nhân vật",
+"ten": "Cứu hộ bể bơi hành tinh",
+"phim": "89",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BNV-304",
+"nhom": "Nhân vật",
+"ten": "Thìa Nặng (có mặt)",
+"phim": "90",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-305",
+"nhom": "Nhân vật",
+"ten": "Cô khoa học sao neutron",
+"phim": "90",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BNV-306",
+"nhom": "Nhân vật",
+"ten": "Chú lái cần cẩu",
+"phim": "90",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BNV-307",
+"nhom": "Nhân vật",
+"ten": "Robot thăm dò xin giờ Trái Đất",
+"phim": "91",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-308",
+"nhom": "Nhân vật",
+"ten": "Cô bán hàng nửa đêm",
+"phim": "91",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BNV-309",
+"nhom": "Nhân vật",
+"ten": "Chín (giọt nước có mặt)",
+"phim": "92",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-310",
+"nhom": "Nhân vật",
+"ten": "Chín dạng hơi",
+"phim": "92",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-311",
+"nhom": "Nhân vật",
+"ten": "Chín dạng hạt sương",
+"phim": "92",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-312",
+"nhom": "Nhân vật",
+"ten": "Đám Mây Mẹ (có mặt)",
+"phim": "92",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BNV-313",
+"nhom": "Nhân vật",
+"ten": "Các giọt nước bạn (nhóm 6)",
+"phim": "92",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BNV-314",
+"nhom": "Nhân vật",
+"ten": "Vệ Tinh Nhí (có mặt)",
+"phim": "93",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-315",
+"nhom": "Nhân vật",
+"ten": "Micro Giây bé tí (có mặt)",
+"phim": "93",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BNV-316",
+"nhom": "Nhân vật",
+"ten": "Phù Du (có mặt)",
+"phim": "94",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-317",
+"nhom": "Nhân vật",
+"ten": "Biển (khuôn mặt sóng)",
+"phim": "94",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-318",
+"nhom": "Nhân vật",
+"ten": "Bưu tá ướt sũng",
+"phim": "94",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BNV-319",
+"nhom": "Nhân vật",
+"ten": "Người vùng cực thong thả",
+"phim": "95",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-320",
+"nhom": "Nhân vật",
+"ten": "Chú bán dây an toàn",
+"phim": "95",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BNV-321",
+"nhom": "Nhân vật",
+"ten": "Trưởng đoàn khách Sao Xa",
+"phim": "96",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-322",
+"nhom": "Nhân vật",
+"ten": "Đoàn khách Sao Xa (nhóm 5)",
+"phim": "96",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-323",
+"nhom": "Nhân vật",
+"ten": "Cụ từ giữ lệ làng",
+"phim": "96",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BNV-324",
+"nhom": "Nhân vật",
+"ten": "Bà trưởng bếp cỗ",
+"phim": "96",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BNV-325",
+"nhom": "Nhân vật",
+"ten": "Bông trưởng thành năm 2046",
+"phim": "97",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-326",
+"nhom": "Nhân vật",
+"ten": "Bi năm 2046",
+"phim": "97",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-327",
+"nhom": "Nhân vật",
+"ten": "Bố mẹ năm 2046",
+"phim": "97",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-328",
+"nhom": "Nhân vật",
+"ten": "Cốm năm 2046",
+"phim": "97",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BNV-329",
+"nhom": "Nhân vật",
+"ten": "Tèo năm 2046",
+"phim": "97",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BNV-330",
+"nhom": "Nhân vật",
+"ten": "Robot bưu tá năm 2046",
+"phim": "97",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BNV-331",
+"nhom": "Nhân vật",
+"ten": "Giám đốc bảo tàng vũ trụ",
+"phim": "98",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-332",
+"nhom": "Nhân vật",
+"ten": "Đoàn khách vũ trụ tham quan",
+"phim": "98",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-333",
+"nhom": "Nhân vật",
+"ten": "Người phố bên ghen tị (nhóm)",
+"phim": "98",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BNV-334",
+"nhom": "Nhân vật",
+"ten": "Ngày Mai trong hộp (có mặt)",
+"phim": "99",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-335",
+"nhom": "Nhân vật",
+"ten": "Ông chủ tiệm ngày mai",
+"phim": "99",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-336",
+"nhom": "Nhân vật",
+"ten": "Kẻ đầu cơ ngày mai",
+"phim": "99",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BNV-337",
+"nhom": "Nhân vật",
+"ten": "Giọng Kể Lạ (dải sóng có mặt)",
+"phim": "100",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-338",
+"nhom": "Nhân vật",
+"ten": "Nhóm vai phụ nổi loạn",
+"phim": "100",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BNV-339",
+"nhom": "Nhân vật",
+"ten": "Bông tự phong nhân vật chính",
+"phim": "100",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BNV-340",
+"nhom": "Nhân vật",
+"ten": "Cụ Cóc, thầy dạy phép",
+"phim": "chung",
+"dung": "59, 62, 71, 81, 88, 90, 91, 92, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110",
+"dot": 1,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-341",
+"nhom": "Nhân vật",
+"ten": "Trò lớp phép (nhóm 6)",
+"phim": "chung",
+"dung": "100, 101, 102, 103, 106, 107, 109, 110",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-342",
+"nhom": "Nhân vật",
+"ten": "Bóng Điện hay dỗi (có mặt)",
+"phim": "101",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-343",
+"nhom": "Nhân vật",
+"ten": "Phép Dỗi (đốm sáng có mặt)",
+"phim": "102",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-344",
+"nhom": "Nhân vật",
+"ten": "Tủ Kẹo khó tính (có mặt)",
+"phim": "102",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-345",
+"nhom": "Nhân vật",
+"ten": "Bà phù thủy Năm",
+"phim": "103",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-346",
+"nhom": "Nhân vật",
+"ten": "Đốm Phép đi nghỉ mát (có mặt)",
+"phim": "103",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-347",
+"nhom": "Nhân vật",
+"ten": "Túi Áo của Bi mếu (có mặt)",
+"phim": "104",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-348",
+"nhom": "Nhân vật",
+"ten": "Người phố bên mất nắng (nhóm)",
+"phim": "104",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BNV-349",
+"nhom": "Nhân vật",
+"ten": "Chiếu Cói già khó tính (có mặt)",
+"phim": "106",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-350",
+"nhom": "Nhân vật",
+"ten": "Họ hàng đi chiếu (nhóm 8)",
+"phim": "106",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BNV-351",
+"nhom": "Nhân vật",
+"ten": "Mướp học sinh giỏi đeo kính",
+"phim": "107",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-352",
+"nhom": "Nhân vật",
+"ten": "Lá Bùa ham học (có mặt)",
+"phim": "107",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-353",
+"nhom": "Nhân vật",
+"ten": "Hội phụ huynh mèo (nhóm)",
+"phim": "107",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BNV-354",
+"nhom": "Nhân vật",
+"ten": "Thầy Nghiêm dáng ếch",
+"phim": "108",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-355",
+"nhom": "Nhân vật",
+"ten": "Bông dáng ếch đeo nơ",
+"phim": "108",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-356",
+"nhom": "Nhân vật",
+"ten": "Tèo dáng chậu cây",
+"phim": "108",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BNV-357",
+"nhom": "Nhân vật",
+"ten": "Phù thủy Ác hậu đậu",
+"phim": "109",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BNV-358",
+"nhom": "Nhân vật",
+"ten": "Ban giám khảo môn Ác (nhóm 3)",
+"phim": "109",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BSV-023",
+"nhom": "Con vật",
+"ten": "Đàn cá tràn phố",
+"phim": "63",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BSV-024",
+"nhom": "Con vật",
+"ten": "Cá heo dẫn đường cho ngõ",
+"phim": "64",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BSV-025",
+"nhom": "Con vật",
+"ten": "Gà mái thủ lĩnh",
+"phim": "68",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BSV-026",
+"nhom": "Con vật",
+"ten": "Trâu đại biểu",
+"phim": "68",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BSV-027",
+"nhom": "Con vật",
+"ten": "Vịt đại biểu đeo bảng tên",
+"phim": "68",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BSV-028",
+"nhom": "Con vật",
+"ten": "Đàn gà thuê phá đình công",
+"phim": "68",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BSV-029",
+"nhom": "Con vật",
+"ten": "Kiến chủ tịch",
+"phim": "69",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BSV-030",
+"nhom": "Con vật",
+"ten": "Đoàn kiến cử tri dài vô tận",
+"phim": "69",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BSV-031",
+"nhom": "Con vật",
+"ten": "Kiến phóng viên",
+"phim": "69",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BSV-032",
+"nhom": "Con vật",
+"ten": "Kiến khách quốc tế (3 loài)",
+"phim": "69",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BSV-033",
+"nhom": "Con vật",
+"ten": "Ong tổ trưởng ca",
+"phim": "70",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BSV-034",
+"nhom": "Con vật",
+"ten": "Đàn ong thợ",
+"phim": "70",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BSV-035",
+"nhom": "Con vật",
+"ten": "Ong chúa",
+"phim": "70",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BSV-036",
+"nhom": "Con vật",
+"ten": "Lợn cưới đeo nơ",
+"phim": "77",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BSV-037",
+"nhom": "Con vật",
+"ten": "Đội chim sẻ nhặt thóc",
+"phim": "79",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BSV-038",
+"nhom": "Con vật",
+"ten": "Vịt nói tiếng mèo",
+"phim": "79",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BSV-039",
+"nhom": "Con vật",
+"ten": "Bò đi lạc",
+"phim": "80",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BSV-040",
+"nhom": "Con vật",
+"ten": "Chó hoang tìm nhà",
+"phim": "80",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BSV-041",
+"nhom": "Con vật",
+"ten": "Cua đồng càng to",
+"phim": "82",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BSV-042",
+"nhom": "Con vật",
+"ten": "Đàn cua con",
+"phim": "82",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BSV-043",
+"nhom": "Con vật",
+"ten": "Cụ rùa luật sư của biển",
+"phim": "94",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BSV-044",
+"nhom": "Con vật",
+"ten": "Đàn cá đi thu nợ",
+"phim": "94",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BSV-045",
+"nhom": "Con vật",
+"ten": "Đàn đom đóm soi lớp phép",
+"phim": "chung",
+"dung": "61, 62, 100, 101, 103, 106, 110",
+"dot": 1,
+"muc": "bat buoc"
+},
+{
+"ma": "BSV-046",
+"nhom": "Con vật",
+"ten": "Rồng con Mưa Rào (dáng rồng thời Lý)",
+"phim": "105",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BSV-047",
+"nhom": "Con vật",
+"ten": "Rồng mẹ ghé thăm",
+"phim": "105",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BSV-048",
+"nhom": "Con vật",
+"ten": "Cò trắng chấm thi",
+"phim": "106",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BSV-049",
+"nhom": "Con vật",
+"ten": "Cào Cào đưa thư",
+"phim": "110",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BTR-117",
+"nhom": "Trang phục",
+"ten": "Bông, đồ mùa thu",
+"phim": "chung",
+"dung": "Tất cả phim",
+"dot": 1,
+"muc": "da dang"
+},
+{
+"ma": "BTR-118",
+"nhom": "Trang phục",
+"ten": "Bông, áo len đỏ",
+"phim": "chung",
+"dung": "Tất cả phim",
+"dot": 1,
+"muc": "da dang"
+},
+{
+"ma": "BTR-119",
+"nhom": "Trang phục",
+"ten": "Bông, đồ đi mưa gió",
+"phim": "chung",
+"dung": "64, 81, 83, 92",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BTR-120",
+"nhom": "Trang phục",
+"ten": "Bi, áo mũ khủng long",
+"phim": "chung",
+"dung": "Tất cả phim",
+"dot": 1,
+"muc": "da dang"
+},
+{
+"ma": "BTR-121",
+"nhom": "Trang phục",
+"ten": "Mẹ, đồ đi họp",
+"phim": "chung",
+"dung": "52, 53, 59",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BTR-122",
+"nhom": "Trang phục",
+"ten": "Bố, đồ cuối tuần",
+"phim": "chung",
+"dung": "Tất cả phim",
+"dot": 1,
+"muc": "da dang"
+},
+{
+"ma": "BTR-123",
+"nhom": "Trang phục",
+"ten": "Ông nội, áo gi-lê len",
+"phim": "chung",
+"dung": "54, 72, 86, 93",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BTR-124",
+"nhom": "Trang phục",
+"ten": "Bà ngoại, khăn mỏ quạ",
+"phim": "chung",
+"dung": "65, 68, 70, 79, 82",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BTR-125",
+"nhom": "Trang phục",
+"ten": "Áo thu ngân của Bi",
+"phim": "51",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BTR-126",
+"nhom": "Trang phục",
+"ten": "Áo choàng nghị viện của mẹ",
+"phim": "52",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BTR-127",
+"nhom": "Trang phục",
+"ten": "Vest mini của Bi",
+"phim": "53",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BTR-128",
+"nhom": "Trang phục",
+"ten": "Áo đi chơi ông để dành chưa mặc",
+"phim": "54",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BTR-129",
+"nhom": "Trang phục",
+"ten": "Sơ mi trắng học sinh thập niên 90",
+"phim": "55",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BTR-130",
+"nhom": "Trang phục",
+"ten": "Áo học trò của thầy Nghiêm",
+"phim": "56",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BTR-131",
+"nhom": "Trang phục",
+"ten": "Áo khoác chống đông cứng",
+"phim": "57",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BTR-132",
+"nhom": "Trang phục",
+"ten": "Cặp và mũ học sinh cho người lớn",
+"phim": "58",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BTR-133",
+"nhom": "Trang phục",
+"ten": "Áo thể dục của bác tổ trưởng",
+"phim": "58",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BTR-134",
+"nhom": "Trang phục",
+"ten": "Áo quét sân của Bơ",
+"phim": "59",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BTR-135",
+"nhom": "Trang phục",
+"ten": "Vest đại gia của Bi",
+"phim": "60",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BTR-136",
+"nhom": "Trang phục",
+"ten": "Đồ ngủ mượn của nhà khác",
+"phim": "61",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BTR-137",
+"nhom": "Trang phục",
+"ten": "Khăn phản quang cho ma dễ thấy",
+"phim": "62",
+"dung": "",
+"dot": 1,
+"muc": "bat buoc"
+},
+{
+"ma": "BTR-138",
+"nhom": "Trang phục",
+"ten": "Đồng phục canh đêm của ma",
+"phim": "62",
+"dung": "",
+"dot": 1,
+"muc": "da dang"
+},
+{
+"ma": "BTR-139",
+"nhom": "Trang phục",
+"ten": "Áo phao của cả ngõ",
+"phim": "64",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BTR-140",
+"nhom": "Trang phục",
+"ten": "Mũ nồi niêu tránh đồ rơi",
+"phim": "65",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BTR-141",
+"nhom": "Trang phục",
+"ten": "Khăn quàng ứng cử viên cỡ mèo",
+"phim": "66",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BTR-142",
+"nhom": "Trang phục",
+"ten": "Kính râm vệ sĩ của Tương",
+"phim": "66",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BTR-143",
+"nhom": "Trang phục",
+"ten": "Bộ mũi giả cho cả thành phố",
+"phim": "67",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BTR-144",
+"nhom": "Trang phục",
+"ten": "Áo phiên dịch tiếng gà của Bi",
+"phim": "68",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BTR-145",
+"nhom": "Trang phục",
+"ten": "Dải băng đại sứ loài người",
+"phim": "69",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BTR-146",
+"nhom": "Trang phục",
+"ten": "Đồ ong thợ của Bông",
+"phim": "70",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BTR-147",
+"nhom": "Trang phục",
+"ten": "Đồ ong danh dự của Bi",
+"phim": "70",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BTR-148",
+"nhom": "Trang phục",
+"ten": "Đồ ong của cả phố",
+"phim": "70",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BTR-149",
+"nhom": "Trang phục",
+"ten": "Áo diễn của bác tổ trưởng",
+"phim": "71",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BTR-150",
+"nhom": "Trang phục",
+"ten": "Áo kỹ thuật viên của Bông",
+"phim": "72",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BTR-151",
+"nhom": "Trang phục",
+"ten": "Áo chui chung cho cả nhà",
+"phim": "73",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BTR-152",
+"nhom": "Trang phục",
+"ten": "Áo cứu hộ tin nhắn",
+"phim": "74",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BTR-153",
+"nhom": "Trang phục",
+"ten": "Áo thợ đẽo của Bông",
+"phim": "76",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BTR-154",
+"nhom": "Trang phục",
+"ten": "Tạp dề xưởng của cả phố",
+"phim": "76",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BTR-155",
+"nhom": "Trang phục",
+"ten": "Áo mới quét cả phố",
+"phim": "77",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BTR-156",
+"nhom": "Trang phục",
+"ten": "Mũ đầu rồng bằng rơm",
+"phim": "78",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BTR-157",
+"nhom": "Trang phục",
+"ten": "Dải khăn nối áo từng khúc",
+"phim": "78",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BTR-158",
+"nhom": "Trang phục",
+"ten": "Áo yếm cổ tích nhặt thóc",
+"phim": "79",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BTR-159",
+"nhom": "Trang phục",
+"ten": "Áo dò mê cung của Bông",
+"phim": "80",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BTR-160",
+"nhom": "Trang phục",
+"ten": "Ủng và áo lội nước của Bông",
+"phim": "81",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BTR-161",
+"nhom": "Trang phục",
+"ten": "Nón và đồ bắt cua của Bông",
+"phim": "82",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BTR-162",
+"nhom": "Trang phục",
+"ten": "Khăn len chống gió của Bơ",
+"phim": "83",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BTR-163",
+"nhom": "Trang phục",
+"ten": "Mũ chống sách rơi",
+"phim": "84",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BTR-164",
+"nhom": "Trang phục",
+"ten": "Nón và áo cấy lúa",
+"phim": "85",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BTR-165",
+"nhom": "Trang phục",
+"ten": "Đồ ngủ không trọng lực cả nhà",
+"phim": "86",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BTR-166",
+"nhom": "Trang phục",
+"ten": "Áo dẫn chữ qua đường",
+"phim": "87",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BTR-167",
+"nhom": "Trang phục",
+"ten": "Áo rước đèn của cả phố",
+"phim": "88",
+"dung": "",
+"dot": 2,
+"muc": "da dang"
+},
+{
+"ma": "BTR-168",
+"nhom": "Trang phục",
+"ten": "Áo phao phi hành của Bông",
+"phim": "89",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BTR-169",
+"nhom": "Trang phục",
+"ten": "Áo bảo hộ thí nghiệm của Bông",
+"phim": "90",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BTR-170",
+"nhom": "Trang phục",
+"ten": "Đồ ngủ hai múi giờ của Bi",
+"phim": "91",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BTR-171",
+"nhom": "Trang phục",
+"ten": "Mũ hoa tiêu của ông",
+"phim": "93",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BTR-172",
+"nhom": "Trang phục",
+"ten": "Găng và ủng nhặt rác biển",
+"phim": "94",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BTR-173",
+"nhom": "Trang phục",
+"ten": "Dây đai an toàn cho cả phố",
+"phim": "95",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "BTR-174",
+"nhom": "Trang phục",
+"ten": "Khăn xếp cho khách Sao Xa",
+"phim": "96",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BTR-175",
+"nhom": "Trang phục",
+"ten": "Áo hội làng của Bi",
+"phim": "96",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BTR-176",
+"nhom": "Trang phục",
+"ten": "Đồ đi làm năm 2046 của Bông",
+"phim": "97",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "BTR-177",
+"nhom": "Trang phục",
+"ten": "Áo hướng dẫn viên của Bông",
+"phim": "98",
+"dung": "",
+"dot": 3,
+"muc": "da dang"
+},
+{
+"ma": "BTR-178",
+"nhom": "Trang phục",
+"ten": "Áo choàng giữ ngày mai của Bông",
+"phim": "99",
+"dung": "",
+"dot": 4,
+"muc": "da dang"
+},
+{
+"ma": "BTR-179",
+"nhom": "Trang phục",
+"ten": "Áo người kể chuyện",
+"phim": "100",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "BTR-180",
+"nhom": "Trang phục",
+"ten": "Bông, áo the khăn xếp đi học phép",
+"phim": "chung",
+"dung": "101, 102, 104, 106, 107, 108, 110",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BTR-181",
+"nhom": "Trang phục",
+"ten": "Bi, áo nâu đi học phép",
+"phim": "chung",
+"dung": "101, 102, 104, 110",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BTR-182",
+"nhom": "Trang phục",
+"ten": "Áo phù thủy vá hoa",
+"phim": "103",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BTR-183",
+"nhom": "Trang phục",
+"ten": "Đồ đi biển của bà phù thủy",
+"phim": "103",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BTR-184",
+"nhom": "Trang phục",
+"ten": "Áo mưa cả nhà mặc trong phòng",
+"phim": "105",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BTR-185",
+"nhom": "Trang phục",
+"ten": "Mũ phi công làm bằng nón lá",
+"phim": "106",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BTR-186",
+"nhom": "Trang phục",
+"ten": "Bộ đồng phục của Mướp",
+"phim": "107",
+"dung": "",
+"dot": 5,
+"muc": "da dang"
+},
+{
+"ma": "BTR-187",
+"nhom": "Trang phục",
+"ten": "Áo choàng ác bị vá hình hoa",
+"phim": "109",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "BTR-188",
+"nhom": "Trang phục",
+"ten": "Áo the học phép chật của bố",
+"phim": "110",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "NBG-123",
+"nhom": "Bài nhạc",
+"ten": "Nhạc chủ đề phim 51: Hóa Đơn Thuê Đồ Trong Nhà Mình",
+"phim": "51",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "NBG-124",
+"nhom": "Bài nhạc",
+"ten": "Nhạc chủ đề phim 52: Lời Dặn Của Mẹ Thành Định Luật",
+"phim": "52",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "NBG-125",
+"nhom": "Bài nhạc",
+"ten": "Nhạc chủ đề phim 53: Con Dấu Của Bi",
+"phim": "53",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "NBG-126",
+"nhom": "Bài nhạc",
+"ten": "Nhạc chủ đề phim 54: Gác Xép Chứa Ngày Chưa Dùng",
+"phim": "54",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "NBG-127",
+"nhom": "Bài nhạc",
+"ten": "Nhạc chủ đề phim 55: Bóng Mười Ba Tuổi Của Cả Nhà",
+"phim": "55",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "NBG-128",
+"nhom": "Bài nhạc",
+"ten": "Nhạc chủ đề phim 56: Đề Kiểm Tra Chấm Người Ra Đề",
+"phim": "56",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "NBG-129",
+"nhom": "Bài nhạc",
+"ten": "Nhạc chủ đề phim 57: Cả Ngày Chỉ Được Nói Câu Hỏi",
+"phim": "57",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "NBG-130",
+"nhom": "Bài nhạc",
+"ten": "Nhạc chủ đề phim 58: Thời Khóa Biểu Bốc Thăm Cho Cả Phố",
+"phim": "58",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "NBG-131",
+"nhom": "Bài nhạc",
+"ten": "Nhạc chủ đề phim 59: Học Sinh Gương Mẫu Bị Phạt",
+"phim": "59",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "NBG-132",
+"nhom": "Bài nhạc",
+"ten": "Nhạc chủ đề phim 60: Phiếu Bé Ngoan Thành Tiền",
+"phim": "60",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "NBG-133",
+"nhom": "Bài nhạc",
+"ten": "Nhạc chủ đề phim 61: Cả Ngõ Đổi Nhà Lúc Chín Giờ Tối",
+"phim": "61",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "NBG-134",
+"nhom": "Bài nhạc",
+"ten": "Nhạc chủ đề phim 62: Ma Phải Đăng Ký Tạm Trú",
+"phim": "62",
+"dung": "",
+"dot": 1,
+"muc": "bat buoc"
+},
+{
+"ma": "NBG-135",
+"nhom": "Bài nhạc",
+"ten": "Nhạc chủ đề phim 63: Biển Hiệu Ghi Gì, Phố Thành Thế",
+"phim": "63",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "NBG-136",
+"nhom": "Bài nhạc",
+"ten": "Nhạc chủ đề phim 64: Ngõ Nhà Bông Trôi Khỏi Bản Đồ",
+"phim": "64",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "NBG-137",
+"nhom": "Bài nhạc",
+"ten": "Nhạc chủ đề phim 65: Ngày Cả Phố Không Ai Mất Gì",
+"phim": "65",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "NBG-138",
+"nhom": "Bài nhạc",
+"ten": "Nhạc chủ đề phim 66: Mướp Ứng Cử Tổ Trưởng",
+"phim": "66",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "NBG-139",
+"nhom": "Bài nhạc",
+"ten": "Nhạc chủ đề phim 67: Tương Đổi Mũi Với Bông",
+"phim": "67",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "NBG-140",
+"nhom": "Bài nhạc",
+"ten": "Nhạc chủ đề phim 68: Đàn Gà Bà Ngoại Đình Công",
+"phim": "68",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "NBG-141",
+"nhom": "Bài nhạc",
+"ten": "Nhạc chủ đề phim 69: Nếu Kiến Được Đi Bỏ Phiếu",
+"phim": "69",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "NBG-142",
+"nhom": "Bài nhạc",
+"ten": "Nhạc chủ đề phim 70: Nếu Phải Trả Công Cho Ong",
+"phim": "70",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "NBG-143",
+"nhom": "Bài nhạc",
+"ten": "Nhạc chủ đề phim 71: Camera Ngõ Làm Bình Luận Viên",
+"phim": "71",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "NBG-144",
+"nhom": "Bài nhạc",
+"ten": "Nhạc chủ đề phim 72: Ông Nội Nhận Bản Cập Nhật",
+"phim": "72",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "NBG-145",
+"nhom": "Bài nhạc",
+"ten": "Nhạc chủ đề phim 73: Wi-Fi Chỉ Mạnh Khi Ngồi Gần Nhau",
+"phim": "73",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "NBG-146",
+"nhom": "Bài nhạc",
+"ten": "Nhạc chủ đề phim 74: Tin Nhắn Thu Hồi Đi Lang Thang",
+"phim": "74",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "NBG-147",
+"nhom": "Bài nhạc",
+"ten": "Nhạc chủ đề phim 75: Khóa Chỉ Mở Bằng Lời Khen Thật",
+"phim": "75",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "NBG-148",
+"nhom": "Bài nhạc",
+"ten": "Nhạc chủ đề phim 76: Ai Góp Ý Thì Phải Tự Đẽo",
+"phim": "76",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "NBG-149",
+"nhom": "Bài nhạc",
+"ten": "Nhạc chủ đề phim 77: Khoe Gì, Món Đó Lớn Gấp Đôi",
+"phim": "77",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "NBG-150",
+"nhom": "Bài nhạc",
+"ten": "Nhạc chủ đề phim 78: Rồng Rắn Lên Mây Thật",
+"phim": "78",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "NBG-151",
+"nhom": "Bài nhạc",
+"ten": "Nhạc chủ đề phim 79: Nhặt Thóc Cho Cả Thành Phố",
+"phim": "79",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "NBG-152",
+"nhom": "Bài nhạc",
+"ten": "Nhạc chủ đề phim 80: Mất Bò Mới Mọc Chuồng",
+"phim": "80",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "NBG-153",
+"nhom": "Bài nhạc",
+"ten": "Nhạc chủ đề phim 81: Lời Nhắc Như Nước Đổ Lá Khoai",
+"phim": "81",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "NBG-154",
+"nhom": "Bài nhạc",
+"ten": "Nhạc chủ đề phim 82: Đếm Cua Trong Lỗ",
+"phim": "82",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "NBG-155",
+"nhom": "Bài nhạc",
+"ten": "Nhạc chủ đề phim 83: Góp Gió Thành Bão Thật",
+"phim": "83",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "NBG-156",
+"nhom": "Bài nhạc",
+"ten": "Nhạc chủ đề phim 84: Nói Có Sách, Sách Mọc Ra Thật",
+"phim": "84",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "NBG-157",
+"nhom": "Bài nhạc",
+"ten": "Nhạc chủ đề phim 85: Ăn Quả, Người Trồng Cây Ngồi Cùng Mâm",
+"phim": "85",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "NBG-158",
+"nhom": "Bài nhạc",
+"ten": "Nhạc chủ đề phim 86: Nếu Nhà Bông Ở Trên Trạm Vũ Trụ",
+"phim": "86",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "NBG-159",
+"nhom": "Bài nhạc",
+"ten": "Nhạc chủ đề phim 87: Nếu Tiếng Nói Đi Chậm Như Người Đi Bộ",
+"phim": "87",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "NBG-160",
+"nhom": "Bài nhạc",
+"ten": "Nhạc chủ đề phim 88: Nếu Mặt Trăng Lùi Xa Theo Lời Hứa Hão",
+"phim": "88",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "NBG-161",
+"nhom": "Bài nhạc",
+"ten": "Nhạc chủ đề phim 89: Nếu Sao Thổ Thả Được Vào Bồn Tắm",
+"phim": "89",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "NBG-162",
+"nhom": "Bài nhạc",
+"ten": "Nhạc chủ đề phim 90: Nếu Một Thìa Đường Nặng Một Tỷ Tấn",
+"phim": "90",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "NBG-163",
+"nhom": "Bài nhạc",
+"ten": "Nhạc chủ đề phim 91: Nếu Cả Nhà Sống Theo Giờ Sao Hỏa",
+"phim": "91",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "NBG-164",
+"nhom": "Bài nhạc",
+"ten": "Nhạc chủ đề phim 92: Nếu Giọt Nước Chỉ Ở Trên Trời Chín Ngày",
+"phim": "92",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "NBG-165",
+"nhom": "Bài nhạc",
+"ten": "Nhạc chủ đề phim 93: Nếu Đồng Hồ Cả Phố Nhanh 38 Micro Giây",
+"phim": "93",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "NBG-166",
+"nhom": "Bài nhạc",
+"ten": "Nhạc chủ đề phim 94: Nếu Biển Gửi Hóa Đơn Hơi Thở",
+"phim": "94",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "NBG-167",
+"nhom": "Bài nhạc",
+"ten": "Nhạc chủ đề phim 95: Nếu Cả Phố Cảm Thấy Trái Đất Quay",
+"phim": "95",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "NBG-168",
+"nhom": "Bài nhạc",
+"ten": "Nhạc chủ đề phim 96: Cỗ Làng Có Khách Từ Sao Xa",
+"phim": "96",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "NBG-169",
+"nhom": "Bài nhạc",
+"ten": "Nhạc chủ đề phim 97: Thư Hỏi Ý Kiến Từ Năm 2046",
+"phim": "97",
+"dung": "",
+"dot": 2,
+"muc": "bat buoc"
+},
+{
+"ma": "NBG-170",
+"nhom": "Bài nhạc",
+"ten": "Nhạc chủ đề phim 98: Phố Bông Thành Hiện Vật Bảo Tàng Vũ Trụ",
+"phim": "98",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "NBG-171",
+"nhom": "Bài nhạc",
+"ten": "Nhạc chủ đề phim 99: Tiệm Bán Ngày Mai Đóng Hộp",
+"phim": "99",
+"dung": "",
+"dot": 4,
+"muc": "bat buoc"
+},
+{
+"ma": "NBG-172",
+"nhom": "Bài nhạc",
+"ten": "Nhạc chủ đề phim 100: Người Kể Chuyện Bị Kể Lại",
+"phim": "100",
+"dung": "",
+"dot": 3,
+"muc": "bat buoc"
+},
+{
+"ma": "NBG-173",
+"nhom": "Bài nhạc",
+"ten": "Nhạc chủ đề phim 101: Lớp Phép Mở Lúc Mất Điện",
+"phim": "101",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "NBG-174",
+"nhom": "Bài nhạc",
+"ten": "Nhạc chủ đề phim 102: Phép Chỉ Chạy Khi Xin Phép",
+"phim": "102",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "NBG-175",
+"nhom": "Bài nhạc",
+"ten": "Nhạc chủ đề phim 103: Phù Thủy Xin Nghỉ Phép",
+"phim": "103",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "NBG-176",
+"nhom": "Bài nhạc",
+"ten": "Nhạc chủ đề phim 104: Kẹo Phép Bay Từ Túi Bi",
+"phim": "104",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "NBG-177",
+"nhom": "Bài nhạc",
+"ten": "Nhạc chủ đề phim 105: Rồng Thuê Gác Xép Nhà Tớ",
+"phim": "105",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "NBG-178",
+"nhom": "Bài nhạc",
+"ten": "Nhạc chủ đề phim 106: Thi Bằng Lái Chiếu Bay",
+"phim": "106",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "NBG-179",
+"nhom": "Bài nhạc",
+"ten": "Nhạc chủ đề phim 107: Bùa Chăm Học Dán Nhầm Mướp",
+"phim": "107",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "NBG-180",
+"nhom": "Bài nhạc",
+"ten": "Nhạc chủ đề phim 108: Biến Được Mà Không Biết Biến Lại",
+"phim": "108",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "NBG-181",
+"nhom": "Bài nhạc",
+"ten": "Nhạc chủ đề phim 109: Phù Thủy Ác Thi Trượt Môn Ác",
+"phim": "109",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+},
+{
+"ma": "NBG-182",
+"nhom": "Bài nhạc",
+"ten": "Nhạc chủ đề phim 110: Giấy Báo Học Phép Gửi Nhầm Cho Bố",
+"phim": "110",
+"dung": "",
+"dot": 5,
+"muc": "bat buoc"
+}
+]
