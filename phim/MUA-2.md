@@ -11,7 +11,7 @@
 
 **Dễ sai:** dòng không ghi mã bối cảnh sẽ dùng lại bối cảnh của dòng trước. Khi lời kể chuyển sang chỗ khác ("dưới nhà", "trong bếp", "ngoài sân") phải ghi mã bối cảnh mới; tập 105, 112, 114, 118 từng phải dựng lại vì thiếu.
 
-**Tập gắn dịp** (nếu tập 101 đăng 07/04/2027, mỗi ngày một tập)
+**Tập gắn dịp** (tính theo lịch cũ: tập 101 đăng 07/04/2027, mỗi ngày một tập. Tập 101–120 đã đổi sang kênh Bi Đến Rồi từ 29/12/2026, nên tập 110 lên ngày 07/01/2027; từ tập 121 phải tính lại khi có lịch)
 
 | Tập | Ngày | Dịp |
 |---|---|---|
