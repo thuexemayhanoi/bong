@@ -28,7 +28,7 @@ BBC-160 trung | BO.meu.Lơ_lửng_bơi_trong_không_khí^lo^nang | Bố bay qua 
 BBC-021 can | BONG.so.keo =385@.5,.1/.5^tinh | Dây phơi! Không đủ dài. Chăn! Không đủ chắc. Tớ vớ được cuộn *dây chun nhảy của Bi*, quăng một phát...
  trung! | BO.cuoi.Trượt_dài^truot=-.2@1.2/.6 BONG.hao.keo@-.7 | Móc trúng thắt lưng bố! Tớ buông tay. *Bưng!* Bố bay về nhanh như cái ná bật ngược! ~BAT-187@.2 ~BAT-029@2
  can | BONG.vui.hong =385@.5,.1/.45^tinh | Từ đó, ra khỏi cửa là phải *buộc dây chun vào bụng*. Nhà tớ trông như bốn con diều có chân.
- trung | ME.cuoi.gio BI.vui.keo | Mẹ còn nghĩ ra cách phơi quần áo: *thả ra giữa nhà*, tối vớt vào. Có điều, vớt mãi vẫn thiếu một chiếc tất. Không trọng lực hay có trọng lực, tất vẫn cứ mất một chiếc!
+BBC-014 trung | ME.cuoi.gio =026@.55,-.2/1.1*1.2^xoay=.8^tinh | Mẹ còn nghĩ ra cách phơi quần áo: *thả ra giữa nhà*, tối vớt vào. Có điều, vớt mãi vẫn thiếu một chiếc tất. Không trọng lực hay có trọng lực, tất vẫn cứ mất một chiếc!
 # buon
 BBC-014 trung | BO.chan.nga ME.chan.nga | *Thứ bảy.* Lạ lắm. Bay mãi, chân chẳng phải làm gì, thế là cả nhà *yếu như sợi bún*. Bố cầm cái điều khiển còn run.
 # nghi

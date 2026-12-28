@@ -22,7 +22,7 @@ BBC-023 rong | N40.roi.gai@-.75 =245@-.35,-.4 N76.gian.hong@.6 | Nhưng năm ph�
  trung | TEO.hao.keo BI.cuoi.keo | Tèo với Bi rủ nhau kéo cái đuôi sang bên. Hây dô! Vừa buông tay, *phựt*, nó lại quay về chỗ cũ, như cái kim la bàn.
  can | N65.hao.viet^cam=355 | Có cô đi thu phí vỉa hè dừng lại, đo đo đếm đếm: "Đỗ xe dài... *chín trăm mét*. Xin mời thanh toán." Sao chổi lục túi. Sao chổi không có túi.
 BBC-031 trung | %3@-.4*1.3 %4@.1,-.4*1.2 %4@.5,.1*1.2 | Đàn vịt ngoài hồ thấy cái đuôi mát quá, leo lên *trượt cầu trượt*. Trượt xong xếp hàng trượt tiếp. Vịt chưa bao giờ trật tự như thế.
- can | BO.nghi.Gõ_điện_thoại | Bố lên mạng hỏi: "Sao chổi đỗ trước nhà thì *gọi cho ai*?" Có người trả lời: gọi thợ khóa. Bố gọi thật. Chú thợ khóa đến, nhìn một lúc, rồi chụp ảnh chung.
+BBC-014 can | BO.nghi.Gõ_điện_thoại | Bố lên mạng hỏi: "Sao chổi đỗ trước nhà thì *gọi cho ai*?" Có người trả lời: gọi thợ khóa. Bố gọi thật. Chú thợ khóa đến, nhìn một lúc, rồi chụp ảnh chung.
 # nguy
 BBC-023 trung! | =397@0,0/.45*1.5^run | Rồi tớ nghe tí tách, tí tách. Nước chảy từ má sao chổi. "Bạn khóc à?" "Không... mình đang... *tan*." !!NÓ ĐANG TAN!
  trung | BONG.ha.Vò_đầu_bứt_tóc DUY.so.gio | Trời Hà Nội ba mươi tám độ! Mà nó là *cục băng*! Không đi ngay, chiều nay nhà tớ chỉ còn một vũng nước... có mắt.

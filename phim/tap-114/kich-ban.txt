@@ -24,7 +24,7 @@ BBC-018 rong | =360@.35,-1.2*.9^gian=1.3^tinh BONG.ha.lui@-.65 | Lần thứ hai
 BBC-017@-1.75,0,.9 can | BI.roi.nghieng | Lúc này Bi mới thấy đói. Bi đứng dậy, mở cửa phòng, thò chân ra... và *thấy sao trời*. !!ỦA?
 BBC-119 trung | BI.so.Đếm_ngón_tay %14@.6/.3*1.3 | Bi bắt đầu đi xuống. Mười bậc. Một trăm bậc. Tới bậc hai trăm thì gặp bác bồ câu đang nghỉ chân. Bác hỏi: "*Cháu cũng bị mẹ gọi à?*"
  can | BI.khoc.nga | Bậc ba trăm. Chân Bi run như thạch. Bi ngồi xuống, mếu máo: "Mẹ ơi, con *xuống ngay đây*!" Nhưng ở trên mây thì ai mà nghe được.
- trung | BONG.ha.gio@-.45 BO.nghi.Đếm_ngón_tay | Dưới nhà, bố tính nhẩm: mỗi bậc hai mươi phân, tám trăm bậc là *một trăm sáu mươi mét*. Bố gật gù: "Nhà mình giờ có tầng thượng nhìn ra biển." Không ai cười hết.
+BBC-014 trung | BONG.ha.gio@-.45 BO.nghi.Đếm_ngón_tay =360@1.1,-1.5*.6 | Dưới nhà, bố tính nhẩm: mỗi bậc hai mươi phân, tám trăm bậc là *một trăm sáu mươi mét*. Bố gật gù: "Nhà mình giờ có tầng thượng nhìn ra biển." Không ai cười hết.
 # nguy
 BBC-015 trung | ME.so.gio BO.so.Dang_tay_che_chắn | Mẹ lo quá, định hét thật to: "Bi..." Cả nhà nhào tới bịt miệng mẹ! *Đừng gọi nữa! Gọi là dài thêm đấy!* ~BAT-160@5:-4 !!ĐỪNG GỌI!
  can | ME.meu | Mẹ ôm bát cơm, mắt đỏ hoe: "Thế thì *làm sao mà mẹ đưa cơm cho nó* bây giờ?"

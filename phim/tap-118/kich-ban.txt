@@ -38,7 +38,7 @@ BBC-018 trung toi=.25 | BONG:003.ha.gio =055@.55,-.1/.7*2^tinh | Sáu giờ sán
  can | BONG:003.Nhẹ_nhõm_thở_phào | Tớ tháo mặt nạ, đi ngang qua. Không con nào nhúc nhích. Tớ đi qua đi lại ba vòng. *Tự do rồi!* Tớ sướng tới mức suýt quên đánh răng.
  rong! | BO:103.ha.giat@-.2 %3@-1.4^di=-.7 %4@-1.7,.2^di=-1 %15@1.6,-.4*1.1^di=.8 %2@1.4,.2^di=.4 | Đúng lúc đó, bố ngái ngủ mở cửa phòng. "*Cạp cạp cạp! Gâu! Ọ...*" Cả đoàn lao tới, ôm chân bố! ~BAT-082@3 ~BAT-081@4
 BBC-005 trung | COM.vui.mua BONG.vui.mua | Hôm đó tớ với Cốm diễn lại vở kịch câm. *Không một tiếng động.* Khán giả xúc động. Có người hỏi: "Thế... đàn vịt hôm qua đâu rồi em?"
- trung | ME.nghi.gio ONG.cuoi | Mẹ pha cà phê, ngó quanh sân trống trơn: "Ơ, đàn vịt đâu rồi ông?" Ông nội chỉ ra cổng: "*Đi làm rồi.*"
+BBC-018 trung | ME.nghi.gio ONG.cuoi | Mẹ pha cà phê, ngó quanh sân trống trơn: "Ơ, đàn vịt đâu rồi ông?" Ông nội chỉ ra cổng: "*Đi làm rồi.*"
 # lat
 BBC-071 rong | BO.nguong.gio@-.7 N72.ha.nghieng@.0,-.2 %3@.5,.2*1.1 %15@1,-.7*1 | Còn đàn vịt thì đang ở *phòng họp công ty bố*. Bốn vịt con, mỗi con một ghế xoay. Con trâu đứng cạnh máy chiếu.
 # ket
