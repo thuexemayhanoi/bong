@@ -1,0 +1,222 @@
+[
+{
+"id": "q_phandoia",
+"giong": "BGI-003",
+"chu": "Phản đối! Chúng tôi phản đối!"
+},
+{
+"id": "q_phandoib",
+"giong": "BGI-006",
+"chu": "Phản đối! Chúng tôi phản đối!"
+},
+{
+"id": "q_phandoic",
+"giong": "BGI-008",
+"chu": "Phản đối! Chúng tôi phản đối!"
+},
+{
+"id": "q_thoa",
+"giong": "BGI-004",
+"chu": "Thứ hai ăn cháo hành, thứ ba ngồi nhặt lá."
+},
+{
+"id": "q_thob",
+"giong": "BGI-006",
+"chu": "Thứ hai ăn cháo hành, thứ ba ngồi nhặt lá."
+},
+{
+"id": "q_thoc",
+"giong": "BGI-008",
+"chu": "Thứ hai ăn cháo hành, thứ ba ngồi nhặt lá."
+},
+{
+"id": "q_soma",
+"giong": "BGI-007",
+"chu": "Mời vong số mười hai, vào cửa số hai."
+},
+{
+"id": "q_ma",
+"giong": "BGI-009",
+"chu": "Dạ, cho em xin phép đi qua ạ."
+},
+{
+"id": "q_cheoa",
+"giong": "BGI-004",
+"chu": "Hò dô! Chào cả nhà nhé!"
+},
+{
+"id": "q_cheob",
+"giong": "BGI-006",
+"chu": "Hò dô! Chào cả nhà nhé!"
+},
+{
+"id": "q_cheoc",
+"giong": "BGI-009",
+"chu": "Hò dô! Chào cả nhà nhé!"
+},
+{
+"id": "q_kien",
+"giong": "BGI-005",
+"chu": "Đồng ý! Đồng ý! Đồng ý!"
+},
+{
+"id": "q_vao",
+"giong": "BGI-003",
+"chu": "Vào! Vào rồi! Túi rác đã vào thùng!"
+},
+{
+"id": "q_caidat",
+"giong": "BGI-007",
+"chu": "Đã cài đặt xong."
+},
+{
+"id": "q_bonho",
+"giong": "BGI-007",
+"chu": "Bộ nhớ đã đầy. Mời ông quên bớt."
+},
+{
+"id": "q_lan1",
+"giong": "BGI-004",
+"chu": "Tôi mới là Bông."
+},
+{
+"id": "q_lan2",
+"giong": "BGI-010",
+"chu": "Không, tôi mới là Bông."
+},
+{
+"id": "q_treu",
+"giong": "BGI-010",
+"chu": "Có người ngủ nướng kìa."
+},
+{
+"id": "q_tan",
+"giong": "BGI-004",
+"chu": "Tớ đọc ở đâu đó rồi mà."
+},
+{
+"id": "q_robot",
+"giong": "BGI-005",
+"chu": "Con robot đây ạ. Sao Hỏa hôm nay nhiều bụi."
+},
+{
+"id": "q_bando",
+"giong": "BGI-007",
+"chu": "Đang tính lại đường. Mời rẽ vào nhà bà."
+},
+{
+"id": "q_song",
+"giong": "BGI-009",
+"chu": "Thở vào. Thở ra."
+},
+{
+"id": "q_khacha",
+"giong": "BGI-005",
+"chu": "Xin chào cả làng."
+},
+{
+"id": "q_khachb",
+"giong": "BGI-007",
+"chu": "Xin chào cả làng."
+},
+{
+"id": "q_khachc",
+"giong": "BGI-008",
+"chu": "Xin chào cả làng."
+},
+{
+"id": "q_baotang",
+"giong": "BGI-007",
+"chu": "Hiện vật số một. Quạt máy kêu cót két, thế kỷ hai mươi mốt."
+},
+{
+"id": "q_doca",
+"giong": "BGI-004",
+"chu": "Ngày xửa ngày xưa, có một con phố."
+},
+{
+"id": "q_docb",
+"giong": "BGI-006",
+"chu": "Ngày xửa ngày xưa, có một con phố."
+},
+{
+"id": "q_docc",
+"giong": "BGI-008",
+"chu": "Ngày xửa ngày xưa, có một con phố."
+},
+{
+"id": "q_docd",
+"giong": "BGI-009",
+"chu": "Ngày xửa ngày xưa, có một con phố."
+},
+{
+"id": "q_xina",
+"giong": "BGI-004",
+"chu": "Cho tôi xin phép nhé."
+},
+{
+"id": "q_xinb",
+"giong": "BGI-006",
+"chu": "Cho tôi xin phép nhé."
+},
+{
+"id": "q_xinc",
+"giong": "BGI-008",
+"chu": "Cho tôi xin phép nhé."
+},
+{
+"id": "q_xind",
+"giong": "BGI-009",
+"chu": "Cho tôi xin phép nhé."
+},
+{
+"id": "q_muop",
+"giong": "BGI-005",
+"chu": "Một meo. Hai meo. Ba meo."
+},
+{
+"id": "q_bo",
+"giong": "BGI-008",
+"chu": "Ôi! Bố đỗ rồi! Bố đỗ rồi!"
+},
+{
+"id": "q_ech",
+"giong": "BGI-006",
+"chu": "Bài một. Ngồi xổm cho thật ngay ngắn."
+},
+{
+"id": "q_khen",
+"giong": "BGI-007",
+"chu": "Rất ngoan. Rất ngoan. Rất ngoan."
+},
+{
+"id": "q_daugia",
+"giong": "BGI-003",
+"chu": "Lần một. Lần hai. Bán!"
+},
+{
+"id": "q_micro",
+"giong": "BGI-007",
+"chu": "A lô, a lô, mọi người nghe rõ không ạ?"
+},
+{
+"id": "q_xephang",
+"giong": "BGI-004",
+"chu": "Rồi con mèo mở cửa, và nó hỏi."
+},
+{
+"id": "q_haya",
+"giong": "BGI-006",
+"chu": "Hầy dà."
+},
+{
+"id": "q_hayb",
+"giong": "BGI-008",
+"chu": "Hầy, dà."
+},
+{
+"id": "q_hayc",
+"giong": "BGI-009",
+"chu": "Ôi dào ôi."
+}
+]

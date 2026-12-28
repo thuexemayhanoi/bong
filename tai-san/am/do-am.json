@@ -2158,5 +2158,1355 @@
 "vong": false,
 "noi": null,
 "dau_lang": 0.015
+},
+"BAT-217": {
+"ten": "Nền phường giờ làm việc",
+"giay": 20.0,
+"lufs": -27.0,
+"dinh": -12.9,
+"sang_hz": 436,
+"vong": true,
+"noi": 0.0013,
+"dau_lang": 0.0
+},
+"BAT-219": {
+"ten": "Nền đám đông bàn tán",
+"giay": 20.0,
+"lufs": -27.0,
+"dinh": -11.6,
+"sang_hz": 569,
+"vong": true,
+"noi": 0.003,
+"dau_lang": 0.0
+},
+"BAT-221": {
+"ten": "Nền bãi biển",
+"giay": 20.0,
+"lufs": -27.0,
+"dinh": -11.2,
+"sang_hz": 1323,
+"vong": true,
+"noi": 0.0165,
+"dau_lang": 0.0
+},
+"BAT-223": {
+"ten": "Nền thành phố từ trên cao",
+"giay": 20.0,
+"lufs": -27.0,
+"dinh": -13.0,
+"sang_hz": 189,
+"vong": true,
+"noi": 0.0006,
+"dau_lang": 0.0
+},
+"BAT-225": {
+"ten": "Đám đông ồ ngạc nhiên",
+"giay": 3.2,
+"lufs": -16.0,
+"dinh": -5.5,
+"sang_hz": 1189,
+"vong": false,
+"noi": null,
+"dau_lang": 0.055
+},
+"BAT-227": {
+"ten": "Tiếng leo thang ba nấc",
+"giay": 3.2,
+"lufs": -17.1,
+"dinh": -1.9,
+"sang_hz": 880,
+"vong": false,
+"noi": null,
+"dau_lang": 0.0
+},
+"BAT-229": {
+"ten": "Tiếng in hóa đơn rẹt rẹt",
+"giay": 2.7,
+"lufs": -16.0,
+"dinh": -2.9,
+"sang_hz": 3704,
+"vong": false,
+"noi": null,
+"dau_lang": 0.005
+},
+"BAT-231": {
+"ten": "Tiếng cả phố phanh khựng",
+"giay": 3.5,
+"lufs": -16.0,
+"dinh": -5.3,
+"sang_hz": 1375,
+"vong": false,
+"noi": null,
+"dau_lang": 0.006
+},
+"BAT-233": {
+"ten": "Tiếng dấu cộp ba cỡ",
+"giay": 2.7,
+"lufs": -16.9,
+"dinh": -1.9,
+"sang_hz": 169,
+"vong": false,
+"noi": null,
+"dau_lang": 0.0
+},
+"BAT-235": {
+"ten": "Tiếng mở hộp ngày",
+"giay": 3.8,
+"lufs": -16.0,
+"dinh": -4.9,
+"sang_hz": 1934,
+"vong": false,
+"noi": null,
+"dau_lang": 0.011
+},
+"BAT-237": {
+"ten": "Tiếng bóng thì thào",
+"giay": 4.4,
+"lufs": -16.0,
+"dinh": -2.6,
+"sang_hz": 913,
+"vong": false,
+"noi": null,
+"dau_lang": 0.04
+},
+"BAT-239": {
+"ten": "Tiếng bút đỏ gạch roẹt",
+"giay": 1.5,
+"lufs": -16.0,
+"dinh": -3.9,
+"sang_hz": 3503,
+"vong": false,
+"noi": null,
+"dau_lang": 0.01
+},
+"BAT-241": {
+"ten": "Tiếng đông cứng cạch",
+"giay": 2.7,
+"lufs": -18.0,
+"dinh": -1.9,
+"sang_hz": 2145,
+"vong": false,
+"noi": null,
+"dau_lang": 0.026
+},
+"BAT-243": {
+"ten": "Tiếng thùng thăm quay",
+"giay": 4.0,
+"lufs": -16.0,
+"dinh": -8.3,
+"sang_hz": 5077,
+"vong": false,
+"noi": null,
+"dau_lang": 0.068
+},
+"BAT-245": {
+"ten": "Tiếng máy đo thật lòng",
+"giay": 3.1,
+"lufs": -16.0,
+"dinh": -2.5,
+"sang_hz": 1071,
+"vong": false,
+"noi": null,
+"dau_lang": 0.012
+},
+"BAT-247": {
+"ten": "Tiếng máy in phiếu",
+"giay": 3.0,
+"lufs": -16.0,
+"dinh": -2.6,
+"sang_hz": 2256,
+"vong": false,
+"noi": null,
+"dau_lang": 0.056
+},
+"BAT-249": {
+"ten": "Tiếng chuông Đồng Hồ Ngõ",
+"giay": 8.0,
+"lufs": -16.0,
+"dinh": -4.6,
+"sang_hz": 253,
+"vong": false,
+"noi": null,
+"dau_lang": 0.0
+},
+"BAT-251": {
+"ten": "Tiếng loa gọi số cho ma",
+"giay": 5.8,
+"lufs": -16.0,
+"dinh": -5.3,
+"sang_hz": 799,
+"vong": false,
+"noi": null,
+"dau_lang": 0.0
+},
+"BAT-253": {
+"ten": "Tiếng mèo ma rừ rừ",
+"giay": 5.4,
+"lufs": -16.0,
+"dinh": -3.8,
+"sang_hz": 348,
+"vong": false,
+"noi": null,
+"dau_lang": 0.093
+},
+"BAT-255": {
+"ten": "Tiếng cá quẫy tràn phố",
+"giay": 3.6,
+"lufs": -16.0,
+"dinh": -4.1,
+"sang_hz": 1783,
+"vong": false,
+"noi": null,
+"dau_lang": 0.001
+},
+"BAT-257": {
+"ten": "Tiếng cả ngõ chào theo nhịp chèo",
+"giay": 4.6,
+"lufs": -16.0,
+"dinh": -3.7,
+"sang_hz": 579,
+"vong": false,
+"noi": null,
+"dau_lang": 0.0
+},
+"BAT-259": {
+"ten": "Tiếng hát cũ qua đài rè",
+"giay": 6.0,
+"lufs": -16.0,
+"dinh": -11.3,
+"sang_hz": 1283,
+"vong": false,
+"noi": null,
+"dau_lang": 0.006
+},
+"BAT-261": {
+"ten": "Tiếng cả phố ngáy đồng loạt",
+"giay": 6.4,
+"lufs": -16.0,
+"dinh": -4.3,
+"sang_hz": 915,
+"vong": false,
+"noi": null,
+"dau_lang": 0.032
+},
+"BAT-263": {
+"ten": "Tiếng mùi lướt qua",
+"giay": 3.35,
+"lufs": -16.0,
+"dinh": -4.2,
+"sang_hz": 1275,
+"vong": false,
+"noi": null,
+"dau_lang": 0.02
+},
+"BAT-265": {
+"ten": "Tiếng trâu gật gù đồng ý",
+"giay": 5.6,
+"lufs": -16.0,
+"dinh": -5.4,
+"sang_hz": 638,
+"vong": false,
+"noi": null,
+"dau_lang": 0.025
+},
+"BAT-267": {
+"ten": "Tiếng kiến đồng thanh",
+"giay": 2.2,
+"lufs": -16.0,
+"dinh": -5.2,
+"sang_hz": 988,
+"vong": false,
+"noi": null,
+"dau_lang": 0.0
+},
+"BAT-269": {
+"ten": "Tiếng còi vào ca của ong",
+"giay": 4.5,
+"lufs": -16.0,
+"dinh": -5.2,
+"sang_hz": 823,
+"vong": false,
+"noi": null,
+"dau_lang": 0.008
+},
+"BAT-271": {
+"ten": "Tiếng khán giả ngõ ồ lên",
+"giay": 3.9,
+"lufs": -16.0,
+"dinh": -3.0,
+"sang_hz": 1298,
+"vong": false,
+"noi": null,
+"dau_lang": 0.041
+},
+"BAT-273": {
+"ten": "Tiếng báo hết bộ nhớ",
+"giay": 4.4,
+"lufs": -16.0,
+"dinh": -8.8,
+"sang_hz": 417,
+"vong": false,
+"noi": null,
+"dau_lang": 0.001
+},
+"BAT-275": {
+"ten": "Tiếng ghế lăn hàng loạt",
+"giay": 3.91,
+"lufs": -16.0,
+"dinh": -3.9,
+"sang_hz": 1370,
+"vong": false,
+"noi": null,
+"dau_lang": 0.02
+},
+"BAT-277": {
+"ten": "Tiếng đàn tin chạy trong ngõ",
+"giay": 3.4,
+"lufs": -18.0,
+"dinh": -1.9,
+"sang_hz": 1570,
+"vong": false,
+"noi": null,
+"dau_lang": 0.005
+},
+"BAT-279": {
+"ten": "Tiếng khóa kẹt hậm hực",
+"giay": 2.8,
+"lufs": -16.0,
+"dinh": -4.4,
+"sang_hz": 2958,
+"vong": false,
+"noi": null,
+"dau_lang": 0.0
+},
+"BAT-281": {
+"ten": "Tiếng diều phần phật",
+"giay": 4.0,
+"lufs": -16.0,
+"dinh": -3.1,
+"sang_hz": 1442,
+"vong": false,
+"noi": null,
+"dau_lang": 0.122
+},
+"BAT-283": {
+"ten": "Tiếng xì hơi co lại",
+"giay": 2.6,
+"lufs": -16.0,
+"dinh": -4.4,
+"sang_hz": 1465,
+"vong": false,
+"noi": null,
+"dau_lang": 0.0
+},
+"BAT-285": {
+"ten": "Tiếng hàng người đứt phựt",
+"giay": 3.3,
+"lufs": -16.0,
+"dinh": -2.0,
+"sang_hz": 1726,
+"vong": false,
+"noi": null,
+"dau_lang": 0.024
+},
+"BAT-287": {
+"ten": "Tiếng giọng nói lẫn người",
+"giay": 3.7,
+"lufs": -16.0,
+"dinh": -2.7,
+"sang_hz": 507,
+"vong": false,
+"noi": null,
+"dau_lang": 0.032
+},
+"BAT-289": {
+"ten": "Tiếng bò gọi xa",
+"giay": 7.0,
+"lufs": -16.0,
+"dinh": -2.7,
+"sang_hz": 602,
+"vong": false,
+"noi": null,
+"dau_lang": 0.133
+},
+"BAT-291": {
+"ten": "Tiếng mái chèo khua chữ",
+"giay": 4.3,
+"lufs": -16.0,
+"dinh": -4.4,
+"sang_hz": 1392,
+"vong": false,
+"noi": null,
+"dau_lang": 0.124
+},
+"BAT-293": {
+"ten": "Tiếng vật chưa có tan",
+"giay": 3.9,
+"lufs": -16.0,
+"dinh": -4.4,
+"sang_hz": 1776,
+"vong": false,
+"noi": null,
+"dau_lang": 0.0
+},
+"BAT-295": {
+"ten": "Tiếng bão bốn cấp",
+"giay": 9.0,
+"lufs": -16.0,
+"dinh": -2.4,
+"sang_hz": 672,
+"vong": false,
+"noi": null,
+"dau_lang": 0.0
+},
+"BAT-297": {
+"ten": "Tiếng câu nói tan",
+"giay": 4.3,
+"lufs": -16.6,
+"dinh": -1.9,
+"sang_hz": 741,
+"vong": false,
+"noi": null,
+"dau_lang": 0.014
+},
+"BAT-299": {
+"ten": "Tiếng người làm ra món hiện ra",
+"giay": 4.02,
+"lufs": -16.0,
+"dinh": -5.7,
+"sang_hz": 1673,
+"vong": false,
+"noi": null,
+"dau_lang": 0.02
+},
+"BAT-301": {
+"ten": "Tiếng gà gáy loạn giờ",
+"giay": 5.5,
+"lufs": -16.0,
+"dinh": -6.0,
+"sang_hz": 2109,
+"vong": false,
+"noi": null,
+"dau_lang": 0.029
+},
+"BAT-303": {
+"ten": "Tiếng trống đến muộn",
+"giay": 6.5,
+"lufs": -16.0,
+"dinh": -3.5,
+"sang_hz": 91,
+"vong": false,
+"noi": null,
+"dau_lang": 0.001
+},
+"BAT-305": {
+"ten": "Tiếng trăng tách một nấc",
+"giay": 6.2,
+"lufs": -16.0,
+"dinh": -3.5,
+"sang_hz": 322,
+"vong": false,
+"noi": null,
+"dau_lang": 0.1
+},
+"BAT-307": {
+"ten": "Tiếng hành tinh rơi tõm",
+"giay": 4.2,
+"lufs": -16.0,
+"dinh": -3.2,
+"sang_hz": 690,
+"vong": false,
+"noi": null,
+"dau_lang": 0.0
+},
+"BAT-309": {
+"ten": "Tiếng thìa xuyên ba tầng",
+"giay": 3.9,
+"lufs": -16.0,
+"dinh": -4.1,
+"sang_hz": 968,
+"vong": false,
+"noi": null,
+"dau_lang": 0.1
+},
+"BAT-311": {
+"ten": "Tiếng đồng hồ hai nhịp",
+"giay": 6.85,
+"lufs": -18.2,
+"dinh": -1.3,
+"sang_hz": 1126,
+"vong": false,
+"noi": null,
+"dau_lang": 0.0
+},
+"BAT-313": {
+"ten": "Tiếng Chín cười long lanh",
+"giay": 4.0,
+"lufs": -16.0,
+"dinh": -5.3,
+"sang_hz": 2621,
+"vong": false,
+"noi": null,
+"dau_lang": 0.0
+},
+"BAT-315": {
+"ten": "Tiếng tín hiệu vệ tinh",
+"giay": 4.9,
+"lufs": -16.0,
+"dinh": -4.7,
+"sang_hz": 1586,
+"vong": false,
+"noi": null,
+"dau_lang": 0.001
+},
+"BAT-317": {
+"ten": "Tiếng sóng nói",
+"giay": 5.6,
+"lufs": -16.0,
+"dinh": -3.9,
+"sang_hz": 586,
+"vong": false,
+"noi": null,
+"dau_lang": 0.029
+},
+"BAT-319": {
+"ten": "Tiếng gió tàu trong phố",
+"giay": 4.41,
+"lufs": -16.0,
+"dinh": -3.2,
+"sang_hz": 1141,
+"vong": false,
+"noi": null,
+"dau_lang": 0.02
+},
+"BAT-321": {
+"ten": "Tiếng khách nói ba giọng một lúc",
+"giay": 3.7,
+"lufs": -16.0,
+"dinh": -4.6,
+"sang_hz": 542,
+"vong": false,
+"noi": null,
+"dau_lang": 0.052
+},
+"BAT-323": {
+"ten": "Tiếng thư 2046 rơi ra",
+"giay": 3.9,
+"lufs": -16.0,
+"dinh": -2.2,
+"sang_hz": 1571,
+"vong": false,
+"noi": null,
+"dau_lang": 0.025
+},
+"BAT-325": {
+"ten": "Tiếng thuyết minh tự động",
+"giay": 8.5,
+"lufs": -16.0,
+"dinh": -3.2,
+"sang_hz": 837,
+"vong": false,
+"noi": null,
+"dau_lang": 0.0
+},
+"BAT-327": {
+"ten": "Tiếng bật nắp ngày mai",
+"giay": 4.0,
+"lufs": -16.0,
+"dinh": -4.6,
+"sang_hz": 1208,
+"vong": false,
+"noi": null,
+"dau_lang": 0.01
+},
+"BAT-329": {
+"ten": "Tiếng bật micro vàng",
+"giay": 5.3,
+"lufs": -17.2,
+"dinh": -1.9,
+"sang_hz": 981,
+"vong": false,
+"noi": null,
+"dau_lang": 0.1
+},
+"BAT-331": {
+"ten": "Tiếng phép ngân như chiêng nhỏ",
+"giay": 4.9,
+"lufs": -16.2,
+"dinh": -1.9,
+"sang_hz": 784,
+"vong": false,
+"noi": null,
+"dau_lang": 0.001
+},
+"BAT-333": {
+"ten": "Tiếng cả phố mất điện rồi ồ lên",
+"giay": 4.5,
+"lufs": -16.0,
+"dinh": -3.2,
+"sang_hz": 1107,
+"vong": false,
+"noi": null,
+"dau_lang": 0.004
+},
+"BAT-335": {
+"ten": "Tiếng phép gật gù đồng ý",
+"giay": 2.8,
+"lufs": -16.0,
+"dinh": -4.7,
+"sang_hz": 1064,
+"vong": false,
+"noi": null,
+"dau_lang": 0.007
+},
+"BAT-337": {
+"ten": "Tiếng phép tắt lịm hàng loạt",
+"giay": 4.0,
+"lufs": -16.0,
+"dinh": -4.1,
+"sang_hz": 551,
+"vong": false,
+"noi": null,
+"dau_lang": 0.0
+},
+"BAT-339": {
+"ten": "Tiếng túi xẹp lép",
+"giay": 2.4,
+"lufs": -16.0,
+"dinh": -6.6,
+"sang_hz": 3188,
+"vong": false,
+"noi": null,
+"dau_lang": 0.01
+},
+"BAT-341": {
+"ten": "Tiếng mưa trong phòng khách",
+"giay": 5.0,
+"lufs": -16.0,
+"dinh": -4.4,
+"sang_hz": 1229,
+"vong": false,
+"noi": null,
+"dau_lang": 0.067
+},
+"BAT-343": {
+"ten": "Tiếng kẹt chiếu trên trời",
+"giay": 5.7,
+"lufs": -16.0,
+"dinh": -3.2,
+"sang_hz": 1311,
+"vong": false,
+"noi": null,
+"dau_lang": 0.0
+},
+"BAT-345": {
+"ten": "Tiếng bùa dính phạch",
+"giay": 1.6,
+"lufs": -19.3,
+"dinh": -1.9,
+"sang_hz": 2634,
+"vong": false,
+"noi": null,
+"dau_lang": 0.052
+},
+"BAT-347": {
+"ten": "Tiếng bụp đổi hình",
+"giay": 2.2,
+"lufs": -16.0,
+"dinh": -5.1,
+"sang_hz": 313,
+"vong": false,
+"noi": null,
+"dau_lang": 0.021
+},
+"BAT-349": {
+"ten": "Tiếng giám khảo thở dài",
+"giay": 6.0,
+"lufs": -16.0,
+"dinh": -3.8,
+"sang_hz": 2495,
+"vong": false,
+"noi": null,
+"dau_lang": 0.017
+},
+"BAT-351": {
+"ten": "Tiếng bố reo như trẻ con",
+"giay": 4.6,
+"lufs": -17.2,
+"dinh": -1.9,
+"sang_hz": 696,
+"vong": false,
+"noi": null,
+"dau_lang": 0.033
+},
+"BAT-218": {
+"ten": "Nền họp tổ dân phố",
+"giay": 20.0,
+"lufs": -27.0,
+"dinh": -12.2,
+"sang_hz": 540,
+"vong": true,
+"noi": 0.0024,
+"dau_lang": 0.0
+},
+"BAT-220": {
+"ten": "Nền bờ sông",
+"giay": 20.0,
+"lufs": -27.0,
+"dinh": -12.5,
+"sang_hz": 1295,
+"vong": true,
+"noi": 0.0064,
+"dau_lang": 0.0
+},
+"BAT-222": {
+"ten": "Nền cánh đồng gió",
+"giay": 20.0,
+"lufs": -27.0,
+"dinh": -12.7,
+"sang_hz": 353,
+"vong": true,
+"noi": 0.0048,
+"dau_lang": 0.0
+},
+"BAT-224": {
+"ten": "Nền hội làng đông",
+"giay": 20.0,
+"lufs": -27.0,
+"dinh": -12.7,
+"sang_hz": 611,
+"vong": true,
+"noi": 0.0016,
+"dau_lang": 0.0
+},
+"BAT-226": {
+"ten": "Đám đông thở phào",
+"giay": 3.3,
+"lufs": -16.0,
+"dinh": -4.0,
+"sang_hz": 1921,
+"vong": false,
+"noi": null,
+"dau_lang": 0.041
+},
+"BAT-228": {
+"ten": "Tiếng sang chương",
+"giay": 3.9,
+"lufs": -16.0,
+"dinh": -7.0,
+"sang_hz": 1622,
+"vong": false,
+"noi": null,
+"dau_lang": 0.011
+},
+"BAT-230": {
+"ten": "Tiếng đồ vật đồng thanh phản đối",
+"giay": 3.8,
+"lufs": -16.0,
+"dinh": -4.6,
+"sang_hz": 552,
+"vong": false,
+"noi": null,
+"dau_lang": 0.043
+},
+"BAT-232": {
+"ten": "Tiếng chợ mấp máy không ra lời",
+"giay": 3.53,
+"lufs": -16.0,
+"dinh": -3.5,
+"sang_hz": 1454,
+"vong": false,
+"noi": null,
+"dau_lang": 0.001
+},
+"BAT-234": {
+"ten": "Tiếng hàng người đọc truyện",
+"giay": 5.2,
+"lufs": -16.0,
+"dinh": -4.2,
+"sang_hz": 610,
+"vong": false,
+"noi": null,
+"dau_lang": 0.019
+},
+"BAT-236": {
+"ten": "Tiếng gác xép oằn xuống",
+"giay": 3.7,
+"lufs": -16.0,
+"dinh": -2.0,
+"sang_hz": 855,
+"vong": false,
+"noi": null,
+"dau_lang": 0.028
+},
+"BAT-238": {
+"ten": "Tiếng dây chun bật đất",
+"giay": 2.2,
+"lufs": -16.0,
+"dinh": -4.3,
+"sang_hz": 229,
+"vong": false,
+"noi": null,
+"dau_lang": 0.073
+},
+"BAT-240": {
+"ten": "Tiếng tờ đề vỗ cánh",
+"giay": 3.2,
+"lufs": -16.4,
+"dinh": -1.7,
+"sang_hz": 3561,
+"vong": false,
+"noi": null,
+"dau_lang": 0.003
+},
+"BAT-242": {
+"ten": "Tiếng tan băng lách tách",
+"giay": 3.4,
+"lufs": -16.7,
+"dinh": -1.3,
+"sang_hz": 2864,
+"vong": false,
+"noi": null,
+"dau_lang": 0.019
+},
+"BAT-244": {
+"ten": "Tiếng cả phố đọc thơ",
+"giay": 4.04,
+"lufs": -16.0,
+"dinh": -4.8,
+"sang_hz": 519,
+"vong": false,
+"noi": null,
+"dau_lang": 0.025
+},
+"BAT-246": {
+"ten": "Tiếng bảng nổ tung",
+"giay": 3.6,
+"lufs": -16.0,
+"dinh": -2.4,
+"sang_hz": 891,
+"vong": false,
+"noi": null,
+"dau_lang": 0.01
+},
+"BAT-248": {
+"ten": "Tiếng máy khen đều đều",
+"giay": 5.0,
+"lufs": -16.0,
+"dinh": -2.7,
+"sang_hz": 769,
+"vong": false,
+"noi": null,
+"dau_lang": 0.009
+},
+"BAT-250": {
+"ten": "Tiếng nhà trượt ầm ì",
+"giay": 4.6,
+"lufs": -16.4,
+"dinh": -1.9,
+"sang_hz": 488,
+"vong": false,
+"noi": null,
+"dau_lang": 0.029
+},
+"BAT-252": {
+"ten": "Tiếng ma thì thầm lịch sự",
+"giay": 4.5,
+"lufs": -16.5,
+"dinh": -1.9,
+"sang_hz": 1075,
+"vong": false,
+"noi": null,
+"dau_lang": 0.141
+},
+"BAT-254": {
+"ten": "Tiếng biển đèn bật tạch",
+"giay": 3.0,
+"lufs": -16.0,
+"dinh": -4.5,
+"sang_hz": 345,
+"vong": false,
+"noi": null,
+"dau_lang": 0.0
+},
+"BAT-256": {
+"ten": "Tiếng ngõ trôi nước vỗ gạch",
+"giay": 4.9,
+"lufs": -16.0,
+"dinh": -3.2,
+"sang_hz": 793,
+"vong": false,
+"noi": null,
+"dau_lang": 0.053
+},
+"BAT-258": {
+"ten": "Tiếng bão đồ vật",
+"giay": 5.2,
+"lufs": -16.0,
+"dinh": -4.0,
+"sang_hz": 690,
+"vong": false,
+"noi": null,
+"dau_lang": 0.049
+},
+"BAT-260": {
+"ten": "Tiếng diễn thuyết toàn meo",
+"giay": 6.4,
+"lufs": -16.0,
+"dinh": -7.2,
+"sang_hz": 2027,
+"vong": false,
+"noi": null,
+"dau_lang": 0.058
+},
+"BAT-262": {
+"ten": "Tiếng hít hà phóng to",
+"giay": 3.6,
+"lufs": -16.0,
+"dinh": -3.9,
+"sang_hz": 3029,
+"vong": false,
+"noi": null,
+"dau_lang": 0.009
+},
+"BAT-264": {
+"ten": "Tiếng gà hô khẩu hiệu",
+"giay": 4.9,
+"lufs": -16.5,
+"dinh": -1.9,
+"sang_hz": 1598,
+"vong": false,
+"noi": null,
+"dau_lang": 0.036
+},
+"BAT-266": {
+"ten": "Tiếng triệu bước chân kiến",
+"giay": 4.0,
+"lufs": -16.0,
+"dinh": -3.4,
+"sang_hz": 5536,
+"vong": false,
+"noi": null,
+"dau_lang": 0.005
+},
+"BAT-268": {
+"ten": "Tiếng tổ ong làm việc",
+"giay": 20.0,
+"lufs": -25.0,
+"dinh": -10.3,
+"sang_hz": 482,
+"vong": true,
+"noi": 0.0013,
+"dau_lang": 0.0
+},
+"BAT-270": {
+"ten": "Tiếng bình luận đổ rác VÀOOO",
+"giay": 4.6,
+"lufs": -17.2,
+"dinh": -1.9,
+"sang_hz": 979,
+"vong": false,
+"noi": null,
+"dau_lang": 0.052
+},
+"BAT-272": {
+"ten": "Tiếng cài đặt xong",
+"giay": 3.1,
+"lufs": -16.6,
+"dinh": -1.9,
+"sang_hz": 1035,
+"vong": false,
+"noi": null,
+"dau_lang": 0.009
+},
+"BAT-274": {
+"ten": "Tiếng sóng lên từng vạch",
+"giay": 2.8,
+"lufs": -16.0,
+"dinh": -6.6,
+"sang_hz": 1293,
+"vong": false,
+"noi": null,
+"dau_lang": 0.004
+},
+"BAT-276": {
+"ten": "Tiếng tin nhắn rúc rích",
+"giay": 2.4,
+"lufs": -16.0,
+"dinh": -2.4,
+"sang_hz": 1807,
+"vong": false,
+"noi": null,
+"dau_lang": 0.013
+},
+"BAT-278": {
+"ten": "Tiếng khóa xiêu lòng",
+"giay": 2.6,
+"lufs": -16.6,
+"dinh": -1.8,
+"sang_hz": 1611,
+"vong": false,
+"noi": null,
+"dau_lang": 0.05
+},
+"BAT-280": {
+"ten": "Tiếng đẽo gỗ cộc cộc",
+"giay": 3.95,
+"lufs": -17.1,
+"dinh": -1.9,
+"sang_hz": 533,
+"vong": false,
+"noi": null,
+"dau_lang": 0.0
+},
+"BAT-282": {
+"ten": "Tiếng đồ phồng phụt",
+"giay": 2.7,
+"lufs": -17.2,
+"dinh": -1.9,
+"sang_hz": 3169,
+"vong": false,
+"noi": null,
+"dau_lang": 0.053
+},
+"BAT-284": {
+"ten": "Tiếng đồng dao ngân nga không lời",
+"giay": 6.2,
+"lufs": -16.0,
+"dinh": -6.3,
+"sang_hz": 1365,
+"vong": false,
+"noi": null,
+"dau_lang": 0.0
+},
+"BAT-286": {
+"ten": "Tiếng sàng thóc",
+"giay": 3.9,
+"lufs": -16.0,
+"dinh": -1.9,
+"sang_hz": 7297,
+"vong": false,
+"noi": null,
+"dau_lang": 0.031
+},
+"BAT-288": {
+"ten": "Tiếng cọc rào mọc phập phập",
+"giay": 3.45,
+"lufs": -16.0,
+"dinh": -3.9,
+"sang_hz": 300,
+"vong": false,
+"noi": null,
+"dau_lang": 0.0
+},
+"BAT-290": {
+"ten": "Tiếng nhắc thành giọt tí tách",
+"giay": 4.3,
+"lufs": -16.4,
+"dinh": -1.9,
+"sang_hz": 930,
+"vong": false,
+"noi": null,
+"dau_lang": 0.0
+},
+"BAT-292": {
+"ten": "Tiếng cua bò lách cách",
+"giay": 3.0,
+"lufs": -16.0,
+"dinh": -2.5,
+"sang_hz": 2743,
+"vong": false,
+"noi": null,
+"dau_lang": 0.051
+},
+"BAT-294": {
+"ten": "Tiếng gió rì rầm lời trêu",
+"giay": 4.46,
+"lufs": -17.4,
+"dinh": -1.9,
+"sang_hz": 693,
+"vong": false,
+"noi": null,
+"dau_lang": 0.018
+},
+"BAT-296": {
+"ten": "Tiếng sách rơi bộp ba cỡ",
+"giay": 3.2,
+"lufs": -16.0,
+"dinh": -3.0,
+"sang_hz": 186,
+"vong": false,
+"noi": null,
+"dau_lang": 0.0
+},
+"BAT-298": {
+"ten": "Tiếng mâm cỗ đông người",
+"giay": 6.0,
+"lufs": -16.0,
+"dinh": -3.8,
+"sang_hz": 1103,
+"vong": false,
+"noi": null,
+"dau_lang": 0.022
+},
+"BAT-300": {
+"ten": "Tiếng trong trạm ù nhẹ",
+"giay": 20.0,
+"lufs": -25.0,
+"dinh": -11.5,
+"sang_hz": 241,
+"vong": true,
+"noi": 0.0024,
+"dau_lang": 0.0
+},
+"BAT-302": {
+"ten": "Tiếng bước chân của chữ",
+"giay": 3.0,
+"lufs": -16.0,
+"dinh": -3.0,
+"sang_hz": 783,
+"vong": false,
+"noi": null,
+"dau_lang": 0.0
+},
+"BAT-304": {
+"ten": "Tiếng dàn nhạc lệch nhau",
+"giay": 5.7,
+"lufs": -16.0,
+"dinh": -4.9,
+"sang_hz": 881,
+"vong": false,
+"noi": null,
+"dau_lang": 0.0
+},
+"BAT-306": {
+"ten": "Tiếng thủy triều rút nhầm giờ",
+"giay": 4.2,
+"lufs": -16.0,
+"dinh": -3.2,
+"sang_hz": 955,
+"vong": false,
+"noi": null,
+"dau_lang": 0.067
+},
+"BAT-308": {
+"ten": "Tiếng bọt lục bục",
+"giay": 3.2,
+"lufs": -16.0,
+"dinh": -2.9,
+"sang_hz": 491,
+"vong": false,
+"noi": null,
+"dau_lang": 0.062
+},
+"BAT-310": {
+"ten": "Tiếng tên lửa phóng",
+"giay": 6.6,
+"lufs": -17.6,
+"dinh": -1.9,
+"sang_hz": 964,
+"vong": false,
+"noi": null,
+"dau_lang": 0.026
+},
+"BAT-312": {
+"ten": "Tiếng robot gửi tin về",
+"giay": 5.2,
+"lufs": -16.0,
+"dinh": -4.6,
+"sang_hz": 1109,
+"vong": false,
+"noi": null,
+"dau_lang": 0.008
+},
+"BAT-314": {
+"ten": "Tiếng giọt rơi về ruộng",
+"giay": 3.63,
+"lufs": -18.5,
+"dinh": -1.9,
+"sang_hz": 1002,
+"vong": false,
+"noi": null,
+"dau_lang": 0.0
+},
+"BAT-316": {
+"ten": "Tiếng bản đồ tính lại",
+"giay": 4.6,
+"lufs": -17.9,
+"dinh": -1.9,
+"sang_hz": 852,
+"vong": false,
+"noi": null,
+"dau_lang": 0.0
+},
+"BAT-318": {
+"ten": "Tiếng phù du lấp lánh",
+"giay": 4.9,
+"lufs": -16.0,
+"dinh": -6.0,
+"sang_hz": 2002,
+"vong": false,
+"noi": null,
+"dau_lang": 0.008
+},
+"BAT-320": {
+"ten": "Tiếng cốc chén trượt",
+"giay": 3.0,
+"lufs": -16.0,
+"dinh": -6.6,
+"sang_hz": 2344,
+"vong": false,
+"noi": null,
+"dau_lang": 0.01
+},
+"BAT-322": {
+"ten": "Tiếng phi thuyền lùi bíp bíp",
+"giay": 4.9,
+"lufs": -16.0,
+"dinh": -6.0,
+"sang_hz": 696,
+"vong": false,
+"noi": null,
+"dau_lang": 0.041
+},
+"BAT-324": {
+"ten": "Tiếng phố tương lai",
+"giay": 20.0,
+"lufs": -25.0,
+"dinh": -10.6,
+"sang_hz": 533,
+"vong": true,
+"noi": 0.005,
+"dau_lang": 0.0
+},
+"BAT-326": {
+"ten": "Tiếng kính hạ xuống",
+"giay": 3.0,
+"lufs": -20.2,
+"dinh": -1.9,
+"sang_hz": 2055,
+"vong": false,
+"noi": null,
+"dau_lang": 0.025
+},
+"BAT-328": {
+"ten": "Tiếng búa đấu giá",
+"giay": 4.5,
+"lufs": -16.0,
+"dinh": -7.0,
+"sang_hz": 404,
+"vong": false,
+"noi": null,
+"dau_lang": 0.015
+},
+"BAT-330": {
+"ten": "Tiếng cả phố cùng đọc",
+"giay": 4.49,
+"lufs": -16.0,
+"dinh": -3.1,
+"sang_hz": 557,
+"vong": false,
+"noi": null,
+"dau_lang": 0.018
+},
+"BAT-332": {
+"ten": "Tiếng Cụ Cóc nghiến răng",
+"giay": 2.4,
+"lufs": -16.0,
+"dinh": -3.1,
+"sang_hz": 1162,
+"vong": false,
+"noi": null,
+"dau_lang": 0.037
+},
+"BAT-334": {
+"ten": "Tiếng Bóng Điện dỗi rè rè",
+"giay": 3.0,
+"lufs": -16.0,
+"dinh": -4.4,
+"sang_hz": 439,
+"vong": false,
+"noi": null,
+"dau_lang": 0.0
+},
+"BAT-336": {
+"ten": "Tiếng cả phố xin phép nhau",
+"giay": 4.4,
+"lufs": -16.0,
+"dinh": -3.2,
+"sang_hz": 509,
+"vong": false,
+"noi": null,
+"dau_lang": 0.018
+},
+"BAT-338": {
+"ten": "Tiếng đồ bị dời vụt đi",
+"giay": 1.6,
+"lufs": -16.0,
+"dinh": -3.6,
+"sang_hz": 2013,
+"vong": false,
+"noi": null,
+"dau_lang": 0.0
+},
+"BAT-340": {
+"ten": "Tiếng rồng con sụt sịt",
+"giay": 3.6,
+"lufs": -16.0,
+"dinh": -3.1,
+"sang_hz": 1042,
+"vong": false,
+"noi": null,
+"dau_lang": 0.011
+},
+"BAT-342": {
+"ten": "Tiếng chiếu phất gió",
+"giay": 3.4,
+"lufs": -16.0,
+"dinh": -3.4,
+"sang_hz": 1462,
+"vong": false,
+"noi": null,
+"dau_lang": 0.069
+},
+"BAT-344": {
+"ten": "Tiếng Mướp đọc bài kiểu meo",
+"giay": 5.4,
+"lufs": -16.0,
+"dinh": -7.4,
+"sang_hz": 2204,
+"vong": false,
+"noi": null,
+"dau_lang": 0.026
+},
+"BAT-346": {
+"ten": "Tiếng ếch giảng bài",
+"giay": 4.6,
+"lufs": -16.0,
+"dinh": -4.1,
+"sang_hz": 1484,
+"vong": false,
+"noi": null,
+"dau_lang": 0.002
+},
+"BAT-348": {
+"ten": "Tiếng cười ác hụt hơi",
+"giay": 6.0,
+"lufs": -16.0,
+"dinh": -3.0,
+"sang_hz": 742,
+"vong": false,
+"noi": null,
+"dau_lang": 0.037
+},
+"BAT-350": {
+"ten": "Tiếng giấy báo tự gõ cửa",
+"giay": 2.8,
+"lufs": -16.6,
+"dinh": -1.9,
+"sang_hz": 851,
+"vong": false,
+"noi": null,
+"dau_lang": 0.01
 }
 }

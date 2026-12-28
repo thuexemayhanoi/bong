@@ -1294,5 +1294,815 @@
 "hang": 1,
 "trong": 90,
 "may_nghe_ra": "a rubber stamp thumping on paper"
+},
+"BAT-217": {
+"mo_ta": "office background with quiet talking, keyboard typing and stamping",
+"hang": 3,
+"trong": 11,
+"may_nghe_ra": "people talking in a community meeting room"
+},
+"BAT-218": {
+"mo_ta": "people talking in a community meeting room",
+"hang": 1,
+"trong": 11,
+"may_nghe_ra": "people talking in a community meeting room"
+},
+"BAT-219": {
+"mo_ta": "crowd of people murmuring and gossiping",
+"hang": 1,
+"trong": 11,
+"may_nghe_ra": "crowd of people murmuring and gossiping"
+},
+"BAT-220": {
+"mo_ta": "calm river bank with lapping water and birds",
+"hang": 1,
+"trong": 11,
+"may_nghe_ra": "calm river bank with lapping water and birds"
+},
+"BAT-221": {
+"mo_ta": "sea waves on a beach with children and seagulls",
+"hang": 1,
+"trong": 11,
+"may_nghe_ra": "sea waves on a beach with children and seagulls"
+},
+"BAT-222": {
+"mo_ta": "wind blowing over a grass field with birds",
+"hang": 1,
+"trong": 11,
+"may_nghe_ra": "wind blowing over a grass field with birds"
+},
+"BAT-223": {
+"mo_ta": "wind and distant city traffic from high above",
+"hang": 2,
+"trong": 11,
+"may_nghe_ra": "spaceship interior hum with beeps"
+},
+"BAT-224": {
+"mo_ta": "crowded festival with drums and people talking",
+"hang": 2,
+"trong": 11,
+"may_nghe_ra": "crowd of people murmuring and gossiping"
+},
+"BAT-268": {
+"mo_ta": "bees buzzing in a beehive",
+"hang": 9,
+"trong": 11,
+"may_nghe_ra": "spaceship interior hum with beeps"
+},
+"BAT-300": {
+"mo_ta": "spaceship interior hum with beeps",
+"hang": 2,
+"trong": 11,
+"may_nghe_ra": "wind and distant city traffic from high above"
+},
+"BAT-324": {
+"mo_ta": "futuristic city ambience",
+"hang": 5,
+"trong": 11,
+"may_nghe_ra": "people talking in a community meeting room"
+},
+"BAT-225": {
+"mo_ta": "a crowd saying ooh in amazement",
+"hang": 5,
+"trong": 124,
+"may_nghe_ra": "a group of people sighing with relief"
+},
+"BAT-226": {
+"mo_ta": "a group of people sighing with relief",
+"hang": 6,
+"trong": 124,
+"may_nghe_ra": "a ghost whispering softly"
+},
+"BAT-227": {
+"mo_ta": "three rising musical notes with drum",
+"hang": 3,
+"trong": 124,
+"may_nghe_ra": "computer voice with a success chime"
+},
+"BAT-228": {
+"mo_ta": "page turning and a harp glissando",
+"hang": 1,
+"trong": 124,
+"may_nghe_ra": "page turning and a harp glissando"
+},
+"BAT-229": {
+"mo_ta": "receipt printer printing and paper tearing",
+"hang": 6,
+"trong": 124,
+"may_nghe_ra": "inkjet printer printing"
+},
+"BAT-230": {
+"mo_ta": "an angry crowd shouting together",
+"hang": 12,
+"trong": 124,
+"may_nghe_ra": "people talking one after another and whispering"
+},
+"BAT-231": {
+"mo_ta": "cars braking hard with tires screeching",
+"hang": 6,
+"trong": 124,
+"may_nghe_ra": "power going out and a crowd reacting"
+},
+"BAT-232": {
+"mo_ta": "lips smacking and mouth popping sounds",
+"hang": 9,
+"trong": 124,
+"may_nghe_ra": "roosters crowing and chickens clucking"
+},
+"BAT-233": {
+"mo_ta": "three rubber stamp thuds on a desk",
+"hang": 3,
+"trong": 124,
+"may_nghe_ra": "puffs of air and then a balloon popping"
+},
+"BAT-234": {
+"mo_ta": "people talking one after another and whispering",
+"hang": 1,
+"trong": 124,
+"may_nghe_ra": "people talking one after another and whispering"
+},
+"BAT-235": {
+"mo_ta": "opening a jar lid then birds chirping and chimes",
+"hang": 2,
+"trong": 124,
+"may_nghe_ra": "computer voice with a success chime"
+},
+"BAT-236": {
+"mo_ta": "old wood creaking",
+"hang": 1,
+"trong": 124,
+"may_nghe_ra": "old wood creaking"
+},
+"BAT-237": {
+"mo_ta": "people whispering in a dark room",
+"hang": 4,
+"trong": 124,
+"may_nghe_ra": "many people reciting a poem together"
+},
+"BAT-238": {
+"mo_ta": "boing of a rubber band snapping",
+"hang": 3,
+"trong": 124,
+"may_nghe_ra": "poof and a cartoon boing"
+},
+"BAT-239": {
+"mo_ta": "pen scratching quickly on paper",
+"hang": 7,
+"trong": 124,
+"may_nghe_ra": "slapping paper onto a surface"
+},
+"BAT-240": {
+"mo_ta": "paper flapping like wings",
+"hang": 7,
+"trong": 124,
+"may_nghe_ra": "inkjet printer printing"
+},
+"BAT-241": {
+"mo_ta": "ice crackling then a hard click",
+"hang": 5,
+"trong": 124,
+"may_nghe_ra": "deep click with a glassy ringing tone in space"
+},
+"BAT-242": {
+"mo_ta": "ice cracking and water dripping",
+"hang": 2,
+"trong": 124,
+"may_nghe_ra": "rain indoors dripping into a metal pot"
+},
+"BAT-243": {
+"mo_ta": "small balls rattling around in a spinning drum",
+"hang": 16,
+"trong": 124,
+"may_nghe_ra": "many small footsteps running past with bells"
+},
+"BAT-244": {
+"mo_ta": "many people reciting a poem together",
+"hang": 3,
+"trong": 124,
+"may_nghe_ra": "people talking one after another and whispering"
+},
+"BAT-245": {
+"mo_ta": "machine beeping then a bell ding",
+"hang": 1,
+"trong": 124,
+"may_nghe_ra": "machine beeping then a bell ding"
+},
+"BAT-246": {
+"mo_ta": "explosion with debris falling",
+"hang": 5,
+"trong": 124,
+"may_nghe_ra": "ice cracking and water dripping"
+},
+"BAT-247": {
+"mo_ta": "inkjet printer printing",
+"hang": 8,
+"trong": 124,
+"may_nghe_ra": "pen scratching quickly on paper"
+},
+"BAT-248": {
+"mo_ta": "robotic voice repeating the same phrase",
+"hang": 9,
+"trong": 124,
+"may_nghe_ra": "navigation voice with beeps"
+},
+"BAT-249": {
+"mo_ta": "large clock bell chiming",
+"hang": 1,
+"trong": 124,
+"may_nghe_ra": "large clock bell chiming"
+},
+"BAT-250": {
+"mo_ta": "heavy stone dragging and rumbling",
+"hang": 5,
+"trong": 124,
+"may_nghe_ra": "people snoring"
+},
+"BAT-251": {
+"mo_ta": "public address announcement with echo",
+"hang": 8,
+"trong": 124,
+"may_nghe_ra": "auctioneer speaking and gavel hits"
+},
+"BAT-252": {
+"mo_ta": "a ghost whispering softly",
+"hang": 10,
+"trong": 124,
+"may_nghe_ra": "robotic voice repeating the same phrase"
+},
+"BAT-253": {
+"mo_ta": "cat purring",
+"hang": 1,
+"trong": 124,
+"may_nghe_ra": "cat purring"
+},
+"BAT-254": {
+"mo_ta": "electrical switch clicks and electric buzzing",
+"hang": 12,
+"trong": 124,
+"may_nghe_ra": "small gong ringing"
+},
+"BAT-255": {
+"mo_ta": "fish splashing in water",
+"hang": 4,
+"trong": 124,
+"may_nghe_ra": "fast whoosh and a pop"
+},
+"BAT-256": {
+"mo_ta": "water lapping against a brick wall",
+"hang": 4,
+"trong": 124,
+"may_nghe_ra": "bubbles in water"
+},
+"BAT-257": {
+"mo_ta": "people chanting together while rowing a boat",
+"hang": 9,
+"trong": 124,
+"may_nghe_ra": "people talking one after another and whispering"
+},
+"BAT-258": {
+"mo_ta": "strong storm wind with objects clattering",
+"hang": 1,
+"trong": 124,
+"may_nghe_ra": "strong storm wind with objects clattering"
+},
+"BAT-259": {
+"mo_ta": "old radio playing a song with static",
+"hang": 1,
+"trong": 124,
+"may_nghe_ra": "old radio playing a song with static"
+},
+"BAT-260": {
+"mo_ta": "cat meowing through a microphone",
+"hang": 14,
+"trong": 124,
+"may_nghe_ra": "a person cheering, laughing and clapping"
+},
+"BAT-261": {
+"mo_ta": "people snoring",
+"hang": 6,
+"trong": 124,
+"may_nghe_ra": "fast whoosh and a pop"
+},
+"BAT-262": {
+"mo_ta": "deep sniffing through the nose",
+"hang": 12,
+"trong": 124,
+"may_nghe_ra": "air hissing out and cloth rustling"
+},
+"BAT-263": {
+"mo_ta": "gentle whoosh passing by with flute",
+"hang": 17,
+"trong": 124,
+"may_nghe_ra": "computer voice with a success chime"
+},
+"BAT-264": {
+"mo_ta": "roosters crowing and chickens clucking",
+"hang": 1,
+"trong": 124,
+"may_nghe_ra": "roosters crowing and chickens clucking"
+},
+"BAT-265": {
+"mo_ta": "cow mooing with a wooden bell",
+"hang": 12,
+"trong": 124,
+"may_nghe_ra": "a crowd saying ooh in amazement"
+},
+"BAT-266": {
+"mo_ta": "thousands of tiny footsteps",
+"hang": 9,
+"trong": 124,
+"may_nghe_ra": "inkjet printer printing"
+},
+"BAT-267": {
+"mo_ta": "tiny high pitched voices shouting together",
+"hang": 1,
+"trong": 124,
+"may_nghe_ra": "tiny high pitched voices shouting together"
+},
+"BAT-269": {
+"mo_ta": "steam whistle blowing then bees buzzing",
+"hang": 7,
+"trong": 124,
+"may_nghe_ra": "gentle whoosh passing by with flute"
+},
+"BAT-270": {
+"mo_ta": "sports commentator shouting excitedly",
+"hang": 1,
+"trong": 124,
+"may_nghe_ra": "sports commentator shouting excitedly"
+},
+"BAT-271": {
+"mo_ta": "crowd cheering and clapping and banging pots",
+"hang": 14,
+"trong": 124,
+"may_nghe_ra": "a person cheering, laughing and clapping"
+},
+"BAT-272": {
+"mo_ta": "computer voice with a success chime",
+"hang": 2,
+"trong": 124,
+"may_nghe_ra": "navigation voice with beeps"
+},
+"BAT-273": {
+"mo_ta": "error beep and a computer voice",
+"hang": 3,
+"trong": 124,
+"may_nghe_ra": "navigation voice with beeps"
+},
+"BAT-274": {
+"mo_ta": "rising beeps with radio static",
+"hang": 6,
+"trong": 124,
+"may_nghe_ra": "satellite signal beeps"
+},
+"BAT-275": {
+"mo_ta": "wheels rolling on a hard floor",
+"hang": 6,
+"trong": 124,
+"may_nghe_ra": "a sliding door closing with a thud"
+},
+"BAT-276": {
+"mo_ta": "cute giggles and message pop sounds",
+"hang": 6,
+"trong": 124,
+"may_nghe_ra": "frog croaking and a voice speaking"
+},
+"BAT-277": {
+"mo_ta": "many small footsteps running past with bells",
+"hang": 9,
+"trong": 124,
+"may_nghe_ra": "a child laughing with sparkling chimes"
+},
+"BAT-278": {
+"mo_ta": "mechanical clicks of a lock being opened",
+"hang": 7,
+"trong": 124,
+"may_nghe_ra": "a child laughing with sparkling chimes"
+},
+"BAT-279": {
+"mo_ta": "rattling a locked door handle",
+"hang": 17,
+"trong": 124,
+"may_nghe_ra": "three rising musical notes with drum"
+},
+"BAT-280": {
+"mo_ta": "chopping wood with an axe",
+"hang": 8,
+"trong": 124,
+"may_nghe_ra": "big drum beating"
+},
+"BAT-281": {
+"mo_ta": "kite flapping in strong wind",
+"hang": 6,
+"trong": 124,
+"may_nghe_ra": "pen scratching quickly on paper"
+},
+"BAT-282": {
+"mo_ta": "puffs of air and then a balloon popping",
+"hang": 3,
+"trong": 124,
+"may_nghe_ra": "fast whoosh and a pop"
+},
+"BAT-283": {
+"mo_ta": "air deflating from a balloon",
+"hang": 4,
+"trong": 124,
+"may_nghe_ra": "power going out and a crowd reacting"
+},
+"BAT-284": {
+"mo_ta": "children humming a melody",
+"hang": 6,
+"trong": 124,
+"may_nghe_ra": "several instruments playing a melody out of time"
+},
+"BAT-285": {
+"mo_ta": "rope snapping and people falling",
+"hang": 9,
+"trong": 124,
+"may_nghe_ra": "evil laughter and coughing"
+},
+"BAT-286": {
+"mo_ta": "shaking rice grains rhythmically in a basket",
+"hang": 6,
+"trong": 124,
+"may_nghe_ra": "air hissing out and cloth rustling"
+},
+"BAT-287": {
+"mo_ta": "two people talking",
+"hang": 2,
+"trong": 124,
+"may_nghe_ra": "a woman speaking"
+},
+"BAT-288": {
+"mo_ta": "hammering wooden stakes",
+"hang": 6,
+"trong": 124,
+"may_nghe_ra": "big drum beating"
+},
+"BAT-289": {
+"mo_ta": "cow mooing in the distance",
+"hang": 1,
+"trong": 124,
+"may_nghe_ra": "cow mooing in the distance"
+},
+"BAT-290": {
+"mo_ta": "water dripping",
+"hang": 1,
+"trong": 124,
+"may_nghe_ra": "water dripping"
+},
+"BAT-291": {
+"mo_ta": "paddling through water",
+"hang": 11,
+"trong": 124,
+"may_nghe_ra": "water lapping against a brick wall"
+},
+"BAT-292": {
+"mo_ta": "crab claws clicking",
+"hang": 10,
+"trong": 124,
+"may_nghe_ra": "rain indoors dripping into a metal pot"
+},
+"BAT-293": {
+"mo_ta": "magical shimmer fading away",
+"hang": 8,
+"trong": 124,
+"may_nghe_ra": "computer voice with a success chime"
+},
+"BAT-294": {
+"mo_ta": "wind blowing with whispering",
+"hang": 4,
+"trong": 124,
+"may_nghe_ra": "a ghost whispering softly"
+},
+"BAT-295": {
+"mo_ta": "storm wind growing stronger and stronger",
+"hang": 2,
+"trong": 124,
+"may_nghe_ra": "air hissing out and cloth rustling"
+},
+"BAT-296": {
+"mo_ta": "heavy books dropping on the floor",
+"hang": 5,
+"trong": 124,
+"may_nghe_ra": "three rubber stamp thuds on a desk"
+},
+"BAT-297": {
+"mo_ta": "a woman speaking",
+"hang": 2,
+"trong": 124,
+"may_nghe_ra": "robotic voice repeating the same phrase"
+},
+"BAT-298": {
+"mo_ta": "people eating together with dishes clinking and chatting",
+"hang": 4,
+"trong": 124,
+"may_nghe_ra": "several people talking politely"
+},
+"BAT-299": {
+"mo_ta": "gong and sparkling chimes",
+"hang": 5,
+"trong": 124,
+"may_nghe_ra": "computer voice with a success chime"
+},
+"BAT-301": {
+"mo_ta": "roosters crowing and an alarm clock",
+"hang": 2,
+"trong": 124,
+"may_nghe_ra": "roosters crowing and chickens clucking"
+},
+"BAT-302": {
+"mo_ta": "small wooden footsteps",
+"hang": 4,
+"trong": 124,
+"may_nghe_ra": "lips smacking and mouth popping sounds"
+},
+"BAT-303": {
+"mo_ta": "big drum beating",
+"hang": 1,
+"trong": 124,
+"may_nghe_ra": "big drum beating"
+},
+"BAT-304": {
+"mo_ta": "several instruments playing a melody out of time",
+"hang": 1,
+"trong": 124,
+"may_nghe_ra": "several instruments playing a melody out of time"
+},
+"BAT-305": {
+"mo_ta": "deep click with a glassy ringing tone in space",
+"hang": 1,
+"trong": 124,
+"may_nghe_ra": "deep click with a glassy ringing tone in space"
+},
+"BAT-306": {
+"mo_ta": "sea wave sucking back",
+"hang": 5,
+"trong": 124,
+"may_nghe_ra": "paddling through water"
+},
+"BAT-307": {
+"mo_ta": "falling whistle and a big splash",
+"hang": 1,
+"trong": 124,
+"may_nghe_ra": "falling whistle and a big splash"
+},
+"BAT-308": {
+"mo_ta": "bubbles in water",
+"hang": 3,
+"trong": 124,
+"may_nghe_ra": "fast whoosh and a pop"
+},
+"BAT-309": {
+"mo_ta": "heavy objects crashing down",
+"hang": 3,
+"trong": 124,
+"may_nghe_ra": "explosion with debris falling"
+},
+"BAT-310": {
+"mo_ta": "rocket launching",
+"hang": 8,
+"trong": 124,
+"may_nghe_ra": "storm wind growing stronger and stronger"
+},
+"BAT-311": {
+"mo_ta": "two clocks ticking",
+"hang": 15,
+"trong": 124,
+"may_nghe_ra": "small balls rattling around in a spinning drum"
+},
+"BAT-312": {
+"mo_ta": "robot talking with radio beeps",
+"hang": 4,
+"trong": 124,
+"may_nghe_ra": "satellite signal beeps"
+},
+"BAT-313": {
+"mo_ta": "a child laughing with sparkling chimes",
+"hang": 1,
+"trong": 124,
+"may_nghe_ra": "a child laughing with sparkling chimes"
+},
+"BAT-314": {
+"mo_ta": "water drop plopping into a pond",
+"hang": 1,
+"trong": 124,
+"may_nghe_ra": "water drop plopping into a pond"
+},
+"BAT-315": {
+"mo_ta": "satellite signal beeps",
+"hang": 5,
+"trong": 124,
+"may_nghe_ra": "computer voice with a success chime"
+},
+"BAT-316": {
+"mo_ta": "navigation voice with beeps",
+"hang": 5,
+"trong": 124,
+"may_nghe_ra": "tapping a microphone then a woman speaking"
+},
+"BAT-317": {
+"mo_ta": "ocean waves with a breathing voice",
+"hang": 10,
+"trong": 124,
+"may_nghe_ra": "strong storm wind with objects clattering"
+},
+"BAT-318": {
+"mo_ta": "tiny twinkling bells",
+"hang": 2,
+"trong": 124,
+"may_nghe_ra": "many small footsteps running past with bells"
+},
+"BAT-319": {
+"mo_ta": "train rushing past",
+"hang": 1,
+"trong": 124,
+"may_nghe_ra": "train rushing past"
+},
+"BAT-320": {
+"mo_ta": "glass cups sliding and clinking",
+"hang": 1,
+"trong": 124,
+"may_nghe_ra": "glass cups sliding and clinking"
+},
+"BAT-321": {
+"mo_ta": "an alien voice speaking",
+"hang": 12,
+"trong": 124,
+"may_nghe_ra": "robotic voice repeating the same phrase"
+},
+"BAT-322": {
+"mo_ta": "truck reversing beeps",
+"hang": 1,
+"trong": 124,
+"may_nghe_ra": "truck reversing beeps"
+},
+"BAT-323": {
+"mo_ta": "magic portal and paper sliding out",
+"hang": 8,
+"trong": 124,
+"may_nghe_ra": "glass cups sliding and clinking"
+},
+"BAT-325": {
+"mo_ta": "museum announcement with a chime",
+"hang": 5,
+"trong": 124,
+"may_nghe_ra": "computer voice with a success chime"
+},
+"BAT-326": {
+"mo_ta": "a sliding door closing with a thud",
+"hang": 19,
+"trong": 124,
+"may_nghe_ra": "people eating together with dishes clinking and chatting"
+},
+"BAT-327": {
+"mo_ta": "can opening with bright chimes",
+"hang": 18,
+"trong": 124,
+"may_nghe_ra": "computer voice with a success chime"
+},
+"BAT-328": {
+"mo_ta": "auctioneer speaking and gavel hits",
+"hang": 6,
+"trong": 124,
+"may_nghe_ra": "tapping a microphone then a woman speaking"
+},
+"BAT-329": {
+"mo_ta": "tapping a microphone then a woman speaking",
+"hang": 1,
+"trong": 124,
+"may_nghe_ra": "tapping a microphone then a woman speaking"
+},
+"BAT-330": {
+"mo_ta": "many people reading aloud together",
+"hang": 7,
+"trong": 124,
+"may_nghe_ra": "people talking one after another and whispering"
+},
+"BAT-331": {
+"mo_ta": "small gong ringing",
+"hang": 1,
+"trong": 124,
+"may_nghe_ra": "small gong ringing"
+},
+"BAT-332": {
+"mo_ta": "teeth grinding",
+"hang": 9,
+"trong": 124,
+"may_nghe_ra": "cat purring"
+},
+"BAT-333": {
+"mo_ta": "power going out and a crowd reacting",
+"hang": 4,
+"trong": 124,
+"may_nghe_ra": "people chanting together while rowing a boat"
+},
+"BAT-334": {
+"mo_ta": "electric light bulb buzzing and flickering",
+"hang": 5,
+"trong": 124,
+"may_nghe_ra": "cow mooing with a wooden bell"
+},
+"BAT-335": {
+"mo_ta": "two gentle gong notes",
+"hang": 2,
+"trong": 124,
+"may_nghe_ra": "computer voice with a success chime"
+},
+"BAT-336": {
+"mo_ta": "several people talking politely",
+"hang": 3,
+"trong": 124,
+"may_nghe_ra": "many people reading aloud together"
+},
+"BAT-337": {
+"mo_ta": "magic chimes falling and powering down",
+"hang": 18,
+"trong": 124,
+"may_nghe_ra": "computer voice with a success chime"
+},
+"BAT-338": {
+"mo_ta": "fast whoosh and a pop",
+"hang": 2,
+"trong": 124,
+"may_nghe_ra": "deep click with a glassy ringing tone in space"
+},
+"BAT-339": {
+"mo_ta": "air hissing out and cloth rustling",
+"hang": 1,
+"trong": 124,
+"may_nghe_ra": "air hissing out and cloth rustling"
+},
+"BAT-340": {
+"mo_ta": "sniffling and whimpering",
+"hang": 6,
+"trong": 124,
+"may_nghe_ra": "children humming a melody"
+},
+"BAT-341": {
+"mo_ta": "rain indoors dripping into a metal pot",
+"hang": 2,
+"trong": 124,
+"may_nghe_ra": "satellite signal beeps"
+},
+"BAT-342": {
+"mo_ta": "cloth flapping in the wind",
+"hang": 3,
+"trong": 124,
+"may_nghe_ra": "kite flapping in strong wind"
+},
+"BAT-343": {
+"mo_ta": "bicycle bells and horns in traffic",
+"hang": 14,
+"trong": 124,
+"may_nghe_ra": "machine beeping then a bell ding"
+},
+"BAT-344": {
+"mo_ta": "a child reading and a cat meowing",
+"hang": 1,
+"trong": 124,
+"may_nghe_ra": "a child reading and a cat meowing"
+},
+"BAT-345": {
+"mo_ta": "slapping paper onto a surface",
+"hang": 18,
+"trong": 124,
+"may_nghe_ra": "deep click with a glassy ringing tone in space"
+},
+"BAT-346": {
+"mo_ta": "frog croaking and a voice speaking",
+"hang": 3,
+"trong": 124,
+"may_nghe_ra": "an alien voice speaking"
+},
+"BAT-347": {
+"mo_ta": "poof and a cartoon boing",
+"hang": 3,
+"trong": 124,
+"may_nghe_ra": "error beep and a computer voice"
+},
+"BAT-348": {
+"mo_ta": "evil laughter and coughing",
+"hang": 15,
+"trong": 124,
+"may_nghe_ra": "a person cheering, laughing and clapping"
+},
+"BAT-349": {
+"mo_ta": "people sighing deeply one after another",
+"hang": 33,
+"trong": 124,
+"may_nghe_ra": "an angry crowd shouting together"
+},
+"BAT-350": {
+"mo_ta": "knocking on a door with paper rustling",
+"hang": 2,
+"trong": 124,
+"may_nghe_ra": "three rubber stamp thuds on a desk"
+},
+"BAT-351": {
+"mo_ta": "a person cheering, laughing and clapping",
+"hang": 19,
+"trong": 124,
+"may_nghe_ra": "a child reading and a cat meowing"
 }
 }
