@@ -1,6 +1,6 @@
 # Các tập Bông Đại Tỷ (mùa 1: 1–100, mùa 2: từ 101)
 
-Đã dựng xong **120/200** tập có trong bảng ý tưởng. Mỗi thư mục `tap-xxx/` có `kich-ban.txt` (kịch bản), `phu-de.srt` (phụ đề), `anh-bia.jpg` (ảnh bìa), `seo.json` (tiêu đề, mô tả, từ khóa, hashtag, bình luận ghim).
+Đã dựng xong **200/200** tập có trong bảng ý tưởng. Mỗi thư mục `tap-xxx/` có `kich-ban.txt` (kịch bản), `phu-de.srt` (phụ đề), `anh-bia.jpg` (ảnh bìa), `seo.json` (tiêu đề, mô tả, từ khóa, hashtag, bình luận ghim).
 
 File MP4 không nằm trong repo vì nặng (mỗi tập khoảng 45–60 MB); chủ kênh nhận trực tiếp. Mất thì dựng lại từ kịch bản, xem `xuong/README.md`.
 
@@ -128,83 +128,83 @@ Giọng, nhạc và tiếng mới chỉ được máy kiểm (đo độ to, đ�
 | [118](tap-118/) | Mở Cửa Đầu Tiên, Cả Đàn Vịt Theo Tớ Đi Học! · Bông Đại Tỷ | 2:37 | ✓ |
 | [119](tap-119/) | Muốn Vào Nhà Phải Chọn Ô Có Đèn Đỏ! · Bông Đại Tỷ | 2:32 | ✓ |
 | [120](tap-120/) | Ở Chợ Này, Người Bán Xin Giảm Giá! · Bông Đại Tỷ | 2:35 | ✓ |
-| [121](tap-121/) | Nếu sét nướng bánh mì, mùa giông thành tiệm bánh |  |  |
-| [122](tap-122/) | Diều chỉ bay khi cả đội thổi cùng lúc |  |  |
-| [123](tap-123/) | Sờ con voi nói sai, voi biến thành cái quạt |  |  |
-| [124](tap-124/) | Ngày lễ, đĩa bay xếp hàng gửi xe ngõ tớ |  |  |
-| [125](tap-125/) | Ngủ nướng quá 6 giờ, giường gập đôi |  |  |
-| [126](tap-126/) | Nếu người có ba quả tim như bạch tuộc |  |  |
-| [127](tap-127/) | Mặc áo phản quang, lời trêu bật ngược |  |  |
-| [128](tap-128/) | Đĩa bánh flan lắc, cả nhà rung theo |  |  |
-| [129](tap-129/) | Tiết Sinh, con ếch trong sách nhảy ra |  |  |
-| [130](tap-130/) | Con chuột hamster phát điện cả xóm |  |  |
-| [131](tap-131/) | Nếu cây mọc nhanh như tre, phố thành rừng |  |  |
-| [132](tap-132/) | Gõ sai một chữ, đồ thật đổi theo |  |  |
-| [133](tap-133/) | Ai góp ý, tấm thiệp tặng mẹ đổi hình |  |  |
-| [134](tap-134/) | Vỉa hè phố tớ có làn cao tốc |  |  |
-| [135](tap-135/) | Con tò he tớ nặn đi thi thay tớ |  |  |
-| [136](tap-136/) | Nếu "con nhà người ta" chuyển đến cạnh nhà |  |  |
-| [137](tap-137/) | Hố đen nhà tớ hút mọi thứ trừ bụi |  |  |
-| [138](tap-138/) | Cài lệch một cúc, cả ngày lệch theo |  |  |
-| [139](tap-139/) | Bấm điều hòa 16 độ, phòng thành Bắc Cực |  |  |
-| [140](tap-140/) | Há miệng to bao nhiêu, quán bưng ra bấy nhiêu |  |  |
-| [141](tap-141/) | Nếu hạt gạo to bằng quả bưởi |  |  |
-| [142](tap-142/) | Lau bảng một cái, lớp có tuyết rơi |  |  |
-| [143](tap-143/) | Con ốc sên bò qua, cả nhà chậm như phim |  |  |
-| [144](tap-144/) | App bảo rẽ phải, cả con đường rẽ theo |  |  |
-| [145](tap-145/) | Bùng binh phố tớ là cái mâm xoay |  |  |
-| [146](tap-146/) | Nếu tin nhắn phải đi bộ đến người nhận |  |  |
-| [147](tap-147/) | Dẫn điểm càng nhiều, sân càng nặng |  |  |
-| [148](tap-148/) | Nhìn qua cái ống, cả bầu trời nhỏ lại |  |  |
-| [149](tap-149/) | Nối sao thành hình, đồ rơi xuống thật |  |  |
-| [150](tap-150/) | Đội mũ lưỡi trai, che nắng cả phố |  |  |
-| [151](tap-151/) | Nếu tiếng Việt mất hết dấu thì sao? |  |  |
-| [152](tap-152/) | Ông đeo kính lão, chữ to tràn nhà |  |  |
-| [153](tap-153/) | Cuối năm, ngăn bàn trả đồ 10 năm trước |  |  |
-| [154](tap-154/) | Món chín tự hô tên, bánh xèo to như sấm |  |  |
-| [155](tap-155/) | Mèo ngồi vào hộp, hộp to bằng nhà |  |  |
-| [156](tap-156/) | Nếu giờ ra chơi dài bằng giờ học |  |  |
-| [157](tap-157/) | Bấm máy tính, cam rơi đầy phòng |  |  |
-| [158](tap-158/) | Hàng rong rao đến đâu, đồ rơi đến đó |  |  |
-| [159](tap-159/) | Ném vòng, vòng chỉ bám đồ đang quay |  |  |
-| [160](tap-160/) | Nói khắc nhập, cả phố nối thành dây |  |  |
-| [161](tap-161/) | Nếu ngáp lây sang cả cánh cửa |  |  |
-| [162](tap-162/) | Mẹ khuấy nồi, cả thiên hà quay theo |  |  |
-| [163](tap-163/) | Đồng phục in nhầm cỡ, trùm cả trường |  |  |
-| [164](tap-164/) | Quả dưa chỉ mở khi gõ đúng nhịp |  |  |
-| [165](tap-165/) | Kéo rèm đến đâu, phố sáng đến đó |  |  |
-| [166](tap-166/) | Nếu mưa rơi ngược lên trời |  |  |
-| [167](tap-167/) | Hàng thể dục co lại như lò xo |  |  |
-| [168](tap-168/) | Con chó vẫy đuôi, mát cả nhà |  |  |
-| [169](tap-169/) | Đeo tai nghe chống ồn, em tớ biến mất |  |  |
-| [170](tap-170/) | Ổ gà trên đường có gà thật |  |  |
-| [171](tap-171/) | Nếu muỗi to bằng con gà |  |  |
-| [172](tap-172/) | Quả cầu bay về ai cười to nhất |  |  |
-| [173](tap-173/) | Thổi một hơi, nhà rơm bay mất |  |  |
-| [174](tap-174/) | Thả viên đá, thiên thạch băng rơi xuống ngõ |  |  |
-| [175](tap-175/) | Ngày của Cha, bố lắp tủ thành ô tô |  |  |
-| [176](tap-176/) | Nếu một phút có 100 giây thì sao? |  |  |
-| [177](tap-177/) | Đeo khẩu trang, mùi hiện thành chữ |  |  |
-| [178](tap-178/) | Hút ngụm trà sữa, cả quán mất màu |  |  |
-| [179](tap-179/) | Bóng phải chạm đủ người mới được ghi bàn |  |  |
-| [180](tap-180/) | Cây phượng trường tớ bị trừ điểm thi đua |  |  |
-| [181](tap-181/) | Nếu con người có đuôi |  |  |
-| [182](tap-182/) | Gà ấp quả bóng, nở ra bóng con |  |  |
-| [183](tap-183/) | Gương nhà tớ chậm 5 giây |  |  |
-| [184](tap-184/) | Nói bật quạt, loa bật quả lạc |  |  |
-| [185](tap-185/) | Tưới nhầm nước, cây đa bay lên trời |  |  |
-| [186](tap-186/) | Nếu bầu trời có hai Mặt Trời |  |  |
-| [187](tap-187/) | Cột đèn đi theo tớ về nhà |  |  |
-| [188](tap-188/) | Sân trường tớ có đèn giao thông |  |  |
-| [189](tap-189/) | Ai dậy sớm nhất, mặt trời mọc ở nhà người đó |  |  |
-| [190](tap-190/) | Mặc áo mưa, tiếng ồn trượt khỏi người |  |  |
-| [191](tap-191/) | Nếu cầu vồng đi được |  |  |
-| [192](tap-192/) | Mèo ngủ chỗ nào, chỗ đó thành buổi tối |  |  |
-| [193](tap-193/) | Đồng hồ nhắc đứng dậy, cả phố đứng lên |  |  |
-| [194](tap-194/) | Bánh gối thành cái gối thật |  |  |
-| [195](tap-195/) | Bóc vạch kẻ đường như bóc băng dính |  |  |
-| [196](tap-196/) | Nếu ông bà đi học cùng lớp tớ |  |  |
-| [197](tap-197/) | Ăn được quan, bê không nổi |  |  |
-| [198](tap-198/) | Mưa rào, đồ nhà tớ tự leo lên cao |  |  |
-| [199](tap-199/) | Chạy bộ trên vành đai Sao Thổ |  |  |
-| [200](tap-200/) | Nếu đường phố là cầu trượt |  |  |
+| [121](tap-121/) | Nếu Ông Bà Đi Học Cùng Lớp Tớ Thì Sao? · Bông Đại Tỷ | 2:31 | ✓ |
+| [122](tap-122/) | Diều Chỉ Bay Khi Cả Đội Thổi Cùng Lúc! · Bông Đại Tỷ | 2:32 | ✓ |
+| [123](tap-123/) | Sờ Voi Nói Sai, Voi Biến Thành Cái Quạt! · Bông Đại Tỷ | 2:31 | ✓ |
+| [124](tap-124/) | Đĩa Bay Xếp Hàng Gửi Xe Ngõ Nhà Tớ! · Bông Đại Tỷ | 2:30 | ✓ |
+| [125](tap-125/) | Ngủ Nướng Quá 6 Giờ, Giường Gập Đôi! · Bông Đại Tỷ | 2:31 | ✓ |
+| [126](tap-126/) | Nếu Bạn Có Ba Quả Tim Như Bạch Tuộc? · Bông Đại Tỷ | 2:34 | ✓ |
+| [127](tap-127/) | Mặc Áo Này, Ai Trêu Tớ Là Dội Ngược! · Bông Đại Tỷ | 2:32 | ✓ |
+| [128](tap-128/) | Đĩa Bánh Flan Lắc, Cả Nhà Tớ Lắc Theo! · Bông Đại Tỷ | 2:30 | ✓ |
+| [129](tap-129/) | Con Ếch Trong Sách Sinh Học Nhảy Ra Lớp! · Bông Đại Tỷ | 2:31 | ✓ |
+| [130](tap-130/) | Chuột Hamster Phát Điện Cho Cả Xóm! · Bông Đại Tỷ | 2:32 | ✓ |
+| [131](tap-131/) | Nếu Cây Mọc Nhanh Như Tre, Phố Tớ Thành Rừng? · Bông Đại Tỷ | 2:30 | ✓ |
+| [132](tap-132/) | Bố Tớ Mua Sofa 99 Nghìn, Giao Tới Bé Tí! · Bông Đại Tỷ | 2:31 | ✓ |
+| [133](tap-133/) | Cá Chép Ông Táo Chìm Nghỉm Vì Nhà Tớ! · Bông Đại Tỷ | 2:33 | ✓ |
+| [134](tap-134/) | Vỉa Hè Phố Tớ Có Làn Cao Tốc! · Bông Đại Tỷ | 2:34 | ✓ |
+| [135](tap-135/) | Tò He Đi Thi Thay Tớ, Được 1024 Giấy Khen! · Bông Đại Tỷ | 2:30 | ✓ |
+| [136](tap-136/) | Nếu "Con Nhà Người Ta" Dọn Đến Cạnh Nhà? · Bông Đại Tỷ | 2:30 | ✓ |
+| [137](tap-137/) | Hố Đen Nhà Tớ Hút Mọi Thứ, Trừ Bụi! · Bông Đại Tỷ | 2:36 | ✓ |
+| [138](tap-138/) | Cài Lệch Một Cúc, Cả Ngày Lệch Theo! · Bông Đại Tỷ | 2:30 | ✓ |
+| [139](tap-139/) | Giao Thừa, Năm Cũ Ngồi Lì Không Chịu Đi! · Bông Đại Tỷ | 2:32 | ✓ |
+| [140](tap-140/) | Mùng Một, Chúc Câu Nào Thành Thật Câu Đó! · Bông Đại Tỷ | 2:30 | ✓ |
+| [141](tap-141/) | Nếu Tin Nhắn Phải Đi Bộ Đến Người Nhận? · Bông Đại Tỷ | 2:34 | ✓ |
+| [142](tap-142/) | Ổ Gà Trên Đường Phố Tớ Có Gà Thật! · Bông Đại Tỷ | 2:32 | ✓ |
+| [143](tap-143/) | Nhìn Vào Mắt Cá Vàng Là Quên Hết! · Bông Đại Tỷ | 2:30 | ✓ |
+| [144](tap-144/) | App Bảo Rẽ Phải, Cả Con Đường Rẽ Theo! · Bông Đại Tỷ | 2:33 | ✓ |
+| [145](tap-145/) | Bùng Binh Phố Tớ Là Cái Mâm Xoay! · Bông Đại Tỷ | 2:30 | ✓ |
+| [146](tap-146/) | Nếu Hạt Gạo To Bằng Quả Bưởi Thì Sao? · Bông Đại Tỷ | 2:30 | ✓ |
+| [147](tap-147/) | Dẫn Điểm Càng Nhiều, Sân Càng Nặng! · Bông Đại Tỷ | 2:35 | ✓ |
+| [148](tap-148/) | Nhìn Qua Cái Ống, Cả Bầu Trời Nhỏ Lại! · Bông Đại Tỷ | 2:31 | ✓ |
+| [149](tap-149/) | Nối Sao Thành Hình Gì, Rơi Xuống Hình Đó! · Bông Đại Tỷ | 2:30 | ✓ |
+| [150](tap-150/) | Lau Bảng Một Cái, Lớp Tớ Có Tuyết Rơi! · Bông Đại Tỷ | 2:33 | ✓ |
+| [151](tap-151/) | Nếu Tiếng Việt Mất Hết Dấu Thì Sao? · Bông Đại Tỷ | 2:33 | ✓ |
+| [152](tap-152/) | Ông Đeo Kính Lão, Chữ To Tràn Cả Nhà! · Bông Đại Tỷ | 2:32 | ✓ |
+| [153](tap-153/) | Bàn Cuối Lớp Tớ Cách Bảng Hai Cây Số! · Bông Đại Tỷ | 2:31 | ✓ |
+| [154](tap-154/) | Món Nào Chín Là Tự Hô To Tên Mình! · Bông Đại Tỷ | 2:30 | ✓ |
+| [155](tap-155/) | Mèo Ngồi Vào Hộp, Hộp To Bằng Cái Nhà! · Bông Đại Tỷ | 2:34 | ✓ |
+| [156](tap-156/) | Nếu Giờ Ra Chơi Dài Bằng Giờ Học Thì Sao? · Bông Đại Tỷ | 2:30 | ✓ |
+| [157](tap-157/) | Bấm Máy Tính, Cam Rơi Đầy Phòng! · Bông Đại Tỷ | 2:30 | ✓ |
+| [158](tap-158/) | Tiếng Rao Tới Đâu, Đồ Rơi Tới Đó! · Bông Đại Tỷ | 2:31 | ✓ |
+| [159](tap-159/) | Ném Vòng, Chỉ Bám Vào Đồ Đang Quay! · Bông Đại Tỷ | 2:32 | ✓ |
+| [160](tap-160/) | Nói "Khắc Nhập", Cả Phố Dính Thành Dây! · Bông Đại Tỷ | 2:31 | ✓ |
+| [161](tap-161/) | Nếu Ngáp Lây Sang Cả Cánh Cửa Thì Sao? · Bông Đại Tỷ | 2:30 | ✓ |
+| [162](tap-162/) | Mẹ Khuấy Nồi Canh, Cả Thiên Hà Quay Theo! · Bông Đại Tỷ | 2:34 | ✓ |
+| [163](tap-163/) | Bấm Điều Hòa 16 Độ, Phòng Thành Nam Cực! · Bông Đại Tỷ | 2:32 | ✓ |
+| [164](tap-164/) | Quả Dưa Hấu Khó Tính Chỉ Mở Khi Gõ Đúng Nhịp! · Bông Đại Tỷ | 2:32 | ✓ |
+| [165](tap-165/) | Kéo Rèm Tới Đâu, Trời Sáng Tới Đó! · Bông Đại Tỷ | 2:31 | ✓ |
+| [166](tap-166/) | Nếu Mưa Rơi Ngược Từ Đất Lên Trời? · Bông Đại Tỷ | 2:30 | ✓ |
+| [167](tap-167/) | Há Miệng To Bao Nhiêu, Quán Bưng Ra Bấy Nhiêu! · Bông Đại Tỷ | 2:34 | ✓ |
+| [168](tap-168/) | Chó Vẫy Đuôi, Mát Cả Nhà! · Bông Đại Tỷ | 2:30 | ✓ |
+| [169](tap-169/) | Đeo Tai Nghe Chống Ồn, Em Tớ Biến Mất! · Bông Đại Tỷ | 2:33 | ✓ |
+| [170](tap-170/) | Ai Góp Ý Là Tấm Thiệp 8/3 Biến Hình! · Bông Đại Tỷ | 2:30 | ✓ |
+| [171](tap-171/) | Nếu Con Muỗi To Bằng Con Gà Thì Sao? · Bông Đại Tỷ | 2:37 | ✓ |
+| [172](tap-172/) | Quả Cầu Chỉ Bay Về Người Cười To Nhất! · Bông Đại Tỷ | 2:30 | ✓ |
+| [173](tap-173/) | Thổi Một Hơi, Nhà Rơm Bay Mất! · Bông Đại Tỷ | 2:33 | ✓ |
+| [174](tap-174/) | Thả Viên Đá, Thiên Thạch Rơi Xuống Ngõ! · Bông Đại Tỷ | 2:38 | ✓ |
+| [175](tap-175/) | Bố Lắp Tủ Theo Hướng Dẫn, Ra Cái Ô Tô! · Bông Đại Tỷ | 2:39 | ✓ |
+| [176](tap-176/) | Nếu Cả Nhà Ngủ Đông Như Gấu Thì Sao? · Bông Đại Tỷ | 2:30 | ✓ |
+| [177](tap-177/) | Đeo Khẩu Trang Này, Mùi Hiện Thành Chữ! · Bông Đại Tỷ | 2:30 | ✓ |
+| [178](tap-178/) | Hút Một Ngụm Trà Sữa, Cả Quán Mất Màu! · Bông Đại Tỷ | 2:30 | ✓ |
+| [179](tap-179/) | Bóng Phải Chạm Đủ Cả Trường Mới Được Ghi Bàn! · Bông Đại Tỷ | 2:30 | ✓ |
+| [180](tap-180/) | Cây Gạo Trường Tớ Bị Trừ Điểm Thi Đua! · Bông Đại Tỷ | 2:33 | ✓ |
+| [181](tap-181/) | Nếu Con Người Có Đuôi Thì Sao? · Bông Đại Tỷ | 2:30 | ✓ |
+| [182](tap-182/) | Gà Nhà Tớ Ấp Quả Bóng, Nở Ra Bóng Con! · Bông Đại Tỷ | 2:34 | ✓ |
+| [183](tap-183/) | Gương Nhà Tớ Soi Chậm 5 Giây! · Bông Đại Tỷ | 2:33 | ✓ |
+| [184](tap-184/) | Bật Chế Độ Máy Bay, Nhà Tớ Cất Cánh! · Bông Đại Tỷ | 2:31 | ✓ |
+| [185](tap-185/) | Tưới Nhầm Nước Rửa Bát, Cây Đa Bay Lên Trời! · Bông Đại Tỷ | 2:35 | ✓ |
+| [186](tap-186/) | Nếu Trái Đất Có Hai Mặt Trời Thì Sao? · Bông Đại Tỷ | 2:31 | ✓ |
+| [187](tap-187/) | Cột Đèn Đường Đi Theo Tớ Về Nhà! · Bông Đại Tỷ | 2:33 | ✓ |
+| [188](tap-188/) | Sân Trường Tớ Có Đèn Giao Thông! · Bông Đại Tỷ | 2:34 | ✓ |
+| [189](tap-189/) | Ai Dậy Sớm Nhất, Mặt Trời Mọc Ở Nhà Người Đó! · Bông Đại Tỷ | 2:31 | ✓ |
+| [190](tap-190/) | Xỏ Nhầm Dép Mẹ, Tớ Phải Sống Một Ngày Của Mẹ! · Bông Đại Tỷ | 2:34 | ✓ |
+| [191](tap-191/) | Nếu Cầu Vồng Là Cây Cầu Đi Được? · Bông Đại Tỷ | 2:32 | ✓ |
+| [192](tap-192/) | Mèo Ngủ Ở Đâu, Chỗ Đó Thành Buổi Tối! · Bông Đại Tỷ | 2:35 | ✓ |
+| [193](tap-193/) | Đồng Hồ Kêu "Đứng Dậy!", Cả Phố Đứng Dậy! · Bông Đại Tỷ | 2:31 | ✓ |
+| [194](tap-194/) | Gọi Bánh Gối, Quán Bưng Ra Cái Gối Thật! · Bông Đại Tỷ | 2:34 | ✓ |
+| [195](tap-195/) | Bi Bóc Vạch Kẻ Đường Như Bóc Băng Dính! · Bông Đại Tỷ | 2:30 | ✓ |
+| [196](tap-196/) | Nếu Tia Sét Nướng Được Bánh Mì Thì Sao? · Bông Đại Tỷ | 2:33 | ✓ |
+| [197](tap-197/) | Ăn Được Quan Mà Bê Không Nổi! · Bông Đại Tỷ | 2:30 | ✓ |
+| [198](tap-198/) | Mưa Rào, Đồ Đạc Nhà Tớ Tự Trèo Lên Cao! · Bông Đại Tỷ | 2:32 | ✓ |
+| [199](tap-199/) | Chạy Bộ Trên Vành Đai Sao Thổ! · Bông Đại Tỷ | 2:30 | ✓ |
+| [200](tap-200/) | Nếu Cả Thành Phố Là Cầu Trượt Thì Sao? · Bông Đại Tỷ | 2:30 | ✓ |
