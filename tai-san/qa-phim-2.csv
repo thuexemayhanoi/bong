@@ -1,0 +1,1283 @@
+﻿ma,nhom,ten,phim,dot,diem,trang_thai,tep,ghi_chu
+BAT-217,Tiếng động,Nền phường giờ làm việc,chung,1,8,CHỜ NGƯỜI NGHE,am/tep/BAT-217.ogg,"điểm máy; máy nghe xếp hạng 3/11; 20.0 giây, -27.0 LUFS, nối vòng"
+BAT-218,Tiếng động,Nền họp tổ dân phố,chung,1,8,CHỜ NGƯỜI NGHE,am/tep/BAT-218.ogg,"điểm máy; máy nghe xếp hạng 1/11; 20.0 giây, -27.0 LUFS, nối vòng"
+BAT-219,Tiếng động,Nền đám đông bàn tán,chung,1,8,CHỜ NGƯỜI NGHE,am/tep/BAT-219.ogg,"điểm máy; máy nghe xếp hạng 1/11; 20.0 giây, -27.0 LUFS, nối vòng"
+BAT-220,Tiếng động,Nền bờ sông,chung,3,8,CHỜ NGƯỜI NGHE,am/tep/BAT-220.ogg,"điểm máy; máy nghe xếp hạng 1/11; 20.0 giây, -27.0 LUFS, nối vòng"
+BAT-221,Tiếng động,Nền bãi biển,chung,2,8,CHỜ NGƯỜI NGHE,am/tep/BAT-221.ogg,"điểm máy; máy nghe xếp hạng 1/11; 20.0 giây, -27.0 LUFS, nối vòng"
+BAT-222,Tiếng động,Nền cánh đồng gió,chung,2,8,CHỜ NGƯỜI NGHE,am/tep/BAT-222.ogg,"điểm máy; máy nghe xếp hạng 1/11; 20.0 giây, -27.0 LUFS, nối vòng"
+BAT-223,Tiếng động,Nền thành phố từ trên cao,chung,2,8,CHỜ NGƯỜI NGHE,am/tep/BAT-223.ogg,"điểm máy; máy nghe xếp hạng 2/11; 20.0 giây, -27.0 LUFS, nối vòng"
+BAT-224,Tiếng động,Nền hội làng đông,chung,3,8,CHỜ NGƯỜI NGHE,am/tep/BAT-224.ogg,"điểm máy; máy nghe xếp hạng 2/11; 20.0 giây, -27.0 LUFS, nối vòng"
+BAT-225,Tiếng động,Đám đông ồ ngạc nhiên,chung,1,7.5,CHỜ NGƯỜI NGHE,am/tep/BAT-225.ogg,"điểm máy; máy nghe xếp hạng 7/124; 3.2 giây, -16.0 LUFS"
+BAT-226,Tiếng động,Đám đông thở phào,chung,1,8,CHỜ NGƯỜI NGHE,am/tep/BAT-226.ogg,"điểm máy; máy nghe xếp hạng 4/124; 3.3 giây, -16.0 LUFS"
+BAT-227,Tiếng động,Tiếng leo thang ba nấc,chung,1,8,CHỜ NGƯỜI NGHE,am/tep/BAT-227.ogg,"điểm máy; máy nghe xếp hạng 3/124; 3.2 giây, -17.1 LUFS"
+BAT-228,Tiếng động,Tiếng sang chương,chung,1,8,CHỜ NGƯỜI NGHE,am/tep/BAT-228.ogg,"điểm máy; máy nghe xếp hạng 1/124; 3.9 giây, -16.0 LUFS"
+BAT-229,Tiếng động,Tiếng in hóa đơn rẹt rẹt,51,4,7.5,CHỜ NGƯỜI NGHE,am/tep/BAT-229.ogg,"điểm máy; máy nghe xếp hạng 8/124; 2.7 giây, -16.0 LUFS"
+BAT-230,Tiếng động,Tiếng đồ vật đồng thanh phản đối,51,4,7.5,CHỜ NGƯỜI NGHE,am/tep/BAT-230.ogg,"điểm máy; máy nghe xếp hạng 9/124; 3.8 giây, -16.0 LUFS"
+BAT-231,Tiếng động,Tiếng cả phố phanh khựng,52,3,8,CHỜ NGƯỜI NGHE,am/tep/BAT-231.ogg,"điểm máy; máy nghe xếp hạng 5/124; 3.5 giây, -16.0 LUFS"
+BAT-232,Tiếng động,Tiếng chợ mấp máy không ra lời,52,3,7,CHỜ NGƯỜI NGHE,am/tep/BAT-232.ogg,"điểm máy; máy nghe xếp hạng 11/124; 3.53 giây, -16.0 LUFS"
+BAT-233,Tiếng động,Tiếng dấu cộp ba cỡ,53,2,8,CHỜ NGƯỜI NGHE,am/tep/BAT-233.ogg,"điểm máy; máy nghe xếp hạng 2/124; 2.7 giây, -16.9 LUFS"
+BAT-234,Tiếng động,Tiếng hàng người đọc truyện,53,2,8,CHỜ NGƯỜI NGHE,am/tep/BAT-234.ogg,"điểm máy; máy nghe xếp hạng 1/124; 5.2 giây, -16.0 LUFS"
+BAT-235,Tiếng động,Tiếng mở hộp ngày,54,3,8,CHỜ NGƯỜI NGHE,am/tep/BAT-235.ogg,"điểm máy; máy nghe xếp hạng 1/124; 3.8 giây, -16.0 LUFS"
+BAT-236,Tiếng động,Tiếng gác xép oằn xuống,54,3,8,CHỜ NGƯỜI NGHE,am/tep/BAT-236.ogg,"điểm máy; máy nghe xếp hạng 2/124; 3.7 giây, -16.0 LUFS"
+BAT-237,Tiếng động,Tiếng bóng thì thào,55,3,7.5,CHỜ NGƯỜI NGHE,am/tep/BAT-237.ogg,"điểm máy; máy nghe xếp hạng 7/124; 4.4 giây, -16.0 LUFS"
+BAT-238,Tiếng động,Tiếng dây chun bật đất,55,3,8,CHỜ NGƯỜI NGHE,am/tep/BAT-238.ogg,"điểm máy; máy nghe xếp hạng 3/124; 2.2 giây, -16.0 LUFS"
+BAT-239,Tiếng động,Tiếng bút đỏ gạch roẹt,56,3,7.5,CHỜ NGƯỜI NGHE,am/tep/BAT-239.ogg,"điểm máy; máy nghe xếp hạng 8/124; 1.5 giây, -16.0 LUFS"
+BAT-240,Tiếng động,Tiếng tờ đề vỗ cánh,56,3,7.5,CHỜ NGƯỜI NGHE,am/tep/BAT-240.ogg,"điểm máy; máy nghe xếp hạng 8/124; 3.2 giây, -16.4 LUFS"
+BAT-241,Tiếng động,Tiếng đông cứng cạch,57,4,8,CHỜ NGƯỜI NGHE,am/tep/BAT-241.ogg,"điểm máy; máy nghe xếp hạng 4/124; 2.7 giây, -18.0 LUFS"
+BAT-242,Tiếng động,Tiếng tan băng lách tách,57,4,8,CHỜ NGƯỜI NGHE,am/tep/BAT-242.ogg,"điểm máy; máy nghe xếp hạng 1/124; 3.4 giây, -16.7 LUFS"
+BAT-243,Tiếng động,Tiếng thùng thăm quay,58,4,7,CHỜ NGƯỜI NGHE,am/tep/BAT-243.ogg,"điểm máy; máy nghe xếp hạng 18/124; 4.0 giây, -16.0 LUFS"
+BAT-244,Tiếng động,Tiếng cả phố đọc thơ,58,4,8,CHỜ NGƯỜI NGHE,am/tep/BAT-244.ogg,"điểm máy; máy nghe xếp hạng 3/124; 4.04 giây, -16.0 LUFS"
+BAT-245,Tiếng động,Tiếng máy đo thật lòng,59,3,8,CHỜ NGƯỜI NGHE,am/tep/BAT-245.ogg,"điểm máy; máy nghe xếp hạng 1/124; 3.1 giây, -16.0 LUFS"
+BAT-246,Tiếng động,Tiếng bảng nổ tung,59,3,8,CHỜ NGƯỜI NGHE,am/tep/BAT-246.ogg,"điểm máy; máy nghe xếp hạng 4/124; 3.6 giây, -16.0 LUFS"
+BAT-247,Tiếng động,Tiếng máy in phiếu,60,2,7.5,CHỜ NGƯỜI NGHE,am/tep/BAT-247.ogg,"điểm máy; máy nghe xếp hạng 8/124; 3.0 giây, -16.0 LUFS"
+BAT-248,Tiếng động,Tiếng máy khen đều đều,60,2,7.5,CHỜ NGƯỜI NGHE,am/tep/BAT-248.ogg,"điểm máy; máy nghe xếp hạng 10/124; 5.0 giây, -16.0 LUFS"
+BAT-249,Tiếng động,Tiếng chuông Đồng Hồ Ngõ,61,3,8,CHỜ NGƯỜI NGHE,am/tep/BAT-249.ogg,"điểm máy; máy nghe xếp hạng 1/124; 8.0 giây, -16.0 LUFS"
+BAT-250,Tiếng động,Tiếng nhà trượt ầm ì,61,3,8,CHỜ NGƯỜI NGHE,am/tep/BAT-250.ogg,"điểm máy; máy nghe xếp hạng 3/124; 4.6 giây, -16.4 LUFS"
+BAT-251,Tiếng động,Tiếng loa gọi số cho ma,62,1,8,CHỜ NGƯỜI NGHE,am/tep/BAT-251.ogg,"điểm máy; máy nghe xếp hạng 4/124; 5.8 giây, -16.0 LUFS"
+BAT-252,Tiếng động,Tiếng ma thì thầm lịch sự,62,1,7.5,CHỜ NGƯỜI NGHE,am/tep/BAT-252.ogg,"điểm máy; máy nghe xếp hạng 9/124; 4.5 giây, -16.5 LUFS"
+BAT-253,Tiếng động,Tiếng mèo ma rừ rừ,62,1,8,CHỜ NGƯỜI NGHE,am/tep/BAT-253.ogg,"điểm máy; máy nghe xếp hạng 1/124; 5.4 giây, -16.0 LUFS"
+BAT-254,Tiếng động,Tiếng biển đèn bật tạch,63,3,7,CHỜ NGƯỜI NGHE,am/tep/BAT-254.ogg,"điểm máy; máy nghe xếp hạng 13/124; 3.0 giây, -16.0 LUFS"
+BAT-255,Tiếng động,Tiếng cá quẫy tràn phố,63,3,8,CHỜ NGƯỜI NGHE,am/tep/BAT-255.ogg,"điểm máy; máy nghe xếp hạng 1/124; 3.6 giây, -16.0 LUFS"
+BAT-256,Tiếng động,Tiếng ngõ trôi nước vỗ gạch,64,3,8,CHỜ NGƯỜI NGHE,am/tep/BAT-256.ogg,"điểm máy; máy nghe xếp hạng 3/124; 4.9 giây, -16.0 LUFS"
+BAT-257,Tiếng động,Tiếng cả ngõ chào theo nhịp chèo,64,3,7.5,CHỜ NGƯỜI NGHE,am/tep/BAT-257.ogg,"điểm máy; máy nghe xếp hạng 9/124; 4.6 giây, -16.0 LUFS"
+BAT-258,Tiếng động,Tiếng bão đồ vật,65,2,8,CHỜ NGƯỜI NGHE,am/tep/BAT-258.ogg,"điểm máy; máy nghe xếp hạng 2/124; 5.2 giây, -16.0 LUFS"
+BAT-259,Tiếng động,Tiếng hát cũ qua đài rè,65,2,8,CHỜ NGƯỜI NGHE,am/tep/BAT-259.ogg,"điểm máy; máy nghe xếp hạng 1/124; 6.0 giây, -16.0 LUFS"
+BAT-260,Tiếng động,Tiếng diễn thuyết toàn meo,66,2,7,CHỜ NGƯỜI NGHE,am/tep/BAT-260.ogg,"điểm máy; máy nghe xếp hạng 13/124; 6.4 giây, -16.0 LUFS"
+BAT-261,Tiếng động,Tiếng cả phố ngáy đồng loạt,66,2,7,CHỜ NGƯỜI NGHE,am/tep/BAT-261.ogg,"điểm máy; máy nghe xếp hạng 11/124; 6.4 giây, -16.0 LUFS"
+BAT-262,Tiếng động,Tiếng hít hà phóng to,67,4,7,CHỜ NGƯỜI NGHE,am/tep/BAT-262.ogg,"điểm máy; máy nghe xếp hạng 11/124; 3.6 giây, -16.0 LUFS"
+BAT-263,Tiếng động,Tiếng mùi lướt qua,67,4,7,CHỜ NGƯỜI NGHE,am/tep/BAT-263.ogg,"điểm máy; máy nghe xếp hạng 19/124; 3.35 giây, -16.0 LUFS"
+BAT-264,Tiếng động,Tiếng gà hô khẩu hiệu,68,3,8,CHỜ NGƯỜI NGHE,am/tep/BAT-264.ogg,"điểm máy; máy nghe xếp hạng 1/124; 4.9 giây, -16.5 LUFS"
+BAT-265,Tiếng động,Tiếng trâu gật gù đồng ý,68,3,7.5,CHỜ NGƯỜI NGHE,am/tep/BAT-265.ogg,"điểm máy; máy nghe xếp hạng 9/124; 5.6 giây, -16.0 LUFS"
+BAT-266,Tiếng động,Tiếng triệu bước chân kiến,69,3,8,CHỜ NGƯỜI NGHE,am/tep/BAT-266.ogg,"điểm máy; máy nghe xếp hạng 4/124; 4.0 giây, -16.0 LUFS"
+BAT-267,Tiếng động,Tiếng kiến đồng thanh,69,3,8,CHỜ NGƯỜI NGHE,am/tep/BAT-267.ogg,"điểm máy; máy nghe xếp hạng 1/124; 2.2 giây, -16.0 LUFS"
+BAT-268,Tiếng động,Tiếng tổ ong làm việc,70,3,7.5,CHỜ NGƯỜI NGHE,am/tep/BAT-268.ogg,"điểm máy; máy nghe xếp hạng 9/11; 20.0 giây, -25.0 LUFS, nối vòng"
+BAT-269,Tiếng động,Tiếng còi vào ca của ong,70,3,8,CHỜ NGƯỜI NGHE,am/tep/BAT-269.ogg,"điểm máy; máy nghe xếp hạng 5/124; 4.5 giây, -16.0 LUFS"
+BAT-270,Tiếng động,Tiếng bình luận đổ rác VÀOOO,71,3,8,CHỜ NGƯỜI NGHE,am/tep/BAT-270.ogg,"điểm máy; máy nghe xếp hạng 1/124; 4.6 giây, -17.2 LUFS"
+BAT-271,Tiếng động,Tiếng khán giả ngõ ồ lên,71,3,7,CHỜ NGƯỜI NGHE,am/tep/BAT-271.ogg,"điểm máy; máy nghe xếp hạng 14/124; 3.9 giây, -16.0 LUFS"
+BAT-272,Tiếng động,Tiếng cài đặt xong,72,3,8,CHỜ NGƯỜI NGHE,am/tep/BAT-272.ogg,"điểm máy; máy nghe xếp hạng 3/124; 3.1 giây, -16.6 LUFS"
+BAT-273,Tiếng động,Tiếng báo hết bộ nhớ,72,3,8,CHỜ NGƯỜI NGHE,am/tep/BAT-273.ogg,"điểm máy; máy nghe xếp hạng 2/124; 4.4 giây, -16.0 LUFS"
+BAT-274,Tiếng động,Tiếng sóng lên từng vạch,73,4,8,CHỜ NGƯỜI NGHE,am/tep/BAT-274.ogg,"điểm máy; máy nghe xếp hạng 5/124; 2.8 giây, -16.0 LUFS"
+BAT-275,Tiếng động,Tiếng ghế lăn hàng loạt,73,4,7,CHỜ NGƯỜI NGHE,am/tep/BAT-275.ogg,"điểm máy; máy nghe xếp hạng 11/124; 3.91 giây, -16.0 LUFS"
+BAT-276,Tiếng động,Tiếng tin nhắn rúc rích,74,2,8,CHỜ NGƯỜI NGHE,am/tep/BAT-276.ogg,"điểm máy; máy nghe xếp hạng 2/124; 2.4 giây, -16.0 LUFS"
+BAT-277,Tiếng động,Tiếng đàn tin chạy trong ngõ,74,2,7,CHỜ NGƯỜI NGHE,am/tep/BAT-277.ogg,"điểm máy; máy nghe xếp hạng 14/124; 3.4 giây, -18.0 LUFS"
+BAT-278,Tiếng động,Tiếng khóa xiêu lòng,75,4,7.5,CHỜ NGƯỜI NGHE,am/tep/BAT-278.ogg,"điểm máy; máy nghe xếp hạng 10/124; 2.6 giây, -16.6 LUFS"
+BAT-279,Tiếng động,Tiếng khóa kẹt hậm hực,75,4,7.5,CHỜ NGƯỜI NGHE,am/tep/BAT-279.ogg,"điểm máy; máy nghe xếp hạng 9/124; 2.8 giây, -16.0 LUFS"
+BAT-280,Tiếng động,Tiếng đẽo gỗ cộc cộc,76,2,8,CHỜ NGƯỜI NGHE,am/tep/BAT-280.ogg,"điểm máy; máy nghe xếp hạng 3/124; 3.95 giây, -17.1 LUFS"
+BAT-281,Tiếng động,Tiếng diều phần phật,76,2,8,CHỜ NGƯỜI NGHE,am/tep/BAT-281.ogg,"điểm máy; máy nghe xếp hạng 5/124; 4.0 giây, -16.0 LUFS"
+BAT-282,Tiếng động,Tiếng đồ phồng phụt,77,3,8,CHỜ NGƯỜI NGHE,am/tep/BAT-282.ogg,"điểm máy; máy nghe xếp hạng 4/124; 2.7 giây, -17.2 LUFS"
+BAT-283,Tiếng động,Tiếng xì hơi co lại,77,3,7.5,CHỜ NGƯỜI NGHE,am/tep/BAT-283.ogg,"điểm máy; máy nghe xếp hạng 7/124; 2.6 giây, -16.0 LUFS"
+BAT-284,Tiếng động,Tiếng đồng dao ngân nga không lời,78,3,8,CHỜ NGƯỜI NGHE,am/tep/BAT-284.ogg,"điểm máy; máy nghe xếp hạng 5/124; 6.2 giây, -16.0 LUFS"
+BAT-285,Tiếng động,Tiếng hàng người đứt phựt,78,3,7.5,CHỜ NGƯỜI NGHE,am/tep/BAT-285.ogg,"điểm máy; máy nghe xếp hạng 6/124; 3.3 giây, -16.0 LUFS"
+BAT-286,Tiếng động,Tiếng sàng thóc,79,4,7,CHỜ NGƯỜI NGHE,am/tep/BAT-286.ogg,"điểm máy; máy nghe xếp hạng 16/124; 3.9 giây, -16.0 LUFS"
+BAT-287,Tiếng động,Tiếng giọng nói lẫn người,79,4,8,CHỜ NGƯỜI NGHE,am/tep/BAT-287.ogg,"điểm máy; máy nghe xếp hạng 2/124; 3.7 giây, -16.0 LUFS"
+BAT-288,Tiếng động,Tiếng cọc rào mọc phập phập,80,4,7.5,CHỜ NGƯỜI NGHE,am/tep/BAT-288.ogg,"điểm máy; máy nghe xếp hạng 6/124; 3.45 giây, -16.0 LUFS"
+BAT-289,Tiếng động,Tiếng bò gọi xa,80,4,8,CHỜ NGƯỜI NGHE,am/tep/BAT-289.ogg,"điểm máy; máy nghe xếp hạng 2/124; 7.0 giây, -16.0 LUFS"
+BAT-290,Tiếng động,Tiếng nhắc thành giọt tí tách,81,4,8,CHỜ NGƯỜI NGHE,am/tep/BAT-290.ogg,"điểm máy; máy nghe xếp hạng 1/124; 4.3 giây, -16.4 LUFS"
+BAT-291,Tiếng động,Tiếng mái chèo khua chữ,81,4,7,CHỜ NGƯỜI NGHE,am/tep/BAT-291.ogg,"điểm máy; máy nghe xếp hạng 14/124; 4.3 giây, -16.0 LUFS"
+BAT-292,Tiếng động,Tiếng cua bò lách cách,82,4,7.5,CHỜ NGƯỜI NGHE,am/tep/BAT-292.ogg,"điểm máy; máy nghe xếp hạng 9/124; 3.0 giây, -16.0 LUFS"
+BAT-293,Tiếng động,Tiếng vật chưa có tan,82,4,7.5,CHỜ NGƯỜI NGHE,am/tep/BAT-293.ogg,"điểm máy; máy nghe xếp hạng 8/124; 3.9 giây, -16.0 LUFS"
+BAT-294,Tiếng động,Tiếng gió rì rầm lời trêu,83,3,8,CHỜ NGƯỜI NGHE,am/tep/BAT-294.ogg,"điểm máy; máy nghe xếp hạng 4/124; 4.46 giây, -17.4 LUFS"
+BAT-295,Tiếng động,Tiếng bão bốn cấp,83,3,8,CHỜ NGƯỜI NGHE,am/tep/BAT-295.ogg,"điểm máy; máy nghe xếp hạng 5/124; 9.0 giây, -16.0 LUFS"
+BAT-296,Tiếng động,Tiếng sách rơi bộp ba cỡ,84,3,7,CHỜ NGƯỜI NGHE,am/tep/BAT-296.ogg,"điểm máy; máy nghe xếp hạng 13/124; 3.2 giây, -16.0 LUFS"
+BAT-297,Tiếng động,Tiếng câu nói tan,84,3,8,CHỜ NGƯỜI NGHE,am/tep/BAT-297.ogg,"điểm máy; máy nghe xếp hạng 2/124; 4.3 giây, -16.6 LUFS"
+BAT-298,Tiếng động,Tiếng mâm cỗ đông người,85,3,8,CHỜ NGƯỜI NGHE,am/tep/BAT-298.ogg,"điểm máy; máy nghe xếp hạng 4/124; 6.0 giây, -16.0 LUFS"
+BAT-299,Tiếng động,Tiếng người làm ra món hiện ra,85,3,8,CHỜ NGƯỜI NGHE,am/tep/BAT-299.ogg,"điểm máy; máy nghe xếp hạng 5/124; 4.02 giây, -16.0 LUFS"
+BAT-300,Tiếng động,Tiếng trong trạm ù nhẹ,86,2,8,CHỜ NGƯỜI NGHE,am/tep/BAT-300.ogg,"điểm máy; máy nghe xếp hạng 2/11; 20.0 giây, -25.0 LUFS, nối vòng"
+BAT-301,Tiếng động,Tiếng gà gáy loạn giờ,86,2,8,CHỜ NGƯỜI NGHE,am/tep/BAT-301.ogg,"điểm máy; máy nghe xếp hạng 2/124; 5.5 giây, -16.0 LUFS"
+BAT-302,Tiếng động,Tiếng bước chân của chữ,87,3,7.5,CHỜ NGƯỜI NGHE,am/tep/BAT-302.ogg,"điểm máy; máy nghe xếp hạng 6/124; 3.0 giây, -16.0 LUFS"
+BAT-303,Tiếng động,Tiếng trống đến muộn,87,3,8,CHỜ NGƯỜI NGHE,am/tep/BAT-303.ogg,"điểm máy; máy nghe xếp hạng 1/124; 6.5 giây, -16.0 LUFS"
+BAT-304,Tiếng động,Tiếng dàn nhạc lệch nhau,87,3,8,CHỜ NGƯỜI NGHE,am/tep/BAT-304.ogg,"điểm máy; máy nghe xếp hạng 1/124; 5.7 giây, -16.0 LUFS"
+BAT-305,Tiếng động,Tiếng trăng tách một nấc,88,2,8,CHỜ NGƯỜI NGHE,am/tep/BAT-305.ogg,"điểm máy; máy nghe xếp hạng 1/124; 6.2 giây, -16.0 LUFS"
+BAT-306,Tiếng động,Tiếng thủy triều rút nhầm giờ,88,2,7.5,CHỜ NGƯỜI NGHE,am/tep/BAT-306.ogg,"điểm máy; máy nghe xếp hạng 7/124; 4.2 giây, -16.0 LUFS"
+BAT-307,Tiếng động,Tiếng hành tinh rơi tõm,89,3,8,CHỜ NGƯỜI NGHE,am/tep/BAT-307.ogg,"điểm máy; máy nghe xếp hạng 1/124; 4.2 giây, -16.0 LUFS"
+BAT-308,Tiếng động,Tiếng bọt lục bục,89,3,8,CHỜ NGƯỜI NGHE,am/tep/BAT-308.ogg,"điểm máy; máy nghe xếp hạng 1/124; 3.2 giây, -16.0 LUFS"
+BAT-309,Tiếng động,Tiếng thìa xuyên ba tầng,90,3,8,CHỜ NGƯỜI NGHE,am/tep/BAT-309.ogg,"điểm máy; máy nghe xếp hạng 3/124; 3.9 giây, -16.0 LUFS"
+BAT-310,Tiếng động,Tiếng tên lửa phóng,90,3,7.5,CHỜ NGƯỜI NGHE,am/tep/BAT-310.ogg,"điểm máy; máy nghe xếp hạng 9/124; 6.6 giây, -17.6 LUFS"
+BAT-311,Tiếng động,Tiếng đồng hồ hai nhịp,91,3,7,CHỜ NGƯỜI NGHE,am/tep/BAT-311.ogg,"điểm máy; máy nghe xếp hạng 11/124; 6.85 giây, -18.2 LUFS"
+BAT-312,Tiếng động,Tiếng robot gửi tin về,91,3,8,CHỜ NGƯỜI NGHE,am/tep/BAT-312.ogg,"điểm máy; máy nghe xếp hạng 2/124; 5.2 giây, -16.0 LUFS"
+BAT-313,Tiếng động,Tiếng Chín cười long lanh,92,3,8,CHỜ NGƯỜI NGHE,am/tep/BAT-313.ogg,"điểm máy; máy nghe xếp hạng 1/124; 4.0 giây, -16.0 LUFS"
+BAT-314,Tiếng động,Tiếng giọt rơi về ruộng,92,3,8,CHỜ NGƯỜI NGHE,am/tep/BAT-314.ogg,"điểm máy; máy nghe xếp hạng 1/124; 3.63 giây, -18.5 LUFS"
+BAT-315,Tiếng động,Tiếng tín hiệu vệ tinh,93,4,8,CHỜ NGƯỜI NGHE,am/tep/BAT-315.ogg,"điểm máy; máy nghe xếp hạng 4/124; 4.9 giây, -16.0 LUFS"
+BAT-316,Tiếng động,Tiếng bản đồ tính lại,93,4,7.5,CHỜ NGƯỜI NGHE,am/tep/BAT-316.ogg,"điểm máy; máy nghe xếp hạng 7/124; 4.6 giây, -17.9 LUFS"
+BAT-317,Tiếng động,Tiếng sóng nói,94,4,7.5,CHỜ NGƯỜI NGHE,am/tep/BAT-317.ogg,"điểm máy; máy nghe xếp hạng 10/124; 5.6 giây, -16.0 LUFS"
+BAT-318,Tiếng động,Tiếng phù du lấp lánh,94,4,8,CHỜ NGƯỜI NGHE,am/tep/BAT-318.ogg,"điểm máy; máy nghe xếp hạng 1/124; 4.9 giây, -16.0 LUFS"
+BAT-319,Tiếng động,Tiếng gió tàu trong phố,95,4,8,CHỜ NGƯỜI NGHE,am/tep/BAT-319.ogg,"điểm máy; máy nghe xếp hạng 1/124; 4.41 giây, -16.0 LUFS"
+BAT-320,Tiếng động,Tiếng cốc chén trượt,95,4,8,CHỜ NGƯỜI NGHE,am/tep/BAT-320.ogg,"điểm máy; máy nghe xếp hạng 3/124; 3.0 giây, -16.0 LUFS"
+BAT-321,Tiếng động,Tiếng khách nói ba giọng một lúc,96,3,7,CHỜ NGƯỜI NGHE,am/tep/BAT-321.ogg,"điểm máy; máy nghe xếp hạng 11/124; 3.7 giây, -16.0 LUFS"
+BAT-322,Tiếng động,Tiếng phi thuyền lùi bíp bíp,96,3,8,CHỜ NGƯỜI NGHE,am/tep/BAT-322.ogg,"điểm máy; máy nghe xếp hạng 1/124; 4.9 giây, -16.0 LUFS"
+BAT-323,Tiếng động,Tiếng thư 2046 rơi ra,97,2,7.5,CHỜ NGƯỜI NGHE,am/tep/BAT-323.ogg,"điểm máy; máy nghe xếp hạng 10/124; 3.9 giây, -16.0 LUFS"
+BAT-324,Tiếng động,Tiếng phố tương lai,97,2,8,CHỜ NGƯỜI NGHE,am/tep/BAT-324.ogg,"điểm máy; máy nghe xếp hạng 5/11; 20.0 giây, -25.0 LUFS, nối vòng"
+BAT-325,Tiếng động,Tiếng thuyết minh tự động,98,3,8,CHỜ NGƯỜI NGHE,am/tep/BAT-325.ogg,"điểm máy; máy nghe xếp hạng 3/124; 8.5 giây, -16.0 LUFS"
+BAT-326,Tiếng động,Tiếng kính hạ xuống,98,3,7,CHỜ NGƯỜI NGHE,am/tep/BAT-326.ogg,"điểm máy; máy nghe xếp hạng 20/124; 3.0 giây, -20.2 LUFS"
+BAT-327,Tiếng động,Tiếng bật nắp ngày mai,99,4,7,CHỜ NGƯỜI NGHE,am/tep/BAT-327.ogg,"điểm máy; máy nghe xếp hạng 12/124; 4.0 giây, -16.0 LUFS"
+BAT-328,Tiếng động,Tiếng búa đấu giá,99,4,8,CHỜ NGƯỜI NGHE,am/tep/BAT-328.ogg,"điểm máy; máy nghe xếp hạng 3/124; 4.5 giây, -16.0 LUFS"
+BAT-329,Tiếng động,Tiếng bật micro vàng,100,3,8,CHỜ NGƯỜI NGHE,am/tep/BAT-329.ogg,"điểm máy; máy nghe xếp hạng 1/124; 5.3 giây, -17.2 LUFS"
+BAT-330,Tiếng động,Tiếng cả phố cùng đọc,100,3,8,CHỜ NGƯỜI NGHE,am/tep/BAT-330.ogg,"điểm máy; máy nghe xếp hạng 5/124; 4.49 giây, -16.0 LUFS"
+BAT-331,Tiếng động,Tiếng phép ngân như chiêng nhỏ,chung,5,8,CHỜ NGƯỜI NGHE,am/tep/BAT-331.ogg,"điểm máy; máy nghe xếp hạng 1/124; 4.9 giây, -16.2 LUFS"
+BAT-332,Tiếng động,Tiếng Cụ Cóc nghiến răng,chung,2,7,CHỜ NGƯỜI NGHE,am/tep/BAT-332.ogg,"điểm máy; máy nghe xếp hạng 12/124; 2.4 giây, -16.0 LUFS"
+BAT-333,Tiếng động,Tiếng cả phố mất điện rồi ồ lên,chung,5,7.5,CHỜ NGƯỜI NGHE,am/tep/BAT-333.ogg,"điểm máy; máy nghe xếp hạng 7/124; 4.5 giây, -16.0 LUFS"
+BAT-334,Tiếng động,Tiếng Bóng Điện dỗi rè rè,101,5,8,CHỜ NGƯỜI NGHE,am/tep/BAT-334.ogg,"điểm máy; máy nghe xếp hạng 2/124; 3.0 giây, -16.0 LUFS"
+BAT-335,Tiếng động,Tiếng phép gật gù đồng ý,102,5,8,CHỜ NGƯỜI NGHE,am/tep/BAT-335.ogg,"điểm máy; máy nghe xếp hạng 2/124; 2.8 giây, -16.0 LUFS"
+BAT-336,Tiếng động,Tiếng cả phố xin phép nhau,102,5,8,CHỜ NGƯỜI NGHE,am/tep/BAT-336.ogg,"điểm máy; máy nghe xếp hạng 3/124; 4.4 giây, -16.0 LUFS"
+BAT-337,Tiếng động,Tiếng phép tắt lịm hàng loạt,103,5,7,CHỜ NGƯỜI NGHE,am/tep/BAT-337.ogg,"điểm máy; máy nghe xếp hạng 11/124; 4.0 giây, -16.0 LUFS"
+BAT-338,Tiếng động,Tiếng đồ bị dời vụt đi,104,5,8,CHỜ NGƯỜI NGHE,am/tep/BAT-338.ogg,"điểm máy; máy nghe xếp hạng 2/124; 1.6 giây, -16.0 LUFS"
+BAT-339,Tiếng động,Tiếng túi xẹp lép,104,5,8,CHỜ NGƯỜI NGHE,am/tep/BAT-339.ogg,"điểm máy; máy nghe xếp hạng 1/124; 2.4 giây, -16.0 LUFS"
+BAT-340,Tiếng động,Tiếng rồng con sụt sịt,105,5,8,CHỜ NGƯỜI NGHE,am/tep/BAT-340.ogg,"điểm máy; máy nghe xếp hạng 4/124; 3.6 giây, -16.0 LUFS"
+BAT-341,Tiếng động,Tiếng mưa trong phòng khách,105,5,8,CHỜ NGƯỜI NGHE,am/tep/BAT-341.ogg,"điểm máy; máy nghe xếp hạng 2/124; 5.0 giây, -16.0 LUFS"
+BAT-342,Tiếng động,Tiếng chiếu phất gió,106,5,8,CHỜ NGƯỜI NGHE,am/tep/BAT-342.ogg,"điểm máy; máy nghe xếp hạng 3/124; 3.4 giây, -16.0 LUFS"
+BAT-343,Tiếng động,Tiếng kẹt chiếu trên trời,106,5,7,CHỜ NGƯỜI NGHE,am/tep/BAT-343.ogg,"điểm máy; máy nghe xếp hạng 15/124; 5.7 giây, -16.0 LUFS"
+BAT-344,Tiếng động,Tiếng Mướp đọc bài kiểu meo,107,5,8,CHỜ NGƯỜI NGHE,am/tep/BAT-344.ogg,"điểm máy; máy nghe xếp hạng 1/124; 5.4 giây, -16.0 LUFS"
+BAT-345,Tiếng động,Tiếng bùa dính phạch,107,5,7.5,CHỜ NGƯỜI NGHE,am/tep/BAT-345.ogg,"điểm máy; máy nghe xếp hạng 9/124; 1.6 giây, -19.3 LUFS"
+BAT-346,Tiếng động,Tiếng ếch giảng bài,108,5,8,CHỜ NGƯỜI NGHE,am/tep/BAT-346.ogg,"điểm máy; máy nghe xếp hạng 5/124; 4.6 giây, -16.0 LUFS"
+BAT-347,Tiếng động,Tiếng bụp đổi hình,108,5,8,CHỜ NGƯỜI NGHE,am/tep/BAT-347.ogg,"điểm máy; máy nghe xếp hạng 1/124; 2.2 giây, -16.0 LUFS"
+BAT-348,Tiếng động,Tiếng cười ác hụt hơi,109,5,8,CHỜ NGƯỜI NGHE,am/tep/BAT-348.ogg,"điểm máy; máy nghe xếp hạng 4/124; 6.0 giây, -16.0 LUFS"
+BAT-349,Tiếng động,Tiếng giám khảo thở dài,109,5,8,CHỜ NGƯỜI NGHE,am/tep/BAT-349.ogg,"điểm máy; máy nghe xếp hạng 3/124; 6.5 giây, -16.0 LUFS"
+BAT-350,Tiếng động,Tiếng giấy báo tự gõ cửa,110,5,8,CHỜ NGƯỜI NGHE,am/tep/BAT-350.ogg,"điểm máy; máy nghe xếp hạng 2/124; 2.8 giây, -16.6 LUFS"
+BAT-351,Tiếng động,Tiếng bố reo như trẻ con,110,5,7,CHỜ NGƯỜI NGHE,am/tep/BAT-351.ogg,"điểm máy; máy nghe xếp hạng 18/124; 4.6 giây, -17.2 LUFS"
+BBC-168,Bối cảnh,"Trụ sở phường, quầy một cửa",chung,1,8,ĐẠT HÌNH,anh-mau/BBC-168.webp,tự chấm qua ảnh
+BBC-169,Bối cảnh,Phòng họp của phường,chung,1,8,ĐẠT HÌNH,anh-mau/BBC-169.webp,tự chấm qua ảnh
+BBC-170,Bối cảnh,Sân nhà văn hóa tổ dân phố,chung,1,8,ĐẠT HÌNH,anh-mau/BBC-170.webp,tự chấm qua ảnh
+BBC-171,Bối cảnh,Bờ sông đoạn qua phố,chung,3,8,ĐẠT HÌNH,anh-mau/BBC-171.webp,tự chấm qua ảnh
+BBC-172,Bối cảnh,Cánh đồng lúa,chung,2,7,ĐẠT HÌNH,anh-mau/BBC-172.webp,tự chấm qua ảnh
+BBC-173,Bối cảnh,Toàn cảnh thành phố từ trên cao,chung,1,8,ĐẠT HÌNH,anh-mau/BBC-173.webp,tự chấm qua ảnh
+BBC-174,Bối cảnh,Quảng trường thành phố đông người,chung,3,8,ĐẠT HÌNH,anh-mau/BBC-174.webp,tự chấm qua ảnh
+BBC-175,Bối cảnh,Đình làng ngày hội,chung,3,8,ĐẠT HÌNH,anh-mau/BBC-175.webp,tự chấm qua ảnh
+BBC-176,Bối cảnh,Bờ biển rộng lúc chiều,chung,2,8,ĐẠT HÌNH,anh-mau/BBC-176.webp,tự chấm qua ảnh
+BBC-177,Bối cảnh,Ngân hàng Đồ Vật ở chợ,51,4,8,ĐẠT HÌNH,anh-mau/BBC-177.webp,tự chấm qua ảnh
+BBC-178,Bối cảnh,Tiệm cầm đồ của cả phố,51,4,8,ĐẠT HÌNH,anh-mau/BBC-178.webp,tự chấm qua ảnh
+BBC-179,Bối cảnh,Phòng họp hội đồng thành phố,52,3,8,ĐẠT HÌNH,anh-mau/BBC-179.webp,tự chấm qua ảnh
+BBC-180,Bối cảnh,Chợ câm không tiếng rao,52,3,8,ĐẠT HÌNH,anh-mau/BBC-180.webp,tự chấm qua ảnh
+BBC-181,Bối cảnh,Văn phòng Bi trong phòng ngủ,53,2,8,ĐẠT HÌNH,anh-mau/BBC-181.webp,tự chấm qua ảnh
+BBC-182,Bối cảnh,Bữa trưa bị xóa giữa bếp,53,2,8,ĐẠT HÌNH,anh-mau/BBC-182.webp,tự chấm qua ảnh
+BBC-183,Bối cảnh,Gác xép ba nghìn hộp ngày,54,3,8,ĐẠT HÌNH,anh-mau/BBC-183.webp,tự chấm qua ảnh
+BBC-184,Bối cảnh,Chợ đổi ngày,54,3,8,ĐẠT HÌNH,anh-mau/BBC-184.webp,tự chấm qua ảnh
+BBC-185,Bối cảnh,Thành phố ngừng giữa hai ngày,54,3,8,ĐẠT HÌNH,anh-mau/BBC-185.webp,tự chấm qua ảnh
+BBC-186,Bối cảnh,Sân thượng lúc nắng xiên,55,3,8,ĐẠT HÌNH,anh-mau/BBC-186.webp,tự chấm qua ảnh
+BBC-187,Bối cảnh,Lớp 7 của các bóng,55,3,8,ĐẠT HÌNH,anh-mau/BBC-187.webp,tự chấm qua ảnh
+BBC-188,Bối cảnh,Phòng hội đồng thi,56,3,8,ĐẠT HÌNH,anh-mau/BBC-188.webp,tự chấm qua ảnh
+BBC-189,Bối cảnh,Lớp Viết Rõ buổi tối,56,3,8,ĐẠT HÌNH,anh-mau/BBC-189.webp,tự chấm qua ảnh
+BBC-190,Bối cảnh,Phố đông cứng giờ tan tầm,57,4,8,ĐẠT HÌNH,anh-mau/BBC-190.webp,tự chấm qua ảnh
+BBC-191,Bối cảnh,Phố nhà khối hình học,58,4,8,ĐẠT HÌNH,anh-mau/BBC-191.webp,tự chấm qua ảnh
+BBC-192,Bối cảnh,Bệnh viện giờ học hát,58,4,8,ĐẠT HÌNH,anh-mau/BBC-192.webp,tự chấm qua ảnh
+BBC-193,Bối cảnh,Phố giờ ra chơi,58,4,8,ĐẠT HÌNH,anh-mau/BBC-193.webp,tự chấm qua ảnh
+BBC-194,Bối cảnh,Nhà Bơ ngăn nắp tuyệt đối,59,3,8,ĐẠT HÌNH,anh-mau/BBC-194.webp,tự chấm qua ảnh
+BBC-195,Bối cảnh,Phòng của Bơ dán kín giấy khen,59,3,8,ĐẠT HÌNH,anh-mau/BBC-195.webp,tự chấm qua ảnh
+BBC-196,Bối cảnh,Ngân hàng lời khen,60,2,8,ĐẠT HÌNH,anh-mau/BBC-196.webp,tự chấm qua ảnh
+BBC-197,Bối cảnh,Phố phá sản cảm xúc,60,2,7,ĐẠT HÌNH,anh-mau/BBC-197.webp,tự chấm qua ảnh
+BBC-198,Bối cảnh,Nhà bà cụ cuối ngõ,61,3,8,ĐẠT HÌNH,anh-mau/BBC-198.webp,tự chấm qua ảnh
+BBC-199,Bối cảnh,Nhà số 5 đông con trai,61,3,8,ĐẠT HÌNH,anh-mau/BBC-199.webp,tự chấm qua ảnh
+BBC-200,Bối cảnh,Nhà số 7 đầy nhạc cụ,61,3,8,ĐẠT HÌNH,anh-mau/BBC-200.webp,tự chấm qua ảnh
+BBC-201,Bối cảnh,Nhà số 9 toàn cây cảnh,61,3,8,ĐẠT HÌNH,anh-mau/BBC-201.webp,tự chấm qua ảnh
+BBC-202,Bối cảnh,Ngõ nhà chồng lên nhau,61,3,8,ĐẠT HÌNH,anh-mau/BBC-202.webp,tự chấm qua ảnh
+BBC-203,Bối cảnh,Nhà văn hóa đêm ma xếp hàng,62,1,8,ĐẠT HÌNH,anh-mau/BBC-203.webp,tự chấm qua ảnh
+BBC-204,Bối cảnh,Kho hồ sơ cũ của phường,62,1,8,ĐẠT HÌNH,anh-mau/BBC-204.webp,tự chấm qua ảnh
+BBC-205,Bối cảnh,Hành lang bố mẹ trải chiếu ngủ,62,1,8,ĐẠT HÌNH,anh-mau/BBC-205.webp,tự chấm qua ảnh
+BBC-206,Bối cảnh,Dãy phố toàn biển hiệu,63,3,8,ĐẠT HÌNH,anh-mau/BBC-206.webp,tự chấm qua ảnh
+BBC-207,Bối cảnh,Phố trống không sau tấm biển,63,3,7,ĐẠT HÌNH,anh-mau/BBC-207.webp,tự chấm qua ảnh
+BBC-208,Bối cảnh,Ngõ nổi trên sông,64,3,8,ĐẠT HÌNH,anh-mau/BBC-208.webp,tự chấm qua ảnh
+BBC-209,Bối cảnh,Ngõ giữa biển,64,3,8,ĐẠT HÌNH,anh-mau/BBC-209.webp,tự chấm qua ảnh
+BBC-210,Bối cảnh,Ngõ đâm vào phố khác,64,3,8,ĐẠT HÌNH,anh-mau/BBC-210.webp,tự chấm qua ảnh
+BBC-211,Bối cảnh,Bầu trời kín đồ bay về,65,2,8,ĐẠT HÌNH,anh-mau/BBC-211.webp,tự chấm qua ảnh
+BBC-212,Bối cảnh,Kho đồ thất lạc,65,2,8,ĐẠT HÌNH,anh-mau/BBC-212.webp,tự chấm qua ảnh
+BBC-213,Bối cảnh,Phố ngập đồ cũ,65,2,8,ĐẠT HÌNH,anh-mau/BBC-213.webp,tự chấm qua ảnh
+BBC-214,Bối cảnh,Sân khấu tranh luận tổ dân phố,66,2,8,ĐẠT HÌNH,anh-mau/BBC-214.webp,tự chấm qua ảnh
+BBC-215,Bối cảnh,Văn phòng tổ trưởng của Mướp,66,2,8,ĐẠT HÌNH,anh-mau/BBC-215.webp,tự chấm qua ảnh
+BBC-216,Bối cảnh,Chợ cá đầu phố,66,2,8,ĐẠT HÌNH,anh-mau/BBC-216.webp,tự chấm qua ảnh
+BBC-217,Bối cảnh,Thế giới nhìn bằng mũi,67,4,7,ĐẠT HÌNH,anh-mau/BBC-217.webp,tự chấm qua ảnh
+BBC-218,Bối cảnh,Trạm đổi mũi ở quảng trường,67,4,8,ĐẠT HÌNH,anh-mau/BBC-218.webp,tự chấm qua ảnh
+BBC-219,Bối cảnh,Chuồng gà họp kín,68,3,8,ĐẠT HÌNH,anh-mau/BBC-219.webp,tự chấm qua ảnh
+BBC-220,Bối cảnh,Chợ huyện hết trứng,68,3,8,ĐẠT HÌNH,anh-mau/BBC-220.webp,tự chấm qua ảnh
+BBC-221,Bối cảnh,Làng chia hai phe bằng vạch vôi,68,3,8,ĐẠT HÌNH,anh-mau/BBC-221.webp,tự chấm qua ảnh
+BBC-222,Bối cảnh,Bếp nhìn ngang tầm kiến,69,3,8,ĐẠT HÌNH,anh-mau/BBC-222.webp,tự chấm qua ảnh
+BBC-223,Bối cảnh,Hội trường trong tổ kiến,69,3,8,ĐẠT HÌNH,anh-mau/BBC-223.webp,tự chấm qua ảnh
+BBC-224,Bối cảnh,Quảng trường tượng đài kiến,69,3,8,ĐẠT HÌNH,anh-mau/BBC-224.webp,tự chấm qua ảnh
+BBC-225,Bối cảnh,Trong tổ ong lục giác,70,3,8,ĐẠT HÌNH,anh-mau/BBC-225.webp,tự chấm qua ảnh
+BBC-226,Bối cảnh,Đường bay tìm hoa,70,3,8,ĐẠT HÌNH,anh-mau/BBC-226.webp,tự chấm qua ảnh
+BBC-227,Bối cảnh,Phố hoa hai bên đường,70,3,8,ĐẠT HÌNH,anh-mau/BBC-227.webp,tự chấm qua ảnh
+BBC-228,Bối cảnh,Vườn không đậu quả,70,3,8,ĐẠT HÌNH,anh-mau/BBC-228.webp,tự chấm qua ảnh
+BBC-229,Bối cảnh,Phòng điều khiển đài truyền hình,71,3,8,ĐẠT HÌNH,anh-mau/BBC-229.webp,tự chấm qua ảnh
+BBC-230,Bối cảnh,Ngõ nhìn qua ống kính,71,3,8,ĐẠT HÌNH,anh-mau/BBC-230.webp,tự chấm qua ảnh
+BBC-231,Bối cảnh,Khán đài dựng trong ngõ,71,3,8,ĐẠT HÌNH,anh-mau/BBC-231.webp,tự chấm qua ảnh
+BBC-232,Bối cảnh,Bên trong bộ nhớ của ông,72,3,8,ĐẠT HÌNH,anh-mau/BBC-232.webp,tự chấm qua ảnh
+BBC-233,Bối cảnh,Phòng khách lúc hai giờ sáng,72,3,8,ĐẠT HÌNH,anh-mau/BBC-233.webp,tự chấm qua ảnh
+BBC-234,Bối cảnh,Thành phố co cụm quanh cột sóng,73,4,8,ĐẠT HÌNH,anh-mau/BBC-234.webp,tự chấm qua ảnh
+BBC-235,Bối cảnh,Căn gác mất mạng,73,4,7,ĐẠT HÌNH,anh-mau/BBC-235.webp,tự chấm qua ảnh
+BBC-236,Bối cảnh,Trại cứu hộ tin nhắn,74,2,8,ĐẠT HÌNH,anh-mau/BBC-236.webp,tự chấm qua ảnh
+BBC-237,Bối cảnh,Hội nghị tin nhắn cả thành phố,74,2,8,ĐẠT HÌNH,anh-mau/BBC-237.webp,tự chấm qua ảnh
+BBC-238,Bối cảnh,Đường hầm mạng giữa hai điện thoại,74,2,7,ĐẠT HÌNH,anh-mau/BBC-238.webp,tự chấm qua ảnh
+BBC-239,Bối cảnh,Phòng két ngân hàng,75,4,8,ĐẠT HÌNH,anh-mau/BBC-239.webp,tự chấm qua ảnh
+BBC-240,Bối cảnh,Phòng Bông khóa trái từ trong,75,4,8,ĐẠT HÌNH,anh-mau/BBC-240.webp,tự chấm qua ảnh
+BBC-241,Bối cảnh,Thành phố đứng trước cửa,75,4,8,ĐẠT HÌNH,anh-mau/BBC-241.webp,tự chấm qua ảnh
+BBC-242,Bối cảnh,Xưởng diều giữa phố,76,2,8,ĐẠT HÌNH,anh-mau/BBC-242.webp,tự chấm qua ảnh
+BBC-243,Bối cảnh,Cánh đồng thả diều,76,2,8,ĐẠT HÌNH,anh-mau/BBC-243.webp,tự chấm qua ảnh
+BBC-244,Bối cảnh,Đường làng có bác đẽo cày,76,2,7,ĐẠT HÌNH,anh-mau/BBC-244.webp,tự chấm qua ảnh
+BBC-245,Bối cảnh,Phố kẹt cứng đồ khoe,77,3,8,ĐẠT HÌNH,anh-mau/BBC-245.webp,tự chấm qua ảnh
+BBC-246,Bối cảnh,Phòng khách bị đồ khoe ép dẹt,77,3,8,ĐẠT HÌNH,anh-mau/BBC-246.webp,tự chấm qua ảnh
+BBC-247,Bối cảnh,Trên lưng mây nhìn xuống phố,78,3,8,ĐẠT HÌNH,anh-mau/BBC-247.webp,tự chấm qua ảnh
+BBC-248,Bối cảnh,Bến đỗ rồng trên nóc nhà văn hóa,78,3,8,ĐẠT HÌNH,anh-mau/BBC-248.webp,tự chấm qua ảnh
+BBC-249,Bối cảnh,Sân xưa của ông bà,78,3,8,ĐẠT HÌNH,anh-mau/BBC-249.webp,tự chấm qua ảnh
+BBC-250,Bối cảnh,Sông đầy xe buýt,79,4,8,ĐẠT HÌNH,anh-mau/BBC-250.webp,tự chấm qua ảnh
+BBC-251,Bối cảnh,Phố bốn mùa trộn nhau,79,4,8,ĐẠT HÌNH,anh-mau/BBC-251.webp,tự chấm qua ảnh
+BBC-252,Bối cảnh,Thành phố ngăn ô cứng đờ,79,4,8,ĐẠT HÌNH,anh-mau/BBC-252.webp,tự chấm qua ảnh
+BBC-253,Bối cảnh,Phố thành mê cung hàng rào,80,4,8,ĐẠT HÌNH,anh-mau/BBC-253.webp,tự chấm qua ảnh
+BBC-254,Bối cảnh,Bãi cỏ mất bò,80,4,7,ĐẠT HÌNH,anh-mau/BBC-254.webp,tự chấm qua ảnh
+BBC-255,Bối cảnh,Phòng Bông ngập tới trần,81,4,8,ĐẠT HÌNH,anh-mau/BBC-255.webp,tự chấm qua ảnh
+BBC-256,Bối cảnh,Phố thành kênh,81,4,8,ĐẠT HÌNH,anh-mau/BBC-256.webp,tự chấm qua ảnh
+BBC-257,Bối cảnh,Ruộng nứt của bà ngoại,81,4,8,ĐẠT HÌNH,anh-mau/BBC-257.webp,tự chấm qua ảnh
+BBC-258,Bối cảnh,Xóm già khô hạn,81,4,8,ĐẠT HÌNH,anh-mau/BBC-258.webp,tự chấm qua ảnh
+BBC-259,Bối cảnh,Bờ ruộng đầy lỗ cua,82,4,8,ĐẠT HÌNH,anh-mau/BBC-259.webp,tự chấm qua ảnh
+BBC-260,Bối cảnh,Khách sạn mờ chờ khách,82,4,8,ĐẠT HÌNH,anh-mau/BBC-260.webp,tự chấm qua ảnh
+BBC-261,Bối cảnh,Trong lỗ cua nhìn ra,82,4,7,ĐẠT HÌNH,anh-mau/BBC-261.webp,tự chấm qua ảnh
+BBC-262,Bối cảnh,Lớp học trong gió xoáy,83,3,8,ĐẠT HÌNH,anh-mau/BBC-262.webp,tự chấm qua ảnh
+BBC-263,Bối cảnh,Phố sơ tán trong bão chữ,83,3,8,ĐẠT HÌNH,anh-mau/BBC-263.webp,tự chấm qua ảnh
+BBC-264,Bối cảnh,Giữa mắt bão yên lặng,83,3,8,ĐẠT HÌNH,anh-mau/BBC-264.webp,tự chấm qua ảnh
+BBC-265,Bối cảnh,Thư viện quá tải tràn ra phố,84,3,8,ĐẠT HÌNH,anh-mau/BBC-265.webp,tự chấm qua ảnh
+BBC-266,Bối cảnh,Phòng Bông sập vì sách bịa,84,3,8,ĐẠT HÌNH,anh-mau/BBC-266.webp,tự chấm qua ảnh
+BBC-267,Bối cảnh,Phố im lặng đầy câu bị xóa,84,3,8,ĐẠT HÌNH,anh-mau/BBC-267.webp,tự chấm qua ảnh
+BBC-268,Bối cảnh,Mâm cơm dài xuyên nhà ra phố,85,3,8,ĐẠT HÌNH,anh-mau/BBC-268.webp,tự chấm qua ảnh
+BBC-269,Bối cảnh,Ruộng muối,85,3,8,ĐẠT HÌNH,anh-mau/BBC-269.webp,tự chấm qua ảnh
+BBC-270,Bối cảnh,Nhà Bông hình trạm vũ trụ,86,2,8,ĐẠT HÌNH,anh-mau/BBC-270.webp,tự chấm qua ảnh
+BBC-271,Bối cảnh,Phòng khách không trọng lực,86,2,8,ĐẠT HÌNH,anh-mau/BBC-271.webp,tự chấm qua ảnh
+BBC-272,Bối cảnh,Cửa sổ vòm nhìn Trái Đất,86,2,7,ĐẠT HÌNH,anh-mau/BBC-272.webp,tự chấm qua ảnh
+BBC-273,Bối cảnh,Lớp học trên quỹ đạo,86,2,8,ĐẠT HÌNH,anh-mau/BBC-273.webp,tự chấm qua ảnh
+BBC-274,Bối cảnh,Bình minh thứ mười sáu,86,2,8,ĐẠT HÌNH,anh-mau/BBC-274.webp,tự chấm qua ảnh
+BBC-275,Bối cảnh,Phố chữ đi bộ,87,3,8,ĐẠT HÌNH,anh-mau/BBC-275.webp,tự chấm qua ảnh
+BBC-276,Bối cảnh,Nhà hát hòa nhạc,87,3,8,ĐẠT HÌNH,anh-mau/BBC-276.webp,tự chấm qua ảnh
+BBC-277,Bối cảnh,Quán trọ dọc đường của lời nói,87,3,8,ĐẠT HÌNH,anh-mau/BBC-277.webp,tự chấm qua ảnh
+BBC-278,Bối cảnh,Làng chài thủy triều lệch,88,2,7,ĐẠT HÌNH,anh-mau/BBC-278.webp,tự chấm qua ảnh
+BBC-279,Bối cảnh,Sân rước đèn không trăng,88,2,8,ĐẠT HÌNH,anh-mau/BBC-279.webp,tự chấm qua ảnh
+BBC-280,Bối cảnh,Gốc đa trên Mặt Trăng,88,2,8,ĐẠT HÌNH,anh-mau/BBC-280.webp,tự chấm qua ảnh
+BBC-281,Bối cảnh,Bể bơi hành tinh,89,3,8,ĐẠT HÌNH,anh-mau/BBC-281.webp,tự chấm qua ảnh
+BBC-282,Bối cảnh,Đáy chậu nhìn lên mặt nước,89,3,8,ĐẠT HÌNH,anh-mau/BBC-282.webp,tự chấm qua ảnh
+BBC-283,Bối cảnh,Hồ thi thả hành tinh,89,3,8,ĐẠT HÌNH,anh-mau/BBC-283.webp,tự chấm qua ảnh
+BBC-284,Bối cảnh,Ba tầng nhà thủng hình thìa,90,3,8,ĐẠT HÌNH,anh-mau/BBC-284.webp,tự chấm qua ảnh
+BBC-285,Bối cảnh,Bãi phóng tên lửa,90,3,8,ĐẠT HÌNH,anh-mau/BBC-285.webp,tự chấm qua ảnh
+BBC-286,Bối cảnh,Phố lún hình phễu,90,3,8,ĐẠT HÌNH,anh-mau/BBC-286.webp,tự chấm qua ảnh
+BBC-287,Bối cảnh,Phố chia hai múi giờ,91,3,8,ĐẠT HÌNH,anh-mau/BBC-287.webp,tự chấm qua ảnh
+BBC-288,Bối cảnh,Trường vắng lúc đã tan,91,3,8,ĐẠT HÌNH,anh-mau/BBC-288.webp,tự chấm qua ảnh
+BBC-289,Bối cảnh,Phòng điều khiển xe tự hành,91,3,7,ĐẠT HÌNH,anh-mau/BBC-289.webp,tự chấm qua ảnh
+BBC-290,Bối cảnh,Trong lòng đám mây,92,3,8,ĐẠT HÌNH,anh-mau/BBC-290.webp,tự chấm qua ảnh
+BBC-291,Bối cảnh,Dòng sông nhìn từ giọt nước,92,3,8,ĐẠT HÌNH,anh-mau/BBC-291.webp,tự chấm qua ảnh
+BBC-292,Bối cảnh,Thành phố hạn hán,92,3,8,ĐẠT HÌNH,anh-mau/BBC-292.webp,tự chấm qua ảnh
+BBC-293,Bối cảnh,Ngăn tủ lạnh nhà của Chín,92,3,8,ĐẠT HÌNH,anh-mau/BBC-293.webp,tự chấm qua ảnh
+BBC-294,Bối cảnh,Nhà Bông giữa sông trên bản đồ,93,4,8,ĐẠT HÌNH,anh-mau/BBC-294.webp,tự chấm qua ảnh
+BBC-295,Bối cảnh,Quỹ đạo vệ tinh nhìn xuống phố,93,4,8,ĐẠT HÌNH,anh-mau/BBC-295.webp,tự chấm qua ảnh
+BBC-296,Bối cảnh,Gốc đa làm mốc đường,93,4,7,ĐẠT HÌNH,anh-mau/BBC-296.webp,tự chấm qua ảnh
+BBC-297,Bối cảnh,Phố của ngày hôm qua,93,4,8,ĐẠT HÌNH,anh-mau/BBC-297.webp,tự chấm qua ảnh
+BBC-298,Bối cảnh,Phòng đàm phán ở mép sóng,94,4,8,ĐẠT HÌNH,anh-mau/BBC-298.webp,tự chấm qua ảnh
+BBC-299,Bối cảnh,Vườn phù du dưới nước,94,4,8,ĐẠT HÌNH,anh-mau/BBC-299.webp,tự chấm qua ảnh
+BBC-300,Bối cảnh,Bãi biển đầy rác rồi sạch,94,4,8,ĐẠT HÌNH,anh-mau/BBC-300.webp,tự chấm qua ảnh
+BBC-301,Bối cảnh,Phố nghiêng như toa tàu,95,4,8,ĐẠT HÌNH,anh-mau/BBC-301.webp,tự chấm qua ảnh
+BBC-302,Bối cảnh,Toa tàu Trái Đất,95,4,8,ĐẠT HÌNH,anh-mau/BBC-302.webp,tự chấm qua ảnh
+BBC-303,Bối cảnh,Vùng cực yên ả,95,4,7,ĐẠT HÌNH,anh-mau/BBC-303.webp,tự chấm qua ảnh
+BBC-304,Bối cảnh,Mặt Trăng đứng yên,95,4,8,ĐẠT HÌNH,anh-mau/BBC-304.webp,tự chấm qua ảnh
+BBC-305,Bối cảnh,Sân đình có đĩa bay đậu,96,3,8,ĐẠT HÌNH,anh-mau/BBC-305.webp,tự chấm qua ảnh
+BBC-306,Bối cảnh,Khoang tiệc trên phi thuyền,96,3,8,ĐẠT HÌNH,anh-mau/BBC-306.webp,tự chấm qua ảnh
+BBC-307,Bối cảnh,Hội nghị lệ hai thiên hà,96,3,8,ĐẠT HÌNH,anh-mau/BBC-307.webp,tự chấm qua ảnh
+BBC-308,Bối cảnh,Phố năm 2046,97,2,8,ĐẠT HÌNH,anh-mau/BBC-308.webp,tự chấm qua ảnh
+BBC-309,Bối cảnh,Căn hộ của Bông năm 2046,97,2,8,ĐẠT HÌNH,anh-mau/BBC-309.webp,tự chấm qua ảnh
+BBC-310,Bối cảnh,Thành phố 2046 rối tung,97,2,8,ĐẠT HÌNH,anh-mau/BBC-310.webp,tự chấm qua ảnh
+BBC-311,Bối cảnh,Thành phố 2046 trống rỗng,97,2,7,ĐẠT HÌNH,anh-mau/BBC-311.webp,tự chấm qua ảnh
+BBC-312,Bối cảnh,Bưu điện hai thời,97,2,8,ĐẠT HÌNH,anh-mau/BBC-312.webp,tự chấm qua ảnh
+BBC-313,Bối cảnh,Sảnh bảo tàng vũ trụ,98,3,8,ĐẠT HÌNH,anh-mau/BBC-313.webp,tự chấm qua ảnh
+BBC-314,Bối cảnh,Phố Bông trong tủ kính,98,3,8,ĐẠT HÌNH,anh-mau/BBC-314.webp,tự chấm qua ảnh
+BBC-315,Bối cảnh,Quầy quà lưu niệm phố Bông,98,3,8,ĐẠT HÌNH,anh-mau/BBC-315.webp,tự chấm qua ảnh
+BBC-316,Bối cảnh,Tiệm ngày mai đóng hộp,99,4,8,ĐẠT HÌNH,anh-mau/BBC-316.webp,tự chấm qua ảnh
+BBC-317,Bối cảnh,Sàn đấu giá ngày mai,99,4,8,ĐẠT HÌNH,anh-mau/BBC-317.webp,tự chấm qua ảnh
+BBC-318,Bối cảnh,Thành phố không có ngày mai,99,4,7,ĐẠT HÌNH,anh-mau/BBC-318.webp,tự chấm qua ảnh
+BBC-319,Bối cảnh,Làng nửa nắng nửa mưa,99,4,8,ĐẠT HÌNH,anh-mau/BBC-319.webp,tự chấm qua ảnh
+BBC-320,Bối cảnh,Phòng thu của người kể,100,3,7,ĐẠT HÌNH,anh-mau/BBC-320.webp,tự chấm qua ảnh
+BBC-321,Bối cảnh,Phố câm lặng không lời kể,100,3,8,ĐẠT HÌNH,anh-mau/BBC-321.webp,tự chấm qua ảnh
+BBC-322,Bối cảnh,Sân khấu cả phố cùng kể,100,3,8,ĐẠT HÌNH,anh-mau/BBC-322.webp,tự chấm qua ảnh
+BBC-323,Bối cảnh,Lớp phép trong đình làng,chung,5,8,ĐẠT HÌNH,anh-mau/BBC-323.webp,tự chấm qua ảnh
+BBC-324,Bối cảnh,Sân đình lúc cả phố mất điện,chung,5,8,ĐẠT HÌNH,anh-mau/BBC-324.webp,tự chấm qua ảnh
+BBC-325,Bối cảnh,Cổng đình chỉ hiện khi trời tối,chung,5,8,ĐẠT HÌNH,anh-mau/BBC-325.webp,tự chấm qua ảnh
+BBC-326,Bối cảnh,Phố một giờ tắt đèn ngồi chung,101,5,7,ĐẠT HÌNH,anh-mau/BBC-326.webp,tự chấm qua ảnh
+BBC-327,Bối cảnh,Bầu trời đầy sao trên phố tối,101,5,7,ĐẠT HÌNH,anh-mau/BBC-327.webp,tự chấm qua ảnh
+BBC-328,Bối cảnh,Phố kẹt vì nhường nhau,102,5,8,ĐẠT HÌNH,anh-mau/BBC-328.webp,tự chấm qua ảnh
+BBC-329,Bối cảnh,Phòng khách đồ vật quay lưng,102,5,8,ĐẠT HÌNH,anh-mau/BBC-329.webp,tự chấm qua ảnh
+BBC-330,Bối cảnh,Nhà bà phù thủy sau lũy tre,103,5,8,ĐẠT HÌNH,anh-mau/BBC-330.webp,tự chấm qua ảnh
+BBC-331,Bối cảnh,Phố ngày không còn phép,103,5,8,ĐẠT HÌNH,anh-mau/BBC-331.webp,tự chấm qua ảnh
+BBC-332,Bối cảnh,Phố bên thiếu nắng,104,5,8,ĐẠT HÌNH,anh-mau/BBC-332.webp,tự chấm qua ảnh
+BBC-333,Bối cảnh,Phố hết vui màu xám,104,5,7,ĐẠT HÌNH,anh-mau/BBC-333.webp,tự chấm qua ảnh
+BBC-334,Bối cảnh,Vòng tròn cả phố trao nhau,104,5,8,ĐẠT HÌNH,anh-mau/BBC-334.webp,tự chấm qua ảnh
+BBC-335,Bối cảnh,Gác xép phòng trọ của rồng,105,5,8,ĐẠT HÌNH,anh-mau/BBC-335.webp,tự chấm qua ảnh
+BBC-336,Bối cảnh,Phòng khách có mưa riêng,105,5,8,ĐẠT HÌNH,anh-mau/BBC-336.webp,tự chấm qua ảnh
+BBC-337,Bối cảnh,Nóc nhà rồng nằm phơi,105,5,7,ĐẠT HÌNH,anh-mau/BBC-337.webp,tự chấm qua ảnh
+BBC-338,Bối cảnh,Sân tập lái chiếu,106,5,8,ĐẠT HÌNH,anh-mau/BBC-338.webp,tự chấm qua ảnh
+BBC-339,Bối cảnh,Đường chiếu bay giờ tan tầm,106,5,8,ĐẠT HÌNH,anh-mau/BBC-339.webp,tự chấm qua ảnh
+BBC-340,Bối cảnh,Bến chiếu trên nóc chợ,106,5,8,ĐẠT HÌNH,anh-mau/BBC-340.webp,tự chấm qua ảnh
+BBC-341,Bối cảnh,Lớp học thêm của mèo,107,5,8,ĐẠT HÌNH,anh-mau/BBC-341.webp,tự chấm qua ảnh
+BBC-342,Bối cảnh,Bên trong đầu Bông trống trơn,107,5,8,ĐẠT HÌNH,anh-mau/BBC-342.webp,tự chấm qua ảnh
+BBC-343,Bối cảnh,Lớp học hóa ao sen,108,5,8,ĐẠT HÌNH,anh-mau/BBC-343.webp,tự chấm qua ảnh
+BBC-344,Bối cảnh,Đầm ếch nhìn ngang mặt nước,108,5,8,ĐẠT HÌNH,anh-mau/BBC-344.webp,tự chấm qua ảnh
+BBC-345,Bối cảnh,Phòng thi môn Ác,109,5,7,ĐẠT HÌNH,anh-mau/BBC-345.webp,tự chấm qua ảnh
+BBC-346,Bối cảnh,Hang ác treo rèm hoa,109,5,8,ĐẠT HÌNH,anh-mau/BBC-346.webp,tự chấm qua ảnh
+BBC-347,Bối cảnh,Phố xếp hàng nhờ làm ác giúp,109,5,8,ĐẠT HÌNH,anh-mau/BBC-347.webp,tự chấm qua ảnh
+BBC-348,Bối cảnh,Buổi họp phụ huynh ngược,110,5,8,ĐẠT HÌNH,anh-mau/BBC-348.webp,tự chấm qua ảnh
+BBC-349,Bối cảnh,Phòng bố hồi nhỏ ngồi đợi thư,110,5,7,ĐẠT HÌNH,anh-mau/BBC-349.webp,tự chấm qua ảnh
+BDC-555,Đạo cụ,Máy in hóa đơn tí hon,51,4,8,ĐẠT HÌNH,anh-mau/BDC-555.webp,tự chấm qua ảnh
+BDC-556,Đạo cụ,Hóa đơn dài hai mét,51,4,8,ĐẠT HÌNH,anh-mau/BDC-556.webp,tự chấm qua ảnh
+BDC-557,Đạo cụ,Sổ ghi công từng món đồ,51,4,8,ĐẠT HÌNH,anh-mau/BDC-557.webp,tự chấm qua ảnh
+BDC-558,Đạo cụ,Biểu ngữ đình công của đồ vật,51,4,8,ĐẠT HÌNH,anh-mau/BDC-558.webp,tự chấm qua ảnh
+BDC-559,Đạo cụ,Thẻ công chăm sóc,51,4,8,ĐẠT HÌNH,anh-mau/BDC-559.webp,tự chấm qua ảnh
+BDC-560,Đạo cụ,Hóa đơn cuối của mẹ,51,4,8,ĐẠT HÌNH,anh-mau/BDC-560.webp,tự chấm qua ảnh
+BDC-561,Đạo cụ,Bản đồ các luật của mẹ,52,3,8,ĐẠT HÌNH,anh-mau/BDC-561.webp,tự chấm qua ảnh
+BDC-562,Đạo cụ,Búa nghị viện,52,3,8,ĐẠT HÌNH,anh-mau/BDC-562.webp,tự chấm qua ảnh
+BDC-563,Đạo cụ,Biển cấm tự mọc,52,3,8,ĐẠT HÌNH,anh-mau/BDC-563.webp,tự chấm qua ảnh
+BDC-564,Đạo cụ,Dãy khóa cửa quên gài,52,3,8,ĐẠT HÌNH,anh-mau/BDC-564.webp,tự chấm qua ảnh
+BDC-565,Đạo cụ,Hũ kẹo ngậm cho mẹ đỡ khản,52,3,8,ĐẠT HÌNH,anh-mau/BDC-565.webp,tự chấm qua ảnh
+BDC-566,Đạo cụ,Con dấu khổng lồ,53,2,8,ĐẠT HÌNH,anh-mau/BDC-566.webp,tự chấm qua ảnh
+BDC-567,Đạo cụ,Bàn làm việc mini của Bi,53,2,8,ĐẠT HÌNH,anh-mau/BDC-567.webp,tự chấm qua ảnh
+BDC-568,Đạo cụ,Hộp mực dấu đỏ,53,2,8,ĐẠT HÌNH,anh-mau/BDC-568.webp,tự chấm qua ảnh
+BDC-569,Đạo cụ,Chồng hồ sơ cao tới trần,53,2,8,ĐẠT HÌNH,anh-mau/BDC-569.webp,tự chấm qua ảnh
+BDC-570,Đạo cụ,Truyện tranh làm lệ phí,53,2,8,ĐẠT HÌNH,anh-mau/BDC-570.webp,tự chấm qua ảnh
+BDC-571,Đạo cụ,Dấu giả khắc khoai tây,53,2,7,ĐẠT HÌNH,anh-mau/BDC-571.webp,tự chấm qua ảnh
+BDC-572,Đạo cụ,Tờ ủy quyền cho người thương nhau,53,2,8,ĐẠT HÌNH,anh-mau/BDC-572.webp,tự chấm qua ảnh
+BDC-573,Đạo cụ,Bộ hộp ngày bảy màu,54,3,8,ĐẠT HÌNH,anh-mau/BDC-573.webp,tự chấm qua ảnh
+BDC-574,Đạo cụ,Lịch nổi biết xáo trộn,54,3,8,ĐẠT HÌNH,anh-mau/BDC-574.webp,tự chấm qua ảnh
+BDC-575,Đạo cụ,Thang kéo gác xép,54,3,8,ĐẠT HÌNH,anh-mau/BDC-575.webp,tự chấm qua ảnh
+BDC-576,Đạo cụ,Hộp sinh nhật Bi giấu,54,3,8,ĐẠT HÌNH,anh-mau/BDC-576.webp,tự chấm qua ảnh
+BDC-577,Đạo cụ,Hộp cuối để dành cho cháu,54,3,8,ĐẠT HÌNH,anh-mau/BDC-577.webp,tự chấm qua ảnh
+BDC-578,Đạo cụ,Sổ kiểm kê ngày của ông,54,3,8,ĐẠT HÌNH,anh-mau/BDC-578.webp,tự chấm qua ảnh
+BDC-579,Đạo cụ,Vé xiếc hết hạn,54,3,8,ĐẠT HÌNH,anh-mau/BDC-579.webp,tự chấm qua ảnh
+BDC-580,Đạo cụ,Đèn pin soi bóng,55,3,8,ĐẠT HÌNH,anh-mau/BDC-580.webp,tự chấm qua ảnh
+BDC-581,Đạo cụ,Rèm đen che cả phố,55,3,8,ĐẠT HÌNH,anh-mau/BDC-581.webp,tự chấm qua ảnh
+BDC-582,Đạo cụ,Dây chun nhảy của bà,55,3,8,ĐẠT HÌNH,anh-mau/BDC-582.webp,tự chấm qua ảnh
+BDC-583,Đạo cụ,Sổ lớp 7 thời xưa,55,3,8,ĐẠT HÌNH,anh-mau/BDC-583.webp,tự chấm qua ảnh
+BDC-584,Đạo cụ,Đề bài thầy được 3 điểm,56,3,8,ĐẠT HÌNH,anh-mau/BDC-584.webp,tự chấm qua ảnh
+BDC-585,Đạo cụ,Biển báo bị gạch đỏ,56,3,7,ĐẠT HÌNH,anh-mau/BDC-585.webp,tự chấm qua ảnh
+BDC-586,Đạo cụ,Văn bản phường bị trả lại,56,3,8,ĐẠT HÌNH,anh-mau/BDC-586.webp,tự chấm qua ảnh
+BDC-587,Đạo cụ,Sổ vì sao của Bi,56,3,8,ĐẠT HÌNH,anh-mau/BDC-587.webp,tự chấm qua ảnh
+BDC-588,Đạo cụ,Tờ hỏi thật lòng 10 điểm,56,3,8,ĐẠT HÌNH,anh-mau/BDC-588.webp,tự chấm qua ảnh
+BDC-589,Đạo cụ,Tượng Tèo đang giơ tay,57,4,8,ĐẠT HÌNH,anh-mau/BDC-589.webp,tự chấm qua ảnh
+BDC-590,Đạo cụ,Bảng luật chỉ được hỏi,57,4,8,ĐẠT HÌNH,anh-mau/BDC-590.webp,tự chấm qua ảnh
+BDC-591,Đạo cụ,Thực đơn toàn câu hỏi,57,4,8,ĐẠT HÌNH,anh-mau/BDC-591.webp,tự chấm qua ảnh
+BDC-592,Đạo cụ,Biên bản họp toàn dấu hỏi,57,4,8,ĐẠT HÌNH,anh-mau/BDC-592.webp,tự chấm qua ảnh
+BDC-593,Đạo cụ,Phiếu bài tập một câu hỏi,57,4,8,ĐẠT HÌNH,anh-mau/BDC-593.webp,tự chấm qua ảnh
+BDC-594,Đạo cụ,Bộ mười lá thăm môn học,58,4,7,ĐẠT HÌNH,anh-mau/BDC-594.webp,tự chấm qua ảnh
+BDC-595,Đạo cụ,Thời khóa biểu to bằng mặt phố,58,4,8,ĐẠT HÌNH,anh-mau/BDC-595.webp,tự chấm qua ảnh
+BDC-596,Đạo cụ,Cân hàng chia phân số,58,4,8,ĐẠT HÌNH,anh-mau/BDC-596.webp,tự chấm qua ảnh
+BDC-597,Đạo cụ,Phiếu điểm của người lớn,58,4,8,ĐẠT HÌNH,anh-mau/BDC-597.webp,tự chấm qua ảnh
+BDC-598,Đạo cụ,Com-pa khổng lồ,58,4,8,ĐẠT HÌNH,anh-mau/BDC-598.webp,tự chấm qua ảnh
+BDC-599,Đạo cụ,Máy đo thật lòng,59,3,8,ĐẠT HÌNH,anh-mau/BDC-599.webp,tự chấm qua ảnh
+BDC-600,Đạo cụ,Cúp úp ngược,59,3,8,ĐẠT HÌNH,anh-mau/BDC-600.webp,tự chấm qua ảnh
+BDC-601,Đạo cụ,Huy hiệu ngoan quá hạn,59,3,8,ĐẠT HÌNH,anh-mau/BDC-601.webp,tự chấm qua ảnh
+BDC-602,Đạo cụ,Tờ tự thú,59,3,8,ĐẠT HÌNH,anh-mau/BDC-602.webp,tự chấm qua ảnh
+BDC-603,Đạo cụ,Chiếc dép Tương gặm,59,3,8,ĐẠT HÌNH,anh-mau/BDC-603.webp,tự chấm qua ảnh
+BDC-604,Đạo cụ,Chổi vàng phạt danh dự,59,3,8,ĐẠT HÌNH,anh-mau/BDC-604.webp,tự chấm qua ảnh
+BDC-605,Đạo cụ,Bảng Lớn Lên,59,3,8,ĐẠT HÌNH,anh-mau/BDC-605.webp,tự chấm qua ảnh
+BDC-606,Đạo cụ,Máy in phiếu bé ngoan,60,2,8,ĐẠT HÌNH,anh-mau/BDC-606.webp,tự chấm qua ảnh
+BDC-607,Đạo cụ,Két sắt lời khen,60,2,8,ĐẠT HÌNH,anh-mau/BDC-607.webp,tự chấm qua ảnh
+BDC-608,Đạo cụ,Cọc phiếu mệnh giá một nghìn,60,2,8,ĐẠT HÌNH,anh-mau/BDC-608.webp,tự chấm qua ảnh
+BDC-609,Đạo cụ,Bảng giá rau bằng lời khen,60,2,8,ĐẠT HÌNH,anh-mau/BDC-609.webp,tự chấm qua ảnh
+BDC-610,Đạo cụ,Máy khen tự động,60,2,8,ĐẠT HÌNH,anh-mau/BDC-610.webp,tự chấm qua ảnh
+BDC-611,Đạo cụ,Kính soi khen giả,60,2,8,ĐẠT HÌNH,anh-mau/BDC-611.webp,tự chấm qua ảnh
+BDC-612,Đạo cụ,Xe kem Bi mua,60,2,8,ĐẠT HÌNH,anh-mau/BDC-612.webp,tự chấm qua ảnh
+BDC-613,Đạo cụ,Biển số nhà biết nhảy,61,3,8,ĐẠT HÌNH,anh-mau/BDC-613.webp,tự chấm qua ảnh
+BDC-614,Đạo cụ,Quà để lại cho nhà kế,61,3,8,ĐẠT HÌNH,anh-mau/BDC-614.webp,tự chấm qua ảnh
+BDC-615,Đạo cụ,Bàn chải lạc nhà,61,3,8,ĐẠT HÌNH,anh-mau/BDC-615.webp,tự chấm qua ảnh
+BDC-616,Đạo cụ,Hộp cơm ghi tên nhà lạ,61,3,8,ĐẠT HÌNH,anh-mau/BDC-616.webp,tự chấm qua ảnh
+BDC-617,Đạo cụ,Sơ đồ đổi nhà cả ngõ,61,3,8,ĐẠT HÌNH,anh-mau/BDC-617.webp,tự chấm qua ảnh
+BDC-618,Đạo cụ,Máy bấm số thứ tự,62,1,8,ĐẠT HÌNH,anh-mau/BDC-618.webp,tự chấm qua ảnh
+BDC-619,Đạo cụ,Dấu TẠM TRÚ,62,1,8,ĐẠT HÌNH,anh-mau/BDC-619.webp,tự chấm qua ảnh
+BDC-620,Đạo cụ,Sổ phường cũ,62,1,8,ĐẠT HÌNH,anh-mau/BDC-620.webp,tự chấm qua ảnh
+BDC-621,Đạo cụ,Bảng ký ức của phố,62,1,8,ĐẠT HÌNH,anh-mau/BDC-621.webp,tự chấm qua ảnh
+BDC-622,Đạo cụ,Ảnh thẻ trống không có mặt,62,1,7,ĐẠT HÌNH,anh-mau/BDC-622.webp,tự chấm qua ảnh
+BDC-623,Đạo cụ,Tờ khai tạm trú 47 bản,62,1,8,ĐẠT HÌNH,anh-mau/BDC-623.webp,tự chấm qua ảnh
+BDC-624,Đạo cụ,Đèn ngủ cho ma sợ tối,62,1,8,ĐẠT HÌNH,anh-mau/BDC-624.webp,tự chấm qua ảnh
+BDC-625,Đạo cụ,Hộ khẩu giả,62,1,8,ĐẠT HÌNH,anh-mau/BDC-625.webp,tự chấm qua ảnh
+BDC-626,Đạo cụ,Biển PHỞ NGON NHẤT VŨ TRỤ,63,3,8,ĐẠT HÌNH,anh-mau/BDC-626.webp,tự chấm qua ảnh
+BDC-627,Đạo cụ,Biển CẤM ĐỖ,63,3,8,ĐẠT HÌNH,anh-mau/BDC-627.webp,tự chấm qua ảnh
+BDC-628,Đạo cụ,Biển GIẢM 50%,63,3,8,ĐẠT HÌNH,anh-mau/BDC-628.webp,tự chấm qua ảnh
+BDC-629,Đạo cụ,Biển MỞ 24/7,63,3,8,ĐẠT HÌNH,anh-mau/BDC-629.webp,tự chấm qua ảnh
+BDC-630,Đạo cụ,Biển KẸO MIỄN PHÍ,63,3,8,ĐẠT HÌNH,anh-mau/BDC-630.webp,tự chấm qua ảnh
+BDC-631,Đạo cụ,Biển chỉ còn chữ CÁ,63,3,8,ĐẠT HÌNH,anh-mau/BDC-631.webp,tự chấm qua ảnh
+BDC-632,Đạo cụ,Biển KHÔNG CÓ CHUYỆN GÌ XẢY RA,63,3,8,ĐẠT HÌNH,anh-mau/BDC-632.webp,tự chấm qua ảnh
+BDC-633,Đạo cụ,Biển NHÀ CÓ NGƯỜI THƯƠNG NHAU,63,3,8,ĐẠT HÌNH,anh-mau/BDC-633.webp,tự chấm qua ảnh
+BDC-634,Đạo cụ,Thùng chữ cái rời,63,3,8,ĐẠT HÌNH,anh-mau/BDC-634.webp,tự chấm qua ảnh
+BDC-635,Đạo cụ,Mái chèo khổng lồ,64,3,7,ĐẠT HÌNH,anh-mau/BDC-635.webp,tự chấm qua ảnh
+BDC-636,Đạo cụ,Mỏ neo lời chào,64,3,8,ĐẠT HÌNH,anh-mau/BDC-636.webp,tự chấm qua ảnh
+BDC-637,Đạo cụ,Bảng đếm lời chào,64,3,8,ĐẠT HÌNH,anh-mau/BDC-637.webp,tự chấm qua ảnh
+BDC-638,Đạo cụ,Bản đồ trống tên ngõ,64,3,8,ĐẠT HÌNH,anh-mau/BDC-638.webp,tự chấm qua ảnh
+BDC-639,Đạo cụ,Phao mang tên nhà,64,3,8,ĐẠT HÌNH,anh-mau/BDC-639.webp,tự chấm qua ảnh
+BDC-640,Đạo cụ,La bàn của bà cụ,64,3,8,ĐẠT HÌNH,anh-mau/BDC-640.webp,tự chấm qua ảnh
+BDC-641,Đạo cụ,Lá thư cũ của bà ngoại,65,2,8,ĐẠT HÌNH,anh-mau/BDC-641.webp,tự chấm qua ảnh
+BDC-642,Đạo cụ,Đàn ô bay về,65,2,7,ĐẠT HÌNH,anh-mau/BDC-642.webp,tự chấm qua ảnh
+BDC-643,Đạo cụ,Đàn chìa khóa bay về,65,2,7,ĐẠT HÌNH,anh-mau/BDC-643.webp,tự chấm qua ảnh
+BDC-644,Đạo cụ,Răng sữa bay về,65,2,7,ĐẠT HÌNH,anh-mau/BDC-644.webp,tự chấm qua ảnh
+BDC-645,Đạo cụ,Hai trăm cuộn len của Mướp,65,2,8,ĐẠT HÌNH,anh-mau/BDC-645.webp,tự chấm qua ảnh
+BDC-646,Đạo cụ,Quả cầu đồ thất lạc che mặt trời,65,2,8,ĐẠT HÌNH,anh-mau/BDC-646.webp,tự chấm qua ảnh
+BDC-647,Đạo cụ,Giỏ đồ đem tặng,65,2,8,ĐẠT HÌNH,anh-mau/BDC-647.webp,tự chấm qua ảnh
+BDC-648,Đạo cụ,Áp phích NGỦ NHIỀU LO ÍT,66,2,8,ĐẠT HÌNH,anh-mau/BDC-648.webp,tự chấm qua ảnh
+BDC-649,Đạo cụ,Bục phát biểu cỡ mèo,66,2,8,ĐẠT HÌNH,anh-mau/BDC-649.webp,tự chấm qua ảnh
+BDC-650,Đạo cụ,Tờ chữ ký bằng dấu chân,66,2,8,ĐẠT HÌNH,anh-mau/BDC-650.webp,tự chấm qua ảnh
+BDC-651,Đạo cụ,Hộp các-tông phát từng nhà,66,2,8,ĐẠT HÌNH,anh-mau/BDC-651.webp,tự chấm qua ảnh
+BDC-652,Đạo cụ,Sổ ngân sách cạn sạch,66,2,8,ĐẠT HÌNH,anh-mau/BDC-652.webp,tự chấm qua ảnh
+BDC-653,Đạo cụ,Chuông giờ ngủ trưa,66,2,8,ĐẠT HÌNH,anh-mau/BDC-653.webp,tự chấm qua ảnh
+BDC-654,Đạo cụ,Áp phích phe đối lập của Tương,66,2,8,ĐẠT HÌNH,anh-mau/BDC-654.webp,tự chấm qua ảnh
+BDC-655,Đạo cụ,Vòng cổ sáng của Tương,67,4,8,ĐẠT HÌNH,anh-mau/BDC-655.webp,tự chấm qua ảnh
+BDC-656,Đạo cụ,Mũi Tương trên mặt Bông,67,4,8,ĐẠT HÌNH,anh-mau/BDC-656.webp,tự chấm qua ảnh
+BDC-657,Đạo cụ,Mũi Bông trên mặt Tương,67,4,8,ĐẠT HÌNH,anh-mau/BDC-657.webp,tự chấm qua ảnh
+BDC-658,Đạo cụ,Kẹp mũi bằng gỗ,67,4,8,ĐẠT HÌNH,anh-mau/BDC-658.webp,tự chấm qua ảnh
+BDC-659,Đạo cụ,Giá đổi mũi,67,4,8,ĐẠT HÌNH,anh-mau/BDC-659.webp,tự chấm qua ảnh
+BDC-660,Đạo cụ,Con chuột ảo bằng mùi,67,4,7,ĐẠT HÌNH,anh-mau/BDC-660.webp,tự chấm qua ảnh
+BDC-661,Đạo cụ,Biểu ngữ 8 GIỜ NGỦ 8 GIỜ BỚI,68,3,8,ĐẠT HÌNH,anh-mau/BDC-661.webp,tự chấm qua ảnh
+BDC-662,Đạo cụ,Hợp đồng ba bên,68,3,8,ĐẠT HÌNH,anh-mau/BDC-662.webp,tự chấm qua ảnh
+BDC-663,Đạo cụ,Bàn đàm phán thấp cỡ gà,68,3,8,ĐẠT HÌNH,anh-mau/BDC-663.webp,tự chấm qua ảnh
+BDC-664,Đạo cụ,Rổ trứng trống không,68,3,8,ĐẠT HÌNH,anh-mau/BDC-664.webp,tự chấm qua ảnh
+BDC-665,Đạo cụ,Loa tay cỡ gà,68,3,8,ĐẠT HÌNH,anh-mau/BDC-665.webp,tự chấm qua ảnh
+BDC-666,Đạo cụ,Hòm phiếu mini,69,3,8,ĐẠT HÌNH,anh-mau/BDC-666.webp,tự chấm qua ảnh
+BDC-667,Đạo cụ,Lá phiếu que kem,69,3,7,ĐẠT HÌNH,anh-mau/BDC-667.webp,tự chấm qua ảnh
+BDC-668,Đạo cụ,Tượng đài kiến,69,3,8,ĐẠT HÌNH,anh-mau/BDC-668.webp,tự chấm qua ảnh
+BDC-669,Đạo cụ,Thùng đường mua phiếu,69,3,8,ĐẠT HÌNH,anh-mau/BDC-669.webp,tự chấm qua ảnh
+BDC-670,Đạo cụ,Bảng kiểm phiếu dài vô tận,69,3,8,ĐẠT HÌNH,anh-mau/BDC-670.webp,tự chấm qua ảnh
+BDC-671,Đạo cụ,Biển KHU TỰ TRỊ BẾP,69,3,8,ĐẠT HÌNH,anh-mau/BDC-671.webp,tự chấm qua ảnh
+BDC-672,Đạo cụ,Áp phích thua cuộc của Mướp,69,3,8,ĐẠT HÌNH,anh-mau/BDC-672.webp,tự chấm qua ảnh
+BDC-673,Đạo cụ,Lọ mật mười hai cuộc đời,70,3,8,ĐẠT HÌNH,anh-mau/BDC-673.webp,tự chấm qua ảnh
+BDC-674,Đạo cụ,Thìa mật,70,3,8,ĐẠT HÌNH,anh-mau/BDC-674.webp,tự chấm qua ảnh
+BDC-675,Đạo cụ,Thẻ chấm công ong,70,3,8,ĐẠT HÌNH,anh-mau/BDC-675.webp,tự chấm qua ảnh
+BDC-676,Đạo cụ,Giỏ phấn hoa,70,3,8,ĐẠT HÌNH,anh-mau/BDC-676.webp,tự chấm qua ảnh
+BDC-677,Đạo cụ,Bản đồ hoa vẽ bằng điệu nhảy,70,3,7,ĐẠT HÌNH,anh-mau/BDC-677.webp,tự chấm qua ảnh
+BDC-678,Đạo cụ,Gói hạt giống hoa,70,3,8,ĐẠT HÌNH,anh-mau/BDC-678.webp,tự chấm qua ảnh
+BDC-679,Đạo cụ,Cúp cầu thủ xuất sắc nhất ngõ,71,3,8,ĐẠT HÌNH,anh-mau/BDC-679.webp,tự chấm qua ảnh
+BDC-680,Đạo cụ,Bảng xếp hạng ngõ,71,3,8,ĐẠT HÌNH,anh-mau/BDC-680.webp,tự chấm qua ảnh
+BDC-681,Đạo cụ,Màn hình chiếu chậm,71,3,8,ĐẠT HÌNH,anh-mau/BDC-681.webp,tự chấm qua ảnh
+BDC-682,Đạo cụ,Băng rôn cổ động viên,71,3,8,ĐẠT HÌNH,anh-mau/BDC-682.webp,tự chấm qua ảnh
+BDC-683,Đạo cụ,Micro lông xù của camera,71,3,8,ĐẠT HÌNH,anh-mau/BDC-683.webp,tự chấm qua ảnh
+BDC-684,Đạo cụ,Thanh tiến trình trên đầu ông,72,3,8,ĐẠT HÌNH,anh-mau/BDC-684.webp,tự chấm qua ảnh
+BDC-685,Đạo cụ,Nút khôi phục cài đặt gốc,72,3,8,ĐẠT HÌNH,anh-mau/BDC-685.webp,tự chấm qua ảnh
+BDC-686,Đạo cụ,Thông báo phiên bản mới,72,3,8,ĐẠT HÌNH,anh-mau/BDC-686.webp,tự chấm qua ảnh
+BDC-687,Đạo cụ,Thùng rác kỷ niệm,72,3,8,ĐẠT HÌNH,anh-mau/BDC-687.webp,tự chấm qua ảnh
+BDC-688,Đạo cụ,Sổ tay sao lưu đời ông,72,3,8,ĐẠT HÌNH,anh-mau/BDC-688.webp,tự chấm qua ảnh
+BDC-689,Đạo cụ,Thanh dung lượng đầy,72,3,8,ĐẠT HÌNH,anh-mau/BDC-689.webp,tự chấm qua ảnh
+BDC-690,Đạo cụ,Thanh sóng nổi trên nóc nhà,73,4,8,ĐẠT HÌNH,anh-mau/BDC-690.webp,tự chấm qua ảnh
+BDC-691,Đạo cụ,Ăng-ten bằng ảnh gia đình,73,4,8,ĐẠT HÌNH,anh-mau/BDC-691.webp,tự chấm qua ảnh
+BDC-692,Đạo cụ,Ghế lăn của bố,73,4,8,ĐẠT HÌNH,anh-mau/BDC-692.webp,tự chấm qua ảnh
+BDC-693,Đạo cụ,Bàn học chung cả trường,73,4,8,ĐẠT HÌNH,anh-mau/BDC-693.webp,tự chấm qua ảnh
+BDC-694,Đạo cụ,Sofa chồng ba tầng,73,4,8,ĐẠT HÌNH,anh-mau/BDC-694.webp,tự chấm qua ảnh
+BDC-695,Đạo cụ,Bản đồ sóng của phố,73,4,8,ĐẠT HÌNH,anh-mau/BDC-695.webp,tự chấm qua ảnh
+BDC-696,Đạo cụ,Cửa nhỏ cho tin nhắn gõ,74,2,8,ĐẠT HÌNH,anh-mau/BDC-696.webp,tự chấm qua ảnh
+BDC-697,Đạo cụ,Vòng cổ ghi tên người nhận,74,2,8,ĐẠT HÌNH,anh-mau/BDC-697.webp,tự chấm qua ảnh
+BDC-698,Đạo cụ,Bát ăn toàn chữ cái,74,2,8,ĐẠT HÌNH,anh-mau/BDC-698.webp,tự chấm qua ảnh
+BDC-699,Đạo cụ,Điện thoại cũ của bố mười năm trước,74,2,8,ĐẠT HÌNH,anh-mau/BDC-699.webp,tự chấm qua ảnh
+BDC-700,Đạo cụ,Nút thu hồi khổng lồ,74,2,8,ĐẠT HÌNH,anh-mau/BDC-700.webp,tự chấm qua ảnh
+BDC-701,Đạo cụ,Chìa khóa hình trái tim,75,4,8,ĐẠT HÌNH,anh-mau/BDC-701.webp,tự chấm qua ảnh
+BDC-702,Đạo cụ,Lỗ khóa nhìn trộm khổng lồ,75,4,8,ĐẠT HÌNH,anh-mau/BDC-702.webp,tự chấm qua ảnh
+BDC-703,Đạo cụ,Sổ lời khen mẫu,75,4,8,ĐẠT HÌNH,anh-mau/BDC-703.webp,tự chấm qua ảnh
+BDC-704,Đạo cụ,Kim đo khen thật khen giả,75,4,8,ĐẠT HÌNH,anh-mau/BDC-704.webp,tự chấm qua ảnh
+BDC-705,Đạo cụ,Khay cơm luồn khe cửa,75,4,8,ĐẠT HÌNH,anh-mau/BDC-705.webp,tự chấm qua ảnh
+BDC-706,Đạo cụ,Con diều to bằng tòa nhà,76,2,8,ĐẠT HÌNH,anh-mau/BDC-706.webp,tự chấm qua ảnh
+BDC-707,Đạo cụ,Cái cày đẽo dở,76,2,8,ĐẠT HÌNH,anh-mau/BDC-707.webp,tự chấm qua ảnh
+BDC-708,Đạo cụ,Đuôi diều dài cả phố,76,2,8,ĐẠT HÌNH,anh-mau/BDC-708.webp,tự chấm qua ảnh
+BDC-709,Đạo cụ,Bộ đồ đẽo gỗ bo tròn,76,2,8,ĐẠT HÌNH,anh-mau/BDC-709.webp,tự chấm qua ảnh
+BDC-710,Đạo cụ,Cuộn dây diều to bằng bánh xe,76,2,8,ĐẠT HÌNH,anh-mau/BDC-710.webp,tự chấm qua ảnh
+BDC-711,Đạo cụ,Bảng phân việc trăm dòng,76,2,8,ĐẠT HÌNH,anh-mau/BDC-711.webp,tự chấm qua ảnh
+BDC-712,Đạo cụ,Đôi giày to bằng chiếc xuồng,77,3,8,ĐẠT HÌNH,anh-mau/BDC-712.webp,tự chấm qua ảnh
+BDC-713,Đạo cụ,Cặp sách to chắn cổng trường,77,3,8,ĐẠT HÌNH,anh-mau/BDC-713.webp,tự chấm qua ảnh
+BDC-714,Đạo cụ,Thước đo độ khoe,77,3,8,ĐẠT HÌNH,anh-mau/BDC-714.webp,tự chấm qua ảnh
+BDC-715,Đạo cụ,Vé tháng đi rồng,78,3,8,ĐẠT HÌNH,anh-mau/BDC-715.webp,tự chấm qua ảnh
+BDC-716,Đạo cụ,Biển bến đỗ rồng,78,3,8,ĐẠT HÌNH,anh-mau/BDC-716.webp,tự chấm qua ảnh
+BDC-717,Đạo cụ,Thang mây hạ cánh,78,3,8,ĐẠT HÌNH,anh-mau/BDC-717.webp,tự chấm qua ảnh
+BDC-718,Đạo cụ,Trống nhỏ giữ nhịp,78,3,8,ĐẠT HÌNH,anh-mau/BDC-718.webp,tự chấm qua ảnh
+BDC-719,Đạo cụ,Sàng thóc khổng lồ,79,4,8,ĐẠT HÌNH,anh-mau/BDC-719.webp,tự chấm qua ảnh
+BDC-720,Đạo cụ,Đống thóc lẫn gạo,79,4,8,ĐẠT HÌNH,anh-mau/BDC-720.webp,tự chấm qua ảnh
+BDC-721,Đạo cụ,Nhãn phân loại dán khắp nơi,79,4,8,ĐẠT HÌNH,anh-mau/BDC-721.webp,tự chấm qua ảnh
+BDC-722,Đạo cụ,Xe buýt có mái chèo,79,4,8,ĐẠT HÌNH,anh-mau/BDC-722.webp,tự chấm qua ảnh
+BDC-723,Đạo cụ,Hộp giọng nói bị tráo,79,4,8,ĐẠT HÌNH,anh-mau/BDC-723.webp,tự chấm qua ảnh
+BDC-724,Đạo cụ,Giỏ LẪN VUI,79,4,8,ĐẠT HÌNH,anh-mau/BDC-724.webp,tự chấm qua ảnh
+BDC-725,Đạo cụ,Hàng rào tự mọc,80,4,8,ĐẠT HÌNH,anh-mau/BDC-725.webp,tự chấm qua ảnh
+BDC-726,Đạo cụ,Lồng bảo vệ nhốt ông,80,4,8,ĐẠT HÌNH,anh-mau/BDC-726.webp,tự chấm qua ảnh
+BDC-727,Đạo cụ,Cây cầu mọc ra giữa hai nhà,80,4,8,ĐẠT HÌNH,anh-mau/BDC-727.webp,tự chấm qua ảnh
+BDC-728,Đạo cụ,Bao điện thoại mọc trễ,80,4,8,ĐẠT HÌNH,anh-mau/BDC-728.webp,tự chấm qua ảnh
+BDC-729,Đạo cụ,Khóa xe đạp khổng lồ,80,4,8,ĐẠT HÌNH,anh-mau/BDC-729.webp,tự chấm qua ảnh
+BDC-730,Đạo cụ,Lá khoai khổng lồ,81,4,8,ĐẠT HÌNH,anh-mau/BDC-730.webp,tự chấm qua ảnh
+BDC-731,Đạo cụ,Thuyền chở lời nhắc,81,4,8,ĐẠT HÌNH,anh-mau/BDC-731.webp,tự chấm qua ảnh
+BDC-732,Đạo cụ,Chậu lướt sóng của Bi,81,4,8,ĐẠT HÌNH,anh-mau/BDC-732.webp,tự chấm qua ảnh
+BDC-733,Đạo cụ,Vòi nhắc nhở,81,4,8,ĐẠT HÌNH,anh-mau/BDC-733.webp,tự chấm qua ảnh
+BDC-734,Đạo cụ,Cột đo mực nước nhắc,81,4,8,ĐẠT HÌNH,anh-mau/BDC-734.webp,tự chấm qua ảnh
+BDC-735,Đạo cụ,Bè tre của phố,81,4,8,ĐẠT HÌNH,anh-mau/BDC-735.webp,tự chấm qua ảnh
+BDC-736,Đạo cụ,Hộp quà sinh nhật mờ,82,4,7,ĐẠT HÌNH,anh-mau/BDC-736.webp,tự chấm qua ảnh
+BDC-737,Đạo cụ,Sổ đếm trước,82,4,8,ĐẠT HÌNH,anh-mau/BDC-737.webp,tự chấm qua ảnh
+BDC-738,Đạo cụ,Giỏ tre đựng cua,82,4,8,ĐẠT HÌNH,anh-mau/BDC-738.webp,tự chấm qua ảnh
+BDC-739,Đạo cụ,Nồi bún riêu,82,4,8,ĐẠT HÌNH,anh-mau/BDC-739.webp,tự chấm qua ảnh
+BDC-740,Đạo cụ,Bảng việc đã xong,82,4,8,ĐẠT HÌNH,anh-mau/BDC-740.webp,tự chấm qua ảnh
+BDC-741,Đạo cụ,Mũ của Bơ bị thổi bay,83,3,7,ĐẠT HÌNH,anh-mau/BDC-741.webp,tự chấm qua ảnh
+BDC-742,Đạo cụ,Máy đo gió lời nói,83,3,8,ĐẠT HÌNH,anh-mau/BDC-742.webp,tự chấm qua ảnh
+BDC-743,Đạo cụ,Điện thoại thổi gió,83,3,7,ĐẠT HÌNH,anh-mau/BDC-743.webp,tự chấm qua ảnh
+BDC-744,Đạo cụ,Bảng tin bão lời trêu,83,3,8,ĐẠT HÌNH,anh-mau/BDC-744.webp,tự chấm qua ảnh
+BDC-745,Đạo cụ,Con diều đầu tiên của Bơ,83,3,8,ĐẠT HÌNH,anh-mau/BDC-745.webp,tự chấm qua ảnh
+BDC-746,Đạo cụ,Bao cát chằng mái,83,3,8,ĐẠT HÌNH,anh-mau/BDC-746.webp,tự chấm qua ảnh
+BDC-747,Đạo cụ,Bộ tám cuốn sách làm chứng,84,3,8,ĐẠT HÌNH,anh-mau/BDC-747.webp,tự chấm qua ảnh
+BDC-748,Đạo cụ,Cuốn sách phố của ông,84,3,8,ĐẠT HÌNH,anh-mau/BDC-748.webp,tự chấm qua ảnh
+BDC-749,Đạo cụ,Sách bịa ruột trắng,84,3,8,ĐẠT HÌNH,anh-mau/BDC-749.webp,tự chấm qua ảnh
+BDC-750,Đạo cụ,Truyện tranh Bi đem làm chứng,84,3,8,ĐẠT HÌNH,anh-mau/BDC-750.webp,tự chấm qua ảnh
+BDC-751,Đạo cụ,Thẻ TỚ ĐOÁN,84,3,8,ĐẠT HÌNH,anh-mau/BDC-751.webp,tự chấm qua ảnh
+BDC-752,Đạo cụ,Con dấu nguồn,84,3,8,ĐẠT HÌNH,anh-mau/BDC-752.webp,tự chấm qua ảnh
+BDC-753,Đạo cụ,Mâm cơm năm mươi chỗ,85,3,8,ĐẠT HÌNH,anh-mau/BDC-753.webp,tự chấm qua ảnh
+BDC-754,Đạo cụ,Thẻ tên người làm ra món,85,3,8,ĐẠT HÌNH,anh-mau/BDC-754.webp,tự chấm qua ảnh
+BDC-755,Đạo cụ,Quả xoài cát,85,3,8,ĐẠT HÌNH,anh-mau/BDC-755.webp,tự chấm qua ảnh
+BDC-756,Đạo cụ,Hạt cơm phát sáng,85,3,8,ĐẠT HÌNH,anh-mau/BDC-756.webp,tự chấm qua ảnh
+BDC-757,Đạo cụ,Bó mạ,85,3,8,ĐẠT HÌNH,anh-mau/BDC-757.webp,tự chấm qua ảnh
+BDC-758,Đạo cụ,Đồng hồ quả lắc của ông,86,2,8,ĐẠT HÌNH,anh-mau/BDC-758.webp,tự chấm qua ảnh
+BDC-759,Đạo cụ,Bảng đếm bình minh của Bi,86,2,8,ĐẠT HÌNH,anh-mau/BDC-759.webp,tự chấm qua ảnh
+BDC-760,Đạo cụ,Lá phiếu bình minh chính thức,86,2,8,ĐẠT HÌNH,anh-mau/BDC-760.webp,tự chấm qua ảnh
+BDC-761,Đạo cụ,Bữa sáng trôi lơ lửng,86,2,7,ĐẠT HÌNH,anh-mau/BDC-761.webp,tự chấm qua ảnh
+BDC-762,Đạo cụ,Cần tăng tốc của nhà,86,2,8,ĐẠT HÌNH,anh-mau/BDC-762.webp,tự chấm qua ảnh
+BDC-763,Đạo cụ,Rèm cửa sổ quỹ đạo,86,2,8,ĐẠT HÌNH,anh-mau/BDC-763.webp,tự chấm qua ảnh
+BDC-764,Đạo cụ,Vạch đường cho tiếng nói,87,3,8,ĐẠT HÌNH,anh-mau/BDC-764.webp,tự chấm qua ảnh
+BDC-765,Đạo cụ,Đồng hồ hẹn giờ nói trước,87,3,8,ĐẠT HÌNH,anh-mau/BDC-765.webp,tự chấm qua ảnh
+BDC-766,Đạo cụ,Ống nghe chờ tiếng,87,3,8,ĐẠT HÌNH,anh-mau/BDC-766.webp,tự chấm qua ảnh
+BDC-767,Đạo cụ,Xe cứu thương chờ còi,87,3,7,ĐẠT HÌNH,anh-mau/BDC-767.webp,tự chấm qua ảnh
+BDC-768,Đạo cụ,Ghế nghỉ chân của chữ,87,3,8,ĐẠT HÌNH,anh-mau/BDC-768.webp,tự chấm qua ảnh
+BDC-769,Đạo cụ,Thước đo khoảng cách Mặt Trăng,88,2,7,ĐẠT HÌNH,anh-mau/BDC-769.webp,tự chấm qua ảnh
+BDC-770,Đạo cụ,Sổ lời hứa của phố,88,2,8,ĐẠT HÌNH,anh-mau/BDC-770.webp,tự chấm qua ảnh
+BDC-771,Đạo cụ,Thư trách của chú Cuội,88,2,8,ĐẠT HÌNH,anh-mau/BDC-771.webp,tự chấm qua ảnh
+BDC-772,Đạo cụ,Dây kéo trăng bện bằng lời hứa,88,2,7,ĐẠT HÌNH,anh-mau/BDC-772.webp,tự chấm qua ảnh
+BDC-773,Đạo cụ,Bánh trung thu ghi lời hứa,88,2,8,ĐẠT HÌNH,anh-mau/BDC-773.webp,tự chấm qua ảnh
+BDC-774,Đạo cụ,Đèn lồng cá chép,88,2,8,ĐẠT HÌNH,anh-mau/BDC-774.webp,tự chấm qua ảnh
+BDC-775,Đạo cụ,Chậu tắm thử nghiệm,89,3,8,ĐẠT HÌNH,anh-mau/BDC-775.webp,tự chấm qua ảnh
+BDC-776,Đạo cụ,Vịt cao su trọng tài,89,3,8,ĐẠT HÌNH,anh-mau/BDC-776.webp,tự chấm qua ảnh
+BDC-777,Đạo cụ,Bảng mật độ hành tinh,89,3,8,ĐẠT HÌNH,anh-mau/BDC-777.webp,tự chấm qua ảnh
+BDC-778,Đạo cụ,Phao vành đai,89,3,8,ĐẠT HÌNH,anh-mau/BDC-778.webp,tự chấm qua ảnh
+BDC-779,Đạo cụ,Vợt vớt hành tinh,89,3,8,ĐẠT HÌNH,anh-mau/BDC-779.webp,tự chấm qua ảnh
+BDC-780,Đạo cụ,Hũ đường lẫn sao,90,3,8,ĐẠT HÌNH,anh-mau/BDC-780.webp,tự chấm qua ảnh
+BDC-781,Đạo cụ,Tên lửa gửi thìa,90,3,8,ĐẠT HÌNH,anh-mau/BDC-781.webp,tự chấm qua ảnh
+BDC-782,Đạo cụ,Cốc trà nặng như núi,90,3,8,ĐẠT HÌNH,anh-mau/BDC-782.webp,tự chấm qua ảnh
+BDC-783,Đạo cụ,Cần cẩu bất lực,90,3,7,ĐẠT HÌNH,anh-mau/BDC-783.webp,tự chấm qua ảnh
+BDC-784,Đạo cụ,Đòn bẩy của ông,90,3,7,ĐẠT HÌNH,anh-mau/BDC-784.webp,tự chấm qua ảnh
+BDC-785,Đạo cụ,Cân gãy kim,90,3,8,ĐẠT HÌNH,anh-mau/BDC-785.webp,tự chấm qua ảnh
+BDC-786,Đạo cụ,Biển CẨN THẬN VẬT RẤT NHỎ,90,3,7,ĐẠT HÌNH,anh-mau/BDC-786.webp,tự chấm qua ảnh
+BDC-787,Đạo cụ,Đồng hồ hai mặt,91,3,8,ĐẠT HÌNH,anh-mau/BDC-787.webp,tự chấm qua ảnh
+BDC-788,Đạo cụ,Lịch sol,91,3,8,ĐẠT HÌNH,anh-mau/BDC-788.webp,tự chấm qua ảnh
+BDC-789,Đạo cụ,Hộp đựng 39 phút,91,3,8,ĐẠT HÌNH,anh-mau/BDC-789.webp,tự chấm qua ảnh
+BDC-790,Đạo cụ,Bữa sáng lúc nửa đêm,91,3,7,ĐẠT HÌNH,anh-mau/BDC-790.webp,tự chấm qua ảnh
+BDC-791,Đạo cụ,Vạch chia múi giờ giữa phố,91,3,7,ĐẠT HÌNH,anh-mau/BDC-791.webp,tự chấm qua ảnh
+BDC-792,Đạo cụ,Bảng hẹn gặp nhau 15 phút,91,3,8,ĐẠT HÌNH,anh-mau/BDC-792.webp,tự chấm qua ảnh
+BDC-793,Đạo cụ,Lịch đếm chín ngày,92,3,8,ĐẠT HÌNH,anh-mau/BDC-793.webp,tự chấm qua ảnh
+BDC-794,Đạo cụ,Hũ thủy tinh đựng Chín,92,3,8,ĐẠT HÌNH,anh-mau/BDC-794.webp,tự chấm qua ảnh
+BDC-795,Đạo cụ,Ba lô bình nước chở Chín,92,3,8,ĐẠT HÌNH,anh-mau/BDC-795.webp,tự chấm qua ảnh
+BDC-796,Đạo cụ,Khăn quàng cho giọt nước,92,3,8,ĐẠT HÌNH,anh-mau/BDC-796.webp,tự chấm qua ảnh
+BDC-797,Đạo cụ,Cửa sập trên trời,92,3,7,ĐẠT HÌNH,anh-mau/BDC-797.webp,tự chấm qua ảnh
+BDC-798,Đạo cụ,Dây buộc giữ mây,92,3,8,ĐẠT HÌNH,anh-mau/BDC-798.webp,tự chấm qua ảnh
+BDC-799,Đạo cụ,Bản đồ nổi lệch phố,93,4,8,ĐẠT HÌNH,anh-mau/BDC-799.webp,tự chấm qua ảnh
+BDC-800,Đạo cụ,Chồng kiện hàng giao nhầm,93,4,8,ĐẠT HÌNH,anh-mau/BDC-800.webp,tự chấm qua ảnh
+BDC-801,Đạo cụ,Đồng hồ vệ tinh,93,4,8,ĐẠT HÌNH,anh-mau/BDC-801.webp,tự chấm qua ảnh
+BDC-802,Đạo cụ,Núm chỉnh 38,93,4,8,ĐẠT HÌNH,anh-mau/BDC-802.webp,tự chấm qua ảnh
+BDC-803,Đạo cụ,Sổ nhớ đường của ông,93,4,8,ĐẠT HÌNH,anh-mau/BDC-803.webp,tự chấm qua ảnh
+BDC-804,Đạo cụ,Hóa đơn ướt,94,4,7,ĐẠT HÌNH,anh-mau/BDC-804.webp,tự chấm qua ảnh
+BDC-805,Đạo cụ,Máy đếm hơi thở,94,4,8,ĐẠT HÌNH,anh-mau/BDC-805.webp,tự chấm qua ảnh
+BDC-806,Đạo cụ,Bàn đàm phán nửa nước nửa cạn,94,4,8,ĐẠT HÌNH,anh-mau/BDC-806.webp,tự chấm qua ảnh
+BDC-807,Đạo cụ,Bao gom rác biển,94,4,8,ĐẠT HÌNH,anh-mau/BDC-807.webp,tự chấm qua ảnh
+BDC-808,Đạo cụ,Biên nhận vỏ sò,94,4,8,ĐẠT HÌNH,anh-mau/BDC-808.webp,tự chấm qua ảnh
+BDC-809,Đạo cụ,Cốc trà tự nghiêng,95,4,8,ĐẠT HÌNH,anh-mau/BDC-809.webp,tự chấm qua ảnh
+BDC-810,Đạo cụ,Tay vịn mọc khắp phố,95,4,8,ĐẠT HÌNH,anh-mau/BDC-810.webp,tự chấm qua ảnh
+BDC-811,Đạo cụ,Quả địa cầu có toa tàu,95,4,8,ĐẠT HÌNH,anh-mau/BDC-811.webp,tự chấm qua ảnh
+BDC-812,Đạo cụ,Đồng hồ tốc độ 1.675,95,4,8,ĐẠT HÌNH,anh-mau/BDC-812.webp,tự chấm qua ảnh
+BDC-813,Đạo cụ,Quầy bán dây an toàn,95,4,8,ĐẠT HÌNH,anh-mau/BDC-813.webp,tự chấm qua ảnh
+BDC-814,Đạo cụ,Mâm cỗ sáu người,96,3,8,ĐẠT HÌNH,anh-mau/BDC-814.webp,tự chấm qua ảnh
+BDC-815,Đạo cụ,Mâm hình xoắn ốc,96,3,8,ĐẠT HÌNH,anh-mau/BDC-815.webp,tự chấm qua ảnh
+BDC-816,Đạo cụ,Sổ lệ làng,96,3,8,ĐẠT HÌNH,anh-mau/BDC-816.webp,tự chấm qua ảnh
+BDC-817,Đạo cụ,Bát lạc luộc,96,3,8,ĐẠT HÌNH,anh-mau/BDC-817.webp,tự chấm qua ảnh
+BDC-818,Đạo cụ,Đũa cho người tám tay,96,3,8,ĐẠT HÌNH,anh-mau/BDC-818.webp,tự chấm qua ảnh
+BDC-819,Đạo cụ,Thư đóng dấu 2046,97,2,7,ĐẠT HÌNH,anh-mau/BDC-819.webp,tự chấm qua ảnh
+BDC-820,Đạo cụ,Hộp thư hai thời,97,2,8,ĐẠT HÌNH,anh-mau/BDC-820.webp,tự chấm qua ảnh
+BDC-821,Đạo cụ,Thư trách móc,97,2,8,ĐẠT HÌNH,anh-mau/BDC-821.webp,tự chấm qua ảnh
+BDC-822,Đạo cụ,Điện thoại trong suốt 2046,97,2,8,ĐẠT HÌNH,anh-mau/BDC-822.webp,tự chấm qua ảnh
+BDC-823,Đạo cụ,Bảng tương lai đổi từng dòng,97,2,8,ĐẠT HÌNH,anh-mau/BDC-823.webp,tự chấm qua ảnh
+BDC-824,Đạo cụ,Thư Bi viết bằng sáp màu,97,2,8,ĐẠT HÌNH,anh-mau/BDC-824.webp,tự chấm qua ảnh
+BDC-825,Đạo cụ,Khung kính khổng lồ,98,3,8,ĐẠT HÌNH,anh-mau/BDC-825.webp,tự chấm qua ảnh
+BDC-826,Đạo cụ,Thẻ hiện vật,98,3,8,ĐẠT HÌNH,anh-mau/BDC-826.webp,tự chấm qua ảnh
+BDC-827,Đạo cụ,Dây chắn nhung đỏ,98,3,8,ĐẠT HÌNH,anh-mau/BDC-827.webp,tự chấm qua ảnh
+BDC-828,Đạo cụ,Hợp đồng gia hạn,98,3,8,ĐẠT HÌNH,anh-mau/BDC-828.webp,tự chấm qua ảnh
+BDC-829,Đạo cụ,Album mỗi năm một tấm,98,3,8,ĐẠT HÌNH,anh-mau/BDC-829.webp,tự chấm qua ảnh
+BDC-830,Đạo cụ,Vé tham quan phố,98,3,7,ĐẠT HÌNH,anh-mau/BDC-830.webp,tự chấm qua ảnh
+BDC-831,Đạo cụ,Máy ảnh trăm năm,98,3,8,ĐẠT HÌNH,anh-mau/BDC-831.webp,tự chấm qua ảnh
+BDC-832,Đạo cụ,"Bộ hộp ngày mai (nắng, mưa, thi, lễ)",99,4,8,ĐẠT HÌNH,anh-mau/BDC-832.webp,tự chấm qua ảnh
+BDC-833,Đạo cụ,Biển NGÀY MAI CÒN 3 HỘP,99,4,8,ĐẠT HÌNH,anh-mau/BDC-833.webp,tự chấm qua ảnh
+BDC-834,Đạo cụ,Phiếu mua trước,99,4,8,ĐẠT HÌNH,anh-mau/BDC-834.webp,tự chấm qua ảnh
+BDC-835,Đạo cụ,Kệ hàng trống trơn,99,4,8,ĐẠT HÌNH,anh-mau/BDC-835.webp,tự chấm qua ảnh
+BDC-836,Đạo cụ,Micro vàng,100,3,8,ĐẠT HÌNH,anh-mau/BDC-836.webp,tự chấm qua ảnh
+BDC-837,Đạo cụ,Kịch bản tự viết,100,3,8,ĐẠT HÌNH,anh-mau/BDC-837.webp,tự chấm qua ảnh
+BDC-838,Đạo cụ,Mưa kẹo,100,3,8,ĐẠT HÌNH,anh-mau/BDC-838.webp,tự chấm qua ảnh
+BDC-839,Đạo cụ,Biển VAI PHỤ,100,3,8,ĐẠT HÌNH,anh-mau/BDC-839.webp,tự chấm qua ảnh
+BDC-840,Đạo cụ,Micro chia nhiều nhánh,100,3,8,ĐẠT HÌNH,anh-mau/BDC-840.webp,tự chấm qua ảnh
+BDC-841,Đạo cụ,Bút sửa chuyện,100,3,8,ĐẠT HÌNH,anh-mau/BDC-841.webp,tự chấm qua ảnh
+BDC-842,Đạo cụ,Sách phép giấy dó,chung,3,8,ĐẠT HÌNH,anh-mau/BDC-842.webp,tự chấm qua ảnh
+BDC-843,Đạo cụ,Chiếu cói bay,chung,2,7,ĐẠT HÌNH,anh-mau/BDC-843.webp,tự chấm qua ảnh
+BDC-844,Đạo cụ,Quạt mo gọi gió,chung,2,8,ĐẠT HÌNH,anh-mau/BDC-844.webp,tự chấm qua ảnh
+BDC-845,Đạo cụ,Quang gánh đựng phép,chung,3,8,ĐẠT HÌNH,anh-mau/BDC-845.webp,tự chấm qua ảnh
+BDC-846,Đạo cụ,Nơ phép của Bông phát sáng,chung,3,8,ĐẠT HÌNH,anh-mau/BDC-846.webp,tự chấm qua ảnh
+BDC-847,Đạo cụ,Đèn bão lớp phép,chung,1,8,ĐẠT HÌNH,anh-mau/BDC-847.webp,tự chấm qua ảnh
+BDC-848,Đạo cụ,Bút lông vẽ phép,chung,2,8,ĐẠT HÌNH,anh-mau/BDC-848.webp,tự chấm qua ảnh
+BDC-849,Đạo cụ,Bảng nội quy lớp phép,chung,5,8,ĐẠT HÌNH,anh-mau/BDC-849.webp,tự chấm qua ảnh
+BDC-850,Đạo cụ,Sổ điểm danh lớp phép,101,5,8,ĐẠT HÌNH,anh-mau/BDC-850.webp,tự chấm qua ảnh
+BDC-851,Đạo cụ,Bài phép dở dang treo lơ lửng,101,5,7,ĐẠT HÌNH,anh-mau/BDC-851.webp,tự chấm qua ảnh
+BDC-852,Đạo cụ,Biển XIN TẮT ĐÈN MỘT GIỜ,101,5,8,ĐẠT HÌNH,anh-mau/BDC-852.webp,tự chấm qua ảnh
+BDC-853,Đạo cụ,Lịch cúp điện bí ẩn,101,5,8,ĐẠT HÌNH,anh-mau/BDC-853.webp,tự chấm qua ảnh
+BDC-854,Đạo cụ,Rổ khoai nướng của Cụ Cóc,101,5,8,ĐẠT HÌNH,anh-mau/BDC-854.webp,tự chấm qua ảnh
+BDC-855,Đạo cụ,Lọ kẹo khóa trong tủ,102,5,8,ĐẠT HÌNH,anh-mau/BDC-855.webp,tự chấm qua ảnh
+BDC-856,Đạo cụ,Phiếu xin phép viết tay,102,5,8,ĐẠT HÌNH,anh-mau/BDC-856.webp,tự chấm qua ảnh
+BDC-857,Đạo cụ,Chuông treo cửa để xin phép,102,5,7,ĐẠT HÌNH,anh-mau/BDC-857.webp,tự chấm qua ảnh
+BDC-858,Đạo cụ,Thước đo lễ phép,102,5,7,ĐẠT HÌNH,anh-mau/BDC-858.webp,tự chấm qua ảnh
+BDC-859,Đạo cụ,Đơn xin nghỉ phép,103,5,8,ĐẠT HÌNH,anh-mau/BDC-859.webp,tự chấm qua ảnh
+BDC-860,Đạo cụ,Vali đựng phép,103,5,8,ĐẠT HÌNH,anh-mau/BDC-860.webp,tự chấm qua ảnh
+BDC-861,Đạo cụ,Đống rơm hạ cánh,103,5,8,ĐẠT HÌNH,anh-mau/BDC-861.webp,tự chấm qua ảnh
+BDC-862,Đạo cụ,Bảng chia việc cả phố,103,5,8,ĐẠT HÌNH,anh-mau/BDC-862.webp,tự chấm qua ảnh
+BDC-863,Đạo cụ,Nồi phép nguội ngắt,103,5,8,ĐẠT HÌNH,anh-mau/BDC-863.webp,tự chấm qua ảnh
+BDC-864,Đạo cụ,Kẹo phép ghi tên chủ cũ,104,5,8,ĐẠT HÌNH,anh-mau/BDC-864.webp,tự chấm qua ảnh
+BDC-865,Đạo cụ,Cân cho và nhận,104,5,8,ĐẠT HÌNH,anh-mau/BDC-865.webp,tự chấm qua ảnh
+BDC-866,Đạo cụ,Sổ tìm chủ cũ,104,5,8,ĐẠT HÌNH,anh-mau/BDC-866.webp,tự chấm qua ảnh
+BDC-867,Đạo cụ,Mảng nắng bị dời,104,5,7,ĐẠT HÌNH,anh-mau/BDC-867.webp,tự chấm qua ảnh
+BDC-868,Đạo cụ,Gối ngủ của bố bay mất,104,5,7,ĐẠT HÌNH,anh-mau/BDC-868.webp,tự chấm qua ảnh
+BDC-869,Đạo cụ,Hợp đồng thuê gác xép,105,5,8,ĐẠT HÌNH,anh-mau/BDC-869.webp,tự chấm qua ảnh
+BDC-870,Đạo cụ,Mây đóng gói trả tiền nhà,105,5,8,ĐẠT HÌNH,anh-mau/BDC-870.webp,tự chấm qua ảnh
+BDC-871,Đạo cụ,Khăn tay cỡ rồng,105,5,7,ĐẠT HÌNH,anh-mau/BDC-871.webp,tự chấm qua ảnh
+BDC-872,Đạo cụ,Bảng tâm trạng của rồng,105,5,8,ĐẠT HÌNH,anh-mau/BDC-872.webp,tự chấm qua ảnh
+BDC-873,Đạo cụ,Bát cháo cho rồng,105,5,8,ĐẠT HÌNH,anh-mau/BDC-873.webp,tự chấm qua ảnh
+BDC-874,Đạo cụ,Dàn ô treo trong phòng khách,105,5,8,ĐẠT HÌNH,anh-mau/BDC-874.webp,tự chấm qua ảnh
+BDC-875,Đạo cụ,Bằng lái chiếu bay,106,5,8,ĐẠT HÌNH,anh-mau/BDC-875.webp,tự chấm qua ảnh
+BDC-876,Đạo cụ,Mâm cơm có đai giữ,106,5,8,ĐẠT HÌNH,anh-mau/BDC-876.webp,tự chấm qua ảnh
+BDC-877,Đạo cụ,Biển báo cắm trên mây,106,5,8,ĐẠT HÌNH,anh-mau/BDC-877.webp,tự chấm qua ảnh
+BDC-878,Đạo cụ,Búp bê độn chỗ,106,5,8,ĐẠT HÌNH,anh-mau/BDC-878.webp,tự chấm qua ảnh
+BDC-879,Đạo cụ,Trạm thu phí bằng món ăn,106,5,7,ĐẠT HÌNH,anh-mau/BDC-879.webp,tự chấm qua ảnh
+BDC-880,Đạo cụ,Chiếu tập lái có bánh phụ,106,5,8,ĐẠT HÌNH,anh-mau/BDC-880.webp,tự chấm qua ảnh
+BDC-881,Đạo cụ,Xấp bùa chăm học,107,5,8,ĐẠT HÌNH,anh-mau/BDC-881.webp,tự chấm qua ảnh
+BDC-882,Đạo cụ,Bảng điểm của Mướp,107,5,8,ĐẠT HÌNH,anh-mau/BDC-882.webp,tự chấm qua ảnh
+BDC-883,Đạo cụ,Bài giải bằng dấu chân,107,5,8,ĐẠT HÌNH,anh-mau/BDC-883.webp,tự chấm qua ảnh
+BDC-884,Đạo cụ,Cúp học sinh giỏi cỡ mèo,107,5,8,ĐẠT HÌNH,anh-mau/BDC-884.webp,tự chấm qua ảnh
+BDC-885,Đạo cụ,Sách giải phép mất trang cuối,108,5,8,ĐẠT HÌNH,anh-mau/BDC-885.webp,tự chấm qua ảnh
+BDC-886,Đạo cụ,Bục giảng cỡ ếch,108,5,8,ĐẠT HÌNH,anh-mau/BDC-886.webp,tự chấm qua ảnh
+BDC-887,Đạo cụ,Kính của thầy cỡ ếch,108,5,8,ĐẠT HÌNH,anh-mau/BDC-887.webp,tự chấm qua ảnh
+BDC-888,Đạo cụ,Từ điển tiếng ếch,108,5,8,ĐẠT HÌNH,anh-mau/BDC-888.webp,tự chấm qua ảnh
+BDC-889,Đạo cụ,Lá sen làm bàn giáo viên,108,5,8,ĐẠT HÌNH,anh-mau/BDC-889.webp,tự chấm qua ảnh
+BDC-890,Đạo cụ,Phiếu điểm môn Ác,109,5,8,ĐẠT HÌNH,anh-mau/BDC-890.webp,tự chấm qua ảnh
+BDC-891,Đạo cụ,Bằng khen tử tế bất đắc dĩ,109,5,8,ĐẠT HÌNH,anh-mau/BDC-891.webp,tự chấm qua ảnh
+BDC-892,Đạo cụ,Bản kế hoạch ác vẽ sai,109,5,8,ĐẠT HÌNH,anh-mau/BDC-892.webp,tự chấm qua ảnh
+BDC-893,Đạo cụ,Vạc phép nấu ra canh chua,109,5,8,ĐẠT HÌNH,anh-mau/BDC-893.webp,tự chấm qua ảnh
+BDC-894,Đạo cụ,Giấy báo học phép,110,5,7,ĐẠT HÌNH,anh-mau/BDC-894.webp,tự chấm qua ảnh
+BDC-895,Đạo cụ,Sổ liên lạc của bố,110,5,8,ĐẠT HÌNH,anh-mau/BDC-895.webp,tự chấm qua ảnh
+BDC-896,Đạo cụ,Bàn học tí hon bố ngồi,110,5,8,ĐẠT HÌNH,anh-mau/BDC-896.webp,tự chấm qua ảnh
+BDC-897,Đạo cụ,Bài phép 3 điểm của bố,110,5,8,ĐẠT HÌNH,anh-mau/BDC-897.webp,tự chấm qua ảnh
+BDC-898,Đạo cụ,Cặp sách trẻ con của bố,110,5,8,ĐẠT HÌNH,anh-mau/BDC-898.webp,tự chấm qua ảnh
+BFX-088,Hiệu ứng,"Đám đông nhân nhẹ (nhiều người, máy không nặng)",chung,1,8,ĐẠT HÌNH,anh-mau/BFX-088.webp,tự chấm qua ảnh
+BFX-089,Hiệu ứng,Mũi tên hệ quả nối cảnh,chung,1,8,ĐẠT HÌNH,anh-mau/BFX-089.webp,tự chấm qua ảnh
+BFX-090,Hiệu ứng,Bụi nắng trong phòng,chung,1,7,ĐẠT HÌNH,anh-mau/BFX-090.webp,tự chấm qua ảnh
+BFX-091,Hiệu ứng,Đèn phố bật theo hàng,chung,1,8,ĐẠT HÌNH,anh-mau/BFX-091.webp,tự chấm qua ảnh
+BFX-092,Hiệu ứng,Nước ngập dâng dần,chung,3,8,ĐẠT HÌNH,anh-mau/BFX-092.webp,tự chấm qua ảnh
+BFX-093,Hiệu ứng,Giấy hóa đơn cuộn khắp phòng,51,4,8,ĐẠT HÌNH,anh-mau/BFX-093.webp,tự chấm qua ảnh
+BFX-094,Hiệu ứng,Vòng sóng lời dặn lan ra phố,52,3,8,ĐẠT HÌNH,anh-mau/BFX-094.webp,tự chấm qua ảnh
+BFX-095,Hiệu ứng,Vết dấu đỏ in lên không khí,53,2,7,ĐẠT HÌNH,anh-mau/BFX-095.webp,tự chấm qua ảnh
+BFX-096,Hiệu ứng,Chữ CHƯA DUYỆT chặn giữa chừng,53,2,8,ĐẠT HÌNH,anh-mau/BFX-096.webp,tự chấm qua ảnh
+BFX-097,Hiệu ứng,Hai bầu trời chồng nhau,54,3,8,ĐẠT HÌNH,anh-mau/BFX-097.webp,tự chấm qua ảnh
+BFX-098,Hiệu ứng,Bóng bong khỏi mặt đất,55,3,8,ĐẠT HÌNH,anh-mau/BFX-098.webp,tự chấm qua ảnh
+BFX-099,Hiệu ứng,Nét gạch đỏ tự chạy,56,3,8,ĐẠT HÌNH,anh-mau/BFX-099.webp,tự chấm qua ảnh
+BFX-100,Hiệu ứng,Chữ mơ hồ nhòe thành sương,56,3,7,ĐẠT HÌNH,anh-mau/BFX-100.webp,tự chấm qua ảnh
+BFX-101,Hiệu ứng,Lớp băng mỏng bọc người,57,4,8,ĐẠT HÌNH,anh-mau/BFX-101.webp,tự chấm qua ảnh
+BFX-102,Hiệu ứng,Dấu hỏi móc vào nhau thành xích,57,4,8,ĐẠT HÌNH,anh-mau/BFX-102.webp,tự chấm qua ảnh
+BFX-103,Hiệu ứng,Công thức bay quanh người,58,4,8,ĐẠT HÌNH,anh-mau/BFX-103.webp,tự chấm qua ảnh
+BFX-104,Hiệu ứng,Điểm cộng rơi lộn đầu,59,3,8,ĐẠT HÌNH,anh-mau/BFX-104.webp,tự chấm qua ảnh
+BFX-105,Hiệu ứng,Bảng nổ thành hoa giấy số,59,3,8,ĐẠT HÌNH,anh-mau/BFX-105.webp,tự chấm qua ảnh
+BFX-106,Hiệu ứng,Mưa phiếu bé ngoan,60,2,8,ĐẠT HÌNH,anh-mau/BFX-106.webp,tự chấm qua ảnh
+BFX-107,Hiệu ứng,Giá nhảy số trên đầu hàng hóa,60,2,8,ĐẠT HÌNH,anh-mau/BFX-107.webp,tự chấm qua ảnh
+BFX-108,Hiệu ứng,Nhà trượt kéo vệt gạch,61,3,8,ĐẠT HÌNH,anh-mau/BFX-108.webp,tự chấm qua ảnh
+BFX-109,Hiệu ứng,Ma mờ dần từng mảng,62,1,7,ĐẠT HÌNH,anh-mau/BFX-109.webp,tự chấm qua ảnh
+BFX-110,Hiệu ứng,Vệt sáng dẫn ma về nhà,62,1,8,ĐẠT HÌNH,anh-mau/BFX-110.webp,tự chấm qua ảnh
+BFX-111,Hiệu ứng,Chữ rời khỏi biển bay ra,63,3,8,ĐẠT HÌNH,anh-mau/BFX-111.webp,tự chấm qua ảnh
+BFX-112,Hiệu ứng,Mặt đường gợn sóng,64,3,8,ĐẠT HÌNH,anh-mau/BFX-112.webp,tự chấm qua ảnh
+BFX-113,Hiệu ứng,Vệt đồ bay về như sao băng,65,2,7,ĐẠT HÌNH,anh-mau/BFX-113.webp,tự chấm qua ảnh
+BFX-114,Hiệu ứng,Dấu chân mèo hiện khắp giấy tờ,66,2,8,ĐẠT HÌNH,anh-mau/BFX-114.webp,tự chấm qua ảnh
+BFX-115,Hiệu ứng,Dải mùi cảm xúc sáu màu,67,4,8,ĐẠT HÌNH,anh-mau/BFX-115.webp,tự chấm qua ảnh
+BFX-116,Hiệu ứng,Lông gà bay kín sân,68,3,8,ĐẠT HÌNH,anh-mau/BFX-116.webp,tự chấm qua ảnh
+BFX-117,Hiệu ứng,Dòng kiến chảy thành chữ,69,3,8,ĐẠT HÌNH,anh-mau/BFX-117.webp,tự chấm qua ảnh
+BFX-118,Hiệu ứng,Phấn hoa vàng bay,70,3,8,ĐẠT HÌNH,anh-mau/BFX-118.webp,tự chấm qua ảnh
+BFX-119,Hiệu ứng,Khung tường thuật tỷ số chạy,71,3,8,ĐẠT HÌNH,anh-mau/BFX-119.webp,tự chấm qua ảnh
+BFX-120,Hiệu ứng,Vệt quay chậm,71,3,7,ĐẠT HÌNH,anh-mau/BFX-120.webp,tự chấm qua ảnh
+BFX-121,Hiệu ứng,Điểm ảnh vỡ quanh người,72,3,8,ĐẠT HÌNH,anh-mau/BFX-121.webp,tự chấm qua ảnh
+BFX-122,Hiệu ứng,Ký ức bay ra từng khung hình,72,3,8,ĐẠT HÌNH,anh-mau/BFX-122.webp,tự chấm qua ảnh
+BFX-123,Hiệu ứng,Vòng sóng nối người với người,73,4,8,ĐẠT HÌNH,anh-mau/BFX-123.webp,tự chấm qua ảnh
+BFX-124,Hiệu ứng,Hình vỡ ô khi ngồi xa,73,4,8,ĐẠT HÌNH,anh-mau/BFX-124.webp,tự chấm qua ảnh
+BFX-125,Hiệu ứng,Chữ ĐÃ THU HỒI rã thành lông,74,2,8,ĐẠT HÌNH,anh-mau/BFX-125.webp,tự chấm qua ảnh
+BFX-126,Hiệu ứng,Ổ khóa đỏ mặt phát sáng,75,4,8,ĐẠT HÌNH,anh-mau/BFX-126.webp,tự chấm qua ảnh
+BFX-127,Hiệu ứng,Vỏ bào bay,76,2,7,ĐẠT HÌNH,anh-mau/BFX-127.webp,tự chấm qua ảnh
+BFX-128,Hiệu ứng,Dây kéo người vào việc,76,2,8,ĐẠT HÌNH,anh-mau/BFX-128.webp,tự chấm qua ảnh
+BFX-129,Hiệu ứng,Vòng phồng to lan ra,77,3,8,ĐẠT HÌNH,anh-mau/BFX-129.webp,tự chấm qua ảnh
+BFX-130,Hiệu ứng,Câu hát thành bậc mây,78,3,8,ĐẠT HÌNH,anh-mau/BFX-130.webp,tự chấm qua ảnh
+BFX-131,Hiệu ứng,Hạt thóc cuộn thành lốc,79,4,7,ĐẠT HÌNH,anh-mau/BFX-131.webp,tự chấm qua ảnh
+BFX-132,Hiệu ứng,Hàng rào trồi lên bụi đất,80,4,8,ĐẠT HÌNH,anh-mau/BFX-132.webp,tự chấm qua ảnh
+BFX-133,Hiệu ứng,Nước có hình chữ,81,4,8,ĐẠT HÌNH,anh-mau/BFX-133.webp,tự chấm qua ảnh
+BFX-134,Hiệu ứng,Chữ bốc hơi thành mây,81,4,7,ĐẠT HÌNH,anh-mau/BFX-134.webp,tự chấm qua ảnh
+BFX-135,Hiệu ứng,Viền chấm chấm của vật chưa có,82,4,8,ĐẠT HÌNH,anh-mau/BFX-135.webp,tự chấm qua ảnh
+BFX-136,Hiệu ứng,Gió có hình chữ,83,3,8,ĐẠT HÌNH,anh-mau/BFX-136.webp,tự chấm qua ảnh
+BFX-137,Hiệu ứng,Chữ trêu va nhau tóe sáng,83,3,8,ĐẠT HÌNH,anh-mau/BFX-137.webp,tự chấm qua ảnh
+BFX-138,Hiệu ứng,Câu nói tan thành bụi chữ,84,3,7,ĐẠT HÌNH,anh-mau/BFX-138.webp,tự chấm qua ảnh
+BFX-139,Hiệu ứng,Sợi chỉ vàng nối món ăn với người,85,3,8,ĐẠT HÌNH,anh-mau/BFX-139.webp,tự chấm qua ảnh
+BFX-140,Hiệu ứng,Viền bình minh quét qua Trái Đất,86,2,8,ĐẠT HÌNH,anh-mau/BFX-140.webp,tự chấm qua ảnh
+BFX-141,Hiệu ứng,Đồ vật trôi lơ lửng,86,2,8,ĐẠT HÌNH,anh-mau/BFX-141.webp,tự chấm qua ảnh
+BFX-142,Hiệu ứng,Chữ rời miệng rồi bước đi,87,3,7,ĐẠT HÌNH,anh-mau/BFX-142.webp,tự chấm qua ảnh
+BFX-143,Hiệu ứng,"Vạch 3,8 cm hiện trên trời",88,2,8,ĐẠT HÌNH,anh-mau/BFX-143.webp,tự chấm qua ảnh
+BFX-144,Hiệu ứng,Ánh trăng nhạt dần,88,2,7,ĐẠT HÌNH,anh-mau/BFX-144.webp,tự chấm qua ảnh
+BFX-145,Hiệu ứng,Bọt xà phòng hình vành đai,89,3,8,ĐẠT HÌNH,anh-mau/BFX-145.webp,tự chấm qua ảnh
+BFX-146,Hiệu ứng,Sóng nước quanh hành tinh,89,3,8,ĐẠT HÌNH,anh-mau/BFX-146.webp,tự chấm qua ảnh
+BFX-147,Hiệu ứng,Không gian lõm quanh thìa,90,3,8,ĐẠT HÌNH,anh-mau/BFX-147.webp,tự chấm qua ảnh
+BFX-148,Hiệu ứng,Vết nứt chạy dọc sàn,90,3,8,ĐẠT HÌNH,anh-mau/BFX-148.webp,tự chấm qua ảnh
+BFX-149,Hiệu ứng,Nửa khung đêm nửa khung ngày,91,3,8,ĐẠT HÌNH,anh-mau/BFX-149.webp,tự chấm qua ảnh
+BFX-150,Hiệu ứng,Giọt nước đổi trạng thái,92,3,8,ĐẠT HÌNH,anh-mau/BFX-150.webp,tự chấm qua ảnh
+BFX-151,Hiệu ứng,Cầu vồng trong giọt,92,3,7,ĐẠT HÌNH,anh-mau/BFX-151.webp,tự chấm qua ảnh
+BFX-152,Hiệu ứng,Phố lệch đôi như in nhòe,93,4,8,ĐẠT HÌNH,anh-mau/BFX-152.webp,tự chấm qua ảnh
+BFX-153,Hiệu ứng,Đường chỉ sai chạy đỏ,93,4,8,ĐẠT HÌNH,anh-mau/BFX-153.webp,tự chấm qua ảnh
+BFX-154,Hiệu ứng,Hơi thở thành bong bóng xanh,94,4,8,ĐẠT HÌNH,anh-mau/BFX-154.webp,tự chấm qua ảnh
+BFX-155,Hiệu ứng,Cảnh kéo vệt sang ngang,95,4,7,ĐẠT HÌNH,anh-mau/BFX-155.webp,tự chấm qua ảnh
+BFX-156,Hiệu ứng,Tóc và áo thổi một chiều,95,4,8,ĐẠT HÌNH,anh-mau/BFX-156.webp,tự chấm qua ảnh
+BFX-157,Hiệu ứng,Luồng sáng đĩa bay quét mâm cỗ,96,3,8,ĐẠT HÌNH,anh-mau/BFX-157.webp,tự chấm qua ảnh
+BFX-158,Hiệu ứng,Tương lai xóa rồi vẽ lại,97,2,8,ĐẠT HÌNH,anh-mau/BFX-158.webp,tự chấm qua ảnh
+BFX-159,Hiệu ứng,Ánh kính loang trên trời,98,3,8,ĐẠT HÌNH,anh-mau/BFX-159.webp,tự chấm qua ảnh
+BFX-160,Hiệu ứng,Tóc mọc lại trong nháy mắt,98,3,8,ĐẠT HÌNH,anh-mau/BFX-160.webp,tự chấm qua ảnh
+BFX-161,Hiệu ứng,Ánh sáng ngày mai lọt khe hộp,99,4,8,ĐẠT HÌNH,anh-mau/BFX-161.webp,tự chấm qua ảnh
+BFX-162,Hiệu ứng,Dòng chữ kể chạy ngang trời,100,3,8,ĐẠT HÌNH,anh-mau/BFX-162.webp,tự chấm qua ảnh
+BFX-163,Hiệu ứng,Cảnh bị gạch đi vẽ lại,100,3,7,ĐẠT HÌNH,anh-mau/BFX-163.webp,tự chấm qua ảnh
+BFX-164,Hiệu ứng,Vòng phép hoa văn trống đồng,chung,3,8,ĐẠT HÌNH,anh-mau/BFX-164.webp,tự chấm qua ảnh
+BFX-165,Hiệu ứng,Nét bút phép bay trong không trung,chung,2,8,ĐẠT HÌNH,anh-mau/BFX-165.webp,tự chấm qua ảnh
+BFX-166,Hiệu ứng,Khói phép ba màu,chung,2,8,ĐẠT HÌNH,anh-mau/BFX-166.webp,tự chấm qua ảnh
+BFX-167,Hiệu ứng,Phép dở dang đứng hình lấp lánh,101,5,8,ĐẠT HÌNH,anh-mau/BFX-167.webp,tự chấm qua ảnh
+BFX-168,Hiệu ứng,Đồ vật quay lưng phồng má,102,5,8,ĐẠT HÌNH,anh-mau/BFX-168.webp,tự chấm qua ảnh
+BFX-169,Hiệu ứng,Đốm phép xếp hàng đi nghỉ,103,5,8,ĐẠT HÌNH,anh-mau/BFX-169.webp,tự chấm qua ảnh
+BFX-170,Hiệu ứng,Vệt đồ bị dời có tên chủ,104,5,7,ĐẠT HÌNH,anh-mau/BFX-170.webp,tự chấm qua ảnh
+BFX-171,Hiệu ứng,Cột mưa chỉ rơi một nhà,105,5,8,ĐẠT HÌNH,anh-mau/BFX-171.webp,tự chấm qua ảnh
+BFX-172,Hiệu ứng,Vảy rồng đổi màu theo lòng,105,5,8,ĐẠT HÌNH,anh-mau/BFX-172.webp,tự chấm qua ảnh
+BFX-173,Hiệu ứng,Vệt chiếu bay rắc hạt cơm,106,5,7,ĐẠT HÌNH,anh-mau/BFX-173.webp,tự chấm qua ảnh
+BFX-174,Hiệu ứng,Chữ chảy từ Bông sang Mướp,107,5,8,ĐẠT HÌNH,anh-mau/BFX-174.webp,tự chấm qua ảnh
+BFX-175,Hiệu ứng,Nổ bụp đổi hình,108,5,8,ĐẠT HÌNH,anh-mau/BFX-175.webp,tự chấm qua ảnh
+BFX-176,Hiệu ứng,Tia ác rẽ thành hoa,109,5,8,ĐẠT HÌNH,anh-mau/BFX-176.webp,tự chấm qua ảnh
+BFX-177,Hiệu ứng,Phép của bố bắn lệch tứ phía,110,5,8,ĐẠT HÌNH,anh-mau/BFX-177.webp,tự chấm qua ảnh
+BLU-201,Phép và luật lạ,Dùng một lần là in một hóa đơn,51,4,7,ĐẠT HÌNH,anh-mau/BLU-201.webp,tự chấm qua ảnh
+BLU-202,Phép và luật lạ,Công chăm sóc bù trừ hết nợ,51,4,8,ĐẠT HÌNH,anh-mau/BLU-202.webp,tự chấm qua ảnh
+BLU-203,Phép và luật lạ,Mẹ nói đừng là không ai làm được,52,3,8,ĐẠT HÌNH,anh-mau/BLU-203.webp,tự chấm qua ảnh
+BLU-204,Phép và luật lạ,Quyền dặn chuyền sang người khác,52,3,8,ĐẠT HÌNH,anh-mau/BLU-204.webp,tự chấm qua ảnh
+BLU-205,Phép và luật lạ,Chưa có dấu thì việc không xảy ra,53,2,8,ĐẠT HÌNH,anh-mau/BLU-205.webp,tự chấm qua ảnh
+BLU-206,Phép và luật lạ,Dấu giả làm việc bị hủy ngược,53,2,8,ĐẠT HÌNH,anh-mau/BLU-206.webp,tự chấm qua ảnh
+BLU-207,Phép và luật lạ,Ngày không dùng hóa thành hộp,54,3,8,ĐẠT HÌNH,anh-mau/BLU-207.webp,tự chấm qua ảnh
+BLU-208,Phép và luật lạ,Mở hộp là ngày chồng lên ngày,54,3,7,ĐẠT HÌNH,anh-mau/BLU-208.webp,tự chấm qua ảnh
+BLU-209,Phép và luật lạ,Nắng lên thì bóng tách ra,55,3,8,ĐẠT HÌNH,anh-mau/BLU-209.webp,tự chấm qua ảnh
+BLU-210,Phép và luật lạ,Hai bóng gặp nhau dưới đèn pin,55,3,8,ĐẠT HÌNH,anh-mau/BLU-210.webp,tự chấm qua ảnh
+BLU-211,Phép và luật lạ,Câu hỏi mơ hồ trừ điểm người hỏi,56,3,8,ĐẠT HÌNH,anh-mau/BLU-211.webp,tự chấm qua ảnh
+BLU-212,Phép và luật lạ,Câu hỏi thật lòng được cộng điểm,56,3,8,ĐẠT HÌNH,anh-mau/BLU-212.webp,tự chấm qua ảnh
+BLU-213,Phép và luật lạ,Nói khẳng định là đứng hình,57,4,7,ĐẠT HÌNH,anh-mau/BLU-213.webp,tự chấm qua ảnh
+BLU-214,Phép và luật lạ,Hỏi lại thì luật đảo chiều,57,4,8,ĐẠT HÌNH,anh-mau/BLU-214.webp,tự chấm qua ảnh
+BLU-215,Phép và luật lạ,Bốc trúng môn nào cả phố học môn ấy,58,4,8,ĐẠT HÌNH,anh-mau/BLU-215.webp,tự chấm qua ảnh
+BLU-216,Phép và luật lạ,Nhà cửa đổi thành hình khối,58,4,8,ĐẠT HÌNH,anh-mau/BLU-216.webp,tự chấm qua ảnh
+BLU-217,Phép và luật lạ,Bảng thi đua đổi dấu cộng trừ,59,3,8,ĐẠT HÌNH,anh-mau/BLU-217.webp,tự chấm qua ảnh
+BLU-218,Phép và luật lạ,Nhận lỗi thật thì kim máy sáng xanh,59,3,8,ĐẠT HÌNH,anh-mau/BLU-218.webp,tự chấm qua ảnh
+BLU-219,Phép và luật lạ,Khen là in ra tiền,60,2,8,ĐẠT HÌNH,anh-mau/BLU-219.webp,tự chấm qua ảnh
+BLU-220,Phép và luật lạ,Khen có chi tiết thật mới có giá,60,2,8,ĐẠT HÌNH,anh-mau/BLU-220.webp,tự chấm qua ảnh
+BLU-221,Phép và luật lạ,Chín giờ tối cả ngõ trượt nhà,61,3,8,ĐẠT HÌNH,anh-mau/BLU-221.webp,tự chấm qua ảnh
+BLU-222,Phép và luật lạ,Vòng quà khép kín thì luật dừng,61,3,8,ĐẠT HÌNH,anh-mau/BLU-222.webp,tự chấm qua ảnh
+BLU-223,Phép và luật lạ,Thiếu giấy thì mờ đủ giấy thì rõ,62,1,7,ĐẠT HÌNH,anh-mau/BLU-223.webp,tự chấm qua ảnh
+BLU-224,Phép và luật lạ,Được nhớ tên là ma về đúng chỗ,62,1,8,ĐẠT HÌNH,anh-mau/BLU-224.webp,tự chấm qua ảnh
+BLU-225,Phép và luật lạ,Chữ trên biển thành sự thật,63,3,8,ĐẠT HÌNH,anh-mau/BLU-225.webp,tự chấm qua ảnh
+BLU-226,Phép và luật lạ,Thêm một chữ là luật rẽ hướng,63,3,7,ĐẠT HÌNH,anh-mau/BLU-226.webp,tự chấm qua ảnh
+BLU-227,Phép và luật lạ,Không chào thì ngõ trôi trăm mét,64,3,8,ĐẠT HÌNH,anh-mau/BLU-227.webp,tự chấm qua ảnh
+BLU-228,Phép và luật lạ,Chào đúng nhịp thì lái được ngõ,64,3,8,ĐẠT HÌNH,anh-mau/BLU-228.webp,tự chấm qua ảnh
+BLU-229,Phép và luật lạ,Đồ mất bay về với chủ,65,2,7,ĐẠT HÌNH,anh-mau/BLU-229.webp,tự chấm qua ảnh
+BLU-230,Phép và luật lạ,Tặng đi thì đồ thôi bay về,65,2,8,ĐẠT HÌNH,anh-mau/BLU-230.webp,tự chấm qua ảnh
+BLU-231,Phép và luật lạ,Nhiều chữ ký nhất thì làm tổ trưởng,66,2,8,ĐẠT HÌNH,anh-mau/BLU-231.webp,tự chấm qua ảnh
+BLU-232,Phép và luật lạ,Cả phố ngủ trưa theo lệnh,66,2,8,ĐẠT HÌNH,anh-mau/BLU-232.webp,tự chấm qua ảnh
+BLU-233,Phép và luật lạ,Đeo vòng cổ là ngửi ra cảm xúc,67,4,8,ĐẠT HÌNH,anh-mau/BLU-233.webp,tự chấm qua ảnh
+BLU-234,Phép và luật lạ,Hỏi thẳng thì mùi tan,67,4,8,ĐẠT HÌNH,anh-mau/BLU-234.webp,tự chấm qua ảnh
+BLU-235,Phép và luật lạ,Chưa ký thì gà không đẻ,68,3,8,ĐẠT HÌNH,anh-mau/BLU-235.webp,tự chấm qua ảnh
+BLU-236,Phép và luật lạ,Ký xong trứng lăn thành hàng,68,3,8,ĐẠT HÌNH,anh-mau/BLU-236.webp,tự chấm qua ảnh
+BLU-237,Phép và luật lạ,Mỗi con kiến một phiếu,69,3,7,ĐẠT HÌNH,anh-mau/BLU-237.webp,tự chấm qua ảnh
+BLU-238,Phép và luật lạ,Đổi thành mỗi tổ một phiếu,69,3,8,ĐẠT HÌNH,anh-mau/BLU-238.webp,tự chấm qua ảnh
+BLU-239,Phép và luật lạ,Ăn mật là bị kéo vào ca ong,70,3,8,ĐẠT HÌNH,anh-mau/BLU-239.webp,tự chấm qua ảnh
+BLU-240,Phép và luật lạ,Nhảy số tám là chỉ ra đường,70,3,8,ĐẠT HÌNH,anh-mau/BLU-240.webp,tự chấm qua ảnh
+BLU-241,Phép và luật lạ,Việc thường thành trận đấu,71,3,8,ĐẠT HÌNH,anh-mau/BLU-241.webp,tự chấm qua ảnh
+BLU-242,Phép và luật lạ,Camera quay đi tìm việc tử tế,71,3,8,ĐẠT HÌNH,anh-mau/BLU-242.webp,tự chấm qua ảnh
+BLU-243,Phép và luật lạ,Hai giờ sáng ông nhận bản cập nhật,72,3,8,ĐẠT HÌNH,anh-mau/BLU-243.webp,tự chấm qua ảnh
+BLU-244,Phép và luật lạ,Kể lại cuộc đời là nạp lại bộ nhớ,72,3,8,ĐẠT HÌNH,anh-mau/BLU-244.webp,tự chấm qua ảnh
+BLU-245,Phép và luật lạ,Ngồi gần thì sóng đầy,73,4,8,ĐẠT HÌNH,anh-mau/BLU-245.webp,tự chấm qua ảnh
+BLU-246,Phép và luật lạ,Thêm người cô đơn vào thì sóng phủ cả phố,73,4,8,ĐẠT HÌNH,anh-mau/BLU-246.webp,tự chấm qua ảnh
+BLU-247,Phép và luật lạ,Thu hồi là tin thành sinh vật,74,2,8,ĐẠT HÌNH,anh-mau/BLU-247.webp,tự chấm qua ảnh
+BLU-248,Phép và luật lạ,Nói trực tiếp thì tin nhắn ngủ yên,74,2,8,ĐẠT HÌNH,anh-mau/BLU-248.webp,tự chấm qua ảnh
+BLU-249,Phép và luật lạ,Khen thật thì mở khen giả thì kẹt,75,4,8,ĐẠT HÌNH,anh-mau/BLU-249.webp,tự chấm qua ảnh
+BLU-250,Phép và luật lạ,Người khác khen hộ thì mở được,75,4,8,ĐẠT HÌNH,anh-mau/BLU-250.webp,tự chấm qua ảnh
+BLU-251,Phép và luật lạ,Góp ý phần nào bị kéo vào phần ấy,76,2,8,ĐẠT HÌNH,anh-mau/BLU-251.webp,tự chấm qua ảnh
+BLU-252,Phép và luật lạ,Hỏi muốn làm phần nào thì việc tự chia,76,2,8,ĐẠT HÌNH,anh-mau/BLU-252.webp,tự chấm qua ảnh
+BLU-253,Phép và luật lạ,Khoe một lần to gấp đôi,77,3,8,ĐẠT HÌNH,anh-mau/BLU-253.webp,tự chấm qua ảnh
+BLU-254,Phép và luật lạ,Khen người khác thì đồ co lại,77,3,8,ĐẠT HÌNH,anh-mau/BLU-254.webp,tự chấm qua ảnh
+BLU-255,Phép và luật lạ,Nắm áo hát thì bay buông tay thì rơi,78,3,8,ĐẠT HÌNH,anh-mau/BLU-255.webp,tự chấm qua ảnh
+BLU-256,Phép và luật lạ,Đuôi giữ nhịp thì cả hàng vững,78,3,8,ĐẠT HÌNH,anh-mau/BLU-256.webp,tự chấm qua ảnh
+BLU-257,Phép và luật lạ,Bà kêu lẫn là lẫn thật,79,4,7,ĐẠT HÌNH,anh-mau/BLU-257.webp,tự chấm qua ảnh
+BLU-258,Phép và luật lạ,Sàng một vòng thì tách ra,79,4,8,ĐẠT HÌNH,anh-mau/BLU-258.webp,tự chấm qua ảnh
+BLU-259,Phép và luật lạ,Mất rồi thì chuồng mới mọc,80,4,8,ĐẠT HÌNH,anh-mau/BLU-259.webp,tự chấm qua ảnh
+BLU-260,Phép và luật lạ,Mất thói xấu thì mọc ra cầu,80,4,8,ĐẠT HÌNH,anh-mau/BLU-260.webp,tự chấm qua ảnh
+BLU-261,Phép và luật lạ,Lời bị lờ đi hóa thành nước,81,4,8,ĐẠT HÌNH,anh-mau/BLU-261.webp,tự chấm qua ảnh
+BLU-262,Phép và luật lạ,Nghe và làm thì nước bốc hơi,81,4,8,ĐẠT HÌNH,anh-mau/BLU-262.webp,tự chấm qua ảnh
+BLU-263,Phép và luật lạ,Đếm trước thì hiện tạm đếm sai thì bỏ đi,82,4,7,ĐẠT HÌNH,anh-mau/BLU-263.webp,tự chấm qua ảnh
+BLU-264,Phép và luật lạ,Xong một việc được một con cua thật,82,4,8,ĐẠT HÌNH,anh-mau/BLU-264.webp,tự chấm qua ảnh
+BLU-265,Phép và luật lạ,Lời nói cộng dồn thành thời tiết,83,3,8,ĐẠT HÌNH,anh-mau/BLU-265.webp,tự chấm qua ảnh
+BLU-266,Phép và luật lạ,Lời tốt thành gió nâng diều,83,3,8,ĐẠT HÌNH,anh-mau/BLU-266.webp,tự chấm qua ảnh
+BLU-267,Phép và luật lạ,Không có sách thì câu nói tan,84,3,8,ĐẠT HÌNH,anh-mau/BLU-267.webp,tự chấm qua ảnh
+BLU-268,Phép và luật lạ,Nói kèm tớ đoán thì câu ở lại,84,3,8,ĐẠT HÌNH,anh-mau/BLU-268.webp,tự chấm qua ảnh
+BLU-269,Phép và luật lạ,Ăn món nào người làm ra ngồi cạnh,85,3,8,ĐẠT HÌNH,anh-mau/BLU-269.webp,tự chấm qua ảnh
+BLU-270,Phép và luật lạ,Góp món thì mâm tự nở,85,3,8,ĐẠT HÌNH,anh-mau/BLU-270.webp,tự chấm qua ảnh
+BLU-271,Phép và luật lạ,Chín mươi phút một ngày mới,86,2,8,ĐẠT HÌNH,anh-mau/BLU-271.webp,tự chấm qua ảnh
+BLU-272,Phép và luật lạ,Đồng hồ quả lắc giữ giờ chung,86,2,8,ĐẠT HÌNH,anh-mau/BLU-272.webp,tự chấm qua ảnh
+BLU-273,Phép và luật lạ,Tiếng nói đi bộ tới tai,87,3,8,ĐẠT HÌNH,anh-mau/BLU-273.webp,tự chấm qua ảnh
+BLU-274,Phép và luật lạ,Nói sớm thì tới kịp,87,3,8,ĐẠT HÌNH,anh-mau/BLU-274.webp,tự chấm qua ảnh
+BLU-275,Phép và luật lạ,"Thất hứa thì trăng lùi 3,8 cm",88,2,8,ĐẠT HÌNH,anh-mau/BLU-275.webp,tự chấm qua ảnh
+BLU-276,Phép và luật lạ,Giữ lời hứa nhỏ thì trăng nhích về,88,2,8,ĐẠT HÌNH,anh-mau/BLU-276.webp,tự chấm qua ảnh
+BLU-277,Phép và luật lạ,Nhẹ hơn nước thì nổi,89,3,8,ĐẠT HÌNH,anh-mau/BLU-277.webp,tự chấm qua ảnh
+BLU-278,Phép và luật lạ,Vành đai thành phao cứu,89,3,8,ĐẠT HÌNH,anh-mau/BLU-278.webp,tự chấm qua ảnh
+BLU-279,Phép và luật lạ,Thìa nhỏ nặng một tỷ tấn,90,3,8,ĐẠT HÌNH,anh-mau/BLU-279.webp,tự chấm qua ảnh
+BLU-280,Phép và luật lạ,Thìa hút đồ xung quanh,90,3,7,ĐẠT HÌNH,anh-mau/BLU-280.webp,tự chấm qua ảnh
+BLU-281,Phép và luật lạ,Mỗi ngày dài thêm 39 phút,91,3,8,ĐẠT HÌNH,anh-mau/BLU-281.webp,tự chấm qua ảnh
+BLU-282,Phép và luật lạ,Gom phút dư thành giờ chung,91,3,8,ĐẠT HÌNH,anh-mau/BLU-282.webp,tự chấm qua ảnh
+BLU-283,Phép và luật lạ,Đủ chín ngày thì phải rơi,92,3,8,ĐẠT HÌNH,anh-mau/BLU-283.webp,tự chấm qua ảnh
+BLU-284,Phép và luật lạ,Rơi rồi bốc hơi để gặp lại,92,3,8,ĐẠT HÌNH,anh-mau/BLU-284.webp,tự chấm qua ảnh
+BLU-285,Phép và luật lạ,Sai một chút cộng dồn lệch cả phố,93,4,8,ĐẠT HÌNH,anh-mau/BLU-285.webp,tự chấm qua ảnh
+BLU-286,Phép và luật lạ,Bù đúng 38 thì khớp lại,93,4,8,ĐẠT HÌNH,anh-mau/BLU-286.webp,tự chấm qua ảnh
+BLU-287,Phép và luật lạ,Nợ biển thì hóa đơn tự dài ra,94,4,8,ĐẠT HÌNH,anh-mau/BLU-287.webp,tự chấm qua ảnh
+BLU-288,Phép và luật lạ,Nhặt rác là trả nợ,94,4,8,ĐẠT HÌNH,anh-mau/BLU-288.webp,tự chấm qua ảnh
+BLU-289,Phép và luật lạ,Ai cũng cảm thấy Trái Đất quay,95,4,7,ĐẠT HÌNH,anh-mau/BLU-289.webp,tự chấm qua ảnh
+BLU-290,Phép và luật lạ,Cùng quay thì thấy đứng yên,95,4,8,ĐẠT HÌNH,anh-mau/BLU-290.webp,tự chấm qua ảnh
+BLU-291,Phép và luật lạ,Sai lệ là phi thuyền lùi lại,96,3,8,ĐẠT HÌNH,anh-mau/BLU-291.webp,tự chấm qua ảnh
+BLU-292,Phép và luật lạ,Giải thích gốc lệ thì phi thuyền hạ xuống,96,3,8,ĐẠT HÌNH,anh-mau/BLU-292.webp,tự chấm qua ảnh
+BLU-293,Phép và luật lạ,Khuyên một câu là tương lai đổi ngay,97,2,8,ĐẠT HÌNH,anh-mau/BLU-293.webp,tự chấm qua ảnh
+BLU-294,Phép và luật lạ,Thư đi xuyên hai thời,97,2,8,ĐẠT HÌNH,anh-mau/BLU-294.webp,tự chấm qua ảnh
+BLU-295,Phép và luật lạ,Đổi gì cũng trở lại như cũ,98,3,8,ĐẠT HÌNH,anh-mau/BLU-295.webp,tự chấm qua ảnh
+BLU-296,Phép và luật lạ,Chụp mỗi năm một tấm thì phố được lớn,98,3,8,ĐẠT HÌNH,anh-mau/BLU-296.webp,tự chấm qua ảnh
+BLU-297,Phép và luật lạ,Ai mua thì giữ ngày mai ấy,99,4,7,ĐẠT HÌNH,anh-mau/BLU-297.webp,tự chấm qua ảnh
+BLU-298,Phép và luật lạ,Mở chung thì ngày mai pha vào nhau,99,4,8,ĐẠT HÌNH,anh-mau/BLU-298.webp,tự chấm qua ảnh
+BLU-299,Phép và luật lạ,Kể gì thì xảy ra nấy,100,3,8,ĐẠT HÌNH,anh-mau/BLU-299.webp,tự chấm qua ảnh
+BLU-300,Phép và luật lạ,Nhiều người kể thì chuyện rẽ nhánh,100,3,7,ĐẠT HÌNH,anh-mau/BLU-300.webp,tự chấm qua ảnh
+BLU-301,Phép và luật lạ,Cả phố tối thì phép chạy,101,5,8,ĐẠT HÌNH,anh-mau/BLU-301.webp,tự chấm qua ảnh
+BLU-302,Phép và luật lạ,Có điện lại thì phép đứng giữa chừng,101,5,8,ĐẠT HÌNH,anh-mau/BLU-302.webp,tự chấm qua ảnh
+BLU-303,Phép và luật lạ,Xin phép đúng người thì phép chạy,102,5,8,ĐẠT HÌNH,anh-mau/BLU-303.webp,tự chấm qua ảnh
+BLU-304,Phép và luật lạ,Xin cho có thì phép dỗi,102,5,7,ĐẠT HÌNH,anh-mau/BLU-304.webp,tự chấm qua ảnh
+BLU-305,Phép và luật lạ,Phù thủy nghỉ thì phép cũng nghỉ,103,5,8,ĐẠT HÌNH,anh-mau/BLU-305.webp,tự chấm qua ảnh
+BLU-306,Phép và luật lạ,Chia việc thì phép hồi lại,103,5,8,ĐẠT HÌNH,anh-mau/BLU-306.webp,tự chấm qua ảnh
+BLU-307,Phép và luật lạ,Phép chỉ dời chứ không tạo ra,104,5,8,ĐẠT HÌNH,anh-mau/BLU-307.webp,tự chấm qua ảnh
+BLU-308,Phép và luật lạ,Cho đi thì phép dời ngược,104,5,8,ĐẠT HÌNH,anh-mau/BLU-308.webp,tự chấm qua ảnh
+BLU-309,Phép và luật lạ,Rồng buồn thì chỉ nhà mình mưa,105,5,7,ĐẠT HÌNH,anh-mau/BLU-309.webp,tự chấm qua ảnh
+BLU-310,Phép và luật lạ,Có người ngồi cùng thì mưa tạnh,105,5,8,ĐẠT HÌNH,anh-mau/BLU-310.webp,tự chấm qua ảnh
+BLU-311,Phép và luật lạ,Đủ mâm thì chiếu bay,106,5,8,ĐẠT HÌNH,anh-mau/BLU-311.webp,tự chấm qua ảnh
+BLU-312,Phép và luật lạ,Thiếu người thì chiếu nằm ì,106,5,8,ĐẠT HÌNH,anh-mau/BLU-312.webp,tự chấm qua ảnh
+BLU-313,Phép và luật lạ,Bùa dán ai thì người ấy học thay,107,5,8,ĐẠT HÌNH,anh-mau/BLU-313.webp,tự chấm qua ảnh
+BLU-314,Phép và luật lạ,Tự học thì bùa rụng,107,5,8,ĐẠT HÌNH,anh-mau/BLU-314.webp,tự chấm qua ảnh
+BLU-315,Phép và luật lạ,Biến được mà không biết biến lại,108,5,8,ĐẠT HÌNH,anh-mau/BLU-315.webp,tự chấm qua ảnh
+BLU-316,Phép và luật lạ,Nghe được nhau thì phép giải,108,5,8,ĐẠT HÌNH,anh-mau/BLU-316.webp,tự chấm qua ảnh
+BLU-317,Phép và luật lạ,Định hại thì hóa giúp,109,5,8,ĐẠT HÌNH,anh-mau/BLU-317.webp,tự chấm qua ảnh
+BLU-318,Phép và luật lạ,Định giúp thì hóa hỏng,109,5,8,ĐẠT HÌNH,anh-mau/BLU-318.webp,tự chấm qua ảnh
+BLU-319,Phép và luật lạ,Cầm giấy báo là phải đi học,110,5,7,ĐẠT HÌNH,anh-mau/BLU-319.webp,tự chấm qua ảnh
+BLU-320,Phép và luật lạ,Con ký sổ cho bố,110,5,8,ĐẠT HÌNH,anh-mau/BLU-320.webp,tự chấm qua ảnh
+BMD-239,"Động tác, nét mặt, máy quay",Xếp hàng cầm số,chung,1,8,ĐẠT HÌNH,anh-mau/BMD-239.webp,tự chấm qua ảnh
+BMD-240,"Động tác, nét mặt, máy quay",Đóng dấu,chung,1,8,ĐẠT HÌNH,anh-mau/BMD-240.webp,tự chấm qua ảnh
+BMD-241,"Động tác, nét mặt, máy quay",Đọc thư run tay,chung,2,8,ĐẠT HÌNH,anh-mau/BMD-241.webp,tự chấm qua ảnh
+BMD-242,"Động tác, nét mặt, máy quay",Chèo thuyền,chung,3,8,ĐẠT HÌNH,anh-mau/BMD-242.webp,tự chấm qua ảnh
+BMD-243,"Động tác, nét mặt, máy quay",Hít hà ngửi,chung,4,7,ĐẠT HÌNH,anh-mau/BMD-243.webp,tự chấm qua ảnh
+BMD-244,"Động tác, nét mặt, máy quay",Nắm áo đi thành hàng dài,chung,3,8,ĐẠT HÌNH,anh-mau/BMD-244.webp,tự chấm qua ảnh
+BMD-245,"Động tác, nét mặt, máy quay",Lội nước,chung,3,8,ĐẠT HÌNH,anh-mau/BMD-245.webp,tự chấm qua ảnh
+BMD-246,"Động tác, nét mặt, máy quay",Bơi,chung,3,7,ĐẠT HÌNH,anh-mau/BMD-246.webp,tự chấm qua ảnh
+BMD-247,"Động tác, nét mặt, máy quay","Cấy lúa, bới đất",chung,3,7,ĐẠT HÌNH,anh-mau/BMD-247.webp,tự chấm qua ảnh
+BMD-248,"Động tác, nét mặt, máy quay",Gánh quang gánh,chung,3,8,ĐẠT HÌNH,anh-mau/BMD-248.webp,tự chấm qua ảnh
+BMD-249,"Động tác, nét mặt, máy quay",Kéo dây cả nhóm,chung,2,8,ĐẠT HÌNH,anh-mau/BMD-249.webp,tự chấm qua ảnh
+BMD-250,"Động tác, nét mặt, máy quay",Đẽo gỗ,chung,2,8,ĐẠT HÌNH,anh-mau/BMD-250.webp,tự chấm qua ảnh
+BMD-251,"Động tác, nét mặt, máy quay",Thả diều,chung,2,8,ĐẠT HÌNH,anh-mau/BMD-251.webp,tự chấm qua ảnh
+BMD-252,"Động tác, nét mặt, máy quay",Trèo thang dựng,chung,2,7,ĐẠT HÌNH,anh-mau/BMD-252.webp,tự chấm qua ảnh
+BMD-253,"Động tác, nét mặt, máy quay",Đi ngược gió,chung,3,8,ĐẠT HÌNH,anh-mau/BMD-253.webp,tự chấm qua ảnh
+BMD-254,"Động tác, nét mặt, máy quay",Lảo đảo say xe,chung,4,8,ĐẠT HÌNH,anh-mau/BMD-254.webp,tự chấm qua ảnh
+BMD-255,"Động tác, nét mặt, máy quay",Lăn ghế,chung,4,7,ĐẠT HÌNH,anh-mau/BMD-255.webp,tự chấm qua ảnh
+BMD-256,"Động tác, nét mặt, máy quay",Ngồi chồng lên nhau,chung,4,8,ĐẠT HÌNH,anh-mau/BMD-256.webp,tự chấm qua ảnh
+BMD-257,"Động tác, nét mặt, máy quay",Đánh răng,chung,2,7,ĐẠT HÌNH,anh-mau/BMD-257.webp,tự chấm qua ảnh
+BMD-258,"Động tác, nét mặt, máy quay",Giơ máy chụp ảnh chung,chung,1,8,ĐẠT HÌNH,anh-mau/BMD-258.webp,tự chấm qua ảnh
+BMD-259,"Động tác, nét mặt, máy quay",Cầm micro kể chuyện,chung,2,8,ĐẠT HÌNH,anh-mau/BMD-259.webp,tự chấm qua ảnh
+BMD-260,"Động tác, nét mặt, máy quay",Phát biểu trên bục,chung,2,8,ĐẠT HÌNH,anh-mau/BMD-260.webp,tự chấm qua ảnh
+BMD-261,"Động tác, nét mặt, máy quay",Bỏ phiếu vào hòm,chung,2,8,ĐẠT HÌNH,anh-mau/BMD-261.webp,tự chấm qua ảnh
+BMD-262,"Động tác, nét mặt, máy quay",Bóc hộp,chung,3,8,ĐẠT HÌNH,anh-mau/BMD-262.webp,tự chấm qua ảnh
+BMD-263,"Động tác, nét mặt, máy quay",Bịt tai,chung,3,7,ĐẠT HÌNH,anh-mau/BMD-263.webp,tự chấm qua ảnh
+BMD-264,"Động tác, nét mặt, máy quay",Ghé tai vào cửa,chung,4,8,ĐẠT HÌNH,anh-mau/BMD-264.webp,tự chấm qua ảnh
+BMD-265,"Động tác, nét mặt, máy quay",Giằng nhau món đồ,chung,2,8,ĐẠT HÌNH,anh-mau/BMD-265.webp,tự chấm qua ảnh
+BMD-266,"Động tác, nét mặt, máy quay",Mời nhau nhiều lần,chung,3,8,ĐẠT HÌNH,anh-mau/BMD-266.webp,tự chấm qua ảnh
+BMD-267,"Động tác, nét mặt, máy quay",Ngước trời chỉ trỏ,chung,2,8,ĐẠT HÌNH,anh-mau/BMD-267.webp,tự chấm qua ảnh
+BMD-268,"Động tác, nét mặt, máy quay",Ôm mèo,chung,1,8,ĐẠT HÌNH,anh-mau/BMD-268.webp,tự chấm qua ảnh
+BMD-269,"Động tác, nét mặt, máy quay",Nhảy số tám kiểu ong,chung,3,8,ĐẠT HÌNH,anh-mau/BMD-269.webp,tự chấm qua ảnh
+BMD-270,"Động tác, nét mặt, máy quay",Trôi lơ lửng không trọng lực,chung,2,8,ĐẠT HÌNH,anh-mau/BMD-270.webp,tự chấm qua ảnh
+BMD-271,"Động tác, nét mặt, máy quay",Mặt nghiêm kiểu thủ tục,chung,1,8,ĐẠT HÌNH,anh-mau/BMD-271.webp,tự chấm qua ảnh
+BMD-272,"Động tác, nét mặt, máy quay",Mắt đảo tìm cớ,chung,2,8,ĐẠT HÌNH,anh-mau/BMD-272.webp,tự chấm qua ảnh
+BMD-273,"Động tác, nét mặt, máy quay",Ngẩn ngơ thương nhớ,chung,2,8,ĐẠT HÌNH,anh-mau/BMD-273.webp,tự chấm qua ảnh
+BMD-274,"Động tác, nét mặt, máy quay",Hốt hoảng mà vẫn lịch sự,chung,1,8,ĐẠT HÌNH,anh-mau/BMD-274.webp,tự chấm qua ảnh
+BMD-275,"Động tác, nét mặt, máy quay",Phồng má tự đắc,chung,3,8,ĐẠT HÌNH,anh-mau/BMD-275.webp,tự chấm qua ảnh
+BMD-276,"Động tác, nét mặt, máy quay",Gió giật mạnh,chung,3,8,ĐẠT HÌNH,anh-mau/BMD-276.webp,tự chấm qua ảnh
+BMD-277,"Động tác, nét mặt, máy quay",Nắng xiên bóng dài,chung,3,8,ĐẠT HÌNH,anh-mau/BMD-277.webp,tự chấm qua ảnh
+BMD-278,"Động tác, nét mặt, máy quay",Đêm không trăng,chung,2,7,ĐẠT HÌNH,anh-mau/BMD-278.webp,tự chấm qua ảnh
+BMD-279,"Động tác, nét mặt, máy quay",Nắng vàng sau mưa,chung,3,8,ĐẠT HÌNH,anh-mau/BMD-279.webp,tự chấm qua ảnh
+BMD-280,"Động tác, nét mặt, máy quay",Bám theo vật bay,chung,2,8,ĐẠT HÌNH,anh-mau/BMD-280.webp,tự chấm qua ảnh
+BMD-281,"Động tác, nét mặt, máy quay",Cắt ngang căn nhà như nhà búp bê,chung,3,7,ĐẠT HÌNH,anh-mau/BMD-281.webp,tự chấm qua ảnh
+BMD-282,"Động tác, nét mặt, máy quay",Trượt dọc hàng người,chung,1,7,ĐẠT HÌNH,anh-mau/BMD-282.webp,tự chấm qua ảnh
+BMD-283,"Động tác, nét mặt, máy quay",Rơi thẳng theo vật,chung,3,8,ĐẠT HÌNH,anh-mau/BMD-283.webp,tự chấm qua ảnh
+BMD-284,"Động tác, nét mặt, máy quay",Khung nghiêng dần,chung,4,8,ĐẠT HÌNH,anh-mau/BMD-284.webp,tự chấm qua ảnh
+BMD-285,"Động tác, nét mặt, máy quay",Xuyên cửa sổ vào nhà,chung,2,8,ĐẠT HÌNH,anh-mau/BMD-285.webp,tự chấm qua ảnh
+BMD-286,"Động tác, nét mặt, máy quay",Đóng dấu che màn,chung,1,8,ĐẠT HÌNH,anh-mau/BMD-286.webp,tự chấm qua ảnh
+BMD-287,"Động tác, nét mặt, máy quay",Kéo rèm chuyển cảnh,chung,3,8,ĐẠT HÌNH,anh-mau/BMD-287.webp,tự chấm qua ảnh
+BMD-288,"Động tác, nét mặt, máy quay",Lật tờ biên bản,chung,1,7,ĐẠT HÌNH,anh-mau/BMD-288.webp,tự chấm qua ảnh
+BMD-289,"Động tác, nét mặt, máy quay",Mở phim kiểu biên bản phường,chung,1,8,ĐẠT HÌNH,anh-mau/BMD-289.webp,tự chấm qua ảnh
+BMD-290,"Động tác, nét mặt, máy quay",Mở phim kiểu thư tay,chung,2,8,ĐẠT HÌNH,anh-mau/BMD-290.webp,tự chấm qua ảnh
+BMD-291,"Động tác, nét mặt, máy quay",Mở phim kiểu bản đồ phố,chung,3,8,ĐẠT HÌNH,anh-mau/BMD-291.webp,tự chấm qua ảnh
+BMD-292,"Động tác, nét mặt, máy quay",Bìa ngang kiểu hàng dài nhân vật,chung,1,8,ĐẠT HÌNH,anh-mau/BMD-292.webp,tự chấm qua ảnh
+BMD-293,"Động tác, nét mặt, máy quay",Bìa ngang kiểu chữ nằm trên đồ vật,chung,3,8,ĐẠT HÌNH,anh-mau/BMD-293.webp,tự chấm qua ảnh
+BMD-294,"Động tác, nét mặt, máy quay",Thẻ CON SỐ THẬT kèm tên nguồn,chung,2,8,ĐẠT HÌNH,anh-mau/BMD-294.webp,tự chấm qua ảnh
+BMD-295,"Động tác, nét mặt, máy quay",Thẻ CHỈ LÀ TƯỞNG TƯỢNG,chung,2,8,ĐẠT HÌNH,anh-mau/BMD-295.webp,tự chấm qua ảnh
+BMD-296,"Động tác, nét mặt, máy quay",Vẽ phép trong không trung,chung,5,7,ĐẠT HÌNH,anh-mau/BMD-296.webp,tự chấm qua ảnh
+BMD-297,"Động tác, nét mặt, máy quay",Ngồi chiếu bay nghiêng mình,chung,5,8,ĐẠT HÌNH,anh-mau/BMD-297.webp,tự chấm qua ảnh
+BMD-298,"Động tác, nét mặt, máy quay",Khoanh tay xin phép,chung,5,8,ĐẠT HÌNH,anh-mau/BMD-298.webp,tự chấm qua ảnh
+BMD-299,"Động tác, nét mặt, máy quay",Bật lùi vì phép dội lại,chung,5,8,ĐẠT HÌNH,anh-mau/BMD-299.webp,tự chấm qua ảnh
+BNV-168,Nhân vật,"Bơ, bạn ngoan sợ sai",chung,1,8,ĐẠT HÌNH,anh-mau/BNV-168.webp,tự chấm qua ảnh
+BNV-169,Nhân vật,Cô văn thư một cửa,chung,1,8,ĐẠT HÌNH,anh-mau/BNV-169.webp,tự chấm qua ảnh
+BNV-170,Nhân vật,Chủ tịch phường,chung,1,8,ĐẠT HÌNH,anh-mau/BNV-170.webp,tự chấm qua ảnh
+BNV-171,Nhân vật,Chị phóng viên thành phố,chung,2,8,ĐẠT HÌNH,anh-mau/BNV-171.webp,tự chấm qua ảnh
+BNV-172,Nhân vật,Người phố nhóm A (6 người),chung,1,8,ĐẠT HÌNH,anh-mau/BNV-172.webp,tự chấm qua ảnh
+BNV-173,Nhân vật,Người phố nhóm B (6 người),chung,1,8,ĐẠT HÌNH,anh-mau/BNV-173.webp,tự chấm qua ảnh
+BNV-174,Nhân vật,Các cụ trong phố (nhóm 5),chung,2,8,ĐẠT HÌNH,anh-mau/BNV-174.webp,tự chấm qua ảnh
+BNV-175,Nhân vật,Học sinh trường Bông (nhóm 8),chung,3,8,ĐẠT HÌNH,anh-mau/BNV-175.webp,tự chấm qua ảnh
+BNV-176,Nhân vật,Ghế đẩu của ông đòi lãi (có mặt),51,4,8,ĐẠT HÌNH,anh-mau/BNV-176.webp,tự chấm qua ảnh
+BNV-177,Nhân vật,Tủ lạnh thủ quỹ (có mặt),51,4,8,ĐẠT HÌNH,anh-mau/BNV-177.webp,tự chấm qua ảnh
+BNV-178,Nhân vật,Gối ôm đòi nợ (có mặt),51,4,8,ĐẠT HÌNH,anh-mau/BNV-178.webp,tự chấm qua ảnh
+BNV-179,Nhân vật,Quạt cây dẫn đầu đình công (có mặt),51,4,8,ĐẠT HÌNH,anh-mau/BNV-179.webp,tự chấm qua ảnh
+BNV-180,Nhân vật,Chữ ĐỪNG khổng lồ (có mặt),52,3,8,ĐẠT HÌNH,anh-mau/BNV-180.webp,tự chấm qua ảnh
+BNV-181,Nhân vật,Ông chủ tọa hội đồng thành phố,52,3,8,ĐẠT HÌNH,anh-mau/BNV-181.webp,tự chấm qua ảnh
+BNV-182,Nhân vật,Con dấu Cộp (có mặt),53,2,8,ĐẠT HÌNH,anh-mau/BNV-182.webp,tự chấm qua ảnh
+BNV-183,Nhân vật,Chảo chưa được duyệt (có mặt),53,2,8,ĐẠT HÌNH,anh-mau/BNV-183.webp,tự chấm qua ảnh
+BNV-184,Nhân vật,Trợ lý Văn phòng Bi,53,2,8,ĐẠT HÌNH,anh-mau/BNV-184.webp,tự chấm qua ảnh
+BNV-185,Nhân vật,Hộp Chủ nhật ngái ngủ (có mặt),54,3,8,ĐẠT HÌNH,anh-mau/BNV-185.webp,tự chấm qua ảnh
+BNV-186,Nhân vật,Ngày Thứ Hai cau có (có mặt),54,3,8,ĐẠT HÌNH,anh-mau/BNV-186.webp,tự chấm qua ảnh
+BNV-187,Nhân vật,Người gom ngày ở chợ,54,3,8,ĐẠT HÌNH,anh-mau/BNV-187.webp,tự chấm qua ảnh
+BNV-188,Nhân vật,Bóng của bố năm 13 tuổi,55,3,8,ĐẠT HÌNH,anh-mau/BNV-188.webp,tự chấm qua ảnh
+BNV-189,Nhân vật,Bóng của mẹ năm 13 tuổi,55,3,8,ĐẠT HÌNH,anh-mau/BNV-189.webp,tự chấm qua ảnh
+BNV-190,Nhân vật,Bóng của ông nội năm 13 tuổi,55,3,8,ĐẠT HÌNH,anh-mau/BNV-190.webp,tự chấm qua ảnh
+BNV-191,Nhân vật,Bóng của bà nội năm 13 tuổi,55,3,8,ĐẠT HÌNH,anh-mau/BNV-191.webp,tự chấm qua ảnh
+BNV-192,Nhân vật,Bóng của thầy Nghiêm năm 13 tuổi,55,3,8,ĐẠT HÌNH,anh-mau/BNV-192.webp,tự chấm qua ảnh
+BNV-193,Nhân vật,Bóng của bác tổ trưởng năm 13 tuổi,55,3,8,ĐẠT HÌNH,anh-mau/BNV-193.webp,tự chấm qua ảnh
+BNV-194,Nhân vật,Tờ đề khó tính (có mặt),56,3,8,ĐẠT HÌNH,anh-mau/BNV-194.webp,tự chấm qua ảnh
+BNV-195,Nhân vật,Bút đỏ khổng lồ (có mặt),56,3,8,ĐẠT HÌNH,anh-mau/BNV-195.webp,tự chấm qua ảnh
+BNV-196,Nhân vật,Bà chấm thi thành phố,56,3,8,ĐẠT HÌNH,anh-mau/BNV-196.webp,tự chấm qua ảnh
+BNV-197,Nhân vật,Dấu Chấm gác cổng (có mặt),57,4,8,ĐẠT HÌNH,anh-mau/BNV-197.webp,tự chấm qua ảnh
+BNV-198,Nhân vật,Dấu Hỏi gỡ băng (có mặt),57,4,8,ĐẠT HÌNH,anh-mau/BNV-198.webp,tự chấm qua ảnh
+BNV-199,Nhân vật,Thùng thăm lắc lư (có mặt),58,4,8,ĐẠT HÌNH,anh-mau/BNV-199.webp,tự chấm qua ảnh
+BNV-200,Nhân vật,Bác sĩ học hát,58,4,8,ĐẠT HÌNH,anh-mau/BNV-200.webp,tự chấm qua ảnh
+BNV-201,Nhân vật,Chú cảnh sát đọc thơ,58,4,8,ĐẠT HÌNH,anh-mau/BNV-201.webp,tự chấm qua ảnh
+BNV-202,Nhân vật,Bảng thi đua đổi dấu (có mặt),59,3,8,ĐẠT HÌNH,anh-mau/BNV-202.webp,tự chấm qua ảnh
+BNV-203,Nhân vật,Mẹ của Bơ,59,3,8,ĐẠT HÌNH,anh-mau/BNV-203.webp,tự chấm qua ảnh
+BNV-204,Nhân vật,Lỗi Giả đeo mặt nạ (có mặt),59,3,8,ĐẠT HÌNH,anh-mau/BNV-204.webp,tự chấm qua ảnh
+BNV-205,Nhân vật,Phiếu Ngoan (có mặt),60,2,8,ĐẠT HÌNH,anh-mau/BNV-205.webp,tự chấm qua ảnh
+BNV-206,Nhân vật,Thống đốc ngân hàng lời khen,60,2,8,ĐẠT HÌNH,anh-mau/BNV-206.webp,tự chấm qua ảnh
+BNV-207,Nhân vật,Tờ Khen Giả (có mặt),60,2,8,ĐẠT HÌNH,anh-mau/BNV-207.webp,tự chấm qua ảnh
+BNV-208,Nhân vật,Đồng Hồ Ngõ (có mặt),61,3,8,ĐẠT HÌNH,anh-mau/BNV-208.webp,tự chấm qua ảnh
+BNV-209,Nhân vật,Chú nhạc công nhà số 7,61,3,8,ĐẠT HÌNH,anh-mau/BNV-209.webp,tự chấm qua ảnh
+BNV-210,Nhân vật,Gia đình năm cậu con trai nhà số 5,61,3,8,ĐẠT HÌNH,anh-mau/BNV-210.webp,tự chấm qua ảnh
+BNV-211,Nhân vật,Ma Sợ Tối,62,1,8,ĐẠT HÌNH,anh-mau/BNV-211.webp,tự chấm qua ảnh
+BNV-212,Nhân vật,Ma Cụ Đồ viết chữ,62,1,8,ĐẠT HÌNH,anh-mau/BNV-212.webp,tự chấm qua ảnh
+BNV-213,Nhân vật,Ma Ru Ngủ,62,1,8,ĐẠT HÌNH,anh-mau/BNV-213.webp,tự chấm qua ảnh
+BNV-214,Nhân vật,Ma Canh Cổng,62,1,8,ĐẠT HÌNH,anh-mau/BNV-214.webp,tự chấm qua ảnh
+BNV-215,Nhân vật,Ma Học Sinh cuối lớp,62,1,8,ĐẠT HÌNH,anh-mau/BNV-215.webp,tự chấm qua ảnh
+BNV-216,Nhân vật,Mèo ma của ông nội,62,1,8,ĐẠT HÌNH,anh-mau/BNV-216.webp,tự chấm qua ảnh
+BNV-217,Nhân vật,Đàn ma nhỏ xếp hàng (nhóm 12),62,1,8,ĐẠT HÌNH,anh-mau/BNV-217.webp,tự chấm qua ảnh
+BNV-218,Nhân vật,Thợ vẽ biển hiệu,63,3,8,ĐẠT HÌNH,anh-mau/BNV-218.webp,tự chấm qua ảnh
+BNV-219,Nhân vật,Khách vũ trụ xếp hàng ăn phở (nhóm),63,3,8,ĐẠT HÌNH,anh-mau/BNV-219.webp,tự chấm qua ảnh
+BNV-220,Nhân vật,Khách bị giảm một nửa,63,3,8,ĐẠT HÌNH,anh-mau/BNV-220.webp,tự chấm qua ảnh
+BNV-221,Nhân vật,Con Ngõ hòn đảo (có mặt),64,3,7,ĐẠT HÌNH,anh-mau/BNV-221.webp,tự chấm qua ảnh
+BNV-222,Nhân vật,Ông lái đò,64,3,8,ĐẠT HÌNH,anh-mau/BNV-222.webp,tự chấm qua ảnh
+BNV-223,Nhân vật,Bà ngoại lúc hay quên,65,2,8,ĐẠT HÌNH,anh-mau/BNV-223.webp,tự chấm qua ảnh
+BNV-224,Nhân vật,Cô giữ kho đồ thất lạc,65,2,8,ĐẠT HÌNH,anh-mau/BNV-224.webp,tự chấm qua ảnh
+BNV-225,Nhân vật,Chiếc dép lớp 2 (có mặt),65,2,8,ĐẠT HÌNH,anh-mau/BNV-225.webp,tự chấm qua ảnh
+BNV-226,Nhân vật,Lời hứa bị quên (có mặt),65,2,8,ĐẠT HÌNH,anh-mau/BNV-226.webp,tự chấm qua ảnh
+BNV-227,Nhân vật,Người dẫn tranh luận,66,2,8,ĐẠT HÌNH,anh-mau/BNV-227.webp,tự chấm qua ảnh
+BNV-228,Nhân vật,Đoàn thành phố đến học tập (nhóm 4),66,2,8,ĐẠT HÌNH,anh-mau/BNV-228.webp,tự chấm qua ảnh
+BNV-229,Nhân vật,Hội mèo cử tri (nhóm),66,2,8,ĐẠT HÌNH,anh-mau/BNV-229.webp,tự chấm qua ảnh
+BNV-230,Nhân vật,Mùi Buồn (có mặt),67,4,8,ĐẠT HÌNH,anh-mau/BNV-230.webp,tự chấm qua ảnh
+BNV-231,Nhân vật,Mùi Vui (có mặt),67,4,8,ĐẠT HÌNH,anh-mau/BNV-231.webp,tự chấm qua ảnh
+BNV-232,Nhân vật,Mùi Ngại (có mặt),67,4,8,ĐẠT HÌNH,anh-mau/BNV-232.webp,tự chấm qua ảnh
+BNV-233,Nhân vật,Lái buôn trứng chợ huyện,68,3,8,ĐẠT HÌNH,anh-mau/BNV-233.webp,tự chấm qua ảnh
+BNV-234,Nhân vật,Ông trưởng thôn,68,3,8,ĐẠT HÌNH,anh-mau/BNV-234.webp,tự chấm qua ảnh
+BNV-235,Nhân vật,Camera Ngõ (có mặt),71,3,8,ĐẠT HÌNH,anh-mau/BNV-235.webp,tự chấm qua ảnh
+BNV-236,Nhân vật,Camera đối thủ đầu phố (có mặt),71,3,8,ĐẠT HÌNH,anh-mau/BNV-236.webp,tự chấm qua ảnh
+BNV-237,Nhân vật,Camera điệu đà của cửa hàng (có mặt),71,3,8,ĐẠT HÌNH,anh-mau/BNV-237.webp,tự chấm qua ảnh
+BNV-238,Nhân vật,Biên tập viên truyền hình,71,3,8,ĐẠT HÌNH,anh-mau/BNV-238.webp,tự chấm qua ảnh
+BNV-239,Nhân vật,Ông nội bản 78.1,72,3,8,ĐẠT HÌNH,anh-mau/BNV-239.webp,tự chấm qua ảnh
+BNV-240,Nhân vật,Ông nội chế độ tối,72,3,8,ĐẠT HÌNH,anh-mau/BNV-240.webp,tự chấm qua ảnh
+BNV-241,Nhân vật,Lỗi Nói Ngược (con bọ có mặt),72,3,8,ĐẠT HÌNH,anh-mau/BNV-241.webp,tự chấm qua ảnh
+BNV-242,Nhân vật,Các cụ được cập nhật (nhóm 4),72,3,8,ĐẠT HÌNH,anh-mau/BNV-242.webp,tự chấm qua ảnh
+BNV-243,Nhân vật,Vạch Sóng ba anh em (có mặt),73,4,8,ĐẠT HÌNH,anh-mau/BNV-243.webp,tự chấm qua ảnh
+BNV-244,Nhân vật,Người sống một mình trên gác,73,4,8,ĐẠT HÌNH,anh-mau/BNV-244.webp,tự chấm qua ảnh
+BNV-245,Nhân vật,Tin Xin Lỗi (lông xù),74,2,8,ĐẠT HÌNH,anh-mau/BNV-245.webp,tự chấm qua ảnh
+BNV-246,Nhân vật,Tin Nói Xấu (gai nhọn),74,2,8,ĐẠT HÌNH,anh-mau/BNV-246.webp,tự chấm qua ảnh
+BNV-247,Nhân vật,Tin Con Thương Bố (cũ mèm),74,2,8,ĐẠT HÌNH,anh-mau/BNV-247.webp,tự chấm qua ảnh
+BNV-248,Nhân vật,Tin Khoe Khoang,74,2,8,ĐẠT HÌNH,anh-mau/BNV-248.webp,tự chấm qua ảnh
+BNV-249,Nhân vật,Tin Mặt Cười của Bi,74,2,8,ĐẠT HÌNH,anh-mau/BNV-249.webp,tự chấm qua ảnh
+BNV-250,Nhân vật,Tin Viết Dở (cụt đuôi),74,2,8,ĐẠT HÌNH,anh-mau/BNV-250.webp,tự chấm qua ảnh
+BNV-251,Nhân vật,Ổ Khóa hay ngượng (có mặt),75,4,8,ĐẠT HÌNH,anh-mau/BNV-251.webp,tự chấm qua ảnh
+BNV-252,Nhân vật,Két Sắt kiêu kỳ (có mặt),75,4,8,ĐẠT HÌNH,anh-mau/BNV-252.webp,tự chấm qua ảnh
+BNV-253,Nhân vật,Cổng Trường khó chiều (có mặt),75,4,8,ĐẠT HÌNH,anh-mau/BNV-253.webp,tự chấm qua ảnh
+BNV-254,Nhân vật,Cánh Cửa lòng bà cụ (có mặt),75,4,8,ĐẠT HÌNH,anh-mau/BNV-254.webp,tự chấm qua ảnh
+BNV-255,Nhân vật,Bác thợ đẽo cày,76,2,8,ĐẠT HÌNH,anh-mau/BNV-255.webp,tự chấm qua ảnh
+BNV-256,Nhân vật,Chuyên gia trên mạng,76,2,8,ĐẠT HÌNH,anh-mau/BNV-256.webp,tự chấm qua ảnh
+BNV-257,Nhân vật,Cô thợ dán giấy diều,76,2,8,ĐẠT HÌNH,anh-mau/BNV-257.webp,tự chấm qua ảnh
+BNV-258,Nhân vật,Anh lợn cưới,77,3,8,ĐẠT HÌNH,anh-mau/BNV-258.webp,tự chấm qua ảnh
+BNV-259,Nhân vật,Anh áo mới,77,3,8,ĐẠT HÌNH,anh-mau/BNV-259.webp,tự chấm qua ảnh
+BNV-260,Nhân vật,Bông phồng to như bóng bay,77,3,8,ĐẠT HÌNH,anh-mau/BNV-260.webp,tự chấm qua ảnh
+BNV-261,Nhân vật,Mướp to như đám mây,77,3,8,ĐẠT HÌNH,anh-mau/BNV-261.webp,tự chấm qua ảnh
+BNV-262,Nhân vật,Rồng người trăm khúc,78,3,7,ĐẠT HÌNH,anh-mau/BNV-262.webp,tự chấm qua ảnh
+BNV-263,Nhân vật,Mây Trắng hay cãi (có mặt),78,3,8,ĐẠT HÌNH,anh-mau/BNV-263.webp,tự chấm qua ảnh
+BNV-264,Nhân vật,Mây Xám nóng tính (có mặt),78,3,8,ĐẠT HÌNH,anh-mau/BNV-264.webp,tự chấm qua ảnh
+BNV-265,Nhân vật,Thầy thuốc trong trò chơi,78,3,8,ĐẠT HÌNH,anh-mau/BNV-265.webp,tự chấm qua ảnh
+BNV-266,Nhân vật,Phở Kem (món lẫn có mặt),79,4,8,ĐẠT HÌNH,anh-mau/BNV-266.webp,tự chấm qua ảnh
+BNV-267,Nhân vật,Bông lẫn Bi (nửa nọ nửa kia),79,4,8,ĐẠT HÌNH,anh-mau/BNV-267.webp,tự chấm qua ảnh
+BNV-268,Nhân vật,Cái Chuồng đến muộn (có mặt),80,4,8,ĐẠT HÌNH,anh-mau/BNV-268.webp,tự chấm qua ảnh
+BNV-269,Nhân vật,Ổ Khóa rơi trễ (có mặt),80,4,8,ĐẠT HÌNH,anh-mau/BNV-269.webp,tự chấm qua ảnh
+BNV-270,Nhân vật,Anh bán đồ phòng mất,80,4,8,ĐẠT HÌNH,anh-mau/BNV-270.webp,tự chấm qua ảnh
+BNV-271,Nhân vật,Giọt Lời Nhắc (có mặt),81,4,8,ĐẠT HÌNH,anh-mau/BNV-271.webp,tự chấm qua ảnh
+BNV-272,Nhân vật,"Điểm 100 chưa có (mờ, có mặt)",82,4,7,ĐẠT HÌNH,anh-mau/BNV-272.webp,tự chấm qua ảnh
+BNV-273,Nhân vật,Con Số đếm trước (biết đi),82,4,8,ĐẠT HÌNH,anh-mau/BNV-273.webp,tự chấm qua ảnh
+BNV-274,Nhân vật,Khách cỗ chưa đến (nhóm mờ),82,4,7,ĐẠT HÌNH,anh-mau/BNV-274.webp,tự chấm qua ảnh
+BNV-275,Nhân vật,Cơn Gió Trêu (có mặt),83,3,8,ĐẠT HÌNH,anh-mau/BNV-275.webp,tự chấm qua ảnh
+BNV-276,Nhân vật,Mắt Bão (có mặt),83,3,8,ĐẠT HÌNH,anh-mau/BNV-276.webp,tự chấm qua ảnh
+BNV-277,Nhân vật,Gió Ấm (có mặt),83,3,8,ĐẠT HÌNH,anh-mau/BNV-277.webp,tự chấm qua ảnh
+BNV-278,Nhân vật,Sách Khí Tượng khó tính (có mặt),84,3,8,ĐẠT HÌNH,anh-mau/BNV-278.webp,tự chấm qua ảnh
+BNV-279,Nhân vật,"Tin Đồn (mờ, có mặt)",84,3,7,ĐẠT HÌNH,anh-mau/BNV-279.webp,tự chấm qua ảnh
+BNV-280,Nhân vật,Cô thủ thư thành phố,84,3,8,ĐẠT HÌNH,anh-mau/BNV-280.webp,tự chấm qua ảnh
+BNV-281,Nhân vật,Bác trồng xoài,85,3,8,ĐẠT HÌNH,anh-mau/BNV-281.webp,tự chấm qua ảnh
+BNV-282,Nhân vật,Cô cấy lúa,85,3,8,ĐẠT HÌNH,anh-mau/BNV-282.webp,tự chấm qua ảnh
+BNV-283,Nhân vật,Chú đánh cá,85,3,8,ĐẠT HÌNH,anh-mau/BNV-283.webp,tự chấm qua ảnh
+BNV-284,Nhân vật,Bác xay bột,85,3,8,ĐẠT HÌNH,anh-mau/BNV-284.webp,tự chấm qua ảnh
+BNV-285,Nhân vật,Chị hái rau,85,3,8,ĐẠT HÌNH,anh-mau/BNV-285.webp,tự chấm qua ảnh
+BNV-286,Nhân vật,Chú lái xe chở rau quả,85,3,8,ĐẠT HÌNH,anh-mau/BNV-286.webp,tự chấm qua ảnh
+BNV-287,Nhân vật,Bác làm muối,85,3,8,ĐẠT HÌNH,anh-mau/BNV-287.webp,tự chấm qua ảnh
+BNV-288,Nhân vật,Cô nuôi gà lấy trứng,85,3,8,ĐẠT HÌNH,anh-mau/BNV-288.webp,tự chấm qua ảnh
+BNV-289,Nhân vật,Mặt Trời mọc vội (có mặt),86,2,8,ĐẠT HÌNH,anh-mau/BNV-289.webp,tự chấm qua ảnh
+BNV-290,Nhân vật,Phi hành gia hàng xóm,86,2,8,ĐẠT HÌNH,anh-mau/BNV-290.webp,tự chấm qua ảnh
+BNV-291,Nhân vật,Chữ Ăn Cơm biết đi,87,3,8,ĐẠT HÌNH,anh-mau/BNV-291.webp,tự chấm qua ảnh
+BNV-292,Nhân vật,Chữ Xin Lỗi đi lạc,87,3,8,ĐẠT HÌNH,anh-mau/BNV-292.webp,tự chấm qua ảnh
+BNV-293,Nhân vật,Chữ Cháu Giỏi Lắm tới muộn,87,3,8,ĐẠT HÌNH,anh-mau/BNV-293.webp,tự chấm qua ảnh
+BNV-294,Nhân vật,Chữ Chúc Tết tháng Ba,87,3,8,ĐẠT HÌNH,anh-mau/BNV-294.webp,tự chấm qua ảnh
+BNV-295,Nhân vật,Dàn nhạc lệch nhịp (nhóm 4),87,3,8,ĐẠT HÌNH,anh-mau/BNV-295.webp,tự chấm qua ảnh
+BNV-296,Nhân vật,Chú Cuội viết thư,88,2,8,ĐẠT HÌNH,anh-mau/BNV-296.webp,tự chấm qua ảnh
+BNV-297,Nhân vật,Lời Hứa Hão (có mặt),88,2,8,ĐẠT HÌNH,anh-mau/BNV-297.webp,tự chấm qua ảnh
+BNV-298,Nhân vật,Mặt Trăng nhỏ dần (bộ 4 cỡ),88,2,7,ĐẠT HÌNH,anh-mau/BNV-298.webp,tự chấm qua ảnh
+BNV-299,Nhân vật,Sao Thổ cỡ quả bưởi (có mặt),89,3,8,ĐẠT HÌNH,anh-mau/BNV-299.webp,tự chấm qua ảnh
+BNV-300,Nhân vật,Sao Mộc chìm nghỉm (có mặt),89,3,8,ĐẠT HÌNH,anh-mau/BNV-300.webp,tự chấm qua ảnh
+BNV-301,Nhân vật,Trái Đất cỡ quả cam (có mặt),89,3,8,ĐẠT HÌNH,anh-mau/BNV-301.webp,tự chấm qua ảnh
+BNV-302,Nhân vật,Năm hành tinh mini còn lại,89,3,7,ĐẠT HÌNH,anh-mau/BNV-302.webp,tự chấm qua ảnh
+BNV-303,Nhân vật,Cứu hộ bể bơi hành tinh,89,3,8,ĐẠT HÌNH,anh-mau/BNV-303.webp,tự chấm qua ảnh
+BNV-304,Nhân vật,Thìa Nặng (có mặt),90,3,8,ĐẠT HÌNH,anh-mau/BNV-304.webp,tự chấm qua ảnh
+BNV-305,Nhân vật,Cô khoa học sao neutron,90,3,8,ĐẠT HÌNH,anh-mau/BNV-305.webp,tự chấm qua ảnh
+BNV-306,Nhân vật,Chú lái cần cẩu,90,3,8,ĐẠT HÌNH,anh-mau/BNV-306.webp,tự chấm qua ảnh
+BNV-307,Nhân vật,Robot thăm dò xin giờ Trái Đất,91,3,8,ĐẠT HÌNH,anh-mau/BNV-307.webp,tự chấm qua ảnh
+BNV-308,Nhân vật,Cô bán hàng nửa đêm,91,3,8,ĐẠT HÌNH,anh-mau/BNV-308.webp,tự chấm qua ảnh
+BNV-309,Nhân vật,Chín (giọt nước có mặt),92,3,8,ĐẠT HÌNH,anh-mau/BNV-309.webp,tự chấm qua ảnh
+BNV-310,Nhân vật,Chín dạng hơi,92,3,7,ĐẠT HÌNH,anh-mau/BNV-310.webp,tự chấm qua ảnh
+BNV-311,Nhân vật,Chín dạng hạt sương,92,3,8,ĐẠT HÌNH,anh-mau/BNV-311.webp,tự chấm qua ảnh
+BNV-312,Nhân vật,Đám Mây Mẹ (có mặt),92,3,8,ĐẠT HÌNH,anh-mau/BNV-312.webp,tự chấm qua ảnh
+BNV-313,Nhân vật,Các giọt nước bạn (nhóm 6),92,3,7,ĐẠT HÌNH,anh-mau/BNV-313.webp,tự chấm qua ảnh
+BNV-314,Nhân vật,Vệ Tinh Nhí (có mặt),93,4,8,ĐẠT HÌNH,anh-mau/BNV-314.webp,tự chấm qua ảnh
+BNV-315,Nhân vật,Micro Giây bé tí (có mặt),93,4,8,ĐẠT HÌNH,anh-mau/BNV-315.webp,tự chấm qua ảnh
+BNV-316,Nhân vật,Phù Du (có mặt),94,4,8,ĐẠT HÌNH,anh-mau/BNV-316.webp,tự chấm qua ảnh
+BNV-317,Nhân vật,Biển (khuôn mặt sóng),94,4,8,ĐẠT HÌNH,anh-mau/BNV-317.webp,tự chấm qua ảnh
+BNV-318,Nhân vật,Bưu tá ướt sũng,94,4,8,ĐẠT HÌNH,anh-mau/BNV-318.webp,tự chấm qua ảnh
+BNV-319,Nhân vật,Người vùng cực thong thả,95,4,8,ĐẠT HÌNH,anh-mau/BNV-319.webp,tự chấm qua ảnh
+BNV-320,Nhân vật,Chú bán dây an toàn,95,4,8,ĐẠT HÌNH,anh-mau/BNV-320.webp,tự chấm qua ảnh
+BNV-321,Nhân vật,Trưởng đoàn khách Sao Xa,96,3,8,ĐẠT HÌNH,anh-mau/BNV-321.webp,tự chấm qua ảnh
+BNV-322,Nhân vật,Đoàn khách Sao Xa (nhóm 5),96,3,8,ĐẠT HÌNH,anh-mau/BNV-322.webp,tự chấm qua ảnh
+BNV-323,Nhân vật,Cụ từ giữ lệ làng,96,3,8,ĐẠT HÌNH,anh-mau/BNV-323.webp,tự chấm qua ảnh
+BNV-324,Nhân vật,Bà trưởng bếp cỗ,96,3,8,ĐẠT HÌNH,anh-mau/BNV-324.webp,tự chấm qua ảnh
+BNV-325,Nhân vật,Bông trưởng thành năm 2046,97,2,8,ĐẠT HÌNH,anh-mau/BNV-325.webp,tự chấm qua ảnh
+BNV-326,Nhân vật,Bi năm 2046,97,2,8,ĐẠT HÌNH,anh-mau/BNV-326.webp,tự chấm qua ảnh
+BNV-327,Nhân vật,Bố mẹ năm 2046,97,2,8,ĐẠT HÌNH,anh-mau/BNV-327.webp,tự chấm qua ảnh
+BNV-328,Nhân vật,Cốm năm 2046,97,2,8,ĐẠT HÌNH,anh-mau/BNV-328.webp,tự chấm qua ảnh
+BNV-329,Nhân vật,Tèo năm 2046,97,2,8,ĐẠT HÌNH,anh-mau/BNV-329.webp,tự chấm qua ảnh
+BNV-330,Nhân vật,Robot bưu tá năm 2046,97,2,8,ĐẠT HÌNH,anh-mau/BNV-330.webp,tự chấm qua ảnh
+BNV-331,Nhân vật,Giám đốc bảo tàng vũ trụ,98,3,7,ĐẠT HÌNH,anh-mau/BNV-331.webp,tự chấm qua ảnh
+BNV-332,Nhân vật,Đoàn khách vũ trụ tham quan,98,3,8,ĐẠT HÌNH,anh-mau/BNV-332.webp,tự chấm qua ảnh
+BNV-333,Nhân vật,Người phố bên ghen tị (nhóm),98,3,8,ĐẠT HÌNH,anh-mau/BNV-333.webp,tự chấm qua ảnh
+BNV-334,Nhân vật,Ngày Mai trong hộp (có mặt),99,4,8,ĐẠT HÌNH,anh-mau/BNV-334.webp,tự chấm qua ảnh
+BNV-335,Nhân vật,Ông chủ tiệm ngày mai,99,4,8,ĐẠT HÌNH,anh-mau/BNV-335.webp,tự chấm qua ảnh
+BNV-336,Nhân vật,Kẻ đầu cơ ngày mai,99,4,8,ĐẠT HÌNH,anh-mau/BNV-336.webp,tự chấm qua ảnh
+BNV-337,Nhân vật,Giọng Kể Lạ (dải sóng có mặt),100,3,8,ĐẠT HÌNH,anh-mau/BNV-337.webp,tự chấm qua ảnh
+BNV-338,Nhân vật,Nhóm vai phụ nổi loạn,100,3,8,ĐẠT HÌNH,anh-mau/BNV-338.webp,tự chấm qua ảnh
+BNV-339,Nhân vật,Bông tự phong nhân vật chính,100,3,8,ĐẠT HÌNH,anh-mau/BNV-339.webp,tự chấm qua ảnh
+BNV-340,Nhân vật,"Cụ Cóc, thầy dạy phép",chung,1,8,ĐẠT HÌNH,anh-mau/BNV-340.webp,tự chấm qua ảnh
+BNV-341,Nhân vật,Trò lớp phép (nhóm 6),chung,3,8,ĐẠT HÌNH,anh-mau/BNV-341.webp,tự chấm qua ảnh
+BNV-342,Nhân vật,Bóng Điện hay dỗi (có mặt),101,5,8,ĐẠT HÌNH,anh-mau/BNV-342.webp,tự chấm qua ảnh
+BNV-343,Nhân vật,Phép Dỗi (đốm sáng có mặt),102,5,8,ĐẠT HÌNH,anh-mau/BNV-343.webp,tự chấm qua ảnh
+BNV-344,Nhân vật,Tủ Kẹo khó tính (có mặt),102,5,8,ĐẠT HÌNH,anh-mau/BNV-344.webp,tự chấm qua ảnh
+BNV-345,Nhân vật,Bà phù thủy Năm,103,5,8,ĐẠT HÌNH,anh-mau/BNV-345.webp,tự chấm qua ảnh
+BNV-346,Nhân vật,Đốm Phép đi nghỉ mát (có mặt),103,5,7,ĐẠT HÌNH,anh-mau/BNV-346.webp,tự chấm qua ảnh
+BNV-347,Nhân vật,Túi Áo của Bi mếu (có mặt),104,5,8,ĐẠT HÌNH,anh-mau/BNV-347.webp,tự chấm qua ảnh
+BNV-348,Nhân vật,Người phố bên mất nắng (nhóm),104,5,8,ĐẠT HÌNH,anh-mau/BNV-348.webp,tự chấm qua ảnh
+BNV-349,Nhân vật,Chiếu Cói già khó tính (có mặt),106,5,8,ĐẠT HÌNH,anh-mau/BNV-349.webp,tự chấm qua ảnh
+BNV-350,Nhân vật,Họ hàng đi chiếu (nhóm 8),106,5,8,ĐẠT HÌNH,anh-mau/BNV-350.webp,tự chấm qua ảnh
+BNV-351,Nhân vật,Mướp học sinh giỏi đeo kính,107,5,8,ĐẠT HÌNH,anh-mau/BNV-351.webp,tự chấm qua ảnh
+BNV-352,Nhân vật,Lá Bùa ham học (có mặt),107,5,8,ĐẠT HÌNH,anh-mau/BNV-352.webp,tự chấm qua ảnh
+BNV-353,Nhân vật,Hội phụ huynh mèo (nhóm),107,5,8,ĐẠT HÌNH,anh-mau/BNV-353.webp,tự chấm qua ảnh
+BNV-354,Nhân vật,Thầy Nghiêm dáng ếch,108,5,8,ĐẠT HÌNH,anh-mau/BNV-354.webp,tự chấm qua ảnh
+BNV-355,Nhân vật,Bông dáng ếch đeo nơ,108,5,8,ĐẠT HÌNH,anh-mau/BNV-355.webp,tự chấm qua ảnh
+BNV-356,Nhân vật,Tèo dáng chậu cây,108,5,8,ĐẠT HÌNH,anh-mau/BNV-356.webp,tự chấm qua ảnh
+BNV-357,Nhân vật,Phù thủy Ác hậu đậu,109,5,8,ĐẠT HÌNH,anh-mau/BNV-357.webp,tự chấm qua ảnh
+BNV-358,Nhân vật,Ban giám khảo môn Ác (nhóm 3),109,5,8,ĐẠT HÌNH,anh-mau/BNV-358.webp,tự chấm qua ảnh
+BSV-023,Con vật,Đàn cá tràn phố,63,3,7,ĐẠT HÌNH,anh-mau/BSV-023.webp,tự chấm qua ảnh
+BSV-024,Con vật,Cá heo dẫn đường cho ngõ,64,3,8,ĐẠT HÌNH,anh-mau/BSV-024.webp,tự chấm qua ảnh
+BSV-025,Con vật,Gà mái thủ lĩnh,68,3,8,ĐẠT HÌNH,anh-mau/BSV-025.webp,tự chấm qua ảnh
+BSV-026,Con vật,Trâu đại biểu,68,3,8,ĐẠT HÌNH,anh-mau/BSV-026.webp,tự chấm qua ảnh
+BSV-027,Con vật,Vịt đại biểu đeo bảng tên,68,3,8,ĐẠT HÌNH,anh-mau/BSV-027.webp,tự chấm qua ảnh
+BSV-028,Con vật,Đàn gà thuê phá đình công,68,3,8,ĐẠT HÌNH,anh-mau/BSV-028.webp,tự chấm qua ảnh
+BSV-029,Con vật,Kiến chủ tịch,69,3,8,ĐẠT HÌNH,anh-mau/BSV-029.webp,tự chấm qua ảnh
+BSV-030,Con vật,Đoàn kiến cử tri dài vô tận,69,3,7,ĐẠT HÌNH,anh-mau/BSV-030.webp,tự chấm qua ảnh
+BSV-031,Con vật,Kiến phóng viên,69,3,8,ĐẠT HÌNH,anh-mau/BSV-031.webp,tự chấm qua ảnh
+BSV-032,Con vật,Kiến khách quốc tế (3 loài),69,3,8,ĐẠT HÌNH,anh-mau/BSV-032.webp,tự chấm qua ảnh
+BSV-033,Con vật,Ong tổ trưởng ca,70,3,8,ĐẠT HÌNH,anh-mau/BSV-033.webp,tự chấm qua ảnh
+BSV-034,Con vật,Đàn ong thợ,70,3,8,ĐẠT HÌNH,anh-mau/BSV-034.webp,tự chấm qua ảnh
+BSV-035,Con vật,Ong chúa,70,3,8,ĐẠT HÌNH,anh-mau/BSV-035.webp,tự chấm qua ảnh
+BSV-036,Con vật,Lợn cưới đeo nơ,77,3,8,ĐẠT HÌNH,anh-mau/BSV-036.webp,tự chấm qua ảnh
+BSV-037,Con vật,Đội chim sẻ nhặt thóc,79,4,8,ĐẠT HÌNH,anh-mau/BSV-037.webp,tự chấm qua ảnh
+BSV-038,Con vật,Vịt nói tiếng mèo,79,4,8,ĐẠT HÌNH,anh-mau/BSV-038.webp,tự chấm qua ảnh
+BSV-039,Con vật,Bò đi lạc,80,4,8,ĐẠT HÌNH,anh-mau/BSV-039.webp,tự chấm qua ảnh
+BSV-040,Con vật,Chó hoang tìm nhà,80,4,8,ĐẠT HÌNH,anh-mau/BSV-040.webp,tự chấm qua ảnh
+BSV-041,Con vật,Cua đồng càng to,82,4,8,ĐẠT HÌNH,anh-mau/BSV-041.webp,tự chấm qua ảnh
+BSV-042,Con vật,Đàn cua con,82,4,8,ĐẠT HÌNH,anh-mau/BSV-042.webp,tự chấm qua ảnh
+BSV-043,Con vật,Cụ rùa luật sư của biển,94,4,8,ĐẠT HÌNH,anh-mau/BSV-043.webp,tự chấm qua ảnh
+BSV-044,Con vật,Đàn cá đi thu nợ,94,4,7,ĐẠT HÌNH,anh-mau/BSV-044.webp,tự chấm qua ảnh
+BSV-045,Con vật,Đàn đom đóm soi lớp phép,chung,1,7,ĐẠT HÌNH,anh-mau/BSV-045.webp,tự chấm qua ảnh
+BSV-046,Con vật,Rồng con Mưa Rào (dáng rồng thời Lý),105,5,8,ĐẠT HÌNH,anh-mau/BSV-046.webp,tự chấm qua ảnh
+BSV-047,Con vật,Rồng mẹ ghé thăm,105,5,8,ĐẠT HÌNH,anh-mau/BSV-047.webp,tự chấm qua ảnh
+BSV-048,Con vật,Cò trắng chấm thi,106,5,8,ĐẠT HÌNH,anh-mau/BSV-048.webp,tự chấm qua ảnh
+BSV-049,Con vật,Cào Cào đưa thư,110,5,8,ĐẠT HÌNH,anh-mau/BSV-049.webp,tự chấm qua ảnh
+BTR-117,Trang phục,"Bông, đồ mùa thu",chung,1,8,ĐẠT HÌNH,anh-mau/BTR-117.webp,tự chấm qua ảnh
+BTR-118,Trang phục,"Bông, áo len đỏ",chung,1,8,ĐẠT HÌNH,anh-mau/BTR-118.webp,tự chấm qua ảnh
+BTR-119,Trang phục,"Bông, đồ đi mưa gió",chung,3,8,ĐẠT HÌNH,anh-mau/BTR-119.webp,tự chấm qua ảnh
+BTR-120,Trang phục,"Bi, áo mũ khủng long",chung,1,8,ĐẠT HÌNH,anh-mau/BTR-120.webp,tự chấm qua ảnh
+BTR-121,Trang phục,"Mẹ, đồ đi họp",chung,2,8,ĐẠT HÌNH,anh-mau/BTR-121.webp,tự chấm qua ảnh
+BTR-122,Trang phục,"Bố, đồ cuối tuần",chung,1,8,ĐẠT HÌNH,anh-mau/BTR-122.webp,tự chấm qua ảnh
+BTR-123,Trang phục,"Ông nội, áo gi-lê len",chung,2,8,ĐẠT HÌNH,anh-mau/BTR-123.webp,tự chấm qua ảnh
+BTR-124,Trang phục,"Bà ngoại, khăn mỏ quạ",chung,2,8,ĐẠT HÌNH,anh-mau/BTR-124.webp,tự chấm qua ảnh
+BTR-125,Trang phục,Áo thu ngân của Bi,51,4,8,ĐẠT HÌNH,anh-mau/BTR-125.webp,tự chấm qua ảnh
+BTR-126,Trang phục,Áo choàng nghị viện của mẹ,52,3,8,ĐẠT HÌNH,anh-mau/BTR-126.webp,tự chấm qua ảnh
+BTR-127,Trang phục,Vest mini của Bi,53,2,8,ĐẠT HÌNH,anh-mau/BTR-127.webp,tự chấm qua ảnh
+BTR-128,Trang phục,Áo đi chơi ông để dành chưa mặc,54,3,8,ĐẠT HÌNH,anh-mau/BTR-128.webp,tự chấm qua ảnh
+BTR-129,Trang phục,Sơ mi trắng học sinh thập niên 90,55,3,8,ĐẠT HÌNH,anh-mau/BTR-129.webp,tự chấm qua ảnh
+BTR-130,Trang phục,Áo học trò của thầy Nghiêm,56,3,8,ĐẠT HÌNH,anh-mau/BTR-130.webp,tự chấm qua ảnh
+BTR-131,Trang phục,Áo khoác chống đông cứng,57,4,8,ĐẠT HÌNH,anh-mau/BTR-131.webp,tự chấm qua ảnh
+BTR-132,Trang phục,Cặp và mũ học sinh cho người lớn,58,4,8,ĐẠT HÌNH,anh-mau/BTR-132.webp,tự chấm qua ảnh
+BTR-133,Trang phục,Áo thể dục của bác tổ trưởng,58,4,8,ĐẠT HÌNH,anh-mau/BTR-133.webp,tự chấm qua ảnh
+BTR-134,Trang phục,Áo quét sân của Bơ,59,3,8,ĐẠT HÌNH,anh-mau/BTR-134.webp,tự chấm qua ảnh
+BTR-135,Trang phục,Vest đại gia của Bi,60,2,8,ĐẠT HÌNH,anh-mau/BTR-135.webp,tự chấm qua ảnh
+BTR-136,Trang phục,Đồ ngủ mượn của nhà khác,61,3,8,ĐẠT HÌNH,anh-mau/BTR-136.webp,tự chấm qua ảnh
+BTR-137,Trang phục,Khăn phản quang cho ma dễ thấy,62,1,7,ĐẠT HÌNH,anh-mau/BTR-137.webp,tự chấm qua ảnh
+BTR-138,Trang phục,Đồng phục canh đêm của ma,62,1,7,ĐẠT HÌNH,anh-mau/BTR-138.webp,tự chấm qua ảnh
+BTR-139,Trang phục,Áo phao của cả ngõ,64,3,8,ĐẠT HÌNH,anh-mau/BTR-139.webp,tự chấm qua ảnh
+BTR-140,Trang phục,Mũ nồi niêu tránh đồ rơi,65,2,8,ĐẠT HÌNH,anh-mau/BTR-140.webp,tự chấm qua ảnh
+BTR-141,Trang phục,Khăn quàng ứng cử viên cỡ mèo,66,2,8,ĐẠT HÌNH,anh-mau/BTR-141.webp,tự chấm qua ảnh
+BTR-142,Trang phục,Kính râm vệ sĩ của Tương,66,2,8,ĐẠT HÌNH,anh-mau/BTR-142.webp,tự chấm qua ảnh
+BTR-143,Trang phục,Bộ mũi giả cho cả thành phố,67,4,7,ĐẠT HÌNH,anh-mau/BTR-143.webp,tự chấm qua ảnh
+BTR-144,Trang phục,Áo phiên dịch tiếng gà của Bi,68,3,8,ĐẠT HÌNH,anh-mau/BTR-144.webp,tự chấm qua ảnh
+BTR-145,Trang phục,Dải băng đại sứ loài người,69,3,8,ĐẠT HÌNH,anh-mau/BTR-145.webp,tự chấm qua ảnh
+BTR-146,Trang phục,Đồ ong thợ của Bông,70,3,8,ĐẠT HÌNH,anh-mau/BTR-146.webp,tự chấm qua ảnh
+BTR-147,Trang phục,Đồ ong danh dự của Bi,70,3,8,ĐẠT HÌNH,anh-mau/BTR-147.webp,tự chấm qua ảnh
+BTR-148,Trang phục,Đồ ong của cả phố,70,3,8,ĐẠT HÌNH,anh-mau/BTR-148.webp,tự chấm qua ảnh
+BTR-149,Trang phục,Áo diễn của bác tổ trưởng,71,3,8,ĐẠT HÌNH,anh-mau/BTR-149.webp,tự chấm qua ảnh
+BTR-150,Trang phục,Áo kỹ thuật viên của Bông,72,3,8,ĐẠT HÌNH,anh-mau/BTR-150.webp,tự chấm qua ảnh
+BTR-151,Trang phục,Áo chui chung cho cả nhà,73,4,8,ĐẠT HÌNH,anh-mau/BTR-151.webp,tự chấm qua ảnh
+BTR-152,Trang phục,Áo cứu hộ tin nhắn,74,2,8,ĐẠT HÌNH,anh-mau/BTR-152.webp,tự chấm qua ảnh
+BTR-153,Trang phục,Áo thợ đẽo của Bông,76,2,8,ĐẠT HÌNH,anh-mau/BTR-153.webp,tự chấm qua ảnh
+BTR-154,Trang phục,Tạp dề xưởng của cả phố,76,2,8,ĐẠT HÌNH,anh-mau/BTR-154.webp,tự chấm qua ảnh
+BTR-155,Trang phục,Áo mới quét cả phố,77,3,8,ĐẠT HÌNH,anh-mau/BTR-155.webp,tự chấm qua ảnh
+BTR-156,Trang phục,Mũ đầu rồng bằng rơm,78,3,8,ĐẠT HÌNH,anh-mau/BTR-156.webp,tự chấm qua ảnh
+BTR-157,Trang phục,Dải khăn nối áo từng khúc,78,3,8,ĐẠT HÌNH,anh-mau/BTR-157.webp,tự chấm qua ảnh
+BTR-158,Trang phục,Áo yếm cổ tích nhặt thóc,79,4,8,ĐẠT HÌNH,anh-mau/BTR-158.webp,tự chấm qua ảnh
+BTR-159,Trang phục,Áo dò mê cung của Bông,80,4,8,ĐẠT HÌNH,anh-mau/BTR-159.webp,tự chấm qua ảnh
+BTR-160,Trang phục,Ủng và áo lội nước của Bông,81,4,8,ĐẠT HÌNH,anh-mau/BTR-160.webp,tự chấm qua ảnh
+BTR-161,Trang phục,Nón và đồ bắt cua của Bông,82,4,8,ĐẠT HÌNH,anh-mau/BTR-161.webp,tự chấm qua ảnh
+BTR-162,Trang phục,Khăn len chống gió của Bơ,83,3,8,ĐẠT HÌNH,anh-mau/BTR-162.webp,tự chấm qua ảnh
+BTR-163,Trang phục,Mũ chống sách rơi,84,3,8,ĐẠT HÌNH,anh-mau/BTR-163.webp,tự chấm qua ảnh
+BTR-164,Trang phục,Nón và áo cấy lúa,85,3,8,ĐẠT HÌNH,anh-mau/BTR-164.webp,tự chấm qua ảnh
+BTR-165,Trang phục,Đồ ngủ không trọng lực cả nhà,86,2,7,ĐẠT HÌNH,anh-mau/BTR-165.webp,tự chấm qua ảnh
+BTR-166,Trang phục,Áo dẫn chữ qua đường,87,3,8,ĐẠT HÌNH,anh-mau/BTR-166.webp,tự chấm qua ảnh
+BTR-167,Trang phục,Áo rước đèn của cả phố,88,2,8,ĐẠT HÌNH,anh-mau/BTR-167.webp,tự chấm qua ảnh
+BTR-168,Trang phục,Áo phao phi hành của Bông,89,3,8,ĐẠT HÌNH,anh-mau/BTR-168.webp,tự chấm qua ảnh
+BTR-169,Trang phục,Áo bảo hộ thí nghiệm của Bông,90,3,8,ĐẠT HÌNH,anh-mau/BTR-169.webp,tự chấm qua ảnh
+BTR-170,Trang phục,Đồ ngủ hai múi giờ của Bi,91,3,8,ĐẠT HÌNH,anh-mau/BTR-170.webp,tự chấm qua ảnh
+BTR-171,Trang phục,Mũ hoa tiêu của ông,93,4,8,ĐẠT HÌNH,anh-mau/BTR-171.webp,tự chấm qua ảnh
+BTR-172,Trang phục,Găng và ủng nhặt rác biển,94,4,8,ĐẠT HÌNH,anh-mau/BTR-172.webp,tự chấm qua ảnh
+BTR-173,Trang phục,Dây đai an toàn cho cả phố,95,4,8,ĐẠT HÌNH,anh-mau/BTR-173.webp,tự chấm qua ảnh
+BTR-174,Trang phục,Khăn xếp cho khách Sao Xa,96,3,8,ĐẠT HÌNH,anh-mau/BTR-174.webp,tự chấm qua ảnh
+BTR-175,Trang phục,Áo hội làng của Bi,96,3,8,ĐẠT HÌNH,anh-mau/BTR-175.webp,tự chấm qua ảnh
+BTR-176,Trang phục,Đồ đi làm năm 2046 của Bông,97,2,8,ĐẠT HÌNH,anh-mau/BTR-176.webp,tự chấm qua ảnh
+BTR-177,Trang phục,Áo hướng dẫn viên của Bông,98,3,8,ĐẠT HÌNH,anh-mau/BTR-177.webp,tự chấm qua ảnh
+BTR-178,Trang phục,Áo choàng giữ ngày mai của Bông,99,4,8,ĐẠT HÌNH,anh-mau/BTR-178.webp,tự chấm qua ảnh
+BTR-179,Trang phục,Áo người kể chuyện,100,3,8,ĐẠT HÌNH,anh-mau/BTR-179.webp,tự chấm qua ảnh
+BTR-180,Trang phục,"Bông, áo the khăn xếp đi học phép",chung,5,8,ĐẠT HÌNH,anh-mau/BTR-180.webp,tự chấm qua ảnh
+BTR-181,Trang phục,"Bi, áo nâu đi học phép",chung,5,8,ĐẠT HÌNH,anh-mau/BTR-181.webp,tự chấm qua ảnh
+BTR-182,Trang phục,Áo phù thủy vá hoa,103,5,8,ĐẠT HÌNH,anh-mau/BTR-182.webp,tự chấm qua ảnh
+BTR-183,Trang phục,Đồ đi biển của bà phù thủy,103,5,8,ĐẠT HÌNH,anh-mau/BTR-183.webp,tự chấm qua ảnh
+BTR-184,Trang phục,Áo mưa cả nhà mặc trong phòng,105,5,8,ĐẠT HÌNH,anh-mau/BTR-184.webp,tự chấm qua ảnh
+BTR-185,Trang phục,Mũ phi công làm bằng nón lá,106,5,8,ĐẠT HÌNH,anh-mau/BTR-185.webp,tự chấm qua ảnh
+BTR-186,Trang phục,Bộ đồng phục của Mướp,107,5,7,ĐẠT HÌNH,anh-mau/BTR-186.webp,tự chấm qua ảnh
+BTR-187,Trang phục,Áo choàng ác bị vá hình hoa,109,5,8,ĐẠT HÌNH,anh-mau/BTR-187.webp,tự chấm qua ảnh
+BTR-188,Trang phục,Áo the học phép chật của bố,110,5,8,ĐẠT HÌNH,anh-mau/BTR-188.webp,tự chấm qua ảnh
+NBG-123,Bài nhạc,Nhạc chủ đề phim 51: Hóa Đơn Thuê Đồ Trong Nhà Mình,51,4,7,CHỜ NGƯỜI NGHE,nhac/tep/NBG-123.ogg,"điểm máy đo, chưa ai nghe; 75.37 giây, 121 nhịp/phút, -18.0 LUFS"
+NBG-124,Bài nhạc,Nhạc chủ đề phim 52: Lời Dặn Của Mẹ Thành Định Luật,52,3,7,CHỜ NGƯỜI NGHE,nhac/tep/NBG-124.ogg,"điểm máy đo, chưa ai nghe; 84.44 giây, 108 nhịp/phút, -18.0 LUFS"
+NBG-125,Bài nhạc,Nhạc chủ đề phim 53: Con Dấu Của Bi,53,2,7,CHỜ NGƯỜI NGHE,nhac/tep/NBG-125.ogg,"điểm máy đo, chưa ai nghe; 68.06 giây, 134 nhịp/phút, -18.0 LUFS"
+NBG-126,Bài nhạc,Nhạc chủ đề phim 54: Gác Xép Chứa Ngày Chưa Dùng,54,3,7,CHỜ NGƯỜI NGHE,nhac/tep/NBG-126.ogg,"điểm máy đo, chưa ai nghe; 108.57 giây, 84 nhịp/phút, -18.0 LUFS"
+NBG-127,Bài nhạc,Nhạc chủ đề phim 55: Bóng Mười Ba Tuổi Của Cả Nhà,55,3,7,CHỜ NGƯỜI NGHE,nhac/tep/NBG-127.ogg,"điểm máy đo, chưa ai nghe; 64.23 giây, 142 nhịp/phút, -18.0 LUFS"
+NBG-128,Bài nhạc,Nhạc chủ đề phim 56: Đề Kiểm Tra Chấm Người Ra Đề,56,3,7,CHỜ NGƯỜI NGHE,nhac/tep/NBG-128.ogg,"điểm máy đo, chưa ai nghe; 81.43 giây, 112 nhịp/phút, -18.0 LUFS"
+NBG-129,Bài nhạc,Nhạc chủ đề phim 57: Cả Ngày Chỉ Được Nói Câu Hỏi,57,4,7,CHỜ NGƯỜI NGHE,nhac/tep/NBG-129.ogg,"điểm máy đo, chưa ai nghe; 87.69 giây, 104 nhịp/phút, -18.0 LUFS"
+NBG-130,Bài nhạc,Nhạc chủ đề phim 58: Thời Khóa Biểu Bốc Thăm Cho Cả Phố,58,4,7,CHỜ NGƯỜI NGHE,nhac/tep/NBG-130.ogg,"điểm máy đo, chưa ai nghe; 62.47 giây, 146 nhịp/phút, -18.0 LUFS"
+NBG-131,Bài nhạc,Nhạc chủ đề phim 59: Học Sinh Gương Mẫu Bị Phạt,59,3,7,CHỜ NGƯỜI NGHE,nhac/tep/NBG-131.ogg,"điểm máy đo, chưa ai nghe; 78.62 giây, 116 nhịp/phút, -18.0 LUFS"
+NBG-132,Bài nhạc,Nhạc chủ đề phim 60: Phiếu Bé Ngoan Thành Tiền,60,2,7,CHỜ NGƯỜI NGHE,nhac/tep/NBG-132.ogg,"điểm máy đo, chưa ai nghe; 71.25 giây, 128 nhịp/phút, -18.0 LUFS"
+NBG-133,Bài nhạc,Nhạc chủ đề phim 61: Cả Ngõ Đổi Nhà Lúc Chín Giờ Tối,61,3,7,CHỜ NGƯỜI NGHE,nhac/tep/NBG-133.ogg,"điểm máy đo, chưa ai nghe; 45.0 giây, 152 nhịp/phút, -18.0 LUFS"
+NBG-134,Bài nhạc,Nhạc chủ đề phim 62: Ma Phải Đăng Ký Tạm Trú,62,1,7,CHỜ NGƯỜI NGHE,nhac/tep/NBG-134.ogg,"điểm máy đo, chưa ai nghe; 99.13 giây, 92 nhịp/phút, -18.0 LUFS"
+NBG-135,Bài nhạc,"Nhạc chủ đề phim 63: Biển Hiệu Ghi Gì, Phố Thành Thế",63,3,7,CHỜ NGƯỜI NGHE,nhac/tep/NBG-135.ogg,"điểm máy đo, chưa ai nghe; 66.09 giây, 138 nhịp/phút, -18.0 LUFS"
+NBG-136,Bài nhạc,Nhạc chủ đề phim 64: Ngõ Nhà Bông Trôi Khỏi Bản Đồ,64,3,7,CHỜ NGƯỜI NGHE,nhac/tep/NBG-136.ogg,"điểm máy đo, chưa ai nghe; 51.82 giây, 132 nhịp/phút, -18.0 LUFS"
+NBG-137,Bài nhạc,Nhạc chủ đề phim 65: Ngày Cả Phố Không Ai Mất Gì,65,2,7,CHỜ NGƯỜI NGHE,nhac/tep/NBG-137.ogg,"điểm máy đo, chưa ai nghe; 103.64 giây, 88 nhịp/phút, -18.0 LUFS"
+NBG-138,Bài nhạc,Nhạc chủ đề phim 66: Mướp Ứng Cử Tổ Trưởng,66,2,7,CHỜ NGƯỜI NGHE,nhac/tep/NBG-138.ogg,"điểm máy đo, chưa ai nghe; 80.0 giây, 114 nhịp/phút, -18.0 LUFS"
+NBG-139,Bài nhạc,Nhạc chủ đề phim 67: Tương Đổi Mũi Với Bông,67,4,7,CHỜ NGƯỜI NGHE,nhac/tep/NBG-139.ogg,"điểm máy đo, chưa ai nghe; 93.06 giây, 98 nhịp/phút, -18.0 LUFS"
+NBG-140,Bài nhạc,Nhạc chủ đề phim 68: Đàn Gà Bà Ngoại Đình Công,68,3,7,CHỜ NGƯỜI NGHE,nhac/tep/NBG-140.ogg,"điểm máy đo, chưa ai nghe; 61.62 giây, 148 nhịp/phút, -18.0 LUFS"
+NBG-141,Bài nhạc,Nhạc chủ đề phim 69: Nếu Kiến Được Đi Bỏ Phiếu,69,3,7,CHỜ NGƯỜI NGHE,nhac/tep/NBG-141.ogg,"điểm máy đo, chưa ai nghe; 57.72 giây, 158 nhịp/phút, -18.0 LUFS"
+NBG-142,Bài nhạc,Nhạc chủ đề phim 70: Nếu Phải Trả Công Cho Ong,70,3,7,CHỜ NGƯỜI NGHE,nhac/tep/NBG-142.ogg,"điểm máy đo, chưa ai nghe; 70.15 giây, 130 nhịp/phút, -18.0 LUFS"
+NBG-143,Bài nhạc,Nhạc chủ đề phim 71: Camera Ngõ Làm Bình Luận Viên,71,3,7,CHỜ NGƯỜI NGHE,nhac/tep/NBG-143.ogg,"điểm máy đo, chưa ai nghe; 60.8 giây, 150 nhịp/phút, -18.0 LUFS"
+NBG-144,Bài nhạc,Nhạc chủ đề phim 72: Ông Nội Nhận Bản Cập Nhật,72,3,7,CHỜ NGƯỜI NGHE,nhac/tep/NBG-144.ogg,"điểm máy đo, chưa ai nghe; 77.29 giây, 118 nhịp/phút, -18.0 LUFS"
+NBG-145,Bài nhạc,Nhạc chủ đề phim 73: Wi-Fi Chỉ Mạnh Khi Ngồi Gần Nhau,73,4,7,CHỜ NGƯỜI NGHE,nhac/tep/NBG-145.ogg,"điểm máy đo, chưa ai nghe; 97.02 giây, 94 nhịp/phút, -18.0 LUFS"
+NBG-146,Bài nhạc,Nhạc chủ đề phim 74: Tin Nhắn Thu Hồi Đi Lang Thang,74,2,7,CHỜ NGƯỜI NGHE,nhac/tep/NBG-146.ogg,"điểm máy đo, chưa ai nghe; 72.38 giây, 126 nhịp/phút, -18.0 LUFS"
+NBG-147,Bài nhạc,Nhạc chủ đề phim 75: Khóa Chỉ Mở Bằng Lời Khen Thật,75,4,7,CHỜ NGƯỜI NGHE,nhac/tep/NBG-147.ogg,"điểm máy đo, chưa ai nghe; 91.2 giây, 100 nhịp/phút, -18.0 LUFS"
+NBG-148,Bài nhạc,Nhạc chủ đề phim 76: Ai Góp Ý Thì Phải Tự Đẽo,76,2,7,CHỜ NGƯỜI NGHE,nhac/tep/NBG-148.ogg,"điểm máy đo, chưa ai nghe; 74.75 giây, 122 nhịp/phút, -18.0 LUFS"
+NBG-149,Bài nhạc,"Nhạc chủ đề phim 77: Khoe Gì, Món Đó Lớn Gấp Đôi",77,3,7,CHỜ NGƯỜI NGHE,nhac/tep/NBG-149.ogg,"điểm máy đo, chưa ai nghe; 82.91 giây, 110 nhịp/phút, -18.0 LUFS"
+NBG-150,Bài nhạc,Nhạc chủ đề phim 78: Rồng Rắn Lên Mây Thật,78,3,7,CHỜ NGƯỜI NGHE,nhac/tep/NBG-150.ogg,"điểm máy đo, chưa ai nghe; 73.55 giây, 124 nhịp/phút, -18.0 LUFS"
+NBG-151,Bài nhạc,Nhạc chủ đề phim 79: Nhặt Thóc Cho Cả Thành Phố,79,4,7,CHỜ NGƯỜI NGHE,nhac/tep/NBG-151.ogg,"điểm máy đo, chưa ai nghe; 67.06 giây, 136 nhịp/phút, -18.0 LUFS"
+NBG-152,Bài nhạc,Nhạc chủ đề phim 80: Mất Bò Mới Mọc Chuồng,80,4,7,CHỜ NGƯỜI NGHE,nhac/tep/NBG-152.ogg,"điểm máy đo, chưa ai nghe; 86.04 giây, 106 nhịp/phút, -18.0 LUFS"
+NBG-153,Bài nhạc,Nhạc chủ đề phim 81: Lời Nhắc Như Nước Đổ Lá Khoai,81,4,7,CHỜ NGƯỜI NGHE,nhac/tep/NBG-153.ogg,"điểm máy đo, chưa ai nghe; 101.33 giây, 90 nhịp/phút, -18.0 LUFS"
+NBG-154,Bài nhạc,Nhạc chủ đề phim 82: Đếm Cua Trong Lỗ,82,4,7,CHỜ NGƯỜI NGHE,nhac/tep/NBG-154.ogg,"điểm máy đo, chưa ai nghe; 65.14 giây, 140 nhịp/phút, -18.0 LUFS"
+NBG-155,Bài nhạc,Nhạc chủ đề phim 83: Góp Gió Thành Bão Thật,83,3,7,CHỜ NGƯỜI NGHE,nhac/tep/NBG-155.ogg,"điểm máy đo, chưa ai nghe; 42.75 giây, 160 nhịp/phút, -18.0 LUFS"
+NBG-156,Bài nhạc,"Nhạc chủ đề phim 84: Nói Có Sách, Sách Mọc Ra Thật",84,3,7,CHỜ NGƯỜI NGHE,nhac/tep/NBG-156.ogg,"điểm máy đo, chưa ai nghe; 89.41 giây, 102 nhịp/phút, -18.0 LUFS"
+NBG-157,Bài nhạc,"Nhạc chủ đề phim 85: Ăn Quả, Người Trồng Cây Ngồi Cùng Mâm",85,3,7,CHỜ NGƯỜI NGHE,nhac/tep/NBG-157.ogg,"điểm máy đo, chưa ai nghe; 78.0 giây, 80 nhịp/phút, -18.0 LUFS"
+NBG-158,Bài nhạc,Nhạc chủ đề phim 86: Nếu Nhà Bông Ở Trên Trạm Vũ Trụ,86,2,7,CHỜ NGƯỜI NGHE,nhac/tep/NBG-158.ogg,"điểm máy đo, chưa ai nghe; 95.0 giây, 96 nhịp/phút, -18.0 LUFS"
+NBG-159,Bài nhạc,Nhạc chủ đề phim 87: Nếu Tiếng Nói Đi Chậm Như Người Đi Bộ,87,3,7,CHỜ NGƯỜI NGHE,nhac/tep/NBG-159.ogg,"điểm máy đo, chưa ai nghe; 84.32 giây, 74 nhịp/phút, -18.0 LUFS"
+NBG-160,Bài nhạc,Nhạc chủ đề phim 88: Nếu Mặt Trăng Lùi Xa Theo Lời Hứa Hão,88,2,7,CHỜ NGƯỜI NGHE,nhac/tep/NBG-160.ogg,"điểm máy đo, chưa ai nghe; 76.1 giây, 82 nhịp/phút, -18.0 LUFS"
+NBG-161,Bài nhạc,Nhạc chủ đề phim 89: Nếu Sao Thổ Thả Được Vào Bồn Tắm,89,3,7,CHỜ NGƯỜI NGHE,nhac/tep/NBG-161.ogg,"điểm máy đo, chưa ai nghe; 47.5 giây, 144 nhịp/phút, -18.0 LUFS"
+NBG-162,Bài nhạc,Nhạc chủ đề phim 90: Nếu Một Thìa Đường Nặng Một Tỷ Tấn,90,3,7,CHỜ NGƯỜI NGHE,nhac/tep/NBG-162.ogg,"điểm máy đo, chưa ai nghe; 99.13 giây, 92 nhịp/phút, -18.0 LUFS"
+NBG-163,Bài nhạc,Nhạc chủ đề phim 91: Nếu Cả Nhà Sống Theo Giờ Sao Hỏa,91,3,7,CHỜ NGƯỜI NGHE,nhac/tep/NBG-163.ogg,"điểm máy đo, chưa ai nghe; 85.23 giây, 107 nhịp/phút, -18.0 LUFS"
+NBG-164,Bài nhạc,Nhạc chủ đề phim 92: Nếu Giọt Nước Chỉ Ở Trên Trời Chín Ngày,92,3,7,CHỜ NGƯỜI NGHE,nhac/tep/NBG-164.ogg,"điểm máy đo, chưa ai nghe; 81.43 giây, 112 nhịp/phút, -18.0 LUFS"
+NBG-165,Bài nhạc,Nhạc chủ đề phim 93: Nếu Đồng Hồ Cả Phố Nhanh 38 Micro Giây,93,4,7,CHỜ NGƯỜI NGHE,nhac/tep/NBG-165.ogg,"điểm máy đo, chưa ai nghe; 56.3 giây, 162 nhịp/phút, -18.0 LUFS"
+NBG-166,Bài nhạc,Nhạc chủ đề phim 94: Nếu Biển Gửi Hóa Đơn Hơi Thở,94,4,7,CHỜ NGƯỜI NGHE,nhac/tep/NBG-166.ogg,"điểm máy đo, chưa ai nghe; 86.67 giây, 72 nhịp/phút, -18.0 LUFS"
+NBG-167,Bài nhạc,Nhạc chủ đề phim 95: Nếu Cả Phố Cảm Thấy Trái Đất Quay,95,4,7,CHỜ NGƯỜI NGHE,nhac/tep/NBG-167.ogg,"điểm máy đo, chưa ai nghe; 59.22 giây, 154 nhịp/phút, -18.0 LUFS"
+NBG-168,Bài nhạc,Nhạc chủ đề phim 96: Cỗ Làng Có Khách Từ Sao Xa,96,3,7,CHỜ NGƯỜI NGHE,nhac/tep/NBG-168.ogg,"điểm máy đo, chưa ai nghe; 76.0 giây, 120 nhịp/phút, -18.0 LUFS"
+NBG-169,Bài nhạc,Nhạc chủ đề phim 97: Thư Hỏi Ý Kiến Từ Năm 2046,97,2,7,CHỜ NGƯỜI NGHE,nhac/tep/NBG-169.ogg,"điểm máy đo, chưa ai nghe; 106.05 giây, 86 nhịp/phút, -18.0 LUFS"
+NBG-170,Bài nhạc,Nhạc chủ đề phim 98: Phố Bông Thành Hiện Vật Bảo Tàng Vũ Trụ,98,3,7,CHỜ NGƯỜI NGHE,nhac/tep/NBG-170.ogg,"điểm máy đo, chưa ai nghe; 82.91 giây, 110 nhịp/phút, -18.0 LUFS"
+NBG-171,Bài nhạc,Nhạc chủ đề phim 99: Tiệm Bán Ngày Mai Đóng Hộp,99,4,7,CHỜ NGƯỜI NGHE,nhac/tep/NBG-171.ogg,"điểm máy đo, chưa ai nghe; 72.38 giây, 126 nhịp/phút, -18.0 LUFS"
+NBG-172,Bài nhạc,Nhạc chủ đề phim 100: Người Kể Chuyện Bị Kể Lại,100,3,7,CHỜ NGƯỜI NGHE,nhac/tep/NBG-172.ogg,"điểm máy đo, chưa ai nghe; 91.2 giây, 100 nhịp/phút, -18.0 LUFS"
+NBG-173,Bài nhạc,Nhạc chủ đề phim 101: Lớp Phép Mở Lúc Mất Điện,101,5,7,CHỜ NGƯỜI NGHE,nhac/tep/NBG-173.ogg,"điểm máy đo, chưa ai nghe; 96.0 giây, 95 nhịp/phút, -18.0 LUFS"
+NBG-174,Bài nhạc,Nhạc chủ đề phim 102: Phép Chỉ Chạy Khi Xin Phép,102,5,7,CHỜ NGƯỜI NGHE,nhac/tep/NBG-174.ogg,"điểm máy đo, chưa ai nghe; 87.69 giây, 104 nhịp/phút, -18.0 LUFS"
+NBG-175,Bài nhạc,Nhạc chủ đề phim 103: Phù Thủy Xin Nghỉ Phép,103,5,7,CHỜ NGƯỜI NGHE,nhac/tep/NBG-175.ogg,"điểm máy đo, chưa ai nghe; 101.33 giây, 90 nhịp/phút, -18.0 LUFS"
+NBG-176,Bài nhạc,Nhạc chủ đề phim 104: Kẹo Phép Bay Từ Túi Bi,104,5,7,CHỜ NGƯỜI NGHE,nhac/tep/NBG-176.ogg,"điểm máy đo, chưa ai nghe; 60.0 giây, 152 nhịp/phút, -18.0 LUFS"
+NBG-177,Bài nhạc,Nhạc chủ đề phim 105: Rồng Thuê Gác Xép Nhà Tớ,105,5,7,CHỜ NGƯỜI NGHE,nhac/tep/NBG-177.ogg,"điểm máy đo, chưa ai nghe; 84.44 giây, 108 nhịp/phút, -18.0 LUFS"
+NBG-178,Bài nhạc,Nhạc chủ đề phim 106: Thi Bằng Lái Chiếu Bay,106,5,7,CHỜ NGƯỜI NGHE,nhac/tep/NBG-178.ogg,"điểm máy đo, chưa ai nghe; 65.14 giây, 140 nhịp/phút, -18.0 LUFS"
+NBG-179,Bài nhạc,Nhạc chủ đề phim 107: Bùa Chăm Học Dán Nhầm Mướp,107,5,7,CHỜ NGƯỜI NGHE,nhac/tep/NBG-179.ogg,"điểm máy đo, chưa ai nghe; 77.29 giây, 118 nhịp/phút, -18.0 LUFS"
+NBG-180,Bài nhạc,Nhạc chủ đề phim 108: Biến Được Mà Không Biết Biến Lại,108,5,7,CHỜ NGƯỜI NGHE,nhac/tep/NBG-180.ogg,"điểm máy đo, chưa ai nghe; 69.09 giây, 132 nhịp/phút, -18.0 LUFS"
+NBG-181,Bài nhạc,Nhạc chủ đề phim 109: Phù Thủy Ác Thi Trượt Môn Ác,109,5,7,CHỜ NGƯỜI NGHE,nhac/tep/NBG-181.ogg,"điểm máy đo, chưa ai nghe; 73.55 giây, 124 nhịp/phút, -18.0 LUFS"
+NBG-182,Bài nhạc,Nhạc chủ đề phim 110: Giấy Báo Học Phép Gửi Nhầm Cho Bố,110,5,7,CHỜ NGƯỜI NGHE,nhac/tep/NBG-182.ogg,"điểm máy đo, chưa ai nghe; 93.06 giây, 98 nhịp/phút, -18.0 LUFS"

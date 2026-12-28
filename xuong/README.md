@@ -92,15 +92,15 @@ Mẫu chạy được: `phim/thu-ngang/` (15 giây). Thêm vào đầu kịch b�
 
 ```
 khung: ngang      // 1920×1080, không ép 150 giây; phim thật phải 10–15 phút
-phim: 3           // số phim trong ma trận 50 phim, máy lấy bài chủ đề NBG cho mở và kết
+phim: 3           // số phim dài (1–110), máy lấy bài chủ đề NBG cho mở và kết
 ```
 
 - **Kho mới dùng y như cũ:** `N60` nhân vật, `BONG:029` trang phục, `=076` đạo cụ, `&101(0>1)` phép, `*37` hiệu ứng, `BBC-060` bối cảnh. Nhóm người (như `N83`) và con vật cũng nhận động tác, nét mặt.
-- **Động tác hai người:** `N59.Ôm_nhau ME`, người ghi ngay sau là bạn diễn. Có: Xoa đầu, Ôm nhau, Bắt tay, Đập tay ăn mừng, Khoác vai, Kéo tay nhau chạy, Cõng, Bế em (người lớn ghi trước).
-- **Thời tiết:** ghi ngay sau bối cảnh: `BBC-089 Mưa_rào`. Có: `Sáng_sớm_tinh_mơ Trưa_nắng_gắt Hoàng_hôn_cam Đêm_đèn_đường Mưa_rào Sương_mù Không_khí_Tết Đêm_Trung_thu`.
-- **Chuyển cảnh:** `>>218` trang sách, `>>219` giấy xé, `>>220` thu tròn, `>>221` ngăn kéo, `>>222` khói, `>>223` vật bay che khung.
-- **Tên 45 động tác và 14 nét mặt mới:** BMD-139 đến BMD-197 trong `tai-san/danh-muc-phim.json`.
-- **Chưa nối vào kịch bản, phải gọi bằng mã:** 12 kiểu máy quay BMD-206→217, 4 kiểu mở phim BMD-224→227, thẻ tên, bảng luật, chữ chương, màn kết (BMD-229→237).
+- **Động tác hai người:** `N59.Ôm_nhau ME`, người ghi ngay sau là bạn diễn. Có: Xoa đầu, Ôm nhau, Bắt tay, Đập tay ăn mừng, Khoác vai, Kéo tay nhau chạy, Cõng, Bế em (người lớn ghi trước), Nắm áo đi thành hàng dài, Kéo dây cả nhóm, Ngồi chồng lên nhau, Giơ máy chụp ảnh chung, Giằng nhau món đồ, Mời nhau nhiều lần.
+- **Thời tiết:** ghi ngay sau bối cảnh: `BBC-089 Mưa_rào`. Có: `Sáng_sớm_tinh_mơ Trưa_nắng_gắt Hoàng_hôn_cam Đêm_đèn_đường Mưa_rào Sương_mù Không_khí_Tết Đêm_Trung_thu Gió_giật_mạnh Nắng_xiên_bóng_dài Đêm_không_trăng Nắng_vàng_sau_mưa`.
+- **Chuyển cảnh:** `>>218` trang sách, `>>219` giấy xé, `>>220` thu tròn, `>>221` ngăn kéo, `>>222` khói, `>>223` vật bay che khung, `>>286` đóng dấu che màn, `>>287` kéo rèm, `>>288` lật tờ biên bản.
+- **Tên 45 động tác và 14 nét mặt mới:** BMD-139 đến BMD-197 trong `tai-san/danh-muc-phim.json`. Thêm 36 động tác, 5 nét mặt BMD-239→275 và 296→299 trong `tai-san/danh-muc-phim-2.json`.
+- **Chưa nối vào kịch bản, phải gọi bằng mã:** 12 kiểu máy quay BMD-206→217, 4 kiểu mở phim BMD-224→227, thẻ tên, bảng luật, chữ chương, màn kết (BMD-229→237); và của kho phim 51–110: máy quay BMD-280→285, mở phim 289→291, bìa ngang 292, 293, thẻ CON SỐ THẬT 294, thẻ CHỈ LÀ TƯỞNG TƯỢNG 295.
 
 ## Độ dài
 

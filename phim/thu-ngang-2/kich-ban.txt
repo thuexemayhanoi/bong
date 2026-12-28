@@ -1,0 +1,18 @@
+// Phim thử khung ngang cho kho phim 51–110: chỉ để kiểm món mới chạy được trong xưởng, không phải tập phim
+tap: 904
+ten: Thử kho phim 51 đến 110
+khung: ngang
+phim: 101
+thu: 1
+nhom: Nhà Bông
+bia: MẤT ĐIỆN/MỞ LỚP PHÉP!
+bia_canh: 1
+# mo
+BBC-326 Đêm_không_trăng rong | BONG.Vẽ_phép_trong_không_trung N342@1.1 | Cả phố mất điện, *lớp phép* mới mở cửa. ~BAT-333@.2
+BBC-203 >>287 rong | N217@-1 BONG.Xếp_hàng_cầm_số@1 | Ma cũng phải *lấy số* như ai. ~BAT-251@.4
+# vd
+BBC-181 >>286 rong | BI.Đóng_dấu N184@1.2 | Bi đóng dấu *cộp cộp* cả buổi chiều. ~BAT-233
+BBC-338 Nắng_vàng_sau_mưa >>288 rong | BONG.Ngồi_chiếu_bay_nghiêng_mình %048@1.4,.0*1.6 | Cò trắng chấm thi *chiếu bay* rất nghiêm. ~BAT-342
+# rac
+BBC-305 Nắng_xiên_bóng_dài rong | &292(0>1) | Hiểu lệ làng rồi, *phi thuyền* mới chịu hạ. ~BAT-322
+BBC-334 Gió_giật_mạnh rong | BONG.Mời_nhau_nhiều_lần COM =864@1.4,.8*1.5 | Kẹo này *mời nhau* mãi chưa ai ăn. ~BAT-331

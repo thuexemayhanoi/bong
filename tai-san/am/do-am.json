@@ -2821,13 +2821,13 @@
 },
 "BAT-349": {
 "ten": "Tiếng giám khảo thở dài",
-"giay": 6.0,
+"giay": 6.5,
 "lufs": -16.0,
-"dinh": -3.8,
-"sang_hz": 2495,
+"dinh": -3.7,
+"sang_hz": 2400,
 "vong": false,
 "noi": null,
-"dau_lang": 0.017
+"dau_lang": 0.022
 },
 "BAT-351": {
 "ten": "Tiếng bố reo như trẻ con",

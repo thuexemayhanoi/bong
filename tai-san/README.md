@@ -1,4 +1,4 @@
-# Kho tài sản của Bông: 700 mã cho Shorts, 1.020 món cho 50 phim dài
+# Kho tài sản của Bông: 700 mã cho Shorts, 2.302 món cho 110 phim dài
 
 Xem nhanh: mở thư mục `bang/` (bảng ảnh có mã và tên), nghe thử ở `giong/mau/` và `am/tep/`. Trạng thái từng mã ở `qa.csv`.
 
@@ -34,9 +34,26 @@ Ngoài 700 mã còn có **25 giọng mang từ `xalo2097`** ở `giong/xalo/`: `
 
 Tên và phim dùng: `danh-muc-phim.json`. Điểm từng món: `qa-phim.csv` (lập lại bằng `cong-cu/qa_phim.py`). Xem nhanh: `bang/phim-*.jpg`. Điểm hình do AI tự chấm khi nhìn ảnh; điểm tiếng và nhạc là điểm máy, chưa có người nghe.
 
+## 1.282 món cho phim dài 51–110
+
+| Mã | Số lượng | Là gì | Nằm ở |
+|---|---|---|---|
+| BNV-168→358 | 191 | nhân vật, có nhóm người và đồ vật có mặt | `kho/dan-vai-3.js` |
+| BSV-023→049 | 27 | con vật | `kho/con-vat-2.js` |
+| BTR-117→188 | 72 | trang phục | `kho/trang-phuc-3.js` |
+| BDC-555→898 | 344 | đạo cụ | `kho/do-vat-7.js`, `-8`, `-9` |
+| BBC-168→349 | 182 | bối cảnh | `kho/boi-canh-4.js`, `-5` |
+| BMD-239→299 | 61 | 36 động tác, 5 nét mặt, thời tiết, máy quay, chuyển cảnh, mở phim, bìa, thẻ nguồn tin | `kho/dong-tac-3.js`, `kho/khung-3.js` |
+| BFX-088→177 | 90 | hiệu ứng | `kho/hieu-ung-3.js` |
+| BLU-201→320 | 120 | phép kỳ lạ, mỗi phim hai cái | `kho/co-che-4.js`, `-5` |
+| BAT-217→351 | 135 | 11 nền, 124 tiếng | `am/lam-am-3.py` |
+| NBG-123→182 | 60 | mỗi phim một bài chủ đề | `nhac/bai_phim2.py` |
+
+Tên và phim dùng: `danh-muc-phim-2.json`. Điểm từng món: `qa-phim-2.csv`. Xem nhanh: `bang/phim2-*.jpg`. Cách chấm giống bảng trên.
+
 Thêm nữa, cũng ngoài 700 mã:
 
-- **110 bài nhạc riêng** `NBG-001` đến `NBG-110` ở `nhac/`, tự soạn bằng mã, không lấy nhạc có sẵn.
+- **182 bài nhạc riêng** `NBG-001` đến `NBG-182` ở `nhac/`, tự soạn bằng mã, không lấy nhạc có sẵn.
 - **68 bộ tiếng động thu thật** `TT-xxx` ở `am/thu/`, nguồn và giấy phép từng tiếng trong `thu.json`.
 - **4 cảnh phố và làng Việt Nam** `PX-1` đến `PX-4` ở `kho/pho-xa.js`, ảnh ở `anh-mau/PX-*.webp`.
 
