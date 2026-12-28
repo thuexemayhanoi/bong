@@ -1,0 +1,49 @@
+tieude: Bàn Cuối Lớp Tớ Cách Bảng Hai Cây Số! | Bông Đại Tỷ
+tap: 153
+do: BONG=052
+mota: Ở lớp Bông, càng ít phát biểu thì bàn càng trôi xa bảng. Tèo ngồi bàn cuối, cách bảng hai cây số, muốn lên bảng phải đi xe buýt! Chỉ cần giơ tay hỏi một câu, dù ngây ngô, là bàn được kéo lại gần.
+tukhoa: bàn cuối, ngại phát biểu, giơ tay phát biểu, chuyện học đường, lớp học vui, hỏi bài, học sinh
+ghim: Hôm nay bạn đã giơ tay lần nào chưa? 🙋
+bia: BÀN CUỐI/CÁCH 2 KM!
+bia_canh: 1
+# mo
+BBC-132 trung | TEO.meu.Gọi_loa_tay@-.4 =463@.45,-.2*1.2^tinh | "THẦY ƠI! CHỮ TRÊN BẢNG LÀ GÌ Ạ?" Tèo đang gọi vào lớp. Từ *hai cây số ngoài này*. ~BAT-131@.2:-6 !!CÁCH 2 KM!
+ trung | =464@0,-.4*1.4^tinh | Có biển báo đàng hoàng nhé. *Tới bảng: hai cây.* Giữa đường có trạm nghỉ và một quán nước mía.
+ can | BONG.nguong.gio | Không phải Tèo đi lạc đâu. Tèo vẫn đang ngồi trong lớp. *Lớp tớ nó thế.*
+# vd
+BBC-001 trung | THAY.vui.gio@.4 DUY.hao.gio@-.4 | Đầu năm, bàn ghế thẳng hàng, ai cũng như ai. Thầy hỏi, Duy giơ tay. Bàn Duy *nhích lên một gang*. Chẳng ai để ý cả.
+BBC-001 trung | TEO.so.Nấp_sau_đồ_vật@.4 THAY.nghi.nghieng@-.4 | Thầy hỏi tiếp, Tèo cúi xuống, giả vờ buộc dây giày. Bàn Tèo *lùi lại một gang*. Tèo mừng thầm. Xa thế này, thầy khó gọi. ~BAT-157@4
+ can | BONG.long.chi | Luật là vậy đó: phát biểu thì bàn trôi lại gần, *im lặng thì bàn trôi ra xa*. Cứ mỗi tiết một tí.
+BBC-007 trung | TEO.hao.Uống_nước@-.35 =463@.45,-.2*1.1^tinh | Tháng chín, bàn Tèo ra tới cửa lớp. Tháng mười, ra hành lang. Có gió mát, có người đi qua cho kẹo. *Tèo thấy cuộc đời thật tươi đẹp.*
+# rac
+BBC-004 trung | BV.nghi.hong@.4 TEO.nguong.vay@-.4 | Tháng mười một, bàn Tèo ra tới cổng. Bác bảo vệ hỏi: "Cháu đi học hay *cháu trông xe*?" Tèo trông hộ luôn cả buổi.
+PX-1 trung | TEO.roi.viet@0 | Ra tới phố thì hết vui. Nắng. Bụi. Xe buýt đi qua là *vở bay sang trang khác*. Bà Bảy ngồi ghé vào bàn Tèo, nhặt rau.
+BBC-047 trung | N24.vui.gio@.4 TEO.meu.ngoi@-.4 | Thầy gọi Tèo lên bảng. Tèo bắt xe buýt số bảy. Ba bến, một lần kẹt xe. *Tới nơi thì trống ra chơi.* ~BAT-159@6
+BBC-001 trung | THAY.vui.Gọi_loa_tay@-.4 COM.cuoi.dt@.4 | Cả lớp phải chuyền lời thầy ra ngoài kia. Thầy nói "tam giác cân". Qua mười hai người, tới tai Tèo thành: "*Tám con gián cân.*"
+BBC-132 can | TEO.nghi.Đếm_ngón_tay | Tèo chép cẩn thận. Tèo còn tự hỏi: *cân để làm gì*?
+BBC-001 trung | MIT.vui.vay@-.4 BONG.nghi.nghieng@.4 | Tèo gửi bài kiểm tra về bằng chim bồ câu. Thầy chấm xong gửi ra. Ba ngày sau Tèo mới biết mình *được ba điểm*. Tèo ăn mừng muộn.
+BBC-026 trung | N22.vui.dua@.4 TEO.nguong@-.4 | Được cái trưa đói thì tiện. Bàn Tèo lúc ấy đang kê ngay cạnh hàng phở. Bác bán phở thương, *chấm hộ luôn vở bài tập*. Bác chấm bằng hành.
+BBC-031 trung | %3@-.4,.1*1.4 TEO.chan.viet@.35 | Rồi ra tới bờ hồ. Bạn cùng bàn mới của Tèo là một con vịt. Nó học chăm lắm. *Nó giơ cánh phát biểu nhiều hơn Tèo.*
+# nguy
+BBC-132 trung toi=.35 | TEO.so.Ngồi_bệt_ôm_gối@-.4 =464@.5,-.4*1.2^tinh | Rồi mùa đông tới. Bàn Tèo trôi ra tận cánh đồng. Chiều xuống nhanh. Quán nước mía dọn hàng. *Không còn nhìn thấy lớp nữa.* ~BAT-103@.3:-8
+BBC-001 trung! | THAY.ha.gio@.4 BONG.ha.giat@-.4 | Trong lớp, thầy điểm danh: "Tèo?" Im lặng. "Tèo ơi?" Chỉ có tiếng gió. Tớ nhìn xuống cuối lớp. *Xa hun hút, không thấy đâu cả.* !!TÈO ĐÂU RỒI?
+ can | BONG.so | Bàn mà trôi quá ba cây số là *ra khỏi danh sách lớp*. Thầy bảo thế. Mà nó đang ở hai cây chín!
+BBC-132 rong! | BONG.so.Chạy@-.6 COM.so.Chạy@0,-.3 DUY.so.Chạy@.55 *21 | Tớ, Cốm với Duy chạy ra. Vừa chạy vừa gào tên nó. Chạy qua phố, qua cầu, *qua cả tám con gián*. ~BAT-070@.2 ~BAT-070@2
+BBC-132 trung toi=.35 | TEO.meu.Lau_nước_mắt@-.35 BONG.so.nghieng@.4 | Nó ngồi đó, ôm cặp, mắt đỏ. "Tớ có muốn im đâu. *Tớ có câu hỏi từ hồi tháng chín cơ.* Mà nó ngốc lắm. Tớ sợ các cậu cười."
+# buon
+BBC-132 can toi=.3 | BONG.Hối_lỗi_cụp_mắt | Tớ nhớ ra rồi. Hồi tháng chín, có lần Tèo vừa giơ tay lên... *tớ đã bật cười trước*.
+# nghi
+BBC-132 can toi=.2 | BONG.long.gio | Vậy không kéo cái bàn được đâu. Phải kéo *câu hỏi* ra. "Tèo, hỏi đi! Hỏi ngay ở đây này. Tớ thề không cười." !!HỎI ĐI!
+# giai
+BBC-132 trung | TEO.nguong.gio@-.35 =463@.45,-.2*1.2^run^tinh | Tèo giơ tay. Tay run run. "Tại sao... tại sao bảng *màu xanh* mà lại gọi là *bảng đen*?" ~BAT-066@7
+ trung | DUY.ha.giat@-.4 COM.ha.nghieng@.4 | Duy há miệng. Cốm há miệng. Tớ cũng há miệng. *Không đứa nào biết!* Không ai cười hết. Vì hay quá còn gì!
+BBC-057 rong! | =463@0,-.2*1.2^di=.6^tinh TEO.cuoi.Dang_tay_che_chắn@-.5 BONG.cuoi.Chạy@.8,-.2 *21 | *Vèo!* Cái bàn rùng mình rồi lao đi! Qua cầu, qua phố, qua bác bảo vệ, thẳng về lớp. Tèo hét: "*Cho tớ sang nhờ một tí!*" ~BAT-155@.2:0
+BBC-001 trung | THAY.ha.nghieng@.4 TEO.vui.gio@-.4 | *Kịch.* Dừng ngay trước mặt thầy. Tèo hỏi lại câu đó. Thầy đứng lặng một lúc: "Ba mươi năm đi dạy... *chưa ai hỏi thầy câu này*."
+ can | THAY.cuoi | Rồi thầy kể: hồi xưa bảng sơn màu đen thật. Sau đổi sang xanh cho đỡ mỏi mắt, mà cái tên thì *không chịu đổi theo*.
+ rong | COM.cuoi.gio@-.95 MIT.cuoi.gio@-.5,-.3 DUY.cuoi.gio@0 BONG.cuoi.gio@.5,-.3 N148.cuoi.gio@.95 | Thế là cả lớp giơ tay! Toàn câu ngốc. Mà bàn nào bàn nấy *chạy lên, chen nhau sát bảng*. Phấn bay cả vào tóc. ~BAT-157@4
+# lat
+BBC-001 trung | TEO.hao.hong@-.4 THAY.nguong.lui@.4 | Tèo hỏi hăng quá. Một tuần sau, bàn Tèo *vượt qua cả bàn thầy*. Thầy phải ngồi xuống dưới, giơ tay: "Tèo ơi, cho thầy hỏi..."
+# ket
+BBC-015 trung | BI.hao.gio@-.4 ME.gian.hong@.4 | Về nhà, Bi áp dụng ngay với mâm cơm. Cứ hỏi một câu là ghế Bi trôi lại gần đĩa đùi gà. "Mẹ ơi, sao gà có hai chân? *Sao đùi này to thế?*"
+# chao
+BBC-001 can | BONG.cuoi.vay | Bạn có câu nào định hỏi mà ngại không? *Hỏi đi, có đứa bên cạnh cũng đang muốn biết đấy!* Bông chào bạn!

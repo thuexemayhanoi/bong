@@ -1,0 +1,47 @@
+tieude: Nếu Hạt Gạo To Bằng Quả Bưởi Thì Sao? | Bông Đại Tỷ
+tap: 146
+do: BONG=040
+mota: Một nghìn hạt gạo chỉ nặng khoảng 20 gam. Nếu mỗi hạt gạo to bằng quả bưởi thì sao? Mẹ vo gạo bằng tay ôm, bố xúc cơm bằng xẻng, và cả nhà chỉ ăn... một hạt là no!
+tukhoa: nếu thì, hạt gạo, nấu cơm, một hạt gạo nặng bao nhiêu, khoa học vui, bữa cơm gia đình, đừng bỏ mứa
+ghim: Bát cơm nhà bạn hôm nay còn sót lại mấy hạt? 🍚
+bia: HẠT GẠO/BẰNG QUẢ BƯỞI!
+bia_canh: 1
+# mo
+BBC-015 trung | =450@0,-.1*1.4^tinh | Mời cả nhà xơi cơm! Hôm nay nhà tớ nấu... *một hạt*. ~BAT-057@4 !!MỘT HẠT THÔI!
+ can | BONG.nguong.gio | Tưởng tượng thôi nhé. Hạt gạo thật bé lắm. Một nghìn hạt gộp lại mới nặng chừng *hai mươi gam*, bằng ba cái kẹo to. !!SỐ THẬT ĐẤY!
+BBC-003 trung | =450@.4,-.3*1.1^tinh BONG.vui.chi@-.5 | Còn nếu mỗi hạt to bằng quả bưởi một cân, thì nó nặng gấp *năm mươi nghìn lần*. Vậy bữa cơm nhà mình sẽ ra sao?
+# vd
+BBC-018 trung | BO.meu.Quỳ_xin@-.35 =450@.45,-.1*1.1^tinh | Sáng, bố đi mua gạo. Mọi hôm mua mười cân. Hôm nay mua mười hạt. Bố lăn từng hạt về. *Hạt thứ bảy lăn xuống dốc, bố đuổi theo.* ~BAT-043@4
+BBC-015 trung | ME.gian.Rửa_bát@-.4 =450@.45,-.1*1^tinh | Mẹ vo gạo. Mẹ lấy bàn chải, xà bông, kỳ lưng cho từng hạt. Có hạt buồn, nó *cười sằng sặc*. ~BAT-078@.3
+ trung | ME.roi.day@-.4 =212@.4,-.4*1.2 | Nồi cơm điện thì không vừa rồi. Mẹ mượn cái thùng luộc bánh chưng, đổ nước, *đứng lên ghế để đậy vung*.
+ trung! | =450@0,-.1*1.6^to^run^tinh BO.ha.lui@-.8,.1 | Mà gạo chín thì nó nở! Quả bưởi thành quả bóng. Vung bật tung. Hạt cơm ló đầu ra: "*Phù. Nóng thế!*" ~BAT-165@.3 ~BAT-186@3
+# rac
+BBC-019 trung | BAN.vui.Quét_nhà@-.35 =450@.45,-.1*1^tinh | Bà ngoại ở quê thì tiện lắm. Bà kê hai hạt gạo sống ra hiên *làm ghế tiếp khách*. Khách về, bà đem ghế vào nấu.
+BBC-014 trung | BONG.ha.Ăn_bằng_đũa@-.4 =451@.45,-.1*1.2^tinh | Tới lúc ăn. Đũa không gắp được. Thìa không xúc được. Tớ phải *ôm mà gặm* như gặm dưa hấu. Gặm một góc đã no tới cổ.
+ trung | BI.hao.ngoi@0,.1 =018@.6,.1*1.6 | Bi đào một cái hốc, ngồi hẳn vào trong hạt cơm: "Chị ơi, *ấm lắm*!" Vừa ở, vừa ăn cái nhà của mình.
+BBC-068 trung | N70.hao.gio@.4 COM.ha.lui@-.4 | Căng tin trường thay muôi bằng cái xẻng. Cô căng tin tuyển thêm hai bác thợ xây. *Suất cơm nào cũng phải có xe rùa đi kèm.*
+BBC-001 trung | THAY.nghi.gio@.4 DUY.hao.Đếm_ngón_tay@-.4 | Duy tính cho cả lớp nghe: một bát cơm có mấy nghìn hạt. Vậy bát cơm đầy của Duy bây giờ *cao bằng tòa nhà*. Thầy bảo: "Em ăn vơi vơi thôi."
+BBC-026 trung | N22.meu.Vò_đầu_bứt_tóc@.4 =450@-.4,-.1*.9^tinh | Hàng cơm rang khóc ròng. Mỗi đĩa có đúng một hạt. Khách hỏi: "Rang chưa anh?" "Dạ rồi, *mặt bên kia đang rang*."
+BBC-020 trung | N54.ha.Bám_víu_trên_dốc@.4 =450@-.45,-.1*1^run^tinh | Ngoài đồng còn ghê hơn. Bông lúa trĩu xuống, kéo cong cả cây như cần câu dính cá. Bác nông dân đi gặt *phải đội mũ bảo hiểm*.
+ trung | %6@-.4,.1*1.4 %6@.0,-.2*1.2 %6@.5,.1*1.3 | Lũ chim sẻ thì thôi rồi. Trước kia nhặt từng hạt. Giờ bảy con khiêng một hạt, bay được hai mét, *cãi nhau xem ai đang lười*. ~BAT-083@5
+# nguy
+BBC-015 trung | %13@-.5,.1*1.6 =450@.3,-.2*1^tinh | Rồi kiến biết tin. Một con kiến bò vào bếp, thấy hạt cơm rơi. Nó đứng lặng người. Nó *gọi điện về quê*. !!CẢ HỌ KIẾN!
+BBC-014 rong! | %13@-1,.2*1.1 %13@-.6,-.1*1.1 %13@-.2,.2*1.1 %13@.2,-.1*1.1 %13@.6,.2*1.1 %13@1,-.1*1.1 =450@0,-.7*1.1^nang=.4^tinh | Nửa tiếng sau, họ nội họ ngoại nhà kiến tới đủ. Có cả cờ. Có cả trống. Hò dô ta! Hạt cơm *từ từ đi ra khỏi cửa*. ~BAT-211@.2:-6
+ trung! | BO.so.keo@.4 =450@-.35,-.1*1^run^tinh | "Cơm nhà tôi!" Bố nhảy ra kéo lại. Đầu bên này là bố, đầu bên kia là chín nghìn con kiến. Hạt cơm ở giữa kêu: "*Đau! Đau hai bên!*"
+BBC-018 rong! | =450@.2,-.3*1.4^xoay=2^tinh BO.ha.Chạy@-.6 BI.ha.Chạy@-1,-.3 | Tuột tay! Hạt cơm lăn ra sân, lăn ra ngõ, lăn xuống phố, càng lăn càng dính. Đất, lá, *một cái dép, và chú Tương*. ~BAT-146@.2 ~BAT-081@5
+PX-1 can! | =450@0,-.1*1.8^run^tinh | Nó to bằng cái ô tô rồi! Cuối dốc là hàng bát đĩa của bác Tư! *Tránh ra! Cơm đấy! Tránh ra!* ~BAT-181@3
+# nghi
+PX-1 can | BONG.suy | Chặn không nổi. Đẩy không lại. Nhưng mà... *nó là cơm mà*!
+ can | BONG.long.gio | Cơm thì có một cách xử lý duy nhất, cách mà cả phố này *giỏi nhất thế giới*! !!ĂN THÔI!
+# giai
+PX-1 trung | BONG.vui.Gọi_loa_tay@-.4 =374@.45,.1*1.4 | "Cả phố ơi! *Ra ăn cơm!*" Cửa mở rầm rầm. Người bê rau, người bê cá kho, người bê nguyên một nồi canh chua.
+ rong | =450@0,-.8*1.8^tinh N75.cuoi.Ăn_bằng_đũa@-.95 N22.cuoi.Ăn_bằng_đũa@-.45,.1 COM.cuoi.Ăn_bằng_đũa@.4,.1 N117.cuoi.Ăn_bằng_đũa@.95 | Bốn mươi người, một hạt cơm. Bác Ba ăn phía đông, bác tổ trưởng ăn phía tây. *Họ gặp nhau ở giữa, bắt tay.* ~BAT-126@.2:-8
+ trung | %13@-.4,.1*1.6 BI.vui.dua@.4 | Bi đẩy một miếng to ra cho họ nhà kiến: "Phần của các bạn nè!" Chín nghìn con kiến *cúi chào cùng một lúc*. Trông rất trang trọng.
+BBC-014 can | ONG.long | Ông nội vét miếng cuối cùng, sạch bong. Ông bảo: "Hạt to thế này không ai dám bỏ. Chứ hạt bé thì... *hôm nào mâm cơm cũng rơi cả chục hạt*."
+ can | BONG.Hối_lỗi_cụp_mắt | Tớ nhìn xuống bát cơm thật của mình. Dính bảy hạt. Bác nông dân cũng phải *cúi xuống bảy lần* chứ có ít đâu.
+# lat
+BBC-015 trung | ME.vui.nghieng@.4 BONG.vui.Rửa_bát@-.4 | Từ hôm nghĩ ra chuyện này, bát nhà tớ sạch tới mức mẹ hỏi: "*Con ăn chưa hay mẹ rửa rồi?*"
+# ket
+BBC-015 trung | BI.hao.chi@-.4 =042@.4,-.1*1.9 | Bi thì đang nghĩ tiếp: "Nếu hạt gạo bằng quả bưởi... thì *quả bưởi bằng cái gì*?" Cả nhà đặt đũa xuống. Nhìn ra cây bưởi ngoài sân.
+# chao
+BBC-014 can | BONG.cuoi.vay | Hôm nay ăn xong, bạn đếm thử xem bát mình còn mấy hạt. Còn thì *rước nốt nó vào* nhé! Bông chào bạn!

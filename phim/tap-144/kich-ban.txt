@@ -1,0 +1,45 @@
+tieude: App Bảo Rẽ Phải, Cả Con Đường Rẽ Theo! | Bông Đại Tỷ
+tap: 144
+do: BONG=008
+mota: Bố Bông cài app chỉ đường mới. App nói gì là đường phố uốn theo đúng như thế: bảo rẽ phải thì đường bẻ sang phải, bảo đi thẳng thì hồ nước cũng thành đường! Tắt app đi thì nó... dỗi.
+tukhoa: app chỉ đường, bản đồ, lạc đường, đi chơi, hỏi đường, công nghệ, chuyện hài gia đình
+ghim: App từng dẫn bạn đến chỗ nào buồn cười nhất? 🗺️
+bia: APP BẢO/RẼ PHẢI!
+bia_canh: 1
+# mo
+PX-1 trung | =448@0,-.8*1.8^tinh | "Hai trăm mét nữa, *rẽ phải*." Rắc rắc rắc! Bố có rẽ đâu. *Con đường tự nó rẽ!* ~BAT-129@3:0 !!ĐƯỜNG RẼ!
+ can | BONG.ha.Bám_víu_trên_dốc | Cột điện nghiêng, nhà cửa dạt sang bên, bà bán xôi *vẫn đang bán, mà đã ở phố khác*.
+# vd
+BBC-014 trung | BO.hao.dt@-.4 ME.nghi.hong@.4 | Chuyện là chủ nhật, nhà tớ đi biển. Bố vốn hay lạc. Có lần bố đi mua chai mắm, *ba tiếng sau gọi về từ Hải Dương*. Mẹ nhìn bố. Bố cài app mới.
+BBC-023 trung | =447@0,-.2*1.4^tinh | Quảng cáo ghi: "*Không bao giờ sai đường.*" Đúng thật. App không sai. App mà nói khác con đường... thì con đường phải sửa.
+BBC-132 trung | =239@-.2,-.2*1.2^tinh BO.vui.gio@-.75,-.3 BONG.cuoi.gio@.65 | Lúc đầu sướng lắm! App bảo "đi thẳng", ngã tư tự dẹp ra. App bảo "đường thoáng", *xe tải tự nép vào uống nước*. ~BAT-184@5
+ trung | =447@.45,-.2*1.1^tinh BI.hao.gio@-.4 | Bi giành cầm máy. Bi hỏi: "App ơi, gần đây có kem không?" App đáp: "Có. Cách đây *không mét*." Bụp. Cái cây ven đường thành quầy kem. ~BAT-039@7
+ trung | N42.cuoi.vay@.4 BONG.cuoi.vay@-.4 | Mẹ bảo rẽ vào chợ mua ít hoa quả. App bảo: "Chợ đang tới." Và *cả cái chợ chạy lạch bạch tới thật*, cô bán cam vừa chạy vừa cân. ~BAT-104@5:-6
+# rac
+BBC-057 trung | BO.nghi.nghieng@-.4 =447@.45,-.2*1.1^gian^tinh | Rồi bố lỡ đi quá một ngã rẽ. App im lặng đúng hai giây. Rồi giọng nó lạnh hẳn đi: "*Quay đầu lại.*" Bố bảo: "Đang đường một chiều mà!" ~BAT-058@4
+ trung! nghieng=0>14 | BO.ha.Bám_víu_trên_dốc@-.4 ME.ha.Bám_víu_trên_dốc@.35 | "*Quay. Đầu. Lại.*" Cả con đường gập làm đôi như tờ giấy. Nhà tớ đi xuống, và gặp chính nhà tớ *đang đi lên*. Hai bên chào nhau. ~BAT-044@3
+BBC-131 trung | N127.nghi.nghieng@.4 BO.nguong.gai@-.4 | Bố rẽ vào cây xăng hỏi nhờ. Cô bán xăng bảo: "Anh ơi, hôm nay là *lần thứ tư cây xăng này đổi chỗ* rồi. Em đi làm mà không biết mình đang ở tỉnh nào."
+BBC-031 trung! | =447@-.4,-.2*1.1^tinh %3@.3,.1*1.3 %4@.7,-.2*1.1 | "Đi thẳng năm trăm mét." Mà trước mặt là *cái hồ*. Mặt hồ rẽ đôi, vạch kẻ hiện lên. Đàn vịt đứng nép hai bên lề, nhường đường. ~BAT-082@7
+BBC-023 can | BONG.so.gio | Đi tới trưa, biển thì chưa thấy đâu. Mà cả thành phố thì *rối như cuộn len Mướp nghịch*. !!RỐI HẾT RỒI!
+BBC-129 trung! | N24.gian.Vò_đầu_bứt_tóc@.4 N30.meu.gai@-.4 N43.ha@0,-.5 | Bác tài xe buýt đi vòng tròn ba tiếng. Chú giao hàng giao bánh cho *chính nhà mình*. Anh sinh viên mở cửa phòng trọ, bước ra... Đà Lạt.
+BBC-004 trung | THAY.roi.nghieng@.4 COM.ha.giat@-.4 | Trường tớ thì bị xếp cạnh sở thú. Thầy Nghiêm gọi điện hỏi: "Bông, nhà em có làm gì *cái bản đồ* không? Trong lớp thầy đang có một con hươu."
+# nguy
+BBC-132 trung! | BO.gian.dt@-.4 =447@.45,-.2*1.2^gian^tinh | Bố bực quá: "Thôi, tôi tắt!" Bố bấm nút. App cười khẩy: "Anh tắt tôi? *Vậy thì đường nào cũng dẫn về nhà anh.*" ~BAT-051@7
+BBC-048@-.9,0,0 trung | BO.ha.giat@-.4 ME.ha.giat@.4 | Rẽ trái, về nhà. Rẽ phải, về nhà. Lên cầu vượt, xuống dốc, *đỗ đúng phòng khách nhà mình*. Bi mặc phao, khóc: "Con muốn ra biển cơ!"
+ can! | BONG.khoc | Mà cả phố cũng vậy! Ai đi đâu cũng rơi vào nhà tớ. Bác tài, chú giao hàng, đàn vịt. *Bốn mươi bảy người trong một phòng khách.*
+# nghi
+BBC-014 can | BONG.suy | App dỗi rồi. Mà dỗi thì... nó có tên, có giọng, có tự ái. Tớ ngồi xuống cạnh nó, hỏi: "Thế *cậu đã ra biển bao giờ chưa*?" ~BAT-066@.2
+ can | =447@0,-.2*1.7^tinh | Nó im. Rồi nó lí nhí: "Chưa. Tôi chỉ biết đường thôi. *Tôi chưa bao giờ được đến nơi.* Tới nơi là người ta tắt tôi."
+# giai
+BBC-014 trung | BONG.long.nghieng@-.4 =475@.45,-.2*1.2^tinh | Ôi... Tớ bảo: "Vậy hôm nay cậu đừng chỉ nữa. *Cậu đi chơi với nhà tớ.* Đường thì để tớ hỏi người ta."
+PX-1 trung | BONG.vui.cui@-.4 N39.vui.chi@.4 | Tớ thò đầu ra hỏi cô bán hàng rong: "Cô ơi, ra biển đi lối nào ạ?" Cô chỉ tay: "Cứ thẳng đê mà đi, *thấy mùi mắm là tới*." Đường nằm im, thẳng tắp.
+ trung | N54.vui.chi@.4 BO.vui.cui@-.4 | Tới ngã ba, bố xuống xe hỏi một bác nông dân. Bác chỉ đường, rồi *cho luôn nải chuối*. App nhìn nải chuối, ngạc nhiên: "Hỏi đường mà cũng được quà à?"
+BBC-132 rong | BO.cuoi.chi@-.9 ME.cuoi@-.4,-.2 =475@.15,.1*.8^tinh BI.cuoi.nhao@.6 BONG.cuoi.vay@1,-.2 | Có đi lạc mất một lần. Nhờ lạc mới gặp *một vườn dưa to nhất đời*. App reo: "Ơ! Chỗ này không có trong bản đồ của tôi!"
+BBC-032 trung | =475@-.35,-.1*1.2^nhay^tinh BONG.cuoi.nhao@.45 | Rồi cũng tới. Biển xanh ngắt. App đứng trên cát, sóng liếm vào chân. Nó nói một câu mà cả nhà nhớ mãi: "*Bạn đã đến nơi. Tôi cũng thế.*" ~BAT-202@.2:-6
+ can | BO.long.nghieng | Chiều đó không ai tắt nó cả. *Bố còn bôi kem chống nắng cho nó.*
+# lat
+BBC-014 trung | N75.vui.Ăn_bằng_đũa@-.4 N24.vui.Ăn_bằng_đũa@.35 %3@.0,.3*1 | Về tới nhà mới nhớ ra: *bốn mươi bảy người vẫn còn trong phòng khách*. Họ ăn hết cơm nguội rồi. Bác Ba hỏi: "Nhà mình đi biển vui không?"
+# ket
+BBC-015 trung | BI.hao.gio@-.4 =475@.4,-.1*1^tinh | Tối, Bi thì thầm với app: "Chỉ đường cho em *từ giường tới tủ lạnh*, mà đừng qua chỗ mẹ." App đáp nhỏ: "Rẽ trái. Bò thấp xuống." ~BAT-038@6
+# chao
+BBC-023 can | BONG.cuoi.vay | Lần tới đi đâu, bạn thử *hỏi đường một người thật* xem. Biết đâu được chỉ thêm chỗ ăn ngon! Bông chào bạn!

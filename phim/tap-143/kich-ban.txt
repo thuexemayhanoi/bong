@@ -1,0 +1,45 @@
+tieude: Nhìn Vào Mắt Cá Vàng Là Quên Hết! | Bông Đại Tỷ
+tap: 143
+do: BONG=006
+mota: Bi mang về một con cá vàng mắt to. Ai nhìn vào mắt nó một cái là quên luôn mình đang định làm gì. Cả nhà Bông đứng quanh bể cá, không ai nhớ mình ra đó để làm gì. Mà cá vàng thì nhớ hết!
+tukhoa: cá vàng, trí nhớ cá vàng, hay quên, thú cưng, bể cá, não cá vàng, chuyện gia đình
+ghim: Bạn từng mở tủ lạnh rồi... quên mất định lấy gì chưa? 🐠
+bia: NHÌN CÁ VÀNG/LÀ QUÊN!
+bia_canh: 1
+# mo
+BBC-014 trung | =446@0,-.2*1.7^tinh | Chào bạn! Hôm nay tớ kể cho bạn nghe một chuyện cực kỳ quan trọng, đó là... là... *Ơ. Tớ đang định nói gì ấy nhỉ?* ~BAT-063@7 !!QUÊN RỒI!
+ can | BONG.roi.gai | Khoan, để tớ quay lưng lại đã. À! Nhớ ra rồi! *Đừng nhìn vào mắt con cá!* Đấy, chuyện chỉ có thế thôi.
+# vd
+BBC-024 trung | BI.long.gio@-.4 =446@.45,-.1*1.1^tinh | Bi ném vòng ở hội chợ, trúng một con cá vàng. Mắt to. Miệng tròn. Nhìn hiền ơi là hiền. Người bán dặn với theo: "*À này cháu, nhớ là...*" ... rồi bác ấy quên.
+BBC-014 trung | ME.vui.om@-.4 =446@.45,-.1*1.2^tinh | Mẹ ôm rổ quần áo đi qua, liếc bể cá một cái. Mẹ đứng lại. Mẹ nhìn cái rổ. "Mình... *đang thu vào hay mang ra* nhỉ?"
+ trung | ME.roi.gai@-.4 =028@.4,.1*1.2 | Mẹ mang ra phơi. Rồi mẹ thu vào. Rồi mẹ mang ra. *Quần áo khô rồi ướt, ướt rồi khô.* Tới chiều, cái áo của bố bé lại một nửa.
+BBC-014 trung | BO.hao.cat@-.4 =446@.45,-.1*1.2^tinh | Bố chuẩn bị đi làm, ghé vào xem cá. Bố nhìn một giây. Bố cởi giày ra, ngồi xuống: "*Ơ, hôm nay chủ nhật à?*" Hôm đó là thứ ba.
+# rac
+BBC-070 trung | N72.nghi.dt@.4 N42.nghi.nghieng@-.4 | Sếp gọi video hỏi bố đâu. Bố xoay điện thoại cho sếp xem con cá. Sếp nhìn. Sếp im. Sếp hỏi: "*Anh là ai? Tôi là ai?*" ~BAT-052@6
+BBC-048@-.9,0,0 trung | N75.nghi.gai@.4 BO.nghi.gai@-.4 | Bác Ba sang đòi cái thang. Bố mời bác vào ngắm cá. Nửa tiếng sau bác ra về, vui vẻ lắm, *vác thêm cho nhà tớ một cái thang nữa*.
+BBC-014 trung | ONG.nghi.nghieng@-.35 =446@.45,-.1*1.2^tinh | Ông nội vốn đã hay quên. Ông nhìn cá xong thì... ông *nhớ ra mình đã quên cái gì*. Rồi ông quên luôn cái đó.
+BBC-015 trung | BA.roi.gai@.4 =204@-.35,.1*1.2 | Bà nội vo gạo, bật nồi cơm. Ra ngắm cá một tí, bà lại vào vo gạo. Tối đó nhà tớ có *sáu nồi cơm và không có món gì*.
+BBC-014 trung | %1@-.35,.1*1.6 =446@.45,-.1*1.2^tinh | Mướp thì rình cá từ sáng. Rón rén... rón rén... Lấy đà... Nhìn vào mắt cá. Mướp *ngồi xuống, liếm chân*, như thể đi dạo ngang qua. ~BAT-080@7
+ can | BONG.nguong.Chỉ_vào_mình | Tớ thì cẩn thận. Tớ đeo kính râm. Tớ chỉ liếc có một tí. Rồi tớ thấy mình đang đứng giữa phòng khách, tay cầm... *một chiếc dép và quả trứng*.
+ can | BONG.Đơ_cứng | Tới giờ tớ vẫn không biết là để làm gì.
+# nguy
+BBC-014 rong! | =446@0,.1*1.1^tinh BO.nghi.gai@-.95 ME.nghi.gai@-.5,-.4 ONG.nghi.gai@.5,-.4 BA.nghi.gai@.95 | Sáu giờ tối. Cả nhà đứng thành một vòng quanh bể cá. Không ai nói gì. *Không ai nhớ mình ra đây làm gì.* ~BAT-066@.2
+ trung | BO.roi.nghieng@-.4 ME.roi.nghieng@.4 | Bố hỏi mẹ: "Em có thấy... mùi gì không?" Mẹ hít hít: "Có. Mùi gì ấy nhỉ?" Hai người gật gù. *Mùi khét.* ~BAT-077@5
+BBC-015 trung! | =207@0,.1*1.8^run BONG.so.Chạy@-.6 *62 | Cái nồi cá kho! Tớ chạy vào bếp. Đi ngang bể cá. *Liếc một cái.* Tớ đứng lại. Ủa, tớ đang chạy đi đâu thế này? !!CÁI NỒI!
+ can! | BONG.meu.Vò_đầu_bứt_tóc | Quay lưng lại, nhớ ra. Chạy. Đi ngang. Liếc. Quên! *Ba lần rồi đấy!* Khói thì mỗi lúc một nhiều.
+# nghi
+BBC-014 can | BONG.suy | Cứ dùng mắt thì sẽ quên. Vậy thì... *không dùng mắt nữa*!
+ can | BONG.long.gio | Tớ nhắm tịt mắt lại, hít một hơi, và làm cái việc mà bà nội vẫn làm khi sợ quên: *vừa đi vừa hát lên việc mình định làm*. !!HÁT LÊN!
+# giai
+BBC-015 trung | BONG.vui.di@-.4 =072@.4,.1*1.4 *63 | "Tắt bếp, tắt bếp, tớ đi tắt bếp! Không rẽ trái, không rẽ phải, *tớ đi tắt bếp!*" Cạch. Tắt rồi! Phù. ~BAT-048@6.5
+BBC-014 rong | BONG.cuoi.mua@0 BO.cuoi.mua@-.85 ME.cuoi.mua@-.4,-.4 ONG.cuoi.mua@.45,-.4 BA.cuoi.mua@.9 | Thế là cả nhà vừa làm vừa hát. Mẹ hát "thu áo vào". Bố hát "hôm nay thứ ba". *Nhà tớ thành nhạc kịch.* ~NBG-053@.2:-10
+BBC-003 trung | =446@.4,-.2*1.2^tinh BONG.vui.chi@-.5 | Mà bạn biết gì không? Người ta cứ bảo não cá vàng chỉ nhớ ba giây. Sai bét! Các nhà khoa học dạy thử rồi: *cá vàng nhớ được hàng tháng trời* cơ. !!NHỚ HÀNG THÁNG!
+BBC-014 trung | BI.long.nghieng@-.4 =446@.4,-.1*1.2^tinh | Bi ghé tai vào bể: "Thế mày có nhớ không?" Con cá thổi ra một chuỗi bong bóng. Mỗi cái bong bóng, *có một chuyện cả nhà vừa quên*. ~BAT-060@6
+ can | ME.ha.nhat | Cái dép và quả trứng của tớ: là để làm *bánh sinh nhật cho mẹ*, và dép để kê chân lấy bột trên cao. Hôm nay là sinh nhật mẹ. Đến mẹ cũng quên.
+BBC-069 rong | ME.Xúc_động_mím_môi@0 BO.cuoi.vo@-.8 BONG.cuoi.dua@-.4,.1 BI.cuoi.nhao@.45 ONG.cuoi.vo@.9,-.2 | Mười giờ đêm, bánh mới xong, méo một bên. Mẹ thổi nến. Con cá cũng *thổi một cái bong bóng*, đúng nhịp. Nó nhớ mà.
+# lat
+BBC-014 trung | =446@0,-.2*1.5^tinh | Từ đó, trước bể cá có thêm tấm rèm. Ai muốn quên chuyện gì buồn thì *kéo rèm ra, nhìn một cái*. Có hôm thấy bố đứng đó hơi lâu.
+# ket
+BBC-017 trung | BI.hao.dua@-.4 ME.nghi.hong@.4 | Hôm sau, Bi đưa bài kiểm tra bốn điểm cho mẹ ký. Bi rất ngoan, ôm luôn cả bể cá: "Mẹ ơi, trước khi xem điểm, *mẹ nhìn em cá này đi*."
+# chao
+BBC-014 can | BONG.cuoi.vay | Xem xong rồi, bạn nhớ quay lại làm nốt việc *lúc nãy đang định làm* nhé. Việc gì ấy nhỉ? Đấy, nhớ ra chưa? Bông chào bạn!

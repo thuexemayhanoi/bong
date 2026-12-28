@@ -1,0 +1,46 @@
+tieude: Nối Sao Thành Hình Gì, Rơi Xuống Hình Đó! | Bông Đại Tỷ
+tap: 149
+do: BONG=039
+mota: Bông có cây bút nối sao: nối các ngôi sao thành hình gì thì hình đó rơi xuống sân thật. Con vịt sao, cái kẹo sao... rồi Bi nối thành khủng long! Làm sao đưa khủng long về trời trước khi mặt trời mọc?
+tukhoa: chòm sao, nối các ngôi sao, bầu trời đêm, khủng long, thiên văn cho bé, vũ trụ, ngắm sao
+ghim: Bạn sẽ nối các ngôi sao thành hình gì? ✨
+bia: NỐI SAO/RƠI KHỦNG LONG!
+bia_canh: 1
+# mo
+BBC-160 trung! | =457@0,-.9*1.4^run^tinh | Nó cao bằng cái nhà. Nó làm bằng mười bảy ngôi sao. Và nó đang *nhai cái ăng ten nhà bác Ba*! ~BAT-086@.2:0 !!KHỦNG LONG SAO!
+ can | BONG.so.Thì_thầm | Suỵt... Nói khẽ thôi. Tớ biết là đẹp. Nhưng tại sao trên mái nhà lại có khủng long thì... *cái này do em tớ vẽ*.
+# vd
+BBC-160 trung | ONG.vui.chi@-.4 BONG.long.nghieng@.4 | Tối thứ bảy, mất điện, trời đầy sao. Ông nội dạy tớ nối các ngôi sao thành hình: "Người xưa nhìn trời mà *vẽ ra gấu, ra cá, ra cái gàu múc nước* đấy."
+ trung | BONG.hao.chi@-.4 =456@.45,-.3*1.1^tinh | Tớ cầm cái bút chì cụt của ông, giơ lên trời, nối thử mười ngôi. Ra con vịt. Méo tí. *Mà cũng ra con vịt.*
+ trung! | =422@0,-.1*.7^roi^tinh %1@.7,.1*1.2 | *Bộp.* Một con vịt sao rơi xuống mái nhà. Lấp lánh. Ấm ấm. Nó kêu "quác" một cái, mà nghe như tiếng chuông. ~BAT-082@.6:0 ~BAT-175@4
+ can | BONG.ha | Tớ nhìn cây bút. Tớ nhìn trời. Trên trời, đúng chỗ con vịt, *thiếu mất mười ngôi sao*.
+# rac
+BBC-160 trung | BI.cuoi.nhao@-.4 BONG.vui.chi@.4 | Thế thì phải chơi chứ! Bi đòi cái kẹo. Tớ nối bốn ngôi, *bộp*, cái kẹo to bằng cái gối. Liếm vào thấy the the, như ăn bạc hà.
+BBC-023 trung Đêm_đèn_đường | COM.cuoi.gio@-.4 DUY.long.nghieng@.4 | Cả xóm trèo lên mái. Cốm xin đôi giày múa. Duy xin cái kính thiên văn. *Có kính rồi thì Duy nhìn lên, thấy trời thưa hẳn.*
+BBC-160 trung | BO.hao.cat@.4 =251@-.4,-.2*1.1 | Bố hắng giọng, xin mượn bút một tí. Bố nối ba mươi ngôi, rất cẩn thận, lè cả lưỡi. *Bộp.* Xe máy mới! Chỉ có điều... bố quên vẽ bánh sau. ~BAT-033@6
+ trung | ME.vui.gio@-.4 BA.vui.gat@.4 | Mẹ nối cái máy giặt. Bà nối đôi đũa. *Nhà mình cầu kỳ thật*, đứng giữa dải ngân hà mà xin đôi đũa.
+ can | BONG.nguong.gai | Rồi tớ bận chia kẹo, để cây bút ở mép mái. *Tớ quên mất là nhà mình có Bi.* ~BAT-066@4
+BBC-160 trung | BI.hao.viet@0 | Bi lè lưỡi. Bi nối một ngôi. Hai ngôi. Mười bảy ngôi. Có răng. Có đuôi. Có cả gai trên lưng. "*Xong rồi! Đẹp quá!*"
+# nguy
+BBC-160 rong! | =457@0,-.8*1.5^roi^tinh BI.cuoi.nhao@-.9 BONG.ha.lui@.9 | *RẦM!* Nó rơi xuống, lắc đầu, phủi bụi sao, rồi gầm lên một tiếng làm cả phố bật đèn. Mà mất điện đấy nhé. *Vẫn bật.* ~BAT-086@.2:2 !!RẦM!
+BBC-117 trung! | =457@.2,-.9*1.3^di=-.4^tinh N117.ha.Chạy@-.75 | Nó hiền, nhưng nó to. Nó ngửi cột điện. Nó gãi lưng vào nhà bà Bảy. Nó thấy đèn xe máy của bác tổ trưởng, tưởng là *em bé nhà nó*.
+ trung | N117.khoc.Xua_tay_từ_chối@-.4 =457@.5,-1*1.1^tinh | Bác tổ trưởng chạy trước, khủng long chạy sau, vừa chạy vừa kêu ư ử. Ba vòng quanh phố. *Bác bảo từ mai bác đi bộ.*
+BBC-160 trung | DUY.so.chi@-.4 BONG.roi@.4 | Duy hét từ trên mái: "Bông ơi! *Trời hết sao rồi!* Tàu thuyền ngoài khơi người ta nhìn sao để tìm đường đấy!" Tớ ngước lên. Đen thui.
+ can! | BONG.Hối_lỗi_cụp_mắt | Tớ thấy lạnh cả người. Một ông vịt, một cái kẹo, một cái xe thiếu bánh... *mà cả bầu trời thành cái lỗ thủng*.
+# nghi
+BBC-160 trung | ONG.nghi.nghieng@.4 BONG.meu@-.4 | "Ông ơi, xóa thế nào?" Ông gãi đầu: "Hình nối bằng sao thì làm gì có cục tẩy. *Muốn nó đi đâu, thì phải vẽ cho nó chỗ để đi.*"
+ can | BONG.suy | Vẽ cái lồng? Nhốt nó lại thì nó buồn. Mà lồng cũng tốn thêm sao. Nó cần gì nhỉ? Nó cứ kêu ư ử, chạy theo ánh đèn...
+ can | BONG.long.gio | A! Nó tưởng đèn xe là em bé nhà nó. *Nó đang đi tìm mẹ!* !!NÓ TÌM MẸ!
+# giai
+BBC-160 trung | BONG.vui.chi@-.4 BI.long@.4 | Còn đúng ba ngôi sao cuối trời. Ít quá, không đủ vẽ khủng long mẹ. Bi kéo tay tớ: "Chị vẽ... *cái cầu thang* thôi. Để nó tự về."
+ trung | =360@.2,-.9*1.3^tinh BONG.hao.chi@-.6 | Ba ngôi, nối thành ba bậc. *Leng keng.* Cầu thang nhỏ xíu, vắt từ mái nhà tớ lên trời. Mỗi bậc sáng bằng một câu ru. ~BAT-212@.3
+BBC-160 rong | =457@.3,-.8*1.2^nang=.7^tinh BI.vui.vay@-.6 BONG.vui.vay@-1,-.2 | Bi dắt nó tới chân cầu thang, vỗ vỗ: "*Về đi, mẹ chờ cơm.*" Nó ngửi tóc Bi. Rồi nó bước lên, bước nào sáng lại bước đó. ~BAT-184@6
+ trung | BO.meu.om@-.35 BA.vui.gio@.4 | Bố ôm cái xe máy thiếu bánh, thở dài, rồi thả nó bay lên. Bà trả đôi đũa. Bi trả cái kẹo. *Có vết cắn.*
+BBC-160 can | =456@0,-.3*1.5^tinh | Trời lại đầy sao. Con vịt của tớ về đúng chỗ cũ. *Khẽ quác một tiếng*, nếu bạn nghe thật kỹ. ~BAT-175@4
+ can | BONG.long | Ông nội bảo: sao đẹp vì *ai ngước lên cũng thấy*. Mang về nhà thì chỉ còn nhà mình thấy.
+# lat
+BBC-017 trung toi=.35 | BI:ngu.vui.Trùm_chăn@-.35 BONG:ngu.vui.Xoa_đầu@.35 | Trước khi ngủ, Bi hỏi: "Chị ơi, sao cái kẹo có vết cắn thì trên trời nó ra hình gì?" Tớ nhìn ra cửa sổ. *Một ngôi sao hơi mẻ.*
+# ket
+BBC-126 trung | N75.ha.giat@.4 BO.nguong.gai@-.4 | Sáng ra, bác Ba đứng nhìn cái ăng ten cụt: "Nhà bác bắt được *đúng một kênh*. Kênh gì mà cả ngày chiếu khủng long rửa bát." ~BAT-052@6
+# chao
+BBC-160 can | BONG.cuoi.vay | Tối nay trời quang, bạn ra ngắm và *nối thử một hình* nhé. Nối bằng mắt thôi! Bông chào bạn!

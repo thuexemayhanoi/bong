@@ -1,0 +1,48 @@
+tieude: Món Nào Chín Là Tự Hô To Tên Mình! | Bông Đại Tỷ
+tap: 154
+do: BONG=044
+mota: Rằm tháng Giêng, bếp nhà Bông có luật lạ: món nào chín thì tự hô tên mình, càng ngon hô càng to. Bánh xèo hô như sấm, bánh trôi hô lí nhí. Còn món Bi nấu thì... hô "chưa"!
+tukhoa: rằm tháng Giêng, bánh xèo, bánh trôi, mâm cỗ, nấu ăn, bếp gia đình, chuyện hài trong bếp
+ghim: Món nào nhà bạn mà hô tên thì cả phố nghe thấy? 📣
+bia: BÁNH XÈO/HÔ NHƯ SẤM!
+bia_canh: 1
+# mo
+BBC-015 trung! | =465@0,-.1*1.6^nhay^tinh | "*BÁNH XÈOOO!*" Kính cửa sổ rung bần bật. Chó nhà bác Ba sủa. Thưa cả phố, bánh xèo nhà tớ vừa chín! ~BAT-077@.1 ~TT-129@.4:-6 !!BÁNH XÈOOO!
+ can | BONG.cuoi.che | Bịt tai lại đi bạn. *Mới có cái đầu tiên thôi.* Hôm nay rằm tháng Giêng, mâm cỗ có mười hai món.
+# vd
+BBC-015 trung | ME.hao.gio@-.4 =072@.45,.1*1.4 | Mẹ tớ mua được một bộ gia vị lạ ở phiên chợ Tết. Nhãn ghi: "*Món chín tự báo.*" Mẹ thích lắm. Từ nay khỏi phải mở vung ra ngó.
+ trung | =372@0,.1*1.6^nhay^tinh BONG.vui.nghieng@-.6 | Món đầu tiên là cơm. Cơm chín, khẽ hắng giọng: "*Cơm.*" Lịch sự, vừa phải. Cả nhà vỗ tay.
+BBC-015 trung | =374@-.35,.1*1.5 BA.nghi.nghieng@.45 | Rau luộc chín thì thì thào: "Rau... luộc..." Bà nội phải ghé tai sát vào nồi. *Món nào tự tin tới đâu thì hô to tới đấy.*
+ trung | BI.vui.nghieng@-.4 =042@.4,.1*1.6 | Quả trứng luộc thì đếm ngược: "Ba, hai, một... *lòng đào!*" Ai muốn chín kỹ thì phải đợi nó hô thêm lần nữa. Bi thấy hay, bắt nó hô tới lúc nguội.
+# rac
+BBC-015 trung | =466@.4,-.1*1.4^tinh BONG.long.nghieng@-.4 | Bánh trôi rằm nổi lên, đỏ mặt: "Dạ... em là... bánh trôi ạ." Nói xong *lặn xuống*. Dỗ mãi mới chịu nổi lại. ~BAT-060@6
+ trung! | =101@.4,.1*1.8^nhay BO.ha.lui@-.4 | Gà rán thì khỏi phải nói. "GÀ RÁN ĐÂY! GIÒN ĐÂY! *AI ĂN KHÔNG ĂN THÌ PHÍ!*" Nó hô xong, tự quay một vòng cho mọi người ngắm.
+BBC-023 rong! | N75.cuoi.Chạy@-.9 N76.cuoi.Chạy@-.3,-.3 N117.cuoi.Chạy@.3 N40.cuoi.Chạy@.9,-.3 | Vấn đề là... *cả phố đều nghe thấy*. Năm phút sau, có mười một người tình cờ đi ngang. Người nào cũng tình cờ mang theo đũa.
+BBC-048@-.9,0,0 trung | N75.nguong.gio@.4 ME.nghi.hong@-.4 | Bác Ba gãi đầu: "Tôi sang mượn cái búa." Mẹ hỏi: "Bác mượn búa mà bác *cầm cái bát* làm gì?" "BÁNH XÈOOO!" Bác Ba quên luôn cái búa.
+ trung | ME.nguong.dua@-.4 N76.cuoi.Ăn_bằng_đũa@.4 | Bác Tư thì thật thà hơn: "Tôi nghe tên, *tôi vào luôn*." Mẹ đành lấy thêm bát. Rồi thêm bát nữa. Rồi lấy cả nắp nồi làm bát.
+BBC-015 trung | ONG.hao.gio@-.4 =340@.4,-.1*1.2 | Ông nội xin nấu một món. Ông muối dưa. Dưa chín, hô bằng giọng khàn khàn: "*Dưa cải, muối từ hôm kia, hơi chua nhưng thật thà.*"
+ trung! | =465@-.6,-.2*1.1^nhay^tinh =101@.0,.1*1.6^nhay =362@.65,-.2*1.1 | Rồi cả bếp chín cùng một lúc! Mười hai món tranh nhau hô. *Không nghe ra món nào với món nào nữa.* Nghe như chợ vỡ. ~BAT-104@.2:0
+# nguy
+BBC-015 trung! | ME.so.gio@-.35 =361@.4,-.1*1.3^run | Mẹ hét: "Trật tự!" Không ai nghe. Trong đống ồn ấy, có một tiếng bé xíu, lạc đi: "Cứu... canh... canh sắp... *cạn*..." !!CANH CẠN!
+ can! | BONG.so.gai | Tiếng đó ở đâu? Tớ dỏng tai. Bánh xèo đang hát điệp khúc. Gà rán đang tự khen mình. *Tớ không nghe thấy gì hết!*
+ trung! | =207@0,.1*1.7^run ME.ha.lui@-.6 *62 | Khói bốc lên. Nồi canh hầm cả buổi chiều của bà... chỉ còn hai cái xương, *khàn đặc cả giọng*: "Tôi... gọi... mãi." ~BAT-077@.2
+# buon
+BBC-015 can | BA.long | Bà nội nhìn cái nồi. Món đó ông nội thích nhất. Bà không nói gì, bà chỉ *lau cái vung cho nó thật sạch*.
+ can | ONG.Hối_lỗi_cụp_mắt | Ông nội ngồi xuống cạnh bà: "Nãy tôi có nghe thấy tiếng gì. Mà tôi *mải nghe con gà nó khoe*."
+# nghi
+BBC-015 can | BONG.suy | Món nào to mồm thì ai cũng nghe. Còn món nói khẽ thì bị quên. *Mà có phải nó kém ngon đâu.*
+ can | BONG.long.gio | Phải có người *đi nghe từng món một*! Tắt bớt tiếng ồn đi. Cho mỗi món một lượt! !!TỪNG MÓN MỘT!
+# giai
+BBC-015 trung | BONG.vui.Gọi_loa_tay@-.4 =465@.4,-.1*1.2^tinh | Tớ trèo lên ghế, làm người dẫn chương trình: "Xin mời quý vị *giữ trật tự*! Bánh xèo, bạn hô rồi, tới lượt người khác!" Bánh xèo ngượng, ngậm miệng.
+ trung | =466@-.4,-.1*1.2^tinh BI.vui.Thì_thầm@.4 | Bi áp tai vào bát: "Bánh trôi, bạn nói đi." Im phăng phắc. "Dạ... em tên là bánh trôi. *Trong bụng em có mè.*" Cả nhà ồ lên.
+BBC-014 rong | BA.vui.dua@-.9 ONG.cuoi.vo@-.45,-.3 BONG.cuoi.gio@0 N75.cuoi@.45,-.3 N117.cuoi@.9 | Từng món, từng món một, được mời ra giữa mâm. Rau luộc run run nói: "Em ở vườn bà trồng." *Được vỗ tay to nhất.* ~BAT-072@6
+BBC-015 trung | BA.cuoi.nghieng@-.35 ONG.long.ngoi@.35 | Còn nồi canh, bà nấu lại từ đầu. Lần này ông nội kéo ghế ngồi cạnh bếp, ghé tai vào. "Canh... khổ... qua." "*Tôi nghe rồi đây,*" ông bảo.
+ can | BONG.hao | Ngon thì không cần to tiếng. Chỉ cần *có người chịu ngồi nghe*.
+PX-2 rong | N76.cuoi@-.95 COM.cuoi.nhao@-.5,-.3 =466@0,-.1*1.1^tinh DUY.cuoi@.5,-.3 N96.cuoi@.95 | Trăng rằm đầu tiên của năm lên tròn vành vạnh. Cả phố ngồi ăn bánh trôi ngoài ngõ. Ai cũng nhai thật khẽ, *để nghe cho rõ*.
+# lat
+BBC-015 trung | BI.hao.hong@-.35 =161@.45,.1*1.7^run | Tới món của Bi. Bi tự nấu, giấu cả nhà từ sáng. Bi mở vung, dõng dạc mời. Món ăn ngẩng lên, nhìn mọi người, nói thật to: "*CHƯA!*" ~BAT-062@8 !!CHƯA!
+ can | BI.ha | "Chưa cái gì?" Bi hỏi. Món ăn suy nghĩ: "*Tôi cũng không biết tôi là món gì.*"
+# ket
+BBC-017 trung toi=.45 | BI:ngu.ha.Trùm_chăn@-.35 BONG:ngu.nghi.nghieng@.4 | Nửa đêm, cả nhà đang ngủ. Từ dưới gối Bi có tiếng thì thào: "*Bánh xèo.*" ... "Bi. Em giấu cái gì đấy?"
+# chao
+BBC-015 can | BONG.cuoi.vay | Bữa tối nay, bạn thử *khen một món nói khẽ* xem. Rau luộc chẳng hạn. Bông chào bạn, chúc bạn rằm vui!

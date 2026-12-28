@@ -1,0 +1,46 @@
+tieude: Nếu Giờ Ra Chơi Dài Bằng Giờ Học Thì Sao? | Bông Đại Tỷ
+tap: 156
+do: BONG=053
+mota: Học bốn mươi lăm phút, chơi cũng bốn mươi lăm phút! Tuần đầu cả trường sướng như Tết. Tuần thứ hai hết trò. Tuần thứ ba thì có đứa... trốn giờ ra chơi để đi học! Thầy Nghiêm thì đá cầu giỏi nhất trường.
+tukhoa: nếu thì, giờ ra chơi, giờ học, học và chơi, trò chơi sân trường, đá cầu, chuyện học đường
+ghim: Nếu ra chơi 45 phút, bạn sẽ chơi trò gì? 🏃
+bia: RA CHƠI/45 PHÚT!
+bia_canh: 1
+# mo
+BBC-004 rong! | TEO.cuoi.Chạy@-.9 COM.cuoi.nhao@-.35,-.2 BONG.cuoi.Chạy@.2 DUY.cuoi.Chạy@.75,-.2 *36 | Tùng tùng tùng! Ra chơi! Bốn mươi lăm phút! *Không phải mười phút. Bốn mươi lăm!* Chạy đi bạn ơi! ~BAT-159@.1:2 !!45 PHÚT!
+ can | BONG.nguong.gio | Tưởng tượng thôi, thầy cô đừng lo nhé! Nhưng mà nếu giờ ra chơi *dài đúng bằng giờ học* thì chuyện gì sẽ xảy ra?
+BBC-003 trung | =468@.4,-.3*1.1^tinh BONG.vui.chi@-.5 | Bình thường, cả buổi sáng tụi mình được chơi chừng nửa tiếng. Giờ học mấy tiết thì chơi mấy tiết. Tức là... *chơi hơn ba tiếng một ngày*!
+# vd
+BBC-004 rong | TEO.cuoi.Đá_cầu@-.9 MIT.cuoi.Nhảy_dây@-.35,-.2 COM.cuoi.mua@.25 N148.cuoi.Chạy@.8,-.2 | Tuần thứ nhất. Thiên đường. Đá cầu, nhảy dây, ô ăn quan, trốn tìm. Có bạn trốn kỹ tới mức *tan trường vẫn chưa ai tìm ra*.
+BBC-068 trung | N70.meu.Vò_đầu_bứt_tóc@.4 TEO.hao.dua@-.4 | Căng tin bán hết sạch trong ba ngày. Cô căng tin phải nấu hẳn bữa trưa, bữa xế, *bữa xế của bữa xế*.
+BBC-012 trung | DUY.vui.nghieng@-.4 N15.vui@.4 | Duy đọc xong cả tủ truyện. Bạn chơi cờ đánh hết một trăm ván. *Ván một trăm lẻ một, bạn ấy tự chơi với mình. Và thua.*
+BBC-008 trung! | THAY.hao.Đá_cầu@.35 TEO.ha.giat@-.4 | Nhưng chấn động nhất là thầy Nghiêm. Thầy cởi áo vest. Thầy xắn quần. Thầy đá cầu *một trăm bốn mươi hai cái không rơi*! ~BAT-187@4 !!THẦY NGHIÊM?!
+ can | THAY.hao | Thầy phủi giày, đeo lại kính: "Hồi trẻ thầy là *vua đá cầu bốn huyện*. Các em có bao giờ hỏi đâu."
+# rac
+BBC-004 trung | COM.chan.ngoi@-.4 TEO.chan.ngoi@.4 | Tuần thứ hai. Đá cầu mỏi chân. Nhảy dây chán. Ô ăn quan thì ai cũng thuộc nước. Tèo nằm ra sân: "*Còn bao nhiêu phút nữa thế?*" "Ba mươi tám."
+BBC-105 trung | MIT.chan.Ngồi_bệt_ôm_gối@-.35 N102.nghi@.45,-.2 | Bác trống trường cũng buồn. Trước kia bác vừa đánh một cái là cả sân reo. Giờ bác đánh ra chơi, *nghe thấy ba tiếng thở dài*.
+BBC-008 trung | TEO.hao.gio@-.4 DUY.nghi.gai@.4 | Tèo sáng tác trò mới. Trò "ai đứng im lâu hơn". Trò "đếm lá cây bàng". Tới trò *"xem kiến ngủ trưa"* thì cả lớp biết là cạn thật rồi.
+BBC-004 trung | N20.chan.ngoi@.4 %14@-.4,.1*1.4 | Lũ chim bồ câu sân trường cũng mệt. Mọi hôm chờ hết giờ chơi là được nhặt vụn bánh. Giờ chờ mãi, *chờ mãi, ngủ gật trên cột cờ*.
+BBC-007 trung | N148.nguong.Đi_rón_rén@-.4 BV.nghi.hong@.4 | Tuần thứ ba xảy ra chuyện chưa từng có. Bác bảo vệ bắt được lớp trưởng... *trốn giờ ra chơi để vào lớp*. Trong túi có quyển vở toán! ~BAT-058@6
+BBC-001 trung toi=.3 | DUY.vui.viet@-.05 | Rồi mọc ra một nhóm bí mật. Tắt đèn, đóng cửa sổ, chuyền nhau *đề toán khó*. Có đứa đứng canh, thấy thầy tới thì huýt sáo.
+BBC-001 trung! | THAY.ha.giat@.4 COM.so.Nấp_sau_đồ_vật@-.4 | Thầy mở cửa. Mười một đứa đang làm bài. Thầy lắp bắp: "Các em... *ra chơi ngay cho tôi*!"
+# nguy
+BBC-007 trung | HT.roi.Vò_đầu_bứt_tóc@.4 THAY.roi.gai@-.4 | Thầy hiệu trưởng cộng sổ. Chơi gấp nhiều lần, nên muốn học đủ bài thì phải học tới... *chín giờ tối*. !!9 GIỜ TỐI!
+BBC-004 rong toi=.45 | TEO.Ngái_ngủ.ngoi@-.9 COM.Ngái_ngủ.ngoi@-.3,-.3 BONG.Ngái_ngủ.ngoi@.3 DUY.Ngái_ngủ.ngoi@.9,-.2 | Bảy giờ tối, tiết thứ bảy, cả trường vẫn ngồi đó. Mẹ gọi về ăn cơm mà *còn hai tiết ra chơi nữa mới xong*. ~BAT-210@.2:-6
+BBC-004 can toi=.4 | BONG.meu | Tớ nhớ nhà. Tớ nhớ con Mướp. Tớ chưa bao giờ nghĩ có ngày mình nói câu này: "Thầy ơi... *cho em thôi chơi được không*?"
+ trung toi=.4 | THAY.Ngái_ngủ.Ngủ_gật@.35 COM.Ngái_ngủ.Ngủ_gật@-.35 | Thầy giảng bài trong lúc ngủ. Cả lớp chép bài trong lúc ngủ. Hôm sau mở vở ra, *hai bên khớp nhau từng chữ*: khò khò khò. ~BAT-205@.3:-8
+# nghi
+BBC-001 can | BONG.suy | Lạ thật. Hồi ra chơi có mười phút, tớ chạy như bay, tiếc từng giây. Giờ có bốn mươi lăm phút, tớ *ngồi đếm lá*.
+ trung | N102.vui@.4,-.2 BONG.long.nghieng@-.4 | Bác trống trường khẽ nói: "Kẹo ngon là vì cháu được *một cái*. Chứ đổ cả bao vào mồm thì chỉ thấy đau răng." ~BAT-159@6:-8
+ can | BONG.long.gio | Vậy không phải chơi ít hay chơi nhiều. Là *xen vào cho đúng lúc*! !!XEN VÀO!
+# giai
+BBC-066 trung | BONG.vui.dua@-.4 HT.nghi.nghieng@.4 | Tớ với Duy vẽ thời khóa biểu mới. Học một lúc, mỏi thì dậy chạy một vòng. Chạy xong, vào học tiếp. *Khoanh lại như con sâu, một đốt học, một đốt chơi.*
+BBC-008 trung | THAY.vui.gio@-.4 COM.cuoi.Nhảy_dây@.4 | Tiết Toán ra sân, đếm nhịp nhảy dây để học bảng nhân. Tiết Lý thì xem quả cầu rơi. *Không ai biết lúc nào đang học, lúc nào đang chơi.*
+BBC-004 rong | TEO.cuoi.Đá_cầu@-.9 THAY.cuoi.Đá_cầu@-.3 HT.cuoi.vo@.35,-.3 COM.cuoi.nhao@.9 | Và mười phút ra chơi thì quay lại đúng mười phút. *Trống vừa vang, cả trường reo như pháo.* Bác trống khóc. Khóc tùng tùng. ~BAT-159@4 ~BAT-072@6
+ can | BONG.hao | Ngắn thôi. Mà *giây nào cũng chạy hết ga*.
+# lat
+BBC-007 trung | THAY.nguong.Đi_rón_rén@-.4 HT.nghi.hong@.4 | Từ đó chỉ có một người hay đi trễ sau giờ ra chơi. Quần xắn một bên, mồ hôi nhễ nhại, tay giấu sau lưng *quả cầu*. "Thầy Nghiêm! Lại là thầy à?"
+# ket
+BBC-014 trung | BI.hao.gio@-.4 ME.gian.hong@.4 | Ở nhà, Bi đề nghị áp dụng luôn: "Ăn cơm năm phút thì *ăn kem cũng năm phút*, mẹ nhé!" Mẹ bảo: "Được. Ăn kem năm phút. *Rửa bát cũng năm phút.*"
+# chao
+BBC-004 can | BONG.cuoi.vay | Học mỏi thì đứng dậy vươn vai một cái nhé. Rồi quay lại, *nó dễ hơn hẳn đấy*! Bông chào bạn! Tùng tùng tùng!

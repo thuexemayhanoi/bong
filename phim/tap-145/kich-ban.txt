@@ -1,0 +1,47 @@
+tieude: Bùng Binh Phố Tớ Là Cái Mâm Xoay! | Bông Đại Tỷ
+tap: 145
+do: BONG=013
+mota: Bùng binh ở phố Bông tự quay tròn như mâm xoay ở quán ăn. Muốn ra đúng đường, phải canh đúng lúc lối của mình đi tới. Bước sớm thì vào bệnh viện, bước muộn thì vào... đám cưới nhà người ta!
+tukhoa: bùng binh, vòng xoay, mâm xoay, đi xe đạp, phố xá, đi đường, chuyện hài phố phường
+ghim: Bạn từng đi quá đường rồi phải vòng lại bao giờ chưa? 🎡
+bia: BÙNG BINH/QUAY TÍT!
+bia_canh: 1
+# mo
+BBC-129 trung | =449@0,-.8*1.3^xoay=.8^tinh | Một vòng. Hai vòng. *Bảy vòng rồi!* Ai đó cho tớ xuống với! Tớ chỉ muốn đi mua hành thôi mà! ~BAT-076@.2 !!7 VÒNG RỒI!
+ can | BONG.Choáng_váng_mắt_xoáy | Bùng binh phố khác, mình đi vòng quanh nó. Bùng binh phố tớ, *nó đi vòng quanh mình*.
+# vd
+BBC-129 trung | N117.hao.gio@-.4 =449@.5,-.4*.7^xoay=.5^tinh | Bác tổ trưởng cắt băng khánh thành: "Bà con khỏi cần lái! Cứ bước lên, *đường mình cần nó sẽ tới tận chân*!" Y hệt mâm xoay ở quán cơm. ~BAT-072@6
+ trung | BI.cuoi.nhao@-.4 COM.cuoi.nhao@.4 | Ngày đầu, trẻ con cả phố mang chiếu ra ngồi. Vừa ngồi vừa ngắm phố chạy qua. *Rạp chiếu phim không mất tiền.*
+ trung | N39.vui.vay@.4 BONG.cuoi.dua@-.4 | Cô hàng rong ngồi một chỗ mà bán được cả bốn phố. Khách nào quên lấy tiền thừa, *lát nữa lại quay về*.
+ can | BONG.hao.gio | Có mỗi một điều phải nhớ: lối ra của ai, người nấy canh. Tới nơi thì bước. *Bước sớm hay bước muộn là sang nhà khác.*
+# rac
+BBC-083 trung | BO.ha.giat@-.4 N86.vui.keo@.4 | Bố bước sớm một nhịp. Trước mặt bố là cô y tá: "Anh vào đẻ à?" Bố chưa kịp cãi thì đã *được đo huyết áp*. ~BAT-140@.3
+BBC-116 trung | ME.ha.nguong@-.4 N64.cuoi.dua@.4 | Mẹ bước muộn một nhịp. Mẹ rơi vào đám cưới nhà ai đó. Người ta kéo mẹ vào mâm, bảo là *họ nhà trai*. Mẹ hát hai bài.
+BBC-066 trung | TEO.Đơ_cứng@-.4 HT.nghi.nghieng@.4 | Tèo trốn học. Tèo canh lối ra công viên rất kỹ, bước một phát tự tin. *Phòng thầy hiệu trưởng.* "À, em đến tự thú à?" ~BAT-058@6
+BBC-129 trung | N24.roi.Đếm_ngón_tay@.4 N30.meu.gai@-.4 | Bác tài xe buýt thì đếm nhầm. Từ sáng, xe đã qua bến của mình *mười chín lần*. Hành khách làm quen hết với nhau, lập cả hội.
+BBC-023 trung | N96.vui.gio@.4 N76.chan.ngoi@-.4 | Bà Bảy đứng trên đó kể chuyện. Bà kể chuyện dài. *Bác Tư không ra được, vì lần nào lối nhà bác tới, bà cũng nắm tay bác.*
+BBC-026 trung | N22.ha.dua@.4 N42.nguong.Ăn_bằng_đũa@-.4 | Chị văn phòng ghé quán phở mà ngồi trúng cái bàn kê sát mép. Ăn được nửa bát thì *quán trôi mất*. Chị cầm đôi đũa đứng giữa hiệu cắt tóc.
+BBC-129 can | BONG.nguong.gai | Còn tớ. Tớ đi mua hành cho mẹ. Lối ra chợ cứ tới là tớ lại... *mải nhìn quán chè ở lối bên cạnh*. Đấy, nên mới bảy vòng.
+# nguy
+BBC-129 trung! | =449@0,-.7*1.2^xoay=2.4^tinh *6 | Đúng lúc đó, trời nổi gió. Bùng binh kêu cái *kịch*. Rồi nó quay nhanh hơn. Nhanh hơn nữa! ~BAT-129@2:0 !!NHANH QUÁ!
+ rong! nghieng=0>11 | N117.ha.Bám_víu_trên_dốc@-.95 N39.ha.Bám_víu_trên_dốc@-.3,-.3 COM.ha.Bám_víu_trên_dốc@.35 BI.ha.Bám_víu_trên_dốc@.95,-.2 *21 | Cả phố thành một dải màu. Rổ cam bay ngang. Mũ bay ngang. Bi bay ngang, *miệng vẫn ngậm que kem*! ~BAT-155@.2
+ can! | BONG.so.Run_cầm_cập | Lối ra vèo qua. Chợ, trường, bệnh viện, đám cưới, chợ, trường... Nhìn cái gì cũng nhòe. *Càng cố nhìn hết thì càng không thấy gì!*
+ trung! | N24.so.gio@.4 COM.khoc.nhao@-.4 | Có người nhảy đại. *Rơi vào đám cưới.* Có người nhảy lại. *Lại rơi vào đám cưới.* Nhà đó giờ có bốn mươi họ nhà trai.
+# nghi
+BBC-129 trung | ONG.vui.Uống_nước@.35 BONG.ha.nghieng@-.4 | Giữa lúc ấy, có một người ngồi rất yên. Ông nội. Tay cầm chén trà. Ông quay ba vòng rồi mà *mắt chỉ nhìn đúng một chỗ*.
+ can | ONG.hao.chi | "Ông có nhìn đường đâu," ông bảo. "Ông nhìn cái cây gạo đầu ngõ nhà mình. *Thấy nó thì đếm một, hai, bước.*"
+ can | BONG.long.gio | Phải rồi! Đừng nhìn hết. *Chọn lấy một thứ thôi!* !!CHỌN MỘT MỐC!
+# giai
+BBC-129 trung | BONG.suy.Đếm_ngón_tay@0 | Mốc của tớ: cái biển đỏ quán phở, ngay trước lối ra chợ. Kệ quán chè. Kệ đám cưới. *Đỏ... đỏ kìa!* Một, hai... ~BAT-160@.2
+BBC-025 trung! | BONG.hao.nhao@-.4 =044@.5,.1*1.6 | Bước! Chân chạm đất. Mùi hành, mùi cá, mùi rau. *Chợ đây rồi!* Tớ ôm lấy cô bán rau. Cô cũng không hiểu vì sao. ~BAT-065@.2
+BBC-129 trung | BONG.vui.Gọi_loa_tay@-.4 N117.vui.gat@.45 | Tớ quay ra gào: "*Mỗi người chọn một cái mốc!* Đừng nhìn cái gì khác!" Từng người, từng người một, thôi không quay đầu nữa, mắt sáng lên.
+ rong | N24.cuoi.nhao@-.95 N30.cuoi.nhao@-.45,-.3 COM.cuoi.nhao@.05 N39.cuoi.nhao@.5,-.3 BI.cuoi.nhao@.95 | Bác tài chọn cột đồng hồ. Cô hàng rong chọn cây phượng. Bi chọn... *xe kem*. Hụp, hụp, hụp! Ai về nhà nấy, không trật ai. ~BAT-091@.3:-10
+BBC-116 trung | ME.cuoi.vay@-.4 N64.meu.vay@.4 | Bốn mươi họ nhà trai cũng chọn mốc, chào cô dâu, về hết. Cô dâu tiếc lắm: "Hay là *sang năm mọi người lại đi lạc* nhé?"
+BBC-066 can | TEO.nguong.gio | Tèo cũng chọn mốc. Tèo bước rất chuẩn. *Vẫn là phòng thầy hiệu trưởng.* Cái mốc nó chọn là... cái cờ của trường.
+# lat
+BBC-129 trung | ONG.cuoi.vay@.35 BA.gian.hong@-.4 | Mọi người về hết, chỉ còn ông nội. Ông quay vòng thứ tư, vòng thứ năm. Bà đứng ở lề gọi: "*Ông biết lối ra rồi sao không ra?*"
+ can | ONG.cuoi | Ông vẫy tay, đi ngang qua bà: "Đi chơi miễn phí, lại *vòng nào cũng được gặp bà*. Ra làm gì?" Bà đỏ mặt. ~BAT-184@6
+# ket
+BBC-015 trung | ME.vui.nghieng@.4 BONG.ha.dua@-.4 | Tớ về tới nhà, đưa mẹ nắm hành, tự hào lắm. Mẹ cầm lên, ngắm nghía: "Ừ giỏi. Mà... *mẹ dặn mua tỏi mà con*." ~BAT-062@6
+# chao
+BBC-129 can | BONG.cuoi.vay | Lúc rối quá, bạn thử *chọn một thứ thôi mà nhìn* nhé. Bông chào bạn! Tớ đi thêm vòng nữa đây. Tỏi, tỏi, tỏi...

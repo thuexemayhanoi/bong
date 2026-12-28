@@ -1,0 +1,48 @@
+tieude: Ông Đeo Kính Lão, Chữ To Tràn Cả Nhà! | Bông Đại Tỷ
+tap: 152
+do: BONG=063
+mota: Ông nội có cái kính lão mới: nhìn vào chữ nào là chữ đó to ra thật. Đọc báo thì tin tức đè lên bố, đọc đơn thuốc thì tủ sập. Cho tới khi ông nhìn vào vở chính tả của Bi...
+tukhoa: kính lão, ông nội, lỗi chính tả, đọc sách, chữ to, chuyện gia đình, vở chính tả
+ghim: Chữ nào bạn hay viết sai chính tả nhất? 👓
+bia: KÍNH ÔNG/CHỮ KHỔNG LỒ!
+bia_canh: 1
+# mo
+BBC-014 trung! | =462@0,-.1*1.6^tinh BO.ha.lui@-.95,-.3 | Có một chữ vừa rơi xuống giữa nhà tớ. Nặng ba tạ. Bố suýt bị nó đè. Đáng tiếc hơn nữa là... *nó sai chính tả*. ~BAT-032@.3:0 !!CON TRÓ?
+ can | BI.nguong.che | Ai viết thì tớ không nói tên. *Tớ chỉ nhìn sang bên cạnh thôi.*
+# vd
+BBC-014 trung | ONG.meu.gai@-.4 | Chuyện là mắt ông nội tớ kém rồi. Ông đọc tờ báo mà phải duỗi thẳng cả hai tay. Có hôm ông nhờ Bi *cầm báo đứng ngoài sân*.
+BBC-024 trung | N129.vui.dua@.4 ONG.vui@-.4 | Ông mua ở chợ một cái kính cũ. Bà bán hàng dặn: "Kính này không làm mắt ông sáng ra đâu. *Nó làm chữ to lên.*" Ông bảo: thì cũng thế!
+BBC-014 trung! | ONG.ha.giat@-.4 =016@.4,-.1*2.4^nhay | Không thế đâu ông ơi. Ông nhìn vào chữ "Tin". *Phập!* Chữ "Tin" bật ra khỏi tờ báo, to bằng cái bàn trà, đứng lù lù giữa thảm. ~BAT-042@4
+ can | ONG.cuoi | Ông vỗ đùi: "*Rõ quá!*"
+# rac
+BBC-014 trung! | ONG.hao.ngoi@.45 BO.meu.Bò_trườn@-.4 | Ông sướng, đọc luôn cả trang. Thể thao rơi vào bếp. Thời tiết rơi trúng bố. *Bố bị một câu "trời hửng nắng" đè lên lưng* suốt buổi sáng. ~BAT-032@4
+BBC-015 trung | BA.gian.hong@-.4 ONG.nguong.gai@.4 | Bà nhờ ông đọc hộ tờ công thức: "Muối... một... thìa." Chữ "muối" to như cái chum. *Nó lăn vào nồi canh.* Bà nếm xong, uống hết ấm nước.
+BBC-023 trung | N96.ha.Chạy@-.4 ONG.vui.vay@.4 | Ông đi dạo. Ông nhìn biển "Cắt tóc". Hai chữ rụng xuống, *cắt luôn dây phơi*. Ông nhìn biển số xe. Thôi, tớ không kể nữa. ~BAT-032@5
+BBC-065 trung | N65.ha.lui@.4 ME.ha.Dang_tay_che_chắn@-.4 =090@0,-.2*1 | Hỏng nhất là ông nhìn vào hóa đơn tiền điện. Con số *phồng lên, chật kín cả phòng*. Mẹ hét: "Ông ơi! Đừng nhìn số tiền!"
+BBC-014 trung | %1@.4,.1*1.6 ONG.vui.Xoa_đầu@-.35 | Ông đọc chữ trên bát của Mướp. Chữ "Mướp" to bằng con bò. Mướp nằm lên trên, thấy *lần đầu tiên trong đời được coi trọng đúng mức*.
+BBC-012 trung | DUY.ha.giat@-.4 ONG.vui.gio@.4 | Ông vào thư viện trả sách hộ tớ. Ông chỉ liếc qua cái giá. *Bốn trăm cái tên sách* cùng rơi xuống. Duy bị kẹt dưới chữ "Hạnh phúc". Duy bảo cũng êm.
+BBC-083 trung | N86.ha.giat@.4 ONG.nguong@-.4 | Ông mang đơn thuốc ra hiệu. Cô y tá đọc chữ bác sĩ ba mươi năm rồi. Hôm nay chữ to bằng cái giường, cô *vẫn không đọc được*. ~BAT-062@7
+# nguy
+BBC-017 trung | BI.hao.viet@0 | Rồi tối đến. Bi viết bài tập làm văn: tả con vật em yêu. Bi viết hai trang. Bi rất tự hào. *Hai trang giấy, bốn mươi bảy lỗi chính tả.*
+BBC-014 trung | BI.vui.keo@-.4 ONG.vui.nghieng@.4 | "Ông ơi, *ông đọc cho cháu nghe đi*!" Tớ đang đánh răng. Tớ nghe thấy câu đó. Tớ phi ra. Muộn mất rồi. !!ĐỪNG ÔNG ƠI!
+ rong! | =462@-.5,-.4*1.2^roi^tinh ONG.ha.lui@.6 BI.ha.lui@.95,.1 BONG.ha.Chạy@-1,.2 | *Rầm! Rầm! Rầm!* "Nhà em có con tró." "Con tró biết xủa." "Em rất iêu con tró." Lỗi chính tả đổ xuống như núi lở! ~BAT-146@.2:0
+ trung! | BO.so.Dang_tay_che_chắn@-.35 =462@.5,-.3*1.1^run^tinh | Chữ "iêu" chặn cửa ra. Chữ "xủa" chặn cửa sổ. Bố kẹt giữa chữ "dất" và chữ "nắm". *Cả nhà bị nhốt trong bài văn của Bi!*
+ can | BI.khoc | Bi khóc: "Em không biết là em sai *to thế*!"
+ can! | ONG.Hối_lỗi_cụp_mắt | Ông cuống lên, đưa tay tháo kính. Nhưng tháo ra thì ông không thấy đường. *Đeo vào thì cái gì cũng to thêm.*
+ trung | ME.so.Gọi_loa_tay@-.4 N75.ha.nghieng@.45 | Mẹ gọi với qua khe cửa: "Bác Ba ơi, cứu với!" Bác Ba ngó vào, đọc to: "Con tró... *con tró là con gì hả chị*?"
+# nghi
+BBC-014 can | BONG.suy | Đẩy thì không nổi, mỗi chữ mấy tạ. Khoan. Đây là chữ sai. Vậy nếu... *mình chữa nó cho đúng*?
+ can | BONG.long.gio | Có ai giữ cái lỗi của mình to như thế mãi đâu! *Đúng rồi thì nó phải đi chứ!* !!SỬA LỖI!
+# giai
+BBC-014 trung | BONG.vui.day@-.4 BI.long@.4 | Tớ đưa cho Bi cái bút đỏ: "Chữ này sai ở đâu?" Bi nhìn. Chữ to bằng cái giường thì *không giả vờ không thấy được*. "Trờ... à, *chờ*!"
+ trung | BI.hao.viet@-.05 | Bi trèo lên, gạch một phát, viết lại. *Phụt.* Chữ "con chó" nhỏ xíu, nhảy tọt về trang vở, còn sủa một tiếng cảm ơn. ~BAT-081@5
+ rong | BI.cuoi.nhao@-.9 BONG.cuoi.gio@-.45,-.2 BO.cuoi.day@.1 ME.cuoi.gio@.55,-.2 ONG.cuoi.vo@.95 | Cả nhà vào sửa! Phụt, phụt, phụt! Chữ "iêu" thành chữ "yêu", bé tí, *bay ngang qua má mẹ như một cái thơm*. ~BAT-184@4
+ trung | ONG.vui.dua@.4 BI.vui@-.4 | Còn ông thì đọc gì đây? Tớ chạy đi lấy quyển truyện tranh, *cả trang có đúng một chữ*. Ông mở ra. Chữ "Mẹ". Nó phồng lên, tròn, êm như cái gối.
+BBC-014 can | ONG.Xúc_động_mím_môi | Ông tựa đầu vào đó một lúc. Ông nói: "Chữ này thì... *to mấy cũng vừa nhà*."
+BBC-001 trung | THAY.ha.vo@.4 BI:truong.hao@-.4 | Bài của Bi được chín điểm. Thầy cô hỏi học ở đâu mà sửa giỏi. Bi bảo: "Dạ, em *bị nó đè rồi* ạ."
+# lat
+BBC-014 trung | BO.nguong.Nấp_sau_đồ_vật@-.4 ONG.nghi.nghieng@.4 | Tối, bố lén cất cái ví. Vì trong ví có tờ giấy bố hẹn mẹ: "Tháng này anh *không mua thêm cần câu*." Ông mà nhìn thấy thì...
+# ket
+BBC-014 trung! | ONG.ha.gio@.4 ME.gian.hong@-.4 | *Phập.* Muộn rồi. Chữ to nhất từ trước tới nay, đứng sừng sững giữa nhà, cho cả phố cùng đọc: "*ĐÃ MUA.*" ~BAT-032@.2 !!ĐÃ MUA!
+# chao
+BBC-014 can | BONG.cuoi.vay | Viết xong, bạn nhớ *đọc lại một lượt* nhé. Sửa lúc nó còn bé thì nhẹ hơn nhiều! Bông chào bạn!

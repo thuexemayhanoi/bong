@@ -1,0 +1,47 @@
+tieude: Bấm Máy Tính, Cam Rơi Đầy Phòng! | Bông Đại Tỷ
+tap: 157
+do: BONG=004
+mota: Máy tính bỏ túi của bố bị chập: bấm phép nào ra kết quả bao nhiêu thì rơi xuống bấy nhiêu quả cam thật. 2 + 3 là năm quả. Rồi Bi nghịch, bấm phép nhân... Cả nhà ngập trong cam!
+tukhoa: máy tính bỏ túi, phép nhân, phép chia, toán vui, quả cam, chia đều, chuyện gia đình
+ghim: Bạn bấm phép tính gì để vừa đủ cam cho cả nhà? 🍊
+bia: BẤM MÁY TÍNH/CAM RƠI!
+bia_canh: 1
+# mo
+BBC-014 trung! | =470@0,-.2*1.7^tinh | Bố ơi? Bố đâu rồi ạ? ... Một bàn tay thò ra từ đống cam, vẫy vẫy: "*Bố ở dưới này!*" ~BAT-146@.2:-4 !!BỐ ƠI!
+ can | BONG.nguong.gio | Hai nghìn không trăm tám mươi quả. Tớ biết chính xác, vì... *máy tính nó bảo thế*.
+# vd
+BBC-014 trung | BO.meu.viet@-.05 | Chuyện là cuối tháng, bố ngồi cộng tiền chợ. Trời thì oi, mà cái máy tính cũ kêu rè rè. Bố đánh vào lưng nó một cái. *Xẹt.* ~BAT-150@6
+ trung! | =469@.35,-.3*1.1^nhay^tinh BO.ha.lui@-.5 | Bố thử bấm: hai cộng ba. Màn hình hiện số năm. *Bộp, bộp, bộp, bộp, bộp.* Năm quả cam rơi trúng đầu bố. ~BAT-056@4.5
+ can | BO.Ngạc_nhiên_vui | Bố nhặt lên. Bố bóc ra. Bố ăn thử. Cam thật! *Ngọt!* Bố nhìn cái máy tính như nhìn người bạn thất lạc.
+BBC-015 trung | ME.vui.nghieng@.4 BO.hao.gio@-.4 | Mẹ bảo thử món khác. Mẹ nghĩ tới trứng, bấm mười. Ra mười quả trứng. Nghĩ tới hành, ra hành. *Từ nay nhà mình khỏi đi chợ!*
+BBC-014 trung | BONG.cuoi.dt@-.4 COM.cuoi.nhao@.4 | Tớ rủ Cốm sang. Bấm hai cái kẹo, chia mỗi đứa một. *Lần đầu tiên trong đời tớ thấy yêu môn Toán.*
+# rac
+BBC-001 trung | THAY.vui.gio@.4 DUY.hao.dt@-.4 | Duy mượn mang tới lớp. Thầy ra đề: "Lớp có bốn mươi bạn, *mỗi bạn có mấy cái tai*?" Duy bấm. Ôi. Đừng bấm, Duy ơi. ~BAT-060@7
+ can! | DUY.Đơ_cứng | Tám mươi cái bánh tai heo. May quá. May quá là *Duy đang đói*.
+BBC-026 trung | N22.vui.dt@.4 BONG.nguong@-.4 =034@0,-.1*1.2 | Bác bán phở mượn tính tiền cho khách. Bốn bát, mỗi bát bốn mươi nghìn. *Bác nghĩ tới bát phở lúc bấm nút bằng.* Quán bác hôm đó phải thuê thêm cái sân vận động.
+BBC-014 trung | ONG.nghi.dt@-.4 =469@.4,-.2*1^tinh | Ông nội mắt kém, bấm nhầm. Ông muốn ba cái ghế nhựa. Ông bấm ba mươi ba. *Nhà tớ mở được rạp.* Bác Tư sang hỏi mấy giờ chiếu.
+BBC-014 trung | BO.hao.gio@-.4 ME.nghi.hong@.4 | Có ghế, có trứng, có hành. Mẹ dặn: "Cất đi. *Nhất là đừng để Bi thấy.*" Bố gật. Bố cất ngay ngắn... lên bàn học của Bi.
+BBC-017 trung | BI.hao.gio@-.35 | Bi đang có bài tập nhân. Trang mười hai. Đúng *hai mươi phép*. Bi nhìn cái máy. Cái máy nhìn Bi. "Cô có bảo không được dùng máy đâu nhỉ."
+# nguy
+BBC-017 trung! | BI.cuoi.dt@-.4 =041@.3,.1*1.5 =042@.6,-.1*1.5 | Bốn nhân năm, hai mươi củ cà rốt. Sáu nhân bảy, bốn mươi hai quả trứng. *Bi bấm nhanh như đánh đàn.* ~BAT-050@.2 ~BAT-050@.6 ~BAT-050@1 !!NHÂN TIẾP!
+ can | BI.Tham_ăn_thèm_thuồng | Rồi Bi nghĩ: sao phải làm từng phép? Bài hai mươi: năm mươi hai nhân bốn mươi. Trong đầu Bi lúc ấy, *chỉ có mỗi quả cam*.
+BBC-014 rong! | =470@0,-.5*1.9^roi^tinh BO.ha.Chạy@-.95 ME.ha.Chạy@.95 *12 | *ẦM ẦM ẦM!* Trần nhà mở ra. Cam đổ xuống như thác! Hai nghìn không trăm tám mươi quả! Cửa bật tung! ~BAT-146@.2:0 !!2080 QUẢ!
+BBC-023 rong! | =470@.2,-.4*1.1^di=-.4^tinh N75.ha.nga@-.8 N40.ha.nga@.9 | Cam chảy ra ngõ. Bác Ba trượt cam. Chú xe ôm trượt cam. Con Mướp ngồi trên một quả, *lăn qua đầu phố, mặt rất điềm tĩnh*. ~BAT-032@2
+BBC-129 trung | N124.ha.giat@.4 N24.ha.Vò_đầu_bứt_tóc@-.4 | Ngã tư kẹt cứng cam. Đèn giao thông cũng chuyển luôn sang *màu cam*, vì nó thấy hợp. Bác tài xe buýt hỏi: màu này thì đi hay dừng?
+BBC-014 trung! | ME.so.Gọi_loa_tay@-.4 =470@.45,-.2*1.2^tinh | "Bố nó ơi!" Mẹ gọi vào đống cam. Tớ bấm đại nút trừ cho bớt. Trừ một. *Một quả biến mất.* Còn hai nghìn không trăm bảy mươi chín.
+ can | BONG.meu | Trừ kiểu này thì bố tớ *ra được đúng hôm đầy năm của bố*.
+# nghi
+BBC-014 trung | DUY.nghi.Đếm_ngón_tay@.4 BONG.suy@-.4 | Duy chạy sang, thở hổn hển, đẩy kính: "Trừ hết một phát thì được. Nhưng... *hai nghìn quả cam ngon thế này mà*?"
+ can | BONG.long.gio | Ừ nhỉ. Cộng, tớ dùng rồi. Nhân, Bi dùng rồi. Trừ thì tiếc. Còn một nút nữa *chưa ai đụng tới*! !!NÚT CHIA!
+# giai
+BBC-014 trung | BONG.vui.dt@-.4 =469@.4,-.2*1.1^tinh | Phố tớ có một trăm lẻ bốn nhà. Tớ bấm thật chậm: hai nghìn không trăm tám mươi, *chia*... một trăm lẻ bốn. Bằng. ~BAT-184@7
+BBC-023 rong | =470@0,-.8*.9^tinh N96.cuoi.vay@-.9 N22.cuoi.vay@-.45,.1 COM.cuoi.nhao@.45,.1 N117.cuoi.vay@.9 | Đống cam rùng mình, rồi *tự lăn đi*. Lăn vào từng cửa, từng cửa một. Mỗi nhà đúng hai mươi quả. Không hơn không kém. ~BAT-065@5
+BBC-098 trung | N132.long.nghieng@-.35 =045@.4,.1*2 | Có một nhà nhận cam muộn nhất, vì ở tít cuối ngõ. Bà cụ sống một mình mở cửa ra, đếm đi đếm lại. *Đúng hai mươi quả, y như nhà đông người.*
+BBC-014 trung | BO.cuoi.Ôm_nhau@-.25 ME.cuoi@.25 | Bố hiện ra, người thơm phức mùi vỏ cam, ôm chầm lấy mẹ. Bố bảo: ở dưới đó *cũng không tệ lắm*. Bố ăn mười một quả.
+BBC-023 can | BONG.hao | Tối hôm đó, cả phố thơm lừng. Nhà nào cũng vắt nước cam. *Toán thì có bốn phép, mà phép chia là ngọt nhất.*
+# lat
+BBC-014 trung | N117.vui.dua@.4 BONG.ha@-.4 | Mà chia xong thì người ta... chia lại! Nhà bác tổ trưởng mang sang đĩa chè. Bác bán phở mang sang cả nồi xương. *Cửa nhà tớ mở suốt tới mười giờ.*
+# ket
+BBC-017 trung | BI.nguong.dt@-.35 ME.nghi.hong@.4 | Sáng ra, Bi nộp bài. Hai mươi phép nhân, đúng hết. Chỉ có điều đáp số của Bi ghi là: "*Bốn mươi hai quả trứng ạ.*" ~BAT-062@7
+# chao
+BBC-014 can | BONG.cuoi.vay | Bạn có thứ gì nhiều nhiều không? *Bấm thử nút chia* xem, vui lắm đấy! Bông chào bạn! Bố ơi, còn quả nào không?

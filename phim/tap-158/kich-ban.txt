@@ -1,0 +1,47 @@
+tieude: Tiếng Rao Tới Đâu, Đồ Rơi Tới Đó! | Bông Đại Tỷ
+tap: 158
+do: BONG=032
+mota: Cô hàng rong có cái loa mới. Loa rao tới đâu, đồ ăn hiện ra tới đó: bánh mì nóng giòn, xôi lạc, chè đậu đen! Nhưng cái loa bị kẹt nút, rao mãi không dừng. Cả phố sắp bị bánh mì chôn vùi!
+tukhoa: hàng rong, tiếng rao, bánh mì nóng giòn, xôi, chè, phố phường, ăn vặt, chuyện hài phố xá
+ghim: Tiếng rao nào nghe thấy là bạn chạy ra liền? 📢
+bia: TIẾNG RAO/RA BÁNH MÌ!
+bia_canh: 1
+# mo
+BBC-023 trung! | =471@-.35,-.3*1.1^tinh =032@.45,.1*2.6^roi^tinh | "Bánh mì nóng giòn đây!" *Bộp!* Một ổ rơi trúng ghế đá. "Bánh mì nóng giòn đây!" *Bộp!* Hai ổ. Có ai bán đâu. *Cái loa nó tự bán đấy.* ~BAT-031@2
+ can | BONG.Tham_ăn_thèm_thuồng | Mà giòn thật. Nóng thật. Tớ đang nhai đây này. *Nhưng giờ thì tớ no rồi.* Nó thì chưa dừng.
+# vd
+BBC-023 trung | N39.meu.gai@.4 BONG.long.nghieng@-.4 | Cô Lụa bán hàng rong ở ngõ tớ mười lăm năm. Dạo này cô bị khản cổ, rao không ra tiếng. Khách *không biết cô đi qua lúc nào*.
+BBC-133 trung | N129.vui.dua@-.4 N39.vui@.4 | Cô ra chợ đêm mua cái loa cũ. Bà bán hàng dặn: "Loa này thật thà lắm. *Nó nói cái gì là có cái đó.*" Cô Lụa cười: loa nào chả thế.
+BBC-023 trung | =471@.4,-.3*1.1^tinh N39.hao.gio@-.4 | Sáng hôm sau cô thu tiếng: "Ai xôi lạc không?" Loa hô lại. *Bộp.* Một gói xôi lạc nằm gọn trong tay bà Bảy. Bà Bảy chưa kịp gọi.
+ trung | N96.ha.giat@.4 ONG.cuoi.vo@-.4 | "Ai xôi lạc không?" *Bộp.* Trúng ông nội tớ. Ông đang ngồi đánh cờ, đói từ sáng. Ông ngước lên trời: "*Cảm ơn cụ!*"
+BBC-023 rong | BI.cuoi.nhao@-.9 COM.cuoi.nhao@-.4,-.3 TEO.cuoi.nhao@.1 MIT.cuoi.nhao@.55,-.3 N39.vui.vo@.95 | Trẻ con cả ngõ chạy theo xe. Loa rao chè, ra chè. Loa rao tào phớ, ra tào phớ, *có cả nước đường gừng*. Như hội! ~BAT-073@4
+ can | BONG.cuoi.gio | Tớ xin cô cho rao thử một câu. Tớ nghĩ kỹ lắm. Tớ ghé vào loa: "Ai... *chín điểm Toán* không?" Loa im. Chắc món đó phải tự nấu.
+# rac
+BBC-001 trung | THAY.thuong.viet@0 | Xe đi qua cổng trường. Thầy Nghiêm đang chấm bài. "Ai bánh rán không?" *Bộp bộp.* Bài kiểm tra của tớ có thêm một vòng tròn mỡ, đẹp như điểm mười.
+BBC-070 trung | N72.ha.Đơ_cứng@.4 BO.nguong.che@-.4 | Rồi qua cơ quan bố, đang họp. "Ai *trứng vịt lộn* không?" Rơi đúng giữa bàn họp. Sếp cầm lên: "Đây là... *đề xuất của phòng nào*?"
+BBC-029 trung | N26.ha.lui@.4 BA.ha@-.4 | Bà nội đang gội đầu ở tiệm. "Ai chè đậu đen không?" Bà bảo: "*Có!*" Bà quên là mình đang ngửa mặt. ~BAT-138@5
+BBC-018 trung | ME.ha.giat@-.4 =044@.45,.1*1.5^roi | Mẹ đang phơi quần áo. "Ai rau muống không?" *Bộp.* Mớ rau vắt lên dây phơi, nằm giữa hai cái áo của bố. Mẹ nhìn. Mẹ hái luôn xuống nấu canh.
+BBC-057 trung | N117.gian.coi@.4 N39.nguong.Xua_tay_từ_chối@-.4 | Bác tổ trưởng nhắc nhở: bán hàng thì phải có người mua. Cô Lụa cuống lên, bấm tắt loa. *Tách.* Cái nút rơi ra. ~BAT-056@6
+ can! | N39.ha | Cái nút... *rơi ra*. !!KẸT NÚT RỒI!
+# nguy
+BBC-023 rong! | =471@0,-.6*1.2^run^tinh N39.so.Chạy@-.8 BONG.so.Chạy@.8 | Nó rao một mình. To hơn, nhanh hơn. "Bánh mì nóng giòn! Bánh mì nóng giòn! Bánh mì nóng giòn!" *Bộp bộp bộp bộp bộp!* ~BAT-031@4 ~BAT-031@4.5 ~BAT-031@5
+PX-1 rong! | =032@-.8,-.2*2.4^roi^tinh =032@-.2,.1*2.4^roi^tinh =032@.4,-.3*2.4^roi^tinh =032@.9,.1*2.4^roi^tinh BO.ha.Chạy@.1,-.7 | Bánh mì phủ kín mặt đường. Bánh mì chất tới cửa sổ tầng một. Xe máy *chạy trên bánh mì, nghe rộp rộp*. ~BAT-077@.3:-6
+BBC-047 trung | N24.roi.gai@.4 N43.Tham_ăn_thèm_thuồng.Ăn_bằng_đũa@-.4 | Xe buýt đứng im giữa biển bánh mì. Bác tài hỏi có ai xuống đẩy hộ không. Hành khách bảo: "Bác chờ tí, *tụi cháu đang ăn cho thông đường*."
+BBC-023 trung! | BI.cuoi.Bò_trườn@-.35 =032@.4,.1*3^tinh | Bi đào một cái hầm trong đống bánh, thò đầu ra: "Chị ơi! *Có pa tê không chị?*" Đừng! Bi! Đừng nhắc tới pa tê! ~BAT-062@7
+ trung! | N39.khoc.Quỳ_xin@-.35 =471@.45,-.3*1.1^run^tinh | Cô Lụa ôm cái loa: "Tôi xin anh! Dừng lại đi!" Loa ngừng một giây. Rồi nó hắng giọng: "*Ai... dưa hấu không?*" ~BAT-066@7
+ can! | BONG.so.Dang_tay_che_chắn | Cả phố ngẩng mặt lên trời. *Dưa hấu.* Quả mười cân. !!DƯA HẤU Á?!
+# nghi
+BBC-023 can | BONG.suy | Nghĩ nhanh lên! Tắt không được. Bịt lại, nó rao trong mồm. Khoan. *Nó thật thà lắm, nói cái gì là có cái đó.*
+ can | BONG.long.gio | Vậy thì đừng bắt nó im. *Đổi câu cho nó rao!* !!ĐỔI CÂU RAO!
+# giai
+BBC-023 trung! | BONG.vui.Gọi_loa_tay@-.4 =471@.4,-.3*1.1^tinh | Tớ ghé sát loa, nói thật rõ: "*Hết hàng rồi ạ!*" Loa giật mình. Loa lặp lại, ngơ ngác: "...Hết hàng rồi ạ?"
+PX-1 rong | BO.cuoi.nhao@-.8 N117.cuoi.vo@-.2,-.2 BONG.cuoi.nhao@.4 COM.cuoi.nhao@.9,-.2 *22 | *Vèo!* Bánh mì trên đường biến mất. Quả dưa hấu dừng lại ngay trên đầu bác tổ trưởng, nghĩ ngợi, rồi *tan ra thành một cơn gió mát*. ~BAT-062@4
+BBC-023 trung | N39.long.nghieng@.4 BONG.vui@-.4 | Phố yên lại. Cô Lụa ngồi bên cái xe trống. Tớ hỏi: "Sao cô không rao bằng giọng cô?" Cô chỉ vào cổ, lắc đầu. *Tiếng cô chỉ còn thì thào.*
+ trung | BONG.vui.Gọi_loa_tay@-.4 BI.vui.Gọi_loa_tay@.0,.1 COM.vui.Gọi_loa_tay@.45 | Thì tụi tớ rao hộ! Mỗi chiều tan học, ba đứa đi trước, hô một tiếng vừa đủ nghe: "*Cô Lụa tới rồi đây ạ!*" ~BAT-184@7
+ rong | N39.cuoi.vay@0 N96.vui.vay@-.85 ONG.vui.vay@-.4,-.4 ME.vui.vay@.5,-.4 N75.vui.vay@.9 | Cửa sổ mở ra từng cái. Mười lăm năm nay người ta mua xôi của cô. *Giờ mới có người biết cô tên là Lụa.*
+# lat
+BBC-133 trung | =471@.4,-.3*1^tinh N39.vui.nghieng@-.4 | Còn cái loa thì cô giữ lại, lắp nút mới. Cô thu vào đó đúng một câu, để dành cho hôm nào ế: "*Khách tới rồi đây.*" Khôn chưa?
+# ket
+BBC-014 trung! | BI.hao.Gọi_loa_tay@-.4 =458@.45,-.2*1.3^tinh *86 | Trưa hè nóng quá, Bi mượn loa: "*Kem đây! Kem đây! Kem đây!*" Mẹ mở cửa nhà. Tuyết. Trong phòng khách. Có cả vị dâu. ~BAT-062@6 !!KEM ĐÂY!
+# chao
+BBC-023 can | BONG.cuoi.vay | Chiều nay có tiếng rao đi qua, bạn thử *hỏi tên người bán* một lần xem. Bông chào bạn! Ai xôi lạc không?

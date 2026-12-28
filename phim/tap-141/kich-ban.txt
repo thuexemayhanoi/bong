@@ -1,0 +1,47 @@
+tieude: Nếu Tin Nhắn Phải Đi Bộ Đến Người Nhận? | Bông Đại Tỷ
+tap: 141
+do: BONG=036
+mota: Nếu tin nhắn không bay vèo qua mạng mà phải tự đi bộ đến nhà người nhận thì sao? Từ Hà Nội vào TP.HCM, đi không nghỉ cũng mất hơn 14 ngày! Và tin chúc Tết năm ngoái giờ mới tới nơi.
+tukhoa: nếu thì, tin nhắn, đi bộ, Hà Nội vào Sài Gòn bao xa, chúc Tết, gọi điện cho ông bà, khoa học vui
+ghim: Tin nhắn nào bạn muốn nó đi thật nhanh đến người nhận? 💌
+bia: TIN NHẮN/ĐI BỘ!
+bia_canh: 1
+# mo
+PX-1 trung | =442@0,-.2*1.5^tinh | Cốc cốc. "Chúc... mừng... năm... cũ!" Nó thở hổn hển. Nó chống gậy. Đây là *tin nhắn chúc Tết của năm ngoái*. Giờ mới tới! ~BAT-048@.1 !!GIỜ MỚI TỚI!
+ can | BONG.nguong.gio | Tưởng tượng thôi nhé: nếu tin nhắn không bay trong mạng nữa, mà phải *tự đi bộ* tới tận nhà người nhận thì sao?
+BBC-003 trung | =235@.45,-.3*1.2^tinh BONG.vui.chi@-.5 | Người ta đi bộ chừng năm cây số một giờ. Từ Hà Nội vào Thành phố Hồ Chí Minh khoảng một nghìn bảy trăm cây. Đi không ngủ cũng mất *hơn mười bốn ngày*! !!SỐ THẬT ĐẤY!
+# vd
+BBC-016 trung | BONG.vui.dt@-.4 =443@.45,-.1*1^nhay^tinh | Tớ nhắn Cốm: "Ok". Bấm gửi một cái, chữ "Ok" nhảy khỏi màn hình, thắt dây giày, *chạy vèo ra cửa*. Nó ngắn, nên nó nhanh.
+BBC-023 trung | =441@0,-.2*1.2^di=.3^tinh | Mẹ nhắn bố: "Con về chưa?" Tin này dài hơn, nó đeo ba lô, mang theo nước, vừa đi vừa *hỏi đường các bà đầu ngõ*.
+BBC-070 trung | BO.ha.nghieng@.4 =441@-.4,-.1*1^tinh | Bố nhận được lúc ba giờ chiều. Nó đứng nghiêm trước bàn, đọc to cho cả phòng nghe: "*Con về chưa?*" Đồng nghiệp nhìn bố.
+BBC-023 rong | =443@-.9,-.3*.8^nhay^tinh =441@-.3,.1*.8^tinh =442@.35,-.3*.8^tinh =443@.9,.0*.7^nhay^tinh | Ngoài phố đông nghịt tin nhắn. Tin công việc đi nhanh, mặt cau có. Tin rủ ăn chè thì *vừa đi vừa hát*.
+# rac
+BBC-001 trung | TEO.hao.dt@-.4 THAY.nghi.nghieng@.4 | Rắc rối đầu tiên: Tèo nhắn cho cả lớp: "Thầy hôm nay mặc áo lạ quá." Tin nhắn đi ngang qua bục giảng. Nó lễ phép *dừng lại chào thầy*. ~BAT-058@6
+ can | THAY.nghi | Thầy cúi xuống, đọc. Thầy ngẩng lên. Thầy nói: "Áo này *vợ thầy mua*."
+BBC-014 trung! | BI.cuoi.nhao@-.4 =443@.45,-.2*.7^nhay^tinh =443@.8,-.6*.6^nhay^tinh | Bi thì gửi bốn mươi cái hình mặt cười cho bà ngoại. Bốn mươi mặt cười *kéo nhau ra đường*, lăn lông lốc, tắc cả cái ngã tư. ~BAT-181@5
+BBC-129 trung | N124.gian.coi@.4 =441@-.4,-.1*1^run^tinh | Đèn đỏ, tin nhắn cũng phải dừng. Trời mưa, nó trú dưới hiên. Có tin mới đi được nửa đường thì *quên mất mình là tin gì*.
+BBC-048@-.9,0,0 trung | N30.roi.dua@.4 ME.ha.giat@-.4 | Mẹ đặt gà rán. Tin đặt hàng đi mất một tiếng. Tin trả lời về mất một tiếng. Gà tới nơi thì mẹ *đã nấu xong cả ba bữa*.
+BBC-007 trung | COM.meu.gai@.4 =442@-.4,-.1*1^tinh | Có tin đi lâu quá, tới nơi thì chuyện đã xong từ đời nào. Cốm nhận được: "Cẩn thận, *phía trước có vũng nước*!" Cốm đọc, tay đang vắt tất.
+BBC-016 trung toi=.3 | BONG:ngu.ha.giat@-.35 =441@.4,-.1*1.1^tinh | Nửa đêm, có đứa đứng ở đầu giường tớ, thì thầm: "*Ngủ chưa?*" Là tin của Cốm. Gửi từ lúc tám giờ. ~BAT-103@.2:-8
+# nguy
+BBC-008 trung! | DUY.ha.dt@-.4 COM.so.Chạy@.4 *21 | Rồi có chuyện gấp. Duy nhắn: "*Đổi giờ thi, bảy giờ có mặt!*" Tin rời máy lúc sáu giờ. Mà nhà tớ cách nhà Duy tận năm cây số. !!7 GIỜ THI!
+PX-1 rong! | =441@0,-.3*1^run^tinh N75.vui.vay@-.8 %2@.75,.1*1.1 | Nó chạy, bạn ạ. Nó chạy tới rách cả giày. Qua hai cái cầu. Qua một con chó. *Con chó thích nó lắm.* ~BAT-081@6
+ can! | =441@0,-.2*1.5^run^tinh | Sáu giờ năm mươi chín. Nó ngã lăn ra trước cửa nhà tớ, thở không ra hơi: "Đổi... giờ... đổi..." Rồi nó *quên mất đổi cái gì*.
+BBC-019 trung | BAN.long.dt@-.3 | Mà thương nhất là ở quê. Bà ngoại nhắn từ tuần trước: "Bao giờ các cháu về?" Bà ngồi cửa chờ. Tin của bà *còn chưa ra khỏi xã*.
+# buon
+BBC-098 can | BAN.long | Bà không trách ai cả. Bà chỉ rót thêm một cốc nước, để sẵn, *phòng khi tin nhắn đi về nó khát*.
+# nghi
+BBC-016 can | BONG.suy | Tớ nhìn cái điện thoại. Thật ra ngoài đời, tin đi chưa tới một giây. Thế mà tin của bà, hôm qua, tớ... *đọc rồi để đấy*.
+ can | BONG.long.gio | Tin nhanh như chớp mà người trả lời chậm hơn người đi bộ! Vậy thì *cái chậm đâu phải là cái mạng*. !!LÀ TẠI TỚ!
+# giai
+BBC-016 trung | BONG.vui.dt@-.35 =443@.45,-.1*1^nhay^tinh | Tớ bấm luôn. Tin ngắn nhất, chạy nhanh nhất, không cần ba lô: "*Bà ơi, con nhớ bà.*" Nó phóng qua cửa sổ, không kịp mở cửa. ~BAT-029@6
+BBC-019 trung | BAN.Xúc_động_mím_môi@-.4 =443@.4,-.1*1^nhay^tinh | Nó tới nơi, mồ hôi nhễ nhại. Bà đọc. Bà tháo kính ra lau, đeo vào, *đọc thêm một lần nữa*. Rồi bà gói cho nó một quả ổi đi đường.
+BBC-014 trung | BO.vui.dt@.4 ME.vui.dt@-.4 | Cả nhà thấy hay quá, ai cũng lục máy. Bố trả lời ông bạn cũ từ ba tháng trước. Mẹ gọi thẳng cho bà: "*Mẹ ơi, thôi khỏi nhắn, con nói luôn nhé.*"
+BBC-150 rong | BONG.cuoi.Chạy@-.8 BI.cuoi.Chạy@-.2,-.2 BO.vui.di@.35 ME.vui.di@.9,-.2 | Cuối tuần, có một tin nhắn dài nhất từ trước đến giờ, đi bằng xe khách, gồm *bốn người và một con mèo*. Tới tận cửa nhà bà.
+ can | BONG.hao | Tớ hỏi bà nhận tin nào thích nhất. Bà bảo: "Tin nào *có chân thật* ấy."
+# lat
+PX-1 trung | =442@-.35,-.2*1.2^tinh BONG.cuoi.dua@.45 | Còn cái tin chúc Tết năm ngoái thì tớ mời vào uống trà. Hỏi ai gửi. Nó lật ngực áo ra xem: "*Người gửi: Bông.*" Ơ kìa! ~BAT-062@7
+# ket
+BBC-015 trung | ME.gian.hong@.4 =443@-.4,-.1*.9^nhay^tinh BI.so.Nấp_sau_đồ_vật@-.9,-.3 | Tối, Bi nhắn trộm cho Tèo: "Tớ giấu kẹo dưới gối." Tin đi ngang qua bếp. Gặp mẹ. *Nó lễ phép dừng lại chào.*
+# chao
+PX-1 can | BONG.cuoi.vay | Giờ thì dừng xem một tí nhé. Có tin nào của ông bà bạn *đọc rồi mà chưa trả lời* không? Trả lời đi, tớ chờ! Bông chào bạn!

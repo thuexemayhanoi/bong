@@ -1,0 +1,48 @@
+tieude: Mèo Ngồi Vào Hộp, Hộp To Bằng Cái Nhà! | Bông Đại Tỷ
+tap: 155
+do: BONG=064
+mota: Mướp thích hộp các tông tới mức hộp phồng to theo độ thích. Thích vừa thì to bằng cái ghế, thích lắm thì to bằng cái nhà! Cả nhà Bông bị cái hộp đẩy ra ngoài đường. Mua gì cho Mướp vừa đủ thích đây?
+tukhoa: mèo thích hộp, mèo Mướp, hộp các tông, thú cưng, nuôi mèo, chuyện mèo hài hước
+ghim: Mua đồ chơi cho mèo, mèo nhà bạn chơi đồ hay chơi hộp? 📦🐱
+bia: MÈO VÀO HỘP/HỘP TO BẰNG NHÀ!
+bia_canh: 1
+# mo
+BBC-018 trung | =467@0,-.6*1.8^tinh | Đây từng là nhà tớ. Giờ thì nó là... *cái hộp*. Còn nhà tớ thì ở bên trong hộp. Còn cả nhà tớ thì đang đứng ngoài đường. ~BAT-042@.2 !!HỘP CỦA AI?
+ can | %1@0,.1*2 | Của ngài đây. Ngài Mướp. Bốn cân hai. *Chủ hộ mới.* ~BAT-080@5
+# vd
+BBC-014 trung | ME.vui.gio@-.4 %1@.45,.1*1.5 | Mẹ mua cho Mướp cái nhà cây ba tầng, có võng, có chuông. Hai triệu rưỡi. Mướp đi một vòng, ngửi. Rồi nó *chui vào cái hộp đựng*.
+ trung! | =066@.0,.1*1.9^nhay %1@.0,.1/.6*1.3 BONG.ha.giat@-.8,-.2 | Nó xoay ba vòng. Nó nằm xuống. Nó kêu "gừ gừ". Và cái hộp... *phồng lên một vòng*. ~BAT-042@5
+BBC-003 can | BONG.long.gio | Tớ thử đi thử lại mới ra luật: Mướp thích cái hộp tới đâu, *hộp to ra tới đó*. Mà với hộp thì Mướp chưa bao giờ biết ghét.
+# rac
+BBC-014 trung | =467@.35,-.3*.75^tinh BO.nguong.day@-.6 | Sáng thứ hai, hộp to bằng cái tủ lạnh. Bố phải lách người mới lấy được đôi giày. *Lấy được một chiếc.*
+BBC-014 trung | %1@.4,.1*1.6 BI.cuoi.Xoa_đầu@-.35 | Bi thì cổ vũ: "Ôi hộp đẹp quá Mướp ơi! Hộp xịn quá!" Mướp nhắm mắt, sướng rên. *Rắc rắc rắc.* Hộp đội lên tới bóng đèn. ~BAT-034@6
+BBC-070 trung | BO.meu.dt@-.4 N72.nghi.nghieng@.4 | Bố đi làm muộn, giải thích với sếp: "Dạ, em bị kẹt." Sếp hỏi kẹt xe à. Bố bảo: "Dạ không, *kẹt hộp*." Sếp cũng nuôi mèo. Sếp vỗ vai bố, không hỏi thêm.
+BBC-015 trung | ONG.nghi.Gõ_cửa@-.35 =467@.6,-.4*.8^tinh | Ông nội muốn vào bếp phải gõ cửa xin phép Mướp. Mướp suy nghĩ. *Có hôm đồng ý, có hôm không.*
+BBC-016 can | BONG.chan.Ngáp_vươn_vai | Đêm tớ ngủ cũng nghe tiếng gừ gừ, cót két, gừ gừ, cót két. Sáng dậy, giường tớ *bị đẩy ra tới ban công*.
+BBC-014 trung | BO.hao.gio@-.4 =046@.4,.1*1.2 | Bố bày kế: mua đồ chơi khác cho nó quên hộp. Bố mua con chuột bông, cần câu mèo, bóng có chuông. Mỗi món giao tới *trong một cái hộp mới*.
+ trung! | =467@-.5,-.3*.6^tinh =467@.1,-.5*.7^tinh =467@.7,-.3*.6^tinh | Giờ thì có *bốn* cái hộp. Mướp chạy từ hộp này sang hộp kia. Cái nào cũng thích. ~BAT-042@.4 ~BAT-042@1.4
+ trung | BA.gian.Quét_nhà@-.4 =467@.45,-.4*.8^tinh | Bà nội định mang hộp ra đồng nát. Bà vừa cúi xuống, Mướp *nhìn bà bằng đôi mắt ướt*. Bà đứng thẳng lên. Bà đi lấy cái gối cho nó.
+# nguy
+BBC-018 rong! | =467@0,-.7*1.9^run^tinh BO.ha.Chạy@-.95 ME.ha.Chạy@.9 BI.cuoi.Chạy@.5,.2 | *Bùm!* Bốn hộp dính thành một. Nắp hộp đội tung mái nhà. Cả nhà bị đẩy ra ngoài qua đường cửa sổ, tay còn cầm bát cơm! ~BAT-155@.2:0 !!NHÀ MÌNH ĐÂU?
+BBC-023 trung | N117.gian.coi@.4 BO.nguong.gai@-.4 | Bác tổ trưởng tới lập biên bản: "Xây nhà không phép!" Bố bảo mèo xây. Bác ghi vào giấy: "*Chủ công trình: Mướp. Chữ ký: dấu chân.*"
+ trung | N64.vui.nghieng@.4 BONG.nguong.gai@-.4 | Cô chú hàng xóm sang hỏi thuê một phòng. *Trong cái hộp.* Vì nghe nói ở đấy ấm, yên tĩnh, chủ nhà lại hay ngủ.
+ trung | N30.roi.gai@.4 COM.ha.nghieng@-.4 =467@0,-1.2*.9^tinh | Hộp cứ to ra. Nó ăn sang nhà bác Ba. Nó chắn cả ngõ. Chú giao hàng nhìn thấy, *tưởng là đơn của mình*, đứng tìm mã vạch.
+BBC-023 can! | ME.so | Dự báo tối nay mưa. Mà hộp các tông gặp mưa thì... *nhũn ra, sập xuống*! Mướp thì đang ngủ ở đúng giữa! !!SẮP MƯA!
+ trung! | BONG.so.Gọi_loa_tay@-.4 =467@.45,-.4*1.1^tinh | "Mướp! Ra đi!" Không ra. Dụ cá. Không ra. Giả tiếng chuột. *Nó ngáp.* Trong này là nơi hạnh phúc nhất đời nó, ra làm gì?
+# nghi
+BBC-023 can | BONG.suy | Chê hộp xấu thì tội nó. Mà khen thì hộp càng to. Phải có thứ gì Mướp thích, nhưng thích *vừa vừa* thôi.
+ trung | BI.nghi.Ngồi_bệt_ôm_gối@.35 BONG.long.nghieng@-.4 | Tớ nhìn Bi. Bi ngồi bó gối cạnh cái bậc thềm. Bi co ro lại vì lạnh. *Vừa một vòng tay.* Ơ... đúng rồi! !!VỪA MỘT VÒNG!
+# giai
+BBC-023 trung | BONG.vui.nghieng@-.4 =028@.4,.1*1.5 | Tớ tìm cái hộp giày cũ của bà. Bé tí. Móp một góc. Có mùi băng phiến. Tớ lót vào đó *cái áo len Mướp hay nằm*. Đặt xuống. Rồi quay đi, không nói gì.
+ trung | %1@-.1,.1*1.8 =028@.45,.1*1.5 | Mướp hé một mắt. Nó ngửi. Nó bước ra, chậm rãi, như thể *chỉ là tiện đường*. Một chân vào hộp giày. Hai chân. Ngồi. ~BAT-080@7
+ can | %1@0,.1*2.1 | Thịt tràn ra bốn phía như bánh mì nở. *Hộp không to thêm chút nào.* Vì nó vừa đủ thích. ~BAT-065@4
+BBC-018 rong! | =066@.2,.1*1.4^roi BO.cuoi.nhao@-.8 ME.cuoi.vo@-.3,-.3 BI.cuoi.nhao@.6 *22 | Sau lưng, cái hộp khổng lồ thở phì một cái, xẹp lép. Nhà tớ hiện ra, *ngói còn nguyên*. Đúng lúc giọt mưa đầu tiên rơi. ~BAT-062@2 ~BAT-116@5:-6
+BBC-014 trung | BO.vui.dt@-.4 =028@.45,.1*1.3 %1@.45,.2/.3*1 | Bác tổ trưởng xé biên bản. Chú giao hàng tìm thấy mã vạch, *hóa ra đúng là đơn của chú thật*. Còn Mướp thì ngủ một mạch tới chiều.
+ can | ONG.vui | Ông nội gật gù: "Người ta cũng thế. *Chỗ rộng thì ở cho oai. Chỗ vừa thì ở cho ấm.*"
+BBC-014 trung | ME.long.nghieng@-.4 %1@.45,.1*1.5 | Còn cái nhà cây hai triệu rưỡi thì sao? Mẹ phơi khăn mặt. *Khăn khô nhanh lắm.*
+# lat
+BBC-048@-.9,0,0 trung | BI.ha.giat@-.4 ME.ha.giat@.4 | Sáng thứ hai, Bi đi học. Bi đeo cặp lên vai. Sao hôm nay nặng thế? Cái cặp kêu: "*Gừ gừ.*" ~BAT-080@6
+# ket
+BBC-001 trung! | THAY.ha.lui@.6 BI:truong.ha@-.8 =467@0,-.6*1.4^run^tinh | Tới lớp, cặp bắt đầu phồng. Bằng cái bàn. Bằng cái bảng. Thầy lùi dần ra cửa: "Em Bi... *em mang gì trong đấy thế*?" ~BAT-042@2
+# chao
+BBC-014 can | BONG.cuoi.vay | Nếu mèo nhà bạn đang nằm trong hộp thì cứ kệ bạn ấy nhé. *Đừng khen!* Khen là nó phồng đấy! Bông chào bạn!

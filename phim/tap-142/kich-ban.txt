@@ -1,0 +1,46 @@
+tieude: Ổ Gà Trên Đường Phố Tớ Có Gà Thật! | Bông Đại Tỷ
+tap: 142
+do: BONG=088
+mota: Đường phố Bông nhiều ổ gà lắm. Mà ổ nào cũng có gà ở thật, đang ấp trứng, ai chạy qua là bị mổ. Dụ gà về vườn thế nào đây? Và nếu ổ gà có gà, thì... ổ voi có gì?
+tukhoa: ổ gà, đường xóc, xe máy, gà mái, ổ voi, phố xá, chuyện hài đi đường
+ghim: Đường nhà bạn có ổ gà không? Ở đó có gà chưa? 🐔
+bia: Ổ GÀ/CÓ GÀ THẬT!
+bia_canh: 1
+# mo
+BBC-057 trung | =444@0,-.1*1.8^tinh | Bố đi làm, xe xóc nảy một cái. Bố ngoái lại xem cái ổ gà. *Con gà cũng ngoái lại xem bố.* "Cục tác?" ~BAT-084@5 !!CÓ GÀ THẬT!
+ can | BONG.nguong.gio | Ở phố tớ, cái gì gọi tên gì là đúng cái đó. Ổ gà là ổ của gà. *Có chủ hẳn hoi, có hộ khẩu.*
+# vd
+BBC-057 trung | BO.meu.Đạp_xe@-.4 =444@.45,-.1*1.2^tinh | Sáng nào bố cũng đi qua chín cái ổ. Ổ thứ nhất, bố xin lỗi chị gà. Ổ thứ hai, bố xin lỗi chị nữa. *Tới cơ quan, bố khản cả giọng.*
+BBC-002 trung | BO.nghi.viet@0 | Bố về vẽ hẳn một tấm bản đồ. Chị Mơ ở trước hiệu thuốc, tính nóng. Chị Vàng chỗ cột điện, *hay ngủ trưa, đi khẽ*.
+BBC-057 trung! | N40.ha.nga@.4 %9^nhay@-.4,.1*1.2 | Có chú xe ôm lao qua không xin phép. Chị Mơ đứng dậy, xù lông, đuổi chú *ba cây số*. Xe máy thua. ~BAT-093@.3:-6
+BBC-023 trung | N96.vui.dua@-.4 %9@.4,.1*1.4 | Bà Bảy đầu ngõ thì kết thân với chị Vàng. Sáng nào bà cũng mang cho chị nắm thóc, *kể chuyện cả phố cho nghe*. Chị nghe hết, không kể lại với ai.
+BBC-129 trung | =445@-.4,-.4*1.2^tinh N117.hao.chi@.4 | Bác tổ trưởng cắm biển: "Đi chậm, gà đang đẻ". Từ đó phố tớ có luật mới: *xe cứu thương nhường gà đẻ*.
+# rac
+PX-3 trung | N65.ha.giat@.4 BONG.nguong.nghieng@-.4 | Ai đi qua cũng phải khai: đi đâu, bao lâu, có bấm còi không. Chị thu tiền điện khai thật là đi thu tiền. *Các chị gà cũng giả vờ ngủ hết.*
+BBC-047 trung | N24.roi.gai@.4 BONG.meu@-.4 | Xe buýt trước đi mười phút, giờ đi một tiếng. Bác tài phải bấm còi kiểu khác: "*Tục tục tục tục...*" cho các chị khỏi giật mình.
+BBC-001 trung | THAY.nghi.nghieng@.4 BONG.nguong.gio@-.4 =042@0,-.1*1.2 | Tớ đi học muộn. Thầy hỏi lý do. Tớ bảo: "Thưa thầy, em phải chờ chị Vàng đẻ xong ạ." Tớ đưa ra *bằng chứng. Còn ấm.*
+BBC-023 trung | N76.gian.hong@-.4 %10@.3,.1*1 %10@.55,-.2*.9 %10@.8,.1*.9 | Rồi trứng nở. Đàn con cần nhà. Các chị bèn *mổ đường ra thành ổ mới*. Chín ổ thành mười tám. Mười tám thành ba mươi sáu. ~BAT-194@4
+BBC-057 trung | N51.meu.Vò_đầu_bứt_tóc@.4 =444@-.4,-.1*1.2^tinh | Đội sửa đường tới, đổ nhựa bằng phẳng, đẹp như gương. Sáng hôm sau, các chị *kiện*. Biển kiện viết bằng chân gà, không ai đọc được.
+BBC-008 trung | TEO.hao.Chạy@-.4 COM.cuoi.vo@.4 | Chỉ có Tèo là mừng. Ngày nào cũng bị chị Mơ rượt từ nhà tới trường, Tèo chạy nhanh hẳn lên, được chọn vào *đội điền kinh thành phố*.
+BBC-014 trung | ONG.hao.nghieng@.4 BO.meu@-.4 BI.cuoi.che@-.95,.1 | Bố tớ xóc nhiều quá nên giờ ăn cơm đứng, ngủ nằm úp. Ông nội an ủi: "Xưa ông đi đường này, *nó còn là ổ khủng long* cơ."
+# nguy
+BBC-057 trung! | =444@-.4,-.3*1^run^tinh =444@.35,-.1*1^run^tinh N22.so.lui@.9,-.3 | Và hôm qua mới căng. Dự báo có mưa to. Mưa thì ổ gà ngập. Mà các chị thì *nhất định không rời trứng*! ~BAT-116@.3:-8 !!SẮP MƯA RỒI!
+PX-3 trung! Mưa_rào | %9@-.35,.1*1.4 BONG.so.keo@.45 | Mưa rồi! Tớ chạy ra kéo chị Mơ. Chị mổ tớ một phát. Tớ lấy ô che. Chị *mổ luôn cái ô*. ~BAT-116@.2:-4
+ can Mưa_rào | BONG.khoc | Nước lên tới bụng chị. Chị vẫn ngồi yên, xòe cánh rộng hơn. "Chị ơi, chị đi đi mà! *Em có bắt chị đâu!*"
+# nghi
+PX-3 can Mưa_rào | BONG.long | Mà khoan. Hồi Bi sốt, mẹ tớ cũng *ngồi yên một chỗ như thế*. Ai kéo mẹ cũng không đi.
+ can Mưa_rào | BONG.suy.gio | Mình cứ bảo chị rời cái ổ. Nhưng chị có giữ cái ổ đâu! Chị giữ *cái ở dưới bụng*. Vậy phải mời trứng đi trước! !!MỜI TRỨNG!
+# giai
+PX-3 trung Mưa_rào | BONG.vui.gio@-.4 =221@.4,.1*1.3 | Tớ lấy cái nón, lót rơm, đặt xuống sát chân chị. Tớ ngồi thụp xuống, nói nhỏ: "*Em bế cháu, chị đi bên cạnh nhé.*" ~BAT-105@6:-8
+ trung Mưa_rào | %9@-.4,.1*1.4 =042@.3,.1*1.4 | Chị Mơ nghiêng đầu nhìn tớ. Rất lâu. Rồi chị lấy mỏ, đẩy quả trứng thứ nhất... *vào nón tớ*. ~BAT-065@5
+BBC-023 rong Mưa_rào | BONG.vui.di@-.9 N40.vui.di@-.4,-.3 N22.vui.di@.1 BO.vui.di@.55,-.3 %9@.95,.2*1 | Cả phố ùa ra. Nón, mũ, làn đi chợ, mũ bảo hiểm. Ba mươi sáu ổ trứng đi thành hàng dưới mưa, các chị *đi bên cạnh, mắt không chớp*.
+BBC-018 trung | =BSC-045@0,-.6*1 ME.vui.vay@.75 %9@-.5,.1*1.2 | Về vườn nhà tớ. Chuồng khô ráo, thóc đầy máng, có cả bóng đèn sưởi ấm. Chị Vàng nằm xuống, thử một cái, thử hai cái. Rồi chị *ngáy*.
+ trung | BI.long.Ngồi_bệt_ôm_gối@-.35 %10@.3,.1*1.2 %10@.6,-.2*1 | Bi ngồi canh cả buổi chiều. Quả trứng cuối cùng tách một cái. Con gà con chui ra, nhìn thấy Bi đầu tiên, *gọi Bi là mẹ*. ~BAT-141@4
+BBC-057 trung | N51.cuoi.hong@.4 BO.cuoi.Đạp_xe@-.4 | Đường vá xong, phẳng lì. Bố đi làm, không xóc cái nào. Tới chỗ hiệu thuốc, bố vẫn đi chậm lại, *khẽ gật đầu chào*. Quen rồi.
+BBC-015 trung | ME.cuoi.dua@.4 =042@-.35,.1*1.5 | Từ đó cả phố có trứng ăn sáng, vì các chị trả ơn. Chỉ riêng chú xe ôm, chị Mơ *vẫn chưa bỏ qua*.
+# lat
+BBC-132 trung | BI.ha.chi@-.4 BONG.nghi.nghieng@.4 | Chủ nhật, cả nhà đi chơi xa. Bi chỉ ra đường cái: "Chị ơi, cái hố kia to thế, *gọi là ổ gì*?" Bố tớ đáp luôn, không kịp nghĩ: "Ổ voi."
+# ket
+BBC-132 trung! | =404@.3,-.5*1.6^tinh BO.Đơ_cứng@-.6 | Bố ngậm miệng lại. Muộn rồi. Từ dưới hố, một cái vòi thò lên, đeo nơ, rất lịch sự: "*Dạ, ai gọi tôi đấy ạ?*" ~BAT-034@2 !!Ổ VOI!
+# chao
+BBC-132 can | BONG.cuoi.vay | Đi đường gặp ổ gà, bạn nhớ *đi chậm và chào một tiếng* nhé. Bông chào bạn! Bố ơi, quay xe đi bố!

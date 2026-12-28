@@ -1,0 +1,48 @@
+tieude: Dẫn Điểm Càng Nhiều, Sân Càng Nặng! | Bông Đại Tỷ
+tap: 147
+do: BONG=053
+mota: Trận bóng đá giữa lớp 7A và 7B có luật lạ: đội nào dẫn điểm thì nửa sân bên đó nặng gấp đôi. Thắng càng đậm, chân càng đeo đá. Vậy làm sao để cả hai bên cùng chạy được?
+tukhoa: bóng đá học sinh, trận hòa, dẫn điểm, thi đấu, đồng đội, trọng lực, thể thao vui
+ghim: Trận nào bạn chơi vui nhất dù không thắng? ⚽
+bia: CÀNG THẮNG/CÀNG NẶNG!
+bia_canh: 1
+# mo
+BBC-008 trung! | TEO.meu.Bò_trườn@-.35 =452@.45,-.1*1.3^tinh | Phút tám mươi chín. Tèo có bóng! Trước mặt là khung thành trống! Tèo... *bò*. Bò từng phân một. ~BAT-156@.3 !!NẶNG QUÁ!
+ can | BONG.so.gio | Không phải Tèo mệt đâu. Tại đội tớ đang dẫn bốn không. Mà ở sân này, *dẫn càng nhiều thì càng nặng*.
+# vd
+BBC-008 rong | N27.vui.coi@0 BONG.hao.cat@-.6,-.2 TEO.hao.cat@-1,.1 N78.hao@.75,-.2 | Bảy A gặp bảy B. Trọng tài phổ biến: "Sân mới lát cỏ *công bằng*. Ai ghi bàn, bên đó tăng cân. Có gì thắc mắc hỏi cỏ nhé." ~BAT-047@.2
+ trung! | BONG.cuoi.Đá_bóng@-.35 =046@.45,.1*1.4 | Phút thứ ba, tớ sút. Vào! Một không! Cả đội nhảy lên ăn mừng... rồi *rơi xuống cái rầm*. Cỏ lún một đốt ngón tay. ~BAT-156@5
+ can | TEO.nghi.lac | Tèo nhấc chân: "Giày tớ hôm nay... *có ai bỏ gạch vào không*?"
+ trung | COM.cuoi.Đá_bóng@-.35 DUY.cuoi.vo@.4 | Kệ, đang hăng mà! Cốm sút, hai không. Chân hơi mỏi. Tớ đánh đầu, ba không. Tiền đạo đội bạn *vấp dây giày*, bốn không. Khán giả hò reo ầm ầm. ~BAT-188@6
+ can | THAY.vui.gio | Thầy Nghiêm ngồi ghế huấn luyện viên, gật gù: "Thắng nhiều là tốt." Rồi thầy đứng dậy đi rót nước. *Thầy không đứng dậy được.* Thầy cũng thuộc phe mình.
+# rac
+BBC-008 trung! | =452@-.4,-.2*1.2^tinh BONG.meu.Bò_trườn@.35 | Bốn không, tức là nặng gấp năm. Tớ giơ tay lên gãi đầu, *mất nửa phút*. Gãi xong thì quên mất ngứa chỗ nào.
+ trung | DUY.meu.Xua_tay_từ_chối@-.4 =046@.4,.1*1.4 | Duy bắt bóng. Bóng nặng như quả mít. Duy ôm nó, *cả người lẫn bóng lún xuống cỏ*, còn mỗi cái kính.
+ trung | MIT.roi.gio@.4 TEO.meu@-.4 =117@.0,.1*1.2 | Mít chạy vào tiếp nước. Mít vừa bước qua vạch giữa sân là chai nước trong tay *nặng như cái tủ lạnh*. Mít để luôn ở đó. Ai khát thì bò ra.
+ trung | N14:xanh.vui.nhao@-.4 N148:xanh.vui.nhao@.4 | Còn bên bảy B thì nhẹ tênh. Họ nhảy một cái cao hai mét. Họ chuyền bóng *trên không*, vừa chuyền vừa ăn kem. ~BAT-155@5
+BBC-054 trung! | =046@0,-.1/.8*1.4^xoay=3 N14:xanh.cuoi.nhao@.6,-.3 | Bốn một. Bốn hai. Bốn ba! Mỗi bàn, bên họ nặng thêm một tí, bên tớ nhẹ đi một tí. *Mà tụi tớ vẫn chưa đứng dậy nổi.* ~BAT-047@5
+BBC-008 trung | N79.ha.gio@.4 =453@-.4,-.4*1.1^tinh | Bình luận viên hét khản giọng: "Bốn đều! Sân cân! Cả hai đội *đứng lên được rồi thưa quý vị*!" ~BAT-132@.2
+ trung | TEO.cuoi.nhao@-.4 COM.cuoi.Múa_nhịp_đơn@.4 | Tèo bật dậy, nhảy ba cái, mừng như người đi biển thấy đất liền. Cốm xoay luôn một vòng ba lê. *Đứng được trên hai chân, sướng thế không biết!*
+ can | BONG.hao | Người nhẹ bẫng. Chân nhẹ bẫng. Tớ cướp bóng, chạy vèo vèo. *Đã quá!* Tớ sút luôn. Năm bốn!
+ can! | BONG.Đơ_cứng | ...*Rầm.* Tớ quên. ~BAT-156@.2:0
+ trung | BONG.chan.Bò_trườn@-.35 N14:xanh.cuoi.nhao@.45 | Bên kia lại nhẹ, lại bay, lại gỡ hòa. Bên này lại nhẹ, lại hăng, lại sút. *Lại nặng.* Hai lớp cứ thay nhau, đội thì bay, đội thì bò.
+# nguy
+BBC-075 rong! nghieng=0>12 | =452@-.7,-.2*1.3^tinh TEO.meu.Bám_víu_trên_dốc@-.2 COM.meu.Bám_víu_trên_dốc@.35,-.3 N14:xanh.ha.Bám_víu_trên_dốc@.95 | Chưa hết. Hai bên cứ ghi qua ghi lại, sân lún bên này, rồi lún bên kia. Cái sân *bắt đầu bập bênh*! ~BAT-131@.3:0 !!SÂN NGHIÊNG!
+ can! | N27.ha.coi | Trọng tài trượt từ khung thành này sang khung thành kia, vẫn thổi còi suốt dọc đường. *Tuýt tuýt tuýt tuýt!* ~BAT-058@4
+ trung | =046@.4,.1*1.4 BONG.so.gio@-.4 | Mười chín đều. Còn một phút. Bóng ở chân tớ. Khung thành trống. Mẹ tớ trên khán đài hét: "*Sút đi con!*"
+ can | BONG.suy | Sút thì thắng. Mà sút thì cả đội lún. Lún rồi thì... *tiếng còi cuối cùng, không ai đứng dậy ăn mừng được*.
+# nghi
+BBC-008 trung | N14:xanh.meu.ngoi@.4 BONG.long.nghieng@-.4 | Tớ nhìn sang. Bạn tiền đạo bảy B đang thở, mặt đỏ bừng, nhưng *mắt cười tít*. Bạn ấy lau mồ hôi, bảo: "Từ bé tới giờ tớ chưa đá trận nào vui thế này."
+ can | BONG.long.gio | Ừ. Tớ cũng thế. Vui nhất là lúc nào nhỉ? *Lúc sân cân.* Lúc hai bên cùng chạy được! !!LÚC SÂN CÂN!
+# giai
+BBC-008 trung | BONG.vui.Đá_bóng@-.4 N14:xanh.ha.giat@.4 | Tớ giẫm chân lên bóng. Dừng lại. Cả sân vận động im phăng phắc. Rồi tớ *chuyền sang cho bạn ấy*: "Này, cậu giữ một tí. Rồi chuyền lại nhé!"
+ trung | N14:xanh.cuoi.Đá_bóng@.4 COM.cuoi.Đá_bóng@-.4 =046@0,-.3/.5*1.3^xoay=3 | Bạn ấy chuyền cho Cốm. Cốm chuyền cho thủ môn bên kia. Bóng đi một vòng quanh sân, *không rơi, không ai nặng*. Khán giả đếm to từng đường. ~BAT-188@4
+ rong | BONG.cuoi.nhao@-.9 TEO.cuoi.nhao@-.45,-.3 N14:xanh.cuoi.nhao@.05 N78.cuoi@.7,-.3 *36 | Một trăm linh tám đường chuyền! Tuýt! Hết giờ. Mười chín đều! *Hai mươi hai đứa nhảy lên cùng một lúc, cao bằng nhau.* ~BAT-072@5 !!19 ĐỀU!
+ trung | N27.roi.gai@.4 =119@-.4,-.1*1.4 | Trọng tài lúng túng: cúp thì có một. Tớ bảo: chú *cưa đôi*. Đội kia bảo: khỏi, đổi lấy kem! Thế là thầy Nghiêm mua hai mươi hai que, *nặng nhẹ bằng nhau*.
+ can | THAY.long | Thầy bảo hồi bé thầy cũng có một trận như thế. Bốn mươi năm rồi, thầy *không nhớ tỉ số*. Chỉ nhớ hôm đó trời có gió, và đứa bên kia tên là Hùng.
+# lat
+BBC-008 trung | HT.nghi.nghieng@.4 BONG.vui.cui@-.4 | Thầy hiệu trưởng cúi xuống xem cỏ: "Cỏ này mua ở đâu mà hay thế?" Rồi thầy hỏi: "*Có loại trải trong phòng họp không?*"
+# ket
+BBC-014 trung | BI.hao.hong@-.4 ONG.cuoi@.4 =266@0,.2*1.1 | Về nhà, Bi chơi cờ với ông. Bi được chấp, ăn liền ba quân. Bi khoe: "Con dẫn rồi!" Rắc. *Cái ghế của Bi lún xuống.* ~BAT-062@7
+# chao
+BBC-008 can | BONG.cuoi.vay | Lần tới chơi với bạn, thử *chuyền thêm một đường nữa* xem. Có khi vui hơn cả ghi bàn! Bông chào bạn nhé!

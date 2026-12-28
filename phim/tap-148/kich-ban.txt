@@ -1,0 +1,47 @@
+tieude: Nhìn Qua Cái Ống, Cả Bầu Trời Nhỏ Lại! | Bông Đại Tỷ
+tap: 148
+do: BONG=038
+mota: Bi nhìn trời qua cái ống tre và cả bầu trời co lại bé bằng quả bóng! Nhìn qua vật gì thì trời nhỏ bằng vật đó. Mây kẹt ở cột điện, mặt trời chui vào túi áo... Làm sao trả lại trời to cho mọi người?
+tukhoa: ếch ngồi đáy giếng, truyện cổ tích, bầu trời, ống tre, bài học vui, tầm nhìn, cổ tích bị lỗi
+ghim: Cửa sổ nào ở nhà bạn nhìn thấy nhiều trời nhất? 🌤️
+bia: BẦU TRỜI/BÉ TÍ!
+bia_canh: 1
+# mo
+PX-4 trung | =455@0,-.2*1.5^nhay^tinh | Đây là bầu trời. Vâng, *cả bầu trời*. Có mây, có mặt trời, có một con én đang rất bực mình. Và nó đang... nảy tưng tưng. ~BAT-026@7 !!TRỜI ĐÂY Á?
+ can | BONG.so.Dang_tay_che_chắn | Đừng đá! *Đừng ai đá nó!* Trời đấy, không phải bóng đâu!
+# vd
+BBC-097 trung | ONG.vui.gio@-.4 BI.nghi@.4 | Chuyện là ông nội kể tớ với Bi nghe chuyện con ếch ngồi đáy giếng. Con ếch nhìn lên, thấy trời *bé bằng cái vung*, thế là vênh váo suốt ngày.
+ trung | BI.hao.gio@.4 =416@-.4,-.1*1.2^tinh | Bi cười con ếch. Bi cười to lắm: "Ngốc thế! *Trời to đùng!*" Con ếch dưới giếng nhà bà nghe thấy hết. Nó không nói gì.
+BBC-020 trung | BI.vui.nghieng@-.4 =454@.4,-.1*1.4^tinh | Sáng hôm sau, có ai để một cái ống tre trước cửa. Bi ghé mắt vào, nhìn lên trời. "Ồ, thấy một mẩu bé tí..." *Phụt.* ~BAT-041@6
+ can! | BI.ha | Bi bỏ ống ra. Trời... *vẫn bé tí*. ~BAT-062@2
+# rac
+PX-4 rong! | =455@.2,-.6/1.4*1^lo^tinh N54.ha.giat@-.8 N99.ha@.75 | Chỗ còn lại thì trắng tinh như tờ giấy chưa vẽ. Còn trời thì co lại một cục, *mắc ở ngọn cau*. Cả làng ngửa cổ lên nhìn, không ai nói câu nào.
+ trung | N54.meu.keo@-.35 =292@.4,.1*1.3 | Bác nông dân cần mưa. Mà mây giờ bé bằng nắm bông. Bác đứng dưới, *vắt* từng đám. Được nửa cốc nước.
+ trung | COM.roi.Chạy@-.4 =350@.4,-.4*1.1^di=.5^tinh | Mặt trời thì chỉ sáng vừa đúng một người. Ai cũng muốn đứng gần. *Cả làng xếp hàng phơi thóc, mỗi nhà năm phút.*
+BBC-030 trung | %6@-.5,-.1*1.5 %14@.0,.1*1.5 %6@.5,-.1*1.4 | Lũ chim thì kẹt xe. Bốn mươi con chen nhau trong khoảng trời bằng cái mâm, *đi bộ cho nhanh*. ~BAT-181@4
+PX-4 trung | N161.meu@.4,-.2 BONG.nguong.gai@-.4 | Tối đến, mặt trăng tới làm việc. Trăng đứng ngoài, gõ gõ: "Ơ... *tôi vào bằng lối nào*?" Trăng to hơn cả trời.
+BBC-097 trung | BA.hao.dua@-.4 =455@.4,.1*.7^tinh | Mà cũng có người thích. Bà nội cho trời vào cái làn, đi chợ tới đâu *mát tới đấy*. Bà bảo tiện, khỏi mang ô.
+BBC-126 trung | N132.roi.nghieng@.4 N123.nghi.gai@-.4 | Người ta không biết giờ nào là giờ nào nữa. Sáng xong là tối, tối xong lại sáng, vì mặt trời đi có *ba bước đã hết trời*. Gà gáy khản cả cổ.
+BBC-020 can | BONG.roi.gio | Tớ thử chữa. Tớ nhìn qua cái rổ. Trời thành cái rổ, *lỗ chỗ, mưa rơi thành hàng*. Tớ nhìn qua cái phễu. Thôi, bạn đừng hỏi gì tới cái phễu nhé.
+PX-4 trung | TEO.cuoi.nem@-.4 DUY.nghi.Đếm_ngón_tay@.4 =455@0,-.3/.7*.7^lo^tinh | Tèo rủ cả lớp ra chơi trò mới: tung trời, bắt trời. Duy thì đo được: bầu trời bây giờ *chu vi đúng một mét rưỡi*, tính cả con én.
+# nguy
+PX-4 trung! | BI.khoc.Chạy@.4 =455@-.35,-.1*.9^di=-.5^nhay^tinh | Bi hoảng quá, ôm trời định giấu xuống gầm giường. Trượt tay! Trời lăn xuống dốc. *Mây văng tung tóe. Con én chóng mặt.* ~BAT-043@4 !!RƠI TRỜI RỒI!
+BBC-081 trung! | =455@0,-.1*1^run^tinh %2@.7,.2*1.2 BONG.ha.Chạy@-.7 | Nó lăn tới bờ ao. Chú Tương tưởng bóng, *ngoạm luôn một miếng*. Tối om mất ba giây. "Nhả ra! Tương! Nhả trời ra!" ~BAT-081@2
+ can! | BI.khoc | Bi khóc òa: "Em xin lỗi! Em chê con ếch, mà giờ... *em làm trời còn bé hơn của nó*!"
+# nghi
+BBC-081 trung | =416@.4,-.1*1.4^tinh BI.meu.Quỳ_xin@-.35 | Bụi khoai động đậy. Con ếch chui ra, hắng giọng: "Ộp. Trời tôi thấy bé, là tại *cái giếng nó bé*. Đâu phải tại tôi."
+ can | BONG.long | Đúng rồi. Trời to hay bé là tại *mình đứng nhìn từ đâu*! Nhìn qua ống thì bé. Vậy nhìn qua cái gì thì to? !!CÁI GÌ TO?
+ can | BONG.suy | Cửa sổ? To hơn tí. Cổng làng? To hơn tí nữa. Cánh đồng? Khoan. *Sao phải nhìn qua cái gì?*
+# giai
+ trung | ONG.vui.chi@.4 BI.long@-.4 | Ông nội chống gậy, nhìn ra xa: "Hồi bé, ông buồn cái gì là *ông ra đê*. Ra đấy tự nhiên thấy cái buồn nó nhỏ lại." Tớ với Bi nhìn nhau.
+BBC-144 rong Trưa_nắng_gắt | BONG.vui.keo@-.8 BI.vui.keo@-.35,-.2 ONG.vui.di@.15 COM.vui.di@.55,-.3 N54.vui.di@.95 | Thế là tớ kéo cả làng lên đê. Lên chỗ cao nhất. Không nhà, không cột, không có cái khung nào hết. "*Bỏ hết xuống! Mũ, nón, kính, bỏ hết!*"
+BBC-144 trung Trưa_nắng_gắt | BONG.vui.gio@-.4 BI.vui.gio@.4 =455@0,-.4/.6*.9^lo^tinh | Bi đặt trời lên bãi cỏ. Cả làng nằm xuống, ngửa mặt, dang tay. "Một, hai, ba. *Nhìn bằng cả hai mắt!*" ~BAT-066@7
+BBC-144 rong! Trưa_nắng_gắt | =455@0,-1.2/1*2.6^to^lo^tinh BI.cuoi.nhao@-.5 BONG.cuoi.nhao@.5 | Nó phồng lên. Bằng cái nhà. Bằng quả đồi. *Vù!* Xanh ngắt, rộng tít, tràn qua cả hai đầu chân trời! ~BAT-042@.4 ~BAT-155@3 !!TRỜI TO RỒI!
+BBC-144 trung Trưa_nắng_gắt | %6^nang=.6@-.4,-.2*1.4 N161.vui.vay@.4,-.3 | Lũ chim bung ra như pháo. Mặt trăng thở phào, *lách vào một góc cho vừa*. Bác nông dân được một trận mưa đàng hoàng. ~BAT-083@.3
+ can | BI.long.nghieng | Bi nằm im thật lâu. Rồi Bi bảo: "Chị ơi. To thế này, *chắc em cũng chưa nhìn thấy hết đâu* nhỉ?"
+# lat
+BBC-020 trung | BI.vui.cui@-.4 =416@.4,-.1*1.3^tinh | Bi ra giếng xin lỗi con ếch. Bi thả cái gầu xuống, mời nó lên đê xem một lần. Ếch xem xong, *im lặng ba ngày*. Rồi nó xin học bơi ngửa.
+# ket
+BBC-020 trung | BI.nghi.nghieng@-.35 =213@.4,-.1*1.4 | Tưởng thế là yên. Trưa nay, Bi nhặt được cái kính lúp. Bi giơ lên, soi vào... *con kiến*. Phụt. ~BAT-042@6 !!ÔI KHÔNG!
+# chao
+BBC-144 can Trưa_nắng_gắt | BONG.cuoi.vay | Hôm nay bạn thử *bỏ điện thoại xuống, ngửa mặt lên* một phút xem. Trời vẫn to như thế đấy! Bông chào bạn! Kiến! Tránh ra!

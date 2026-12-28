@@ -1,0 +1,49 @@
+tieude: Lau Bảng Một Cái, Lớp Tớ Có Tuyết Rơi! | Bông Đại Tỷ
+tap: 150
+do: BONG=029
+mota: Ở lớp Bông, cứ lau bảng là bụi phấn bay lên thành tuyết thật. Người tuyết ngồi bàn đầu, thầy Nghiêm trượt tuyết đi giảng bài. Cho tới lúc bốn mươi bạn cùng lau một lúc, và lớp có bão!
+tukhoa: lau bảng, bụi phấn, tuyết rơi, trực nhật, lớp học vui, người tuyết, chuyện học đường
+ghim: Lớp bạn hôm nay ai trực nhật lau bảng? ❄️
+bia: LAU BẢNG/RA TUYẾT!
+bia_canh: 1
+# mo
+BBC-001 trung | =458@.4,-.1*1.2^tinh TEO.ha.Run_cầm_cập@-.4 | "Có mặt!" Ai vừa trả lời đấy? Bạn mới. Ngồi bàn đầu, mũi cà rốt, *và đang chảy nước*. ~BAT-062@6 !!BẠN MỚI!
+ can | BONG.vui.gio | Đấy là bạn Tuyết. Làm bằng bụi phấn, nặn hồi ra chơi. Ở lớp tớ, *cứ lau bảng là có tuyết rơi*!
+# vd
+BBC-003 can | BONG.nguong.gai | Nói cho đúng thì tuyết này không phải ông trời làm. *Thầy Nghiêm làm.* Thầy không biết là thầy làm.
+BBC-001 trung | THAY.thuong.viet@0 | Thầy Nghiêm viết nhiều lắm. Tiết Toán ba bảng. Tiết Văn năm bảng. *Hết giờ, ngón tay thầy trắng như que kem.*
+ trung | DUY.nghi.Lau_bàn@-.35 =459@.45,.1*1.2^tinh | Hôm ấy Duy trực nhật. Duy cầm khăn khô, quệt một đường. Bụi phấn bay lên, lượn một vòng, rồi... *rơi xuống. Lạnh ngắt.* ~BAT-046@1
+ rong | *86 COM.ha.gio@-.8 BONG.cuoi.nhao@-.3,-.2 TEO.cuoi.nhao@.25 MIT.cuoi.vo@.8,-.2 | "*TUYẾT!*" Tuyết trong lớp! Nhẹ, trắng, xốp. Cốm há miệng ra hứng, rồi nhổ phì phì: "Vị phấn!" ~BAT-073@3
+ can | BONG.hao | Từ hôm đó, lớp tớ tranh nhau trực nhật. *Chuyện này trong lịch sử nhà trường chưa từng có.*
+# rac
+BBC-001 trung | TEO.hao.day@-.35 =458@.45,-.1*1.1^tinh | Tèo nặn người tuyết. Người tuyết biết giơ tay phát biểu. Thầy hỏi: "Nước đông đặc ở bao nhiêu độ?" *Nó lên bảng, đứng im. Được điểm mười.*
+ trung! | THAY.ha.Trượt_dài@0 | Thầy đi từ cửa vào bục giảng. *Vèo.* Thầy trượt thẳng từ môn Toán sang môn Địa, tay vẫn ôm sổ đầu bài. ~BAT-029@2
+ can | THAY.hao | Thầy đứng dậy, phủi áo, rất bình tĩnh: "Đó là... *ví dụ về ma sát*."
+BBC-007 trung | HT.nghi.nghieng@.4 BV.roi.gai@-.4 =329@.0,-.6*1 | Thầy hiệu trưởng đi ngang, thấy trong lớp có tuyết, ngoài hành lang ba mươi hai độ. Thầy hỏi bác bảo vệ: "*Lớp này học ở nước nào đấy?*"
+BBC-001 trung | COM.vui.om@-.4 MIT.cuoi.nhao@.4 | Mấy lớp khác xin sang học ké. Vé vào cửa là một viên phấn. Có bạn bảy B *mang theo cả ván trượt*, làm bằng thước kẻ.
+BBC-068 trung | N70.ha.giat@.4 TEO.hao.dua@-.4 | Tèo nảy ra ý kinh doanh. Tèo mang tuyết xuống căng tin, rưới si rô dâu, bán hai nghìn một cốc. Cô căng tin nếm thử, *hắt xì ra một chữ A*.
+BBC-001 trung | BONG.meu.viet@0 | Chỉ có điều... tay cóng quá, viết chữ nào cũng run. Vở tớ hôm đó, *chữ nào cũng có lông tơ*. Cô giáo tưởng tớ viết tiếng nước ngoài.
+ trung | DUY.meu.Lau_bàn@-.4 =016@.45,.1*1.2 | Kính Duy mờ tịt. Duy lau. Lau xong thì tuyết rơi thêm. Duy lau nữa. *Duy đã ở trong vòng lặp đó hai tiết.*
+# nguy
+BBC-001 trung | THAY.vui.gio@.4 BONG.vui@-.4 | Chiều thứ sáu, thầy bảo: "Mai có đoàn kiểm tra. Bảng phải *sạch bong*." Rồi thầy ra ngoài nghe điện thoại. ~BAT-047@7
+ can! | TEO.Đắc_ý_nhếch_mép | Tèo nhìn cái bảng. Tèo nhìn bốn mươi cái khăn khô. Mắt Tèo sáng lên. "*Cùng lau đi! Cho nhanh!*" !!CÙNG LAU ĐI!
+ rong! | COM.cuoi.Lau_bàn@-.9 TEO.cuoi.Lau_bàn@-.35,-.2 DUY.so.Lau_bàn@.25 BONG.cuoi.Lau_bàn@.85,-.2 *20 | Xoẹt xoẹt xoẹt xoẹt! Bốn mươi cái khăn. Bụi phấn của cả một tuần, năm môn học, *ba bài kiểm tra*, bay lên cùng một lúc! ~BAT-046@.2 ~BAT-046@1.2
+BBC-001 rong! nghieng=0>8 | BONG.so.Dang_tay_che_chắn@-.6 COM.so.Dang_tay_che_chắn@0,-.3 =458@.7,-.1*1.1^lo^xoay=2^tinh *22 | *BÃO!* Bàn ghế trôi. Sách vở bay. Bạn Tuyết bay ngang qua quạt trần, vẫn giơ tay phát biểu. ~BAT-155@.2:0 !!BÃO TUYẾT!
+ trung! | MIT.khoc.Run_cầm_cập@-.35 BONG.so.Dang_tay_che_chắn@.35 | Tuyết ngập tới ghế, rồi tới bàn. Cửa lớp *bị lấp mất rồi*! Mít run cầm cập, mũi đỏ như quả cà chua. Trong này âm năm độ!
+ can | TEO.khoc | Tèo mếu máo: "Tớ chỉ muốn *nghỉ học một hôm* thôi mà..."
+# nghi
+ trung | =458@.35,-.1*1.1^tinh DUY.so.Gọi_loa_tay@-.4 | Duy bắc tay lên miệng gọi: "Thầy ơi! Mở cửa cho em!" Tiếng gọi vừa ra khỏi miệng đã *đóng thành cục đá*, rơi cộp xuống bàn. Bạn Tuyết nhặt lên hộ.
+BBC-001 can | BONG.suy | Càng phủi càng bay. Càng quạt càng bão. Cái thứ nhẹ hều này, *nó sợ cái gì nhỉ*? Ở nhà, trước khi quét sân, bà nội làm gì ấy nhỉ?
+ can | BONG.long.gio | Bà *vẩy nước*! Khăn ướt! Bụi gặp nước là nó nằm im! !!KHĂN ƯỚT!
+# giai
+BBC-001 trung | BONG.vui.dua@-.4 COM.vui.gio@.4 =117@0,-.1*1.1 | Nhưng nước đâu? Bình nước uống thì đóng đá rồi. Cốm nhìn quanh, rồi *ôm lấy cái bình*. Tớ ôm Cốm. Mít ôm tớ.
+ rong | COM.long.om@-.9 BONG.long.om@-.45,-.2 MIT.long.om@0 DUY.long.om@.45,-.2 TEO.long.om@.9 | Bốn mươi đứa ôm nhau thành một cục, cái bình ở giữa. Ấm lên từng tí. *Tách. Tách. Róc rách.* ~BAT-061@4 ~BAT-061@4.8 ~BAT-078@5.5
+ trung | BONG.hao.Lau_bàn@-.35 =459@.45,.1*1.2^tinh | Tớ nhúng khăn, vắt khô, lau từ trên xuống dưới, *chậm thôi, một chiều*. Không một hạt nào bay lên. Tuyết ngừng rơi. ~BAT-184@6
+ trung | THAY.ha.giat@.4 TEO.nguong.Quét_nhà@-.4 | Cửa mở. Thầy Nghiêm đứng đó, tay còn cầm điện thoại. Bảng xanh bóng. Sàn ướt nhẹp. Bốn mươi đứa *môi tím mà mặt tươi roi rói*.
+ can | THAY.long | Thầy nhìn đống tuyết ngoài cửa sổ, nhìn cái khăn ướt, rồi nói: "Hai chục năm nay thầy ho. *Giá mà có đứa nói với thầy sớm hơn.*"
+# lat
+BBC-007 trung | HT.hao.gio@.4 THAY.vui.gat@-.4 | Hôm sau, đoàn kiểm tra khen lớp tớ sạch nhất trường. Thầy hiệu trưởng nói nhỏ với thầy Nghiêm: "Này... *tháng năm nóng lắm, cho tôi mượn cái khăn khô*."
+# ket
+BBC-004 trung | =458@.4,-.1*1.2^tinh TEO.cuoi.vay@-.4 | Còn bạn Tuyết thì sao? Bạn ấy chuyển sang ngồi *trong tủ kem căng tin*. Ngày nào cũng điểm danh đủ. "Có mặt!" ~BAT-048@7
+# chao
+BBC-001 can | BONG.cuoi.vay | Tới lượt bạn trực nhật thì nhớ nhé: *khăn ẩm, lau chậm, từ trên xuống*. Phổi của thầy cô cảm ơn bạn! Bông chào bạn!

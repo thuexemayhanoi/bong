@@ -1,0 +1,48 @@
+tieude: Nếu Tiếng Việt Mất Hết Dấu Thì Sao? | Bông Đại Tỷ
+tap: 151
+do: BONG=035
+mota: Sáng ra, năm anh em dấu sắc, huyền, hỏi, ngã, nặng bỏ đi chơi. Tiếng Việt mất hết dấu! "Bán gà" hay "bàn ga"? "Mẹ" hay "me"? Cả phố nói một đằng, hiểu một nẻo.
+tukhoa: nếu thì, tiếng Việt, dấu thanh, sắc huyền hỏi ngã nặng, tiếng Việt không dấu, học Tiếng Việt, câu đố vui
+ghim: Viết thử một câu không dấu xem ai đoán được nào? ✍️
+bia: MẤT HẾT DẤU!/BAN GA?
+bia_canh: 1
+# mo
+BBC-023 trung | =461@.1,-.3*1.4^tinh | Đố bạn đọc được cái biển này đấy! Bán gà? Bàn ga? Hay là... *bán ga*? Có ba người đang cãi nhau trong đó. ~BAT-062@7 !!ĐỌC LÀ GÌ?
+ can | BONG.nguong.gio | Tưởng tượng thôi nhé: nếu một sáng thức dậy, tiếng Việt của mình *mất sạch dấu* thì sao?
+BBC-003 trung | =460@0,.0*1.6^tinh | Đây, thủ phạm. Năm anh em: sắc, huyền, hỏi, ngã, nặng. Làm việc cả nghìn năm, không ai cho nghỉ. Hôm nay các cậu ấy *rủ nhau đi chơi*.
+ trung | BONG.vui.chi@-.4 =460@.35,-.3*.8^tinh | Tính cả lúc không dấu là *sáu thanh*. Cùng một chữ "ma" thôi mà đọc ra sáu chuyện: ma, má, mà, mả, mã, mạ. Bỏ dấu đi thì... toàn ma! !!SÁU THANH!
+# vd
+BBC-015 trung | ME.vui.nghieng@.4 BONG.ha.giat@-.4 | Sáng ra, tớ chào mẹ. Miệng tớ mở ra, dấu nặng không có nhà. Tớ gọi: "*Me ơi!*" Mẹ quay lại, nhìn vào rổ me: "Con ăn chua sớm thế?"
+ trung | BO.hao.gio@-.4 ME.nghi.hong@.4 | Bố xin mẹ: "Em ơi, anh muốn ăn *pho*." Mẹ nghĩ mãi: phở, hay là *phô mai*? Mẹ cho cả hai vào một bát.
+BBC-026 trung | N22.roi.gai@.4 COM.roi@-.4 | Ở quán, Cốm gọi "một bát pho bo". Bác bán hàng đứng hình. Phở bò? Phở bỏ? *Hay là... bác bỏ?* Bác không bỏ. Bác bán hai chục năm rồi.
+BBC-001 trung | THAY.nghi.gio@.4 TEO.hao.gio@-.4 | Vào lớp, thầy điểm danh. "Teo!" Tèo tủi thân lắm: "Thưa thây, em *có teo đâu ạ*, em ăn ba bát cơm mà."
+# rac
+BBC-129 trung! | N117.roi.gai@.4 =461@-.4,-.3*1 | Ngoài phố thì loạn. Biển "Cam đo xe" ở đây là cấm đỗ xe, hay *cam đo bằng xe*? Có chú chở một xe cam tới thật. ~BAT-181@6
+BBC-048@-.9,0,0 trung | N30.ha.dua@.4 ME.Đơ_cứng@-.4 | Mẹ nhắn đặt "ba con ga". Chú giao hàng tới, mồ hôi nhễ nhại, sau lưng là *ba cái ga trải giường*. Bọc hình con gà.
+BBC-070 trung | N72.gian.hong@.4 BO.so.lui@-.4 | Bố viết cho sếp: "Em xin nghi." Sếp đọc xong hỏi: "Anh *nghi* ai?" Bố bảo không, em xin nghỉ. Sếp càng nghi.
+BBC-014 trung | ONG.gian.chi@.4 BA.gian.hong@-.4 | Ông khen món canh của bà: "Canh bà nâu ngon qua!" Bà quay lại: "Canh tôi... *nâu* á?" Bà đậy vung lại, không cho ông ăn nữa.
+BBC-008 trung | DUY.meu.Đếm_ngón_tay@-.4 TEO.roi@.4 | Duy bày cách chữa: không có dấu thì mình *làm động tác thay dấu*. Sắc thì giơ tay lên. Huyền thì hạ tay xuống. Nặng thì giậm chân.
+ rong | COM.cuoi.gio@-.95 TEO.cuoi.nhao@-.45,-.3 DUY.vui.cui@.05 MIT.cuoi.lac@.5,-.3 N148.cuoi.Múa_nhịp_đơn@.95 | Hỏi thì xoay cổ. Ngã thì lắc hông. Thế là cả phố vừa nói vừa múa. Gọi bát phở thôi mà *như đi thi thể dục nhịp điệu*. ~NBG-053@.2:-9
+BBC-023 trung | BI.gian.nhao@-.4 N96.ha.giat@.4 | Khổ nỗi Bi chỉ nhớ mỗi dấu nặng. Câu nào Bi cũng giậm chân: "*Chạu chạo bạ ạ!*" Bà Bảy tưởng Bi đang cáu với cái ngõ. ~BAT-031@4
+# nguy
+BBC-104 trung | THAY.vui.gio@.4 BONG.so@-.4 | Chiều nay lại có hội thi ngâm thơ thành phố. Tớ đại diện trường. Bài thơ về mẹ. *Mà tớ không có lấy một cái dấu nào.* !!THI NGÂM THƠ!
+BBC-053 rong | BONG.so.gio@0 N101.nghi@.8,-.3 *35 | Tớ bước ra sân khấu. Tớ mở miệng. Lời ra phẳng lì như cái bàn là, không lên không xuống. *Nghe như tổng đài báo hết tiền.* ~BAT-052@.3
+ can | N101.nghi | Ban giám khảo nghiêng đầu, nghiêng nữa. Một người ngủ gật. Một người ghi vào giấy: "*Thí sinh đọc danh bạ?*"
+BBC-006 can | BONG.khoc | Tớ chạy vào cánh gà. Bài thơ mẹ đọc cho tớ từ bé, nghe như ru. Mất dấu rồi... *nó chẳng còn là lời ru nữa*.
+# buon
+BBC-006 can | BONG.long | Giờ tớ mới biết. Tiếng Việt mình nói câu nào cũng *đang hát* mà tớ không để ý.
+# nghi
+BBC-006 can | BONG.suy | Phải gọi các dấu về thôi! Nhưng gọi thế nào? Quát thì các cậu ấy đi luôn. Nghìn năm làm không công rồi còn gì. Hay là... *mời các cậu ấy nghe thử*?
+ can | BONG.long.gio | Có một thứ mà thiếu dấu nào là hỏng dấu ấy. *Lời ru của bà ngoại!* !!LỜI RU!
+# giai
+BBC-019 trung | BAN.vui.nghieng@.4 BONG.long.Ngồi_bệt_ôm_gối@-.4 | Tớ gọi cho bà ngoại. Bà không hỏi gì cả, bà ầu ơ luôn. Tiếng bà lên, tiếng bà xuống, *đong đưa như cái võng*. ~BAT-166@.3:-6
+BBC-023 trung | =460@0,.1*1.4^nhay^tinh | Ở quán trà đá đầu ngõ, năm anh em đang ngồi. Dấu huyền nghe thấy trước. Cậu ấy sụt sịt: "*À... ơi... là chỗ của tớ mà.*" ~BAT-184@5
+BBC-053 rong | =460@.5,.1*1.3^nhay^tinh BONG.vui.gio@-.4 *35 | Dấu sắc nhảy lên, dấu nặng lăn theo, dấu ngã vừa chạy vừa uốn éo. Hụp! Về đủ. Tớ hít một hơi: "*Mẹ là...*" !!VỀ ĐỦ RỒI!
+ trung | BONG.long.gio@-.4 ME.Xúc_động_mím_môi@.45 | Câu thơ bay lên, rồi hạ xuống, rồi ngân ra. Dưới hàng ghế, mẹ tớ lấy tay áo chấm mắt. *Mẹ có nghe thấy "me" đâu. Mẹ nghe thấy "mẹ".* ~BAT-072@7
+ can | N101.long | Ban giám khảo tỉnh hẳn. Người viết "danh bạ" gạch đi, viết lại. *Chữ mới có đủ cả năm dấu.*
+# lat
+BBC-014 trung | =460@.35,.0*1^tinh BO.vui.cui@-.45 | Nhà tớ ký hợp đồng mới: từ nay mỗi dấu được nghỉ một ngày. Thứ hai dấu sắc nghỉ. Sáng đó nhà tớ ăn "banh mì". *Vẫn giòn như thường.*
+# ket
+BBC-015 trung | BI.hao.gio@-.4 ME.nghi.hong@.4 | Bi khôn nhất nhà. Bi chờ đúng hôm dấu hỏi nghỉ mới xin mẹ: "Mẹ ơi, con ăn *ca kem* nhé?" Mẹ tưởng một ca. Bi bảo: "Dạ không. *Cả kem.*"
+# chao
+BBC-023 can | BONG.cuoi.vay | Viết cho người mình thương, bạn nhớ *bỏ dấu cho đủ* nhé. Nhất là chữ "mẹ". Bông chào bạn!

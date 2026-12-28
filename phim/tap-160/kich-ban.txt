@@ -1,0 +1,47 @@
+tieude: Nói "Khắc Nhập", Cả Phố Dính Thành Dây! | Bông Đại Tỷ
+tap: 160
+do: BONG=101
+mota: Bi bắt chước truyện Cây tre trăm đốt, hô "khắc nhập, khắc nhập"! Thế là mọi thứ gần nhau dính lại thành một chuỗi: bố dính mẹ, mẹ dính nồi, nồi dính bác Ba... Muốn gỡ ra phải nhớ đúng thứ tự!
+tukhoa: cây tre trăm đốt, khắc nhập khắc xuất, truyện cổ tích Việt Nam, cổ tích bị lỗi, chuyện hài
+ghim: Nếu bị dính với một người cả ngày, bạn chọn dính với ai? 🎋
+bia: KHẮC NHẬP!/DÍNH CẢ PHỐ!
+bia_canh: 1
+# mo
+PX-1 rong | BO.ha.Bám_víu_trên_dốc@-1 ME.ha@-.6,-.1 N75.ha@-.2 N22.ha@.2,-.1 COM.ha@.6 N117.gian@1,-.1 | Đây không phải người ta xếp hàng mua xôi. Đây là bố tớ, *dính* mẹ tớ, dính bác Ba, dính bác bán phở, dính cả phố! ~BAT-035@.3 !!DÍNH HẾT!
+ can | BONG.so.Dang_tay_che_chắn | Đừng lại gần! Đứng nguyên đó! *Chạm vào là thành toa tiếp theo đấy.*
+# vd
+BBC-097 trung | ONG.vui.gio@.4 BI.long.Ngồi_bệt_ôm_gối@-.4 | Tối qua, ông nội kể chuyện Cây tre trăm đốt. Anh Khoai hô "khắc nhập", *một trăm đốt tre tự nối vào nhau*. Bi há miệng nghe, quên cả nhai.
+BBC-020 trung | BI.hao.gio@-.4 =474@.4,-.3*1.1^tinh | Sáng ra, Bi tìm thấy một cây tre lạ cuối vườn. Nó có mắt. Nó hỏi Bi: "*Biết câu thần chú không?*" Bi hét luôn.
+ trung! | BI.cuoi.Gọi_loa_tay@-.4 %9@.3,.1*1.4 %10@.55,.1*1.2 | "*KHẮC NHẬP! KHẮC NHẬP!*" Chụt. Con gà mái dính vào con gà con. Gà con dính vào cái chổi. ~BAT-035@.4 ~BAT-035@4
+# rac
+BBC-015 trung! | BO.ha.keo@-.35 ME.ha.keo@.3 =072@.75,.1*1.2 | Trong bếp, bố đang với tay lấy thìa. Chụt. *Bố dính mẹ. Mẹ dính nồi canh.* Nồi canh đang nóng. Cả ba cùng nhảy lên.
+BBC-048@-.9,0,0 trung! | N75.vui.Gõ_cửa@.4 BO.so.Xua_tay_từ_chối@-.4 | Bác Ba gõ cửa sang trả cái thang. Bố kêu: "Bác đừng vào!" Bác vào. *Chụt.* Cái thang cũng dính. ~BAT-035@5
+BBC-023 rong | BO.meu.di@-.95 ME.meu.di@-.5,-.1 N75.meu.di@-.05 N30.ha.di@.4,-.1 N96.gian.di@.9 | Bốn người đi đâu cũng phải đi cùng nhau. Muốn rẽ phải, *phải họp*. Bà Bảy đi qua, dừng lại hỏi thăm. Bà Bảy cũng thành toa thứ sáu.
+BBC-022 trung | N96.vui.nghieng@.4 N75.chan@-.4 | Mà dính với bà Bảy thì khổ một kiểu. Bà kể chuyện hồi trẻ. Bác Ba đứng ngay bên cạnh, *không chạy đi đâu được*. Bác nghe hết ba tập.
+BBC-026 trung | N22.ha.Dang_tay_che_chắn@.4 N42.meu.Ăn_bằng_đũa@-.4 | Họ kéo nhau đi ăn phở cho đỡ buồn. Một bát phở, sáu cái mồm, *sợi bánh chạy qua tất cả*. Bác bán phở bưng thêm nước. Chụt.
+BBC-070 trung | N72.nghi.hong@.4 BO.nguong.gai@-.4 | Bố gọi cho sếp: "Em xin nghỉ, em bận... *gắn bó với gia đình*." Sếp cảm động quá, tới tận nhà thăm. Chụt.
+BBC-004 trung | TEO.ha.giat@-.4 COM.ha.giat@.35 | Bi vào trường. Bi lại hô để khoe. Bàn dính ghế, ghế dính Tèo, Tèo dính Cốm. *Cốm đang nhảy dây.* Cả dãy bàn nhảy theo. ~BAT-157@5
+BBC-008 trung! | THAY.ha.Đá_cầu@.4 DUY.ha.giat@-.4 | Thầy Nghiêm ra gỡ hộ. Chụt. Thầy dính vào Duy, Duy dính vào quả cầu. Thầy đá một cái, *Duy bay theo một đoạn*. Duy bảo nhìn từ trên cao cũng đẹp.
+# nguy
+PX-1 rong! | BO.so.Chạy@-1 ME.so.Chạy@-.6,-.2 N75.so.Chạy@-.2 N72.so.Chạy@.2,-.2 N22.so.Chạy@.6 N117.so.Chạy@1,-.2 *21 | Đoàn người dài năm mươi tư toa. Người đầu tiên vấp hòn sỏi. Và cả đoàn *đổ dốc như tàu hỏa mất phanh*! ~BAT-144@.2:0 !!MẤT PHANH!
+BBC-129 trung! | N124.ha.coi@.4 =247@-.4,-.4*1.1 | Trước mặt là ngã tư. Đèn đỏ. Xe buýt đang tới. Mà *ai cũng hét, không ai lái*! ~BAT-181@.2
+ can! | BI.khoc | Bi hét hết cỡ: "*KHẮC XUẤT! KHẮC XUẤT!*" Không ăn thua. Cây tre lắc đầu: "Hô chung chung thế thì *ai xuất ai ở*?"
+BBC-020 trung | =474@.4,-.3*1.1^tinh BONG.so.keo@-.4 | Tớ chạy về túm lấy cây tre. Nó bảo: "Nối thế nào thì gỡ thế ấy. *Ai vào sau, ra trước.* Mà phải gọi đúng tên người ta."
+# nghi
+PX-1 can | BONG.suy.Đếm_ngón_tay | Năm mươi tư người. Ai vào sau cùng nhỉ? Bác tổ trưởng... trước đó là sếp... Khoan, còn chú ở toa mười bảy kia, *chú ấy tên gì*?
+ trung | DUY.nghi.nghieng@.4 BONG.roi.gai@-.4 | Duy hỏi: "Thế gọi là 'chú áo xanh' được không?" Tớ thử: "Khắc xuất, chú áo xanh!" *Cả bảy chú áo xanh cùng quay lại nhìn.* Không ai rời ra cả.
+ can | BONG.long | Chú ấy đi qua ngõ nhà tớ mỗi sáng, năm năm nay rồi. *Mà tớ không biết tên.*
+# giai
+PX-1 trung | BONG.vui.cui@-.4 N40.long.nghieng@.4 | Tớ chạy dọc theo đoàn tàu, vừa chạy vừa hỏi: "Cháu xin lỗi, *chú tên là gì ạ*?" "Chú tên Hòa." "Khắc xuất, chú Hòa!" *Tách!* ~BAT-036@6.5
+ rong! | N117.cuoi.lui@.9 N40.cuoi.lui@.4,-.2 N72.cuoi.lui@-.1 BONG.vui.Chạy@-.7 *21 | Khắc xuất, bác Lộc! Khắc xuất, cô Lụa! Khắc xuất, bác Ba! *Tách, tách, tách!* Từng toa một, nhẹ dần, chậm dần. ~BAT-036@1.5 ~BAT-036@3 ~BAT-036@4.4
+BBC-129 trung! | =247@.3,-.6*1.2 BO.so.Dang_tay_che_chắn@-.35 | Còn hai mét. Còn một mét. Còn *toa cuối*. Xe buýt phanh kít. Đoàn tàu dừng lại... vừa đúng chỗ vạch đi bộ. ~BAT-183@4
+ trung | BO.Nhẹ_nhõm_thở_phào@-.3 ME.Nhẹ_nhõm_thở_phào@.25 BONG.vui.gio@-.85,.1 | Chỉ còn bố với mẹ. Tớ giơ tay: "Khắc xu..." Bố nói nhanh: "Khoan. *Để thêm năm phút nữa đi con.*" ~BAT-184@6
+ can | ME.nguong.che | Mẹ đỏ mặt. Hai bố mẹ cứ thế đi về, *dính một bàn tay*, đi chậm ơi là chậm, vòng cả qua bờ hồ.
+PX-1 can | BONG.hao | Còn tớ thì từ hôm đó, thuộc tên cả phố. *Năm mươi tư cái tên.* Đi học ngày nào cũng mỏi tay vì vẫy.
+ trung | N40.vui.vay@.4 BONG.vui.vay@-.4 | Sáng nay chú Hòa đi ngang, dừng xe lại: "Bông đi học à cháu?" *Hóa ra chú cũng nhớ tên tớ.* Tự nhiên cái ngõ thấy ngắn hẳn lại.
+# lat
+BBC-097 trung | ONG.hao.gio@.4 BA.nghi.hong@-.4 | Tối, ông nội muốn kể chuyện tiếp. Ông vừa mở miệng: "Khắc..." Cả nhà *đứng im như tượng*, tay giơ giữa chừng. Ông ngơ ngác: "...Khắc sâu lời ông dặn này."
+# ket
+BBC-017 trung! | BI.hao.Thì_thầm@-.35 =101@.45,.1*1.6 | Đêm, Bi thì thầm một mình với cái đùi gà: "Khắc nhập." Chụt. *Dính vào má.* "Chị ơi... thứ này thì gọi tên là gì hả chị?" ~BAT-035@5
+# chao
+PX-1 can | BONG.cuoi.vay | Bạn có biết tên bác bảo vệ, cô bán xôi gần nhà mình không? *Mai hỏi thử nhé!* Bông chào bạn! Khắc xuất!
