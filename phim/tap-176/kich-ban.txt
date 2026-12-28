@@ -1,0 +1,45 @@
+tieude: Nếu Cả Nhà Ngủ Đông Như Gấu Thì Sao? | Bông Đại Tỷ
+tap: 176
+do: BONG=003
+mota: Gấu ngủ đông có thể hơn 100 ngày không ăn, không uống, không đi vệ sinh. Nếu cả nhà Bông cũng ngủ đông thì sao? Ăn cho béo, trùm chăn, hẹn nhau mùa xuân dậy. Nhưng mà bài tập thì đâu có ngủ!
+tukhoa: nếu thì, gấu ngủ đông, vì sao gấu ngủ đông, mùa đông, ngủ nướng, khoa học vui, động vật
+ghim: Nếu được ngủ 100 ngày, bạn đặt báo thức hôm nào? 🐻💤
+bia: NGỦ ĐÔNG/100 NGÀY!
+bia_canh: 1
+# mo
+BBC-016 trung | =502@0,-.1*1.4^tinh | Suỵt. Đừng đánh thức bố tớ. Bố ngủ từ hôm qua. Hôm qua là... *ngày hai mươi mốt tháng mười hai*. Còn hôm nay thì là tháng tư. ~BAT-205@.2:-4 !!NGỦ 100 NGÀY!
+ can | BONG.Ngái_ngủ.gio | Tưởng tượng thôi nhé, bạn đừng bắt chước. Nhưng nếu người ta cũng *ngủ đông như gấu* thì sướng hay khổ?
+BBC-003 trung | =503@.4,-.2*1.2^tinh BONG.vui.chi@-.4 | Gấu giỏi lắm! Nó ngủ đông có khi hơn một trăm ngày, *không ăn, không uống, không đi vệ sinh*. Sống nhờ lớp mỡ tích từ mùa thu. !!CHUYỆN CÓ THẬT!
+# vd
+BBC-049 trung | BO.hao.Ăn_bằng_đũa@-.4 =488@.45,-.3*1.1^tinh | Vậy thì phải ăn cho béo đã! Mùa thu ấy, nhà tớ ăn sáng ba lần. Bố bảo: "*Anh đang làm khoa học.*" Bố làm khoa học tới miếng thứ mười chín.
+BBC-014 trung | ME.vui.dua@-.4 ONG.cuoi.ngoi@.4 | Mẹ khâu bảy cái chăn thành một. Ông nội cất răng vào tủ, dán nhãn: "*Mở khi trời ấm.*" Bà nội muối sẵn hai vại dưa để dậy là có cái ăn.
+BBC-048@-.9,0,0 trung | BONG.vui.vay@-.4 N30.nghi.gai@.4 | Tớ treo biển trước cửa: "Đang ngủ đông. *Xin gọi lại tháng tư.*" Chú giao hàng đọc xong, đứng nghĩ rất lâu về cuộc đời mình.
+BBC-016 rong toi=.3 | BO:ngu.Ngái_ngủ.Ngáp_vươn_vai@-.9 ME:ngu.Ngái_ngủ@-.4,-.3 BONG:ngu.Ngái_ngủ.Ngáp_vươn_vai@.1 BI:ngu.Ngái_ngủ@.5,-.3 ONG:ngu.Ngái_ngủ@.95 | Đêm đông chí. Cả nhà đánh răng thật kỹ, đánh hẳn một trăm phần. Rồi chui vào một đống chăn. "*Chúc cả nhà mùa xuân vui vẻ!*" Tạch. ~BAT-103@4:-8
+# rac
+BBC-016 trung toi=.45 | =502@-.35,-.1*1.1^tinh =502@.4,-.4*1^tinh | Tháng thứ nhất: khò khò. Tháng thứ hai: khò khò, thêm tiếng ông nội. Ngoài kia Tết đến rồi Tết đi, *pháo hoa nổ mà không ai mở mắt*. ~BAT-205@.3:-6
+BBC-014 trung toi=.35 | %1@0,.1*1.8 | Riêng Mướp thì không ngủ đông. Mướp vốn ngủ quanh năm rồi. Tự nhiên cả nhà ngủ hết, *không ai xúc cát, không ai đổ hạt*. Mướp bắt đầu suy nghĩ.
+BBC-023 trung | N117.nghi.Gõ_cửa@.4 N75.nghi.nghieng@-.4 | Hàng xóm sang gõ cửa hỏi thăm. Không ai trả lời, chỉ thấy cả căn nhà *phập phồng thở*. Bác Ba áp tai vào tường, nghe một lúc rồi... ngủ luôn ở đó.
+BBC-015 trung | %1@-.3,.1*1.6 =338@.45,-.4*1.1^tinh | Ngày thứ mười một, nó tự mở được tủ lạnh. Ngày thứ hai mươi, *nó biết dùng nồi cơm điện*. Ngày thứ năm mươi, nó mời bạn tới ăn tối.
+BBC-014 rong | %1@0,.1*1.5 %2@-.7,-.1*1.3 %9@.6,.1*1.3 %11@1,-.3*1.2 | Ban quản lý mới của nhà tớ gồm có: Mướp, Tương, gà mái, và một con cáo *không ai biết là của ai*. Họ giữ nhà sạch lắm.
+# nguy
+BBC-018 trung | =349@.4,-.6*1.2^tinh BONG:ngu.Ngái_ngủ.Ngáp_vươn_vai@-.4 | Rồi mùa xuân tới. Nắng chui qua khe cửa, chọc vào mũi tớ. Tớ dậy, vươn vai, xương kêu rắc rắc. *Ngủ đã quá!* ~BAT-117@5
+BBC-048@-.9,0,0 trung! | BONG:ngu.ha.lui@-.4 =517@.42,-.2*1.2^run^tinh | Tớ mở cửa. *Ào!* Một trăm lẻ ba ngày thư từ đổ ập vào người. Hóa đơn điện, hóa đơn nước, và sáu mươi tờ quảng cáo dạy ngủ ngon. ~BAT-044@1.5 !!THƯ LỞ!
+BBC-016 trung | BO:ngu.ha.giat@-.4 =419@.4,-.4*1.2^tinh | Cái cây cảnh trên bàn mọc xuyên trần. Tóc bố *dài tới thắt lưng*. Móng chân ông nội thì thôi, tớ không tả. ~BAT-147@4
+BBC-001 trung! | THAY.nghi.dua@.4 BONG:ngu.Đơ_cứng@-.4 =430@0,-.7*1.1^tinh | Nhưng đáng sợ nhất là thứ thầy Nghiêm mang tới. Thầy đặt xuống bàn, *rầm*. "Bài tập của em. Cả một mùa. Thầy *không ngủ đông* em ạ." ~BAT-032@3
+ can! | BONG:ngu.khoc | Hai trăm mười một bài Toán. Bốn mươi bài Văn, trong đó có đề: "*Hãy kể lại một ngày Tết đáng nhớ của em.*"
+# buon
+BBC-004 trung | COM.vui.vay@.4 BONG:ngu.meu@-.4 | Ra sân trường, Cốm cao hơn tớ rồi. Cốm kể sinh nhật Cốm vui lắm, có bánh kem ba tầng. Cốm bảo: "*Tớ có để phần cậu một miếng. Mà nó mốc mất rồi.*"
+# nghi
+BBC-004 can | BONG:ngu.long | Tự nhiên tớ thấy tiếc. Không phải tiếc cái bánh. *Tớ tiếc cả mùa đông có tớ trong đó.*
+BBC-014 can | BONG:ngu.suy.gio | Gấu ngủ vì mùa đông ngoài rừng *không có gì ăn*. Còn mùa đông nhà mình thì có ngô nướng, có chăn, có Cốm... Vậy sao phải ngủ cho hết? !!NGÔ NƯỚNG!
+# giai
+BBC-114 rong | BONG.cuoi.ngoi@-.9 COM.cuoi.ngoi@-.45,-.3 DUY.cuoi.ngoi@.1 TEO.cuoi.ngoi@.5,-.3 BI.cuoi.nhao@.95 | Thôi, quay lại mùa đông nào! Tụi tớ ngồi quanh bếp, nướng ngô, *thổi phù phù vào tay nhau*. Lạnh thế này mới thấy ấm chứ. ~BAT-167@.3:-8
+BBC-092 trung | ME.vui.cat@-.4 BO.cuoi.gio@.4 | Mẹ được đi chợ hoa. Bố được đứng dưới mưa phùn mà than lạnh. *Ông nội được mắng cả nhà vì quên khép cửa.* Thiếu cái nào cũng tiếc.
+BBC-016 trung toi=.4 | BONG:ngu.vui.Trùm_chăn@-.3 BI:ngu.vui.Trùm_chăn@.35 | Còn ngủ thì... tối ngủ. Mỗi tối một tí, *đủ tám, chín tiếng*. Cộng lại cả mùa đông cũng được khối ngày rồi còn gì.
+ can toi=.35 | BONG:ngu.long | Gấu ngủ một giấc dài. Mình ngủ nhiều giấc ngắn, *giữa hai giấc là cả một ngày để chơi*.
+# lat
+BBC-014 trung | %1@-.35,.1*1.7 ME.ha.nghieng@.4 | Chỉ có Mướp là không vui. Nó quen làm chủ nhà rồi. Sáng nào nó cũng nhìn đồng hồ, nhìn mẹ, như muốn hỏi: "*Bao giờ các người ngủ lại?*" ~BAT-080@7
+# ket
+BBC-017 trung! | BI:ngu.hao.Trùm_chăn@-.3 ME.gian.hong@.4 | Sáng thứ hai, bảy giờ, trời mưa. Bi trùm chăn kín đầu, thò ra tấm biển viết bằng bút màu: "*Gấu đang ngủ. Có gì gọi mẹ gấu.*"
+# chao
+BBC-016 can | BONG:ngu.cuoi.vay | Tối nay bạn ngủ đủ giấc nhé. *Một giấc của người thôi, đừng của gấu!* Bông chào bạn!

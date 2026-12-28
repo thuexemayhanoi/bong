@@ -1,0 +1,46 @@
+tieude: Cây Gạo Trường Tớ Bị Trừ Điểm Thi Đua! | Bông Đại Tỷ
+tap: 180
+do: BONG=002
+mota: Sổ cờ đỏ trường Bông chấm điểm tất tần tật, cả cái cây! Cây gạo rụng lá: trừ 5. Rụng hoa: trừ 10. Chim đậu ồn ào: trừ 3. Cây gạo buồn quá, quyết định... không nở hoa nữa.
+tukhoa: cây gạo, hoa gạo tháng ba, cờ đỏ, điểm thi đua, trường học, mùa hoa gạo, chuyện học đường
+ghim: Trường bạn có cây gì to nhất? 🌺
+bia: CÂY GẠO/BỊ TRỪ ĐIỂM!
+bia_canh: 1
+# mo
+BBC-004 trung | =510@0,-.1*1.5^tinh | "Cây gạo, góc sân. Rụng lá: *trừ năm điểm*. Rụng hoa: trừ mười điểm. Đứng lệch hàng: trừ hai." Bạn không nghe nhầm. *Cái cây vừa bị ghi sổ.* ~BAT-216@4 !!GHI SỔ CÁI CÂY?!
+ can | BONG.nguong.gio | Người ghi sổ là bạn lớp trưởng. Còn cái sổ thì... *ai mở ra là nó tự đọc tội*.
+# vd
+BBC-007 trung | N148.hao.gio@.4 HT.vui.dua@-.4 | Đầu tháng ba, trường tớ nhận cái sổ cờ đỏ mới. Thầy hiệu trưởng dặn: "Sổ này công bằng tuyệt đối. *Chấm tất cả những gì có trong sân trường.*"
+BBC-004 trung | N148.nghi.viet@0 | Lớp trưởng mở sổ. Ngày đầu thì bình thường: bạn Tèo quên khăn, trừ hai. Bạn Duy đi học sớm, cộng một. *Rồi nó bắt đầu nhìn quanh.*
+BBC-004 trung! | N102.ha@.4,-.2 =510@-.4,-.1*1.1^tinh | "Bác trống trường: đánh chậm ba giây. *Trừ một.*" Bác trống há hốc mồm. Bác đánh ở đây từ hồi thầy hiệu trưởng còn quàng khăn. ~BAT-159@5
+# rac
+BBC-004 trung | %14@-.4,.1*1.5 %6@.1,-.1*1.3 =510@.6,-.3*1^tinh | "Đàn bồ câu: không mặc đồng phục. *Trừ ba.*" "Con chim sẻ: nói chuyện riêng. Trừ hai." Con chim sẻ quay sang con bên cạnh, lại bị trừ nữa.
+BBC-068 trung | N70.gian.hong@.4 =510@-.4,-.1*1^tinh | "Nồi canh căng tin: sôi không xin phép. Trừ bốn." Cô căng tin cầm cái muôi, hỏi cái sổ có muốn *bị nấu lên không*.
+BBC-009 trung | TEO.meu.Đếm_ngón_tay@-.4 COM.roi@.4 | "Cái bóng của bạn Tèo: *đi sau chủ nửa bước. Trừ một.*" Tèo bị trừ hai lần, một lần cho Tèo, một lần cho cái bóng.
+BBC-066 trung | HT.nguong.gai@.4 =510@-.4,-.1*1^tinh | "Thầy hiệu trưởng: phát biểu dài mười hai phút. *Trừ mười hai.*" Thầy định cãi. Cái sổ ghi thêm: "Cãi. Trừ một." Thầy ngồi xuống, uống nước.
+BBC-004 rong | COM.so.Đi_rón_rén@-.9 DUY.so.Đi_rón_rén@-.4,-.3 BONG.so.Đi_rón_rén@.1 MIT.so.Đi_rón_rén@.55,-.3 BV.so.Đi_rón_rén@1 | Cả trường đi rón rén. Thở cũng khẽ. Gió *thổi qua cổng, thấy sổ, vòng lối khác*. Sân sạch bong, thẳng tắp, và im như tờ. ~BAT-098@.2:-8
+BBC-004 trung | =509@.3,-.6*1.4^tinh N148.nghi.nghieng@-.6 | Rồi tới cây gạo. Cây gạo già nhất trường. Tháng ba nào cây cũng nở đỏ rực, *hoa rụng lộp bộp khắp sân*. Cái sổ reo lên: "Trừ! Trừ! Trừ!"
+ can | =509@0,-.9*1.7^run^tinh | Âm một trăm hai mươi điểm. *Đứng bét toàn trường.* Cây gạo đọc bảng thi đua. Cây không nói gì cả. ~BAT-182@5
+# nguy
+BBC-004 trung! | BONG.ha.nghieng@-.5 =375@.35,-.6*1.3^tinh | Sáng hôm sau tới trường, tớ đứng sững. Trên cây gạo, *không còn một bông hoa nào*. Hoa cụp lại hết, giấu vào trong cành. !!HOA ĐÂU RỒI?
+ trung | THAY.long.nghieng@.4 COM.meu@-.4 | Thầy Nghiêm chạm vào thân cây: "Nó đang nhịn. *Nhịn nở.*" Cốm hỏi: "Nhịn mãi thì sao ạ?" Thầy không trả lời.
+BBC-004 trung! | MIT.khoc.nhat@-.4 BV.long@.4 | Bác bảo vệ kể: cành trên cao đã bắt đầu khô. Đàn sáo mọi năm về hút mật, *năm nay bay vòng vòng rồi đi mất*. ~BAT-083@5:-6
+ can | BONG.gian.Đấm_ngực_tự_hào | Không được! Tớ giật lấy cái sổ: "Cây gạo có tội gì? *Nở hoa mà cũng có tội à?*" Cái sổ đáp gọn lỏn: "Rụng là bẩn."
+ trung | HT.nghi.gai@.4 N148.meu@-.4 | Thầy hiệu trưởng thử quét vôi lại gốc cây cho sạch, cộng được hai điểm. Vẫn *âm một trăm mười tám*. Cây gạo không buồn nhìn.
+# nghi
+BBC-004 can | BONG.suy | Cái sổ này nó công bằng. Nó ghi hết những gì rơi xuống. Mà khoan... *nó chỉ có mỗi cột trừ*.
+ can | BONG.long.gio | Tớ lật tới trang cuối. Có một cột bị dính vào nhau, *chưa ai mở ra bao giờ*. Tớ tách nhẹ. Trên đó ghi: "*Cộng.*" ~BAT-045@5 !!CỘT CỘNG!
+# giai
+BBC-004 rong | BONG.vui.Gọi_loa_tay@-.8 COM.vui.gio@-.3,-.3 THAY.vui.gio@.25 TEO.vui.gio@.7,-.3 MIT.vui.nhao@1.05 | "Cả trường ơi! *Ai được cây gạo cho cái gì thì nói đi!*" Im lặng một giây. Rồi Mít giơ tay: "Nó cho em... *bóng mát lúc chờ mẹ* ạ."
+ trung | TEO.vui.gio@-.4 N20.vui.gat@.4 | "Cộng mười!" Tèo nói: "Tớ trốn sau nó mỗi lần buồn. *Nó chưa kể với ai.*" Cộng mười! Bác bảo vệ: "Hoa rụng, tôi nhặt phơi, *nấu nước uống mát*." Cộng!
+ trung | THAY.long.nghieng@.4 =510@-.4,-.1*1.2^run^tinh | Thầy Nghiêm nói khẽ: "Ba mươi năm trước, dưới gốc này, *thầy đã quyết định đi dạy*." Cái sổ viết không kịp. Bút nó gãy đôi. ~BAT-191@5
+ trung | N117.cuoi.gio@.4 N96.cuoi.gio@-.4 | Ngoài cổng, mấy bác hàng xóm cũng ngó vào: "Cho tôi cộng với! *Cứ thấy hoa gạo là tôi biết hết rét, cất chăn bông được rồi!*" Cộng hai mươi!
+ can! | =509@0,-.9*1.7^tinh | Từ trên cao, có tiếng *tách*. Một nụ. Rồi hai. Rồi cả cây bung ra cùng một lúc, đỏ rực như đốt đuốc giữa sân! ~BAT-184@2 ~BAT-065@4 !!NỞ RỒI!
+BBC-004 rong! | =509@0,-.8*1.7^tinh COM.cuoi.nhao@-.9 MIT.cuoi.nhao@-.5,.1 DUY.cuoi.vo@.55 N148.cuoi.gio@.98 *7 | Hoa rơi lộp bộp, lộp bộp. *Rơi trúng đầu ai người ấy cười.* Đàn sáo quay lại, nói chuyện riêng ầm ĩ. Kệ! ~BAT-195@3
+ trung | BONG.hao.hong@-.4 =516@.4,-.1*1.2^nhay^tinh | Cái sổ nhìn cái sân đầy hoa. Nó nghĩ mãi. Rồi nó tự viết một dòng, chữ hơi run: "*Sân bẩn. Đẹp. Cộng một trăm.*"
+# lat
+BBC-004 trung | N148.vui.Quét_nhà@-.4 BONG.vui.nhat@.4 | Chiều đó, lớp trưởng với tớ nhặt hoa. Bạn ấy hỏi nhỏ: "Bông ơi, cậu mở hộ tớ xem... *cột cộng của tớ có gì không*?" Có chứ. Nhiều lắm.
+# ket
+BBC-014 trung! | BI.hao.gio@-.4 =510@.4,-.1*1.1^tinh | Bi mượn được cái sổ một tối. Sáng ra mẹ đọc: "Mẹ: gọi dậy sớm, trừ năm. Rau: có mặt trong bát, *trừ hai mươi*." ~BAT-062@7
+# chao
+BBC-004 can | BONG.cuoi.vay | Hôm nay bạn định trừ điểm ai? *Khoan, lật sang cột cộng đã nhé.* Bông chào bạn!

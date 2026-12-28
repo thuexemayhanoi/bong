@@ -1,0 +1,47 @@
+tieude: Chó Vẫy Đuôi, Mát Cả Nhà! | Bông Đại Tỷ
+tap: 168
+do: BONG=032
+mota: Mất điện giữa trưa nóng, cả nhà Bông phát hiện chú Tương vẫy đuôi mạnh như quạt máy. Càng vui, gió càng to! Cả nhà thi nhau khen Tương... cho tới khi nhà bay mất cái mái.
+tukhoa: chó vẫy đuôi, thú cưng, trời nóng, mất điện, quạt máy, chó và mèo, chuyện hài thú cưng
+ghim: Chó nhà bạn vẫy đuôi mạnh nhất khi nghe từ gì? 🐕💨
+bia: CHÓ VẪY ĐUÔI/BAY NÓC NHÀ!
+bia_canh: 1
+# mo
+BBC-018 rong! | %2@0,.1*1.6^run ONG.ha.Bám_víu_trên_dốc@-.8 BO.ha.Bám_víu_trên_dốc@.8 *6 | Gió cấp mười một! Quần áo bay! Ông nội tớ bay! Và tâm bão... *đang thè lưỡi ra cười*. ~BAT-155@.2:0 !!TÂM BÃO ĐÂY!
+ can | BONG.so.Gọi_loa_tay | "Đừng ai khen nó nữa! *Ai vừa bảo nó ngoan đấy?!*" ~BAT-081@3
+# vd
+BBC-014 trung | BO.meu.Ngồi_xuống@-.35 ME.meu.nghieng@.4 | Trưa nay nóng ba mươi chín độ, cây ngoài sân đứng im như ảnh chụp. Đang ăn cơm thì *phụt*, mất điện. Quạt quay chậm lại, chậm lại, rồi thở ra một hơi cuối cùng. ~BAT-063@4 ~BAT-176@6
+ trung | %2@.4,.1*1.5 BI.vui.Xoa_đầu@-.35 | Cả nhà nằm bẹp ra sàn như bánh tráng. Bi vuốt chú Tương: "Tương ơi, *Tương ngoan quá*." Tương thích lắm. Tương vẫy đuôi. Phe phẩy.
+ can | BI.ha | Và tóc Bi... *bay bay*. ~BAT-076@1
+BBC-014 rong | %2@0,.2*1.5 BO.long.ngoi@-.9 ME.long.ngoi@-.45,-.3 BONG.long.ngoi@.45,-.3 ONG.vui.ngoi@.9 | Mát! Mát thật! Cả nhà bò lại gần cái đuôi, *ngồi thành vòng tròn như ngồi quanh bếp lửa*. Lần đầu tiên người xếp hàng chờ chó.
+ trung | ONG.cuoi.Uống_nước@-.4 %2@.4,.1*1.5 | Ông nội xin một chỗ gần đuôi, mở báo ra đọc. *Đuôi vẫy sang trái, báo lật một trang.* Vẫy sang phải, báo lật về. Tương đọc báo cùng ông.
+BBC-003 trung | =489@.4,-.2*1.2^tinh BONG.vui.chi@-.4 | Tớ lập bảng đo. Bình thường: gió nhẹ. Được gãi tai: gió vừa. Nghe chữ "*xương*": gió lớn. Còn vạch đỏ thì tớ chưa dám thử.
+# rac
+BBC-014 trung | BO.vui.Thì_thầm@-.4 %2@.4,.1*1.5 | Bố muốn mát thêm: "Tương đẹp trai nhất phố." *Vù.* Mẹ góp: "Tương thông minh nhất nhà." *Vù vù.* Bố hơi buồn vì câu đó. ~BAT-155@5
+ trung! | BA.cuoi.vo@-.4 =374@.4,.1*1.3 | Bà nội khen thêm câu nữa. Bát cơm trượt khỏi bàn. Rau muống bay thẳng, *dán lên tường, xếp thành hàng ngang*. ~BAT-079@4
+BBC-014 trung | %1@-.4,.1*1.6 %2@.45,-.1*1.4 | Con Mướp ngồi góc nhà, nhìn hết. Từ trước tới giờ, *trung tâm của nhà này là nó*. Mướp hít một hơi. Mướp vẫy đuôi.
+ can | %1@0,.1*2 | Vẫy. Vẫy. Vẫy. *Không có gì cả.* Một sợi lông rơi xuống. Mướp giả vờ là mình đang đuổi ruồi. ~BAT-062@4
+BBC-048@-.9,0,0 trung | N75.long.gio@.4 N117.long@-.4 | Hàng xóm thấy nhà tớ mát, ùa sang. Ai cũng mang quà cho Tương. Người bánh quy, người xúc xích. *Bác Ba mang hẳn một cục xương.* !!CỤC XƯƠNG!
+ trung! | %2@0,.1*1.9^nhay^run =216@.7,.1*1.6 | Tương nhìn thấy cục xương. Hai tai dựng lên. Mắt Tương... *lấp lánh như hai ngôi sao*. Cái đuôi bắt đầu quay. Không phải vẫy. *Quay.* ~BAT-129@4:0
+ can | BONG.so.Dang_tay_che_chắn | "Khoan! Bác Ba! *Đừng đưa cho nó!*" Tớ hét. Bác Ba cười hiền: "Ôi dào, cục xương thôi mà cháu." Bác tung lên.
+# nguy
+BBC-018 rong! nghieng=0>9 | N75.ha.Bám_víu_trên_dốc@-.9 N117.ha.Bám_víu_trên_dốc@-.3,-.3 BO.ha.Bám_víu_trên_dốc@.35 ME.ha.Bám_víu_trên_dốc@.95,-.2 *6 | *VÙÙÙÙ!* Tung nóc! Dép bay, nồi bay, bác tổ trưởng bay, vẫn cầm cái còi. Cả phố bám vào giàn phơi! ~BAT-155@.2:2
+ trung | N40.ha.Bám_víu_trên_dốc@-.4 %6@.3,-.2/1*1.3^lo %6@.6,-.3/1.3*1.2^lo | Chú xe ôm vừa chạy vừa lùi. Đàn chim sẻ bay tới mà *thành ra bay lui*. Trên trời, một cái quần đùi hoa bay qua, ai cũng biết là của bố tớ.
+PX-1 trung! | %2@0,-.6/1*1.5^lo^tinh BONG.ha.gio@-.75 | Rồi chính Tương cũng nhấc bổng khỏi mặt đất. Đuôi quay tít như chong chóng. *Nó thành cái trực thăng.* Nó thích quá. Càng thích càng bay cao! ~BAT-081@6
+ can! | BI.khoc.Gọi_loa_tay | "Tương ơi! Xuống đi! *Tương hư quá!*" Bi hét. Nhưng Tương xa quá, chỉ nghe thấy chữ "Tương". *Nó vui thêm.*
+# nghi
+PX-1 can | BONG.suy | Chê thì nó buồn, mà nó có tội gì đâu. Khen thì nó bay tới mặt trăng. Phải có câu nào... *làm nó vui kiểu nằm im*.
+ trung | ONG.vui.Thì_thầm@.4 BONG.long.nghieng@-.4 | Ông nội ôm cột điện, ghé tai tớ: "Hồi nó mới về, bé tí, đêm nào cũng khóc. *Bi làm gì cho nó nín ấy nhỉ?*" !!NHỚ RA RỒI!
+# giai
+PX-1 trung | BI.long.Ngồi_xuống@-.3 | Bi ngồi xuống giữa đường. Bi không gọi, không khen, không hét. Bi chỉ vỗ vỗ lên đùi mình, *khẽ khàng, ba cái*. Bộp... bộp... bộp. ~BAT-184@7
+ trung | %2@.3,-.3/.5*1.5^lo^tinh BI.vui.ngoi@-.4 | Trên cao, cái đuôi chậm lại. Tương nhìn xuống. *Chỗ ấy là chỗ của nó.* Nó hạ dần, hạ dần, như chiếc lá.
+ trung | %2@.15,.1*1.4 BI.long.Xoa_đầu@-.35 | Nó đặt đầu lên đùi Bi. Đuôi chỉ còn phe phẩy, phe phẩy. *Gió nhẹ, đều, thơm mùi nắng.* Cả phố hạ cánh, không ai xước xát gì. ~BAT-065@6
+ can | BI.long | Hồi Tương còn bé bằng cái mũ, *đêm nào Bi cũng ngồi như thế*, vỗ ba cái, cho tới khi nó ngủ. Hóa ra nó chưa quên.
+BBC-018 rong | %2@0,.2*1.4 BI.vui.ngoi@-.35 ONG.vui.Ngủ_gật@.4 BO.vui.Ngủ_gật@-.9 N75.vui.Ngủ_gật@.9 | Trưa hôm đó, ba mươi người ngủ quanh một con chó. *Không ai khen câu nào.* Thỉnh thoảng có người với tay gãi tai nó một cái.
+ can | BONG.hao | Yêu ai thì đâu cần khen cho thật to. *Có khi chỉ cần ngồi xuống cạnh.*
+# lat
+BBC-014 trung! | BO.cuoi.nhao@-.4 ME.vui.nghieng@.4 =354@0,-.5*1.2 | Có điện rồi! Cái quạt máy quay tít. Bố reo lên. Tương nhìn cái quạt. Tương đứng dậy, *lấy mũi ấn vào nút tắt*, rồi nằm xuống chỗ cũ. ~BAT-050@.2
+# ket
+BBC-014 trung | %1@.0,.1*1.8 =314@.6,.1*1.4 | Còn Mướp? Đêm đó cả nhà nóng, tỉnh dậy thấy mát mát. Mướp đang ngồi trên bàn, hai chân trước ôm *cái quạt mo*, phe phẩy. Mặt rất khó chịu. ~BAT-080@7
+# chao
+BBC-018 can | BONG.cuoi.vay | Hôm nay bạn đã ngồi cạnh con vật nhà mình chưa? *Ngồi thôi, khỏi nói gì.* Bông chào bạn!

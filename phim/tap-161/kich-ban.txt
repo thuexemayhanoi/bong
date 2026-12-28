@@ -1,0 +1,47 @@
+tieude: Nếu Ngáp Lây Sang Cả Cánh Cửa Thì Sao? | Bông Đại Tỷ
+tap: 161
+do: BONG=003
+mota: Người ngáp thì người bên cạnh ngáp theo, chuyện đó có thật! Nhưng nếu ngáp lây sang cả đồ vật thì sao? Cửa ngáp, bàn ngáp, xe buýt ngáp... và cả thành phố ngủ gật lúc tám giờ sáng.
+tukhoa: nếu thì, ngáp lây, vì sao ngáp lây, buồn ngủ, khoa học vui, thức khuya, chuyện hài gia đình
+ghim: Bạn vừa ngáp khi xem video này đúng không? Khai thật đi! 🥱
+bia: CÁNH CỬA/CŨNG NGÁP!
+bia_canh: 1
+# mo
+BBC-014 trung | =476@0,-.3*1.4^tinh | Đừng ngáp. Tớ xin bạn. *Đừng nhìn cái cửa kia mà ngáp.* Nó vừa há miệng một cái, bố tớ đi qua, và... bố tớ đi vào trong đó. ~BAT-129@4:-4 !!CỬA NGÁP!
+ can | BONG.nguong.gio | Tưởng tượng thôi nhé! Nhưng ngáp lây thì có thật. Người này ngáp, *người bên cạnh tự nhiên cũng muốn ngáp*. Bạn đang thấy buồn ngáp chưa?
+BBC-003 trung | %2@.4,-.1*1.5 BONG.vui.chi@-.4 | Có nghiên cứu còn thấy nhiều chú chó *ngáp theo cả người* nữa cơ. Vậy nếu nó lây sang bàn, ghế, cửa, xe thì sao? !!CHUYỆN CÓ THẬT!
+# vd
+BBC-016 trung | BONG.Ngái_ngủ.Ngáp_vươn_vai@-.35 =319@.5,-.1*1.3 | Mọi chuyện bắt đầu từ tớ. Tối qua tớ thức khuya đọc truyện. Sáng ra, tớ ngáp một cái *dài bằng cả đoạn nhạc*. Cái đèn bàn cạnh đó... gục xuống.
+ trung | =409@.1,-.3*1.1^tinh BONG.ha.nghieng@-.7 | Cái giường ngáp theo. Cái tủ ngáp theo, *quần áo thò hết ra ngoài* như cái lưỡi. ~BAT-074@4
+BBC-015 trung | ME.Ngái_ngủ.nghieng@-.4 =338@.5,-.4*1.1 | Xuống bếp, tủ lạnh ngáp. Mẹ đang lấy trứng, *phải chờ nó ngáp xong*. Lạnh cả bếp. Nồi cơm ngáp, cơm sống. Ấm nước ngáp, quên sôi.
+ trung | =477@.4,-.1*1.2^tinh BO.ha.giat@-.4 | Cái đồng hồ ngáp là chết nhất. Mỗi lần nó ngáp, *kim đứng lại ba phút*. Bố nhìn: "Vẫn còn sớm!" Ừ. Sớm từ nãy tới giờ. ~BAT-160@5:-6
+BBC-048@-.9,0,0 trung | BI.cuoi.nhao@-.4 =476@.45,-.3*1.2^tinh | Bi thấy hay quá, đứng trước cửa ngáp thử. Cửa ngáp lại. Bi ngáp. Cửa ngáp. *Hai bên nói chuyện như thế được mười phút.*
+# rac
+BBC-047 trung | N24.Ngái_ngủ.Ngáp_vươn_vai@.4 BONG.so.nghieng@-.4 | Tớ ra bến. Xe buýt tới, mở cửa... rồi *không đóng lại được nữa*. Nó đang ngáp. Bác tài nhìn nó, ngáp theo. Cả xe ngáp theo.
+BBC-129 trung | N124.Ngái_ngủ.Ngủ_gật@.4 N30.Ngái_ngủ@-.4 | Đèn giao thông thì nhấp nháy xanh, vàng... rồi *nhắm cả ba mắt*. Xe cộ dừng lại chờ. Chờ lâu quá, cũng ngáp.
+BBC-001 trung | THAY.Ngái_ngủ.gio@.4 DUY.Ngái_ngủ.ngoi@-.4 | Vào lớp, thầy Nghiêm giảng về lũy thừa. Viên phấn ngáp, *gãy đôi*. Cái bảng ngáp, công thức tuột xuống sàn. Duy nhặt lên, dán lại, sai một số.
+BBC-004 trung | N102.Ngái_ngủ@.35,-.2 BV.chan.gai@-.4 | Bác trống trường đánh báo giờ: "*Tùng... tù... ùng... khò...*" Chẳng ai biết là vào lớp hay ra chơi. Cả trường đi nửa vời. ~BAT-159@.2:-6
+BBC-068 trung | N70.Ngái_ngủ.nghieng@.4 COM.Ngái_ngủ.Ăn_bằng_đũa@-.4 | Căng tin hôm đó bán đúng một món: *cơm nguội*. Vì cái bếp gas ngáp một phát, tự thổi tắt luôn lửa của nó.
+BBC-070 trung | N72.Ngái_ngủ.Ngáp_vươn_vai@.4 BO.Ngái_ngủ.Ngủ_gật@-.4 | Cơ quan bố họp gấp để bàn cách chống ngáp. Người đầu tiên phát biểu... ngáp. *Cuộc họp kết thúc sau bốn giây*, thành công tốt đẹp.
+BBC-029 trung | N26.Ngái_ngủ.nghieng@.4 N92.ha.giat@-.4 | Còn ở tiệm tóc, cái kéo ngáp giữa chừng. Há ra mà không khép lại. Ông khách ngồi đó với *nửa cái mái*, chờ nó tỉnh.
+# nguy
+BBC-023 rong toi=.25 | N96.Ngái_ngủ.Ngủ_gật@-.9 N75.Ngái_ngủ.Ngủ_gật@-.35,-.3 N117.Ngái_ngủ.Ngủ_gật@.3 N22.Ngái_ngủ.Ngủ_gật@.9,-.3 | Tám giờ sáng mà cả phố im như nửa đêm. Người ngủ, cửa ngủ, cột điện *gác đầu lên nóc nhà* mà ngủ. ~BAT-205@.2:-8
+PX-1 trung! toi=0>.4 | =349@0,-.9*1.4^nhay^tinh | Rồi tớ nhìn lên. Ông Mặt Trời đang nhìn xuống cái phố ngủ gật này. Miệng ông... *từ từ... há ra*... Ôi không! !!ĐỪNG NGÁP!
+ can! | BONG.so.Gọi_loa_tay | "*Ông ơi! Ngậm lại! Ông mà ngủ là tối luôn đấy ạ!*" Tớ hét. Rồi chính tớ... thấy cổ họng ngưa ngứa. Tớ cũng... sắp... ~BAT-207@6
+ can | BONG.Ngái_ngủ.Vò_đầu_bứt_tóc | Tớ véo má. Tớ cắn môi. Tớ nghĩ tới bài kiểm tra. *Càng nghĩ tới ngáp thì càng muốn ngáp!*
+# nghi
+PX-1 trung | BI.nguong.che@.4 BONG.Ngái_ngủ.nghieng@-.4 | Đúng lúc đó Bi vấp cục đá, ngã chổng vó, *quần rách một đường hình trái tim*. Tớ phì cười. Ơ... cái ngáp của tớ đâu rồi? ~BAT-032@3
+ can | BONG.long.gio | Ngáp lây được, thì... *cười cũng lây được*! Mà cười lây còn nhanh hơn! !!CƯỜI LÂY!
+# giai
+PX-1 trung | BONG.vui.Gọi_loa_tay@-.4 =476@.45,-.3*1.2^tinh | Tớ kể ngay cho cái cửa: "Đố cửa biết, *vì sao cánh cửa không đi học được*?" Cửa mở một mắt. "Vì nó toàn bị *khép*... vào loại kém!" ~BAT-066@7
+ can! | =476@0,-.1*1.5^run^tinh | Im lặng. Dở quá. Rồi cái bản lề kêu cọt kẹt. Cọt kẹt cọt kẹt. *Cửa đang cười!* Cười rung cả khung. ~BAT-129@4:-6
+BBC-023 rong! | N96.cuoi.Ôm_bụng_cười_lăn@-.6,.1 N75.cuoi.nhao@-.1,-.3 N117.cuoi.che@.35 N22.cuoi.nhao@.9,-.3 | Cửa cười, tường nhà bà Bảy cười. Bà Bảy tỉnh, bà cười. Cột điện cười, dây điện rung bần bật. *Cả phố cười dậy từng nhà một!* ~BAT-073@.3 ~BAT-073@4
+PX-1 trung | =349@0,-.8*1.4^nhay^tinh BI.cuoi.nhao@-.8 | Còn ông Mặt Trời, miệng đang há to, *đổi luôn từ ngáp sang cười*. Trời sáng choang. Hôm đó nắng nhất tuần. ~BAT-042@4
+BBC-016 trung toi=.35 | BONG:ngu.vui.Trùm_chăn@-.3 =319@.5,-.1*1.2 | Tối đó tớ tắt đèn lúc chín giờ. Cái đèn bàn nhìn tớ, *thở phào một tiếng*. Nó cũng muốn ngủ sớm từ lâu rồi.
+ can toi=.35 | BONG:ngu.long | Buồn ngủ thì cứ ngủ thôi. Ngủ đủ rồi, sáng dậy *chẳng phải xin lỗi cái cửa nào hết*.
+# lat
+BBC-001 trung | TEO.hao.gio@-.4 THAY.nghi.hong@.4 | Hôm sau, Tèo quên làm bài. Tèo ngáp thật to về phía thầy, hy vọng *thầy ngủ luôn*. Thầy nhìn Tèo. Thầy bật cười. Rồi thầy cho Tèo điểm hai.
+# ket
+BBC-154 trung | BI:ngu.Ngái_ngủ.Ngáp_vươn_vai@0,.1 | Đêm, Bi ngáp trong mơ. Con khủng long trong mơ ngáp theo. Đám mây kẹo ngáp theo. Rồi *vầng trăng ngoài cửa sổ* cũng... oáp. Sáng mai dậy muộn là tại nó nhé.
+# chao
+BBC-014 can | BONG.cuoi.vay | Bạn ngáp mấy lần rồi? Tớ đếm được đấy! *Tối nay ngủ sớm nhé.* Bông chào b... oáp... chào bạn!

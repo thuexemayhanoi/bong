@@ -1,0 +1,47 @@
+tieude: Há Miệng To Bao Nhiêu, Quán Bưng Ra Bấy Nhiêu! | Bông Đại Tỷ
+tap: 167
+do: BONG=005
+mota: Quán mới mở đầu phố không có thực đơn: khách há miệng to tới đâu, bếp bưng ra đồ ăn nhiều tới đó. Bố há hết cỡ, ra cả núi đồ ăn. Bà ăn móm mém thì chỉ được một hạt lạc. Còn ông chủ thì... ngáp!
+tukhoa: quán ăn, gọi món, ăn uống, bỏ phí đồ ăn, no căng bụng, chuyện hài ăn uống, gia đình đi ăn
+ghim: Món nào khiến bạn há miệng to nhất? 😮🍜
+bia: HÁ MIỆNG TO/ĂN NÚI ĐỒ!
+bia_canh: 1
+# mo
+BBC-049 trung! | =488@.35,-.3*1.5^tinh BO.ha.lui@-.6 | Bố tớ chỉ há miệng một cái. *Một cái thôi.* Và đây là bữa trưa của bố. Nó cao hơn bố. ~BAT-079@.2 !!BỮA TRƯA ĐÂY!
+ can | BONG.nguong.gio | Quán này không có thực đơn. Quán này nhìn... *cái mồm của bạn*.
+# vd
+BBC-055 trung | N25.vui.gio@.4 BONG.vui.nghieng@-.4 | Đầu phố tớ mới mở quán lạ. Biển đề: "*Há bao nhiêu, bưng bấy nhiêu.*" Ông chủ hiền khô, mắt lúc nào cũng díp lại như thiếu ngủ.
+BBC-049 trung | BI.cuoi.ngoi@-.35 N25.vui.nghieng@.4 | Bi vào trước, há miệng vừa vừa: "A!" Ông chủ lấy thước đo: ba phân. *Bưng ra một bát mì vừa xinh.* Bi ăn hết sạch, húp cả nước.
+BBC-049 trung | ME.vui.ngoi@-.35 =039@.45,.1*1.5 | Mẹ thì lịch sự. Mẹ che miệng, hé một tí: "Dạ, cho em..." Hai phân. *Một đĩa bánh cuốn, đúng năm cái, có cả hoa cà chua.* Mẹ thích lắm.
+ trung | BA.meu.ngoi@-.35 =418@.45,.1*.8 | Bà nội móm. Bà há miệng mãi mới được một phân. Bếp suy nghĩ, rồi bưng ra *một hạt lạc*. Rang thơm. Bà mút cả buổi.
+# rac
+BBC-049 trung | BO.hao.hong@-.35 N25.nghi.nghieng@.4 | Tới lượt bố. Bố khởi động cơ hàm. Bố xoay cổ. Bố nói: "*Tôi trả tiền là phải ăn cho đáng.*" Rồi bố há. Ông chủ lấy thước. Thước không đủ. ~BAT-129@6:-6
+ can! | BO.ha | "*AAAAAAAAAAA!*" Tớ nhìn thấy cả hai cái răng khôn của bố. Và *một cục kẹo từ năm ngoái*. ~BAT-131@.3:-6
+BBC-041 trung! | N25.ha.Chạy@-.4 =362@.4,-.2*1.3 *62 | Trong bếp chuông reo inh ỏi. Mười hai cái chảo bật cùng lúc. Người ta gọi thêm thợ, gọi thêm xe tải, *gọi cả máy xúc*. ~BAT-077@.2 ~BAT-079@2
+BBC-049 rong! | =488@0,-.4*1.8^tinh BI.ha.giat@-.95 ME.ha.giat@.95 | Hai con gà, ba nồi phở, chín cái pizza, một rổ cua, *và một cái bánh cưới*. Bố ngước lên. Bố nuốt nước bọt.
+ can | BO.Cười_gượng_méo_miệng | "Quy định là gọi bao nhiêu, *ăn hết bấy nhiêu*," ông chủ nhẹ nhàng nói. Bố cười. Nụ cười ấy tớ thấy một lần rồi, hôm bố đi nhổ răng.
+BBC-049 trung | BO.meu.Ăn_bằng_đũa@-.35 =488@.45,-.3*1.3^tinh | Bố ăn. Một tiếng. Bố ăn. Hai tiếng. Núi đồ ăn *thấp xuống được một đốt ngón tay*. Cúc áo của bố bắn vào bóng đèn. ~BAT-141@6
+BBC-049 trung | ONG.vui.ngoi@-.35 N25.vui.nghieng@.4 =268@0,.2*1.2 | Ông nội thì chỉ xin chén nước chè. Ông chẳng há, ông huýt sáo. Bếp bối rối, bưng ra *một cái lỗ của cái bánh rán*. Ông bảo cũng được, giòn.
+BBC-055 trung | TEO.hao.Gọi_loa_tay@-.4 DUY.nghi.Đếm_ngón_tay@.4 | Ngoài kia người ta xếp hàng, đứng tập há miệng. Tèo há tới mức *ruồi bay vào rồi bay ra, còn chào*. Duy tính: há thêm một phân, được thêm hai cân.
+# nguy
+BBC-049 trung | N25.Ngái_ngủ.nghieng@.4 BONG.nghi@-.4 | Mà ông chủ thì đứng bếp từ sáng, mệt quá. Mắt ông díp lại. Đầu ông gật gật. Rồi... ông từ từ... mở miệng... ~BAT-207@.3:-6
+ can! | N25.Ngái_ngủ.Ngáp_vươn_vai | "*Oáááááp...*" Mười tám phân. Kỷ lục của quán. !!ĐỪNG NGÁP!
+BBC-041 trung! | %15@0,-.2*1.8 *14 | Im lặng. Rồi cửa bếp bật tung. Hai người phụ bếp khiêng ra *một con trâu*. Con trâu còn sống. Nó cũng không hiểu vì sao nó ở đây. ~BAT-047@2:0
+BBC-049 rong! | %15@.2,-.3*1.5 BO.ha.Chạy@-.6 BI.cuoi.nhao@-1,-.2 N25.ha.Chạy@.95 | Trâu nhìn thấy đĩa rau muống. Trâu ăn. Ăn xong rau muống, *trâu ăn luôn khăn trải bàn, hoa, và cái biển hiệu*. ~BAT-079@3
+ trung! | N25.khoc.Quỳ_xin@.35 BONG.so.nghieng@-.4 | Ông chủ ôm đầu: "Hỏng hết rồi! Luật quán tôi là *phải ăn cho hết*! Mà tôi thì ăn làm sao hết con trâu!"
+# nghi
+BBC-049 can | BONG.suy | Tớ nhìn bố, bụng tròn như cái trống, mắt rưng rưng. Nhìn ông chủ. Nhìn con trâu. Nhìn ra ngoài cửa, *hàng người dài tới cuối phố, đang đói*.
+ trung | BI.nghi.Thì_thầm@-.4 BONG.nghi.nghieng@.4 | Bi thì thầm: "Hay mình giấu dưới gầm bàn?" Dưới gầm bàn, bố đã giấu sẵn *hai con gà với nửa cái bánh cưới*. Hết chỗ rồi.
+ can | BONG.long.gio | Ơ hay. Luật là ăn hết. Nhưng có ai nói là *một mình ăn hết* đâu! !!CHIA RA!
+# giai
+BBC-055 rong! | BONG.vui.Gọi_loa_tay@0 TEO.cuoi.nhao@-.9 COM.cuoi.nhao@-.45,-.3 N96.vui.vo@.45,-.3 N117.cuoi.nhao@.9 | "*Mời cả phố vào ăn! Bố cháu gọi hơi nhiều ạ!*" Cửa mở. Người ta kéo ghế, ghép bàn. Mỗi người há vừa đúng phần mình. ~BAT-072@4
+BBC-049 rong | =488@0,-.3*1.1^tinh N75.cuoi.Ăn_bằng_đũa@-.9 N22.cuoi.Ăn_bằng_đũa@-.45,.1 COM.cuoi.Ăn_bằng_đũa@.45,.1 N117.cuoi.Ăn_bằng_đũa@.9 | Núi đồ ăn thấp dần, thấp dần, rồi chỉ còn cái đĩa. *Sạch như gương.* Chín mươi hai cái miệng, cười cùng một lúc. ~BAT-126@.2:-8
+BBC-020 trung | N54.vui.Xoa_đầu@-.35 %15@.4,-.1*1.5 | Con trâu thì bác nông dân dắt về. Bác đang cần trâu. Trâu đang cần ruộng. *Coi như bữa trưa hôm ấy ai cũng được cái mình cần.*
+BBC-055 trung | N25.vui.cui@.4 BONG.vui.vay@-.4 | Ông chủ sửa lại biển: "Há *vừa đủ no* thôi bạn nhé." Rồi ông treo thêm cái biển nữa, bé hơn: "*Buổi trưa nghỉ một tiếng.*" Ngủ đủ thì khỏi ngáp.
+ can | BONG.hao | Mắt mình lúc đói to lắm. *Mà bụng thì chỉ có một cái thôi.*
+# lat
+BBC-014 trung | BO.meu.Ngồi_bệt_ôm_gối@-.35 ME.vui.nghieng@.4 | Tối đó bố không ăn cơm. Tối hôm sau cũng không. Mẹ hỏi thèm gì. Bố hé miệng thật bé, *đúng một phân*: "Một hạt lạc thôi em ạ."
+# ket
+BBC-055 trung | BI.hao.cat@-.4 N25.nghi.Đếm_ngón_tay@.4 | Bi thì khôn. Bi vào quán, không há miệng. Bi *phồng má*. Ông chủ lật sổ mãi, không thấy ghi trường hợp này. Đành bưng ra... hai cái kẹo mút. ~BAT-062@7
+# chao
+BBC-055 can | BONG.cuoi.vay | Đi ăn thì gọi vừa đủ, *thiếu gọi thêm, đừng để thừa* nhé. Bông chào bạn! Aaa... ấy chết, tớ không há đâu!

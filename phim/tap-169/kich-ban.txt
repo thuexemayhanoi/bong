@@ -1,0 +1,49 @@
+tieude: Đeo Tai Nghe Chống Ồn, Em Tớ Biến Mất! | Bông Đại Tỷ
+tap: 169
+do: BONG=006
+mota: Bông mua được cái tai nghe chống ồn xịn tới mức: bật lên, ai đang ồn sẽ mờ dần rồi biến mất! Mà nhà Bông thì ai cũng ồn. Yên tĩnh được một buổi chiều, tới lúc cần tìm Bi thì...
+tukhoa: tai nghe chống ồn, em trai ồn ào, chị em, công nghệ, lắng nghe, chuyện gia đình hài
+ghim: Ai ồn nhất nhà bạn? Mà nếu im hẳn thì có nhớ không? 🎧
+bia: TAI NGHE/XÓA EM TỚ!
+bia_canh: 1
+# mo
+BBC-014 trung! | =490@.35,-.2*1.2^tinh BI^mo.ha.vay@-.5 | "Chị ơi! Chị Bông ơi! Chị có nghe em..." *Tách.* Im lặng. Em trai tớ đâu rồi? ... Em ấy vẫn ở đó. *Chỉ là không ai thấy nữa.* ~BAT-048@3.4 !!BI ĐÂU RỒI?
+ can | BONG.nguong.gio | Khoan đã! Đừng trách tớ. Tớ chỉ muốn *đọc nốt một trang sách* thôi mà.
+# vd
+BBC-016 trung | BONG.gian.viet@0 | Chuyện là hôm đó tớ phải học bài. Mà nhà tớ thì... bạn nghe thử đi. Bên trái là máy khoan bác Ba, *bên phải là Bi*. ~BAT-059@4
+BBC-016 trung | BI.cuoi.nhao@-.4 BONG.gian.nghieng@.4 | Bi hát. Bi hỏi. Bi kể mơ. Bi hỏi tiếp: "Chị ơi, *cá có biết khát nước không*?" Cùng một câu, mười một lần.
+BBC-121 trung | N119.vui.dua@.4 BONG.vui@-.4 | Tớ ra tiệm, mua cái tai nghe giảm giá. Chú bán hàng dặn: "Loại này *xóa ồn tận gốc* cháu nhé." Tớ tưởng "tận gốc" là nói cho oai.
+BBC-016 trung | =490@.45,-.1*1.1^tinh BONG.hao.nghieng@-.4 | Tớ đeo vào. Bật nấc một. Tiếng khoan nhỏ dần. Và nhà bác Ba *mờ đi*, như ai lấy tẩy xóa. ~BAT-046@5
+ can | BONG.long | Ôi... yên tĩnh. Đã lâu lắm rồi tớ mới nghe được *tiếng mình thở*. Thích thật. ~BAT-207@.2:-10
+# rac
+BBC-014 trung | BO^mo.cuoi@-.4 BONG.vui.vay@.4 | Tớ đi quanh nhà. Bố hắt hơi, bố mờ. Bố cười, bố mờ thêm. *Bố kể chuyện cười thì chỉ còn mỗi cặp kính lơ lửng.* ~BAT-041@5
+BBC-015 trung | ME^mo.gian.hong@.4 BONG.nguong.lui@-.4 =207@0,.2*1.2 | Mẹ xào rau, xèo xèo, mẹ mờ. Mẹ gọi tớ rửa bát. *Mẹ mờ hẳn.* Tớ thề là tớ không cố ý. Cái đó thì hơi hơi cố ý.
+BBC-014 trung | %1@.4,.1*1.6 =387@-.3,.1*1.2 | Riêng Mướp thì nét căng. Mướp có bao giờ ồn đâu. Mướp ngồi giữa căn nhà trống, *lần đầu tiên thấy cuộc đời đúng như ý*. ~BAT-080@7:-8
+BBC-001 trung | THAY^mo.thuong.gio@.4 DUY.ha.nghieng@-.4 | Tớ đeo tới lớp. Thầy giảng bài, *thầy mờ từ tiết một tới tiết ba*. Tớ chép được một bài toán do một viên phấn tự viết.
+BBC-004 trung | COM^mo.cuoi.Nhảy_dây@.35 BONG.vui.nghieng@-.4 | Ra chơi, sân trường vắng tanh. Chỉ có sợi dây tự nhảy, quả cầu tự bay, và *tiếng cười thì không có*. Tớ thấy cũng hay hay. Mà cũng... là lạ.
+BBC-047 trung | N24^mo.vui@.4 BONG.hao@-.4 | Trên xe buýt, tớ ngồi giữa bốn mươi cái ghế trống biết nói chuyện. Chỉ có tớ với cái cửa sổ. *Yên tĩnh như ở trên mặt trăng.*
+BBC-016 trung | BI^mo.vui.nghieng@-.4 BONG.gian.Xua_tay_từ_chối@.4 | Tối, Bi lại vào: "Chị ơi, cá có..." Tớ vặn nấc cao nhất. *Tách.* Ngoan. Giờ thì tớ học được rồi.
+# nguy
+BBC-016 trung | BONG.nghi.nghieng@-.4 =477@.4,-.1*1.1^tinh | Chín giờ. Lạ nhỉ. Không ai hỏi gì tớ. Không ai giẫm vào chân tớ. Tớ tháo tai nghe ra: "Bi ơi?" ... *Không ai trả lời.* ~BAT-160@5:-8 !!BI ƠI?
+ can! | BONG.so.gai | Tớ bật, tắt, bật, tắt. Bố hiện ra. Mẹ hiện ra. Nhà bác Ba hiện ra, vẫn khoan. *Chỉ có Bi là không!* ~BAT-048@.4 ~BAT-048@1.2
+BBC-017 can toi=.3 | BONG.so | Tớ chạy sang phòng nó. Giường trống. Con siêu nhân nằm úp mặt xuống sàn. Trên bàn còn tờ giấy vẽ dở: *hai chị em, và một con cá*.
+BBC-014 rong! | ME.so.Chạy@-.9 BO.so.Chạy@.9 BONG.so.Chạy@0 ONG.so.gai@.4,-.4 | Gầm giường, không có. Trong tủ, không có. Sau rèm, không có. *Cả nhà gọi khản cổ.* Mà cái tai nghe thì nóng rực lên.
+BBC-121 trung | N119.ha.giat@.4 BONG.meu@-.4 | Tớ gọi cho chú bán hàng. Chú im một lúc: "Nấc cao nhất ấy hả? Nấc đó... *chỉ dùng cho tiếng cháu không cần nữa*."
+# buon
+BBC-016 can | BONG.khoc | Không cần nữa? Ai bảo không cần nữa? *Tớ đã nghe hết câu của nó đâu!*
+# nghi
+BBC-016 can | BONG.long | Tớ ngồi thụp xuống chỗ nó hay đứng. Nó nói gì nhỉ? "Chị ơi, cá có..." Mười một lần. *Chưa lần nào tớ trả lời.*
+ can | BONG.suy.gio | Khoan. Cái máy này xóa thứ mình không muốn nghe. Vậy nếu tớ *lắng nghe thật sự*, thì sao? !!LẮNG NGHE!
+# giai
+BBC-016 trung | =490@.45,.1*1^tinh BONG.long.Ngồi_bệt_ôm_gối@-.35 | Tớ tắt máy, đặt nó xuống đất. Tớ nhắm mắt lại. *Im lặng cũng có tiếng của nó đấy.* Tiếng quạt. Tiếng đồng hồ. Tiếng... thút thít? ~BAT-200@6:-6
+ trung | BI^mo.khoc@.4 BONG.long.nghieng@-.4 | Rất khẽ, ngay bên cạnh tớ: "Chị ơi... em *ở đây suốt mà*." Tớ quay sang. Một cái bóng mờ mờ, có tóc dựng.
+ can | BONG.vui.nghieng | "Chị nghe đây. Em hỏi đi." "Cá... *cá có biết khát nước không hả chị*?" ~BAT-066@6
+ trung | BI.long@.4 BONG.suy@-.4 | Tớ nghĩ. Tớ nghĩ thật. "Chị... không biết. *Hay mai chị em mình tra thử?*" Và Bi hiện ra, từ đầu tới chân, rõ mồn một. ~BAT-065@7
+ trung | BONG.khoc.Ôm_nhau@-.2 BI.cuoi | Tớ ôm nó chặt quá, nó kêu ầm lên. *Ôi, ồn chưa! Tiếng ồn hay nhất quả đất!*
+ trung | BO.vui.nghieng@.4 BI.cuoi.nhao@-.4 | Bố thò đầu vào hỏi có chuyện gì mà ầm ĩ thế. Bi kể luôn một mạch từ đầu tới cuối, không nghỉ lấy hơi. *Tớ nghe hết. Không sót chữ nào.*
+# lat
+BBC-003 trung | BI.hao.chi@.4 =446@-.4,-.1*1.1^tinh | Hôm sau tụi tớ tra ra rồi nhé: cá nước mặn có uống nước, *cá nước ngọt thì hầu như không cần uống*. Đấy, câu hỏi của Bi có ngốc đâu! !!CHUYỆN CÓ THẬT!
+# ket
+BBC-017 trung! | BI.cuoi.Gọi_loa_tay@-.4 =490@.4,-.1*1.1^tinh | Còn cái tai nghe thì Bi giữ. Tới giờ làm bài tập, Bi đưa cho mẹ đeo, rồi hét thật to: "*LA LA LA LA!*" Tách. Bi biến mất. Khôn thế. ~BAT-048@7
+# chao
+BBC-014 can | BONG.cuoi.vay | Hôm nay có ai đang hỏi bạn mà bạn chưa trả lời không? *Tháo tai nghe ra một tí nhé.* Bông chào bạn!

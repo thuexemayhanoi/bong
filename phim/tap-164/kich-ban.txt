@@ -1,0 +1,46 @@
+tieude: Quả Dưa Hấu Khó Tính Chỉ Mở Khi Gõ Đúng Nhịp! | Bông Đại Tỷ
+tap: 164
+do: BONG=001
+mota: Bố mua về một quả dưa hấu mà không dao nào bổ được. Nó chỉ chịu mở khi có người gõ đúng cái nhịp nó thích. Cả phố kéo tới gõ: nhịp rock, nhịp trống trường, nhịp mưa... Nhịp nào đây?
+tukhoa: dưa hấu, chọn dưa, gõ dưa hấu, nhịp điệu, âm nhạc, ông nội, chuyện gia đình
+ghim: Nhà bạn ai là người chọn dưa giỏi nhất? 🍉
+bia: DƯA HẤU/CHẢNH!
+bia_canh: 1
+# mo
+BBC-015 trung! | =483@0,-.1*1.6^gian^tinh | Cốc cốc. "*Không.*" Cốc cốc cốc. "*Đã bảo không!*" Bạn không nghe nhầm đâu. Quả dưa này nó vừa... từ chối. ~BAT-048@.1 !!DƯA CHẢNH!
+ can | BONG.nguong.gio | Trong mười bảy phút qua, nó đã làm gãy ba con dao, một cái chày, *và lòng tự trọng của bố tớ*.
+# vd
+BBC-025 trung | BO.hao.cat@-.4 N21.vui.gio@.4 | Trưa nay bố đi chợ. Bố tự nhận là chuyên gia chọn dưa. Bố áp tai, gõ bộp bộp, vuốt cuống, ngửi rốn. Rồi bố gật gù: "*Quả này có tâm hồn.*"
+ trung | N21.nghi.Thì_thầm@.4 BO.vui@-.4 | Cô bán dưa kéo bố lại, nói nhỏ: "Quả này trả lại bốn lần rồi anh. *Nó chỉ mở cho ai gõ đúng nhịp nó thích.*" Bố cười. Bố tưởng cô mời chào khéo.
+BBC-015 trung | BO.gian.gio@-.4 =483@.4,-.1*1.3^gian^tinh | Về nhà, bố bổ. *Keng!* Dao cong lên như dấu hỏi. Bố nhìn dao. Bố nhìn dưa. Dưa ngáp. ~BAT-033@2
+# rac
+BBC-015 trung | BO.hao.nhao@-.4 =483@.4,-.1*1.3^tinh | Bố nhớ lời cô bán dưa, bèn gõ thử nhạc rock. Bùm chát! Bùm bùm chát! Bố lắc đầu, tóc bay. Quả dưa bảo: "*Ồn.*" ~NBG-053@.2:-8
+BBC-015 trung | BA.hao.gio@-.4 =483@.4,-.1*1.3^tinh | Bà nội gõ nhịp ru cháu, nhưng bà vội, cháu nào mà ngủ kịp. Quả dưa ngáp được nửa cái thì thôi: "*Gần gần rồi bà ạ.*"
+BBC-015 trung | ME.vui.nghieng@-.4 =483@.4,-.1*1.3^tinh | Mẹ gõ nhịp băm thịt. Cộc cộc cộc cộc. Quả dưa rùng mình: "*Thôi thôi, nghe sợ quá.*"
+ trung | BI.cuoi.nhao@-.4 =483@.4,-.1*1.3^tinh | Bi gõ bằng hai cái thìa, bằng cái dép, rồi bằng trán. *Bốp.* Quả dưa im một lúc: "Cháu có đau không?" ~BAT-031@5
+BBC-048@-.9,0,0 trung | N117.hao.gio@.4 N75.hao.cat@-.4 | Tin lan ra. Cả phố xếp hàng, ai cũng nghĩ mình là người được chọn. Bác tổ trưởng gõ nhịp đi đều. *Quả dưa đứng nghiêm, nhưng không mở.*
+BBC-014 trung | TEO.hao.Múa_nhịp_đơn@-.4 =483@.4,-.1*1.2^tinh | Tèo nhảy hip hop, vừa nhảy vừa gõ, lộn một vòng, *lộn vào gầm bàn*. Dưa bảo: "Được cái chịu khó." ~BAT-032@5
+ trung | DUY.nghi.Đếm_ngón_tay@-.4 =483@.4,-.1*1.2^tinh | Duy thì tính. Vỏ dày hai phân, bán kính mười ba, vậy tần số phải là... Duy gõ rất đúng số. Dưa nói: "*Tôi có phải bài kiểm tra đâu.*"
+BBC-014 trung | N116@-.4,.1 =483@.4,-.1*1.2^tinh | Con gà trống nhà bác Tư cũng tới, mổ đúng nhịp gáy sáng. Quả dưa giật mình: "*Mấy giờ rồi?*" Rồi nó nằm xuống, giả vờ ngủ thêm. ~BAT-173@3
+BBC-014 trung | N102.hao@.4,-.2 =483@-.4,-.1*1.1^tinh | Người ta mời cả bác trống trường. Bác đánh một hồi, rung cả tủ. Quả dưa chảy nước mắt: "Hay. *Mà không phải bài đó.*" ~BAT-159@3
+# nguy
+BBC-014 trung | N21.roi.gio@.4 BO.meu@-.4 | Cô bán dưa chạy tới, thở dốc: "Em quên dặn! Dưa này *tới tối mà chưa ai gõ đúng, nó bỏ đi đấy*!" Bố nhìn ra cửa sổ. Mặt trời sắp lặn. ~BAT-160@6:-6 !!TỚI TỐI LÀ ĐI!
+ trung! | =483@.2,-.1*1.3^di=.4^tinh BI.khoc.keo@-.5 | Quả dưa đã lăn được nửa vòng về phía cửa. Bi ôm chặt lấy nó: "Đừng đi mà! *Em không ăn cũng được! Em chỉ muốn nghe cậu nói chuyện thôi!*"
+ can | =483@0,-.1*1.7^tinh | Quả dưa đứng lại. Nó thở dài: "Tớ cũng đâu muốn đi. Tớ chỉ nhớ có *một cái nhịp*... hồi tớ còn bé bằng nắm tay, ngoài ruộng. Ai đó gõ mỗi chiều."
+ can | BONG.long | "Nhịp thế nào?" tớ hỏi. "*Tớ quên mất rồi.* Chỉ nhớ là nghe xong thì buồn ngủ, mà ấm."
+# nghi
+BBC-014 can | BONG.suy | Nhịp gõ ngoài ruộng, buổi chiều, ấm, buồn ngủ... Không phải trống. Không phải rock. Tớ có nghe cái nhịp như thế rồi. *Nghe từ hồi bé tí.*
+ trung | ONG.vui.Uống_nước@.4 BONG.long.nghieng@-.4 | Ông nội ngồi ở góc nhà từ trưa, chẳng tranh với ai. Một tay ông cầm chén trà. Tay kia... *đang gõ khe khẽ lên thành ghế*. !!TAY ÔNG KÌA!
+# giai
+BBC-014 trung | ONG.long.nghieng@-.35 =483@.4,-.1*1.3^tinh | "Ông ơi, ông gõ cho nó nghe đi." Ông ngạc nhiên. Ông đặt tay lên quả dưa. *Tách... tách tách... tách.* Rồi ông khe khẽ hát, đúng cái giọng ông vẫn ru tớ. ~BAT-166@5:-8
+ can | =483@0,-.1*1.7^tinh | Mắt nó mở to. Môi nó run run. "Là nó... *là đúng nó rồi*." ~BAT-184@4
+BBC-014 trung! | =484@0,-.1*1.6^tinh | *Rắc.* Nhẹ như người ta mở cửa về nhà. Đỏ au. Mát lạnh. Thơm lừng cả phòng. Quả dưa cười. ~BAT-065@.4 !!MỞ RỒI!
+ can | ONG.Xúc_động_mím_môi | Ông bảo hồi trẻ ông trồng dưa. Chiều nào ông cũng gõ từng quả, ru cho chúng nó ngủ. "*Ai ngờ có đứa nó nhớ.*"
+BBC-018 rong | ONG.cuoi.Ăn_bằng_đũa@0 N117.cuoi@-.95 BI.cuoi.nhao@-.5,-.3 COM.cuoi@.5,-.3 N75.cuoi@.98 =484@.25,.4*.7^tinh | Cả phố ngồi quanh sân, mỗi người một miếng. *Không ai nói gì hết.* Chỉ có tiếng gõ khe khẽ, lên bậc thềm, lên đầu gối, lên vai nhau.
+ can | BONG.hao | Thì ra không phải gõ mạnh hay gõ khéo. *Là gõ cho đúng người cần nghe.*
+# lat
+BBC-020 trung | BI.vui.nghieng@-.4 =418@.4,-.1*1 | Bi đem hạt gieo ngoài vườn. Chiều nào Bi cũng ra, gõ xuống đất, tách... tách tách... tách. Dưới đất có tiếng *gõ lại*. ~BAT-048@7
+# ket
+BBC-015 trung | BO.hao.cat@-.4 ME.nghi.hong@.4 | Hôm sau, bố lại đi chợ. Bố mang về một quả mít. "Quả này còn có tâm hồn hơn!" Mẹ gõ thử. Quả mít bảo: "*Đọc thơ đi đã.*"
+# chao
+BBC-014 can | BONG.cuoi.vay | Nhà bạn có ai hay gõ tay một mình không? *Ngồi cạnh nghe thử xem* là bài gì. Bông chào bạn! Tách... tách tách... tách.

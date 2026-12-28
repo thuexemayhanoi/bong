@@ -1,0 +1,46 @@
+tieude: Nếu Con Muỗi To Bằng Con Gà Thì Sao? | Bông Đại Tỷ
+tap: 171
+do: BONG=003
+mota: Chỉ muỗi cái mới đốt người để có chất nuôi trứng, còn bình thường muỗi uống mật hoa! Nếu mỗi con muỗi to bằng con gà thì chuyện gì xảy ra? Nó gõ cửa xin vào, và ngồi luôn xuống ghế sofa...
+tukhoa: nếu thì, con muỗi, vì sao muỗi đốt, muỗi cái, vợt muỗi, ngủ màn, khoa học vui, phòng sốt xuất huyết
+ghim: Muỗi hay đốt ai nhất nhà bạn? 🦟
+bia: MUỖI TO/BẰNG GÀ!
+bia_canh: 1
+# mo
+BBC-016 trung toi=.35 | =493@.35,-.2*1.4^tinh BONG:ngu.ha.giat@-.45 | Cộc cộc cộc. Nửa đêm, có ai gõ cửa sổ phòng tớ. Tớ vén rèm. "*Chào cháu. Cô xin tí máu được không?*" ~BAT-048@.1 !!MUỖI TO KÌA!
+ can | BONG:ngu.nguong.gio | Tưởng tượng thôi nhé, bạn đừng nhìn ra cửa sổ! Nhưng nếu con muỗi *to bằng con gà* thì sao?
+BBC-003 trung | =493@.4,-.3*1.1^tinh BONG.vui.chi@-.5 | Muỗi thật bé lắm, nhẹ hơn cả hạt gạo. Mà chỉ có *muỗi cái* mới đốt mình, để lấy chất nuôi trứng. Còn đói bụng thì nó uống mật hoa thôi! !!CHUYỆN CÓ THẬT!
+# vd
+BBC-016 trung toi=.3 | =493@.4,-.1*1.2^tinh BONG:ngu.nghi@-.4 | Muỗi bé thì vo ve. Muỗi to thì... *phành phạch như trực thăng*. Chưa vào tới sân, cả phố đã tỉnh. Coi như nó tự báo trước. ~BAT-155@3
+BBC-014 trung | ME:ngu.ha.lui@-.4 =493@.4,-.1*1.2^tinh | Nó đậu xuống sofa. Lò xo kêu *kéo kẹt*. Mẹ cầm cái vợt điện bằng bàn tay, nhìn nó. Nó nhìn cái vợt. Hai bên cùng thấy buồn cười.
+BBC-014 trung | BO:ngu.hao.Dang_tay_che_chắn@-.35 =494@.5,-.1*1.3^tinh | Bố chạy ra tiệm, đổi cái vợt to. To bằng cái cửa. Bố vung một phát, gió thổi *tắt hết nến, bay luôn cái rèm*. Muỗi thì khen mát.
+BBC-017 trung toi=.3 | BI:ngu.cuoi.gio@-.35 =493@.4,-.1*1.1^tinh | Riêng Bi thì mừng: "Muỗi ơi, *cho em sờ cái cánh*!" Con muỗi đỏ mặt. Bốn nghìn năm nay, đây là lần đầu có người xin sờ.
+# rac
+BBC-023 trung | N117.gian.coi@.4 =493@-.4,-.2*1.1^tinh | Bác tổ trưởng bắt nó đăng ký tạm trú. Mục nghề nghiệp, nó ghi: "*Lấy máu tận nhà.*" Bác tưởng bên y tế, đóng dấu luôn.
+BBC-026 trung | N22.vui.dua@.4 =493@-.4,-.1*1.1^tinh | Nó ghé quán phở, hỏi có món nào *tái, thật tái* không. Bác bán phở nhìn cái vòi, nhìn cái bát: "Hay cô dùng *ống hút* nhé?"
+BBC-083 trung | N86.vui.vay@.4 =493@-.4,-.1*1.2^tinh | Bệnh viện mời nó đi làm thử. Nó làm tốt lắm. Nhẹ tay, đúng chỗ. Chỉ mỗi tội xong việc, nó *không chịu nộp lại*. ~BAT-062@7
+BBC-015 trung | ONG.nghi.nghieng@-.4 =493@.4,-.1*1.1^tinh | Nó bay qua bếp, ngửi ông nội, nhăn mặt: "*Bác ăn nhiều hành quá.*" Ông nội tự ái. Bảy mươi năm nay muỗi có chê ông bao giờ đâu.
+BBC-001 trung | =493@.4,-.2*1.1^tinh THAY.nghi.hong@-.4 | Nó theo tớ tới lớp. Thầy Nghiêm hỏi: "Em này học lớp nào?" Nó đáp: "Dạ em chỉ *ghé qua lấy tí mẫu* ạ." Tèo xin nghỉ ốm ngay tiết ấy.
+BBC-023 trung! | TEO.ha.Chạy@.4 =493@-.35,-.2*1.2^nhay^tinh *21 | Mà nốt đốt thì... thôi, khỏi nói. Tèo bị một phát ở khuỷu tay. Sưng lên *bằng quả bưởi*. Đi đâu Tèo cũng phải kê gối. ~BAT-093@3:-8
+BBC-018 trung | BA.gian.Quét_nhà@-.4 =493@.4,-.1*1.1^tinh | Bà nội thì không sợ. Bà đốt nắm bồ kết, cầm chổi: "Ra ngoài sân mà ngồi, *nhà tôi vừa lau*." Con muỗi cúi đầu, rón rén đi ra.
+# nguy
+BBC-119 rong! toi=.3 | =493@-.8,-.2/1*1^lo^tinh =493@-.1,-.5/1.5*.9^lo^tinh =493@.6,-.2/1.1*1^lo^tinh N75:ngu.so.Chạy@.1,.2 | Rồi một tối, trời oi. Từ phía ao làng, *phành phạch, phành phạch*. Không phải một con. Cả đàn! Tám mươi con! Đi theo hình chữ V! ~BAT-155@.2:0 !!80 CON!
+BBC-014 rong! | BO:ngu.so.Dang_tay_che_chắn@-.9 ME:ngu.so.Run_cầm_cập@-.3 BI:ngu.so.Run_cầm_cập@.3 BONG:ngu.so@.9 | Cả nhà chui vào một cái màn. Màn rung bần bật. Tám mươi cái vòi xếp hàng ngoài kia, *lịch sự, mà rất đói*. ~BAT-131@3:-4
+ can! | =493@0,-.1*1.7^tinh | Con đi đầu hắng giọng: "Cô xin lỗi nhé. *Không lấy thì trứng của cô không nở được.*" Nó nói thật đấy. Mắt nó còn buồn buồn. ~BAT-066@7
+# nghi
+BBC-014 can | BONG:ngu.suy | Đập thì đập sao nổi. Mà không đập thì cả phố thành tám mươi quả bưởi. Khoan. *Cô ấy ở đâu ra nhiều thế nhỉ?*
+ trung | ONG:ngu.nghi.gai@.4 BI:ngu.so.Thì_thầm@-.4 | Bi hé màn, hỏi vọng ra: "Các cô ơi, *các cô ở đâu tới đấy ạ*?" Cả đàn đồng thanh: "Dạ, ở ngay sau nhà cháu!" Sau nhà mình á?
+ trung | DUY:ngu.nghi.gio@.4 BONG:ngu.long@-.4 | Duy gọi điện, thở dốc: "Bông! Muỗi đẻ trứng ở *chỗ nước đọng*! Nhà cậu có cái chậu nào úp chưa?" Tớ nhìn ra sân. Ôi. !!NƯỚC ĐỌNG!
+# giai
+BBC-018 trung! | BONG:ngu.vui.day@-.4 BI:ngu.vui.day@.35 | Lốp xe cũ đầy nước. Vỏ dừa. Lọ hoa quên thay. Cái chậu Bi thả thuyền từ Tết. *Úp hết! Đổ hết!* Hai chị em chạy như bay. ~BAT-078@3 ~BAT-078@5
+PX-1 rong | N75.vui.day@-.95 N96.vui.Quét_nhà@-.45,-.3 N117.vui.Quét_nhà@.1 COM.vui.day@.55,-.3 N22.vui.Quét_nhà@.95 | Tớ gọi cả phố dậy. Nhà nào nhà nấy lật chum, đậy bể, dọn cống. *Một buổi sáng, không còn vũng nào bằng bàn tay.*
+BBC-030 trung | =493@.35,-.2*1.2^tinh BONG.vui.vay@-.4 | Đàn muỗi bay vòng vòng, tìm không ra chỗ. Rồi chúng nó kéo nhau ra *bờ hồ đầy hoa dại*, cắm vòi vào hút mật. Con đầu đàn quay lại: "Ừ. Ngọt hơn thật."
+BBC-023 trung | %9@-.35,.1*1.4 =493@.4,-.2*1^run^tinh | Có hai con định ở lại. Đi ra sân thì gặp chị gà mái nhà bác Tư. Hai bên to bằng nhau. *Chị gà bẻ cổ, rắc rắc.* Hai con muỗi đi luôn. ~BAT-084@5
+BBC-016 can toi=.3 | BONG:ngu.hao | Hóa ra vợt to không bằng *cái chậu úp xuống*.
+BBC-018 trung | N86.vui.vo@.4 BONG.vui.cui@-.4 | Cô y tá phường tới khen cả phố: ít muỗi thì *bớt luôn bệnh sốt xuất huyết*. Cô tặng mỗi nhà một cái màn. Mà may quá, cỡ màn bình thường thôi.
+# lat
+BBC-014 trung | =493@.4,-.1*1.1^tinh BI.vui.dua@-.4 | Riêng con muỗi đầu tiên thì Bi kết nghĩa. Chủ nhật nào nó cũng ghé chơi, mang theo hũ mật hoa. *Nó xin phép trước khi ngồi lên sofa.*
+# ket
+BBC-016 trung! toi=.35 | BONG:ngu.gian.Vò_đầu_bứt_tóc@0 | Thôi, may mà muỗi thật nó bé. Tớ tắt đèn, nằm xuống, nhắm mắt lại. Yên bình quá... "*Vo... ve...*" Á! ~TT-129@7:-6
+# chao
+BBC-018 can | BONG.cuoi.vay | Trước khi đi ngủ, bạn *úp hộ nhà cái chậu*, rồi mắc màn nhé. Bông chào bạn! Vo ve!

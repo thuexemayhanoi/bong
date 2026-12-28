@@ -1,0 +1,47 @@
+tieude: Bấm Điều Hòa 16 Độ, Phòng Thành Nam Cực! | Bông Đại Tỷ
+tap: 163
+do: BONG=031
+mota: Điều hòa nhà Bông bị lỗi: chỉnh bao nhiêu độ thì phòng khách biến thành đúng nơi có nhiệt độ đó. 16 độ rồi 0 độ... chim cánh cụt vào ngồi sofa! Cả nhà tranh nhau cái điều khiển.
+tukhoa: điều hòa 16 độ, tranh điều khiển, chim cánh cụt, trời nồm, tiết kiệm điện, chuyện gia đình
+ghim: Nhà bạn bật điều hòa mấy độ? Ai giữ điều khiển? ❄️
+bia: 16 ĐỘ/RA NAM CỰC!
+bia_canh: 1
+# mo
+BBC-014 trung | =482@.35,-.1*1.3^nhay^tinh BO.ha.Run_cầm_cập@-.45 | Có con chim cánh cụt đang ngồi trên sofa nhà tớ. Nó cầm điều khiển tivi. Nó *đổi kênh của bố*. Và bố thì lạnh quá, không cãi được. ~BAT-207@.2:-6 !!AI CHO VÀO?
+ can | BONG.nguong.gio | Đừng nhìn tớ. Người bấm mười sáu độ *là bố*. Lúc đó tớ đã bảo rồi.
+# vd
+BBC-014 trung | ME.meu.Lau_bàn@.4 BO.meu@-.4 =480@0,-.7/1.2*1^tinh | Trời nồm. Tường đổ mồ hôi, sàn nhà trơn như bôi mỡ. Mẹ bảo bật điều hòa cho khô. Cái điều hòa cũ kêu *khẹc khẹc*, rồi nó... mỉm cười. ~BAT-076@5:-6
+ trung | BONG.vui.dt@-.4 =518@.45,-.2*1.2^tinh | Tớ bấm hai mươi độ. Tít. Phòng khách rung nhẹ một cái. Tớ ngửi thấy... *mùi thông*. Tớ quay lại. Tường nhà tớ đâu rồi? ~BAT-050@1.5
+BBC-146 trung | ONG.cuoi.Uống_nước@.4 BONG.ha.nghieng@-.4 | Đà Lạt! Đồi thông, sương mù, có cả hàng dâu tây. Ông nội vẫn ngồi trên cái ghế cũ, tay cầm chén trà: "Ừ. *Điều hòa này tốt.*"
+BBC-014 can | BONG.long.gio | Ra là thế! Bấm bao nhiêu độ, phòng nhà tớ thành *đúng cái nơi có chừng ấy độ*. Nhà mình đi du lịch bằng một ngón tay! !!DU LỊCH THÔI!
+ trung | BONG.cuoi.dt@-.4 COM.cuoi.nhao@.4 | Tớ gọi Cốm sang ngay. Hai mươi tư độ ra phố cổ mùa thu. Hai mươi mốt độ ra Sa Pa. *Đi hết nửa cái bản đồ mà chưa phải xỏ giày.*
+# rac
+BBC-032 trung | ME.cuoi.cat@-.4 BI.cuoi.nhao@.4 | Mẹ giành trước. Ba mươi độ. *Tít.* Bãi biển! Mẹ đeo kính râm, nằm dài. Bi xây lâu đài cát trên thảm. Cát chui cả vào tủ lạnh.
+BBC-014 trung! | BO.gian.gio@-.4 ME.gian.hong@.4 | Bố nóng quá: "Em ơi, anh chảy ra rồi đây này!" Bố giật lấy điều khiển. Mẹ giật lại. *Hai mươi, ba mươi, hai mươi, ba mươi!* ~BAT-050@4 ~BAT-050@4.5 ~BAT-050@5
+ trung! nghieng=0>8 | BI.ha.Dang_tay_che_chắn@-.4 N75.ha@.4 | Cây thông, cây dừa, cây thông, cây dừa! Bác Ba sang trả cái bát, mở cửa ra gặp biển, *đóng lại, mở ra gặp núi*. Bác đi về, đi ngủ. ~BAT-047@5
+BBC-014 trung | BA.gian.gio@.4 BO.nguong@-.4 | Bà nội đi qua, bấm bốn mươi hai cho ấm khớp. *Sa mạc.* Một con lạc đà thò đầu vào hỏi bà có thấy cái giếng nào không.
+BBC-014 trung | COM.roi.gai@-.4 ONG.nghi.Đếm_ngón_tay@.4 | Cả buổi trưa phòng khách đổi chỗ bốn mươi lần. Ông nội đếm. Cốm thì say xe, *dù ngồi yên một chỗ*. Cốm xin về, mà mở cửa ra lại gặp thác nước.
+ can | BO.Đắc_ý_nhếch_mép.dt | Rồi tới lượt bố. Bố nhìn quanh. Bố bảo: "Phải cho nó *mát thật là mát*." Mười tám. Mười bảy. Mười sáu. Mà ngón tay bố mập quá...
+ can! | =512@0,-.2*1.6^run^tinh | Nó kẹt nút. Mười. Năm. Không. *Âm mười. Âm hai mươi!* ~BAT-051@4 !!KẸT NÚT!
+# nguy
+BBC-014 rong! | =482@-.9,-.2*1^nhay^tinh =482@-.3,.1*1.1^nhay^tinh =482@.4,-.3*1^nhay^tinh BO.ha.Run_cầm_cập@.95 *86 | *Nam Cực!* Tuyết ngập tới đầu gối. Đàn chim cánh cụt vào nhà, chùi chân cẩn thận lên thảm. Con đầu đàn đeo nơ. ~BAT-155@.2:0
+ trung! | ME.so.Run_cầm_cập@-.35 BI:ngu.so.Run_cầm_cập@.35 | Cả nhà cuốn chung một cái chăn. Răng ông nội đánh lập cập, *mà răng thì đang để trong cốc*. Cốc nước đóng đá rồi. ~BAT-117@.3
+ trung | =482@.35,.0*1.3^tinh BO.gian.Run_cầm_cập@-.4 | Bố ra đòi lại điều khiển. Chim cánh cụt nhìn bố, nhìn cái điều khiển, rồi *đặt xuống dưới bụng, ngồi lên ấp*. Nó tưởng là trứng! ~BAT-082@6
+ can! | BONG.so.Run_cầm_cập | "Bố ơi! Nó ấp luôn cái... nút âm rồi!" Âm ba mươi. *Lông mày tớ đóng băng.* Chớp mắt một cái nghe rắc.
+ trung! | ONG.meu.Run_cầm_cập@-.35 =482@.4,-.2*1.1^nhay^tinh | Một con chim khác rất tử tế, nhường cho ông nội chỗ đứng ở giữa đàn. *Ấm hẳn lên.* Ông cảm động, giới thiệu nó với bà.
+# nghi
+BBC-014 can | BONG.suy.Run_cầm_cập | Giật thì nó mổ. Mà nó có làm gì sai đâu. Nó đang canh trứng. Ơ... vậy phải cho nó *một cái gì để ấp* thay vào!
+ can | BONG.long.gio | Thứ gì tròn tròn, ấm ấm, mà nhà mình *đứa nào cũng thích ngồi lên*? Tớ nhìn sang góc phòng. !!CÁI GỐI!
+# giai
+BBC-014 trung | BONG.vui.nghieng@-.4 =482@.4,.0*1.3^tinh | Tớ lấy cái gối tròn của bà, ủ vào người cho ấm, rồi đẩy nhẹ sang. Nó nghiêng đầu. Nó thử một mông. *Rồi hai mông.* ~BAT-184@6
+ trung | =512@-.35,-.1*1.2^tinh BONG.hao.dt@.4 | Tớ chộp lấy cái điều khiển! Tay tớ cóng, tớ hà hơi vào nút. Bao nhiêu độ bây giờ? Biển hay núi? *Bố hay mẹ?*
+ can | ONG.long.nghieng | Ông nội lập cập nói: "Hai... sáu... Ở quê ông, đầu mùa gặt, *trời đúng hai mươi sáu độ*." ~BAT-105@5:-8
+BBC-097 rong | ONG.cuoi.Uống_nước@0 BA.vui@-.45,-.3 BO.cuoi.vo@-.95 ME.cuoi.vo@.5,-.3 BI.cuoi.nhao@.95 | *Tít.* Giàn mướp. Chõng tre. Gió đồng thổi nhẹ. Không ai kêu nóng. Không ai kêu lạnh. *Cả nhà cùng thở ra một lượt.* ~BAT-065@.2
+ can | BONG.hao | Bố nhìn mẹ, mẹ nhìn bố. Hai người cùng ngượng. *Từ sáng tới giờ chẳng ai hỏi người kia muốn bao nhiêu độ.*
+BBC-014 trung | =482@.35,-.1*1.2^nhay^tinh ME.vui.vay@-.4 | Đàn chim về gần hết, con nào cũng cúi chào. Riêng con đeo nơ xin ở lại tới chủ nhật. *Nó đang xem dở phim.*
+# lat
+BBC-065 trung | N65.vui.dua@.4 ME.ha@-.4 =090@0,-.2*1.1 | Cuối tháng, chị điện lực đưa hóa đơn: "Nhà mình *đi Nam Cực mất hai trăm số* chị nhé." Mẹ nhìn sang bố. Bố nhìn sang chim cánh cụt.
+# ket
+BBC-014 trung! | %1@0,.1*1.7 =481@.5,-.1*1.1^tinh | Tối, Mướp đi tìm chỗ nằm. Chỗ nào ấm, phẳng, vừa bụng? *Cái điều khiển.* Mướp nằm xuống. Tít tít tít tít tít... ~BAT-050@6 ~BAT-050@6.4 ~BAT-050@6.8
+# chao
+BBC-097 can | BONG.cuoi.vay | Nhà bạn bật bao nhiêu độ? *Hỏi nhau một câu trước khi bấm* nhé. Bông chào bạn! Mướp! Dậy ngay! Dậy!

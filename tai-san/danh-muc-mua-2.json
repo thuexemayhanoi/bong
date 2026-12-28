@@ -964,5 +964,306 @@
   "con": "Đồ vật, đạo cụ",
   "ten": "Điện thoại chỉ đường vui trở lại (có mặt)",
   "dot": "M2"
+ },
+ {
+  "ma": "BDC-476",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Cánh cửa đang ngáp (có mặt)",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-477",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Đồng hồ treo tường ngủ gật (có mặt)",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-478",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Nồi canh có cả thiên hà bên trong (có mặt)",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-479",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Thiên hà xoáy lấp lánh",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-480",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Điều hòa có mặt chỉ 16 độ",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-481",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Điều khiển điều hòa khổng lồ",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-482",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Chim cánh cụt đeo nơ (có mặt)",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-483",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Quả dưa hấu ngậm miệng (có mặt)",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-484",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Nửa quả dưa hấu mở ra cười (có mặt)",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-485",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Cửa sổ kéo rèm nửa đêm nửa ngày",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-486",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Giọt mưa đi ngược lên trời (có mặt)",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-487",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Đám mây ướt sũng đội mũ tắm (có mặt)",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-488",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Núi đồ ăn cao chất ngất",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-489",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Đồng hồ đo gió đuôi chó (có mặt)",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-490",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Tai nghe chống ồn khổng lồ (có mặt)",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-491",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Tấm thiệp mồng 8 tháng 3",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-492",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Tấm thiệp bị góp ý thành quái vật (có mặt)",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-493",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Con muỗi to bằng con gà (có mặt)",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-494",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Vợt muỗi to như vợt tennis khổng lồ",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-495",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Quả cầu lông gà biết cười (có mặt)",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-496",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Nhà rơm nhỏ",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-497",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Nhà xây bằng sách giáo khoa",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-498",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Thiên thạch băng rơi xuống ngõ (có mặt)",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-499",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Cốc nước có viên đá",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-500",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Cái tủ biết chạy như ô tô (có mặt)",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-501",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Tờ hướng dẫn lắp ráp có lỗi in",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-502",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Cái kén chăn ngủ đông",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-503",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Gấu đội mũ ngủ (có mặt)",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-504",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Khẩu trang hiện chữ thơm phức",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-505",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Khẩu trang hiện chữ tất bẩn",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-506",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Ly trà sữa hút màu (có mặt)",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-507",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Dòng màu cầu vồng cuộn trong ống hút",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-508",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Quả bóng đếm người đã chạm (có mặt)",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-509",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Cây gạo trổ hoa đỏ (có mặt)",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-510",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Sổ cờ đỏ trừ điểm",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-511",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Điều khiển điều hòa hiện 16°",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-512",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Điều khiển điều hòa hiện -20° đóng băng",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-513",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Quả bóng biết đếm, bảng 2/413",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-514",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Quả bóng biết đếm, bảng 200/413",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-515",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Quả bóng biết đếm, đủ 413/413",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-516",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Sổ cờ đỏ cộng 100 điểm",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-517",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Đống thư báo ùa vào cửa",
+  "dot": "M2"
+ },
+ {
+  "ma": "BDC-518",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Đồ vật, đạo cụ",
+  "ten": "Điều khiển điều hòa hiện 20°",
+  "dot": "M2"
  }
 ]

@@ -1,0 +1,47 @@
+tieude: Hút Một Ngụm Trà Sữa, Cả Quán Mất Màu! | Bông Đại Tỷ
+tap: 178
+do: BONG=001
+mota: Ly trà sữa mới ngon quá, Bông hút một hơi dài... và cả quán mất màu! Ống hút hút luôn màu sắc xung quanh: tường xám, hoa xám, Cốm cũng xám. Hút tiếp hay trả lại đây?
+tukhoa: trà sữa, trân châu, ống hút, màu sắc, uống trà sữa, quán trà sữa, bạn bè
+ghim: Nếu phải giữ lại đúng một màu, bạn giữ màu gì? 🧋🎨
+bia: HÚT TRÀ SỮA/MẤT MÀU!
+bia_canh: 1
+# mo
+BBC-028 trung xam=.2>1 | =506@0,-.1*1.5^tinh | Rột rột rột... Ngon quá trời! Ngọt, béo, trân châu dai. Có mỗi chuyện là... *sao tự nhiên cái quán này thành phim đen trắng*? ~BAT-059@.2 !!MẤT MÀU RỒI!
+ can xam=1 | BONG.ha.giat | Tớ nhìn xuống tay mình. Xám. Tớ nhìn cái nơ. Xám. Chỉ còn đúng một chỗ có màu: *bên trong cái bụng tớ*. Bảy sắc cầu vồng.
+# vd
+BBC-028 trung | N29.vui.dua@.4 BONG.vui@-.4 | Quán mới khai trương, món đặc biệt tên là "*Trà sữa Đậm Đà*". Cô chủ dặn: "Uống từ từ nhé. Uống nhanh là hút cả thứ khác đấy." Tớ gật đầu. Tớ có nghe đâu.
+BBC-028 trung xam=0>.5 | BONG.Tham_ăn_thèm_thuồng.Uống_nước@-.4 =507@.4,-.1*1.1^tinh | Ngụm đầu, tớ thấy vị dâu. Nhìn lên: *bông hoa đỏ trên bàn trắng bệch*. Ngụm hai, vị lá. Cái cây ngoài cửa sổ thành cây than. ~BAT-184@4
+ can xam=.5 | BONG.long | Mà vị màu nó ngon lắm bạn ơi! Màu vàng thì giòn. Màu xanh thì mát. *Màu hồng thì... như được ai khen.*
+# rac
+BBC-028 trung xam=.5>1 | COM.ha.giat@.4 BONG.cuoi.Uống_nước@-.4 | Cốm vào quán, váy hồng, nơ vàng. Tớ hút thêm một tí. Chỉ một tí thôi. *Rột.* Cốm nhìn xuống váy: "Bông ơi, tớ... tớ bị rửa trôi rồi!" ~BAT-059@4
+BBC-023 trung xam=1 | N51.roi.Vò_đầu_bứt_tóc@.4 N75.roi.gai@-.4 | Ngoài phố thì loạn. Bác thợ sơn vừa sơn xong mười hai cái cửa, quay lại: *mười hai cái cửa màu xám*. Bác đếm lại số thùng sơn.
+BBC-029 trung xam=1 | N92.ha.giat@-.4 N26.roi@.4 | Tiệm tóc đang nhuộm cho khách màu hạt dẻ. Khách soi gương, hét lên: "*Sao tôi già đi bốn mươi tuổi thế này?*" Bác thợ cũng thấy mình già theo.
+BBC-129 trung xam=1 | N124.meu.gai@.4 N24.roi@-.4 | Đèn giao thông có ba đèn, *cả ba đều xám*. Bác tài hỏi: "Đỏ hay xanh thế anh?" Đèn đáp: "Tôi... tôi cũng đang cố nhớ." ~BAT-181@6
+BBC-025 trung xam=1 | N21.gian.hong@.4 ME.roi.nghieng@-.4 | Ở chợ, mẹ tớ không biết cà chua nào chín, quả ớt nào cay. Mẹ mua đại. Tối đó cả nhà ăn một món *gọi là bất ngờ*.
+BBC-009 trung xam=1 | TEO.roi.Đá_cầu@-.4 DUY.roi@.4 | Đội đỏ đấu với đội xanh. Giờ thì đội xám đấu với đội xám. *Tèo chuyền cho đối thủ bảy lần*, còn được đối thủ cảm ơn.
+BBC-014 trung xam=1 | %1@.4,.1*1.6 BI.roi.nghieng@-.4 | Bi về nhà, tìm mãi không thấy con Mướp. Mướp vốn vàng, *giờ xám, nằm trên cái ghế xám*. Bi ngồi lên. Mướp kêu. À, tìm thấy rồi. ~BAT-080@6
+BBC-002 trung xam=1 | MIT.khoc.viet@0 | Trong phòng vẽ, Mít mở hộp bút màu ra. Ba mươi sáu cái bút. *Ba mươi sáu cái cùng một màu.* Mít ngồi khóc, nước mắt cũng xám.
+# nguy
+BBC-028 trung xam=1 | BONG.Tham_ăn_thèm_thuồng@-.4 =506@.4,-.1*1.2^tinh | Tớ thì... tớ vẫn cầm cái ly. *Còn một ngụm cuối.* Dưới đáy có một viên trân châu xanh biếc, đẹp nhất. Hút nốt thôi nhỉ? !!NGỤM CUỐI!
+ can! xam=1 | N29.so.Xua_tay_từ_chối | "Đừng cháu!" Cô chủ quán chạy ra. "*Viên đó là màu của bầu trời!* Hút nốt là ngày mai không có buổi sáng đâu!" ~BAT-047@.3
+BBC-028 can! xam=1 | BONG.Đơ_cứng | Miệng tớ đang ngậm ống hút. Mà cổ họng tớ thì... *đang muốn nuốt*. Bạn có hiểu cái cảm giác ấy không?
+ trung xam=1 | COM.khoc.nghieng@.4 BONG.meu@-.4 | Cốm đứng cạnh, đen trắng từ đầu tới chân, sụt sịt: "Bông ơi. *Tớ không nhớ váy tớ màu gì nữa.*"
+ can xam=1 | COM.long | "Tớ chỉ nhớ là... *lúc mặc nó, tớ thấy vui*," Cốm nói thêm, giọng bé tí. Rồi Cốm đưa cho tớ cái khăn giấy lau miệng.
+# buon
+BBC-028 can xam=1 | BONG.long | Màu hồng. Cái váy mẹ Cốm may, Cốm để dành từ Tết. Tớ biết chứ. *Tớ vừa uống nó mà.*
+# nghi
+BBC-028 can xam=1 | BONG.suy | Tớ nhả ống hút ra. Hút vào thì màu đi vào. Vậy thì... tớ nhìn cái ống. *Ống nào mà chẳng có hai đầu.*
+ can xam=1 | BONG.long.gio | *Thổi ra!* Thổi trả lại! Hết sạch ngon thì thôi vậy! !!THỔI RA!
+# giai
+BBC-028 rong! xam=1>0 | BONG.vui.Thổi_nguội@-.5 =507@.3,-.4/.6*1.3^lo^tinh COM.cuoi.nhao@.9 *26 | Tớ hít một hơi bằng mũi, rồi thổi. *Phùuu... ục ục ục!* Bong bóng bảy màu tuôn ra từ cái ly, bay khắp quán! ~BAT-060@3 ~BAT-060@4
+BBC-028 trung | COM.cuoi.mua@.4 BONG.vui@-.4 | Màu hồng bay một vòng, tìm đúng váy Cốm mà đậu. Cốm xoay tít: "*Hồng! Là hồng! Tớ nhớ rồi!*" ~BAT-065@5
+PX-1 rong! | N51.cuoi.nhao@-.9 N124.cuoi.nhao@-.35,-.2 N21.cuoi.vay@.25 MIT.cuoi.nhao@.75,-.2 *79 | Cửa xanh, cửa đỏ. Cà chua đỏ. Đèn giao thông mừng quá, *bật cả ba màu một lượt*. Mít vẽ ngay một cái cầu vồng. ~BAT-181@4
+BBC-160 trung | BONG.long.nghieng@-.4 =455@.4,-.4/.6*.8^lo^tinh | Còn viên cuối cùng, tớ mang lên mái nhà, thổi thật nhẹ. Nó bay lên, vỡ ra. *Trời xanh trở lại từ trên xuống dưới.* ~BAT-212@5
+BBC-028 can | BONG.hao | Trong ly giờ chỉ còn nước lọc với trân châu. Tớ uống. *Nhạt.* Mà nhìn Cốm quay tít thì thấy ngon.
+# lat
+BBC-028 trung | N29.vui.dua@.4 BONG.vui.cui@-.4 | Cô chủ cười, làm cho tớ ly khác, bình thường thôi: "Ngon thì ngon, mà *đừng hút hết phần của người ta* là được."
+# ket
+BBC-014 trung! | BI.hao.Thổi_nguội@-.4 =506@.4,-.1*1.1^tinh %1@.9,-.2*1.4 *26 | Bi thì nhặt được cái ống cũ. Bi thổi thử, trúng Mướp. *Mướp thành bảy màu.* Nó đi soi gương. Nó quyết định... thôi, thế cũng được. ~BAT-080@7
+# chao
+BBC-028 can | BONG.cuoi.vay | Hôm nay nhìn quanh xem, bạn đang có bao nhiêu màu? *Nhiều hơn mình tưởng đấy.* Bông chào bạn! Rột rột!

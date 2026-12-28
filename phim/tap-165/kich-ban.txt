@@ -1,0 +1,47 @@
+tieude: Kéo Rèm Tới Đâu, Trời Sáng Tới Đó! | Bông Đại Tỷ
+tap: 165
+do: BONG=039
+mota: Cái rèm mới nhà Bông điều khiển được cả mặt trời: kéo ra tới đâu, phố sáng tới đó. Kéo nửa rèm thì nửa phố ngủ, nửa phố đi làm. Rồi con Mướp chui vào rèm chơi trốn tìm...
+tukhoa: rèm cửa, trời sáng, ngủ nướng, cuối tuần, mèo nghịch rèm, phố xá, chuyện gia đình hài
+ghim: Sáng chủ nhật, bạn là phe kéo rèm hay phe trùm chăn? 🌞🌙
+bia: KÉO RÈM/RA MẶT TRỜI!
+bia_canh: 1
+# mo
+BBC-016 trung | =485@0,-.2*1.4^tinh | Xem này. Tớ kéo ra một gang, trời sáng một gang. Tớ kéo vào, *trời tối lại*. Kéo ra. Kéo vào. Ngoài kia có con gà đang phát điên. ~BAT-173@6 !!TỚ KÉO TRỜI!
+ can | BONG.hao | Vâng, chính tớ đấy. *Mặt trời phố này là do tớ kéo.* Và tớ xin lỗi trước vì chuyện hôm chủ nhật.
+# vd
+BBC-025 trung | N21.vui.dua@.4 ME.vui.nghieng@-.4 | Mẹ mua tấm rèm ở chợ vải. Dày, đẹp, chống nắng. Cô bán hàng khoe: "Kéo cái này lại là *tối thui luôn chị nhé*." Cô nói hơi thật quá.
+BBC-016 trung | ME.vui.keo@-.4 =485@.4,-.3*1.1^tinh | Mẹ treo lên cửa sổ phòng tớ. Mẹ kéo soạt một cái, kín bưng. Ngoài đường có tiếng bà Bảy hét: "*Ối! Ai tắt trời đấy?*" ~BAT-074@4
+ can! | BONG.ha.giat | Tớ hé một khe. Một vệt nắng bằng cái thước kẻ chạy dọc phố, *trúng đúng cái mũi bác Ba*. Bác hắt hơi. ~TT-129@6:-6
+# rac
+BBC-016 trung | BONG.hao.keo@-.4 =485@.4,-.3*1.1^tinh | Tớ nghịch thử. Kéo nhanh, trời sáng nhanh. Kéo chậm, *bình minh dài bốn mươi phút*, đẹp như phim. Cả phố đứng ngắm, trễ làm hết.
+PX-1 rong | N42.vui.Chạy@-.8 N43.vui.Chạy@-.4,-.3 N96:ngu.Ngái_ngủ@.4 N75:ngu.Ngái_ngủ@.85,-.3 | Rồi tớ kéo có một nửa. Thế là *nửa phố bên này là sáng, nửa phố bên kia là đêm*. Bên này đi làm, bên kia mặc đồ ngủ.
+BBC-032 trung | N50.roi.gai@.4 N29.cuoi.gio@-.4 | Ở bãi biển, khách tắm nắng nằm thành một hàng dài, cứ tớ nhích rèm thì họ *lăn theo vệt nắng*. Cô bán kem đẩy xe theo cũng mệt.
+BBC-057 trung | N117.roi.gai@0 | Bác tổ trưởng đứng ở giữa đường: chân trái chào buổi sáng, chân phải *chúc ngủ ngon*. Bác không biết nên ăn phở hay đi đánh răng.
+BBC-026 trung | N22.ha.dua@.4 N40.Ngái_ngủ.ngoi@-.4 | Quán phở có cái bàn kê đúng vạch. Khách ngồi một nửa ăn sáng, một nửa ăn khuya. *Bác bán phở tính tiền hai lần.*
+BBC-004 trung | TEO.cuoi.nhao@-.4 COM.nghi.hong@.4 | Trường tớ thì nằm bên nửa đêm. Tèo sướng rơn: "Đêm thì ai đi học!" Cốm chỉ sang bên kia đường: *trường bảy B sáng trưng*, đang thi.
+BBC-017 trung toi=.4 | BI:ngu.gian.Trùm_chăn@-.35 BONG.vui@.4 | Bi ngủ dở giấc, trời sáng. Bi dậy đánh răng, trời tối. Bi đứng giữa nhà, miệng đầy bọt: "*Rốt cuộc là em phải làm gì?*"
+BBC-014 trung | ONG.meu.gai@.4 BA.nghi@-.4 | Ông nội uống thuốc: sáng một viên, tối một viên. Hôm đó ông nhìn ra cửa, cầm lọ thuốc, *ngồi im không dám nuốt*. May mà bà ghi giờ ra giấy.
+# nguy
+BBC-016 trung | BONG:ngu.vui.keo@-.4 =485@.4,-.3*1.1^tinh | Rồi chủ nhật tới. Tớ buồn ngủ quá. Tớ nghĩ: *thêm năm phút thôi mà*. Tớ kéo rèm kín lại. Rồi tớ ngủ. !!5 PHÚT THÔI!
+PX-2 rong toi=.45 | N124.roi.gai@-.8 N24.roi@-.2,-.2 N30.roi@.4 N117.roi.gai@.95,-.2 | Năm phút thành sáu tiếng. *Sáu tiếng không có mặt trời.* Rau héo. Xe đạp húc phải cột đèn. Đám cưới nhà cô Lan, cô dâu đi nhầm sang nhà khác. ~BAT-181@5
+PX-2 trung toi=.4 | N75.so.Gọi_loa_tay@-.4 N22.meu@.4 | Cả phố kéo tới dưới cửa sổ nhà tớ, cầm đèn pin: "Bông ơi! *Cho xin tí sáng!*"
+BBC-016 trung! toi=.35 | BONG:ngu.ha.keo@-.4 =485@.4,-.3*1.1^run^tinh | Tớ bật dậy, túm lấy rèm, giật mạnh. *Kẹt.* Nó không nhúc nhích. Trong rèm có một cục gì tròn tròn, ấm ấm, đang... gừ gừ. ~BAT-080@7
+ can! toi=.3 | BONG:ngu.Đơ_cứng | Mướp. Nó đang chơi trốn tìm. *Với mặt trời.*
+ trung! toi=.3 | BONG:ngu.so.Thì_thầm@-.4 ME:ngu.ha.nghieng@.4 | Mẹ chạy vào: "Kéo đi con!" "Con không dám! *Nó mà cào rách thì trời thủng đấy mẹ!*" Hai mẹ con đứng nín thở, nghe tiếng gừ gừ.
+# nghi
+BBC-016 can toi=.25 | BONG:ngu.suy | Giật nữa thì rách rèm. Rách rèm thì... rách trời à? Không được. Mướp ở trong đó vì tối, êm, *và có cái dây để nghịch*.
+ can toi=.2 | BONG:ngu.long.gio | Vậy phải có thứ còn hay hơn cái dây rèm! Mèo thích gì nhất buổi sáng nhỉ? *Vệt nắng nhảy!* !!VỆT NẮNG!
+# giai
+BBC-016 trung toi=.2 | BONG:ngu.vui.nghieng@-.4 =073@.4,.1*1.5 | Tớ lấy mảnh gương nhỏ của mẹ, hứng cái tia nắng lọt qua khe, bé bằng hạt đậu. *Tớ cho nó nhảy lên tường.* Một cái. Hai cái. ~BAT-065@6
+ trung toi=.15 | %1@.0,.1*1.9 | Cái tai thò ra. Cái mắt thò ra. Mông lắc lắc... *Vồ!* Mướp phóng ra khỏi rèm như tên bắn. ~BAT-080@4.5
+ trung! | BONG:ngu.hao.keo@-.4 =485@.4,-.3*1.1^tinh | *Soạttt!* Tớ kéo một mạch từ đầu này sang đầu kia. Nắng ùa vào. Ngoài kia, cả phố che mắt, rồi vỗ tay rần rần. ~BAT-074@.1:2 ~BAT-072@4
+PX-1 rong | N96.vui.vay@-.9 N75.vui.vay@-.45,-.3 COM.cuoi.nhao@.05 N22.vui.vay@.5,-.3 N117.cuoi.vay@.95 | Đám cưới tìm lại được cô dâu. Rau ngóc đầu dậy. *Con gà gáy một tiếng, chắc nịch, như thể công của nó.* ~BAT-173@5
+BBC-048@-.9,0,0 trung | BONG.Hối_lỗi_cụp_mắt.cui@-.4 N117.long@.4 | Tớ đi xin lỗi từng nhà. Bác tổ trưởng xoa đầu: "Ai chẳng muốn ngủ thêm năm phút. Nhưng *nắng là của chung cháu ạ*."
+BBC-016 can | BONG.vui | Từ đó cả phố họp nhau, thống nhất: sáu giờ kéo ra, sáu giờ kéo vào. *Mỗi tuần một nhà được cầm dây.*
+# lat
+BBC-048@-.9,0,0 trung | N65.vui.nghieng@.4 BONG.nguong@-.4 | Ai xin thêm nắng để phơi chăn thì đăng ký trước. Chị thu tiền điện đăng ký hẳn một buổi chiều vàng, *để đi chụp ảnh cưới*.
+# ket
+BBC-017 trung! toi=.3 | BI.hao.gio@-.4 ME.gian.hong@.4 | Còn Bi thì xin mẹ mua cho Bi *một tấm rèm riêng, bé thôi, treo trước mặt cô giáo*. Mẹ hỏi để làm gì. Bi bảo: "Để lúc trả bài ạ."
+# chao
+BBC-016 can | BONG.cuoi.vay | Sáng mai chuông reo, bạn dậy *kéo rèm hộ cả nhà* nhé. Bông chào bạn! Soạttt!

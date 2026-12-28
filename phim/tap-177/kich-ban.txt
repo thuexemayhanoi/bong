@@ -1,0 +1,46 @@
+tieude: Đeo Khẩu Trang Này, Mùi Hiện Thành Chữ! | Bông Đại Tỷ
+tap: 177
+do: BONG=064
+mota: Khẩu trang mới của Bông ngửi thấy mùi gì là hiện chữ mùi đó ngay trên mặt: "THƠM", "PHỞ", "TẤT BẨN"... Bí mật của cả lớp lộ hết! Cho tới khi nó hiện ra một chữ chẳng ai hiểu.
+tukhoa: khẩu trang, mùi hương, tất bẩn, mùi hương gia đình, chuyện học đường, tủ đồ phép thuật
+ghim: Mùi gì làm bạn nhớ nhà nhất? 👃
+bia: KHẨU TRANG/HIỆN CHỮ!
+bia_canh: 1
+# mo
+BBC-001 trung! | =505@.35,-.1*1.2^tinh TEO.ha.lui@-.45 | Cả lớp quay lại nhìn tớ. Tớ có nói gì đâu! Tớ còn đang bịt miệng! Nhưng *trên mặt tớ thì nó viết to đùng*: "Tất bẩn". ~BAT-062@6 !!TẤT CỦA AI?
+ can | BONG.nguong.lac | Không phải tất tớ. Tớ thề. Cái khẩu trang này nó *ngửi thấy gì là viết ra cái đó*. Và tớ đang ngồi cạnh Tèo.
+# vd
+BBC-133 trung | N129.vui.dua@.4 BONG.vui@-.4 | Tối qua ở chợ đêm, tớ mua cái khẩu trang vải, trơn, màu xanh. Bà bán hàng dặn: "Cái này thật thà lắm. *Ai có gì giấu thì đứng xa ra.*"
+BBC-023 trung | =504@.4,-.1*1.2^tinh BONG.vui.di@-.4 | Sáng ra, tớ đeo đi học. Qua gốc hoa sữa, khẩu trang rung nhẹ, hiện chữ: "*Thơm!*" Có cả hình bông hoa. Dễ thương quá! ~BAT-179@4
+BBC-026 trung | N22.cuoi.vay@.4 BONG.Tham_ăn_thèm_thuồng.nghieng@-.4 | Qua hàng phở, nó hiện: "*Phở bò tái, nhiều hành, chưa trả tiền.*" Bác bán phở đọc xong, quay sang nhìn ông khách ngồi góc.
+BBC-004 trung | COM.vui.nghieng@.4 BONG.vui@-.4 | Gặp Cốm, nó hiện: "Dầu gội dâu tây." Gặp Duy: "Sách mới." Gặp thầy Nghiêm: "Dầu gió, *và một cái kẹo dừa trong túi áo trái*." ~BAT-179@4
+ can | THAY.nguong.che | Thầy đứng im. Thầy lấy cái kẹo ra, *bẻ cho tớ một nửa*. "Em chưa nhìn thấy gì đâu nhé."
+# rac
+BBC-001 trung | TEO.so.Nấp_sau_đồ_vật@-.4 =505@.45,-.1*1.2^tinh | Rồi thì tới vụ cái tất. Tèo khai: đi từ thứ hai. *Hôm nay là thứ sáu.* Thầy mở hết cửa sổ. Quạt trần xin nghỉ. ~BAT-176@6
+BBC-068 trung | N70.nghi.hong@.4 BONG.so@-.4 | Xuống căng tin, nó hiện: "Canh hâm lại, lần ba." Cô căng tin khoanh tay nhìn tớ. *Hôm đó suất cơm của tớ có rất nhiều mướp đắng.*
+BBC-066 trung | HT.nguong.Xua_tay_từ_chối@.4 BONG.vui.gio@-.4 | Lên phòng thầy hiệu trưởng nộp sổ, nó hiện: "*Mì gói. Vị tôm. Vừa ăn xong.*" Thầy vội đứng lên mở cửa sổ, tay kia đẩy cái bát xuống ngăn bàn.
+BBC-014 trung | BO.hao.cat@-.4 ME.nghi.nghieng@.4 =504@0,-.7*.9 | Về nhà. Bố đi làm về, tươi cười: "Anh họp muộn quá em ạ." Tớ đi ngang qua. Khẩu trang hiện: "*Bia hơi. Lạc rang. Nem chua.*"
+ can! | BO.Đơ_cứng | Mẹ đọc từng chữ, thật chậm. Bố từ từ... *lấy cái khẩu trang khác, đeo vào mặt mình*. ~BAT-066@4
+BBC-015 trung | BI.ha.lui@-.4 BA.nghi.gio@.4 | Bi thì khỏi nói. "Kẹo dưới gối. Kẹo sau tủ. *Kẹo trong con gấu bông.*" Bà nội đi thu một vòng, được đầy cái rổ.
+BBC-023 trung | N96.gian.Xua_tay_từ_chối@.4 N117.so.lui@-.4 | Cả phố bắt đầu tránh tớ. Tớ đi bên này đường, người ta sang bên kia. *Ai cũng có một cái mùi không muốn cho ai biết.*
+# nguy
+BBC-007 trung | HT.vui.vay@.4 BONG.so.gai@-.4 | Chiều nay trường đón khách. Tớ được chọn lên tặng hoa. Khách là một bà cụ tóc bạc phơ. Thầy hiệu trưởng dặn: "*Đừng để nó viết linh tinh!*" !!ĐÓN KHÁCH!
+BBC-005 trung | N132.vui.nghieng@.4 BONG.vui.dua@-.4 | Tớ bước lên, đưa bó hoa. Bà cụ cúi xuống. Khẩu trang tớ rung rung. *Nó đang ngửi.* Cả hội trường nín thở. ~BAT-160@4:-6
+ can! | BONG.so | Chữ hiện ra. Chậm lắm. Không phải thơm. Không phải thuốc. Trên đó viết: "*Chờ.*" ~BAT-184@5 !!CHỜ?
+BBC-005 trung | THAY.nghi.gai@-.4 HT.nghi.gai@.4 | Mọi người nhìn nhau. "Chờ" là mùi gì? Có ai *ngửi thấy mùi chờ* bao giờ chưa? Thầy hiệu trưởng cười trừ, định kéo tớ xuống.
+# nghi
+BBC-005 can | BONG.suy | Khoan. Cái này nó chưa sai bao giờ. Tớ nhắm mắt, tự ngửi. *Mùi trầu. Mùi áo cất trong tủ lâu ngày. Mùi ghế đá buổi chiều.*
+ can | BONG.long | Tớ biết mùi này. Nhà bà ngoại tớ, mỗi lần tụi tớ về muộn, *có đúng cái mùi ấy*.
+# giai
+BBC-005 trung | BONG.long.nghieng@-.4 N132.Xúc_động_mím_môi@.4 | Tớ hỏi nhỏ: "Bà ơi, *bà đang chờ ai ạ*?" Bà cụ giật mình. Rồi bà ngồi xuống bậc thềm sân khấu, nắm tay tớ.
+ can | N132.long | Bà bảo sáu mươi năm trước bà học trường này. Hôm chia tay, bốn đứa bạn hẹn nhau: "*Khi nào tóc bạc thì quay lại.*" Năm nào bà cũng về. Năm nào cũng một mình.
+ can | N132.nguong | "Chắc mấy bà ấy quên mất rồi cháu ạ." Bà cười. Khẩu trang của tớ đổi chữ, nhỏ xíu, chỉ mình tớ thấy: "*Vẫn tin.*"
+BBC-053 rong | BONG.vui.Gọi_loa_tay@0 COM.vui.dt@-.8 DUY.vui.dt@.8 | Cả trường vào cuộc! Lục sổ cũ, gọi điện, dán ảnh lên mạng. *Khẩu trang của tớ đi tới đâu, ngửi tới đó.* Ba ngày liền. ~BAT-044@4
+BBC-004 rong | N132.cuoi@0 N47.cuoi.Chạy@-.8 N136.cuoi.vay@.5 BAN.cuoi.vay@1,-.2 | Và rồi, ở cổng trường, có ba mái tóc bạc nữa. Một người chống gậy, một người ngồi xe lăn, *người thứ ba là... bà ngoại tớ*! ~BAT-065@6 !!BÀ NGOẠI Á?!
+ can | BONG.khoc.cui | Bốn mái đầu bạc ôm lấy nhau. Khẩu trang của tớ rung lên lần cuối. Chữ "Chờ" nhòe đi, rồi hiện chữ khác: "*Nắng. Và ô mai.*" ~BAT-184@6
+# lat
+BBC-001 trung | TEO.hao.cat@-.4 =504@.45,-.1*1.2^tinh | Thứ hai, Tèo vào lớp, đứng ngay trước mặt tớ, giơ một chân lên. Khẩu trang hiện: "*Tất mới!*" Cả lớp vỗ tay như thắng giải. ~BAT-072@6
+# ket
+BBC-014 trung | BI.hao.gio@-.4 =505@.45,-.1*1.1^tinh | Bi mượn khẩu trang, đeo cho con Mướp. Nó đi một vòng nhà, dừng trước tủ giày của bố, hiện một dòng dài: "*Không đủ chỗ viết.*" ~BAT-080@7
+# chao
+BBC-023 can | BONG.cuoi.vay | Bạn thử hít một hơi xem nhà mình có mùi gì nhé. *Mùi đó là để nhớ đấy.* Bông chào bạn!

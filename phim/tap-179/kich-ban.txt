@@ -1,0 +1,46 @@
+tieude: Bóng Phải Chạm Đủ Cả Trường Mới Được Ghi Bàn! | Bông Đại Tỷ
+tap: 179
+do: BONG=053
+mota: Trận chung kết có quả bóng kỳ lạ: chỉ chịu lăn vào lưới khi đã chạm đủ 413 người có mặt, kể cả khán giả! 412 người đã chạm rồi. Còn đúng một người chưa được chạm bóng. Ai đấy nhỉ?
+tukhoa: bóng đá, chung kết, đồng đội, không bỏ sót ai, bác bảo vệ, tinh thần đồng đội, chuyện học đường
+ghim: Ở trường bạn, có ai mà ngày nào cũng gặp nhưng ít người chào? 👋
+bia: 412/413/THIẾU 1 NGƯỜI!
+bia_canh: 1
+# mo
+BBC-135 trung! | =508@0,-.1*1.5^lo^run^tinh | Bốn trăm mười hai trên bốn trăm mười ba. *Thiếu một.* Quả bóng đứng khựng lại ngay trước vạch vôi. Nó lắc đầu. Nó nhất định không vào. ~BAT-188@.2 !!THIẾU 1 NGƯỜI!
+ can | BONG.ha.Vò_đầu_bứt_tóc | Còn hai phút! Ai? *Ai chưa chạm bóng?* Giơ tay lên giùm tớ với!
+# vd
+BBC-135 rong | BONG.hao.hong@-.8 TEO.hao.cat@-.35,-.3 N27.vui.coi@.1 N14:xanh.hao@.55,-.3 N148:xanh.hao@.95 | Hôm nay là chung kết. Cả trường ra sân vận động. Học sinh, thầy cô, bố mẹ, *thêm cả cô bán bỏng*. Tổng cộng bốn trăm mười ba người.
+ trung | N27.nghi.gio@.4 =513@-.4,-.1*1.3^tinh | Trọng tài giới thiệu quả bóng mới. Nó có mắt, có bảng số. Luật của nó: "Tôi là bóng của *mọi người*. Ai cũng chạm tôi một cái, tôi mới vào lưới."
+ trung! | BONG.cuoi.Đá_bóng@-.4 =513@.4,-.1/.6*1^lo^xoay=2^tinh | Ai mà tin? Phút thứ hai, tớ sút một quả căng như kẻ chỉ. Thủ môn nằm sấp. Khung thành trống hoác. *Quả bóng phanh lại giữa không trung.* ~BAT-183@6
+ can | =513@0,-.1*1.8^tinh | Nó nhìn tớ, nghiêm khắc như thầy Nghiêm: "*Mới có hai người chạm. Còn bốn trăm mười một.*" Rồi nó lăn về giữa sân.
+# rac
+BBC-135 trung | TEO.meu.gio@-.4 DUY.nghi.Đếm_ngón_tay@.4 | Duy bấm đồng hồ: mỗi người hai giây, mất mười bốn phút. "*Chuyền đi! Chuyền hết!*" Thế là bắt đầu trận bóng lạ nhất lịch sử.
+ rong! | N14:xanh.cuoi.Đá_bóng@-.9 COM.cuoi.Đá_bóng@-.35 =514@.1,-.2/.4*.8^lo^tinh N148:xanh.cuoi.Đá_bóng@.5 MIT.cuoi.Đá_bóng@.95 | Hai đội chuyền cho nhau. Hai mươi hai chạm. Dự bị vào sân: ba mươi chạm. *Không ai còn nhớ ai là đối thủ.* ~BAT-188@3
+BBC-135 trung! | THAY.ha.Đá_bóng@-.35 HT.ha.lui@.4 | Bóng bay lên ghế thầy cô. Thầy Nghiêm đánh gót điệu nghệ. Thầy hiệu trưởng lấy bụng đỡ, bóng nảy ra. *Thầy bảo đấy là kỹ thuật.* ~BAT-026@4
+ trung! | ME.ha.giat@-.4 BO.cuoi.nhao@.4 =514@0,-.3/1.4*.8^lo^tinh | Lên khán đài! Mẹ tớ nhắm mắt đẩy bừa. Bố đánh đầu, kính bay một nơi. *Bà nội đang đan len, đỡ bằng cuộn len.* Hai trăm!
+BBC-135 trung | BI.cuoi.nhao@-.4 ONG.vui.nghieng@.4 | Bi ôm luôn không chịu trả. Phải đổi bằng một que kem. Ông nội thì vỗ nhẹ, hỏi thăm: "Cháu *lăn cả ngày có mệt không*?"
+BBC-135 trung | N70.vui.dua@.4 N65.cuoi.nhao@-.4 | Cô bán bỏng chạm bằng khuỷu tay, vì tay cô dính bơ. Chú thu tiền điện đi ngang cũng bị kéo vào. *Chú chạm xong, tiện thể thu luôn tiền điện của sân.*
+BBC-135 trung! | N79.ha.gio@.4 =508@-.4,-.3/1*1^lo^tinh | "Ba trăm chín mươi! Bốn trăm! *Thưa quý vị, cả sân đang đếm!*" Bình luận viên vừa hét vừa với tay ra chạm một cái. ~BAT-132@.2
+# nguy
+BBC-135 rong! | BONG.vui.Đá_bóng@-.8 =508@.3,-.2*1.1^tinh TEO.cuoi.nhao@-.3,-.3 N14:xanh.cuoi.nhao@.9 | Bốn trăm mười hai! Tớ dốc bóng xuống, cả hai đội chạy theo, cả thủ môn bên kia cũng *né ra mời*. Tớ sút! Và... kít. ~BAT-183@6 !!KÍT!
+ trung | N27.roi.Đếm_ngón_tay@.4 DUY.roi.gai@-.4 | Thiếu một. Trọng tài đếm lại. Duy đếm lại. Cả khán đài điểm danh. Đủ cả mà! *Vậy người thứ bốn trăm mười ba là ai?* ~BAT-160@4
+ can! | BONG.so | Còn một phút. Hết giờ mà chưa vào thì *không ai có cúp cả*. Tớ quay tròn, nhìn từng hàng ghế. Không sót một ai.
+# nghi
+ trung | =508@.35,-.1*1.3^run^tinh TEO.meu.nghieng@-.4 | Tèo ghé tai quả bóng, xin nó châm chước: "Bốn trăm mười hai cũng là nhiều rồi mà." Bóng lắc đầu: "*Thiếu một là thiếu.*"
+BBC-135 can | BONG.suy | Trên sân: đủ. Khán đài: đủ. Khoan. Ai mở cửa sân sáng nay? Ai kẻ vạch vôi? *Ai nhặt hộ tớ cái áo rơi ngoài cổng?*
+ can | BONG.long | Tớ nhìn ra phía cổng. Có một người đứng một mình, quay lưng lại sân, *vẫn đang trông xe cho mọi người*. !!BÁC BẢO VỆ!
+# giai
+BBC-135 trung! | BONG.vui.Chạy@-.4 =508@.3,-.1*1.1^tinh *21 | Tớ ôm quả bóng, chạy ngược sân. Cả đội tớ, cả đội bạn, cả khán đài *cùng ngoái đầu nhìn theo*. ~BAT-070@.3 ~BAT-070@2
+BBC-004 trung | BV.ha.giat@.4 BONG.vui.dua@-.4 | "Bác ơi! *Bác chạm vào đây hộ cháu một cái!*" Bác bảo vệ ngơ ngác: "Bác á? Bác có chơi đâu cháu. Bác chỉ... trông xe thôi."
+ can | BONG.vui.nghieng | "Dạ, *thiếu bác thì không vào được* ạ." ~BAT-184@3
+ trung | BV.Xúc_động_mím_môi@.35 =508@-.35,-.1*1.3^tinh | Bác chùi tay vào áo, chùi rất kỹ. Rồi bác để quả bóng xuống đất, lùi lại ba bước. Bác bảo: "*Hồi trẻ bác đá tiền đạo đấy.*"
+BBC-135 rong! | BV.hao.Đá_bóng@-.7 =515@.5,-.5/1.1*1^lo^xoay=3^tinh BONG.cuoi.nhao@-1.05,-.3 *21 | *Bụp!* Từ tận cổng! Quả bóng vẽ một đường cong qua bốn trăm mười hai cái đầu đang ngửa lên... góc cao... *Vàooooo!* ~BAT-155@2 ~BAT-072@6:2 !!VÀOOOO!
+ rong | BV.cuoi.gio@0 TEO.cuoi.nhao@-.95 N14:xanh.cuoi.nhao@-.5,-.3 COM.cuoi.nhao@.5,-.3 THAY.cuoi.vo@.95 *36 | Cả trường công kênh bác lên. Không biết bàn thắng tính cho đội nào. *Trọng tài ghi: của cả trường.* ~BAT-188@.2
+ trung | N14:xanh.cuoi.Bắt_tay@-.35 BONG.cuoi@.35 | Đội trưởng bên kia bắt tay tớ: "*Lần đầu tiên tớ thua mà vui thế này.*" Tớ bảo: "Cậu có thua đâu. Cậu cũng có một chạm mà."
+# lat
+BBC-004 trung | BV.vui.vay@.4 COM.vui.cui@-.4 | Từ hôm đó, sáng nào vào cổng, bốn trăm mười hai đứa cũng chào: "Cháu chào bác Thắng ạ!" Tên bác là Thắng. *Giờ mới có người hỏi.*
+# ket
+BBC-014 trung! | BI.gian.hong@-.4 =101@.4,0/.3*2.2^nhay^tinh | Quả bóng về nhà tớ chơi, dạy luật cho cái đùi gà. Giờ ăn, đùi gà lắc đầu: "*Chưa chạm đủ cả nhà. Chưa vào mồm.*" ~BAT-062@6
+# chao
+BBC-135 can | BONG.cuoi.vay | Hôm nay bạn đếm thử xem, mình *quên chào ai* không nhé? Bông chào bạn! Bốn trăm mười bốn!

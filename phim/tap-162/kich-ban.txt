@@ -1,0 +1,48 @@
+tieude: Mẹ Khuấy Nồi Canh, Cả Thiên Hà Quay Theo! | Bông Đại Tỷ
+tap: 162
+do: BONG=078
+mota: Cái nồi canh của mẹ Bông nối thẳng với thiên hà: mẹ khuấy một vòng, các ngôi sao xoay một vòng. Khuấy nhanh thì ngày đêm chớp như đèn hỏng, thêm muối thì sao băng rơi. Rồi mẹ cầm... máy xay sinh tố lên!
+tukhoa: thiên hà, vũ trụ, nấu ăn, nồi canh, ngôi sao, mẹ nấu ăn, chuyện vũ trụ hài hước
+ghim: Món mẹ nấu ngon nhất nhà bạn xứng mấy ngôi sao? 🌌🍲
+bia: MẸ KHUẤY CANH/SAO QUAY!
+bia_canh: 1
+# mo
+BBC-015 trung | =478@0,-.1*1.5^tinh | Nhìn kỹ vào nồi canh nhà tớ đi. Kia là hành. Kia là cà chua. Còn kia... *là dải Ngân Hà*. ~BAT-165@.3:-6 !!NGÂN HÀ Á?!
+ can | BONG.nguong.gio | Mẹ tớ khuấy một vòng, ngoài kia các ngôi sao quay một vòng. *Mẹ không biết. Đừng ai nói với mẹ.* Mẹ mà biết thì mẹ run tay mất.
+# vd
+BBC-133 trung | N129.vui.dua@-.4 ME.vui.nghieng@.4 | Cái nồi này mẹ mua ở chợ đêm. Bà bán hàng bảo: "Nồi cũ lắm rồi, *từ hồi vũ trụ mới nấu*." Mẹ tưởng bà nói quá. Mẹ trả giá còn bảy chục nghìn.
+BBC-015 trung | ME.vui.nghieng@-.4 =478@.4,-.1*1.2^tinh | Tối đầu tiên, mẹ nấu canh chua cá. Mẹ khuấy từ từ, vừa khuấy vừa hát. Ngoài cửa sổ, *sao trên trời lượn theo, đúng nhịp bài hát*.
+BBC-160 trung | DUY.ha.giat@.4 =325@-.4,-.1*1.3 | Duy đang ngắm sao trên mái. Duy dụi mắt. Duy lau kính. Duy gọi cho tớ, giọng lạc đi: "Bông ơi... *chòm Đại Hùng vừa nhảy điệu van*."
+ trung | =479@.1,-.8*1.3^xoay=.6^tinh DUY.long.nghieng@-.7 | Tớ chạy lên nhìn. Đẹp không tả được. Cả bầu trời xoay chầm chậm, *lấp lánh như váng mỡ trên mặt canh*. Khoan... như cái gì cơ? ~BAT-212@.3
+BBC-015 can! | BONG.Đơ_cứng | Tớ phóng xuống bếp. Mẹ dừng tay nếm. Trời dừng. Mẹ khuấy tiếp. *Trời quay tiếp.* ~BAT-055@5
+# rac
+BBC-015 trung! | ME.vui.gio@-.4 =347@.4,.1*1.4 | Mẹ bảo: "Hơi nhạt nhỉ." Mẹ rắc nhúm muối. *Vút vút vút!* Mưa sao băng. Cả phố chạy ra ước. Bố ước được tăng lương. ~BAT-155@3
+BBC-160 trung | N58.roi.gai@.4 N93.ha.nghieng@-.4 | Ngoài kia, dân các hành tinh gọi điện hỏi nhau: "Bên ông có thấy *mùi hành* không?" "Có. Bên tôi vừa có mưa cà chua."
+BBC-032 trung! | N50.ha.Chạy@.4 COM.ha.Chạy@-.4 *22 | Mẹ hớt bọt. Ngoài biển, *thủy triều lên rồi xuống trong một nốt nhạc*. Khách du lịch đang phơi nắng, tự nhiên thành khách đang bơi. ~BAT-196@4:-6
+BBC-015 trung | BO.hao.gio@.4 ME.nghi.hong@-.4 | Bố lại gần, ngửi: "Thơm quá! Em cho thêm *tí ớt* đi." Đừng bố ơi! Bố không biết bố đang nói gì đâu!
+PX-2 trung! | =349@0,-.8*1.4^nhay^tinh N117.ha.lui@-.7 | Mẹ cho hai quả. Mười giờ đêm, một ngôi sao đỏ rực *hắt hơi*. Nóng ran cả phố. Người ta đem chăn ra phơi. ~TT-129@4:-6
+BBC-014 trung! toi=0>.7 | BI.ha.giat@-.4 ONG.nghi.gai@.4 | Mẹ khuấy nhanh lên cho khỏi khê. Sáng, tối, sáng, tối, sáng, tối! *Ông nội ăn sáng ba lần trong năm phút.* Bi thay đồ ngủ không kịp.
+ trung | BI.meu.Đếm_ngón_tay@-.4 =140@.4,-.1*1.5 | Tờ lịch tự lật như quạt. Bi hét: "Chị ơi, em vừa *thêm một tuổi* này!" Rồi mẹ dừng tay. "Ơ, hết rồi."
+BBC-023 trung | N117.Ngái_ngủ.Vò_đầu_bứt_tóc@.4 N116@-.4,.1 | Khổ nhất là con gà trống. Nó gáy sáng, gáy trưa, rồi gáy chào buổi tối, *khản đặc cả giọng*. Bác tổ trưởng xin nó nghỉ phép. ~BAT-173@.2
+# nguy
+BBC-015 trung | ME.gian.hong@-.4 =478@.4,-.1*1.2^tinh | Rồi mẹ nhìn đồng hồ: "Thôi chết, muộn quá. *Mẹ xay luôn cho nhanh.*" Mẹ mở tủ. Mẹ lấy ra... ~BAT-066@6
+ can! | ME.vui | ...*cái máy xay cầm tay*. Tốc độ: tám nghìn vòng một phút. !!MÁY XAY Á?!
+BBC-160 rong! nghieng=0>10 | =479@0,-.8*1.7^xoay=3^tinh DUY.so.Dang_tay_che_chắn@-.8 BONG.so.Dang_tay_che_chắn@.8 *6 | "*MẸ ƠI ĐỪNG!*" Lưỡi dao vừa chạm mặt nước. Trên kia, các ngôi sao bắt đầu trượt khỏi chỗ, như bi trên cái mâm nghiêng! ~BAT-155@.2:0
+BBC-043 trung! | N38.ha.Bám_víu_trên_dốc@-.35 N58.ha.Bám_víu_trên_dốc@.4 | Sao Hỏa thì mọi người bám vào cột cờ. Quản trạm la lên: "*Ai khuấy đấy? Ai mà khuấy ẩu thế?*" ~BAT-136@3
+BBC-015 trung! | BONG.so.Dang_tay_che_chắn@0,.1 ME.ha.giat@.6 | Tớ lao vào bếp, dang tay che cái nồi. Mẹ giật mình: "Con làm gì thế? *Bỏng bây giờ!*" Nồi đang xoáy như lốc. Dừng tay cũng không kịp nữa.
+# nghi
+BBC-015 can | BONG.suy | Xoáy theo chiều này rồi. Nó tự quay. Lấy cái gì cản lại? Múc ra thì vơi mất sao. *Khoan... mẹ vẫn dạy tớ khi canh xoáy mạnh quá...*
+ can | BONG.long.gio | *Khuấy ngược lại!* Thật chậm. Một vòng thôi! !!KHUẤY NGƯỢC!
+# giai
+BBC-015 trung | BONG.vui.nghieng@-.4 =478@.35,-.1*1.3^tinh | Tớ cầm cái muôi gỗ, đặt vào sát thành nồi, kéo ngược chiều. Nặng như kéo cả cái biển. Một phần tư vòng... nửa vòng... ~BAT-160@.2:-6
+ trung | ME.long.nghieng@.35 BONG.vui@-.3 | Rồi có bàn tay mẹ đặt lên tay tớ. Mẹ không hỏi gì. Hai mẹ con *khuấy cùng nhau, chậm, tròn, và đều*.
+BBC-160 rong | =479@0,-.8*1.5^xoay=.2^tinh DUY.Nhẹ_nhõm_thở_phào@-.8 | Trên kia, từng ngôi sao trượt về, khẽ khàng *ngồi lại đúng chỗ của mình*. Trời yên như mặt bát canh nguội. ~BAT-184@4
+BBC-014 rong | ME.vui.dua@0 BO.cuoi@-.85 BI.cuoi@-.45,-.3 BONG.cuoi@.45,-.2 ONG.cuoi@.9 | Mẹ bưng canh ra. Bố húp một thìa, nhắm mắt: "Canh này... *ngon nhất vũ trụ*." Bố nói câu đó hằng ngày. Hôm nay là lần đầu nó đúng.
+ can | ME.nguong | Mẹ cười: "Nấu ăn có gì đâu. Vội là hỏng. *Cứ đều tay là được.*"
+BBC-160 trung | ONG.vui.chi@.4 BONG.long@-.4 | Ông nội chỉ lên trời: "Bông nhìn kìa. Hôm nay sao *sắp thẳng hàng hơn mọi khi*." Tớ cười. Chắc tại mẹ con tớ khuấy khéo quá.
+# lat
+BBC-015 trung | ME.vui.nghieng@-.4 =478@.4,-.1*1.2^tinh | Mẹ nếm lại lần cuối, gật gù: "Ừ, *vừa sao* rồi." Tớ giật mình. Mẹ... mẹ biết từ bao giờ thế ạ? Mẹ nháy mắt.
+# ket
+BBC-015 trung! | BI.hao.gio@-.4 =361@.4,-.1*1.2 | Hôm sau, Bi xin nấu mì gói. Bi khuấy bằng đũa, khuấy loạn xạ, *khuấy cả hai tay*. Sáng đó báo đăng: mặt trăng bị chóng mặt. ~BAT-212@6
+# chao
+BBC-160 can | BONG.cuoi.vay | Tối nay ai nấu cơm cho bạn, nhớ chạy vào *khuấy hộ một vòng* nhé. Chậm thôi! Bông chào bạn!

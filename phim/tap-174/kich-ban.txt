@@ -1,0 +1,46 @@
+tieude: Thả Viên Đá, Thiên Thạch Rơi Xuống Ngõ! | Bông Đại Tỷ
+tap: 174
+do: BONG=008
+mota: Cứ ai thả viên đá vào cốc nước là một thiên thạch băng rơi xuống gần đó. Một viên bé thì cục bé, cốc trà đá vỉa hè thì... cả ngõ thành bãi đá! Bà bán nước lại đang có 40 khách.
+tukhoa: thiên thạch, đá lạnh, trà đá vỉa hè, trời nóng, vũ trụ, chuyện hài phố phường, sao băng
+ghim: Trời nóng bạn uống gì đầu tiên: trà đá, nước mía hay sinh tố? 🧊
+bia: THẢ ĐÁ/RƠI THIÊN THẠCH!
+bia_canh: 1
+# mo
+BBC-018 trung! | =498@0,-.2*1.6^tinh | Keng. Tớ chỉ thả *một viên đá vào cốc nước*. Đúng một viên thôi. Rồi trời tối sầm, có tiếng rít... và cái này nằm giữa sân nhà tớ. ~BAT-155@5 !!AI NÉM ĐẤY?
+ can | BONG.so.gio | Nó lạnh. Nó bốc khói. Nó có mắt. Nó hỏi tớ: "*Ai gọi đá đấy ạ?*"
+# vd
+BBC-003 trung | =499@.4,-.1*1.3^tinh BONG.nghi.nghieng@-.4 | Tớ thử lại cho chắc. Tớ chọn viên bé bằng hạt lạc. Thả. *Tách.* Trên mái có tiếng "cộp". Một thiên thạch bé bằng quả cam. ~BAT-056@4
+ can | BONG.long.chi | Hiểu rồi! Trên này thả viên nào, *trên kia rơi viên ấy*, chỉ là to hơn chừng một nghìn lần. Vậy thì mùa hè này... ôi không.
+BBC-023 trung | N105.vui.gio@.4 =268@-.4,.1*1.4 | Vì đầu ngõ tớ có bà Tám bán trà đá. Hôm nay nóng ba mươi tám độ. *Bà có bốn mươi khách.* Mỗi khách hai viên. Bà vừa cầm cái xẻng xúc đá lên. !!ĐỪNG BÀ ƠI!
+# rac
+BBC-023 rong! | =498@-.7,-.3*.9^roi^tinh =498@.1,.0*.8^roi^tinh =498@.8,-.4*.9^roi^tinh N40.ha.Chạy@-.2,-.6 N43.ha.Chạy@.45,-.6 | *Ầm! Ầm! Ầm!* Đá rơi như mưa! Chú xe ôm đang ngáp, một cục rơi ngay trước bánh xe. Chú tắt máy, đi bộ luôn cho lành. ~BAT-146@.2:0
+BBC-023 trung | N105.ha.gai@.4 N75.nghi.Uống_nước@-.4 | Bà Tám ngẩng lên: "Trời hôm nay lạ nhỉ." Rồi bà lại xúc. Bác Ba nhấp ngụm trà: "Bà cho *thêm viên nữa* cho mát."
+BBC-014 trung! | BO.hao.Uống_nước@-.4 =499@.42,-.1*1.3^tinh | Bố tớ thì pha cà phê sữa đá. Bố thích nhiều đá. Bố đổ cả khay. *Mười sáu viên.* Bố chưa kịp khuấy. ~BAT-034@6
+BBC-068 trung | N70.ha.giat@.4 TEO.nguong@-.4 | Căng tin trường giờ ra chơi: hai trăm cốc nước sấu. Cô căng tin vừa nghiêng khay đá thì *cái mái tôn thành cái rổ*. Tèo vẫn đứng xếp hàng, đội mũ bảo hiểm.
+BBC-119 rong! | =498@-.6,-.6/.8*.9^roi^tinh =498@.3,-.8/1*.9^roi^tinh DUY.ha.gio@0,.1 | Duy ở trên mái, nhìn qua kính thiên văn, hét: "*Mưa thiên thạch cấp mười sáu!* Các nhà khoa học đang hỏi nhau vì sao nó có mùi cà phê!"
+BBC-070 trung | N72.gian.gio@.4 BO.nguong.gai@-.4 =498@0,-.9*.9^tinh | Sếp bố thì thích nước chanh. Một cục rơi xuyên cửa sổ phòng họp, nằm trên bàn. Sếp nói: "Ai để *cái chặn giấy* này ở đây?"
+BBC-043 trung | N38.gian.hong@.4 =498@-.4,-.1*1^tinh | Trên Sao Hỏa, bác quản trạm đứng đếm thiên thạch bay qua cửa sổ: "Đứa nào ở dưới kia khát *kinh thế*?" Bác gọi điện xuống, máy bận.
+BBC-058 trung | N34.ha.lui@-.4 =498@.4,-.3*1^tinh | Tận cung vua cũng dính. Bệ hạ vừa gọi ly sinh tố. Thiên thạch rơi trúng ngai vàng. *Vua ngồi lên. Vua đứng phắt dậy.* Lạnh quá.
+ trung | BONG.so.Gọi_loa_tay@-.4 N34.nguong@.4 | Tớ xin vua ra lệnh cấm đá. Vua gật đầu, cầm bút ký, tay kia vẫn *khuấy cốc sinh tố*. Keng. Ngoài sân có tiếng "ầm". Vua ký chậm lại.
+# nguy
+BBC-023 trung | =498@.35,-.2*1.2^tinh BONG.meu.Dang_tay_che_chắn@-.4 | Tớ chạy đi từng nhà: "Đừng ai thả đá nữa!" Mà trời thì cứ *mỗi lúc một nóng* thêm. Ai cũng gật đầu. Rồi ai cũng... thò tay vào tủ lạnh.
+BBC-084 trung! | =394@.4,.1*1.3 N86.so@-.4 | Rồi cô y tá gọi tớ: bệnh viện mất điện từ trưa. Trong đó có *em bé mới sinh*, nóng đỏ cả người, khóc không nín. ~BAT-140@.3 !!NÓNG QUÁ!
+ can! | BONG.so | Ngoài đường thì toàn đá là đá, đi không nổi. Trong nhà thì ai cũng nóng. *Đá thì thừa mà chỗ mát thì không có.*
+ trung | N51.roi.gai@.4 N117.meu@-.4 =498@0,-1*.9^tinh | Chú thợ điện muốn tới bệnh viện mà kẹt ngoài đầu ngõ. Ba mươi cục thiên thạch chắn lối, *cục nào cũng xin lỗi mà không cục nào biết đi*.
+# nghi
+BBC-023 can | BONG.suy | Khoan. Tớ vừa nói gì nhỉ? "Đá thì thừa mà chỗ mát thì không có." Ơ... *sao hai thứ đó lại ở hai chỗ khác nhau*?
+ trung | =498@.4,-.2*1.2^tinh BONG.long.nghieng@-.4 | Tớ cúi xuống hỏi cục thiên thạch: "Này, cậu *có mệt không* nếu tớ nhờ cậu đứng im một chỗ?" Nó bảo: "Tôi rơi mấy triệu năm rồi. Tôi mê đứng im."
+# giai
+BBC-023 rong | BONG.vui.day@-.95 N40.vui.day@-.45,-.2 =498@.05,-.1*1^tinh N117.vui.day@.5,-.2 BO.vui.day@.95 | Cả phố xúm lại lăn đá! Hò dô ta! Mỗi nhà một cục, đặt trước quạt. *Gió thổi qua thành gió Đà Lạt.* ~BAT-065@6
+BBC-084 trung | =498@-.35,-.4*1^tinh =395@.4,.1*1.3 | Cục to nhất, đẹp nhất, chở tới phòng em bé. Nó lăn vào, rón rén, thu mình lại cho khỏi kêu. Em bé thở ra một hơi. *Ngủ ngon.* ~BAT-184@7
+BBC-023 trung | N105.cuoi.vay@.4 N21.cuoi.dua@-.4 =498@0,-.8*.9^tinh | Rau của cô bán rau nằm trên đá, tươi roi rói. Cá cũng thế. Bà Tám treo biển mới: "*Trà đá vũ trụ. Miễn phí cho người đẩy đá.*"
+BBC-084 trung | N51.cuoi.vay@.4 N86.cuoi.vo@-.4 | Đường vừa thông thì chú thợ điện chạy một mạch tới. *Tạch.* Đèn sáng, quạt quay. Cô y tá thơm vào má cục thiên thạch. Nó đỏ mặt, chảy mất một góc.
+BBC-160 trung | =498@.3,-.3*1.1^tinh BONG.vui.nghieng@-.4 | Tối đó tớ ngồi cạnh nó, chân thò vào vũng nước mát. Nó kể chuyện bay một mình trong tối. *Nó bảo ở đây ồn, nhưng vui.*
+ can | BONG.hao | Thứ gì rơi xuống đầu mình, *khoan hãy bực*. Biết đâu nó là cái mình đang thiếu.
+# lat
+BBC-023 trung | =358@.4,.1*1.4 BONG.long.vay@-.4 | Hết hè, đá tan hết, chỉ còn vũng nước. Trong vũng nước có một chấm sáng lấp lánh, nháy tớ một cái. *Hẹn sang năm nhé.* ~BAT-175@6
+# ket
+BBC-015 trung! | BI.hao.gio@-.4 =499@.4,-.1*1.3^tinh | Bi thì còn một thắc mắc: "Thả đá thì rơi thiên thạch. Vậy thả *viên kem* thì sao hả chị?" Bi thả rồi. Bi thả trước khi hỏi. ~BAT-155@7:-2
+# chao
+BBC-018 can | BONG.cuoi.vay | Trời nóng, bạn nhớ uống nhiều nước nhé. Thả đá thì... *ngó lên trời một cái đã*. Bông chào bạn!

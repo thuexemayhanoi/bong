@@ -1,0 +1,46 @@
+tieude: Nếu Mưa Rơi Ngược Từ Đất Lên Trời? | Bông Đại Tỷ
+tap: 166
+do: BONG=085
+mota: Nếu mưa không rơi xuống mà bay ngược từ dưới đất lên trời thì sao? Ô phải đi vào chân, chậu thì úp xuống đất, và đám mây ướt sũng phải đi... tắm! Còn ao làng thì cạn queo.
+tukhoa: nếu thì, mưa rơi ngược, vì sao có mưa, vòng tuần hoàn của nước, khoa học vui, trời mưa, áo mưa
+ghim: Mưa mà rơi ngược thì bạn che ô ở đâu? ☔
+bia: MƯA RƠI/NGƯỢC!
+bia_canh: 1
+# mo
+PX-1 trung | =486@0,-.1*1.5^nang=.5^tinh | "Chào cậu! *Tớ đi lên đây!*" Đó là một giọt mưa. Nó vừa chui ra từ dưới đất, lễ phép chào tớ, rồi bay thẳng lên trời. ~BAT-155@4 !!MƯA ĐI LÊN!
+ can | BONG.nguong.gio | Tưởng tượng thôi nhé! Nếu mưa không rơi xuống nữa, mà *rơi ngược từ đất lên trời*, thì áo mưa của tớ... mặc kiểu gì đây?
+BBC-003 trung | BONG.vui.chi@-.4 =487@.4,-.3*1^tinh | Mà bạn biết không, nước vẫn đi lên suốt đấy chứ! Nắng làm nước bốc hơi, bay lên thành mây, rồi mới rơi xuống. *Chỉ là lúc đi lên, nó tàng hình.* !!CHUYỆN CÓ THẬT!
+# vd
+PX-1 trung | BO.ha.giat@-.4 =049@.4,.1*1.4 | Bảy giờ sáng, trời quang, bố đi làm, ung dung. Tách. Một giọt chui vào ống quần. Tách tách tách. *Bố ướt từ dưới ướt lên.* ~BAT-061@4 ~BAT-061@5
+ trung | BO.hao.cat@-.35 =196@-.3,.2/.02*1.3^lat | Bố nghĩ ra ngay: lật ngược cái ô, *xỏ hai chân vào giữa mà đi*. Trông như bông hoa biết chạy. Cả phố bắt chước.
+BBC-018 trung | ME.vui.nghieng@-.4 =028@.4,.1*1.3 | Mẹ thì cười tít. Quần áo phơi trên cao, *mưa mấy cũng còn lâu mới tới*. Lần đầu tiên trong đời làm mẹ, mẹ không phải chạy ra rút đồ.
+BBC-004 trung | COM.cuoi.nhao@-.4 TEO.cuoi.nhao@.4 *22 | Sân trường thì thành công viên nước. Mưa phun từ dưới lên, nhột nhột bàn chân. *Tèo cười tới mức không đứng nổi.* ~BAT-073@4
+BBC-031 trung | %3@-.4,.1*1.4 %4@.2,-.1*1.2 %4@.6,.1*1.2 | Đàn vịt thì lúng túng. Vịt đang bơi, nước dưới bụng *bay đi đâu mất*. Vịt đầu đàn ngước lên trời, kêu một câu rất dài. ~BAT-082@5
+BBC-023 trung | N39.cuoi.vay@.4 N96.vui.vay@-.4 | Cô bán hàng rong đổi nghề nhanh nhất: sáng bán áo mưa, trưa bán *quần mưa*, chiều bán tất mưa. Bà Bảy mua đủ bộ, trông như cây nấm úp ngược.
+# rac
+BBC-001 trung | THAY.ha.lui@.4 DUY.nghi.gai@-.4 =486@0,.1*.9^nang=.6^tinh | Rồi mưa mọc lên cả trong lớp. Thầy đang viết bảng, một giọt đi qua viên phấn, đi qua kính thầy, *xin lỗi thầy rồi chui qua trần*. ~BAT-116@.3:-8
+BBC-026 trung | N22.meu.Dang_tay_che_chắn@.4 =031@-.4,.1*1.5 | Quán phở khổ nhất: nước phở *bay lên trước cả mưa*. Khách nào nhanh thì há miệng đón trên không. Bác bán phở phát cho mỗi người cái vợt.
+BBC-093 trung | BI.khoc.Vò_đầu_bứt_tóc@0 | Bi đi tắm. Bi mở vòi sen. Nước phụt lên trần, *không giọt nào trúng Bi*. Bi phải trồng cây chuối mà tắm. Xà phòng chui vào mũi.
+BBC-020 trung | N54.meu.nghieng@.4 =044@-.4,.1*1.4 | Ở quê, bác nông dân nhìn luống rau: gốc thì khô cong, *lá thì ướt đẫm*. Rau không biết uống bằng lá. Rau rũ xuống, khát.
+BBC-160 trung | =487@0,-.6*1.4^run^tinh | Còn ở trên kia, đám mây đang ngồi ngay ngắn thì bị *cả triệu giọt nước tạt từ dưới lên*. Ướt sũng. Nó kêu: "Ơ! Tôi vừa sấy tóc xong!" ~BAT-196@4:-6
+BBC-160 trung | N161.nghi@.4,-.3 =487@-.4,-.4*1.1^tinh | Nó phải đội mũ tắm. Nó vắt áo. *Trăng ngồi bên cạnh cũng ướt lây.* Nó hỏi trăng: "Dưới ấy họ giận gì mình à?"
+# nguy
+BBC-081 trung! | %5@-.3,.1*1.6 =416@.4,-.1*1.2^run^tinh | Ba ngày sau thì hết vui. Ao làng *cạn queo*. Con cá vàng nằm co ro trong vũng nước bé bằng cái bát, hỏi con ếch xem còn chỗ không. !!AO CẠN RỒI!
+BBC-132 rong! | N54.so@-.7 N117.so.gai@.1 ME.so@.8,-.2 | Giếng cạn. Vòi khô. Lúa ngả màu. Nước cứ *đi lên mà không về*. Mà trên cao, mây thì mỗi lúc một to, đen kịt, nặng trĩu. ~BAT-116@4:-4
+ trung! | =487@0,-1*1.8^to^run^tinh BONG.so.lui@-.8 | Nó sắp vỡ rồi! Cả ba ngày mưa dồn trong một cái bụng mây. "*Tôi... không... giữ... nổi... nữa!*" ~BAT-034@6
+ can! | BONG.so.Gọi_loa_tay | "Mây ơi! *Sao cậu không thả xuống?*" Mây mếu máo: "Tôi biết thả thế nào! *Tụi nó quên đường về rồi!*"
+# nghi
+BBC-132 can | BONG.suy | Quên đường về? Ừ nhỉ. Giọt nước nào cũng chỉ biết mỗi hướng đi lên. Phải có gì ở dưới này *gọi nó về* chứ.
+ trung | =486@.4,-.1*1.2^tinh BONG.long.nghieng@-.4 | Tớ hỏi giọt nước ban sáng: "Ở dưới này cậu nhớ gì nhất?" Nó nghĩ: "*Mùi đất.* Lúc mới mưa ấy. Thơm lắm." !!MÙI ĐẤT!
+# giai
+BBC-020 rong | BONG.vui.nhat@-.8 N54.vui.nhat@-.2,-.2 BI.vui.nhat@.35 ONG.vui.nhat@.9,-.2 | Cả làng ra ruộng. Cuốc, xẻng, tay không. *Xới đất lên!* Đất khô được lật, hơi nóng bốc lên, thơm nồng, bay thẳng tới bụng mây. ~BAT-105@.3:-8
+BBC-132 trung | =487@0,-.9*1.5^tinh | Đám mây hít hít. Trong bụng nó có tiếng lao xao: "Ơ... *mùi nhà mình*!" "Mùi nhà mình kìa!" "Về thôi!" ~BAT-184@5
+PX-4 rong! Mưa_rào | BONG.cuoi.nhao@-.7 BI.cuoi.nhao@-.1,-.2 N54.cuoi.gio@.45 COM.cuoi.nhao@.95,-.2 | *Ào ào ào!* Mưa! Mưa rơi xuống! Đúng chiều! Lúa ngửa mặt lên uống. Con ếch nhảy tõm xuống ao, *ao đầy trở lại*. ~BAT-116@.2:0 !!MƯA XUỐNG!
+ can Mưa_rào | BONG.long | Giọt nước nào cũng đi lên, rồi lại xuống, rồi lại lên. *Đi xa tới mấy cũng có chỗ để về.*
+BBC-160 trung | =487@0,-.5*1.3^tinh N161.vui@.8,-.4 | Trên cao, đám mây tháo mũ tắm, thở phào, *nhẹ tênh như bông*. Trăng đưa cho nó cái khăn khô.
+# lat
+BBC-018 trung! Mưa_rào | ME.ha.Chạy@-.4 =028@.4,.1*1.3 | Chỉ có một người quên. Mẹ đứng ngoài sân, nhìn dây phơi. *Đồ của cả nhà bốn người.* "ÔI QUẦN ÁO CỦA TÔI!" ~BAT-116@.2:-4
+# ket
+PX-1 trung | BO.nguong.cat@-.35 =196@-.3,.2/.02*1.3^lat N75.nghi.nghieng@.45 | Bố thì vẫn xỏ chân vào ô đi làm. Bác Ba bảo mưa xuôi rồi anh ơi. Bố nói nhỏ: "*Tôi kẹt.*" ~BAT-034@6
+# chao
+PX-1 can | BONG.cuoi.vay | Mưa đầu mùa, bạn thử hít một hơi xem, *mùi đất thơm lắm*. Nhớ mang áo mưa nhé! Bông chào bạn!

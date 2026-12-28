@@ -1,0 +1,48 @@
+tieude: Quả Cầu Chỉ Bay Về Người Cười To Nhất! | Bông Đại Tỷ
+tap: 172
+do: BONG=033
+mota: Giải cầu lông trường Bông có quả cầu rất lạ: nó luôn bay về phía ai cười to nhất. Muốn cầu rơi bên sân đối thủ thì phải... chọc cho họ cười! Thầy Nghiêm làm trọng tài thì mặt lạnh như tiền.
+tukhoa: cầu lông, thi đấu, chuyện cười, nín cười, trọng tài, thầy giáo nghiêm khắc, thể thao học đường
+ghim: Kể một câu chuyện cười ngắn nhất bạn biết xem nào! 😂🏸
+bia: CƯỜI LÀ/THUA!
+bia_canh: 1
+# mo
+BBC-009 trung! | =495@0,-.1/.9*1.2^lo^xoay=2^tinh COM.Rưng_rưng_cố_nén.Run_cầm_cập@-.6 | Đừng cười. Đừng cười. *Đừng cười!* Cốm cắn môi, mặt đỏ như quả cà chua. Quả cầu đang lơ lửng ngay trên đầu Cốm, *chờ*. ~BAT-207@.2:-8 !!ĐỪNG CƯỜI!
+ can | BONG.nguong.gio | Quả cầu này nó không theo gió, không theo vợt. Nó theo tiếng cười. *Ai cười to nhất, nó bay về người đó.*
+# vd
+BBC-009 rong | THAY.thuong@0,-.3 COM.vui.vay@-.8 DUY.vui@.5 TEO.hao.cat@.9 | Chung kết cầu lông toàn trường. Bên này: tớ với Cốm. Bên kia: Duy với Tèo. Trọng tài: *thầy Nghiêm*. ~BAT-047@.3
+ trung | HT.vui.dua@.4 =495@-.35,-.1*1.2^tinh | Thầy hiệu trưởng trao quả cầu mới, có mặt, có má hồng. Thầy dặn: "Cầu này nhạy lắm. *Đánh cho nghiêm túc nhé.*" Quả cầu khúc khích.
+BBC-009 trung! | BONG.hao.nhao@-.35 =051@.4,.1*1.4 | Tớ phát cầu. Đẹp như trong phim. Cầu bay sang sân bên kia, Duy giơ vợt, Tèo vấp dây giày. Tớ phì cười. *Cầu quay đầu lại.* ~BAT-187@6
+ can! | BONG.ha | Bộp. Rơi đúng *sân của tớ*. Một không cho đội bạn. ~BAT-031@.2
+# rac
+BBC-009 trung | TEO.Đắc_ý_nhếch_mép.Thì_thầm@-.4 DUY.nghi.nghieng@.4 | Tèo hiểu ra đầu tiên: "Duy. Không cần đánh nữa. *Cần kể chuyện.*" Từ giây phút đó, trận cầu lông thành cái hội tấu hài.
+BBC-009 trung | TEO.hao.Gọi_loa_tay@-.4 BONG.Rưng_rưng_cố_nén@.4 | Tèo hét qua lưới: "Đố biết con gì *đập thì sống, không đập thì chết*?" Tớ mím môi. "Con tim!" Khỉ thật. Tớ cười. Hai không. ~BAT-073@6
+ trung | BONG.hao.Gọi_loa_tay@-.4 DUY.Đơ_cứng@.4 | Tớ trả đòn: "Duy! Có quả gì *càng cho người ta lại càng nhiều*?" Duy nghĩ thật. Duy lấy giấy ra tính. *Duy không cười được vì bận giải.*
+BBC-009 trung! | COM.hao.Múa_nhịp_đơn@-.4 TEO.cuoi.Ôm_bụng_cười_lăn@.45,.1 | Cốm nghĩ ra chiêu khác. Cốm bắt chước dáng đi của Tèo lúc bị chó đuổi. *Tèo lăn ra sàn!* Vèo, bộp, vèo, bộp. Bốn đều! ~BAT-073@4
+BBC-009 trung | DUY.hao.gio@.4 COM.Rưng_rưng_cố_nén@-.4 | Duy cũng tung ra vũ khí bí mật. Duy tháo kính, nhìn thẳng vào Cốm, nói rất nghiêm trang: "*Tớ ngủ với một con vịt bông tên là Giáo Sư.*" Cốm gục.
+BBC-053 rong | BO.cuoi.vo@-.9 ME.cuoi.che@-.4,-.3 ONG.cuoi@.15 BA.cuoi.che@.6,-.3 BI.cuoi.nhao@.95 | Khổ nỗi khán giả cũng cười. Cầu bay lên khán đài, bay xuống, bay lên. Bố tớ cười to quá, *cầu nằm hẳn trong lòng bố*. ~BAT-067@4
+ can | BO.nguong.dua | Bố rón rén đem trả: "Xin lỗi... *tại nó hay thật*."
+ trung | MIT.cuoi.nhat@.4 BONG.nguong@-.4 | Mít nhặt cầu thì khổ nhất. Mít mới sáu tuổi, cái gì Mít cũng thấy buồn cười. *Quả cầu nằm trên đầu Mít ba lần liền*, trọng tài phải mời Mít ra ngoài.
+# nguy
+BBC-009 trung | N79.ha.gio@.4 =453@-.4,-.4*1 | Hai mươi đều! Bình luận viên khản cả giọng! Còn đúng *một quả cuối cùng*. Ai cũng biết: đứa nào phì cười trước là thua. ~BAT-132@.2 !!QUẢ CUỐI!
+ rong! | BONG.Đơ_cứng@-.9 COM.Đơ_cứng@-.5,-.3 =495@0,-.2/1.3*1^lo^tinh TEO.Đơ_cứng@.5,-.3 DUY.Đơ_cứng@.9 | Bốn đứa đứng im như tượng, mặt nặng như đá. Quả cầu bay lơ lửng chính giữa lưới. *Chờ. Chờ. Chờ.* ~BAT-160@.2
+ trung | TEO.Rưng_rưng_cố_nén.Run_cầm_cập@-.4 DUY.Rưng_rưng_cố_nén@.4 | Một phút. Hai phút. Tèo kể hết chuyện cười rồi. Tớ cũng kể hết chuyện cười rồi. *Vai đứa nào cũng rung rung.* Không khí căng như dây đàn.
+ can! | COM.so.Thì_thầm | Rồi trong cái im lặng khủng khiếp ấy, từ dưới sàn vang lên một tiếng... "*Bủm.*" ~BAT-062@6 !!AI ĐẤY?!
+BBC-009 trung | THAY.Đơ_cứng@0 | Cả nhà thi đấu quay lại nhìn. Tiếng đó phát ra từ... ghế trọng tài. *Thầy Nghiêm. Mặt thầy không một nếp nhăn.*
+ can | THAY.thuong.coi | Thầy hắng giọng, nói đều đều: "*Ghế kêu.* Các em thi đấu tiếp đi." Cái ghế nhìn thầy. Cái ghế cũng thấy oan.
+# nghi
+BBC-009 can | BONG.suy | Không ai dám cười. Mà nhịn thế này thì nổ tung mất. Tớ nhìn thầy. Khóe miệng thầy... *giật giật*. Hình như thầy cũng đang nhịn!
+ can | BONG.long | Thầy nhịn bao lâu rồi nhỉ? *Từ đầu năm học chưa ai thấy thầy cười.* Chắc mỏi lắm.
+# giai
+BBC-009 trung | BONG.vui.nghieng@-.4 THAY.nguong@.4 | Tớ bỏ vợt xuống, nói nhỏ: "Thưa thầy, em *cũng hay bị thế lúc ăn khoai* ạ." ~BAT-066@5
+ can! | THAY.cuoi.che | "*Hự...*" Thầy lấy tay che miệng. Muộn rồi. "Há há há HÁ HÁ HÁ!" Thầy cười! Thầy Nghiêm cười! Kính rơi luôn! ~BAT-073@3:2 !!THẦY CƯỜI!
+ trung! | =495@.32,.05/1.4*.6^tinh THAY.cuoi@.3 COM.cuoi.nhao@-.5 | *VÈO!* Quả cầu lao tới như tìm được mẹ, đậu phập lên mũi thầy. Không thuộc bên nào hết. *Đúng vạch giữa.* ~BAT-029@.2
+BBC-009 rong! | THAY.cuoi.nga@0 TEO.cuoi.Ôm_bụng_cười_lăn@-.8,.1 DUY.cuoi.che@.45,-.3 COM.cuoi.nhao@-.35,-.4 BONG.cuoi.nhao@.9 *36 | Thế là thôi, vỡ đê! Hai đội cười, khán đài cười, thầy hiệu trưởng cười rơi cả tập bằng khen. *Không ai nhớ tỉ số nữa.* ~BAT-067@.3
+ trung | HT.vui.dua@.4 THAY.nguong@-.4 =119@0,-.6*1.3 | Cúp năm nay khắc ba chữ: "*Hòa. Vui quá.*" Còn giải cười to nhất thì trao cho một người từ trước tới giờ chưa từng được đề cử.
+ can | THAY.long | Thầy lau kính: "Tại các em có bao giờ kể cho thầy nghe đâu. *Thầy cứ tưởng... thầy không được mời.*"
+# lat
+BBC-001 trung | THAY.vui.gio@.4 COM.Đơ_cứng@-.4 | Từ đó, tiết nào thầy cũng mở đầu bằng một câu chuyện cười. *Dở kinh khủng.* Cả lớp cười ầm. Không phải vì chuyện, mà vì thầy kể xong thầy cười trước.
+# ket
+BBC-014 trung! | BI.hao.gio@-.4 =495@.4,-.1/.8*1^lo^tinh | Tối, Bi mượn quả cầu về. Bi làm vỡ cái cốc. Mẹ hỏi: "Đứa nào?" Im phăng phắc. Rồi Bi khịt mũi một cái. *Vèo. Phập.* Lên trán Bi. ~BAT-029@7
+# chao
+BBC-009 can | BONG.cuoi.vay | Hôm nay bạn thử *kể một chuyện cười cho người nghiêm nhất nhà* xem. Biết đâu người ta đang chờ! Bông chào bạn!

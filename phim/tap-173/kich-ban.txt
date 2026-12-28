@@ -1,0 +1,47 @@
+tieude: Thổi Một Hơi, Nhà Rơm Bay Mất! | Bông Đại Tỷ
+tap: 173
+do: BONG=015
+mota: Con cáo đi tập thể dục, thở hắt ra một cái là nhà làm bằng thứ yếu nhất bay mất! Nhà rơm bay, nhà gỗ bay... Bông xây nhà bằng sách giáo khoa, nặng nhất trần đời. Vậy mà cáo hắt hơi...
+tukhoa: ba chú heo con, nhà rơm, truyện cổ tích, con cáo, sách giáo khoa, xây nhà, cổ tích bị lỗi
+ghim: Nếu xây nhà bằng đồ trong phòng bạn, bạn dùng cái gì? 🏠
+bia: THỔI MỘT HƠI/BAY NHÀ!
+bia_canh: 1
+# mo
+BBC-030 trung! | =496@.1,-.6/1.1*1.2^lo^xoay=.6^tinh %11@-.5,.1*1.5 | Kia là cái nhà. Nó đang bay. Trong nhà còn có người đang rán trứng. *Thủ phạm thì đang xin lỗi rối rít ở dưới này.* ~BAT-155@.2:0 !!NHÀ BAY!
+ can | BONG.nguong.gio | Bạn đừng vội ghét nó. Con cáo này không ác. Nó chỉ bị... *bệnh thở mạnh*.
+# vd
+BBC-097 trung | ONG.vui.gio@.4 BI.long.Ngồi_bệt_ôm_gối@-.4 | Truyện xưa kể: sói thổi phù một cái, nhà rơm bay, nhà gỗ bay, chỉ nhà gạch là còn. Bi nghe xong hỏi: "Thế *sao nó không bấm chuông*?"
+BBC-030 trung | %11@-.4,.1*1.6 =055@.4,.1*1.2 | Con cáo ở bìa rừng thì khác. Bác sĩ bảo nó phải tập thở cho khỏe. Hít vào. Thở ra. *Phùuuu.* Nó chưa kịp mở mắt thì đã nghe tiếng hét. ~BAT-155@6
+BBC-020 trung | N54.ha.gio@.4 =496@-.4,-.7*1.1^run^tinh | Luật là thế này: mỗi hơi thở của nó, *cái nhà nào yếu nhất vùng sẽ bay trước*. Hôm nay là nhà rơm của bác nông dân. Bác đang ngủ trưa.
+# rac
+BBC-020 trung | %11@-.4,.1*1.5 N54.nghi.hong@.4 | Cáo chạy theo xin lỗi. Nó chạy nhanh quá, thở dốc. *Phù phù phù.* Bay thêm cái chuồng gà, cái giàn mướp, và cái nón bác đang đội.
+BBC-023 trung! | N117.ha.Bám_víu_trên_dốc@.4 =112@-.4,-.4*1.2^lo | Nhà rơm hết thì tới lượt lều. Lều hết thì tới nhà gỗ. Nhà bác tổ trưởng *bay lên một mét*, đứng đó phân vân, rồi hạ xuống lệch sang phải.
+BBC-029 trung | N26.ha.giat@.4 N92.vui.cat@-.4 | Người duy nhất thấy hay là bác thợ cắt tóc. Cáo đi ngang qua cửa tiệm, thở một cái, *mười hai khách khô tóc cùng lúc*. Bác khỏi tốn điện máy sấy.
+BBC-014 trung | BO.hao.Đếm_ngón_tay@-.4 ME.so.nghieng@.4 | Bố tớ ngồi xếp hạng: nhà mình đứng thứ mấy từ dưới lên? Tường nứt, cửa kêu, mái dột. *Thứ tư.* Mẹ nhìn lên trần. Trần nhìn lại mẹ. ~BAT-129@6:-6
+BBC-001 trung | TEO.ha.gio@-.4 DUY.nghi.gai@.4 | Cả lớp bàn cách. Tèo đòi xây nhà bằng kẹo cao su, thổi vào thì *nó phồng lên chứ không bay*. Nghe hợp lý. Nhưng rồi ai cũng nhớ ra là Tèo ăn.
+BBC-012 trung | BONG.long.chi@-.4 DUY.ha.nghieng@.4 | Tớ thì nghĩ khác. Thứ gì nặng nhất trên đời? Mà nhà nào cũng có, *đứa nào cũng phải vác tới cong cả lưng*? !!SÁCH GIÁO KHOA!
+BBC-004 rong | =497@0,-.4*1.5^tinh BONG.hao.hong@-.9 COM.cuoi.nhao@.9 TEO.cuoi.vo@.6,.2 | Thế là cả trường góp sách. Tường bằng Toán. Cột bằng Văn. Mái là hai quyển Địa. *Ngôi nhà nặng bốn tấn*, xây trong một buổi chiều!
+ trung | THAY.hao.Gõ_cửa@.4 =497@-.4,-.5*1^tinh | Thầy Nghiêm gõ vào tường, gật gù: "Chắc lắm. *Kiến thức là nền móng.*" Thầy nói câu này ba chục năm, hôm nay mới dựa lưng vào được thật.
+# nguy
+BBC-030 trung | %11@-.35,.1*1.6 COM.roi.dua@.4 | Cáo tới thử. Nó hít vào. Thở ra. *Phùuuu!* Nhà sách đứng im. Cả trường reo hò! Cốm mừng quá, tặng nó một bó hoa. ~BAT-072@6
+ can! | %11@0,.1*2 | Hoa. Phấn hoa. Cái mũi cáo giật giật. "Á... á..." *Ôi không. Hoa sữa!* ~BAT-207@4:-6 !!NÓ SẮP HẮT XÌ!
+BBC-004 rong! | =415@-.8,-.5/1.2*.7^lo^xoay=2^tinh =415@.1,-.8/1.6*.6^lo^xoay=2^tinh =415@.8,-.4/1*.7^lo^xoay=2^tinh TEO.ha.Dang_tay_che_chắn@-.3 BONG.ha.Dang_tay_che_chắn@.4 | "*HẮT XÌIII!*" Bốn tấn kiến thức bay lên trời! Toán, Lý, Hóa, Văn, vỗ cánh phần phật như đàn chim di cư! ~TT-129@.1:-2 ~BAT-044@2
+ can | BONG.Đơ_cứng.nhat | Trên nền đất chỉ còn lại đúng một tờ giấy. Tớ nhặt lên. *Trang mục lục.* ~BAT-062@4
+BBC-020 trung! toi=.3 | %11@-.4,.1*1.5 N54.so@.4 | Trời tối dần. Gió lạnh. Hai chục người không có nhà ngủ. Con cáo nép vào gốc cây, bịt chặt mũi, *không dám thở nữa*. Mặt nó tím lại.
+# buon
+ can toi=.3 | BO.meu.gai | Bố tớ định an ủi mọi người: "Không sao, *ngủ ngoài trời cho mát*." Rồi bố nhìn lên. Nhà tớ, hạng thứ tư, đang bay ngang qua mặt trăng.
+BBC-020 can toi=.3 | BONG.long | Nó đâu có muốn thế. Nó nín thở vì tụi mình. *Mà nín mãi thì nó ngất mất.*
+# nghi
+BBC-020 can toi=.25 | BONG.suy | Xây nhà nặng thêm thì nó lại hắt hơi to thêm. Đuổi nó đi thì nó đi đâu? Khoan. Mình cứ tìm cách chống lại hơi thở. *Sao không cho nó... một chỗ để thở?*
+ can toi=.2 | BONG.vui.gio | Thở mạnh thế này thì có một việc trên đời *đang cần đúng nó*! !!CẦN ĐÚNG NÓ!
+# giai
+BBC-008 rong | %11@-.7,.1*1.5 =403@.2,-.6/1.3*1^lo^tinh BI.cuoi.nhao@.6 COM.cuoi.nhao@1,-.2 | Hội thả diều! Hôm nào cũng thiếu gió. Con cáo hít một hơi, thở ra thật thoải mái. *Phùuuu!* Hai trăm con diều bay lên một lượt! ~BAT-155@3
+BBC-020 trung | N54.cuoi.gio@.4 %11@-.4,.1*1.5 | Rồi nó thổi cho thóc bay hết trấu. Thổi thuyền ra khơi. Thổi nguội nồi cháo của bà nội. *Ai cũng gọi tên nó.* Nó thở suốt ngày, mà không ai chạy.
+BBC-004 trung | BONG.vui.nhat@-.4 DUY.vui.nhat@.4 =497@0,-.7*.9^tinh | Còn nhà thì sao? Cả phố cùng xây lại bằng gạch. Sách nhặt về đủ, xếp vào một căn phòng. Mở cửa ra là *cái thư viện đẹp nhất vùng*.
+ can | BONG.hao | Cái mà người ta sợ ở nó, *đặt đúng chỗ lại thành cái người ta cần*.
+# lat
+BBC-097 trung | BI.hao.nghieng@-.4 ONG.cuoi@.4 | Bi nghe xong chuyện, gật gù: "Thế là *con cáo có việc làm*, còn bác nông dân thì có nhà gạch." Bi nghĩ thêm: "Mỗi em là vẫn phải học quyển Toán đó."
+# ket
+BBC-014 trung! | BO.meu.Xua_tay_từ_chối@-.4 =202@.4,.1*1.4 | Sinh nhật bố, nhà tớ lỡ mời con cáo. Tới lúc thổi nến: "Để tôi giúp!" *Phùuuu!* Bánh kem ở đâu? Trên mặt bác Ba. ~BAT-138@7
+# chao
+BBC-030 can | BONG.cuoi.vay | Bạn có tật gì mà ai cũng kêu không? *Biết đâu có chỗ đang cần đúng cái đó.* Bông chào bạn! Phùuuu!

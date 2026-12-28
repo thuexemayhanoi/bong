@@ -1,0 +1,47 @@
+tieude: Ai Góp Ý Là Tấm Thiệp 8/3 Biến Hình! | Bông Đại Tỷ
+tap: 170
+do: BONG=078
+mota: Bông làm thiệp 8/3 tặng mẹ, nhưng cứ ai góp ý một câu là tấm thiệp đổi theo ngay. Thêm bánh xe, thêm sừng, thêm chữ giảm giá 50%... Tấm thiệp thành quái vật chạy khắp nhà! Vậy mẹ thích gì nhỉ?
+tukhoa: thiệp 8/3, quà tặng mẹ, Quốc tế Phụ nữ, làm thiệp handmade, đẽo cày giữa đường, cổ tích bị lỗi
+ghim: Bạn định nói gì với mẹ hôm 8/3? Nói thử ở đây trước nào! 💐
+bia: THIỆP 8/3/THÀNH QUÁI VẬT!
+bia_canh: 1
+# mo
+BBC-014 trung! | =492@0,-.1*1.5^nhay^tinh | Bạn đoán xem đây là gì? Nó có sừng. Nó có bánh xe. Trên ngực nó ghi "giảm giá năm mươi phần trăm". Đây là... *thiệp mồng tám tháng ba tớ làm tặng mẹ*. ~BAT-086@.3:-4 !!THIỆP ĐẤY Á?
+ can | BONG.khoc | Sáng nay nó còn đẹp lắm. *Tớ thề là nó đẹp lắm.*
+# vd
+BBC-002 trung | BONG.vui.viet@0 | Tớ dậy từ sáng sớm, khóa cửa phòng lại. Giấy hồng, bút màu, hồ dán. Tớ vẽ một trái tim, hai bông hoa, viết hai chữ "*Tặng mẹ*". Thế thôi. ~BAT-191@3:-6
+ trung | =491@.35,-.2*1.2^tinh BONG.hao.nghieng@-.4 | Xong rồi! Tớ giơ lên ngắm. Tớ thích lắm. Rồi tớ phạm một sai lầm. Tớ quay sang hỏi: "*Mọi người thấy thế nào?*"
+BBC-014 trung | ONG.vui.gio@.4 BI.long@-.4 | À, tớ quên kể. Tối qua ông nội vừa kể chuyện đẽo cày giữa đường: có bác thợ *ai góp ý cũng nghe*, đẽo mãi, cuối cùng cái cày thành khúc củi.
+# rac
+BBC-014 trung | TEO.hao.chi@-.4 =491@.4,-.2*1.2^run^tinh | Tèo là người đầu tiên: "Đẹp. Nhưng mà *thiếu bánh xe*." Tấm thiệp rùng mình. Phập! Nó mọc ra một cái bánh xe thật. ~BAT-039@5.5
+ trung | DUY.nghi.gio@-.4 =491@.4,-.2*1.2^run^tinh | Duy đẩy kính: "Trái tim này không đúng tỉ lệ. Phải thêm *van tim*." Phập. Trái tim bắt đầu bơm. Kêu thình thịch. ~BAT-039@5
+ trung | COM.vui.nghieng@-.4 =491@.4,-.2*1.2^run^tinh | Cốm thì nhẹ nhàng: "Đẹp mà. Nếu nó *biết hát* thì hay hơn." Phập. Tấm thiệp mọc cái miệng, hát luôn, lạc từ câu đầu tiên. ~BAT-137@6
+BBC-015 trung | BO.hao.gio@-.4 =492@.4,-.2*1.1^tinh | Bố ghé qua: "Mẹ thích giảm giá lắm. *Ghi giảm giá vào con.*" Phập. Bác Ba bảo thêm sừng cho oai. Phập. Ông nội bảo thêm râu.
+BBC-023 trung! | N96.vui.gio@.4 =492@-.4,-.2*1.1^nhay^tinh | Bà Bảy đi qua cửa sổ, góp một tràng: thêm ren, thêm lá chuối, thêm ảnh bà hồi trẻ. *Phập phập phập phập!* ~BAT-039@4 ~BAT-039@4.5 ~BAT-039@5
+BBC-026 trung | N22.vui.gio@.4 =492@-.4,-.2*1.1^tinh | Bác bán phở góp ý bằng nghề của bác: "Giấy khô thế, *phải chan tí nước dùng*." Phập. Bây giờ nó còn thơm mùi quế, và rỏ mỡ.
+BBC-070 trung | N72.vui.chi@.4 BO.nguong.gai@-.4 | Có người còn gọi điện góp ý. Sếp của bố: "Chữ 'Tặng mẹ' chung chung quá. *Sửa thành 'Tặng sếp' đi.*"
+BBC-014 can! | BONG.ha.Dang_tay_che_chắn | "*Thôi ạ! Đủ rồi ạ!*" Tớ ôm lấy tấm thiệp. Nó ôm lại tớ. Bằng bốn cái tay. !!BỐN TAY?!
+# nguy
+BBC-014 rong! | =492@.1,-.3*1.6^nhay^tinh BI.ha.Chạy@-.8 ONG.ha.lui@.95 | Nó gầm lên một tiếng, lao đi! Nó húc đổ bình hoa, nuốt cái bánh kem, *phun kim tuyến ra khắp phòng khách*! ~BAT-086@.2:2 ~BAT-079@3
+BBC-023 trung! | =492@.35,-.3*1.4^di=.5^nhay^tinh N30.so.lui@-.5 | Nó chạy ra ngõ. Ai nhìn thấy cũng kêu lên: "Trời ơi, *sao nó xấu thế*?" Phập. Nó xấu thêm. "Sao nó to thế?" Phập. ~BAT-042@6
+ trung! | BO.so.gio@-.4 BONG.meu@.4 | Bố nhìn đồng hồ: "Bông ơi! Năm rưỡi rồi! *Mẹ con sắp về!*" Nhà tanh bành. Thiệp thì đang gặm cột điện. ~BAT-160@4:-6 !!MẸ SẮP VỀ!
+ trung | ONG.meu.gai@.4 BO.meu.gai@-.4 =492@0,-1.2*.8^tinh | Mọi người chạy theo, lại góp ý tiếp để chữa: "Bỏ cái sừng đi!" "Không, thay bằng cái nơ!" Phập, phập. *Càng chữa càng ra con gì không biết.*
+ can | BONG.khoc | Tớ ngồi thụp xuống bậc cửa. Tớ nghe hết mọi người mà. *Tớ nghe hết. Sao nó lại ra thế này?*
+# nghi
+BBC-023 trung | BI.nghi.Ngồi_xuống@.35 BONG.meu.Ngồi_bệt_ôm_gối@-.35 | Bi ngồi xuống cạnh tớ, gặm miếng bánh: "Chị ơi. Thế *mẹ bảo mẹ thích gì*?" Tớ mở miệng định trả lời. Rồi tớ ngậm lại.
+ can | BONG.long | Tèo thích bánh xe. Bố thích giảm giá. Bà Bảy thích ảnh bà. *Tớ chưa hỏi mẹ câu nào.* !!CHƯA HỎI MẸ!
+# giai
+BBC-048@-.9,0,0 trung | ME.ha.nghieng@.4 BONG.so.Dang_tay_che_chắn@-.4 | Cửa mở. Mẹ về. Mẹ nhìn cái nhà. Mẹ nhìn con quái vật đang thập thò sau lưng tớ. *Tớ nhắm tịt mắt lại.* ~BAT-047@.3
+ trung | BONG.meu.cui@-.4 ME.long@.4 | "Mẹ ơi... con làm thiệp tặng mẹ. Mà ai góp ý con cũng nghe, nên nó hỏng rồi. *Mẹ... mẹ thích thiệp như thế nào ạ?*"
+ can | ME.Xúc_động_mím_môi | Mẹ im lặng rất lâu. Mẹ bảo: "Có ai hỏi mẹ câu này bao giờ đâu nhỉ." Rồi mẹ ngồi xuống: "*Mẹ thích cái con làm. Cái đầu tiên ấy.*" ~BAT-066@.3
+BBC-014 trung! | =492@.35,-.2*1.2^run^tinh ME.vui.nghieng@-.4 | Con quái vật nghe thấy, đứng khựng lại. Cái bánh xe rơi ra. Cái sừng rơi ra. Chữ giảm giá bay mất. *Bong từng lớp, từng lớp một.* ~BAT-036@4 ~BAT-036@5 ~BAT-036@6
+ trung | =491@0,-.1*1.5^tinh | Còn lại tờ giấy hồng. Một trái tim hơi méo. Hai bông hoa. *Tặng mẹ.* ~BAT-184@.4
+ trung | ME.long.Ôm_nhau@-.2 BONG.cuoi | Mẹ ôm tớ. Mẹ thơm mùi nắng với mùi hành. *Trái tim trên tấm thiệp vẫn đập thình thịch.* Cái đó thì giữ lại, vì mẹ cũng thích.
+ can | BONG.hao | Góp ý thì nghe, cảm ơn. Nhưng quà tặng mẹ thì chỉ cần hỏi đúng *một người*.
+# lat
+BBC-014 rong | BO.cuoi.Quét_nhà@-.9 BI.cuoi.Lau_bàn@-.3 ONG.cuoi.Quét_nhà@.4,-.3 ME.cuoi.ngoi@.95 | Rồi tớ hỏi thêm: "Hôm nay mẹ muốn gì nữa ạ?" Mẹ nghĩ: "*Ngồi xuống. Mười lăm phút.*" Cả nhà bật dậy đi dọn nhà. Mẹ được ngồi.
+# ket
+BBC-014 trung | ME.ha.nghieng@.4 BI.hao.dua@-.4 | Bi cũng có quà. Bi đưa cho mẹ tờ giấy trắng tinh: "Con *chưa vẽ gì cả*, để mẹ khỏi phải góp ý ạ." ~BAT-062@6
+# chao
+BBC-014 can | BONG.cuoi.vay | Mồng tám tháng ba, trước khi mua quà, bạn thử *hỏi mẹ một câu* nhé. Bông chúc mẹ của bạn thật vui! Chào bạn!

@@ -62,7 +62,7 @@ PX-1 rong> | COM@-.95^di=.5 TEO.Chạy@.2,-.7^di=-1 | Ra phố cũng phải *nh�
 **Thêm từ mùa 2 (tập 101 trở đi)**
 
 - Đầu tệp: `do: BONG=032 BI=046` mặc cả tập một bộ (số BTR), cảnh nào ghi `BONG:003` thì theo cảnh đó.
-- Ghi cạnh bối cảnh: `nghieng=0>12` nghiêng khung hình (độ), `toi=0>.6` trời tối dần (0 sáng, 1 tối hẳn).
+- Ghi cạnh bối cảnh: `nghieng=0>12` nghiêng khung hình (độ), `toi=0>.6` trời tối dần (0 sáng, 1 tối hẳn), `xam=0>1` rút màu về xám (0 đủ màu, 1 xám hẳn; `xam=1>0` là trả màu lại).
 - Trên người: `^kinh` kính râm (mèo cũng đeo được), `^non` nón lá, `^mao` mào tóc. Trên người và đồ: `^net` người này nét, mọi thứ khác mờ; `^mo` riêng món này mờ; `^gian=3` phình dần tới 3 lần (`^gian=.4` là co lại); `^truot=1.2` trượt ngang mà không quay người.
 - `^tinh` ở món đồ: máy quay tính cả món đó khi lấy khung. Không ghi thì khung chỉ ôm người, đồ để xa quá 0,6 sẽ bị cắt.
 - Nhóm `Nếu thì` dùng nhạc NBG-111, 112, 113. Nhạc mở, hồi hộp, kết, chào đổi luân phiên theo số tập.

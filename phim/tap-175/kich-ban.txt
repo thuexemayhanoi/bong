@@ -1,0 +1,48 @@
+tieude: Bố Lắp Tủ Theo Hướng Dẫn, Ra Cái Ô Tô! | Bông Đại Tỷ
+tap: 175
+do: BONG=004
+mota: Bố mua cái tủ về tự lắp, làm đúng y từng chữ trong tờ hướng dẫn. Khổ nỗi tờ hướng dẫn in lỗi: "Bước 2: lắp XE". Thế là cái tủ mọc bánh, nổ máy, chở cả nhà ra đường!
+tukhoa: lắp tủ, tờ hướng dẫn, lỗi in, đồ tự lắp ráp, bố và con, chuyện gia đình hài, đồ nội thất
+ghim: Nhà bạn lắp đồ xong có bao giờ... thừa ốc không? 🔩
+bia: LẮP TỦ/RA Ô TÔ!
+bia_canh: 1
+# mo
+PX-1 rong! | =500@0,-.3*1.4^nhay^di=.4^tinh BO.ha.Chạy@-.8,.1 | *Bíp bíp!* Cho cái tủ đi nhờ! Đấy là cái tủ quần áo nhà tớ. Nó đang chạy sáu mươi cây một giờ. *Áo len của tớ ở trong đó.* ~BAT-181@.2 !!TỦ CHẠY KÌA!
+ can | BONG.nguong.gio | Tất cả là tại bố tớ... *làm đúng hướng dẫn*. Lần đầu tiên trong đời.
+# vd
+BBC-014 trung | BO.hao.cat@-.4 =066@.4,-.1*2^tinh | Bố mua tủ về tự lắp. Mọi lần bố vứt tờ hướng dẫn đi rồi lắp bằng niềm tin. Cái giường bố lắp *tới giờ vẫn còn dư một chân*.
+ trung | ME.gian.hong@.4 BO.nguong.Quỳ_xin@-.4 | Mẹ ra điều kiện: "Lần này anh làm *đúng từng chữ* cho em. Đúng từng chữ, nghe chưa?" Bố giơ tay thề. Có tớ làm chứng.
+BBC-014 trung | =501@.4,-.2*1.3^tinh BONG.nghi.nghieng@-.4 | Tớ đọc cho bố làm. Bước một: lắp tủ. Bước hai... tớ dụi mắt. "Bố ơi, ở đây nó ghi *lắp xe*." Bố bảo: "Mẹ dặn đúng từng chữ."
+ can | BO.Đắc_ý_nhếch_mép | "Họ in thế thì *chắc phải có lý do* con ạ."
+# rac
+BBC-014 trung! | BO.hao.Bò_trườn@-.4 =251@.45,-.1*1 | Trong hộp chỉ có gỗ với ốc. Bố tháo luôn bốn cái bánh xe đẩy của Bi. *Lắp vào.* Khít tới từng ly. Bố rưng rưng: "Thấy chưa! Họ tính cả rồi!" ~BAT-033@4
+ trung | BI.khoc@.4 BO.hao.gio@-.4 | Bước ba: "Vặn chặt *ốc sên*." Chắc là "ốc sâu". Mà bố thì ra vườn thật. Bố xin lỗi con ốc sên mất nửa tiếng.
+BBC-018 trung | %8@.4,.1*1.6 BO.long.cui@-.4 | Con ốc sên đồng ý, nhưng nó xin *được ngồi ghế trước*. Thế là trên nóc tủ nhà tớ có một con ốc sên, đội mũ, chỉ đường rất chậm.
+BBC-015 trung | BO.hao.dua@-.4 BA.ha.lui@.4 =074@0,.1*1.2 | Bước bốn: "Bôi *đều mỡ* gà." In thừa chữ "gà". Bà nội giữ chặt con gà mái, nhìn bố, lùi dần ra cửa. ~BAT-084@6
+BBC-014 trung | BO.nghi.Thì_thầm@-.4 =500@.4,-.2*1.1^tinh | Bước năm: "Nói chuyện với tủ." Chữ đúng là "*nối* chuyện"? "Nối chốt"? Không ai biết. Bố ngồi tâm sự với cái tủ tới nửa đêm.
+ can | BO.long | Bố kể cho nó nghe hết. Chuyện sếp. Chuyện lưng đau. *Chuyện bố thèm có cái ô tô từ hồi hai mươi tuổi.* ~BAT-105@.3:-8
+BBC-014 trung! | =500@0,-.2*1.5^run^tinh | Bước sáu: "Đóng cửa tủ, *nổ máy*." Bố đóng cửa. Im lặng. Rồi... brừm. *Brừm brừm!* Cái tủ mở mắt. ~BAT-183@4 !!BRỪM BRỪM!
+ trung | BONG.ha.lui@-.4 =500@.4,-.2*1.2^nhay^tinh | Tớ dụi mắt. Nó chớp mắt chào tớ, bật xi nhan bên trái, *rồi lịch sự chờ tớ đi qua*. Tủ nhà người ta có biết xi nhan không nhỉ?
+# nguy
+BBC-014 rong! | =500@.2,-.4*1.4^nhay^tinh ME:ngu.ha@.95 BO.ha.lui@-.6 BI.cuoi.nhao@-1,-.2 | Mẹ mở cửa phòng, tóc rối: "Anh lắp xong..." *Vèo.* Cái tủ phóng qua phòng khách, mang theo tất cả quần áo của mẹ. ~BAT-155@4:0
+PX-1 rong! | =500@.3,-.5*1.3^nhay^tinh BO.so.Chạy@-.8 ME:ngu.gian.Chạy@-.3,-.2 BONG.so.Chạy@-1.05,-.4 | Nó thích quá mà! Nó chạy hết phố này sang phố khác. Mỗi lần xóc, cánh cửa bật ra: *một cái quần đùi hoa bay lên cột điện*. ~BAT-181@6
+BBC-131 trung | N127.ha.nghieng@.4 =500@-.4,-.2*1.1^tinh | Nó tạt vào cây xăng. Cô bán xăng hỏi: "Đổ gì ạ?" Tủ mở cửa ra, chỉ vào trong. *Long não.* Cô cho nó hai viên, nó đi êm hẳn.
+BBC-129 trung! | N27.gian.coi@.4 =500@-.4,-.4*1.1^tinh | Chú trật tự thổi còi: "Dừng lại! Xe này... giấy tờ đâu?" Tủ mở ngăn kéo ra. *Trong đó có giấy bảo hành.* ~BAT-058@.3
+PX-1 can! | BO.so.Gọi_loa_tay | "Tủ ơi! Dừng lại!" Nó không dừng. Vì tờ hướng dẫn *không có bước dừng*! Phía trước là bờ hồ! !!BỜ HỒ KÌA!
+BBC-057 trung! | N42.ha.nghieng@.4 BO.nguong.Chạy@-.4 | Bố chạy theo, gặp ai cũng phải nhặt đồ: "Xin lỗi, cho tôi xin lại *cái tất*." "Xin lỗi, cái áo ngủ này của vợ tôi." Cả phố biết hết tủ đồ nhà tớ.
+# nghi
+PX-1 trung | =501@.4,-.2*1.2^tinh BONG.suy@-.4 | Tớ rút tờ giấy trong túi ra. Nó làm đúng từng chữ. Vậy là nó *nghe lời tờ giấy*, chứ đâu nghe lời bố. Nhưng tờ giấy thì có ai cấm...
+ can | BONG.long.gio | ...*viết thêm vào*! Bi! Đưa chị cái bút! !!SỬA CHỮ!
+# giai
+PX-1 trung | BONG.vui.viet@-.05 | Tớ kê lên lưng Bi, viết nắn nót: "*Bước bảy: đi chậm lại. Bước tám: về nhà.*" Tớ gạch chữ "xe", định sửa thành "kệ". Rồi tớ dừng bút.
+BBC-031 trung! | =500@0,-.2*1.4^tinh BO.long.nghieng@-.8 | *Kít...* Cái tủ dừng ngay mép nước. Nó quay lại. Bố chạy tới, ôm lấy nó, thở không ra hơi. Nó khẽ bíp một tiếng, *rất nhỏ*. ~BAT-183@.2
+ can | BONG.long | Tớ chợt nhớ cái chuyện bố kể cho nó nghe lúc nửa đêm. *Tớ quyết định không sửa chữ "xe" nữa.*
+ trung | N27.nghi.hong@.4 BO.so.cui@-.4 =500@0,-1*1^tinh | Chú trật tự đuổi tới nơi, lật sổ mãi: "Không có luật nào cấm tủ. Nhưng mà... *phải đội mũ bảo hiểm*." Bố đội cho mình, đội cho cả con ốc sên.
+BBC-132 rong | =500@0,-.4*1.4^nhay^tinh BO.cuoi.gio@-.75 ME.cuoi.gio@.75 BI.cuoi.nhao@-1.05,-.3 BONG.cuoi.vay@1.05,-.3 | Chủ nhật, cả nhà đi chơi xa bằng tủ. Mẹ ngồi ngăn trên. Tớ với Bi ngồi ngăn kéo. *Bố cầm lái, mặt như hồi hai mươi tuổi.* ~BAT-091@.3:-10
+# lat
+BBC-014 trung | ME.vui.nghieng@.4 =500@-.35,-.2*1.2^tinh | Tối về, nó đứng nép vào góc phòng, thôi không nổ máy nữa, *ngoan ngoãn làm cái tủ*. Mẹ treo áo vào. Mẹ vỗ vỗ cánh cửa: "Giỏi lắm."
+ trung | N75.long.nghieng@.4 BO.hao.hong@-.4 | Bác Ba sang ngắm, ghen tị lắm: "Tủ nhà tôi mua mười năm, *có bao giờ nó đi đâu*." Bố hỏi: "Thế bác đã nói chuyện với nó chưa?"
+# ket
+BBC-014 trung | BO.hao.gio@-.4 =501@.4,-.2*1.2^tinh | Bố lại đặt mua cái bàn ăn. Tớ đọc tờ hướng dẫn trước cho chắc. "Bước một: *lắp cánh*." Bố ơi. Trả hàng đi bố. ~BAT-155@7:-6
+# chao
+BBC-014 can | BONG.cuoi.vay | Lắp gì, làm gì, thấy sai sai thì *hỏi lại một câu* nhé. Bông chào bạn! Bíp bíp!

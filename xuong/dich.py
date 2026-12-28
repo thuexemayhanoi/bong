@@ -76,7 +76,7 @@ def doc(f):
                 if m: q['may'], q['mv'] = m[1], m[2]; continue
                 ma, _, neo = t.partition('@')
                 if t in THOITIET: q['troi'] = THOITIET[t]; continue
-                m = re.fullmatch(r'(toi|nghieng)=(-?[\d.]+)(?:>(-?[\d.]+))?', t)  # trời tối dần, khung cảnh nghiêng dần
+                m = re.fullmatch(r'(toi|nghieng|xam)=(-?[\d.]+)(?:>(-?[\d.]+))?', t)  # trời tối dần, khung cảnh nghiêng dần
                 if m: q[m[1]] = [float(m[2]), float(m[3] or m[2])]; continue
                 if t.startswith('>>') and t[2:] in CHUYEN: q['chuyen'] = CHUYEN[t[2:]]; continue
                 if ma not in PX and not (ma in DM and ma.startswith('BBC')): raise Loi(f'bối cảnh hoặc góc máy lạ: {t}')
@@ -208,7 +208,7 @@ def main(thu, tam):
     nh = NHOM.index(D['nhom']) * 3 if 'nhom' in D else 0; NH = dict(NHAC); nh = 110 if nh == 30 else nh; NH |= dict(vd=nh + 1, rac=nh + 2, giai=nh + 3); t_ = int(D['tap']); NH |= {a: L[t_ % len(L)] for a, L in MUA2.items()} if t_ > 100 else {}; ng_ = D.get('khung') == 'ngang'; NH |= {a: CHUDE[D['phim']] for a in ('mo', 'ket', 'chao')} if D.get('phim') in CHUDE else {}; NH |= {a: int(b) for a, b in re.findall(r'(\w+)=(\d+)', D.get('nhac', ''))}; doan = []
     for q in C:
         if not doan or doan[-1][0] != q['doan']: doan.append([q['doan'], q['t'], NH[q['doan']]])
-    P = dict(tap=int(D['tap']), ten=D['ten'], dai=dai, fps=FPS, rong=1920 if ng_ else 1080, cao=1080 if ng_ else 1920, canh=[{k: q.get(k) for k in ('canh', 'may', 'mv', 'mon', 't', 'giay', 'wipe', 'nhan', 'troi', 'chuyen', 'toi', 'nghieng')} for q in C], chu=phu_de(C), tieng=tieng(C), doan=doan, giong=dat, bia=dict(dong=D['bia'].split('/'), canh=int(D.get('bia_canh', 1)) - 1, luc=float(D.get('bia_luc', .6)))); (tam / 'phim.json').write_text(json.dumps(P, ensure_ascii=False), 'utf8')
+    P = dict(tap=int(D['tap']), ten=D['ten'], dai=dai, fps=FPS, rong=1920 if ng_ else 1080, cao=1080 if ng_ else 1920, canh=[{k: q.get(k) for k in ('canh', 'may', 'mv', 'mon', 't', 'giay', 'wipe', 'nhan', 'troi', 'chuyen', 'toi', 'nghieng', 'xam')} for q in C], chu=phu_de(C), tieng=tieng(C), doan=doan, giong=dat, bia=dict(dong=D['bia'].split('/'), canh=int(D.get('bia_canh', 1)) - 1, luc=float(D.get('bia_luc', .6)))); (tam / 'phim.json').write_text(json.dumps(P, ensure_ascii=False), 'utf8')
     chu = sum(len([w for w in q['loi'].split() if am(w)]) for q in C); print(f"tập {P['tap']} {P['ten']}: {len(C)} cảnh, {chu} chữ, {dai:.1f} giây{'' if co else ' (ước lượng)'}, {len(P['tieng'])} tiếng, {len(R)} cụm đọc")
     if ng_ and D.get('thu') != '1' and not 600 <= dai <= 900: print(f'  CHÚ Ý: phim dài phải 10–15 phút, đang {dai / 60:.1f} phút.')
     if not ng_ and D.get('thu') != '1' and not 150 <= dai <= 175: print(f'  CHÚ Ý: phải dài 150–175 giây, đang {dai:.0f}. Cắt hoặc thêm chữ, đừng đổi tốc độ giọng.')
