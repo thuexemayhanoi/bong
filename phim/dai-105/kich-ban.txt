@@ -1,0 +1,162 @@
+tap: 1105
+khung: ngang
+phim: 105
+ten: Rồng thuê gác xép nhà tớ
+nhom: Phép thuật ngõ nhỏ
+do: BONG=193
+bia: CHỈ NHÀ/TỚ MƯA
+bia_kieu: vat
+bia_lech: -.19
+bia_gan: 1.02,.6,.6
+bia_canh: 7
+bia_luc: .5
+tieude: Rồng Thuê Gác Xép Nhà Tớ | Phim Hoạt Hình 3D Bông Đại Tỷ
+mota: Ngoài phố nắng chang chang, chỉ phòng khách nhà Bông là đổ mưa. Trên gác xép có một con rồng con vừa ký hợp đồng thuê, trả tiền nhà bằng mây. Rồng vui thì nhà nắng, rồng buồn thì nhà mưa. Bông cấm rồng buồn, bắt rồng cười suốt ngày, và trời hạn. Chuyện thật: năm 1010 vua Lý Thái Tổ dời đô về thành Đại La, đặt tên mới là Thăng Long, nghĩa là rồng bay lên (UNESCO).
+tukhoa: rồng con, rồng Việt Nam, Thăng Long, gác xép, trời mưa, cảm xúc, cho phép buồn, hài hước, phim hoạt hình 3D
+ghim: Hôm nay trong lòng bạn trời nắng hay trời mưa? Mưa thì cứ kể, tớ mang ô sang ngồi cùng nha ☔
+# mo
+BBC-336 rong | BO:184.nghi@.0 | Đây là nhà tớ, giờ ăn trưa. Cả nhà mặc áo mưa. Bố che ô cho nồi canh. Bi thả thuyền giấy từ phòng khách ra bếp. *Ngoài cửa sổ thì trời đang nắng chang chang.* ~BAT-341@.3:-6
+ can | BO.nghi.noi | {BO} Canh hôm nay sao... *càng ăn càng đầy* thế nhỉ?
+ can | ME.nghi.noi | {ME} Bông! Con lên xem *trên gác xép có cái gì*. Mẹ không để đám mây nào trên ấy cả.
+BBC-352 trung | %46.meu@.3*1.0 BONG.ha@-.55 | Trên gác xép có tiếng sụt sịt. Tớ leo lên. Tớ hé cửa. Có một con rồng con, nằm cuộn trong một đám mây xám. Tay nó cầm bút. *Nó đang ký hợp đồng thuê nhà.* ~BAT-340@.3:-4 !!CÓ RỒNG!!!
+BBC-352 trung | %46.meu.noi@.0*.9 | {NHI} Chị ơi, chỗ này ghi *"cấm nuôi thú cưng"*. Em thì... em có tính không ạ?
+==! RỒNG THUÊ GÁC XÉP NHÀ TỚ
+# vd
+BBC-336 rong | BONG.ha@-.5 %46.nghi@.12,.1,-40*1.15 | Tớ bế rồng xuống phòng khách. Tớ hỏi: "Em có cắn không?" Rồng lắc đầu. Tớ hỏi: "Em có phun lửa không?" Rồng lắc đầu. "Thế em biết làm gì?" *Rồng nghĩ một lúc, rồi nó hắt hơi. Mưa.* ~BAT-340@11:-4
+BBC-323 trung | N340.nghi@.35*1.1 BONG.nghi@-.4 =872@-1.05,-.3*.75 | [[tuong:Nếu có một con rồng thuê gác xép nhà mình]] Tớ đi hỏi Cụ Cóc. Cụ nghe chữ "rồng", cụ đứng nghiêm. Họ nhà cóc với họ nhà rồng *làm chung ngành thời tiết* từ lâu lắm rồi. ~BAT-332@9:-6
+ can | N340.nghi.noi | {COC} Rồng vui thì nhà nắng. Rồng buồn thì nhà mưa. *Mà nó ở nhà ai thì mưa nhà ấy.*
+ can | BONG.ha.noi | "Tức là... *chỉ nhà cháu*?"
+ can | N340.vui.noi | {COC} Ừ. Hàng xóm khô ráo cả. *Yên tâm.*
+BBC-016 trung | DUY.vui.noi@.35 | [[so:Năm 1010/Vua Lý Thái Tổ dời đô, đặt tên Thăng Long: rồng bay lên/Nguồn: UNESCO]] Duy bảo rồng ở Hà Nội là đúng địa chỉ rồi. Năm một nghìn không trăm mười, vua Lý Thái Tổ dời đô về đây, đặt tên là Thăng Long. *Thăng Long nghĩa là rồng bay lên.* ~BAT-087@.4:-7
+ can | TEO.nghi.noi | {TEO} Bay lên thì là bay lên trời. *Sao lại bay lên gác xép?*
+ can | DUY.nghi.noi | {DUY} Chắc tại... *giá thuê trên trời giờ cao quá*.
+ can | BONG.nghi.noi | "Cụ ơi, thế làm sao cho nó *vui suốt* ạ?"
+ can | N340.nghi.noi | {COC} Cháu có vui suốt được không?
+ can | BONG.nguong.noi | "Dạ... *trừ thứ hai* ạ."
+BBC-018 trung | BONG.nghi@-.4 =869@.5,.0*1.1^tinh | [[luat:Rồng vui thì nhà nắng, rồng buồn thì nhà mưa/Không mưa khi cả nhà đang ngủ/Mưa mấy rồi cũng tạnh]] Đây là hợp đồng. Bố tớ đọc từng dòng. Bố khoanh tròn dòng hai. Dòng ba bố bảo: *"Cái này thì cần gì phải ghi."* ~BAT-087@.4:-7
+== NGƯỜI THUÊ NHÀ MỚI
+# rac 36
+BBC-014 trung | BO.nghi@.35 ME.nghi@-.35 | Bố mẹ họp gia đình. Bố bảo cho thuê thì có thêm tiền. Mẹ bảo cho thuê thì có thêm nước. Hai người tính một lúc. *Rồi hai người cùng nhìn lên trần nhà, trần nhà nhỏ xuống một giọt đồng ý.* ~BAT-341@12:-8
+BBC-352 trung | BO.nghi@-.5 %46.vui@.35*1.0 | Rồng con tên là Mưa Rào. Em xin ra ở riêng để tập làm mưa. Bố hỏi: "Thế cháu có việc làm chưa?" Rồng bảo: "Dạ, cháu *làm mây* ạ." Bố ghi vào sổ: tự do. ~BAT-340@8:-8
+ can | BO.nghi.noi | {BO} Tiền nhà thì *trả bằng gì*?
+BBC-352 trung | %46.vui.noi@.0*.9 | {NHI} Dạ, mây ạ. *Em có mây trắng, mây hồng.* Mây đen thì em để dành.
+BBC-014 trung | =870@.35,.1*1.1^tinh BO.ha@-.45 | Mùng một, tiền nhà tới. Một cái hộp, bên trên là đám mây trắng tinh, buộc nơ. Bố mở nơ ra đếm. *Đám mây bay lên, đi một vòng quanh cái quạt trần, rồi ra cửa sổ.* ~BAT-331@6:-6
+ can | BO.meu.noi | {BO} Ơ! *Tiền nhà!* Tiền nhà ơi quay lại!
+ can | ME.nghi.noi | {ME} Tháng sau anh đếm *thì nhớ đóng cửa sổ*.
+BBC-015 trung | ME.vui@.35 BONG.vui@-.35 | Tháng sau mẹ thu tiền nhà. Mẹ khâu mây vào vỏ gối. Cả nhà có gối mới, êm ru. Chỉ có điều sáng ra đầu ai cũng lơ lửng. *Bố thắt cà vạt vào chân giường mới xuống được.* ~BAT-222@.3:-9
+BBC-016 trung | COM.vui@.35 BONG.vui@-.35 | Cốm tới xem rồng. Cốm mang theo cái bờm. Rồng đeo thử, rồng thích lắm. Rồng thích thì nhà nắng. Nắng rọi vào cái bờm có gắn kim cương nhựa. *Cả ngõ có ba mươi sáu cái cầu vồng tí hon, chạy khắp tường.* ~BAT-335@10:-7
+ can | COM.vui.noi | {COM} Rồng này *biết trang trí* đấy!
+BBC-336 trung | BI.vui@-.35 ONG.vui@.35 | Hôm rồng xem phim buồn thì nhà mưa phùn. Bi học bơi trong chậu. Ông nội mang cần câu ra ngồi cạnh ghế. Ông bảo ngồi cho mát thôi. *Tới chiều ông câu được cái điều khiển ti vi, mất từ Tết năm ngoái.* ~BAT-341@.3:-7
+ can | ONG.vui.noi | {ONG} Đấy! *Kiên nhẫn là có hết.*
+ can | TEO.nghi.noi | {TEO} Rồng ơi, *cậu ở trọ* thì có phải đi học không?
+BBC-016 trung | %46.vui.noi@.0*.9 | {NHI} Dạ có. Em học *lớp mưa phùn*. Lên lớp hai mới được mưa rào.
+BBC-016 trung | DUY.nghi@.35 TEO.nghi@-.35 | Duy đem vở sang ghi chép. Rồng ăn kem: nắng nhẹ. Rồng ăn hết kem: có mây. Rồng nhìn que kem: mưa rào, *kéo dài tới lúc có que kem thứ hai*. ~BAT-087@.4:-8
+BBC-014 trung | BO.vui@-.35 BA.vui@.35 | Hôm rồng được tớ cho kẹo thì nhà nắng to. Nắng trong phòng khách, mà nắng gắt. Bà nội phơi luôn hai mẹt lạc trên nóc ti vi. *Bố đeo kính râm, bố bôi kem chống nắng để đọc báo.* ~BAT-335@9:-8
+ can | BA.vui.noi | {BA} Nhà này phơi lạc *khỏi phải canh gà*!
+BBC-015 trung | ME.nghi@.35 BI.vui@-.35 | Mẹ thì tính lại tiền điện. Quần áo có nắng phơi trong nhà. Cây có mưa tưới trong nhà. Mẹ chỉ lo cái bánh đa. *Sáng nó giòn, trưa nó mềm, chiều nó giòn lại, nó không biết mình là món gì.* ~BAT-222@.3:-9
+BBC-014 trung | %1.gian@.35*1.4 BI.vui@-.4 | Người khổ nhất là con Mướp. Nó sưởi nắng ở ghế, hai phút sau ghế ướt. Nó chui vào tủ, tủ có sương mù. *Nó viết đơn xin sang nhà bà nội ở, bà nội ở cùng nhà.* ~BAT-215@.3:-7
+BBC-018 trung | TEO.nghi@.35 BONG.vui@-.35 | Tèo sang chơi, Tèo đứng ngoài cửa rất lâu. Ngoài sân nắng, trong nhà mưa. Tèo bước vào, Tèo bước ra. Tèo bước vào, Tèo bước ra. *Tèo tắm xong, Tèo phơi luôn cả người.* ~BAT-222@.3:-9
+ can | TEO.vui.noi | {TEO} Nhà cậu như *cái máy giặt có sấy* ấy!
+BBC-016 trung toi=.4 | BONG.vui@-.4 %46.nghi@.4*1.0 | Tối tối, rồng bò xuống phòng tớ nghe kể chuyện. Nó hỏi: "Chị ơi, mưa thì có xấu không?" Tớ đang buồn ngủ. Tớ bảo: "Xấu. Ướt hết." *Nó im. Nó cuộn cái đuôi lại, bé tí.* ~BAT-340@10:-8
+BBC-352 trung toi=.4 | %46.nghi.noi@.0*.9 | {NHI} Dạ... *thế em cố nắng* ạ.
+== CẢ PHỐ ĐẶT LỊCH MƯA
+# rac 38
+BBC-057 rong | N105.vui@-.45 N22.vui@.1 N117.vui@.6 | Phố tớ mùa ấy khô lắm. Rau trước cửa nhà ai cũng rũ. Chỉ riêng cây khế nhà tớ là xanh um. Bà bán chè nhìn qua hàng rào. *Bà nhìn cây khế, bà nhìn tớ, bà cầm bát chè sang.* ~BAT-222@.3:-9
+ can | N105.vui.noi | {CO} Bông ơi, cho cô xin *mười lăm phút buồn* nhé?
+ can | BONG.nghi.noi | "Buồn mà *cũng xin* được ạ?"
+ can | N105.nghi.noi | {CO} Buồn *vừa vừa* thôi. Rau nhà cô nó nhát.
+BBC-352 trung | %46.meu@.35*1.0 N105.meu@-.5 | Bà bán chè leo lên gác xép, bà kể chuyện con mèo của bà bỏ nhà đi. Rồng nghe, rồng rơm rớm. *Mưa sang vườn bà đúng mười lăm phút. Bà cảm ơn, rồi bà bảo con mèo về từ hôm qua rồi.* ~BAT-340@7:-4 ~BAT-341@10:-7
+BBC-057 trung | N22.nghi@-.35 N105.vui@.35 | Sáng hôm sau vườn bà bán chè xanh mướt, mà chỉ vườn bà thôi. Bác bán phở đứng bên này hàng rào, chân ở chỗ khô. Bác thò một chân sang. *Bác rút về, chân bác ướt.* Bác chạy vào nhà lấy ghế. ~BAT-222@.3:-9
+ can | N22.vui.noi | {BO} Tôi cũng có chuyện buồn! *Tôi có hẳn hai chuyện!*
+BBC-353 rong | %46.nghi@.2*1.0 N22.vui@-.75 | Thế là cả phố tới. Ai cũng có một câu chuyện. Bác bán phở kể chuyện nồi nước dùng cạn. Chú xe ôm kể chuyện bóng bay bị vỡ hồi năm tuổi. *Người nào kể buồn nhất thì vườn nhà ấy ướt nhất.* ~BAT-340@.3:-6
+ can | N40.meu.noi | {TT} Quả bóng màu đỏ... *nó còn chưa kịp có tên*.
+BBC-057 trung | TEO.vui@-.35 N43.nghi@.35 | Ngoài ngõ người ta xếp hàng dài. Tèo bán ghế ngồi chờ. Tèo bán luôn cả chuyện buồn cho ai chưa có. Chuyện mất dép: hai nghìn. Chuyện mất dép mà còn một chiếc: *năm nghìn, vì nó day dứt hơn.* ~BAT-222@.3:-9
+ can | TEO.vui.noi | {TEO} Có *chuyện kem rơi* nữa! Hàng mới về!
+BBC-014 rong | BONG.hao@-.4 =872@.4,.0*1.2^tinh | Đông quá, tớ phải làm bảng. Tớ xếp lịch cho rồng. Sáu giờ: buồn nhẹ, tưới rau dãy A. Bảy giờ: vui, để phơi quần áo. Tám giờ: *khóc to, rửa đường.* ~BAT-191@3:-7 ~BAT-191@6:-7
+ can | DUY.nghi.noi | {DUY} Thế giờ nào thì nó *buồn việc của nó*?
+ can | BONG.nghi.noi | "Để tớ xem... *trưa thứ bảy*. Nếu không ai đặt."
+BBC-057 trung | N51.nghi@-.35 N42.vui@.35 | Chị vest xanh đặt gói "se se lạnh" để mặc áo khoác mới. Bác thợ điện đặt gói "đừng có sấm". Mỗi người một gói, có người đặt cả hai gói ngược nhau. *Hôm ấy trời vừa nắng vừa mưa, vừa ngượng.* ~BAT-222@.3:-9
+BBC-352 trung | %46.meu@.35*1.0 BONG.vui@-.55 | Rồng cố lắm. Tới giờ thì nó khóc, hết giờ thì nó nín. Có hôm đang khóc dở thì hết giờ, nó nuốt cái ực. *Trời đang mưa bỗng nấc một tiếng.* ~BAT-340@5:-5 ~BAT-333@10:-9
+BBC-001 trung | THAY.nghi@-.35 N175.vui@.4 | Thầy Nghiêm cũng đặt một suất. Thầy cần mưa đúng giờ ra chơi, để cả lớp ở lại làm bài. Rồng hỏi thầy có chuyện gì buồn không. Thầy đưa ra một xấp bài kiểm tra. *Mưa ba tiết liền.* ~BAT-341@10:-6
+BBC-174 trung | N171.vui.noi@0 | {CO} Kính thưa quý vị, dự báo thời tiết ngày mai: nhà Bông có mưa, vì hôm nay kem của rồng bị rơi. *Các nhà khác mời theo dõi tiếp cái kem.*
+BBC-070 trung | N72.nghi@.35 BO.nguong@-.4 | Sếp của bố cũng gọi. Sếp đi chơi cuối tuần, sếp cần trời râm. Sếp hỏi có gói nào "hơi bùi ngùi" không. Bố ngại quá, bố nhận lời. *Bố về bố kể cho rồng nghe chuyện lương của bố.* ~BAT-222@.3:-9
+ can | N72.vui.noi | {CT} Râm đẹp lắm! *Chuyện gì mà râm được ba ngày thế?*
+# vd
+BBC-352 trung | %46.nghi@.3*1.0 DUY.nghi@-.55 | Duy để ý một chuyện. Từ hôm có lịch, rồng khóc đúng giờ, cười đúng giờ, không sai một phút. Duy hỏi: "Em buồn thật không?" *Rồng lật bảng ra xem.* ~BAT-087@.4:-7
+BBC-352 trung | %46.nghi.noi@.0*.9 | {NHI} Dạ... bây giờ là *ba giờ chiều*. Theo lịch thì em đang vui ạ.
+== CẤM BUỒN
+# rac 41
+BBC-014 trung | BONG.hao@0 =872@.6,.0*.9^tinh | Rồi có tin rồng mẹ sắp ghé thăm con. Nhà tớ mà đang mưa thì xấu hổ chết. Tớ có một ý. Từ giờ cấm buồn! Vui hai mươi tư trên hai mươi tư! *Nơ tớ lóe lên, mà lóe ướt ướt.* ~BAT-331@14:-6 ~BAT-191@9:-7
+ can | MIT.nghi.noi | {MIT} Cấm được *nó buồn*, hay cấm được *nó cho cậu biết*?
+ can | BONG.hao.noi | "Thì cũng như nhau! *Miễn nhà khô là được!*"
+BBC-014 trung | ONG.nghi@-.35 BA.nghi@.35 | Tớ phân công cả nhà. Ông nội kể chuyện cười hồi trẻ. Chuyện ông kể có mỗi một chuyện. Ông kể tới lần thứ chín, *thì bà nội khóc thay cho rồng*. ~BAT-222@.3:-9
+ can | BA.nghi.noi | {BA} Bốn mươi năm rồi, tôi vẫn *chưa hiểu cười ở chỗ nào*.
+BBC-015 trung | ME.nghi@.35 BONG.hao@-.35 =873@.0,.4*.8^tinh | Mẹ nấu cho rồng bát cháo hành. Mẹ bảo: "Hay là để nó nghỉ một hôm?" Tớ bảo: "Mẹ yên tâm. *Con cho nó nghỉ giữa hai chuyện cười mà.*" ~BAT-222@.3:-9
+BBC-352 trung | BONG.hao@-.55 %46.nghi@.35*1.0 | Tớ dán lên tường gác xép một tờ giấy: "Cấm buồn. Buồn phạt năm nghìn." Rồng đọc. Rồng mở ví ra xem. Trong ví có mỗi một mẩu mây. *Rồng hỏi: "Thế hơi hơi buồn thì bao nhiêu ạ?"* ~BAT-191@6:-7
+ can | BONG.hao.noi | "Hơi hơi buồn thì *hơi hơi phạt*!"
+BBC-352 trung! | BONG.vui@-.55 %46.ha@.3*1.0 | Tớ kể chuyện cười từ sáng tới tối. Tớ cù nách rồng. Rồng có bốn cái nách, tớ cù mỏi cả tay. Tèo đứng đầu giường múa lân. *Hễ rồng hơi trễ mép là cả nhà vỗ tay.* ~BAT-222@.3:-8 ~BAT-222@6:-8 !!CƯỜI LÊN NÀO!
+ can | TEO.vui.noi | {TEO} Vui không? *Vui chưa? Vui nữa nhé?*
+BBC-352 trung | %46.vui.noi@.0*.9 | {NHI} Dạ vui... *dạ vui lắm ạ*... dạ em xin uống ngụm nước ạ.
+BBC-014 trung | BO.vui@-.35 BI.nghi@.35 | Bố vui nhất. Bố cất áo mưa, bố trải thảm mới, bố lau sàn bóng loáng. Bi đứng nhìn lên trần nhà. Bi hỏi: "Bố ơi, sao nhà mình khô mà *con nghe vẫn có tiếng sụt sịt*?" ~BAT-340@12:-14
+ can | TEO.nghi.noi | {TEO} Bông ơi, *tớ kể hết chuyện cười rồi*. Còn mỗi chuyện điểm của tớ.
+BBC-057 rong | N117.meu@-.45 N105.meu@.1 N22.meu@.6 | Rồng cười một ngày, nhà tớ nắng. Rồng cười ba ngày, cả phố nắng. Cười tới ngày thứ bảy thì giếng cạn, rau héo quắt. Con cá vàng nhà bác tổ trưởng *phải đứng trong cốc nước súc miệng*. ~BAT-333@.3:-8
+ can | N22.meu.noi | {BO} Phở của tôi giờ là *phở khô*. Tôi có bán phở khô bao giờ đâu!
+BBC-057 trung | N40.meu@-.35 N30.meu@.35 | Đường nứt thành từng ô, như cái bánh quy. Chú xe ôm chở khách mà bụi bay kín mặt, tới nơi chú mới biết mình chở nhầm người. *Khách cũng mới biết mình đi nhầm xe.* ~BAT-222@.3:-9
+ can | N117.meu.noi | {TT} Bà con chú ý! Cả phố còn *đúng một xô nước*. Và nó đang bị con vịt ngồi giữ.
+BBC-353 trung! | %46.vui@.1*1.0 BONG.ha@-.7 | Nóc nhà nóng rẫy. Rồng nằm bẹp trên mái, vảy bạc phếch, râu quăn tít. Nó vẫn cười. Tớ hỏi: "Em mệt à?" Nó lắc đầu. *Lắc một cái, rơi ra ba cái vảy khô.* ~BAT-207@.3:-6
+# buon
+ can | BONG.nghi.noi | "Em ngủ mà *em cũng cười* à?"
+BBC-353 trung | %46.vui.noi@.0*.9 | {NHI} Dạ. Em tập. *Mai mẹ em tới rồi ạ.*
+BBC-352 trung toi=.35 | BONG:063.nghi@-.4 =871@.4,.1*1.0^tinh | Tớ lên dọn giường cho rồng. Dưới gối có cái khăn tay to bằng tấm ga. Khăn khô cong. Khăn gói một lá thư viết dở, gửi mẹ. *"Mẹ ơi, con nhớ mẹ. Nhưng ở đây chị Bông không thích mưa."* ~BAT-103@.3:-9
+ can | BONG:063.nghi.noi | "Tớ có nói là không thích mưa *bao giờ đâu*... À. Có. Tớ có nói."
+BBC-352 trung toi=.35 | BONG:063.khoc@0 | Bên dưới có mấy chữ bị gạch đi. Tớ soi lên cửa sổ, tớ đọc được. Nó viết: "Con cười được bảy ngày rồi. *Con đếm.*" ~BAT-207@.3:-7
+ can | BONG:063.khoc.noi | "Nó có hết buồn đâu. *Nó giấu đi cho tớ vui.*"
+== NGỒI DƯỚI MƯA
+# nguy 47
+BBC-353 rong! toi=.15 | %46.meu@.15*1.0 BO.ha@-.7 | *Rắc!* Một tiếng khô khốc trên nóc nhà. Rồng cười không nổi nữa, mà khóc cũng không ra. Nó xẹp xuống như cái chăn cũ, vắt ngang dây phơi. *Mây quanh nó tan từng mảnh, trắng bệch.* ~BAT-337@.2:-3 !!RỒNG ƠI!!!
+ can | BO.ha.noi | {BO} Mang nước! *Mang cả cái chậu!* À không, chậu cũng cạn rồi!
+ can | ME.nghi.noi | {ME} Nó không ốm. *Nó cạn.*
+ can | ONG.nghi.noi | {ONG} Bi ơi, *trong cốc của cháu còn gì không*?
+BBC-353 rong toi=.15 | BI.meu@-.75 ONG.nghi@-.3 %46.meu@.5*.95 | Bi mang ra cốc nước của Bi, còn được một phần ba. Bi đổ lên lưng rồng. *Xèo* một cái, khói bay lên. Bi nhìn cái cốc. Bi nhìn rồng. *Bi hỏi: "Em ấy có đau không ạ?"* ~BAT-207@.3:-6
+BBC-323 trung! toi=.2 | N340.nghi@.35*1.1 BONG:063.ha@-.4 | Tớ chạy tới Cụ Cóc. Cụ nghiến răng ba cái, trời không động đậy. Cụ thở dài: "Rồng không được khóc thì *trời lấy đâu ra mưa*." ~BAT-332@4:-3 ~BAT-332@6:-3 ~BAT-332@8:-3
+ can | BONG:063.meu.noi | "Thế cháu phải làm cho nó khóc ạ?"
+ can | N340.nghi.noi | {COC} Đừng *làm cho*. Chỉ cần *thôi cấm*.
+# giai 47
+ can | BONG:063.nghi.noi | "Thôi cấm... *là làm gì* hả cụ?"
+ can | N340.vui.noi | {COC} Là ngồi xuống. *Rồi không làm gì cả.* Khó lắm đấy.
+BBC-057 trung toi=.3 | BONG:063.nghi@0 | Tớ chạy về. Tớ nhớ hồi tớ khóc vì mất con gấu bông. Mẹ không kể chuyện cười. Mẹ cũng không bảo nín. *Mẹ chỉ ngồi đấy, tay mẹ để trên lưng tớ, tới lúc áo mẹ ướt một mảng.* ~BAT-103@.3:-9
+BBC-352 trung | BONG:063.nguong@-.55 %46.nghi@.3*1.0 | Tớ leo lên gác xép. Tớ xé cái bảng lịch. Tớ ngồi xuống cạnh rồng. Tớ không kể chuyện cười. "Chị xin lỗi. Hôm ấy chị buồn ngủ nên chị nói bừa. *Mưa không xấu đâu.*" ~BAT-191@4:-6
+BBC-352 trung | %46.meu.noi@.0*.9 | {NHI} Nhưng... nhưng *ướt nhà chị*...
+ can | BONG:063.vui.noi | "Ướt thì lau. *Em cứ buồn đi, chị ngồi đây.*"
+BBC-336 rong! | %46.khoc@.35*1.0 BONG:063.vui@-.5 *171@.35,-.4 | *Ào!* Mưa đổ xuống. Mưa ở gác xép, mưa ở phòng khách, mưa ra tận ngoài phố. Rồng khóc to như cái còi tàu. *Không ai bảo nó nín cả.* ~BAT-341@.2:-1 ~BAT-340@3:-3 !!ÀO!!!
+ can | BI.nghi.noi | {BI} Em rồng buồn *to thế* mà mấy hôm nay để ở đâu ạ?
+ can | BONG:063.nguong.noi | "Để trong cái khăn tay. *Mà chị không giở ra.*"
+ can | ME.vui.noi | {ME} Bông! Em nó khóc thì *mang thêm cái khăn to* lên đây!
+ can | BO.vui.noi | {BO} Thảm mới của tôi... Thôi. *Thảm thì giặt được.*
+BBC-336 rong | &310(0>1)@0,-.2 | Bố mang ô ra. Mẹ mang nồi cháo ra. Ông mang cái ghế, Bi mang con vịt nhựa. Cả nhà ngồi chụm vào nhau dưới năm cái ô, ngồi quanh con rồng. *Chẳng ai nói gì. Chỉ có tiếng mưa với tiếng húp cháo.* ~BAT-341@.3:-5
+ can | ONG.nghi.noi | {ONG} Hồi bà mày đi viện, *ông cũng mưa mất ba hôm*.
+ can | BA.vui.noi | {BA} Ơ, thế mà ông bảo *ông bị bụi bay vào mắt*.
+ can | BI.vui.noi | {BI} Con vịt nhựa của con *cũng hơi buồn* ạ. Cho nó ngồi với.
+BBC-336 rong | BO.nghi@-.15 BONG:063.nghi@-.7 %46.vui@.55*.95 | Bố gãi đầu. Bố bảo thật ra hôm nay bố cũng hơi buồn, buồn từ sáng cơ, mà bố ngại nói. Rồng dịch cái đuôi sang một bên. *Bố ngồi vào. Thế là mưa có thêm bạn.* ~BAT-341@.3:-8
+ can | BO.vui.noi | {BO} Ơ. Nói ra xong *nhẹ cả vai*, con ạ.
+BBC-057 rong | N22.vui@-.45 N117.vui@.1 N105.vui@.6 | Ngoài phố, người ta chạy ra đứng giữa mưa. Rau ngẩng đầu lên. Giếng kêu ùng ục. Con cá vàng được về lại bể. *Bác bán phở ngửa cổ lên trời, bác hứng đầy một nồi.* ~BAT-341@.3:-7
+ can | N22.vui.noi | {BO} Mưa rồi! *Phở nước trở lại rồi bà con ơi!*
+BBC-014 rong | %46.vui@.4*1.0 BONG.vui@-.3 *134@0,-.5 | Rồi mưa nhỏ dần. Tí tách. Rồi tạnh, tự nó tạnh. Trong phòng khách có một cái cầu vồng, bắc từ ti vi sang tủ lạnh. *Rồng hắt hơi một cái, rồi nó cười. Lần này không ai cù cả.* ~BAT-331@8:-3 ~BAT-340@11:-6 !!TẠNH RỒI!
+# ket
+ can | BONG.vui.noi | "Em hết buồn chưa?"
+BBC-014 trung | %46.vui.noi@.0*.9 | {NHI} Dạ *hết một nửa*. Nửa kia mai em buồn tiếp ạ.
+BBC-337 rong | BONG.vui@-.75 | Đúng lúc ấy, rồng mẹ tới. Bà nằm một cái là hết nóc nhà. Bà ghé mắt nhìn xuống. Nhà ướt nhẹp. Khăn phơi khắp nơi. Tớ sợ quá, tớ đứng im. *Bà nhìn cái ô che trên đầu con bà.* ~BAT-331@.3:-5
+BBC-353 trung | %47.vui.noi@.0*.8 | {BA} Nhà này *cho con tôi khóc* à? Thế thì cho nó ở thêm đi.
+BBC-057 trung | N117.vui@-.4 N105.vui@.35 | Từ đấy cả phố không đặt lịch mưa nữa. Bà bán chè tưới rau bằng cái thùng. Hôm nào rồng tự nhiên mưa, thì cả phố chạy ra hứng. *Mà hứng xong ai cũng ngó lên gác xép hỏi: "Có sao không cháu?"* ~BAT-341@.3:-9
+ can | N105.vui.noi | {CO} Hôm nay cô *không cần mưa đâu*. Cô mang chè sang thôi.
+BBC-352 trung | %46.vui@.35*1.0 BONG.vui@-.55 =869@.0,.5*.7^tinh | Tớ với rồng viết lại hợp đồng. Dòng hai gạch đi. Thay vào đó, rồng viết bằng móng chân, nắn nót lắm. *"Muốn mưa giờ nào thì mưa giờ ấy. Nhớ gọi cả nhà ra ngồi cùng."* ~BAT-191@8:-8
+ can | BO.vui.noi | {BO} Bố ký. Mà... *tiền nhà vẫn tính nhé*?
+BBC-018 trung | BONG.vui@0 | Hồi trước, hễ ai buồn là tớ kể chuyện cười liền, cho nhanh hết. Giờ thì tớ mang cái ô ra ngồi cạnh trước đã. *Người ta mưa xong thì người ta tự nắng.* ~BAT-222@.3:-9
+# lat
+ can | TEO.nghi.noi | {TEO} Tớ thì tớ *mưa vào chủ nhật*, lúc chưa làm bài tập.
+BBC-014 trung | BO.nghi@.35 BONG.nghi@-.35 | Hôm sau rồng vui cả ngày. Nắng vàng, trời xanh. Mà phòng khách vẫn cứ tí tách, tí tách. Cả nhà nhìn lên gác xép. *Rồng thò đầu xuống, rồng thề không phải nó.* ~BAT-341@.3:-9
+ can | ME.nghi.noi | {ME} Anh ơi, cái mái dột anh hứa sửa *từ năm nào ấy nhỉ*?
+BBC-014 trung! | BO.nguong@0 | Bố nhìn mái nhà. Bố nhìn mẹ. Bố nhìn con rồng. *Bố nháy mắt với con rồng.* ~BAT-207@.3:-7 !!TÍ TÁCH!
+ can | BO.nguong.noi | {BO} Em ơi... hay là *tại nó buồn ngầm*?
+# chao
+BBC-018 trung | BONG.vui.noi@0 | [[ket:XEM TIẾP PHIM NÀY NHA!]] Nắng thì xem phim, mưa thì xem phim, kiểu gì cũng tiện. *Bạn ngồi xích vào đây, tớ che ô cho.* Bông Đại Tỷ đây. ~BAT-331@12:-6 +7s
