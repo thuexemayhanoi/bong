@@ -1,0 +1,163 @@
+tap: 1103
+khung: ngang
+phim: 103
+ten: Phù thủy xin nghỉ phép
+nhom: Phép thuật ngõ nhỏ
+do: BONG=093
+bia: PHÙ THỦY/NGHỈ PHÉP
+bia_kieu: vat
+bia_lech: -.19
+bia_gan: 1.02,.6,.6
+bia_canh: 7
+bia_luc: .5
+tieude: Phù Thủy Xin Nghỉ Phép | Phim Hoạt Hình 3D Bông Đại Tỷ
+mota: Bà phù thủy Năm dán đơn xin nghỉ phép ở cổng đình rồi xách vali đi biển. Thế là phép trong phố tắt dần: chiếu bay rơi xuống đống rơm, nồi canh nguội ngắt, còn nhà Bông thì bỗng bừa bộn. Hóa ra nhà sạch xưa nay không phải nhờ phép. Bông nhận làm phù thủy thay, và cả phố loạn. Số liệu: người lao động làm đủ năm trong điều kiện bình thường được nghỉ 12 ngày phép hưởng nguyên lương (Điều 113 Bộ luật Lao động 2019).
+tukhoa: phù thủy nghỉ phép, phép thuật Việt Nam, chia việc nhà, mẹ nghỉ ngơi, chiếu bay, ngày phép năm, gia đình, hài hước, phim hoạt hình 3D
+ghim: Ở nhà bạn, việc nào tự nhiên xong mà bạn chưa biết ai làm? Kể tớ nghe, rồi đi cảm ơn người ấy nha 🧹
+# mo
+BBC-331 trung | BONG.ha@-.4 =861@.55,.0*1.1^tinh | *Bịch!* Một cái chiếu bay rơi thẳng xuống đống rơm. Trên chiếu là chú giao hàng. Chú thò đầu lên, miệng ngậm một cọng rơm. Chú hỏi tớ: "Cháu ơi, *sao trời hôm nay nó hết trơn vậy*?" ~BAT-200@.2:-4 !!BỊCH!
+ can | N30.ha.noi | {TT} Đang bay ngon lành! *Nó tắt cái phụt!*
+BBC-325 trung | BONG.nghi@-.45 =859@.35,.0*1.1^tinh | Tớ chạy ra cổng đình. Trên cổng dán một tờ giấy: "Đơn xin nghỉ phép. Kính gửi cả phố. *Tôi mệt.*" Ký tên: bà Năm, phù thủy phụ trách khu vực. ~BAT-103@.3:-9 ~BAT-191@8:-8
+ can | BONG.ha.noi | "Phù thủy mà cũng *nghỉ phép* được á?"
+ can | N340.nghi.noi | {COC} Tên nó đã là *phép* rồi. Sao lại không nghỉ được.
+==! PHÙ THỦY XIN NGHỈ PHÉP
+# vd
+BBC-330 trung | N345:183.vui@.4 BONG.nghi@-.4 =860@-1.05,-.2*.8 | [[tuong:Nếu phù thủy nghỉ phép thì phép cũng nghỉ theo]] Bà Năm ở cái nhà tím cuối ngõ. Bà làm phù thủy bốn mươi năm nay. Đèn đường tự sáng, chiếu tự bay, cơm tự nóng, đều là bà. Hôm nay bà đội mũ cói, đeo kính râm, tay kéo cái vali. ~BAT-331@4:-7
+ can | N345.vui.noi | {BA} Bà đi biển. *Đừng gọi. Bà để điện thoại trong nồi.*
+BBC-016 trung | DUY.nghi.noi@.35 | [[so:12 ngày phép một năm/Người lao động làm đủ 12 tháng, điều kiện bình thường/Nguồn: Điều 113 Bộ luật Lao động 2019]] Duy lật sách luật ra tính. Người đi làm đủ một năm thì được nghỉ mười hai ngày. Bà Năm làm bốn mươi năm, chưa nghỉ ngày nào. *Tức là cả phố nợ bà bốn trăm tám mươi ngày.* ~BAT-087@.4:-7
+ can | TEO.ha.noi | {TEO} Thế là... *hơn một năm* không có phép á?
+ can | DUY.nghi.noi | {DUY} Một năm bốn tháng. *Chưa tính chủ nhật.*
+ can | BONG.nghi.noi | "Bà ơi, đi biển mà bà *mặc phao từ nhà* ạ?"
+ can | N345:183.vui.noi | {BA} Bốn mươi năm mới được mặc. *Bà mặc cho đỡ phí.*
+BBC-330 trung | N345:183.nghi@.35 BONG.nghi@-.4 =860@-.0,.4*.7^tinh | Tớ hỏi bà: "Bà đi mấy ngày ạ?" Bà bảo: "Bao giờ hết mệt thì về." Tớ hỏi: "Thế bao giờ bà hết mệt?" Bà nhìn cái phố, bà nhìn đồng hồ. *Bà bước nhanh hơn.* ~BAT-222@.3:-9
+BBC-018 trung | BONG.nghi@0 =849@.7,-.1*.9^tinh | [[luat:Phù thủy nghỉ thì mọi phép cùng nghỉ/Việc gì có người làm thì phép hồi lại/Đừng đổ hết cho phép]] Trước khi đi, bà Năm dặn ba điều. Tớ ghi hai điều đầu. Điều thứ ba tớ thấy *không liên quan tới tớ lắm*. ~BAT-087@.4:-7
+== PHÉP TẮT DẦN
+# rac 36
+BBC-331 trung | BONG.nghi@-.4 N30.nghi@.4 | Bà Năm lên xe đò lúc sáu giờ. Sáu giờ năm phút, cả phố nghe một tiếng thở dài. Không phải của ai cả. *Là của phép. Nó thở xong, nó đi nằm.* ~BAT-337@8:-5
+BBC-331 rong | N117.nghi@-.4 N22.ha@.4 | Buổi sáng đầu tiên, phép tắt từng cái một. Đèn đường tắt trước. Rồi tới cái loa tự nhắc giờ. Rồi tới nồi nước dùng tự sôi của bác bán phở. *Bác mở vung ra, bác nhìn cục xương, cục xương nhìn bác.* ~BAT-337@.3:-5 ~BAT-333@5:-9
+ can | N22.meu.noi | {BO} Bốn mươi năm nay tôi có bật bếp đâu! *Tôi tưởng nó thích sôi.*
+BBC-057 trung | N42.nghi@-.35 N105.vui@.35 | Chị vest xanh có cái son phép, xưa nay tự tô. Hôm nay chị phải tự tô lấy. Chị run tay. Chị ra đường, *ai gặp chị cũng hỏi chị vừa ăn mì cay ở đâu*. ~BAT-222@.3:-9
+ can | N42.nguong.noi | {CO} Thế mà lại *có duyên hơn* đấy chứ!
+BBC-331 trung | N40.nghi@-.4 N43.meu@.35 =843@.0,.5*.9^tinh | Chiếu bay nằm đầy đường. Chú xe ôm ngồi lên một cái, chú vỗ vỗ. Chú xoa dầu gió cho nó. Nó không bay. *Chú đành cuộn nó lại, vác lên vai, đi bộ chở khách.* ~BAT-207@.3:-7
+ can | N40.vui.noi | {TT} Mời anh lên vai! *Giá như cũ!*
+ can | N43.nghi.noi | {DUY} Thế... *dây đai an toàn đâu ạ*?
+ can | N30.nghi.noi | {TT} Từ nay tôi giao hàng *bằng chân*. Ai đặt bánh sinh nhật thì cứ đặt trước một năm.
+BBC-057 trung | N117.nguong@-.35 TEO.nghi@.4 | Bác tổ trưởng thì xưa nay có cái chổi phép, quét phố lúc nửa đêm. Hôm nay lá rụng đầy ngõ. Bác gọi cái chổi. Cái chổi nằm im. *Bác đi vòng quanh nó ba vòng, bác không biết cầm đầu nào.* ~BAT-207@.3:-8
+ can | TEO.nghi.noi | {TEO} Bác ơi, đầu có lông thì *quay xuống dưới* ạ.
+BBC-019 trung | ONG.nghi@-.35 BA.vui@.35 =844@.0,.4*.8^tinh | Bà nội cầm quạt mo, bà gọi gió. Gió không tới. Bà phẩy phẩy mấy cái. Ơ, có gió. *Bà mới nhớ ra là quạt vốn dĩ phải phẩy.* ~BAT-222@.3:-9
+ can | ONG.vui.noi | {ONG} Đấy! Hồi cưới nhau, bà *quạt cho tôi có cần phép đâu*.
+ can | BA.nghi.noi | {BA} Hồi đó ông có *một trăm cân đâu*.
+BBC-078 rong | BO.ha@-.45 BI.nghi@.0 ME.nghi@.5 | Mà nhà tớ thì sao? Nhà tớ mới gọi là lạ. Bát bẩn không tự sạch. Quần áo không tự gấp. Thùng rác thì đầy. Cả nhà đứng nhìn. *Bố kết luận ngay: hết phép rồi.* ~BAT-337@6:-6
+ can | BO.nghi.noi | {BO} Bà Năm nghỉ một ngày mà *nhà mình bừa thế này đây*!
+ can | BI.nghi.noi | {BI} Thế mọi hôm là *bà Năm gấp quần con* ạ?
+BBC-078 trung | BO.nghi@.35 BONG.nghi@-.35 | Bố tìm nguyên nhân. Bố đi quanh nhà, bố gõ tường, bố áp tai vào cái máy giặt. Bố bảo chắc phép nó kẹt ở đâu đấy. Bố vỗ máy giặt hai cái. *Máy giặt nhả ra một chiếc tất, rồi nó im.* ~BAT-200@8:-8
+ can | BO.vui.noi | {BO} Thấy chưa? *Nó vẫn còn thoi thóp.*
+BBC-078 trung | BONG.nghi@-.4 TEO.nghi@.35 | Tèo sang chơi. Tèo giẫm phải ba cái tất, một miếng xếp hình, và một thứ gì đó mềm mềm. Tèo hỏi: "Nhà cậu hết phép nặng thế?" *Nhà Tèo cũng hết. Nhà Tèo hết từ trước khi bà Năm nghỉ.* ~BAT-200@6:-8
+ can | TEO.vui.noi | {TEO} Nhà tớ hết phép *từ hồi mẹ tớ đi công tác*.
+BBC-017 trung | BI.nghi@-.4 BONG.nghi@.0 | Bi đi tìm quần. Bi mở tủ, tủ trống trơn. Bi gọi: "Quần ơi!" Mọi hôm gọi một câu là có quần, thơm phức, gấp vuông vắn. *Bi gọi ba câu, chỉ có tiếng vọng.* ~BAT-337@8:-6
+ can | BI.meu.noi | {BI} Chị ơi, *quần nó cũng nghỉ phép* rồi!
+ can | BONG.vui.noi | "Con với chị *mặc tạm áo mưa* nhé!"
+BBC-015 trung | ME.nghi@.0 | Mẹ tớ không nói gì. Mẹ đứng ở bếp, tay mẹ cầm cái khăn lau. Mẹ nhìn đống bát. Mẹ nhìn bố. Mẹ nhìn cái đơn nghỉ phép tớ chép về. *Rồi mẹ đặt cái khăn xuống.* ~BAT-103@.3:-8
+ can | BO.nghi.noi | {BO} Em ơi, mọi hôm *phép nó để cái giẻ ở đâu* em nhỉ?
+ can | ME.vui.noi | {ME} Ừ. *Hết phép rồi.* Mẹ cũng chịu.
+== AI CŨNG XIN NGHỈ
+# rac 38
+BBC-015 trung | ME.vui@.35 BONG.nghi@-.35 | Mẹ rót một cốc nước, mẹ ngồi xuống ghế. Tớ đứng nhìn. Tớ học lớp ba rồi, mà đây là *lần đầu tiên tớ thấy mẹ ngồi ở bếp*. Tớ còn tưởng cái ghế ấy là để treo khăn. ~BAT-103@.3:-9
+BBC-331 rong | N117.vui@-.4 N105.vui@.35 =859@.0,.5*.8^tinh | Tờ đơn của bà Năm làm cả phố ngẫm nghĩ. Ngày thứ hai, bác tổ trưởng dán một tờ. Bác xin nghỉ nhắc. Bà bán chè xin nghỉ ngọt. Hôm ấy *cả nồi chè nhạt toẹt mà bà bán vẫn đúng giá*. ~BAT-191@4:-7
+ can | N105.vui.noi | {CO} Đường nghỉ phép! *Ai muốn ngọt thì nghĩ tới người yêu.*
+BBC-057 trung | N40.vui@-.35 N43.nghi@.35 | Chú xe ôm xin nghỉ ôm. Khách ngồi sau không được ôm nữa. Anh thanh niên hỏi: "Thế em bám vào đâu?" Chú đưa cho anh một cái tay nắm cửa. *Tay nắm cửa không gắn vào đâu cả.* ~BAT-222@.3:-9
+BBC-001 trung | THAY.vui@-.35 N175.vui@.4 | Ở lớp, thầy Nghiêm xin nghỉ nghiêm một hôm. Thầy cười. Cả lớp chưa ai thấy thầy cười bao giờ. Ba mươi đứa ngồi im phăng phắc. *Lớp chưa bao giờ trật tự như thế.* ~BAT-222@.3:-9
+ can | THAY.vui.noi | {CT} Các em cứ tự nhiên. *Sao các em lại khóc?*
+BBC-057 trung | N30.vui@.0 | Chú giao hàng xin nghỉ giao, chỉ nhận. Ai có hàng thì tới nhà chú mà lấy. Tới nơi, chú đưa cho mỗi người thêm một gói nữa. *Chú nhờ khách giao hộ.* ~BAT-222@.3:-9
+BBC-070 trung | N72.nghi@.35 BO.nghi@-.4 | Cơ quan bố thì sếp xin nghỉ họp. Mọi người mừng quá, mọi người họp nhau lại để ăn mừng. Ăn mừng từ chín giờ tới mười hai giờ, *có biên bản, có người ghi chép, có biểu quyết ăn bánh gì*. ~BAT-222@.3:-9
+ can | N72.nghi.noi | {CT} Thế này... *thế này là họp mà*?
+BBC-057 trung | N51.vui@-.35 N171.vui@.4 | Bác thợ điện nghỉ. Người đưa báo nghỉ. Cái đồng hồ đầu phố cũng treo một mẩu giấy: "Tôi nghỉ, mời bà con tự đoán." *Chín rưỡi sáng mà có người mặc đồ ngủ, có người mặc com lê, cả hai đều tự tin.* ~BAT-337@.3:-7
+ can | N171.nghi.noi | {CO} Kính thưa quý vị, bây giờ là... *là khoảng khoảng*. Xin hết.
+BBC-019 trung | ONG.nghi@-.35 BA.vui@.35 | Ông nội cũng nộp một tờ. Ông xin nghỉ đi tìm kính. Bà duyệt. Từ hôm ấy ông không tìm nữa. *Mà kính vẫn ở trên trán ông, nên cũng chẳng thiệt ai.* ~BAT-222@.3:-9
+BBC-017 trung | BI.vui@-.4 | Bi thì xin nghỉ đi học. Lý do: con mệt. Tớ hỏi mệt cái gì. Bi nghĩ một lúc lâu. Bi bảo: "*Mệt vì nghĩ lý do.*" ~BAT-207@.3:-8
+BBC-019 trung | %1.chan@.1*1.4 BI.nghi@-.45 | Con Mướp nhà tớ cũng xin nghỉ. Bi đọc hộ tờ đơn. Nó xin nghỉ ngủ. Nó mệt vì ngủ nhiều quá. Nó ngồi dậy được hai phút, nó nhìn quanh. *Rồi nó rút đơn.* ~BAT-215@.3:-7
+ can | %1.chan.noi | {NHI} Nghỉ kiểu này *mệt hơn đi làm*.
+BBC-174 trung | N170.nghi@.0 | Bác chủ tịch phường ra thông báo khẩn: yêu cầu mọi người đi làm lại. Nhưng cái loa đang nghỉ, tờ giấy đang nghỉ, mà bác cũng nộp đơn từ hôm qua. *Bác đành tự dặn mình, rồi tự gật đầu.* ~BAT-222@.3:-9
+BBC-331 rong! | N22.meu@-.45 N117.ha@.1 N30.nghi@.6 | Tới ngày thứ ba thì không còn ai làm gì nữa. Phố có chín mươi hai tờ đơn, dán kín cả tường. Muốn duyệt đơn thì phải có người duyệt. *Người duyệt đơn thì đang xin nghỉ.* ~BAT-337@.3:-5 !!NGHỈ HẾT RỒI!
+ can | N117.meu.noi | {TT} Bà con ơi! *Ai đó đi làm đi!* Tôi thì tôi nghỉ rồi!
+# vd
+BBC-323 trung | N340.nghi@.35*1.1 BONG.nghi@-.4 | Cụ Cóc bảo tớ: có việc làm xong là thấy ngay, như thắp cái đèn. Lại có việc làm xong thì *chẳng ai thấy gì*. Sàn sạch thì ai cũng tưởng nó vốn sạch. ~BAT-332@8:-6
+ can | N340.nghi.noi | {COC} Phép giỏi nhất là phép *không ai biết là có người làm*.
+== PHÙ THỦY BÔNG
+# rac 41
+BBC-330 trung | BONG.hao@-.35 =845@.55,.0*1.0^tinh =862@-1.05,-.3*.7 | Tớ có một ý. Tớ có áo choàng trăng sao, tớ có nơ phép, tớ học phép được một tháng. Tớ sẽ làm phù thủy thay! *Một mình tớ làm hết cho cả phố.* Nơ tớ lóe lên. Lóe xong nó tắt. Rồi lóe lại, cố cố. ~BAT-331@12:-5
+ can | MIT.nghi.noi | {MIT} Cậu định *làm mấy việc*?
+ can | BONG.hao.noi | "Chín mươi hai việc! *Trước giờ cơm!*"
+ can | MIT.nghi.noi | {MIT} Thế việc của cậu *ở nhà* thì ai làm?
+ can | BONG.nghi.noi | "Nhà tớ hả? *Nhà tớ có phép mà.*"
+BBC-331 trung! | BONG.hao.Vẽ_phép_trong_không_trung@0 *164@0,-.6 | Tớ gánh quang gánh phép đi khắp phố. Tớ hô: "Đèn sáng!" Tớ hô: "Nồi sôi!" Tớ hô: "Chiếu bay!" Tớ hô nhanh quá, tớ hô lộn. *Nồi thì bay, chiếu thì sôi, đèn thì kêu meo.* ~BAT-331@2:-5 ~BAT-331@5:-5 ~BAT-331@8:-4 !!LỘN RỒI!
+ can | N22.ha.noi | {BO} Cháu ơi! *Nồi phở của bác đang qua cầu!*
+ can | TEO.ha.noi | {TEO} Bông ơi! Cái đèn nó *đang đòi ăn cá khô*!
+BBC-331 rong! | N40.ha@-.45 N43.ha@.1 N105.ha@.6 *170@0,-.6 | Cái chiếu sôi sùng sục giữa đường. Đèn đường kêu meo, chó cả phố chạy theo đèn. Cái loa thì gấp quần áo. Bác tổ trưởng định nói, *bác mở mồm ra thì ra một cái áo sơ mi, là phẳng phiu*. ~BAT-333@.3:-5 ~BAT-205@4:-6
+ can | N117.ha.noi | {TT} Áo của ai... *hợp*... áo của ai đây?
+ can | BONG.ha.noi | "Khoan! Để tớ làm lại! *Từ từ từng cái!*"
+BBC-331 trung | THAY.ha@-.35 N42.ha@.35 | Thầy Nghiêm nghỉ nghiêm được hai hôm, phép tớ hô nhầm vào thầy. Thầy bật cười to, cười không dừng được. Thầy cười suốt từ cổng trường về tới nhà. *Mẹ thầy gọi điện hỏi ai đang nghe máy đấy.* ~BAT-222@.3:-8
+ can | N42.nghi.noi | {CO} Đôi giày của chị nó *đi trước chị* hai mươi mét rồi em ơi!
+BBC-331 trung! | BONG.ha@-.35 TEO.ha@.35 | Mà việc này chưa sửa xong thì việc kia đã hỏng. Tớ chạy đầu phố, tớ chạy cuối phố. Áo choàng của tớ vướng vào ba cái chiếu và một nồi phở. *Tớ làm chín mươi hai việc, không việc nào xong.* ~BAT-200@6:-5 ~BAT-200@9:-6
+ can | TEO.nghi.noi | {TEO} Cậu có cần tớ giúp không?
+ can | BONG.gian.noi | "Không! Phù thủy *không cần ai giúp*!"
+BBC-331 trung | DUY.nghi@.35 BONG.nguong@-.35 | Duy cầm sổ ghi hộ tớ. Việc đã xong: không. Việc đang hỏng: chín mươi hai. Việc hỏng thêm trong lúc Duy viết: ba. *Duy đề nghị mượn thêm giấy.* ~BAT-207@.3:-7
+BBC-015 trung! | BONG.nguong@-.35 BO.ha@.4 | Về tới nhà, tớ hô nốt câu cuối: "Nhà sạch!" Phép vọng ra đúng một chữ: "Không." *Nhà nhà tớ không sạch, vì nhà tớ chưa bao giờ sạch bằng phép cả.* ~BAT-337@8:-5
+ can | BO.ha.noi | {BO} Khoan đã. Thế bốn mươi năm... à quên, *mười hai năm nay ai rửa bát*?
+# buon
+ can | BONG:063.nghi.noi | "Không phải bà Năm. *Không phải phép.* Thế thì là ai nhỉ?"
+ can | BO.nghi.noi | {BO} Anh tưởng bát *nó tự chui vào tủ* từ hồi mới cưới...
+BBC-015 trung toi=.3 | BONG:063.nghi@0 | Tớ mở ngăn kéo bếp tìm cái khăn. Ở trong có một quyển vở nhỏ, chữ của mẹ. Thứ hai, giặt chăn cho Bông. Thứ ba, vá áo mưa cho Bi. Thứ tư, tìm chiếc tất thứ hai của bố. *Ngày nào cũng kín. Không có ngày nào ghi "nghỉ".* ~BAT-103@.3:-9
+ can | BONG:063.nguong.noi | "Thứ sáu, thức khâu áo choàng trăng sao, *để Bông làm phù thủy*."
+BBC-015 trung toi=.3 | BONG:063.khoc@0 | Trang cuối có một dòng, mẹ viết rất nhỏ, rồi mẹ gạch đi. Tớ soi lên đèn mới đọc được. Mẹ viết: "*Hôm nào rảnh thì đi biển.*" ~BAT-207@.3:-7
+ can | BONG:063.khoc.noi | "Hóa ra phù thủy nhà tớ... *chưa dán đơn bao giờ*."
+== MỖI NGƯỜI MỘT VIỆC
+# nguy 47
+BBC-331 rong! toi=.15 | N22.ha@-.45 N30.ha@.1 N40.ha@.6 | *Loảng xoảng!* Ngoài phố, phép tớ hô lúc chiều bắt đầu cãi nhau. Nồi phở đuổi cái chiếu. Cái chiếu đuổi đèn đường. Quang gánh phép nghiêng hẳn một bên, sắp đổ. *Đổ ra thì cả phố thành một nồi thập cẩm.* ~BAT-200@.2:-4 ~BAT-333@3:-5 !!SẮP ĐỔ!!!
+ can | N22.ha.noi | {BO} Đỡ hộ tôi *cái góc phố với*!
+ can | N40.ha.noi | {TT} Cái chiếu của tôi *nó đòi ăn phở*!
+BBC-331 trung | BI.ha@-.35 ONG.ha@.35 | Ông nội với Bi đứng ở đầu ngõ. Bi hỏi ông: "Ông ơi, phép có ngã được không ạ?" Ông bảo: "Cái gì *chỉ có một người đỡ* thì cũng ngã được, cháu ạ." ~BAT-103@.3:-9
+BBC-331 trung! | BONG:063.ha@-.35 =845@.35,.0*1.1^tinh | Tớ ôm lấy cái quang gánh. Nó nặng trĩu. Một mình tớ giữ một đầu thì đầu kia chổng lên. Tớ nghiến răng. Tớ định hô phép. Rồi tớ *không hô nữa*. Tớ hít một hơi thật sâu. ~BAT-207@.3:-7
+ can | BONG:063.meu.noi | "Mọi người ơi! *Tớ làm không nổi! Giúp tớ với!*"
+# giai 47
+BBC-331 rong | TEO.vui@-.6 BONG:063.vui@-.1 DUY.vui@.35 COM.vui@.8 | Tèo chạy ra đầu tiên. Tèo đỡ một đầu gánh. Rồi Duy, rồi Cốm. Rồi bác bán phở bỏ tờ đơn xuống. *Quang gánh thăng bằng lại, nhẹ như không.* ~BAT-331@10:-3
+ can | DUY.vui.noi | {DUY} Theo tính toán, một người gánh chín mươi hai việc thì mất một năm. *Chín mươi hai người thì mất hai mươi phút.*
+ can | BONG:063.nguong.noi | "Ơ... *sao không ai nói sớm* với tớ?"
+ can | COM.vui.noi | {COM} Tụi tớ có nói. *Cậu đang hô phép to quá.*
+ can | TEO.vui.noi | {TEO} Tớ đợi cậu nói câu ấy *từ sáng tới giờ*.
+ can | N22.vui.noi | {BO} Thôi, tôi rút đơn. *Phở nó gọi tôi rồi.*
+BBC-331 trung | =862@.35,.0*1.2^tinh BONG.vui@-.45 | Tớ dựng cái bảng giữa phố, chia chín mươi hai việc cho chín mươi hai người. Bác bán phở bật bếp phở. Chú xe ôm bơm lốp xe ôm. Bác thợ điện thắp đèn. *Mỗi người một việc bé tí, xong trong hai mươi phút.* ~BAT-191@3:-6 ~BAT-331@13:-5
+ can | N51.vui.noi | {TT} Có mỗi cái công tắc! *Ba hôm nay tôi ngồi nhìn nó!*
+BBC-057 trung | THAY.nghi@-.35 N175.vui@.4 | Thầy Nghiêm nhận việc nghiêm lại. Thầy đứng trước lớp, thầy cau mày một cái. Ba mươi đứa thở phào. Có đứa vỗ tay. *Chưa bao giờ lớp tớ mừng vì bị nhắc như thế.* ~BAT-222@.3:-9
+BBC-331 trung | N117.vui@-.35 N22.vui@.35 | Bác tổ trưởng nhận quét ngõ. Lần này bác cầm đúng đầu chổi. Bác quét xong, bác đứng ngắm. Có một cái lá rơi xuống. *Bác nhìn lên cây, bác nói chuyện riêng với cái cây.* ~BAT-222@.3:-9
+BBC-331 rong | &306(0>1)@0,-.2 | Việc nào có người nhận thì phép ở đấy hồi lại một tí. Đèn sáng lên. Chiếu nhấc mép lên. Nồi nước dùng reo khe khẽ. *Phép nó cũng như người, có người đỡ một tay thì nó khỏe lại.* ~BAT-331@.3:-3 ~BAT-335@5:-5
+ can | N340.vui.noi | {COC} Đấy. Phép chung thì *phải khiêng chung*.
+ can | N40.vui.noi | {TT} Chiếu bay rồi! À mà... *nó bay ngược*. Thôi, ngược cũng được!
+BBC-015 rong | BO.vui@-.6 BONG.vui@-.15 BI.vui@.25 ONG.vui@.7 | Còn ở nhà tớ, bố xắn tay rửa bát. Ông lau bàn. Bi nhặt tất, Bi xếp theo mùi. Tớ gấp quần áo. *Bốn người làm mất hai tiếng cái việc mẹ làm trong bốn mươi phút.* ~BAT-222@.3:-9
+ can | BO.vui.noi | {BO} Bố rửa xong rồi! *Còn mỗi cái chảo.* Với mười cái bát. Với bếp.
+BBC-015 trung | BI.vui@-.35 BONG.vui@.35 | Bi hỏi: "Chị ơi, sao mình lau xong nó lại bẩn?" Tớ bảo: "Tại mình vừa đi qua." Bi nghĩ rất lâu. Rồi Bi hỏi câu mà cả nhà phải đứng lại. *"Thế mẹ lau mỗi ngày mấy lần ạ?"* ~BAT-103@.3:-9
+ can | BO.nguong.noi | {BO} Cái nồi này... *mẹ mày cọ bằng gì* mà sạch thế?
+ can | ONG.nghi.noi | {ONG} Bằng *sự kiên nhẫn* đấy. Nhà ta hết hàng rồi.
+# ket
+ can | BO.nghi.noi | {BO} ...Bố không biết. *Bố chưa hỏi bao giờ.*
+BBC-015 trung | ME.vui@.35 BONG.vui@-.35 =859@.0,.4*.7^tinh | Tớ viết hộ mẹ một tờ đơn: "Đơn xin nghỉ phép. Người xin: phù thủy nhà này. Lý do: *làm mười hai năm chưa ai biết.*" Cả nhà ký tên duyệt. Bi ký bằng hình con vịt. ~BAT-191@10:-6
+ can | ME.vui.noi | {ME} Duyệt mấy ngày đây?
+ can | BO.vui.noi | {BO} Em muốn mấy ngày *thì anh rửa bát bấy nhiêu ngày*.
+ can | ME.nguong.noi | {ME} Thế... *em đi biển thật* nhé?
+ can | BONG.vui.noi | "Mẹ đi đi! *Nhà này đã có bốn phù thủy tập sự rồi!*"
+BBC-032 trung | N345:183.vui@.4 ME.vui@-.35 | Bà phù thủy Năm đang nằm ở biển thì có người trải chiếu xuống bên cạnh. Hai người đeo hai cái kính râm giống nhau. Bà Năm hỏi: "Chị cũng phù thủy à?" Mẹ tớ nghĩ một tí. *Mẹ bảo: "Vâng. Khu vực nhà tôi."* ~BAT-222@.3:-9
+ can | N345:183.vui.noi | {BA} Thế bao lâu rồi chị *mới nghỉ*?
+ can | ME.vui.noi | {ME} Mười hai năm. *Còn bác?*
+ can | N345:183.vui.noi | {BA} Bốn mươi. *Thôi, ta nằm bù.*
+ can | ME.nguong.noi | {ME} Mà bác ơi... em nằm từ nãy tới giờ, *em cứ thấy ngứa tay*.
+ can | N345:183.vui.noi | {BA} Bình thường. *Ngày thứ ba thì hết.*
+BBC-015 trung | BONG.vui@-.35 BO.vui@.35 | Ở nhà, tớ ghi thêm vào quyển vở của mẹ. Thứ bảy: bố rửa bát. Chủ nhật: Bông lau nhà, Bi nhặt tất. Rồi tớ kẻ một ô thật to ở giữa. *Ô ấy tớ viết: "Mẹ nghỉ."* ~BAT-191@10:-7
+BBC-018 trung | BONG.vui@0 | Nhà sạch, cơm nóng, đèn sáng, không cái nào tự nhiên mà có. Có người làm cả đấy, *chỉ là họ làm khẽ quá*. Ai làm phép cho nhà mình, thì người ấy cũng cần được nghỉ phép. ~BAT-222@.3:-9
+# lat
+BBC-331 trung | BONG.vui@-.4 =859@.4,.0*1.0^tinh | Cổng đình bây giờ có thêm một cái hộp, ghi: "Ai mệt thì bỏ đơn vào đây." Sáng nào Cụ Cóc cũng mở ra xem. Tờ mới nhất viết bằng nét chữ rất nắn nót. *Người xin nghỉ: cái hộp.* ~BAT-335@10:-7
+BBC-015 trung | BO.vui@-.4 BI.nghi@.35 =862@.0,.5*.7^tinh | Mẹ đi được một ngày. Nhà vẫn sạch. Bố đứng ngắm, bố khoanh tay hài lòng. Bố bảo: "Thấy chưa? Bố làm phép cũng *được phết đấy chứ*." ~BAT-222@.3:-9
+ can | BI.nghi.noi | {BI} Bố ơi, thế cái tủ này bố dọn *kiểu gì mà nó phồng* ạ?
+BBC-015 trung! | BO.ha@-.35 BI.ha@.35 | Bi mở hé cửa tủ. *Ào!* Ba ngày bát đĩa, bốn cái chăn, mười một chiếc tất lẻ đổ xuống đầu bố. Và một con Mướp đang ngủ. ~BAT-200@3:-2 !!ÀO!
+ can | BO.nguong.noi | {BO} Alo... em ơi... *bao giờ em hết phép*?
+# chao
+BBC-018 trung | BONG.vui.noi@0 | [[ket:XEM TIẾP PHIM NÀY NHA!]] Tối nay bạn rửa hộ một cái bát thôi, xem mặt mẹ thế nào nhé. *Phép xịn lắm đấy.* Còn giờ thì xem tiếp phim nữa đi. Bông Đại Tỷ đây. ~BAT-331@12:-6 +7s
