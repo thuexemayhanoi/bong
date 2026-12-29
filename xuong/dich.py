@@ -13,7 +13,7 @@ CHO = {1: [(0, 0)], 2: [(-.42, 0), (.42, 0)], 3: [(-.72, 0), (0, -.35), (.72, 0)
 NHAC = dict(mo=31, vd=1, rac=2, nguy=37, buon=44, nghi=42, giai=3, ket=48, lat=49, chao=50)  # 1, 2, 3 = bài của nhóm chủ đề
 MUA2 = dict(mo=[31, 114, 115, 116], nguy=[37, 117, 118], ket=[48, 119, 120], chao=[50, 121, 122])  # từ tập 101: đổi nhạc luân phiên cho khỏi giống nhau; nhóm Nếu thì dùng NBG-111, 112, 113
 NHOM = ['Tủ đồ phép thuật', 'Nhà Bông', 'Sân trường', 'Ăn gì hôm nay', 'Hội thú cưng', 'Công nghệ dở khóc dở cười', 'Phố xá kỳ quặc', 'Thi đấu mà như diễn hài', 'Cổ tích bị lỗi', 'Vũ trụ xàm xí', 'Nếu thì']
-THUOC = {'di', 'nhay', 'run', 'xoay', 'to', 'nho', 'roi', 'nang', 'lo', 'm2', 'd2', 'cham', 'noi', 'lat', 'cam', 'kinh', 'non', 'mao', 'net', 'mo', 'gian', 'truot', 'tinh'}
+THUOC = {'di', 'nhay', 'run', 'xoay', 'to', 'nho', 'roi', 'nang', 'lo', 'm2', 'd2', 'cham', 'noi', 'lat', 'cam', 'kinh', 'non', 'mao', 'net', 'mo', 'gian', 'truot', 'tinh', 'bang'}
 TAT = {k: v.replace('_', ' ') for k, v in (p.split('=') for p in ('vui=Cười_nhẹ cuoi=Cười_hết_cỡ nguong=Cười_ngượng so=Sợ_nhẹ ha=Há_hốc khoc=Khóc_toon meu=Mếu gian=Giận_dỗi nghi=Nheo_mắt_nghi_ngờ suy=Nhíu_mày_suy_nghĩ long=Mắt_long_lanh hao=Tự_hào nhay=Nháy_mắt chan=Chán_nản roi=Bối_rối thuong=Trung_tính '
     'vay=Vẫy_tay chi=Chỉ_tay hong=Chống_nạnh gio=Giơ_tay_phát_biểu vo=Vỗ_tay nhao=Nhảy chay=Chạy_tại_chỗ di=Đi_thường giat=Phản_ứng_giật_mình gai=Gãi_đầu lac=Lắc_đầu gat=Gật_đầu nga=Ngã_ngồi_toon truot=Trượt_chân_toon om=Ôm_đồ mua=Múa_nhịp_đơn keo=Kéo day=Đẩy cui=Cúi_chào che=Che_miệng_cười viet=Cầm_bút_viết dt=Gõ_điện_thoại ngoi=Ngồi_xuống nghieng=Nghiêng_đầu thi=Thì_thầm nem=Ném_nhẹ da=Đá_bóng dua=Đưa_nhận_đồ nang=Nâng_đồ nhat=Cúi_nhặt cat=Tạo_dáng_catwalk coi=Thổi_còi lui=Bật_lui dap=Đạp_xe').split())}
 # khi kịch bản không ghi: máy tự chọn góc quay, nét mặt, động tác theo đoạn truyện
@@ -43,7 +43,7 @@ def mon(t):
         q = re.search(c, con)
         if q: o[k] = float(q[1]); con = con.replace(q[0], '')
     dt = [TAT.get(a, a.replace('_', ' ')) for a in con.split('.') if a]
-    if ten[0] == '"': o |= dict(loai='chu', ten=ten[1:-1].replace('_', ' '))
+    if ten[0] == '"': o |= dict(loai='bang' if 'bang' in o['f'] else 'chu', ten=ten[1:-1].replace('_', ' '))
     elif ten[0] in '=%&*':
         ma = ten[1:]; ma = ma if '-' in ma else {'=': 'BDC-', '%': 'BSV-', '&': 'BLU-', '*': 'BFX-'}[ten[0]] + ma.zfill(3)
         if ma not in DM: raise Loi(f'không có mã {ma}')

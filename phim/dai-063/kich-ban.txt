@@ -1,0 +1,162 @@
+tap: 1063
+khung: ngang
+phim: 63
+ten: Biển hiệu ghi gì, phố thành thế
+nhom: Phố xá kỳ quặc
+do: BONG=078
+bia: PHỞ NGON NHẤT/VŨ TRỤ
+bia_kieu: vat
+bia_lech: -.15
+bia_gan: 1.2,.6,.6
+bia_canh: 3
+bia_luc: .5
+tieude: Biển Hiệu Ghi Gì, Phố Thành Thế | Phim Hoạt Hình 3D Bông Đại Tỷ
+mota: Bác bán phở treo biển "Phở ngon nhất vũ trụ", sáng hôm sau cả vũ trụ tới xếp hàng. Từ hôm ấy, chữ trên biển hiệu thành sự thật theo đúng nghĩa đen. Nhà nghỉ thì nằm xuống ngủ, trà đá thì đá người ta, tiệm giữ trẻ làm ai cũng trẻ mãi. Bông đi sửa chữ thuê, rồi lỡ treo một cái biển làm cả phố biến mất.
+tukhoa: biển hiệu, chơi chữ tiếng Việt, truyện cười treo biển, tiếng Việt vui, hài hước, phim hoạt hình 3D, phố phường, nghĩa đen
+ghim: Nếu treo một cái biển trước cửa nhà mình, bạn sẽ viết gì? Tối đa sáu chữ nhé 🪧
+# mo
+BBC-026 trung | N22.hao.Trèo_thang_dựng@-.2 =626@.75,-.2*1.5 | Tối hôm trước, bác bán phở đầu ngõ treo lên một cái biển mới. Bác lùi lại, ngắm, gật gù. Biển ghi: "*Phở ngon nhất vũ trụ*." ~BAT-012@.3:-9
+ can | N22.Phồng_má_tự_đắc.noi | {TT} Nói quá lên tí cho nó *hút khách* ấy mà!
+BBC-206 rong! | =626@-.9,-.2*1.7 N219.cuoi@.35 N22.ha.giat@-.25,.1 BONG.ha@1.35,.1 | Năm giờ sáng, bác mở cửa. Ngoài cửa có một hàng dài. Người đầu tiên màu xanh. Người thứ hai *có ba mắt*. Người thứ ba thì... trôi. ~BAT-322@.3:-4 ~BAT-321@6:-3 !!CẢ VŨ TRỤ TỚI KÌA!
+ can | N219.vui.noi | {MAY} Xin chào. Chúng tôi bay bốn nghìn năm. *Còn quẩy không ạ?*
+==! BIỂN HIỆU GHI GÌ, PHỐ THÀNH THẾ
+# vd
+BBC-206 rong< | N117.vui@-.7 N47.nghi@.1 BONG.vui@.7 | Phố tớ là phố buôn bán. Mà đã buôn bán thì ai cũng thích *treo biển to*. Nhà này "siêu rẻ", nhà kia "siêu siêu rẻ", nhà bên cạnh "rẻ không tin nổi". ~BAT-101@.2:-8
+ trung | N218.vui.viet@-.3 =241@.6,-.1*1.5 | Tất cả đều do một tay *ông thợ vẽ biển*. Ông vẽ biển bốn mươi năm. Tuần trước cái bút của ông gãy. Ông ra đình, mượn tạm cái bút lông trong hòm cũ. ~BAT-105@.3:-9
+ can | N218.nghi.noi | {ONG} Lạ thật. Cái bút này viết xong chữ nào, *chữ ấy nó nháy mắt với tôi*. ~BAT-331@4:-4
+BBC-206 trung | &225(0>1)@0,-.2 | [[luat:Biển ghi gì, phố thành thế/Theo đúng nghĩa đen/Hạ biển xuống mới hết]] Thế là từ hôm ấy, chữ trên biển thành sự thật. Mà không phải theo ý người treo đâu. *Theo đúng từng chữ một.* ~BAT-087@.4:-7
+BBC-055 trung | N22.Choáng_váng_mắt_xoáy@-.3 N219.vui@.7,-.2 =031@.1,.45*1.5 | Bác bán phở trụng bánh tới mờ mắt. Khách gọi: "Một tái, một nạm, và một tô *không trọng lực*." Có vị trả tiền bằng một ngôi sao. Bác không có tiền thối. ~BAT-012@.2:-7 ~BAT-065@11:-6
+ trung | N219.nghi@.6 N22.ha.gat@-.35 | Có vị khách không có miệng. Bác phải rót nước dùng *vào lỗ tai*. Vị ấy khen ngon, bằng cách nhấp nháy ba màu. ~BAT-065@6:-6
+ can | N22.khoc.noi | {TT} Có ông ở *thiên hà bên cạnh* chê nước dùng hơi mặn! Tôi nấu cho mười người ăn thôi mà!
+== NGHĨA ĐEN
+# rac 34
+BBC-206 rong< | N41.vui.chi@-.6 BONG.nghi@.1 "NHÀ_NGHỈ"^bang=1@.62,-.3*.95 =476@1.35,-.4*1.35 | Rồi tới lượt cả phố. Cái biển "*Nhà nghỉ*" ở góc đường ấy. Trưa hôm đó ngôi nhà ngáp một cái, nằm nghiêng xuống, kéo mái tôn lên đắp, và ngủ. ~BAT-205@7:-3 ~BAT-129@5:-6
+ trung | N50.nguong.thi@-.3 N41.nghi.gat@.4 | Khách bên trong phải đi *trên tường*. Lễ tân ra dấu suỵt: "Anh ơi nói bé thôi, nhà đang nghỉ."
+BBC-206 trung | "BÁN_NHÀ/GẤP"^bang=4^tinh@.65,-.2*.95 N76.ha.gio@-.35 =496@.12,.35*.6 | Ngôi nhà bên cạnh treo biển "*Bán nhà gấp*". Thế là nó gấp. Gấp đôi, gấp tư, gấp tám. Cuối cùng cả ba tầng lầu nằm gọn trong túi áo bác Tư. ~BAT-161@4:-2
+ can | N76.meu.noi | {ONG} Khoan... *vợ tôi đang tắm trong đấy*!
+BBC-028 trung | =268@.35,.2*1.8 N43.ha.lui@-.45 "TRÀ_ĐÁ"^bang=2@.5,-.25*.95 | Quán "*Trà đá*" thì cái ấm đứng dậy, co chân lên... và đá. Đá cái ghế. Đá anh sinh viên. Đá trúng cả bác tổ trưởng đang đi qua. ~BAT-032@6:-1 ~BAT-032@7.5:-1 ~BAT-032@9:1
+ can | N117.khoc.om.noi | {TT} Tôi chỉ định *uống* thôi mà!
+BBC-206 trung | BO.nghi@-.4 =239@.5,-.2*1.2 "XE_TỰ_LÁI"^bang=3^tinh@.75,-.35*.95 | Có tiệm ghi: "Cho thuê *xe tự lái*." Bố tớ trả tiền xong, quay ra thì cái xe đã tự lái đi rồi. Nó gửi về một tấm bưu thiếp. Từ Đà Lạt. ~BAT-181@7:-4
+BBC-023 trung | BO.Choáng_váng_mắt_xoáy@.05 =251@.05,.12*1.25 "XE_ÔM"^bang=5^tinh@.95,-.3*.95 | Hết xe thì bố gọi *xe ôm*. Cái xe nó mừng quá, nó ôm chầm lấy bố. Ôm chặt. Ôm tới tận cổng cơ quan. Ôm luôn vào phòng họp. ~BAT-226@6:-6
+ can | BO.nguong.noi | {BO} Thôi, kệ nó. Lâu lắm rồi *cũng chẳng ai ôm bố lâu thế*.
+BBC-206 trung | "CẮT_TÓC/30_NGHÌN"^bang=6^tinh@.95,-.25*.95 N41.Đếm_ngón_tay@-.45 DUY.nguong@.2 | Tiệm "*Cắt tóc ba mươi nghìn*" thì anh thợ phải cắt đúng ba mươi nghìn sợi. Đếm từng sợi một. ~BAT-064@.4:-7
+ can | N41.Hốt_hoảng_mà_vẫn_lịch_sự.noi | {TT} Hai vạn chín nghìn chín trăm chín mươi tám... chín mươi chín... Hả? *Em hỏi mấy giờ á?*
+BBC-206 trung | N47.long@-.7 N132.long@-.2 "NHẬN/GIỮ_TRẺ"^bang=4^tinh@1.08,-.12*.95 BA.long@.3,-.1 | Đông nhất là tiệm "*Nhận giữ trẻ*". Các bà các cô xếp hàng từ bốn giờ sáng. Vì ai bước vào đấy, thì đúng là được... *giữ trẻ*. ~BAT-219@.3:-7
+ trung | N90.cuoi.Tạo_dáng_catwalk@0 ONG.Đơ_cứng@.9,-.1 | Bà nội tớ vào mười phút. Bước ra, bà *hai mươi tuổi*, tóc đen nhánh. Ông nội đang uống nước. Ông quên nuốt. ~BAT-331@5:-3 ~BAT-061@10
+ can | ONG.nguong.noi | {ONG} Cô ơi... cho tôi hỏi khí không phải. Cô có quen *bà nhà tôi* không?
+ trung | N90.vui.Chống_nạnh@-.3 ONG.ha@.4 | {BA} Bà nhà ông *bảy mươi mốt tuổi*, đang bận. Ông muốn gì thì nói với tôi đây này!
+BBC-206 trung | "GIẶT_LÀ"^bang=2^tinh@1.1,-.12*1 =356@.75,.05*1.0 N105.nghi@.05 N47.nghi@-.6 | Khổ nhất là tiệm "*Giặt là*". Hỏi gì cô chủ cũng chỉ nói được nửa câu: "Giặt là..." Khách hỏi: "Là gì ạ?" "Giặt là..." ~BAT-219@.3:-8
+ can | N47.Bực_mà_nhịn | Cả phố đứng nghe, hồi hộp. Đứng từ sáng tới tối. Tới giờ vẫn *chưa ai biết giặt là gì*. ~BAT-207@.3:-9
+BBC-023 rong< | N39.ha.chi@.05 N43.ha@.55 =034^lo^tinh@-.75,.1/.55*1.9 =034^lo@-1.25,-.1/.95*1.9 "BÚN_ĐẬU"^bang=1^tinh@1.3,-.3*.95 | Quán "*Bún đậu*" thì bún nó đậu thật. Đậu trên dây điện. Đậu trên ban công. Đậu thành hàng, nhìn xuống người ta, rồi bay đi quán khác. ~BAT-041@5:-4
+# rac 38
+BBC-129 rong | BO.Bám_víu_trên_dốc@-.6 =627@.6,-.2*1.7 =246@.1,-.7*1.4 =247@-1.3,-1*1 | Đầu phố có biển "*Cấm đỗ*". Thế là không xe nào dừng lại được. Bố tớ đi làm về, chạy vòng quanh phố tới vòng thứ bốn mươi. ~BAT-181@.3:-5
+ trung | ME.Bực_mà_nhịn.nem@-.35 =616@.4,.3*1.2 BI.cuoi.vay@1,-.1 | Mẹ phải đứng vỉa hè *ném cơm hộp* qua cửa kính. Vòng bốn mốt là cơm, vòng bốn hai là canh. Canh thì... mẹ xin lỗi rồi. ~BAT-028@4 ~BAT-061@10
+BBC-001 trung | THAY.meu.dua@-.35 DUY.khoc@.4 =086@1.1,.2*1.3 | Mà chữ "đỗ" đâu chỉ là đỗ xe. Hôm ấy thi thử, cả trường tớ *không ai đỗ*. Kể cả Duy. Kể cả người ra đề. ~BAT-064@9:-3
+BBC-025 trung | N105.meu.Lắc_đầu@-.3 =214@.4,.3*1.2 COM.khoc@1.1,-.1 | Tới chiều thì chợ hết sạch *đỗ xanh, đỗ đen, đỗ đỏ*. Cấm đỗ mà! Hàng chè chỉ còn nước đường với đá. Cốm khóc bên cốc chè... không có chè. ~BAT-207@.3:-7
+BBC-206 trung | =628@-.75,-.2*1.5 N220.meu@.1 N42.ha@.8 | Tiệm quần áo treo "*Giảm 50%*". Khách bước vào, chuông kêu leng keng, và khách... giảm năm mươi phần trăm. ~BAT-041@7:1 ~BAT-175@5:-4
+ trung | N42.khoc.noi@0*.55 =028@.7,.1*1.3 | "Em vào mua cái váy *cho vừa người*!" Bây giờ váy nào cũng vừa thật. Vừa để làm cái lều. ~BAT-073@8:-4
+ can | BONG.ha.Đếm_ngón_tay | Có bác tham rẻ, ra vào mười lần. Giảm rồi lại giảm. Lần cuối cùng người ta thấy bác... là *qua kính lúp*. ~BAT-034@8
+ trung | BI.cuoi.nhay@-.35 =628@.75,-.2*1.3 BONG.ha.giat@.1 | Bi thì xin mẹ cho vào tiệm đó. Nó tính rồi: người giảm một nửa, thì *cái bánh mì to gấp đôi*. ~BAT-024@5:-4
+BBC-206 trung | =629@-.6,-.2*1.5 N43.Bực_mà_nhịn.day@.4 N12.vui@1.1,-.2 | Cửa hàng "*Mở 24/7*" thì cái cửa không tài nào đóng lại được. Gió vào, lá vào, muỗi vào, một con bò cũng vào, *mua hộp sữa*. ~BAT-047@.3:-3 ~BAT-289@10:-5
+BBC-023 trung | MIT.vui.chi@-.4 "TRANH/SỐNG_ĐỘNG"^bang=6^tinh@.85,-.35*.95 %9@.3*1.2 | Mít cũng mở sạp bán tranh. Nó treo chữ "*Tranh sống động*". Tranh sống thật, mà động cũng thật. Con gà trong tranh bước ra ngoài, hỏi mua hai lạng thóc. ~BAT-084@9:-2
+ can | MIT.nguong.noi | {MIT} Tớ còn một bức... vẽ *con cá mập*. Tớ cất dưới gầm giường rồi.
+BBC-206 rong< | "HÀNG/MỚI_VỀ"^bang=1^tinh@-.75,-.35*.95 N12.ha@-1.15,.1 =204@-.35,.1*1.4 =268@.15,.05*1.3 =212@.7,-.1*1.2 =901@1.15,0*1.2 | Đối diện là tiệm treo chữ "*Hàng mới về*". Thế là đúng năm giờ chiều, hàng đứng dậy, đi về. Nồi cơm đi trước. Ấm trà theo sau. Cái chổi đi cuối, quét luôn vỉa hè. ~BAT-180@4:-5
+ can | N12.meu.noi | {NHI} Khoan đã! Mấy bạn đi về... *là về nhà nào ạ*?
+ can | DUY.hao.noi | {DUY} Có người đọc là "*ngày hai mươi tư tháng Bảy*". Thế thì phải đợi bảy tháng nữa ạ.
+BBC-023 rong | =630@-.9,-.1*1.5 *012 BI.cuoi.nhao@-.1 MIT.cuoi.nhao@.4 TEO.Tham_ăn_thèm_thuồng@.9,-.1 =838@.4,-.7*1.6 | Còn "*Kẹo miễn phí*" thì mưa kẹo. Mưa ba ngày ba đêm. Ngày đầu trẻ con hò reo. Ngày thứ hai đau răng. Ngày thứ ba, tớ thấy Bi đứng dưới hiên... *gặm củ cà rốt*. ~BAT-025@.3:-2 ~BAT-025@1.2:-3
+BBC-170 trung | N117.Đơ_cứng@0 N50.Đơ_cứng@-.65,-.1 N47.Đơ_cứng@.65,-.1 "HỌP_TỔ/ĐÔNG_VUI"^bang=3^tinh@1.55,-.2*.95 *109 | Bác tổ trưởng thì treo ở nhà văn hóa: "*Họp tổ, đông vui*." Họp được năm phút thì cả tổ... đông. Đông cứng như que kem. Mà mặt ai cũng vui. ~BAT-241@5.5:-2
+ can | BONG.nghi.noi | Hai chữ thôi đấy nhé. "Đông" với "vui". Mà phải lấy *ba cái máy sấy tóc* mới gỡ được bác ấy ra. ~BAT-242@4:-4
+== NGƯỜI SỬA CHỮ
+# giai
+BBC-206 trung | N218.Hốt_hoảng_mà_vẫn_lịch_sự@-.35 BONG.ha@.35^cam=848 | Ông thợ vẽ biển chạy tới nhà tớ, dúi cái bút lông vào tay tớ: "Cháu ơi, *ông già rồi, trèo thang không nổi nữa*. Cháu trẻ, cháu sửa hộ ông!" ~BAT-331@9:-4
+ can | BONG.hao.noi | Tớ là Bông Đại Tỷ. Tớ được *chín phẩy năm* môn Văn. Mấy cái biển thì có là gì!
+BBC-206 trung | &226(.55>1)@0,-.2 | Việc đầu tiên: thêm một chữ. "Cấm đỗ" thành "Cấm đỗ *bánh*". Tám mươi cái xe phanh kít lại cùng một lúc. Từ nay chỉ có cái bánh rán, cứ đặt xuống là nó phải đứng dậy đi tiếp. ~BAT-231@6 ~BAT-065@4:-3
+BBC-014 trung | BO.khoc.Ôm_nhau@0 ME.cuoi@.2 | Bố tớ về tới nhà sau *hai trăm mười vòng*. Bố ôm chầm lấy mẹ. Rồi bố đi vòng quanh cái bàn thêm ba vòng nữa, theo quán tính. ~BAT-226@6:-5
+BBC-206 trung | BONG.hao.Trèo_thang_dựng@-.35 "GIẢM_50%/GIÁ"^bang=1^tinh@.55,-.3*1.1 N42.cuoi.nhao@1.2,.15 | "Giảm 50%" thì tớ thêm: "Giảm 50% *giá*." Phụt, phụt, phụt! Khách phồng trở lại như cũ. Riêng cái ví của họ thì vẫn xẹp. ~BAT-282@7 ~BAT-282@8 ~BAT-282@9
+BBC-206 trung | BONG.hao.chi@-.35 "XE_ÔM_TỚI_NƠI/THÌ_THẢ"^bang=5^tinh@1.05,-.12*.9 =251@.8,.1*1.0 BO.long@.12 | "Xe ôm" thì tớ viết thêm: "Xe ôm, *tới nơi thì thả*." Cái xe buông bố ra. Bố đứng nhìn theo nó, vẫy tay, mắt hơi ướt. ~BAT-226@7:-6
+BBC-206 trung | "BÁN_NHÀ/THONG_THẢ"^bang=4^tinh@1.05,-.15*.95 N76.cuoi.vay@-.4 BONG.hao@.18 | "Bán nhà gấp" thì thành "Bán nhà, *thong thả*." Ngôi nhà mở ra từng nếp, kêu lạo xạo. Bác gái thò đầu ra cửa sổ, hỏi ai vừa *gấp cái bồn tắm*. ~BAT-161@4:-2
+BBC-028 trung | BONG.vui@-.4 "TRÀ_CÓ_ĐÁ"^bang=2@.5,-.25*.95 =268@.4,.2*1.7 | "Trà đá" thành "Trà *có* đá". Cái ấm ngồi xuống, khép chân lại, e thẹn rót cho cả phố mỗi người một cốc. ~BAT-061@5:-6
+BBC-206 trung | N47.gian.Chống_nạnh@-.6 N132.gian.Chống_nạnh@-.05 BA.gian.Chống_nạnh@.45,.1 BONG.so.lui@1.75,.1 "NHẬN/GIỮ_TRẺ"^bang=4^tinh@1.1,-.12*.95 | Tới tiệm "Nhận giữ trẻ", tớ định thêm đúng một chữ "em". Mà các bà *ngồi chắn kín cửa*. Không cho sửa. Bà nội tớ ngồi hàng đầu. ~BAT-219@.3:-6
+ can | BA.gian.noi | {BA} Đứa nào đụng vào cái biển này, *tối nay nhịn cơm*!
+ can | BONG.nguong | Tớ... để mai. Tớ xin phép để mai. ~BAT-064@1:-5
+BBC-206 trung | BONG.vui.viet@-.35 N22.long@.2 "PHỞ_NGON_NHẤT/ĐẦU_NGÕ"^bang=1^tinh@1.15,-.12*1 | "Phở ngon nhất vũ trụ", tớ gạch hai chữ, viết thêm hai chữ: "Phở ngon nhất *đầu ngõ*." Cả hàng khách thở dài, gấp phi thuyền lại, ra về. ~BAT-322@8:-4
+ can | N219.meu.noi | {MAY} Bốn nghìn năm... thôi thì *cho xin túi mang về*.
+BBC-023 trung | BONG.hao.Phồng_má_tự_đắc@0 =143@-.8,.2*1.4 =143@.8,.2*1.4 =143@1.3,-.1*1.4 | Tiếng lành đồn xa. Cả phố thuê tớ sửa biển. Giá niêm yết: một chữ, *một gói bim bim*. Mới hai ngày mà phòng tớ không còn chỗ ngủ. ~BAT-065@8:-5
+BBC-206 rong< | BONG.hao.chi@-.2 N75.vui@-.8^cam=143 N76.vui@.4^cam=143 N39.vui@.95,-.2 | Mà chữ thì *khó tính lắm nhé*. "Bún bò" mà viết liền quá, con bò nó bưng bún ra thật. "Bánh gối" thì khách nằm luôn lên bánh. Tớ chạy từ sáng tới tối. ~BAT-070@10:-5
+# rac
+BBC-216 trung | N39.vui.gio@-.35 "Ở_ĐÂY_CÓ/BÁN_CÁ_TƯƠI"^bang=3^tinh@.75,-.3*1 =043@.35,.4*1.5 | Rồi tới cô bán cá. Biển của cô rất tử tế: "*Ở đây có bán cá tươi*." Cá thì tươi. Cô thì bán. Ở đây. Đúng từng chữ. Không việc gì phải sửa. ~BAT-104@.2:-7
+ trung | N75.nghi.chi@-.45 N39.roi@.15 "Ở_ĐÂY_CÓ/BÁN_CÁ_TƯƠI"^bang=3^tinh@1.25,-.3*1 | Thế mà bác Ba đi qua, bịt mũi góp ý: "Sao phải ghi là *tươi*? Chẳng lẽ cô định bán cá ươn à?" Cô nghe có lý. Cô nhờ tớ xóa chữ "tươi". ~BAT-046@11:-3
+ trung | N47.nghi.chi@-.45 N39.roi@.15 "Ở_ĐÂY_CÓ/BÁN_CÁ"^bang=3^tinh@1.15,-.3*1 | Bà đi chợ dừng lại: "Sao phải ghi *ở đây*? Chẳng lẽ người ta sang hàng hoa mua cá?" Có lý! Xóa luôn hai chữ "ở đây". ~BAT-046@8:-3
+ trung | N76.nghi.chi@-.45 N39.Choáng_váng_mắt_xoáy@.15 "CÓ_BÁN_CÁ"^bang=3^tinh@1.2,-.3*1 | Bác Tư ngó vào: "Sao phải ghi *có bán*? Bày cá ra chẳng để bán thì để khoe à?" Lại có lý! Xóa! ~BAT-046@7:-3
+ can | BONG.nghi.noi | Tớ thấy chuyện này *quen quen*. Hình như ngày xưa bà kể rồi. Có một hàng cá, ai góp ý cũng nghe. Mà cuối truyện thì sao nhỉ? ~BAT-207@.3:-9
+ trung | =631@.0,-.1*2^tinh BONG.nghi@-1,.1 N39.vui@1,.1 | Trên biển còn lại đúng một chữ. *CÁ.* ~BAT-066@2
+BBC-206 rong! | %23@0,.1*1.4 =631@-.9,-.4*1.3 N117.ha@.8,-.1 | Phố ghi "Cá", thì phố *thành cá*. ~BAT-255@.1:3 !!CÁ!!!
+BBC-023 rong< | %23@.1,.2*1.3 BO.ha.Bám_víu_trên_dốc@-.8,-.2 ME.ha@.7,-.2 | Cá tràn từ đầu ngõ tới cuối ngõ. Cá trong hộp thư. Cá ngồi xe buýt, *trả tiền vé đàng hoàng*. Bố tớ mở ngăn kéo lấy tất, tất có đuôi, tất quẫy. ~BAT-255@.3:-2 ~BAT-061@6
+ trung | %1.ha@0*1.7^tinh =043@.7,.3*1.4 =043@-.7,.3*1.4 | Chỉ có mèo Mướp đứng giữa phố, hai mắt rưng rưng. *Nó tưởng nó đã lên thiên đường.* ~BAT-080@6:-3 ~BAT-331@4:-5
+ can | N39.khoc.noi | {BH} Trời ơi, cá nhiều ri thì... *tui bán cho ai*!
+BBC-001 trung | THAY.Bực_mà_nhịn.noi@-.35 %23@.6,-.1*1 | Trường tớ cũng toàn cá. Thầy Nghiêm điểm danh. Bốn mươi cái đuôi giơ lên. Thầy hỏi: "Ai chưa làm bài tập?" Cả lớp... *thổi bong bóng*. ~BAT-255@6:-6
+BBC-216 trung | BONG.so.viet@-.35 "CÁ/TRONG_CHẬU"^bang=3^tinh@.6,-.25*1 N39.khoc@1.65,.1 | Tớ trèo lên, tay run, viết thêm đúng hai chữ: "Cá *trong chậu*." ~BAT-191@1.5:-3
+ trung | =359@0,.2*2^tinh =424@.75,.1*1.4 N39.cuoi.vay@-.85 | Ùm! Cả phố cá nhảy tót vào chậu. Đủ mặt. Con đi xe buýt vào sau cùng, *nó còn đòi lại tiền vé*. ~BAT-255@.3:-1
+== KHÔNG CÓ CHUYỆN GÌ XẢY RA
+# nguy
+BBC-206 rong | BONG.Choáng_váng_mắt_xoáy@0 N75.gian.chi@-.8 N47.gian.chi@-.4,-.3 N76.gian.chi@.5 N22.meu@1,-.2 | Cả phố đổ xô tới chỗ tớ. "Sửa cho tôi!" "Cho tôi trước!" "Cháu viết thiếu dấu, nhà bác giờ bán *bùn* chả!" Tai tớ ù đi. ~BAT-219@.1:-2 ~BAT-230@4:-4
+ trung | BONG.Choáng_váng_mắt_xoáy.ngoi@0 =143@-.8,.2*1.4 =143@.8,.2*1.4 | Tay tớ dính mực. Tóc tớ dính mực. Bim bim cũng dính mực. Mà mỗi biển sửa xong lại *đẻ ra hai chuyện mới*. ~BAT-088@.3:-9
+ can | BONG.Bực_mà_nhịn.noi | Chữ nào cũng sinh chuyện! *Chuyện, chuyện, chuyện!* Tớ chỉ muốn được yên một phút thôi!
+BBC-206 trung | BONG.hao.viet@-.3 =632@.7,-.2*1.8 | Thế là tớ trèo lên cái thang cao nhất, treo ngang đầu phố một cái biển thật to. Tớ viết đúng bảy chữ: "*Không có chuyện gì xảy ra*." ~BAT-191@6:-3 ~BAT-331@10
+ can | BONG.vui | Tớ chấm một cái. Tớ phủi tay. *Xong.* ~BAT-048@3
+BBC-207 rong | BONG.ha@0 =632@1,-.5*1.5 | ... ~BAT-066@.2 +2.2s
+ trung | BONG.nghi@0 | Phố hết người. Hết cá. Hết quán. Gió cũng không thổi. Cái lá đang rơi thì... *thôi không rơi nữa*. ~BAT-207@.2:-12
+ can | BONG.roi.noi | "Mẹ ơi?" Không ai trả lời. Tiếng tớ cũng không vang lại. Vì vang lại, *cũng là một chuyện*. ~BAT-066@8
+# buon
+BBC-207 trung xam=.4 | BONG.so.di@0 | Tớ đi dọc phố. Nhà mở cửa mà trong nhà trống trơn. Không mùi phở. Không tiếng bác Ba cãi bác Tư. Trước giờ tớ ghét tiếng ấy lắm. Giờ tớ *dỏng tai lên đợi*. ~BAT-207@.3:-10
+BBC-207 trung xam=.4 | BONG.meu.day@0 | Tớ gõ cửa nhà Cốm. Gõ mà không ra tiếng. Tớ thử nhảy lên. Rơi xuống, cũng *không có tiếng bịch*. ~BAT-207@.2:-12
+ can | BONG.nghi.nghieng | Tớ thử vấp cho ngã một cái, cho nó có chuyện. Thế mà cái vỉa hè... *nó né ra*. ~BAT-061@7:-8
+ trung xam=.5 | BONG.long.ngoi@0 | Tớ ngồi xuống vỉa hè. Buồn quá thì tớ tự kể chuyện cho mình nghe vậy. "Ngày xửa ngày xưa..." ~BAT-207@.3:-12
+ can | BONG.ha.roi | "Ngày xửa ngày xưa... *không có chuyện gì xảy ra*. Hết." ~BAT-066@5
+ trung xam=.4 | BONG.meu.keo@-.2 =632@.7,-.2*1.8 | Thì hạ biển xuống! Tớ chạy lại, tớ kéo. Không được. Tớ giật. Không được. Vì hạ cái biển xuống... *cũng là một chuyện xảy ra*. ~BAT-279@4:-6
+ can | BONG.khoc | Tớ bẫy chính mình rồi. Bằng *bảy chữ*. Tớ được chín phẩy năm môn Văn cơ đấy. ~BAT-259@.3:-14
+ trung xam=.6 | BONG.ha@0 *109 | Rồi tớ nhìn xuống tay mình. Nhìn xuyên qua được. Bạn biết vì sao không? Tớ là *người kể chuyện*. Mà ở đây thì... hết chuyện rồi. ~BAT-293@3:-3
+== THÊM MẤY CHỮ
+# nghi 41
+BBC-207 trung xam=.4 | N218.vui.ngoi@.4 =241@.45,-.3*1.8 BONG.ha@-.5 | "Này cháu." Có tiếng gọi từ *trên cao*. Ông thợ vẽ biển đang ngồi trên đỉnh thang, đung đưa chân, ăn bánh mì. ~BAT-331@3:-5
+ can | BONG.khoc.noi | "Ông ơi! Sao ông... *ông vẫn còn ở đây*?"
+ can | N218.cuoi.noi | {ONG} Biển treo ở phố nào thì phố ấy thành thế. Còn trên đầu cái biển thì... *đâu có thuộc phố*!
+ trung xam=.4 | BONG.hao.Trèo_thang_dựng@-.2 =241@.6,-.2*1.7 | Tớ trèo. Người tớ nhẹ như tờ giấy. Lên tới bậc cuối cùng thì tớ hiện rõ trở lại, *đủ cả hai cái tai*. ~BAT-227@.3:-5
+ trung | N218.nghieng.noi@.35 BONG.meu@-.35 | Ông chìa cái bút ra: "Mực còn *một giọt*. Chỗ trống trên biển cũng chỉ còn bằng bàn tay. Viết thêm được dăm chữ thôi. Nghĩ kỹ đi cháu." ~BAT-061@6:-5
+ can | BONG.suy.noi | "Không có chuyện gì xảy ra..." Tớ phải viết tiếp. Viết gì bây giờ? *"Trừ mẹ cháu"?* Thế còn bố? "Trừ bố mẹ"? Thế còn Bi? ~BAT-160@3:-9
+ trung | BONG.suy.Đếm_ngón_tay@-.3 N218.vui@.4 | Tớ đếm. Bi. Ông bà. Mướp. Cốm, Tèo, Duy, Mít. Bác phở. Tiếng rao sáng sớm. Mùi mưa. Cái lá đang rơi. *Danh sách dài hơn cả phố.* ~BAT-160@.3:-10
+ can | BONG.meu.noi | Mà bút thì chỉ còn một giọt. Sao lúc viết bừa thì *mực nhiều thế không biết*?
+ can | N218.long.noi | {ONG} Bốn mươi năm ông viết thuê. Người ta toàn xin *thêm chữ cho to*. Ít ai hỏi ông: chữ nào mới là chữ cần.
+ can | BONG.Xúc_động_mím_môi | Tớ nhắm mắt. Tớ nghĩ tới tất cả những thứ tớ muốn gọi về. Rồi tớ tìm xem chúng nó *giống nhau ở chỗ nào*. ~BAT-331@7:-6
+# giai
+BBC-206 trung | BONG.hao.viet@-.4 *165@.3 "KHÔNG_CÓ_CHUYỆN/GÌ_XẢY_RA_TRỪ/NHỮNG_ĐIỀU_TỐT"^bang=5^tinh@.8,-.3*1.05 | Giọt mực cuối cùng. Tớ viết, tay run run: "Không có chuyện gì xảy ra... *trừ những điều tốt*." ~BAT-191@2:-3 ~BAT-331@8:1
+ can | BONG.long | Im lặng. Tớ nín thở. Rồi có một thứ quay về đầu tiên. Bạn đoán xem là gì? ~BAT-066@4
+BBC-026 trung | =031@0,.4*2^tinh *024@0,.2 | *Mùi phở.* ~BAT-012@.2:-6 ~BAT-331@.6:-3
+BBC-206 rong< | N22.cuoi.vay@-.7 N47.cuoi@-.2,-.2 N117.cuoi@.35 N39.cuoi@.9,-.1 *005 | Rồi tiếng muôi gõ vào nồi. Tiếng dép lẹp xẹp. Cái lá *rơi nốt xuống đất*. Người ta hiện ra từng người, từng người, như ai lật lại từng trang sách. ~BAT-180@.2:-5 ~BAT-179@5:-4
+BBC-023 trung | ME.vui.noi@.35 BONG.khoc.chay@-.35 | "Bông ơi, *về ăn cơm*!" Câu này mẹ gọi mỗi ngày. Hôm ấy tớ chạy về nhanh tới mức tuột cả dép. ~BAT-070@5:-3 ~BAT-226@6:-5
+ trung | BONG.khoc.Ôm_nhau@0 ME.ha@.2 | Mẹ hỏi: "Có chuyện gì thế con?" Tớ bảo: "*Có ạ. Có chuyện ạ.*" Tớ mừng quá, tớ nói đi nói lại câu ấy.
+BBC-014 trung | BO.vui.noi@-.55 BI.cuoi.nhay@0 ME.cuoi@.5 | Bữa cơm hôm ấy ồn ơi là ồn. Bố kể chuyện cái xe ôm. Bi làm đổ bát canh. Mẹ mắng. Tớ nghe, thấy *hay như nhạc*. ~BAT-079@2:-6
+# giai 47
+BBC-023 trung | N75.gian.noi@-.35 N76.gian.noi@.4 BONG.cuoi@1.1,-.2 | Thế mà lạ nhé. Bác Ba với bác Tư *vẫn cãi nhau*. Tớ tưởng chỉ điều tốt mới về được chứ? ~BAT-230@.3:-8
+ trung | N76.vui@.35 N75.nguong@-.35 =080@0,.45*1.1 | Cãi xong, bác Tư bưng sang đĩa nem. Bác Ba rót chén trà. À. Ra thế. Cãi nhau xong mà *còn sang nhà nhau được*, thì cũng là điều tốt. ~BAT-331@10:-5
+BBC-014 trung | ONG.cuoi.nghieng@-.35 BA.nguong@.35 | Bà nội về lại đúng bảy mươi mốt tuổi. Tóc bạc như cũ. Ông nội nhìn bà một lúc lâu, thở phào. ~BAT-331@6:-7
+ can | ONG.cuoi.noi | {ONG} Đây rồi. *Đây mới là vợ tôi.*
+ can | BA.Xúc_động_mím_môi.noi | {BA} Rõ khéo! Thế hôm nọ *ai quên cả nuốt nước*?
+BBC-206 trung | N105.vui.noi@-.35 "GIẶT_LÀ:/GIẶT_RỒI_LÀ"^bang=2^tinh@1.0,-.35*1 =356@.8,.05*1 N47.long@.12 | Cô "Giặt là" cũng nói hết được câu. Cả phố xúm lại nghe. "Giặt là... *giặt rồi là cho phẳng*." Mọi người ồ lên. Có người khóc. ~BAT-219@8:-5
+BBC-170 trung | N117.hao.chi@-.3 %9.roi@.4*1.4 | Có thứ thì không về. Ổ gà ở ngõ Sáu biến mất luôn. Chỉ còn *con gà mái* đứng giữa đường phẳng lì, nhìn quanh, vẻ mặt mất nhà. ~BAT-084@9:-4
+BBC-001 trung | TEO.Ngạc_nhiên_vui.gio@-.35 THAY.nghi@.4 | Tèo sung sướng báo cáo: "Thưa thầy, bài kiểm tra ba điểm của em *không về* ạ!" Thầy Nghiêm mỉm cười: "Ừ. Nên hôm nay ta làm bài khác." ~BAT-034@10
+BBC-206 trung | N218.vui@-.35 N39.cuoi.viet@.4 =043@1.05,.1*1.5 | Cô bán cá thì từ hôm ấy không treo chữ nữa. Cô nhờ ông thợ vẽ *một con cá đang cười*. Chẳng ai góp ý được câu nào. Vì có chữ nào đâu mà bỏ. ~BAT-073@11:-5
+BBC-026 trung | N22.vui@-.4 "PHỞ._NẤU_TỪ/BỐN_GIỜ_SÁNG"^bang=5^tinh@1.05,-.3*.95 =031@0,.45*1.4 N43.cuoi.Ăn_bằng_đũa@.25 | Bác bán phở cũng treo biển mới. Biển bé thôi: "*Phở. Nấu từ bốn giờ sáng.*" Hôm nào cũng hết trước chín giờ. ~BAT-012@.2:-7
+ can | N43.cuoi.noi | {DUY} Cháu ăn ở đây ba năm rồi. *Giờ cháu mới để ý là bác có treo biển* đấy!
+ trung | N219.cuoi.Ăn_bằng_đũa@.2 N22.ha@-.55 | Tháng sau, đoàn khách vũ trụ quay lại. Bác hoảng hốt chỉ lên biển. Họ xua tay: "Chúng tôi không đến vì cái biển. Chúng tôi đến vì... *cái nước dùng*." ~BAT-321@8:-4 ~BAT-065@12:-6
+BBC-120 trung | N218.vui.vay@-.35 BONG.vui@.4^cam=848 | Ông thợ với tớ đem cái bút trả về hòm cũ trong đình. Ông mua cây bút mới, loại bình thường. Viết xong chữ nào *chữ ấy đứng yên*. Ông bảo thế cho dễ ngủ. ~BAT-105@.3:-9
+# ket
+BBC-023 trung | =633@.45,-.1*1.8^tinh BONG.long@-.6 BI.cuoi@1.3,.1 | Nhà tớ cũng treo một cái biển. Tớ nghĩ mất ba tối. Nó ghi: "*Nhà có người thương nhau*." Sáu chữ. Không nói quá chữ nào. ~BAT-331@8:-4
+ trung | N75.nguong.noi@-.35 N76.nghi@.4 | Bác Ba đi qua, ngắm nghía mãi. Bác há miệng, định góp ý. Rồi bác... *ngậm lại*, đi về. Vẻ mặt rất tiếc. ~BAT-061@7:-7
+ can | BONG.long.noi | Tớ học được một điều. Chữ to chưa chắc đã hay. Chữ nhiều càng dễ sinh chuyện. *Ít thôi, mà đúng*, thì đủ. ~BAT-331@8:-6
+# lat
+BBC-017@-1.5,0,1.5 trung | BI.nhay.viet@-.45 BONG.nghi.nghieng@.1 "PHÒNG/KHỦNG_LONG"^bang=7^tinh@.85,-.2*.9 | Khoan. Tớ quên mất một người. Hôm tớ cầm cái bút về nhà, có đứa *xin thử một nét*. Và bây giờ, cửa phòng nó có một tấm bìa nhỏ. ~BAT-024@9:-6
+ trung! | N155.cuoi@.45*1.3 BONG.ha.giat@-.55 BI.hao@1.2,.1 | Trên bìa ghi, chữ xiên xiên: "*Phòng khủng long*." ~BAT-086@2.4:2 ~BAT-032@3:2 !!GRÀO!
+# chao
+BBC-023 can | BONG.cuoi.nghieng | Nếu chữ trên biển thành sự thật, bạn sẽ treo gì trước cửa nhà mình? Nhớ nhé, tối đa *sáu chữ*. Và đọc lại hai lần trước khi treo!
+ trung | BONG.cuoi.vay@-.3 | [[ket:XEM TIẾP PHIM NÀY NHA!]] Biển của kênh tớ ghi: "*Đăng ký là vui cả tuần*." Thử xem có thật không nhé. Bông chào bạn! +7s
