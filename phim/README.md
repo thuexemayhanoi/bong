@@ -230,8 +230,18 @@ Mỗi thư mục `dai-xxx/` cũng có kịch bản, phụ đề, ảnh bìa, SEO
 | [66](dai-066/) | Mèo Mướp Trúng Cử Tổ Trưởng Khu Phố · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:19 | ✓ |
 | [68](dai-068/) | Đàn Gà Bà Ngoại Đình Công · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:35 | ✓ |
 | [69](dai-069/) | Nếu Kiến Được Đi Bỏ Phiếu · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:23 | ✓ |
+| [70](dai-070/) | Nếu Phải Trả Công Cho Ong · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:22 | ✓ |
+| [71](dai-071/) | Camera Ngõ Làm Bình Luận Viên · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
+| [72](dai-072/) | Ông Nội Nhận Bản Cập Nhật · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
 | [74](dai-074/) | Tin Nhắn Đã Thu Hồi Đi Lang Thang Tìm Người Nhận · Hoạt Hình 3D Bông Đại Tỷ | 10:22 | ✓ |
 | [76](dai-076/) | Ai Góp Ý Thì Phải Tự Làm Phần Đó · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:20 | ✓ |
+| [77](dai-077/) | Khoe Gì, Món Đó Lớn Gấp Đôi · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
+| [78](dai-078/) | Rồng Rắn Lên Mây Thật · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
+| [83](dai-083/) | Góp Gió Thành Bão Thật · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
+| [84](dai-084/) | Nói Có Sách, Sách Mọc Ra Thật · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
+| [85](dai-085/) | Ăn Quả, Người Trồng Cây Ngồi Cùng Mâm · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
 | [86](dai-086/) | Nếu Nhà Ở Trên Trạm Vũ Trụ: Một Ngày 16 Bình Minh · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:12 | ✓ |
+| [87](dai-087/) | Nếu Tiếng Nói Đi Chậm Như Người Đi Bộ? · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
 | [88](dai-088/) | Nếu Mỗi Lời Hứa Hão Đẩy Mặt Trăng Lùi Xa · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:16 | ✓ |
+| [89](dai-089/) | Nếu Sao Thổ Thả Được Vào Bồn Tắm? · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
 | [97](dai-097/) | Thư Hỏi Ý Kiến Từ Chính Mình Năm 2046 · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:15 | ✓ |
