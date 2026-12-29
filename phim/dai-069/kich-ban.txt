@@ -36,7 +36,7 @@ BBC-023 trung | BI.cuoi@-.4 BONG.nghi@.35 =040@.0,.4*1.6 | Lá phiếu là cái 
 BBC-168 trung | N170.Hốt_hoảng_mà_vẫn_lịch_sự.noi@.4 N169.meu@-.35 | Bác chủ tịch phường gãi đầu: "Hỏng rồi. Cả phường mình *đất đâu mà trồng mía*?" Nhưng luật là luật. Tuần sau, trước cửa trụ sở mọc lên một bụi mía rất tốt. ~BAT-217@.3:-8
 BBC-001 trung | DUY.hao@-.7 COM.hao@-.1 THAY.nghi.noi@.6 | Rồi lớp tớ bầu lớp trưởng. Duy với Cốm tranh nhau. Duy được mười lăm phiếu. Cốm được mười sáu. *Lớp trưởng trúng cử là một con kiến.* ~BAT-072@12:-5
  trung | THAY.nghi.Nghiêng_đầu@0 | Thầy Nghiêm gọi: "Lớp trưởng đâu? Đứng lên cho thầy xem mặt nào!" Cả lớp im phăng phắc. Rồi có tiếng nói bé xíu từ mép bàn. ~BAT-098@.3:-9
- can | %13.vui@0*2.6 | {COC} Thưa thầy... *em đứng rồi ạ*.
+ trung | %13.vui@0*3 | {COC} Thưa thầy... *em đứng rồi ạ*.
 BBC-043 trung | %31.hao@0*1.7 | Đài truyền hình cũng đổi. Kiến phóng viên đọc bản tin thời tiết: hôm nay trời râm, *nguy cơ dép rơi trên diện rộng*. Bà con hạn chế đi giữa sàn nhà. ~BAT-049@.3:-6
  can | %31.vui | {MAY} Chiều tối, khu vực gầm bàn ăn có *mưa cơm rải rác*.
  can | %31.hao | {MAY} Tin vui: hôm qua, có người *làm đổ cả bát chè* ở phố Hàng Cây. Bà con khẩn trương!
@@ -117,17 +117,17 @@ BBC-014 trung Đêm_đèn_đường | BONG:145.nghi.Bò_trườn@-.3 =213@.6,.2*
 BBC-222 rong< | %30.nghi@.2*1.2 BONG:145.long@-1.1 | Từ dưới này nhìn lên, cái ghế cao bằng ngọn núi. Cái dép của bố thì to như... *một trận bão*. ~BAT-294@5:-5
 BBC-222 trung | %13.meu@.3*2.4 BONG:145.nghi@-.7 | Giữa hàng dài, có một con kiến bé tí đứng lẻ ra ngoài. Nó giơ một lá phiếu khác hẳn. Giơ mỏi cả chân. *Chẳng ai đếm phiếu của nó.* ~BAT-207@.3:-9
  can | BONG:145.noi.nghieng | "Em ơi. Em bầu cái gì thế?"
- can | %13.nguong@0*3 | {NHI} Dạ... em bầu *muối* ạ. Em không thích ngọt.
- can | %13.long@0*3 | {NHI} Chị là người đầu tiên *hỏi em* đấy.
+ trung | %13.nguong@0/.4*2.2 =347@0,.0*1.6 | {NHI} Dạ... em bầu *muối* ạ. Em không thích ngọt.
+ trung | %13.long@0/.4*2.2 =347@0,.0*1.6 | {NHI} Chị là người đầu tiên *hỏi em* đấy.
  can | BONG:145.long.noi | "Sao em không nói với các bạn kia?"
- can | %13.nguong@0*3 | {NHI} Em có nói. Nhưng mà các bạn ấy đông. *Em nói bé quá, chìm mất.*
+ trung | %13.nguong@0/.4*2.2 =347@0,.0*1.6 | {NHI} Em có nói. Nhưng mà các bạn ấy đông. *Em nói bé quá, chìm mất.*
 BBC-223 rong | %30.nghi@.3*1.3 BONG:145.long.ngoi@-.9 | Con kiến ấy dẫn tớ vào tổ. Tớ ngồi giữa hội trường, giữa mấy nghìn cặp râu. Tớ không phát đường. Tớ cũng không phát biểu. Tớ hỏi: "Các em *cần gì*?" ~BAT-266@.3:-9
  trung | %29.nghi@.3*1.6 BONG:145.long@-.6 | Im lặng một lúc lâu. Chắc chúng nó chưa quen được hỏi. Rồi kiến chủ tịch ngập ngừng giơ râu lên. ~BAT-207@.3:-9
  can | %29.long | {COC} Dạ... xin đừng *đổ nước sôi* vào cửa nhà em ạ.
  can | %31.long | {MAY} Hạt cơm nào rơi rồi... *thì để đấy cho em*.
  trung | %13.meu.noi@-.45*2.2 %29.nghi@.45*1.3 | Một cụ kiến già chống cái tăm đi ra. Cụ kể về *trận Dép Tổ Ong* năm xưa. Cả hội trường cúi đầu. Tớ nhìn xuống chân mình. Tớ đang đi... dép tổ ong. ~BAT-207@.3:-8 ~BAT-066@14
  can | BONG:145.nguong.noi | "Em... *chị xin lỗi*. Hôm ấy chắc chị đang vội."
- can | %13.long@0*3 | {NHI} Với lại, lúc đi chị... *nhìn xuống chân một tí*.
+ trung | %13.long@0*3 | {NHI} Với lại, lúc đi chị... *nhìn xuống chân một tí*.
  can | BONG:145.ha.noi | "Chỉ thế thôi á? Thế còn tượng đài? Còn khu tự trị? Còn đổi tên Trái Đất?"
  can | %29.nguong | {COC} Tại chúng em bé quá. *Phải to thì chị mới nhìn thấy.*
  can | BONG:145.khoc | Tớ không nói được gì. Hai mươi triệu tỷ. Đông đến thế, mà vẫn *chẳng ai nghe*. ~BAT-331@5:-6
@@ -161,7 +161,7 @@ BBC-001 trung | %13.vui@.4*2 DUY.cuoi.Cúi_chào@-.35 | Lớp trưởng kiến x
  can | THAY.long.noi | {CT} Lớp phó đâu rồi? À. Thầy thấy rồi. *Thầy đeo kính rồi.*
  can | DUY.nguong.noi | {DUY} Tớ thì vẫn *mười bốn tuổi* nhé. Theo lịch kiến. Cái này tớ xin giữ lại.
 BBC-023 trung | BONG:145.long@-.45 =668@.35,.2*.5^tinh | Cái tượng đài thì xây lại, nhỏ thôi, đặt ở chân tường. Nhỏ bằng đốt ngón tay. Bên dưới khắc ba chữ: "*Nhìn xuống nhé*." ~BAT-331@8:-6
-BBC-222 trung | %13.cuoi@0*3 | Còn con kiến thích muối, giờ nó có hẳn một góc riêng cạnh lọ muối. Nó tưởng nó là đứa duy nhất. Hóa ra có *bốn nghìn con cũng thích*. Mà ngại nói. ~BAT-267@12:-6
+BBC-222 trung | %13.cuoi@0/.4*2.2 =347@0,.0*1.6 | Còn con kiến thích muối, giờ nó có hẳn một góc riêng cạnh lọ muối. Nó tưởng nó là đứa duy nhất. Hóa ra có *bốn nghìn con cũng thích*. Mà ngại nói. ~BAT-267@12:-6
 BBC-014 can | BONG:145.long.noi | Tớ học được một điều. Đông không đáng sợ. Đông mà *chẳng ai chịu nghe ai*, mới đáng sợ. Muốn nghe thì dễ thôi, đôi khi chỉ cần cúi xuống. ~BAT-331@10:-6
 # lat
 BBC-168 trung | N169.cuoi@-.4 N170.cuoi@.1 BONG:145.cuoi@.6 | Chiều hôm ấy cả phường thở phào. Hòm phiếu nhẹ tênh. Luật mới gọn gàng. Cô văn thư vừa định khóa cửa thì... *có tiếng gõ*. ~BAT-226@2:-6 ~BAT-032@12:-3
