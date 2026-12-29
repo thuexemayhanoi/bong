@@ -222,7 +222,7 @@ Mỗi thư mục `dai-xxx/` cũng có kịch bản, phụ đề, ảnh bìa, SEO
 | [56](dai-056/) | Thầy Giáo Bị 3 Điểm: Đề Kiểm Tra Chấm Người Ra Đề · Hoạt Hình 3D Bông Đại Tỷ | 10:08 | ✓ |
 | [59](dai-059/) | Học Sinh Ngoan Nhất Trường Bị Phạt · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:23 | ✓ |
 | [60](dai-060/) | Phiếu Bé Ngoan Bỗng Thành Tiền · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:34 | ✓ |
-| [61](dai-061/) | Cả Ngõ Đổi Nhà Lúc Chín Giờ Tối · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
+| [61](dai-061/) | Cả Ngõ Đổi Nhà Lúc Chín Giờ Tối · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:06 | ✓ |
 | [62](dai-062/) | Ma Phải Đăng Ký Tạm Trú · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:40 | ✓ |
 | [63](dai-063/) | Biển Hiệu Ghi Gì, Phố Thành Thế · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
 | [64](dai-064/) | Ngõ Nhà Bông Trôi Khỏi Bản Đồ · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
