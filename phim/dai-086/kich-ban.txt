@@ -1,0 +1,151 @@
+tap: 1086
+khung: ngang
+phim: 86
+ten: Nếu nhà Bông ở trên trạm vũ trụ
+nhom: Nếu thì
+do: BONG=039 BO=103 ONG=123
+bia: 16 BÌNH MINH/MỘT NGÀY
+bia_kieu: vat
+bia_lech: -.12
+bia_canh: 64
+bia_luc: .5
+bia_gan: 1.45,.47,.35
+tieude: Nếu Nhà Ở Trên Trạm Vũ Trụ: Một Ngày 16 Bình Minh | Phim Hoạt Hình 3D Bông Đại Tỷ
+mota: Nếu nhà Bông ở trên trạm vũ trụ thì mỗi vòng quanh Trái Đất chỉ mất khoảng chín mươi phút, và Mặt Trời mọc khoảng mười sáu lần một ngày. Mười sáu bữa sáng, mười sáu lần gà gáy, bài tập hẹn ngày mai là chín mươi phút nữa phải nộp. Chỉ có ông nội là buồn: hoàng hôn ở đây ngắn quá, chưa rót xong chén trà đã tối.
+tukhoa: trạm vũ trụ, 16 bình minh, mặt trời mọc, nếu thì, ông nội, phim vũ trụ hài, phim hoạt hình 3D, khoa học vui
+ghim: Lần gần nhất bạn ngồi xem Mặt Trời mọc cùng ai đó là khi nào? Kể Bông nghe nhé 🌅
+# mo
+BBC-272 trung | BONG.vui.Đánh_răng@-.35 N289.hao@.65,-.5*1.1^lo | Tớ đang đánh răng thì Mặt Trời mọc. Tớ súc miệng thì Mặt Trời lặn. Tớ với cái khăn mặt thì Mặt Trời... *lại mọc*. ~BAT-300@.1:-6 ~BAT-024@7
+ can | N289.hao.noi | {NHI} Chào buổi sáng! *Lần thứ ba* nhé! Nhanh lên, tớ còn phải lặn!
+ trung! | BONG.roi.Trôi_lơ_lửng_không_trọng_lực@-.3 *141@.4,.2 | Ba lần Mặt Trời mọc mà tớ *chưa đánh xong hàm dưới*. Là do kem đánh răng nó bay. Tớ đuổi theo nó đã ba tiếng đồng hồ. ~BAT-155@4:-6
+BBC-270 rong> | N289.vui@1.3,-1*1.3^lo | Chuyện là thế này. Nhà tớ đang ở trên trời. *Trên trời thật ấy.* ~BAT-223@.2:-6 ~BAT-225@5:-6
+==! NẾU NHÀ BÔNG Ở TRÊN TRẠM VŨ TRỤ
+# vd
+BBC-018 trung | ONG.vui.ngoi@-.35 BONG:031.vui.ngoi@.35 =268@0,.4*1.1 | Mọi chuyện bắt đầu từ một ấm trà. Chiều nào ông nội tớ cũng ngồi ngoài sân *xem Mặt Trời lặn*. Ông rót một chén. Mặt trời xuống một chút. Ông rót chén nữa. ~BAT-078@6:-6
+ can | ONG.long.noi | {ONG} Ngày nào cũng có, mà *không cái nào giống cái nào* cháu ạ.
+ trung | BONG:031.nghieng.nghi@-.4 ONG.thuong.ngoi@.35 =325@.95,-.2*1.2 | Tớ thì vừa học xong bài về trạm vũ trụ. Tớ khoe ngay: "Ông ơi! Trên đấy *một ngày* người ta xem được mười sáu cái cơ!"
+ can | BONG:031.hao.gio | [[so:16 lần/Mặt Trời mọc mỗi ngày trên trạm vũ trụ/Nguồn: NASA]] Thật đấy bạn ạ. Trạm vũ trụ bay quanh Trái Đất, mỗi vòng khoảng chín mươi phút. Mỗi vòng là một lần sáng, một lần tối. *Một ngày khoảng mười sáu lần.*
+ trung | ONG.ha@.35 BONG:031.vui@-.4 | Ông tròn mắt: "Mười sáu cái cơ à? Thế thì *uống bao nhiêu trà cho kịp*?" Tớ bèn buột miệng: "Nếu nhà mình ở trên đấy thì sao ông nhỉ?" ~BAT-034@6
+BBC-018 rong! toi=.3 | BONG:031.ha.lui@-.6 ONG.ha.lui@.1 BI:020.ha@.8 *034@.1,.2 | Tớ thề là tớ *chỉ hỏi chơi thôi*. Nhưng cái sân rung lên. Cái giàn phơi rung lên. Cả nhà tớ kêu rắc một cái, như cái răng sữa sắp rụng. ~BAT-250@3:-3 ~BAT-066@9
+BBC-173 rong | =525@.5,-.6/.5*1.1^lo BONG:031.ha.Dang_tay_che_chắn@-.7,.2/.6^lo | [[tuong:Nhà bay lên trời]] Vù! Nhà tớ bay qua nóc chợ. Qua mây. Qua chỗ máy bay. Bác hàng xóm còn với theo: "*Cho tôi xin lại cái thang!*" ~BAT-310@.1:-5 ~BAT-155@5:-6
+== MƯỜI SÁU BUỔI SÁNG
+# vd 28
+BBC-270 rong> | N290.vui.vay.Trôi_lơ_lửng_không_trọng_lực@-1.2,-.2^lo BONG:165.vui.vay@.4 | Thế là nhà tớ thành trạm vũ trụ. Có ống khói, có giàn mướp, có dây phơi. Và có một chú *phi hành gia* ở trạm bên cạnh sang gõ cửa, xin tí nước mắm. ~BAT-300@.1:-5 ~BAT-054@8:-7
+BBC-271 trung | BI.cuoi.Trôi_lơ_lửng_không_trọng_lực@-.4,.0/.3^lo BO.roi.Trôi_lơ_lửng_không_trọng_lực@.4,-.2/.4^lo =122@.0,-.4/.6*.9^lo | Trong nhà thì *không có trọng lực*. Bi thích lắm. Nó bơi từ bếp ra phòng khách. Bố thì bơi ngược chiều, và bố va vào cái quạt trần. ~BAT-155@4:-7 ~BAT-033@9
+ trung | ME.nghi.hong@-.4 *141@.3,.2 =761@.5,.1/.3*1.2^lo | Mẹ dọn bữa sáng. Trứng trôi một nơi, bánh mì trôi một nẻo. Muốn ăn thì phải *há miệng rồi bay theo*. ~BAT-300@.1:-6
+ can! | BO.Tham_ăn_thèm_thuồng.nhao | Bố tớ đuổi quả trứng ốp qua ba phòng. Bố đớp hụt. Quả trứng dán vào mặt bố, *đúng giữa hai con mắt*. ~BAT-061@7
+BBC-272 trung | N289.hao@.55,-.3*1.1^lo BONG.ha@-.45 | Ăn xong, tớ nhìn ra cửa sổ vòm. Mặt Trời vừa lặn được bốn mươi phút, giờ đã thò cái mặt lên: "*Chào buổi sáng!* Ngày mới rồi đấy!" ~BAT-024@4
+ trung | %9.gian@.3*1.6^tinh BI.ha@-.45 | Con gà nhà tớ giật mình tỉnh dậy. Nó nhìn Mặt Trời. Nó nhìn đồng hồ. Nó không hiểu gì cả, nhưng *nghề của nó là gáy*. Ò ó o! ~BAT-301@8:-4
+BBC-271 trung | ME.roi@-.4 BONG.nghieng@.4 =310@0,.1/.2*1.2^lo | [[luat:Mặt Trời mọc là ngày mới/Ngày mới thì phải dậy/Mỗi ngày dài 90 phút]] Mẹ tớ là người có kỷ luật. Mẹ nghĩ một lát rồi tuyên bố: "Mặt Trời mọc là *phải dậy*. Nhà này xưa nay vẫn thế!"
+ trung | ME.hao.dua@-.4 =761@.35,.2/.2*1.2^lo | Nên chín mươi phút sau, mẹ dọn bữa sáng thứ hai. Rồi bữa sáng thứ ba. Tới bữa sáng thứ chín thì trong nhà *hết sạch trứng*, và con gà bắt đầu nhìn mẹ bằng ánh mắt khác. ~BAT-300@.1:-6 ~BAT-084@11:-5
+BBC-271 trung | BI.hao.gio@-.3 =759@.45,.0*1.5^tinh | Bi treo một cái bảng to, vẽ mặt trời bằng sáp màu. Cứ mọc một lần nó gạch một gạch. Nó bảo đấy là *công việc nhà nước*, không ai được đụng vào. ~BAT-191@3:-6
+ can | BI.hao.noi | {BI} Mười sáu gạch là hết một ngày của người dưới đất. Còn em thì em *thêm mười sáu ngày*!
+ trung | DUY.hao.Đếm_ngón_tay@.4 BI.cuoi.nhao@-.35 =759@.0,-.5*1.1^tinh | Duy bay sang chơi, tính hộ: ba trăm sáu mươi lăm lần Mặt Trời mọc là chưa đầy *hai mươi ba ngày*. Nghĩa là cứ hai mươi ba ngày, Bi lại có một cái sinh nhật. ~BAT-049@6:-6
+ trung | BI.hao@0 =202@.55,.2*1.2 =202@-.55,.2*1.2 =028@.95,-.2*1.1 | Nó đòi quà luôn. Theo cách tính của nó, tới Tết là nó *mười tám tuổi*, sang năm nó già hơn cả tớ, và năm kia nó sẽ xoa đầu bố. ~BAT-073@10:-6
+ can | BO.Cười_gượng_méo_miệng.noi | {BO} Thế con có định... *đi làm* không?
+ can | BI.Mắt_đảo_tìm_cớ | Bi nghĩ rất nhanh. Rồi nó bảo riêng phần ấy thì *nó tính theo lịch dưới đất*. ~BAT-034@4
+# vd 47
+BBC-271 trung | BO.roi.chay@.0^truot=.5 | Người khổ nhất là bố. Cứ Mặt Trời mọc là bố xách cặp *bơi đi làm*. Bơi tới nơi thì trời tối. Bố lại bơi về. Bố đi làm mười sáu lượt mà chưa ngồi xuống ghế lần nào. ~BAT-155@4:-7
+BBC-070 trung | N72.nghi.hong@.4 BO.roi@-.4 | Sếp của bố gọi: "Sao tuần này anh *xin nghỉ sáu ngày Chủ nhật*?" Bố đếm lại. Bảy ngày trên ấy, dưới đất mới có mười tiếng rưỡi. ~BAT-108@.2:-7
+BBC-272 trung | ME.Ngái_ngủ.vo@-.4 N289.hao@.6,-.3*1^lo | Mẹ thì phơi quần áo. Vừa mắc xong cái áo cuối cùng thì *trời tối*. Mẹ cất vào. Vừa cất xong thì *trời nắng*. Quần áo nhà tớ khô được đúng một bên. ~BAT-074@3:-6
+BBC-271 trung | %1@.0*1.6^tinh *090 | Mèo Mướp cũng vất vả. Nghề của nó là *phơi nắng*. Mà vệt nắng ở đây chạy như ăn trộm. Nó nằm chưa ấm cái lưng thì nắng đã sang phòng khác, và nó phải bơi theo. ~BAT-080@4:-6
+BBC-019 trung | BA.nghi.dt@-.25 =268@.45,.2*1 | Bà nội gọi lên từ mặt đất: "*Ăn cơm chưa cháu?*" Tớ hỏi lại: "Dạ, bữa nào ạ?" Bà im một lúc. Rồi bà bảo để bà gửi thêm gạo. ~BAT-034@7
+BBC-271 trung | ONG.vui.ngoi@-.3 =268@.25,.3*1.1 =030@.0,.45*1 | Còn ông nội? Ông không kêu ca gì. Ông mang theo bộ ấm trà. Ông ngồi sát cửa sổ, chờ cái *hoàng hôn đầu tiên* trên vũ trụ. ~BAT-300@.1:-6
+BBC-272 trung | ONG.long@-.35 N289.vui@.6,-.3*1^lo *140@.3,0 | Mặt Trời xuống thật. Đẹp lắm. Trái Đất viền một đường cam, rồi hồng, rồi tím. Ông với tay rót trà. ~BAT-078@8:-6
+BBC-272 toi=.5 trung | ONG.ha.dua@-.2 =268@.3,.3*1.1 | Rót chưa đầy chén thì... *tối om*. Hết rồi. Hoàng hôn trên này trôi nhanh như người ta kéo rèm. Ông ngồi trong bóng tối, tay vẫn cầm cái ấm. ~BAT-207@4:-5
+ can | ONG.Cười_gượng_méo_miệng.noi | {ONG} Ờ... *nhanh nhỉ*. Thôi, chờ cái sau vậy.
+== NGÀY MAI LÀ CHÍN MƯƠI PHÚT NỮA
+# rac 36
+BBC-273 rong< | THAY.nghi.hong@.75 TEO.vui.Trôi_lơ_lửng_không_trọng_lực@-.7,.0/.4^lo COM.vui.Trôi_lơ_lửng_không_trọng_lực@-.1,-.3/.6^lo DUY.roi@.3,.2 | Lớp tớ cũng chuyển lên quỹ đạo cho gần. Ba mươi lăm đứa lơ lửng dưới trần nhà. Thầy Nghiêm phải điểm danh bằng cách *lấy vợt vớt từng đứa xuống*. ~BAT-097@.2:-7
+ trung | THAY.nghi.gio@.35 TEO.vui.gai@-.4 | Thầy hỏi: "Tèo, bài tập đâu?" Tèo cười tươi như mọi khi: "Dạ thưa thầy, em xin nộp *ngày mai* ạ!"
+ can | THAY.Đắc_ý_nhếch_mép | Thầy Nghiêm nhìn đồng hồ. Lần đầu tiên trong đời đi dạy, thầy *mỉm cười*. ~BAT-066@4
+ trung! | THAY.hao.chi@.35 TEO.ha@-.4 N289.vui@1.15,-1*1^lo | "Được. *Chín mươi phút nữa* nhé." Mặt Trời thò vào cửa sổ, vẫy tay: "Ngày mai tới rồi đây!" Tèo trôi ngửa ra, đơ như con cá khô. ~BAT-024@6 ~BAT-034@10
+ trung | TEO.Vò_đầu_bứt_tóc@0 | Nó thử khất tới "tuần sau". Tuần sau là *mười tiếng rưỡi*. Nó khất tới "tháng sau". Tháng sau là chưa hết hai ngày. Không gian mênh mông thế mà không có chỗ nào để trốn. ~BAT-160@5:-6
+ trung | COM.hao.Múa_nhịp_đơn@0,.0/.3^lo *036 | Cốm thì sướng. Cốm múa một vòng không cần chạm đất. Hai vòng. Mười vòng. Cốm quay mãi vì *không có gì để phanh lại*. Bọn tớ phải ném cho Cốm cái cặp để kéo về. ~BAT-091@2:-8
+BBC-273 trung | HT.nghi.gio@-.35 =189@.4,.1*1.4 | Bác bảo vệ cứ Mặt Trời mọc là đánh trống vào lớp. Mặt Trời lặn thì đánh trống tan. Tiết Toán vừa chép xong cái đề thì *hết ngày*. Cả lớp vỗ tay. Thầy hiệu trưởng không vỗ. ~BAT-159@2:-3 ~BAT-159@6:-3
+ can | HT.Bực_mà_nhịn.noi | {CT} Thế này thì tới *hè* các em mới học được một phép cộng!
+BBC-229 trung | N238.roi@0 | Tivi cũng rối. Cô dẫn chương trình đọc: "Dự báo thời tiết hôm nay: sáng nắng, sáng tối, sáng nắng, sáng tối. Quý vị ra đường nhớ mang theo *ô và đèn pin*." ~BAT-049@.4:-4
+BBC-179 trung | N181.nghi.noi@.35 N170.roi@-.35 | Hội đồng thành phố phải họp gấp. Vấn đề rất nghiêm trọng: một ngày có mười sáu bình minh. Vậy cái nào mới là *bình minh chính thức*? ~BAT-218@.2:-7
+ trung | N22.hao.gio@-.35 N290.nghi@.4 | Bác bán phở chọn lần thứ nhất, vì khách đói. Chú phi hành gia chọn lần thứ ba, vì *trùng giờ đi vệ sinh*. Ai cũng có lý do quan trọng cả. ~BAT-219@.2:-9
+ trung | TEO.hao.gio@-.35 COM.hao.gio@.35 | Tèo bầu lần thứ mười sáu, càng muộn càng tốt. Cốm bầu lần thứ sáu, vì ánh sáng lúc ấy *hợp với cái nơ*.
+ trung! | N289.hao.noi@0*1.2^lo | Mặt Trời nghe thấy, thò hẳn đầu vào phòng họp: "Chọn lần thứ bảy đi! Lần thứ bảy *tóc tớ đẹp nhất*!" ~BAT-024@.3
+# rac 38
+BBC-179 trung | BONG.hao.Bỏ_phiếu_vào_hòm@-.35 BI.hao@.4 =760@.0,.35*1.2 | Thế là bỏ phiếu. Có hòm, có lá phiếu in hình tròn tròn. Bi gạch bảng, Duy kiểm phiếu. Cả phòng nín thở. ~BAT-243@5:-6
+ can | DUY.Đơ_cứng.noi | {DUY} Kết quả... mười sáu bình minh, *mỗi cái được đúng một phiếu*.
+ trung | N181.Vò_đầu_bứt_tóc@.35 N170.chan@-.35 | Hòa. Họp lại. Trong lúc họp lại thì Mặt Trời *mọc thêm hai lần nữa*, và hai lần ấy cũng muốn được đưa vào danh sách. ~BAT-058@1:-5 ~BAT-024@6 ~BAT-024@7.5
+BBC-271 trung | ME.Ngái_ngủ@-.35 BONG.Ngái_ngủ@.35 =309@.0,.1/.3*1^lo | Tối ấy, à không, *mười sáu cái tối* ấy, nhà tớ bắt đầu thiếu ngủ. Vừa ôm gối thì gà gáy. Vừa mơ được nửa con khủng long thì gà gáy. ~BAT-301@4:-5 ~BAT-301@8:-5
+ can | %9.meu@0*1.7^tinh | Con gà cũng khổ. Nó gáy tới mức *khản cả tiếng*. Nó bắt đầu gáy bằng cách giơ biển. ~BAT-301@4:-9
+== MỘT CÁI CẦN GẠT MÀU ĐỎ
+# buon 45
+BBC-272 trung | ONG.chan.ngoi@-.25 =268@.3,.3*1.1 | Tớ để ý thấy ông nội không cười nữa. Mười sáu lần hoàng hôn một ngày. Mười sáu lần ông với tay lấy ấm. *Chưa lần nào ông kịp uống.* ~BAT-300@.1:-6
+ trung | BONG.meu.ngoi@.35 ONG.long.ngoi@-.35 | "Ông ơi, trên này nhiều hoàng hôn thế, sao ông không vui?" Ông xoa đầu tớ: "Vui chứ. Tại ông *già rồi, ông chậm*. Nó đi nhanh quá, ông không theo được."
+BBC-061 trung xam=.35 | ONG.vui.ngoi@-.3 BA.vui.ngoi@.35 =268@0,.4*1.1 | Ông kể ở quê, mùa gặt, Mặt Trời lặn lâu bằng cả một ấm trà. Lâu tới mức bà nội kịp mắng ông *ba lượt*, rồi bà lại gọt khoai cho ông ăn. ~BAT-105@.2:-8 ~BAT-259@.2:-14
+BBC-272 trung | BONG.suy@-.35 ONG.Ngủ_gật@.35 | Tớ thương ông lắm. Mà khi thương ai, tớ hay làm một việc rất nguy hiểm. Tớ... *có sáng kiến*. ~BAT-065@8
+# nguy
+BBC-271 trung | BONG.hao.chi@-.35 =762@.4,.1*1.5^tinh | Ở góc nhà có một cái cần gạt màu đỏ, ghi hai chữ: *NHANH* và *CHẬM*. Tớ nghĩ: ông muốn xem hoàng hôn. Ít quá thì thêm vào! Thêm thật nhiều! Kiểu gì chẳng *trúng một cái*! ~BAT-087@5:-6
+ trung! | BONG.hao.keo@-.2 =762@.4,.1*1.5^tinh *021 | Tớ gạt về phía *NHANH*. Bạn đừng hỏi vì sao tớ không nghĩ tới chữ kia. Lúc ấy tớ chưa ngủ ba hôm rồi. ~BAT-048@1 ~BAT-250@2:-4
+BBC-270 rong! | N289.ha@1.3,-1*1.3^lo *021 *140 | Vút! Nhà tớ *tăng tốc*. Trái Đất bên dưới quay tít như quả bóng. Mặt Trời phải chạy bộ mới kịp mọc: "Từ từ! *Từ từ cái coi!*" ~BAT-310@.1:-5 ~BAT-319@1:-5
+BBC-272 trung! | N289.roi@.3,-.2*1.2^lo^gian BONG.ha@-.45 | Sáng! Tối! Sáng! Tối! Mặt Trời lướt qua cửa sổ *như người bật tắt công tắc*. Nó không kịp chào nữa. Nó chỉ kịp nói: "Ch..." rồi lặn. ~BAT-048@.4 ~BAT-048@1.2 ~BAT-048@2 ~BAT-048@2.8
+BBC-271 trung! | BO.ha.Trôi_lơ_lửng_không_trọng_lực@-.8,.0/.2^lo ME.ha.Trôi_lơ_lửng_không_trọng_lực@0,-.3/.3^lo BI.ha.Trôi_lơ_lửng_không_trọng_lực@.75,.1/.1^lo *141@0,.2 | Đồ đạc trong nhà văng tứ phía. Mẹ vừa rán trứng vừa nói: "Chào buổi sáng, chúc ngủ ngon, chào buổi sáng..." *Mẹ nói cả hai câu cùng một lúc.* ~BAT-258@.2:-5
+ trung | BI.Ngủ_gật.Ăn_bằng_đũa@-.3 =761@.3,.2/.2*1.1^lo | Bảng của Bi hết chỗ gạch. Nó ngủ gục lúc *đang nhai dở miếng bánh*. Nó nhai trong mơ. Rồi nó khóc cũng trong mơ. ~BAT-103@.2:-10
+ trung | BO.Choáng_váng_mắt_xoáy@-.35 ME.gian.hong@.4 | Bố với mẹ cãi nhau vì một chuyện rất to: *hôm nay là thứ mấy*. Bố bảo thứ Ba. Mẹ bảo thứ Bảy. Cãi xong thì đã sang tháng khác. ~BAT-160@4:-5
+BBC-019 trung | BA.gian.gio.dt@-.2 *021 | Bà nội lại gọi lên, lần này bà quát: "Nhà mày bay ngang qua bếp tao *lần thứ mười* rồi đấy! Gió nó thổi tắt cả bếp! Có xuống ăn không thì bảo!" ~BAT-319@.2:-6
+BBC-273 trung | THAY.Ngái_ngủ@.4 TEO.Ngủ_gật@-.4 COM.Ngủ_gật@-.95,-.3 | Ở lớp, thầy Nghiêm điểm danh. Không ai thưa. Cả lớp ngủ. Thầy cũng ngủ. Chỉ có cái trống tự đánh, *vì nó không có mắt để nhắm*. ~BAT-261@.2:-8 ~BAT-159@8:-6
+# buon
+BBC-272 trung | BONG.hao.chi@-.4 ONG.chan@.35 | Tớ chạy tới chỗ ông, thở hồng hộc: "Ông ơi, nhìn kìa! Hoàng hôn! Lại hoàng hôn! *Cả trăm cái luôn!* Ông thích không ạ?"
+ trung | ONG.meu.keo@.85,.25 =763@-.35,-.1*1.15^tinh | Ông không nhìn. Ông đưa tay lên, chậm rãi, *kéo cái rèm lại*. ~BAT-059@4:-6
+ can | ONG.Rưng_rưng_cố_nén.noi | {ONG} Cháu ơi... ông *chóng mặt* lắm.
+ can | BONG.Hối_lỗi_cụp_mắt | Tớ đứng im. Trong nhà chỉ còn tiếng gà khản đặc. Tớ đã tặng ông *một trăm cái hoàng hôn*. Và ông không muốn xem cái nào nữa cả. ~BAT-301@4:-13
+ trung | ONG.long.ngoi@.3 BONG.meu.ngoi@-.35 | Ông vỗ vỗ xuống sàn cho tớ ngồi: "Ông có cần nhiều đâu. Ở quê mỗi ngày có một cái thôi. Mà ông nhớ là nhớ lúc ấy... *có người ngồi cạnh*." ~BAT-207@.2:-9
+ can | BONG.khoc | Tớ nhớ lại. Từ hôm lên đây, ông xem hoàng hôn mười sáu lần một ngày. *Toàn xem một mình.*
+# nguy 38
+BBC-271 trung! | BONG.hao.chay.keo@-.1 =762@.45,.1*1.5^tinh | Tớ lao tới cái cần, gạt về *CHẬM*. Nó không nhúc nhích. Tớ kéo. Tớ đu. Tớ cắn. Rắc! Cái cần *gãy đôi*, nằm gọn trong tay tớ. ~BAT-059@4 ~BAT-032@9:-2
+ can! | BONG.ha.noi | Nhà vẫn bay. Càng bay càng nhanh. Mà tớ thì đang cầm *nửa cái phanh*. ~BAT-058@3:-4 !!BỐ ƠI!!!
+BBC-271 trung! | N290.ha@-1,.0^lo BO.ha@-.3 ME.ha@.35 BI.Ngái_ngủ@1 | Chú phi hành gia bay sang, đọc hướng dẫn: "Trạm này *chạy theo nhịp của người trong nhà*. Người trong nhà cứ cuống lên thì nó cũng cuống theo!" ~BAT-055@1:-6
+ can | N290.nghi.noi | {CT} Phải có một cái đồng hồ chung. Phi hành gia thật cũng thế: *không ai ngủ theo Mặt Trời cả*. Tất cả cùng nhìn một cái đồng hồ.
+== CÁI ĐỒNG HỒ KHÔNG CHỊU LẮC
+# nghi 41
+BBC-271 trung | ONG.hao.dua@-.3 =758@.4,.0*1.6^tinh | Ông nội lục đáy hòm, lôi ra cái *đồng hồ quả lắc*. Nó già bằng bố tớ. Nó đã đi qua hai trận lụt và một lần Bi đổ sữa vào. ~BAT-249@5:-7
+ trung | BONG.roi@-.4 =758@.35,.0*1.7^tinh | Cả nhà xúm lại chờ nó kêu. Nó... *im thin thít*. Quả lắc lơ lửng giữa chừng, lệch sang một bên, như người đang nói dở câu. ~BAT-066@5
+ can | DUY.nghi.noi | {DUY} Đúng rồi! Quả lắc muốn lắc thì phải có *trọng lực kéo xuống*. Ở đây làm gì có!
+ trung | BI.Ngái_ngủ.noi@-.35 =758@.35,.0*1.7^tinh | Cả nhà thở dài. Bi dụi mắt, bay tới, lấy ngón tay *đẩy nhẹ* quả lắc một cái: "Tích." Nó chạy sang bên kia, đẩy trở lại: "Tắc." ~BAT-311@6:-6 ~BAT-311@9:-6
+ can | BI.vui.noi | {BI} Không có trọng lực thì *có em*!
+# giai
+BBC-271 rong | ONG.hao@-.95 BI.hao.gio@-.45,.1 =758@.05,-.1*1.7^tinh BONG.hao.gio@.6,.1 ME.hao@1.1 | Tớ hiểu rồi! Tớ đứng bên phải, Bi đứng bên trái. Tích. Tắc. Bố đứng sau tớ. Mẹ đứng sau Bi. Một người mỏi thì *người sau thay*. ~BAT-311@4:-5 ~BAT-065@11:-6
+ trung | BO.long.noi@-.35 ME.long@.35 | "Tích." Bố nói thật chậm. "Tắc." Mẹ đáp cũng thật chậm. Đấy là lần đầu tiên trong mấy trăm buổi sáng, bố mẹ *nhìn vào mắt nhau*. ~BAT-311@.3:-6
+BBC-270 rong | N289.long@1.2,-1*1.3^lo *140 | Và nhà tớ... *chậm lại*. Cánh quạt thôi rít. Cái thìa thôi bay. Trái Đất dưới kia quay êm như quả bóng ai lăn trên cỏ. ~BAT-226@1:-6
+ trung | THAY.hao@-.35 N290.hao.gat@.4 | Chú phi hành gia áp tai vào vách, giơ ngón cái: "*Chín mươi phút một vòng.* Chuẩn rồi!" Bên lớp học, ba mươi lăm đứa thở phào một lượt, rồi *ngủ tiếp*.
+BBC-271 toi=.35 trung | ME.vui.keo@-.85,.2 =763@.35,-.1*1.15^tinh | Mẹ kéo rèm. Mẹ bảo từ nay nhà mình *không chạy theo Mặt Trời* nữa. Đồng hồ ông điểm mười giờ thì cả nhà đi ngủ. Ngoài kia mọc mấy lần, kệ nó. ~BAT-249@8:-6
+BBC-271 toi=.45 rong | BI.Ngủ_gật.Trùm_chăn@-.75 BONG.Ngủ_gật.Trùm_chăn@-.1 BO.Ngủ_gật@.55 %9.nem@1.2*1.3^tinh | Đêm ấy cả nhà ngủ một mạch *tám tiếng*. Bi ngáy. Bố ngáy. Con gà ngáy to nhất nhà, vì nó thiếu ngủ nhiều nhất nhà. ~BAT-261@.2:-5 ~BAT-205@5:-8
+BBC-271 trung | ME.vui.dua@-.4 BI.cuoi@.35 BO.vui@.95,-.3 =761@.0,.1/.2*1.2^lo | Sáng dậy, cả nhà ăn sáng. *Một bữa thôi.* Ngồi buộc dây vào ghế cho khỏi trôi, gắp trứng cho nhau. Bố bảo trứng hôm nay sao mà ngon thế. Mẹ bảo tại hôm nay bố *nhai*. ~BAT-079@5:-6
+BBC-273 trung | THAY.vui.chi@.4 TEO.Cười_gượng_méo_miệng.dua@-.4 | Lớp học cũng theo giờ của ông. Trống đánh đúng một hồi. Bài tập "ngày mai" lại là *ngày mai thật*. Tèo mừng rơi nước mắt. Rồi hôm sau Tèo vẫn quên làm. ~BAT-159@3:-3 ~BAT-064@11:-4
+# buon 48
+BBC-272 trung | N289.meu@.35*1.3^lo BONG.Ngái_ngủ@-.45 | Nửa đêm tớ tỉnh dậy uống nước. Ngoài cửa sổ có tiếng sụt sịt. Mặt Trời đang ngó vào khe rèm. Mắt nó *đỏ hoe*. ~BAT-200@3:-5
+ can | N289.khoc.noi | {NHI} Tớ mọc mười sáu lần rồi đấy. *Có ai nhìn tớ đâu.*
+ trung | BONG.long@-.4 N289.meu@.4*1.2^lo | Tớ ngẩn ra. Hóa ra nó vội không phải vì nó bận. Nó vội vì nó nghĩ: *cứ mọc thật nhiều*, thế nào cũng có lần có người ngẩng lên. ~BAT-207@.2:-9
+ can | BONG.Xúc_động_mím_môi | Nghe quen không bạn? Tớ cũng vừa làm y như thế *với ông nội tớ* xong.
+ trung | BONG.vui.noi@-.4 N289.ha@.4*1.2^lo | Tớ mở rèm ra một chút: "Mặt Trời ơi. Đừng chạy nữa. Cậu chọn *một lần thôi*. Lần nào cũng được. Bọn tớ sẽ ra đủ mặt." ~BAT-331@6:-6
+ can | N289.long.noi | {NHI} Đủ mặt thật à? Kể cả *con gà*?
+# giai 47
+BBC-274 rong< | ONG.vui.ngoi@-.9 BONG.vui.ngoi@-.4,.1 BI.vui.ngoi@.05,.15 ME.vui.ngoi@.5 BO.vui.ngoi@.95 =843@0,.3/-.5*1.7 | Sáu giờ sáng theo đồng hồ của ông. Cả nhà tớ trải *chiếu cói* trước cửa sổ to nhất. Buộc chiếu lại cho khỏi bay. Buộc cả con gà. ~BAT-249@1:-8 ~BAT-300@.1:-8
+ trung | ONG.vui.dua@-.35 BONG.vui@.35 =268@0,.35*1.1 | Lần này tớ rót trà cho ông *từ trước*. Trà trên này không rót được vào chén, nên nó là một viên tròn, trôi lơ lửng như viên ngọc. ~BAT-078@4:-7
+BBC-274 rong+ | N289.hao@.1,-1.2*1.6^lo *140 BONG.long.nghieng@-.9,.3 ONG.long@-.4,.3 | Rồi nó lên. Mặt Trời hôm nay *không vội*. Nó chải đầu. Nó nhô lên từng chút, từng chút một. Một sợi chỉ cam chạy dọc theo mép Trái Đất, rồi nở ra thành hồng, thành vàng. ~BAT-331@3:-5 ~BAT-225@12:-9
+ can | ONG.Xúc_động_mím_môi | Ông không nói gì. Ông cầm tay tớ. Tay ông *ấm như cái ấm trà*.
+ trung | ONG.long.chi@-.35 BI.vui.nhao@.35 | Rồi ông chỉ xuống dưới, chỗ có một dải xanh xanh bé tí, uốn cong: "Kia kìa. *Nhà mình ở chỗ ấy.* Chắc giờ này ở quê đang có người quét sân." ~BAT-223@.2:-7
+ can | BI.long.noi | {BI} Ông ơi, từ trên này nhìn xuống thì *ai cũng là hàng xóm* ông nhỉ?
+BBC-272 trung | N289.cuoi@0*1.4^lo *005 | Mặt Trời lên tới đỉnh, đếm: "Ông, bố, mẹ, Bông, Bi, *con gà*. Đủ sáu!" Nó sướng tới mức quên cả lặn. Suýt nữa thì trễ giờ của nửa kia Trái Đất. ~BAT-065@7
+BBC-274 trung | COM.long@-.7 TEO.long@-.2,-.2 DUY.long@.3 THAY.long@.85,-.2 | Tớ nhìn sang trạm bên. Cửa sổ nào cũng có người. Cốm này, Tèo này, Duy này, cả thầy Nghiêm nữa. Hóa ra tin đồn trong vũ trụ cũng *lan nhanh y như trong ngõ*. ~BAT-219@.2:-9
+ trung | N290.long@.4 BONG.vui@-.35 | Chú phi hành gia đứng ngoài cửa sổ xem ké. Chú bảo chú ở trên này lâu rồi, ngày nào cũng thấy đủ mười sáu lần. Mà *hôm nay chú mới xem*. ~BAT-207@.2:-10
+# ket
+BBC-179 trung | N181.hao.gio@.35 N170.hao@-.35 =760@0,.35*1.2 | Hội đồng thành phố họp phiên cuối, đúng ba phút. Bình minh chính thức được định nghĩa như sau: là cái bình minh *có người mình thương ngồi xem cùng*. Một trăm phần trăm phiếu thuận. ~BAT-305@1:-5 ~BAT-072@12:-5
+BBC-018 rong! | =525@.1,-1/.6*1.3^lo BONG.ha@-.8^lo *014@.1,.3 | Rồi một hôm tớ lại buột miệng: "Nếu nhà mình *về đất* thì sao nhỉ?" Bạn biết rồi đấy. Bịch! Nhà hạ xuống đúng chỗ cũ, chỉ lệch có một gang tay. ~BAT-250@7:-3 ~BAT-032@10
+ trung | N75.vui.dua@.4 BO.nguong@-.35 =575@0,.1*1 | Bác Ba chạy sang mừng quá. Mừng cả nhà tớ ba phần, mừng *cái thang* bảy phần. ~BAT-008@.2:-8
+BBC-061 trung Hoàng_hôn_cam | ONG.vui.ngoi@-.35 BONG:031.vui.ngoi@.35 =268@0,.4*1.1 | Chiều nay tớ lại ngồi ngoài hiên với ông. Mặt Trời xuống *chậm ơi là chậm*. Ông rót chén thứ nhất. Rồi chén thứ hai. Bà nội mắng được hai lượt. ~BAT-222@.2:-8 ~BAT-078@7:-7
+ trung | ONG.long@-.35 BONG:031.long@.35 | Một ngày chỉ có một cái thôi. Nhưng tớ xem từ đầu tới cuối. Tớ mới biết một điều: *một bình minh có người cùng xem là đủ*. Hoàng hôn cũng thế. ~BAT-331@11:-6
+ can | ONG.nhay.noi | {ONG} Cháu thấy chưa? *Không cái nào giống cái nào.*
+# lat
+BBC-018 trung toi=.45 | %9.hao@0*1.8^tinh | À, còn con gà. Nó về đất rồi mà vẫn quen nếp cũ. Cứ *chín mươi phút* nó gáy một lần. Cả đêm. Cả xóm. ~BAT-301@5:-3 ~BAT-301@8:-3
+BBC-023 trung toi=.45 | N117.gian.gio@-.35 N75.Ngái_ngủ@.4 | Bác tổ trưởng tới gõ cửa lúc hai giờ sáng, mắt thâm như gấu trúc: "Nhà cháu... *có thể bay lên lại không*?" ~BAT-034@8
+# chao
+BBC-272 can | BONG.cuoi.nghieng | Còn bạn thì sao? Lần gần nhất bạn ngồi xem Mặt Trời mọc, hay lặn, là *cùng với ai*? Nếu lâu quá rồi thì mai rủ người ấy nhé. Không cần mười sáu lần đâu.
+ trung | BONG.cuoi.vay@-.3 N289.cuoi@.5,-.2*1.1^lo | [[ket:XEM TIẾP PHIM NÀY NHA!]] Bông chào bạn! Mặt Trời cũng chào bạn! *Mai nó lại mọc đấy*, nhớ ngẩng lên một cái cho nó vui! +7s
