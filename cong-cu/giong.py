@@ -29,12 +29,13 @@ def doc(g, chu, lan=4):
         if tot is None or diem < tot[0]: tot = (diem, x, dict(sai_loi=round(sai, 3), chu_giay=round(td, 2), seed=101 + s * 17))
         if sai < .02 and s >= 1: break
     x, kq = tot[1], tot[2]
+    if g.get('run'):  # giọng già hơi rung. Tự tính, không dùng lọc vibrato của ffmpeg 6.1: nó quên xóa bộ đệm, có lúc cả câu thành tiếng đụp
+        n = np.arange(len(x)); p = 2 * np.pi * 5.2 / g['nhanh'] * n / SR; x = (np.interp(n - 10.75 * (1 - np.cos(p)), n, x) * (.94 + .06 * np.cos(p))).astype(np.float32)
     with tempfile.TemporaryDirectory() as t:
         a, b = t + '/a.wav', t + '/b.wav'; sf.write(a, x / np.abs(x).max() * .7, SR); r = g['cao']
         loc = [f'asetrate={int(SR * r)}', f'aresample={SR}:resampler=soxr' if 0 else f'aresample={SR}', f'atempo={g["nhanh"] / r:.4f}', 'highpass=f=95']
-        if g.get('run'): loc.append('vibrato=f=5.2:d=0.09,tremolo=f=5.2:d=0.12')
         loc += ['equalizer=f=260:t=q:w=1:g=-1.5', 'equalizer=f=3400:t=q:w=1.2:g=2', 'highshelf=f=9000:g=1.5', 'deesser=i=0.3', 'acompressor=threshold=-22dB:ratio=2.6:attack=8:release=120:makeup=2', 'alimiter=limit=0.84']
-        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', a, '-af', ','.join(loc), '-ar', str(SR), '-ac', '1', '-c:a', 'pcm_f32le', b], check=True); y, _ = sf.read(b, dtype='float32')
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', a, '-af', ','.join(loc), '-ar', str(SR), '-ac', '1', '-c:a', 'pcm_f32le', b], check=True); y, _ = sf.read(b, dtype='float32'); assert np.isfinite(y).all() and abs(float(y.mean())) < .02 and np.abs(y).max() > .05, ('lọc giọng hỏng', chu)
     import re
     p = subprocess.run(['ffmpeg', '-hide_banner', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-', '-af', 'ebur128', '-f', 'null', '-'], input=y.tobytes(), capture_output=True).stderr.decode()
     I = float(re.findall(r'I:\s+(-?[\d.]+) LUFS', p)[-1]); y = y * 10 ** ((-16 - I) / 20) if I > -60 else y; y = np.tanh(y / .89) * .89 if np.abs(y).max() > .84 else y
