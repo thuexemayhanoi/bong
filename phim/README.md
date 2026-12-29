@@ -239,7 +239,7 @@ Mỗi thư mục `dai-xxx/` cũng có kịch bản, phụ đề, ảnh bìa, SEO
 | [78](dai-078/) | Rồng Rắn Lên Mây Thật · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:36 | ✓ |
 | [83](dai-083/) | Góp Gió Thành Bão Thật · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:29 | ✓ |
 | [84](dai-084/) | Nói Có Sách, Sách Mọc Ra Thật · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:39 | ✓ |
-| [85](dai-085/) | Ăn Quả, Người Trồng Cây Ngồi Cùng Mâm · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
+| [85](dai-085/) | Ăn Quả, Người Trồng Cây Ngồi Cùng Mâm · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:34 | ✓ |
 | [86](dai-086/) | Nếu Nhà Ở Trên Trạm Vũ Trụ: Một Ngày 16 Bình Minh · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:12 | ✓ |
 | [87](dai-087/) | Nếu Tiếng Nói Đi Chậm Như Người Đi Bộ? · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
 | [88](dai-088/) | Nếu Mỗi Lời Hứa Hão Đẩy Mặt Trăng Lùi Xa · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:16 | ✓ |
