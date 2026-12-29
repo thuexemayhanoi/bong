@@ -1,0 +1,141 @@
+tap: 1062
+khung: ngang
+phim: 62
+ten: Ma phải đăng ký tạm trú
+nhom: Phố xá kỳ quặc
+do: BONG=032
+bia: MA/XẾP HÀNG
+bia_kieu: hang
+bia_so: SỐ 47
+bia_canh: 3
+tieude: Ma Phải Đăng Ký Tạm Trú | Phim Hoạt Hình 3D Bông Đại Tỷ
+mota: Phường của Bông ra luật mới: ai sống ở đây cũng phải đăng ký tạm trú, kể cả ma. Thế là hai giờ sáng, trước nhà văn hóa có một hàng ma cầm số đứng chờ rất lịch sự. Ma nào đủ giấy thì hiện rõ, ma nào thiếu giấy thì mờ dần. Bông thương một chú ma nhỏ sợ tối nên làm liều một quyển sổ giả... và cả nhà Bông bắt đầu mờ theo.
+tukhoa: ma dễ thương, phim ma hài, hoạt hình ma, con ma sợ tối, phim gia đình, chuyện ma không sợ, tổ dân phố, phim hoạt hình 3D
+ghim: Phố bạn có ai mà mọi người vẫn hay nhắc tên không? Kể cho Bông nghe với nhé! 👻🏮
+# mo
+BBC-203 trung> | N217@.35 BONG.ha.Nấp_sau_đồ_vật@-.75 | [[mo:289/HAI GIỜ SÁNG/Địa điểm: nhà văn hóa tổ 7/Số người xếp hàng: 0/Số ma xếp hàng: 47]] Hai giờ sáng. Trước cửa nhà văn hóa có một hàng dài đang chờ lấy số. Hàng rất thẳng, rất im, *không ai chen ngang*. Tớ nhìn kỹ xuống chân họ... Họ *không có chân*. ~BAT-103@.1:-8 ~BAT-252@6
+ can+ | BONG.so.Bịt_tai | Bình thường gặp ma thì người ta hét. Tớ cũng định hét. Nhưng con ma đứng cuối quay lại, đặt ngón tay lên môi: *Suỵt!*
+BBC-203 rong> | N217@-.35 N211.so.Xếp_hàng_cầm_số@.75 | {NHI} Chị ơi, chị nói khẽ thôi ạ. Cô ở quầy bảo ai làm ồn là phải *lấy số lại từ đầu* đấy. ~BAT-251@6
+ can | N211.nguong.Xếp_hàng_cầm_số | Trên tay nó là một mẩu giấy nhỏ. *Số bốn mươi bảy.* Nó run cầm cập. Không phải vì lạnh. Mà vì, nói ra thì hơi khó tin... con ma này *sợ tối*. !!SỐ 47
+==! MA PHẢI ĐĂNG KÝ TẠM TRÚ
+# vd
+BBC-023 rong | N117.Gọi_loa_tay@-.5 BONG.nghi@.4 MIT.vui@.95,-.3 | Chuyện bắt đầu từ sáng thứ Hai. Loa phường kêu rẹt một cái, rồi bác tổ trưởng hắng giọng. ~BAT-174@.2:-4
+ trung | N117.Mặt_nghiêm_kiểu_thủ_tục.Gọi_loa_tay | {TT} A lô, a lô! Từ hôm nay, *ai sống ở phường ta* đều phải ra đăng ký tạm trú. Tôi nhắc lại: *bất kỳ ai!* Không trừ một ai!
+ can | BONG.suy | Bác nói câu "không trừ một ai" to lắm. Vấn đề là ở phố tớ, ban ngày có hai trăm người nghe loa. Còn ban đêm... cũng có kẻ *đang nghe*. ~BAT-034@6:-6
+BBC-017@-1.5,0,1.5 toi=.25 trung | BI.so.Trùm_chăn@-.4 N211.nguong.gio@.45 | Tối hôm đó, Bi đang ngủ thì dưới gầm giường có tiếng gõ cộc cộc, rất lễ phép. ~BAT-103@.1:-10
+ can | N211.Hốt_hoảng_mà_vẫn_lịch_sự.noi | {NHI} Em xin lỗi vì làm phiền anh ạ. Anh cho em hỏi, gầm giường nhà mình là *số nhà bao nhiêu* để em điền vào đơn?
+ trung! | BI.Khóc_toon.nhao@-.4 N211.so.giat@.45 | {BI} Chị Bông ơi! *Ma! Ma! Có ma!* ~BAT-070@1.5 !!CÓ MA!
+ can | N211.ha.lac | {NHI} Ma á? *Đâu? Đâu ạ? Ở đâu ạ?!* Anh bật đèn lên đi anh ơi, em sợ!
+BBC-017@-1.5,0,1.5 trung | BONG.nguong@-.55 N211.khoc.Trùm_chăn@.1 BI.Đơ_cứng@.7 | Khi tớ chạy sang thì con ma đã chui vào chăn của Bi, ôm chặt lấy Bi. *Hai đứa cùng khóc.* Tớ bật đèn. Cả hai cùng nín.
+ trung | BONG.nghi.hong@-.45 N211.Hối_lỗi_cụp_mắt@.4 | Nó bảo nó ở dưới gầm giường nhà tớ từ hồi nhà tớ còn chưa phải nhà tớ. Không nhớ tên, không nhớ tuổi. Mọi người gọi nó là *Ma Sợ Tối*.
+BBC-017@-1.5,0,1.5 can | BONG.ha | Khoan đã. Tức là mười ba năm nay, dưới giường em trai tớ có một con ma. Mà nó không dọa ai, *vì nó bận sợ*.
+== LẤY SỐ THỨ TỰ
+# vd
+BBC-168 rong< | N169.Mặt_nghiêm_kiểu_thủ_tục.viet@-.7 N212.vui.Xếp_hàng_cầm_số@.05 N213.vui.Xếp_hàng_cầm_số@.55,-.3 N214.thuong.Xếp_hàng_cầm_số@.95 | Tối thứ Ba, phường mở thêm *ca đêm*. Bác chủ tịch phường bảo: đã ra luật cho tất cả thì phải phục vụ tất cả. Nghe rất đúng. Cho tới khi *tất cả* bay vào thật. ~BAT-217@.2:-8
+ trung | N169.Mặt_nghiêm_kiểu_thủ_tục.noi@-.45 N212.nguong@.45 | [[luat:Đủ giấy: ma hiện rõ/Thiếu giấy: ma mờ dần/Không được chen hàng]] {CO} Xin mời số một! Giấy đủ thì đóng dấu, *đóng dấu xong là hiện rõ*. Giấy thiếu thì mờ. Thiếu nữa thì mờ nữa. Mời bác khai họ tên ạ. ~BAT-251@.1:-4
+ can | N212.nguong.noi.gio | {MA} Thưa cô, tôi là ông đồ dạy chữ ở đầu phố. Nghề nghiệp hiện nay của tôi là... *thở dài trong thư viện*. Vào lúc nửa đêm. Trừ Chủ nhật.
+ trung | N169.Đóng_dấu.Mặt_nghiêm_kiểu_thủ_tục@-.4 N212.cuoi@.45 *95@.1,.2 | Cộp! Con dấu tạm trú vừa chạm tờ giấy, ông đồ đang mờ như hơi nước bỗng *hiện rõ mồn một*. Rõ tới mức thấy cả vết mực trên tay áo. ~BAT-233@.2 ~BAT-331@1.2:-4
+ can | N212.long | Ông đồ nhìn hai bàn tay mình rất lâu. Rồi ông nói nhỏ: "Ba trăm năm rồi, tôi mới lại *thấy tay mình*."
+BBC-168 trung | N213.vui.noi@.4 N169.Ngủ_gật@-.45 | {RU} Dạ, em làm nghề ru ngủ ạ. Em ru thử cho cô nghe nhé. *Ầu ơ...* Ơ, cô ơi? Cô ơi, dậy đóng dấu cho em với! ~BAT-166@2.5:-6 ~BAT-205@8:-8
+ trung | N214.hao.Dang_tay_che_chắn@.35 =619@-.35,.1*1.4 | Rồi đến bác Ma Canh Cổng. Cổng thành bị dỡ một trăm năm rồi, bác vẫn đứng gác đúng chỗ ấy. Ngày nào xe máy cũng *chạy xuyên qua người bác*. Bác vẫn chào từng xe.
+BBC-168 trung! | N169.gian.lac@-.45 N214.nguong@.4 =622@0,.35/.7*1.6 | Mọi việc trôi chảy cho tới ô số bốn: *Ảnh thẻ, nền trắng, chụp không quá sáu tháng.* ~BAT-058@4
+ trung | N169.Mặt_nghiêm_kiểu_thủ_tục^cam=062@-.45 N214.cuoi.cat@.45 | Cô văn thư giơ máy lên. Tách! Ảnh ra: *một cái nền trắng rất đẹp*. Tách! Lại một cái nền trắng. Bác Ma Canh Cổng còn hỏi: "Tôi có nhắm mắt không cô?" ~BAT-038@2 ~BAT-038@5.5 *10
+ trung | N217@.3 N169.Vò_đầu_bứt_tóc@-.75 | Cả hàng ma xôn xao. Con thì đi mượn lược. Con thì hỏi mặc áo trắng có bị chìm vào nền không. *Tất cả đều trong suốt sẵn rồi mà!* ~BAT-219@.5:-6
+BBC-168 can | BONG.long.gio | Tớ nảy ra một ý. Máy ảnh không thấy ma. Nhưng *bút chì của tớ thì thấy*. Tớ kéo ghế ngồi xuống, vẽ chân dung từng người một. ~BAT-065@4
+ trung | BONG.hao.viet@-.4 N212.cat.hao@.45 | Đêm đó tớ vẽ bốn mươi sáu bức ảnh thẻ. Ông đồ đòi thêm râu. Bác canh cổng đòi thêm cái cổng. Chị Ma Ru Ngủ thì dễ tính nhất, *vẽ xong tớ ngủ luôn trên bàn*. ~BAT-191@.4:-5
+BBC-203 trung | N211.nguong.Xếp_hàng_cầm_số@.4 N217@-.35 | Chỉ có một con ma chưa tới lượt. Ma Sợ Tối, số bốn mươi bảy. Tớ hỏi sao mãi chưa vào, nó chỉ lắc đầu: *"Em... em chưa vội ạ."* Và người nó đã *mờ đi một chút*.
+== MA ĐI LÀM
+# vd
+BBC-023 rong< | N212.vui.vay@-.7 N213.vui.vay@-.1,-.3 N214.hao@.5 COM.ha@1 | Ma có giấy rồi thì làm gì? *Đi xin việc!* Sáng thứ Tư, cả phố thức dậy, thấy ma đứng ngoài ngõ cầm hồ sơ, áo là phẳng phiu. ~BAT-180@.1:-8
+BBC-087 trung | N214.hao.cui@-.4 BV.cuoi.ngoi@.45 | Bác Ma Canh Cổng nhận ca đêm ở trường tớ. Ưu điểm: *không ngủ gật, không cần ghế, không cần cả đèn*. Bác bảo vệ cũ khóc vì sung sướng, về nhà ngủ một mạch hai ngày.
+BBC-002 trung | N213.vui.noi@-.45 N55.ngoi.Ngái_ngủ@.4 | Chị Ma Ru Ngủ vào nhà trẻ. Trước đây giờ ngủ trưa mất bốn mươi phút dỗ. Bây giờ chị hát ba nốt là *cả lớp lăn ra*. Cả cô giáo. Cả bác đưa sữa ngoài cổng. ~BAT-166@.3:-5
+BBC-012 trung | N212.gian.chi@-.4 TEO.nguong.viet@.4 | Ông đồ mở lớp chữ đẹp. Học trò đầu tiên là Tèo. Ông nhìn chữ Tèo một lúc lâu rồi nói: "*Ta làm ma ba trăm năm, lần đầu thấy sợ.*" ~BAT-073@8:-3
+BBC-001 trung | THAY.nghi@-.45 N215.nguong.gio@.45 | Nhưng lạ nhất là lớp 7A. Sáng ấy thầy Nghiêm điểm danh. Lớp có ba mươi lăm bạn. Thầy đếm: ba mươi lăm. Thầy đếm lại: *ba mươi sáu*.
+ can | N215.nguong.noi | {MA} Em... em thưa thầy, em vẫn ngồi bàn cuối từ khóa đầu tiên ạ. Thầy hay nói: "*Bàn cuối trật tự!*" Em cứ tưởng thầy *nhìn thấy em*.
+ trung | THAY.Đơ_cứng@-.4 N215.long@.4 | Thầy Nghiêm đứng hình. Hóa ra hai mươi năm nay, bàn cuối trống mà vẫn ồn. Thầy lật sổ, viết thêm một dòng ngay ngắn, rồi hỏi: "*Thế bài tập về nhà em nộp chưa?*"
+ trung! | N215.Khóc_toon.nhao@.4 COM.cuoi.vo@-.4 | Nó òa khóc. Khóc vì vui! *Hai mươi năm nay mới có người đòi bài tập của nó.* Còn tớ thì nghĩ: nếu cần, tớ cho nó làm luôn phần của tớ. ~BAT-067@2.5
+# rac
+BBC-170 rong> Đêm_đèn_đường | N117.Đơ_cứng@-.8 N217@.1 N212.hao@.85 | Rồi đến buổi họp tổ dân phố. Bác tổ trưởng mở cửa, thấy *kín chỗ*. Bác mừng rơi nước mắt, vì trước giờ họp tổ toàn có bốn người. Nhìn kỹ lại: vẫn bốn người. *Cộng bốn mươi bảy con ma.* ~BAT-218@.2:-7
+ trung | N117.nguong.noi@-.4 N212.hao.gio@.45 | {TT} Thưa bà con cô bác, thưa... các cụ. Ai đồng ý lắp thêm đèn đường thì giơ tay! Ơ, sao toàn những cánh tay *xuyên qua trần nhà* thế này?
+ trung | N212.hao.noi | {MA} Chúng tôi đề nghị *giảm bớt đèn* cho đỡ chói. Và đề nghị giờ làm việc của phường bắt đầu từ nửa đêm. Bốn mươi bảy phiếu thuận. Bốn phiếu chống. *Thông qua!* ~BAT-233@9
+PX-2 trung | BO.nga@-.4 ME.gian.hong@.45 =625@.05,.3*.9 | Thế là cả phố sống theo *giờ ma*. Trường học vào lớp lúc mười một giờ đêm. Bố tớ đi làm, vấp chậu hoa. Đi về, vấp lại đúng chậu hoa ấy. ~BAT-031@6
+BBC-015 toi=.45 trung | ME.Ngái_ngủ@-.4 BI.Ngủ_gật@.4 =847@0,.3*1.2 | Hai giờ sáng, mẹ gọi cả nhà dậy *ăn trưa*. Bi úp mặt vào bát canh mà ngáy. Mẹ thắp cái đèn bão lên, thở dài: "Thôi, con ăn được bằng *mũi* thì ăn." ~BAT-205@4:-6
+BBC-179 rong | N181.Mặt_nghiêm_kiểu_thủ_tục.gio@-.6 N171.ha.viet@.05,-.2 N170.nguong@.7 | Chuyện lên tới tận thành phố. Người ta họp ba tiếng để trả lời một câu hỏi: *Ma có phải là công dân không?* Nếu phải, thì thẻ xe buýt của ma tính vé người lớn hay *vé người cao tuổi*? ~BAT-219@.3:-8
+BBC-168 trung | N169.Vò_đầu_bứt_tóc@-.4 =623@.35,.1*1.7 | Trong lúc chờ thành phố nghĩ, phường phát ra tờ khai mới. Bản cũ hai trang. Bản mới... *bốn mươi bảy bản*. Phải ký tay, từng bản. Mà ma thì *cầm bút hay bị rơi xuyên qua tay*. ~BAT-161@.4:-4
+BBC-168 can | BONG.Bực_mà_nhịn | Và trong bốn mươi bảy bản ấy, có một dòng in đậm: *"Ai không có nơi cư trú rõ ràng, sau rằm sẽ mờ hẳn."* Tớ đọc tới đó thì lạnh cả gáy. ~BAT-034@7
+== HẠN CHÓT ĐÊM RẰM
+# buon
+BBC-117 trung | N211.meu.Ngồi_bệt_ôm_gối@.25 =847@-.35,.1*1.1 | Tớ đi tìm Ma Sợ Tối. Nó ngồi co ro dưới cột đèn cuối hẻm. Người nó mờ tới mức tớ nhìn xuyên qua thấy cả *viên gạch phía sau*. ~BAT-103@.2:-8
+ trung | BONG.thuong.nghieng@-.4 N211.Hối_lỗi_cụp_mắt.noi@.4 | {NHI} Họ tên: em không nhớ. Địa chỉ: gầm giường. Người thân: *để trống*. Cô ở quầy tốt lắm, cô hỏi em ba lần. Em trả lời "không nhớ" cũng ba lần.
+ can | BONG.Rưng_rưng_cố_nén | Có những cái ô trong tờ khai, để trống thì chỉ thấy thiếu. Nhưng ô *người thân* mà để trống... thì thấy *đau*.
+BBC-117 trung | BONG.hao.hong@-.4 N211.long@.4 | Tớ đứng phắt dậy: "Người thân là *tớ*! Địa chỉ là *nhà tớ*!" Nói xong thấy mình oai kinh khủng. Mà mỗi lần tớ thấy mình oai, y như rằng *sắp có chuyện*.
+# nghi
+BBC-016 toi=.3 trung | BONG.Đắc_ý_nhếch_mép.viet@-.3 =625@.4,.2/.0*1.6 | Tối đó tớ lấy một quyển vở bìa đỏ, kẻ ô thật thẳng, ghi thật nắn nót: *SỔ NHÀ BÔNG*. Thành viên mới: Ma Sợ Tối. Rồi lấy củ khoai tây gọt thành con dấu. *Cộp!* ~BAT-191@.4:-4 ~BAT-233@10
+ can | BONG.Mắt_đảo_tìm_cớ | Tớ biết làm giấy giả là sai. Nhưng tớ tự nhủ: "Sai *một tí*, vì việc *tốt to*." Đấy là câu nguy hiểm nhất mà tớ từng tự nói với mình.
+BBC-016 trung! | N211.cuoi.nhao@.35 BONG.cuoi.vo@-.4 *5 | Và nó *hiệu nghiệm*! Ma Sợ Tối hiện rõ! Má hồng, tai vểnh, nhảy tưng tưng trên giường tớ! Tớ thổi phù vào củ khoai tây. *Thiên tài!* ~BAT-331@.2:-3 ~BAT-065@5
+== NHÀ TỚ CÓ 48 NGƯỜI
+# rac 37
+BBC-014 rong> | N217@.35 ME.ha.giat@-.75 BO.Đơ_cứng@-1.15,-.3 | Tin lan nhanh hơn gió. Sáng hôm sau, mẹ mở cửa phòng khách. Bốn mươi ba con ma không nhà đang ngồi ngay ngắn quanh bộ ấm chén. *Con nào cũng cầm một bản sao sổ nhà tớ.* ~BAT-252@.4 ~BAT-225@6:-5
+ trung | ME.gian.hong.noi | {ME} Bông! *Ra đây mẹ hỏi!* Tại sao trong nhà mình có bốn mươi ba người gọi mẹ là *"mẹ"* thế này hả?!
+ trung | BONG.nguong@.4 N211.nguong@-.4 | Tớ chỉ sang Ma Sợ Tối. Ma Sợ Tối chỉ sang quyển sổ. Quyển sổ mà có tay, chắc nó cũng *chỉ sang củ khoai tây*. ~BAT-073@5:-4
+BBC-015 trung | ME.chan@-.6 N217@.35 | Bốn mươi ba con ma tốt bụng lắm. Con thì rửa bát, mà bát rơi *xuyên qua tay*. Con thì quét nhà, chổi đi một đường, *người đi một nẻo*. ~BAT-079@2 ~BAT-079@3.5 ~BAT-120@5:-5
+BBC-205 trung | BO.chan.Trùm_chăn@-.4 ME.gian.Khoanh_tay_hờn_dỗi@.45 | Tối đến thì hết chỗ ngủ. Bố nhường giường cho cụ ma chín đời. Mẹ nhường ghế dài cho chị ma có em bé. Cuối cùng, chính bố mẹ tớ *trải chiếu ra hành lang*. ~BAT-103@.3:-8
+ can | BO.Ngái_ngủ.noi | {BO} Thôi, coi như đi cắm trại em ạ. Ơ... em ơi? Sao anh nhìn qua tay anh lại thấy... *cái bóng đèn*? ~BAT-034@8
+# nguy
+BBC-205 trung! | ME.so.giat@-.4 BO.ha@.45 *109@.45,.2 | Mẹ hét lên một tiếng. Bố đang *mờ đi*! Từ ngón tay, tới cổ tay, tới khuỷu tay. Rồi tới lượt mẹ. ~BAT-252@1 ~BAT-058@3 !!BỐ MẸ MỜ!
+BBC-168 trung | N169.Hốt_hoảng_mà_vẫn_lịch_sự.noi@.4 BONG.so@-.45 | {CO} Em xem này. Nhà em đăng ký có *bốn chỗ*. Trong sổ mới có bốn mươi tám cái tên. Ma thì có dấu. Còn bố mẹ em... *ai gạch tên bố mẹ em ra thế?*
+ can! | BONG.Đơ_cứng | Không ai gạch cả. Là *tớ*. Lúc kẻ sổ hết giấy, tớ viết tên Ma Sợ Tối *đè lên dòng của bố mẹ*. Tớ nghĩ: bố mẹ thì ở đó sẵn rồi, *cần gì phải ghi*. ~BAT-066@7
+BBC-205 trung | BONG.khoc.chay@-.5 BO.vui^mo@.25 ME.vui^mo@.75 | Tớ chạy về. Hành lang tối om. Bố mẹ vẫn ngồi trên chiếu, vẫn cười với tớ. Nhưng tớ ôm mẹ, *tay tớ lại chạm vào tay tớ*. ~BAT-070@.2:-4
+ trung | BI.khoc.noi@.4 BONG.khoc@-.4 | {BI} Chị ơi, em vừa quên mất... *mẹ hay hát bài gì cho em ngủ* rồi. Chị nhớ không? Chị nhớ hộ em với!
+ can | BONG.khoc.lac | Tớ há miệng định hát. Tớ biết bài đó mà. Bài đó tớ nghe cả nghìn lần rồi. Thế mà câu đầu tiên... *trốn đâu mất*. ~BAT-207@.5:-4
+BBC-016 trung | BONG.gian.Đọc_thư_run_tay@-.35 =625@.35,.2/.0*1.7 | Chỉ còn một cách. *Xé quyển sổ.* Xé nó thì bố mẹ tớ hiện lại. Nhưng xé nó thì Ma Sợ Tối, vốn chỉ còn mỗi cái tên trong ấy, sẽ *mất hẳn*. ~BAT-037@.4
+ can | BONG.khoc | Tay tớ cầm mép giấy. Mười ba tuổi, tớ từng chọn sai áo, sai đáp án, sai cả bến xe buýt. Nhưng *chưa bao giờ phải chọn thế này*. ~BAT-066@.2
+BBC-016 trung | N211.vui.nghieng.noi@.35 BONG.khoc@-.4 | {NHI} Chị đưa em ạ. Em viết chữ xấu lắm, nhưng em *gạch* thì đẹp.
+ trung | N211.Xúc_động_mím_môi.viet | Nó cầm bút, run run gạch một đường. Gạch *chính tên nó*. Rồi nó viết lại hai chữ, thật to, lên đầu trang: *BỐ. MẸ.* ~BAT-239@1.5 ~BAT-191@5
+BBC-205 trung! | ME.ha@-.35 BO.cuoi.vo@.4 *5 | Ngoài hành lang, mẹ kêu lên: "Ơ, sao mẹ nằm dưới đất?" Mẹ *hiện lại rồi*! Bi chui tọt vào lòng mẹ. Bố giơ tay lên soi đèn, mừng quýnh vì *không nhìn thấy đèn nữa*. ~BAT-331@.1:-3 ~BAT-226@6
+BBC-016 trung | BONG.ha.giat@-.3 =624@.4,.1*1.2 | Tớ quay lại phòng. Cửa sổ mở. Trên giường còn mỗi cái đèn ngủ. Con ma sợ tối nhất phường này vừa một mình *đi ra ngoài trời tối*. ~BAT-047@2.5
+== CHÚ BÉ XÁCH ĐÈN
+# nghi
+BBC-204 toi=.35 trung | ONG.Ngái_ngủ@.4 BONG.khoc.keo@-.4 | Tớ lay ông nội dậy, kéo ông ra kho hồ sơ cũ của phường. Còn đúng *ba tiếng* là hết đêm rằm. Chắc chắn ở đâu đó phải có một tờ giấy ghi tên nó. ~BAT-103@.1:-9
+ trung | BONG.nghi.Vò_đầu_bứt_tóc@-.45 =620@.4,.1*1.5 | Tủ này không có. Tủ kia không có. Tớ lật tới quyển sổ dày nhất, bụi bay mù mịt. Trong sổ, có một ô bị nước mưa làm nhòe. Chỉ còn đúng một hình vẽ: *cái đèn bão*. ~BAT-161@.4:-3
+BBC-204 can | ONG.Ngẩn_ngơ_thương_nhớ | Ông nội đang ngáp thì khựng lại. Ông cầm tờ giấy đưa ra xa, rồi đưa lại gần. Rồi ông ngồi xuống. *Rất chậm.* ~BAT-066@3
+ can | ONG.Ngẩn_ngơ_thương_nhớ.noi | {ONG} Trời ơi... *Anh Đóm*.
+# buon 48
+BBC-117 Đêm_không_trăng rong | N211.vui.Đi_thường@-.2^di=.5 =847@.75,.15*1 N55@-1.05 | {ONG} Hồi ông sáu tuổi, phố này chưa có điện. Tối đi học về, bọn ông sợ lắm. Có một cậu bé lớn hơn ông vài tuổi, tối nào cũng xách đèn bão, *đi trước cả bọn*.
+ trung | N211.cuoi.vay@.1 =847@-.45,.1*1.2 %45@.3,-.9/.7*.4 | {ONG} Đưa hết từng đứa về tận cửa rồi anh mới về. Nhà anh ở cuối hẻm, chỗ *tối nhất*. Mà ông hỏi, sao anh gan thế? Anh cười, bảo...
+ can | N211.nguong.noi | {NHI} Anh sợ tối nhất xóm đấy. Nên anh mới đi thắp đèn. *Để không đứa nào phải sợ giống anh.*
+BBC-204 trung | ONG.Rưng_rưng_cố_nén.noi@.4 BONG.khoc@-.4 | {ONG} Rồi phố có điện. Không ai cần cái đèn của anh nữa. Rồi mỗi năm, lại bớt đi một người nhắc tới anh. Tới lượt ông... *ông cũng quên mất, cháu ạ*.
+ can | BONG.long | Lúc ấy tớ mới hiểu. Người ta không biến mất vì thiếu giấy. Người ta biến mất... *vì không còn ai nhắc tên*. ~BAT-331@5:-4
+# giai
+BBC-203 trung! | BONG.hao.Chạy_tại_chỗ@-.4 ONG.hao.Chạy_tại_chỗ@.4 | Tớ với ông chạy như bay tới nhà văn hóa. Ông bảy mươi tuổi, đi dép tổ ong, mà *tớ đuổi không kịp*! ~BAT-070@.1 ~BAT-159@4:-6
+BBC-203 trung | N117.Ngái_ngủ@.5 BONG.gio.hao@-.4 | Tớ đập cửa gọi bác tổ trưởng. Tớ không xin giấy. Tớ xin *cái bảng*. Cái bảng đen to đùng chuyên ghi lịch cắt nước ấy!
+ trung | BONG.viet.hao@-.45 =621@.3,-.1*1.2^tinh | Tớ viết lên trên cùng: *PHỐ MÌNH CÒN NHỚ NHỮNG AI?* Rồi ông nội cầm phấn, viết dòng đầu tiên, nét chữ run mà thẳng: *Anh Đóm. Người xách đèn đưa trẻ con về nhà.* ~BAT-191@.4 ~BAT-191@8
+BBC-170 rong Đêm_đèn_đường | BA.long.gio@-.95 N22.long@-.45,-.3 N174.long@.3,-.2 N117.Xúc_động_mím_môi@.95 | Bà nội tới, viết tên cô hàng xôi ngày xưa hay cho bà thêm hành. Bác bán phở viết tên thầy dạy bác thái thịt. Rồi cả phố, *từng người, từng người một*, ra xếp hàng. Lần này là hàng *người*. ~BAT-219@.2:-8
+ trung | N117.noi.long.viet | {TT} Để tôi ghi bác canh cổng. Hồi bé tôi trốn học, bác đuổi tôi ba vòng quanh hồ. *Bác đuổi đúng đấy ạ.*
+BBC-203 trung! | N214.long.Đấm_ngực_tự_hào@-.75 N212.cuoi@-.15,-.3 N213.long@.35 N215.cuoi.nhao@.85 *110 | Tên vừa viết lên bảng, ma liền *sáng bừng*. Không cần ảnh thẻ. Không cần bốn mươi bảy bản. Không cần dấu. Mỗi người có một vệt sáng dẫn về đúng nơi *còn có người nhắc mình*. ~BAT-331@.2 ~BAT-225@2:-4 !!SÁNG RỒI!
+BBC-019 trung | ONG.Xúc_động_mím_môi.Ôm_mèo@-.35 N216.vui@.5 | Ông nội viết thêm một dòng bé xíu ở góc bảng: *"Tro. Con mèo xám. Hay trộm cá."* Có tiếng rừ rừ dưới chân ông. Mèo ma về thật, việc đầu tiên nó làm là... *trộm cá*. ~BAT-253@6
+# nguy 38
+BBC-203 trung | BONG.so.Ngước_trời_chỉ_trỏ@-.4 ONG.so@.4 | Nhưng anh Đóm thì *không thấy đâu*. Tên anh nằm ngay dòng đầu mà không có vệt sáng nào. Trăng rằm đã xuống tới mái nhà. ~BAT-160@.5:-6
+ trung | N169.ha.noi@.4 BONG.ha@-.4 | {CO} Khoan đã! Em ấy lấy số *một* cơ mà! Từ tối thứ Ba, em ấy tới *đầu tiên*!
+ can | BONG.Đơ_cứng | Số một? Vậy sao trên tay nó lại là số bốn mươi bảy?
+BBC-203 rong< | N217@-.3 N211.vui.vay@.8 =847@1.15,.1*1 | Tớ nhớ lại cái hàng dài đêm ấy. Mỗi lần có ai tới sau, đứng vào chỗ tối, nó lại *đổi chỗ cho người ta*. Đổi mãi, đổi mãi. Nó luôn đứng cuối. Vì cuối hàng là *chỗ tối nhất*. Và nó đứng đó... *để giữ đèn*. ~BAT-331@11:-3
+ can | BONG.khoc.cuoi | Đồ ngốc. Sợ tối nhất phường, mà lúc nào cũng *chọn chỗ tối nhất để đứng*.
+# giai 47
+BBC-117 trung | BONG.hao.Chạy_tại_chỗ@0 =847@.5,.2*1 | Tớ biết phải tìm ở đâu rồi! Cuối hẻm! Chỗ không có cột đèn nào! ~BAT-070@.1 !!CUỐI HẺM!
+BBC-117 Đêm_không_trăng trung | N211.meu.Ngồi_bệt_ôm_gối@.3 BONG.thuong.cui^cam=847@-.45 | Nó ngồi đó, chỉ còn mờ như *hơi thở trên kính*. Tớ đặt cái đèn bão xuống bên cạnh, rồi ngồi xuống luôn. Hai đứa không nói gì. ~BAT-103@.1:-8
+ trung | BONG.vui.noi@-.4 N211.ha@.35 | "Này," tớ bảo. "Ông nội em vẫn nhớ đường về nhà đấy. Có người dẫn ông đi một lần, mà ông nhớ sáu mươi tư năm. *Anh Đóm ạ.*"
+ can | N211.Rưng_rưng_cố_nén.noi | {NHI} Đóm... *Tên em là Đóm.* Chị nói lại lần nữa được không ạ?
+BBC-117 Đêm_không_trăng rong! | N211.cuoi.nhao@0 %45@-.5,-.9/1*.4 %45@.6,-1/1.2*.4 ONG.khoc.vay@-.95 BONG.cuoi.gio@.95 BI.cuoi.gio@.5,.1 | *ANH ĐÓM ƠI!* Không phải một mình tớ gọi. Là ông nội. Là Bi. Là cả phố, mỗi người xách một cái đèn, *đứng kín con hẻm*. ~BAT-330@.2 ~BAT-331@3
+ can | N211.cuoi *5 | Và lần đầu tiên trong đêm rằm ấy, anh Đóm sáng lên. *Sáng hơn cả trăng.* Đom đóm khắp nơi bay ra, đậu đầy lên vai anh. ~BAT-331@.2
+# ket
+BBC-168 trung | N170.hao.Đóng_dấu.noi@.35 N169.long@-.45 =619@-.05,.4*1 | {CT} Quy trình mới của phường ta chỉ có một câu hỏi: *Có ai còn nhớ người này không?* Có thì đóng dấu. Rồi. Hết quy trình. ~BAT-233@8
+BBC-023 rong Nắng_vàng_sau_mưa | N117.vui.vay@-.9 COM.cuoi@-.4,-.3 N22.vui@.2 MIT.cuoi.nhao@.75 | Phố lại sống theo giờ người. Trường vào lớp lúc bảy giờ sáng. Tớ *suýt nữa* thì thấy tiếc. ~BAT-010@.2:-8
+BBC-001 trung | THAY.vui.chi@-.4 N215.nguong.viet@.4 | Bàn cuối lớp 7A từ nay có tên hẳn hoi. Bài kiểm tra đầu tiên nó được *ba điểm*. Nó đem lồng khung kính. Nó bảo: "Ba điểm này là *điểm của em*."
+BBC-014 trung | BONG.nguong.viet@-.45 ME.vui@.05,-.2 BO.vui@.5 =625@-.1,.4*.8 | Còn tớ mua một quyển sổ mới. Trang đầu tiên, dòng đầu tiên, viết bằng bút mực cho khỏi phai: *Bố. Mẹ.* Những người ở đó sẵn rồi, lại càng *phải ghi*.
+PX-2 trung | N211.vui.Đi_thường@-.7^di=.7 =847@0,.35*.8 | Và nếu tối nào bạn đi qua phố tớ, thấy cuối hẻm có một đốm sáng nhỏ đi trước mình vài bước, thì đừng chạy nhé. *Phố nhớ ai, thì người ấy chưa đi.* ~BAT-103@.1:-8 ~BAT-331@11:-5
+# lat
+BBC-016 toi=.3 trung | BONG.Ngái_ngủ.Trùm_chăn@-.35 N340.nguong.Xếp_hàng_cầm_số@.45 | Đêm ấy tớ vừa chợp mắt thì lại có tiếng gõ cộc cộc dưới gầm giường. Rất lễ phép. ~BAT-034@3
+ can | N340.Mặt_nghiêm_kiểu_thủ_tục.noi | {COC} Cháu ơi. Lão là cóc, một nghìn tuổi. Lão có mang theo ít *phép thuật*. Phép thuật thì *có phải đăng ký tạm trú không cháu*? ~BAT-332@8
+ can! | BONG.Đơ_cứng | *Số bốn mươi tám.* Thôi xong. ~BAT-233@.3 !!SỐ 48
+# chao
+BBC-016 trung | BONG.cuoi.vay | [[ket:XEM TIẾP PHIM NÀY NHA!]] Phố bạn có ai mà cả nhà vẫn hay nhắc tên không? Kể cho Bông nghe ở dưới nhé, để người ấy *sáng thêm một chút*. Nhớ đăng ký kênh, Bông chào bạn! +7s

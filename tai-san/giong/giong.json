@@ -132,6 +132,154 @@
    "nhanh": 1.02,
    "nhiet": 0.8,
    "mau": "Một mét cà rốt đây con! Đọc đúng số thì cô bán, đọc sai là củ cà rốt dài ra tận đầu chợ đó."
+  },
+  {
+   "ma": "BGI-011",
+   "vai": "Bố Bông",
+   "pha": {
+    "Thiện Minh": 1.0
+   },
+   "nhip": "Thiện Minh",
+   "cao": 1.0,
+   "nhanh": 1.1,
+   "nhiet": 0.8,
+   "mau": "Ơ, bố có làm gì đâu. Bố đang tập thể dục cho cái ghế sô pha đấy chứ."
+  },
+  {
+   "ma": "BGI-012",
+   "vai": "Ông nội",
+   "pha": {
+    "Đức Trí": 0.8,
+    "Thiền Tâm Đức": 0.2
+   },
+   "nhip": "Đức Trí",
+   "cao": 0.97,
+   "nhanh": 1.02,
+   "nhiet": 0.75,
+   "mau": "Ngày xưa ông cũng thế. Mà thôi, ngày xưa ông còn quậy hơn cơ."
+  },
+  {
+   "ma": "BGI-013",
+   "vai": "Bác tổ trưởng dân phố",
+   "pha": {
+    "Hải Đăng": 1.0
+   },
+   "nhip": "Hải Đăng",
+   "cao": 1.0,
+   "nhanh": 1.14,
+   "nhiet": 0.85,
+   "mau": "A lô, a lô! Bà con chú ý! Tối nay họp khẩn cấp tại nhà văn hóa!"
+  },
+  {
+   "ma": "BGI-014",
+   "vai": "Chủ tịch phường, người khó tính",
+   "pha": {
+    "Minh Triết": 1.0
+   },
+   "nhip": "Minh Triết",
+   "cao": 0.98,
+   "nhanh": 1.06,
+   "nhiet": 0.8,
+   "mau": "Việc này phải đúng quy trình. Quy trình nào thì tôi chưa nghĩ ra."
+  },
+  {
+   "ma": "BGI-015",
+   "vai": "Bi · em trai",
+   "pha": {
+    "Quỳnh Anh": 0.6,
+    "Ngọc Linh": 0.4
+   },
+   "nhip": "Quỳnh Anh",
+   "cao": 1.24,
+   "nhanh": 1.04,
+   "nhiet": 0.9,
+   "mau": "Em có làm gì đâu! Tại cái ghế nó tự đổ đấy chứ!"
+  },
+  {
+   "ma": "BGI-016",
+   "vai": "Tèo · bạn trai lanh chanh",
+   "pha": {
+    "Hải Đăng": 1.0
+   },
+   "nhip": "Hải Đăng",
+   "cao": 1.27,
+   "nhanh": 1.2,
+   "nhiet": 0.9,
+   "mau": "Để tớ! Để tớ làm cho! Ơ, sao nó cháy rồi?"
+  },
+  {
+   "ma": "BGI-017",
+   "vai": "Duy · bạn mọt sách",
+   "pha": {
+    "Quốc Tuấn": 1.0
+   },
+   "nhip": "Quốc Tuấn",
+   "cao": 1.24,
+   "nhanh": 1.12,
+   "nhiet": 0.7,
+   "mau": "Theo tính toán của tớ thì khả năng thành công là không phần trăm."
+  },
+  {
+   "ma": "BGI-018",
+   "vai": "Máy móc, loa, trợ lý ảo",
+   "pha": {
+    "Xuân Vĩnh": 1.0
+   },
+   "nhip": "Xuân Vĩnh",
+   "cao": 1.0,
+   "nhanh": 1.04,
+   "nhiet": 0.5,
+   "mau": "Xin mời số tiếp theo. Quầy số hai. Xin cảm ơn quý khách."
+  },
+  {
+   "ma": "BGI-019",
+   "vai": "Ma, đồ vật biết nói",
+   "pha": {
+    "Thanh Bình": 1.0
+   },
+   "nhip": "Thanh Bình",
+   "cao": 0.94,
+   "nhanh": 0.98,
+   "nhiet": 0.85,
+   "mau": "Dạ, em xin lỗi đã làm phiền. Em chỉ là ma thôi ạ."
+  },
+  {
+   "ma": "BGI-020",
+   "vai": "Cụ Cóc, rồng, vai to",
+   "pha": {
+    "Adam": 0.6,
+    "Đức Trí": 0.4
+   },
+   "nhip": "Đức Trí",
+   "cao": 0.88,
+   "nhanh": 1.0,
+   "nhiet": 0.8,
+   "mau": "Phép thuật không khó. Khó nhất là nói câu xin phép."
+  },
+  {
+   "ma": "BGI-021",
+   "vai": "Ma nhí, em bé rụt rè",
+   "pha": {
+    "Thục Đoan": 0.6,
+    "Trúc Ly": 0.4
+   },
+   "nhip": "Thục Đoan",
+   "cao": 1.2,
+   "nhanh": 1.02,
+   "nhiet": 0.85,
+   "mau": "Chị ơi, chị nói khẽ thôi ạ. Em sợ tối lắm. Chị bật đèn lên đi."
+  },
+  {
+   "ma": "BGI-022",
+   "vai": "Ma ru ngủ, giọng nữ dịu",
+   "pha": {
+    "Ngọc Linh": 1.0
+   },
+   "nhip": "Ngọc Linh",
+   "cao": 1.0,
+   "nhanh": 0.98,
+   "nhiet": 0.8,
+   "mau": "Dạ, em làm nghề ru ngủ ạ. Em ru thử cho cô nghe nhé."
   }
  ]
 }

@@ -1,0 +1,24 @@
+tap: 905
+khung: ngang
+thu: 1
+phim: 62
+ten: Phim thử thẻ phim dài
+nhom: Phố xá kỳ quặc
+bia: MA/XẾP HÀNG
+bia_kieu: hang
+bia_so: SỐ 347
+bia_canh: 2
+# mo
+BBC-168 trung | BONG.ha.gio@-.4 N211.so@.4 | [[mo:289/BIÊN BẢN VIỆC LẠ/Việc xảy ra: ma xếp hàng/Người làm chứng: bác tổ trưởng/Kết luận: chưa dám kết luận]] Tối thứ Ba, phường tớ có một hàng người xếp dài. Khổ nỗi, đó *không phải người*.
+ rong | N117.Gọi_loa_tay@-.5 N217@.5 | {TT} A lô, a lô! Bà con cô bác và các vị ma chú ý! *Ai có giấy thì vào, ai chưa có giấy thì điền!*
+==! MA PHẢI ĐĂNG KÝ TẠM TRÚ
+# vd
+BBC-168 trung | BONG.hao.chi@-.4 N212@.5 | [[luat:Đủ giấy: hiện rõ/Thiếu giấy: mờ tịt/Không ai được chen hàng]] Luật mới thế này. Ma nào đủ giấy tờ thì hiện rõ. Ma nào thiếu giấy thì mờ dần, mờ dần, rồi mất luôn cả cái bóng đèn trên đầu.
+== HỒ SƠ CÒN THIẾU
+# rac 37
+BBC-168 trung | N212.nguong@.4 BONG.suy@-.4 | {MA} Dạ thưa cô, em mất năm một nghìn bốn trăm. Lúc ấy chưa có *máy ảnh* ạ.
+BBC-014 rong | ME.gian.hong@-.5 BO.nguong@.4 | {ME} Bông ơi, sao trong nhà mình có hai mươi bảy người ăn cơm thế hả con?
+ trung | BONG.vui@0 | [[so:16 lần/Mặt Trời mọc mỗi ngày trên trạm vũ trụ/Nguồn: NASA]] Đây là con số thật nhé, không phải tớ bịa đâu. Tin tớ đi mà.
+ trung | BONG.vui@0 | [[tuong:Ma không cần giấy tờ thật đâu]] Còn chuyện này thì tớ tưởng tượng ra cho vui thôi.
+# chao
+BBC-014 trung | BONG.cuoi.vay | [[ket:XEM TIẾP PHIM NÀY NHA!]] +4s
