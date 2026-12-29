@@ -223,5 +223,5 @@ Mỗi thư mục `dai-xxx/` cũng có kịch bản, phụ đề, ảnh bìa, SEO
 | [74](dai-074/) | Tin Nhắn Đã Thu Hồi Đi Lang Thang Tìm Người Nhận · Hoạt Hình 3D Bông Đại Tỷ | 10:22 | ✓ |
 | [76](dai-076/) | Ai Góp Ý Thì Phải Tự Làm Phần Đó · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:20 | ✓ |
 | [86](dai-086/) | Nếu Nhà Ở Trên Trạm Vũ Trụ: Một Ngày 16 Bình Minh · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:12 | ✓ |
-| [88](dai-088/) | Nếu Mỗi Lời Hứa Hão Đẩy Mặt Trăng Lùi Xa · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
+| [88](dai-088/) | Nếu Mỗi Lời Hứa Hão Đẩy Mặt Trăng Lùi Xa · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:16 | ✓ |
 | [97](dai-097/) | Thư Hỏi Ý Kiến Từ Chính Mình Năm 2046 · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:15 | ✓ |
