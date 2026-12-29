@@ -237,7 +237,7 @@ Mỗi thư mục `dai-xxx/` cũng có kịch bản, phụ đề, ảnh bìa, SEO
 | [76](dai-076/) | Ai Góp Ý Thì Phải Tự Làm Phần Đó · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:20 | ✓ |
 | [77](dai-077/) | Khoe Gì, Món Đó Lớn Gấp Đôi · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:26 | ✓ |
 | [78](dai-078/) | Rồng Rắn Lên Mây Thật · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
-| [83](dai-083/) | Góp Gió Thành Bão Thật · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
+| [83](dai-083/) | Góp Gió Thành Bão Thật · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:29 | ✓ |
 | [84](dai-084/) | Nói Có Sách, Sách Mọc Ra Thật · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
 | [85](dai-085/) | Ăn Quả, Người Trồng Cây Ngồi Cùng Mâm · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
 | [86](dai-086/) | Nếu Nhà Ở Trên Trạm Vũ Trụ: Một Ngày 16 Bình Minh · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:12 | ✓ |
