@@ -219,7 +219,7 @@ Mỗi thư mục `dai-xxx/` cũng có kịch bản, phụ đề, ảnh bìa, SEO
 | [53](dai-053/) | Bi Chưa Duyệt Thì Trứng Không Chín · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:43 | ✓ |
 | [54](dai-054/) | Gác Xép Chứa 3.000 Ngày Chủ Nhật Chưa Dùng · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:06 | ✓ |
 | [55](dai-055/) | Bóng Mười Ba Tuổi Của Cả Nhà · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:11 | ✓ |
-| [56](dai-056/) | Thầy Giáo Bị 3 Điểm: Đề Kiểm Tra Chấm Người Ra Đề · Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
+| [56](dai-056/) | Thầy Giáo Bị 3 Điểm: Đề Kiểm Tra Chấm Người Ra Đề · Hoạt Hình 3D Bông Đại Tỷ | 10:08 | ✓ |
 | [59](dai-059/) | Học Sinh Ngoan Nhất Trường Bị Phạt · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:23 | ✓ |
 | [60](dai-060/) | Phiếu Bé Ngoan Bỗng Thành Tiền · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:34 | ✓ |
 | [61](dai-061/) | Cả Ngõ Đổi Nhà Lúc Chín Giờ Tối · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
