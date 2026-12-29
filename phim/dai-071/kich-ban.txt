@@ -1,0 +1,177 @@
+tap: 1071
+khung: ngang
+phim: 71
+ten: Camera ngõ làm bình luận viên
+nhom: Công nghệ dở khóc dở cười
+do: BONG=053
+bia: VÀOOO!
+bia_kieu: vat
+bia_lech: -.16
+bia_gan: 1.2,.6,.6
+bia_canh: 17
+bia_luc: .5
+tieude: Camera Ngõ Làm Bình Luận Viên | Phim Hoạt Hình 3D Bông Đại Tỷ
+mota: Một buổi sáng, cái camera an ninh đầu ngõ tự dưng bình luận to mọi việc như một trận bóng đá. Bác tổ trưởng đổ rác, vào! Bà nội rửa bát, vào! Cả ngõ thi nhau diễn để được khen, có cả bảng xếp hạng và cúp vàng. Chỉ có một bà cụ ngày nào cũng quét ngõ từ bốn giờ sáng mà camera chưa bao giờ nhắc tên.
+tukhoa: camera an ninh, bình luận viên, bóng đá, người tử tế, hàng xóm, hài hước, phim hoạt hình 3D, công nghệ
+ghim: Trong ngõ nhà bạn, ai là người hay làm việc tốt mà không ai nhắc tên? Viết tên người ấy vào đây nhé! 🎥
+# mo
+BBC-023 trung | N117.vui.Đi_rón_rén@-.35 =243@.7,-.1*1.2 | Sáu giờ sáng. Ngõ còn ngái ngủ. Bác tổ trưởng xách túi rác, đi ra đầu ngõ. Một buổi sáng *hoàn toàn bình thường*. ~BAT-222@.3:-8
+BBC-230 trung | N117.vui@0 *119 | {MAY} Bác tổ trưởng! Bác tổ trưởng xách túi rác! Bác qua người thứ nhất, à đấy là *cái xe đạp*...
+ trung! | N117.ha@0 | {MAY} Bác vung tay! Bác ném! *Và... VÀOOOOO!* ~BAT-270@3:0 !!VÀOOO!
+BBC-023 rong! | N117.ha@-.6 =243@.1,-.2*1.1 BONG.ha.giat@.7 BI.ha@1.2 | Cả ngõ bật dậy. Tớ lao ra cửa, áo còn mặc ngược. Ai? Ai ghi bàn? *Bên nào thắng?* ~BAT-271@.3:-3
+ can | BI.ha.noi | {BI} Mấy không ạ? *Mấy không?*
+ can | N117.nguong.noi | {TT} Tôi... tôi chỉ *đổ rác* thôi mà.
+==! CAMERA NGÕ LÀM BÌNH LUẬN VIÊN
+# vd
+BBC-023 trung | N235.vui@.35*1.4 BONG.vui.noi@-.45 | Đây là Camera Ngõ. Nó treo ở cột điện đầu ngõ nhà tớ bốn năm nay. Bốn năm, nó chỉ làm một việc: *nhìn*. ~BAT-207@.3:-9
+ can | N235.long@0*1.3 | {MAY} Bốn năm. Hai nghìn vụ đổ rác. Ba nghìn lượt mèo qua. *Không ai hỏi tôi thấy thế nào*.
+BBC-229 trung | N235.vui@0*1.4 *5@.3 | Đêm hôm trước, thợ tới cập nhật phần mềm. Lẽ ra phải cài gói "phát hiện chuyển động". Bác thợ buồn ngủ, bấm nhầm sang gói "*tường thuật bóng đá*". ~BAT-272@9:-3
+ trung | &241(0>1)@0,-.2 | [[luat:Việc gì camera cũng bình luận/Bình luận thật to, cả ngõ nghe/Hay thì được chiếu chậm]] Từ sáng ấy, trong ngõ tớ, *không còn việc gì là việc nhỏ*. ~BAT-087@.4:-7
+== NGÕ NHỎ, TRẬN CẦU LỚN
+# rac 37
+BBC-015 trung | BA.vui.Uống_nước@-.3 =680@.75,-.4*1.0^tinh | Bà nội đứng rửa bát bên cửa sổ. Đấy là việc bà làm bốn mươi năm nay. *Chưa ai vỗ tay bao giờ.* ~BAT-101@.3:-9
+ can | BA.ha | {MAY} Bà nội tráng cái thứ nhất! Tráng cái thứ hai! *Úp rổ! ÚP RỔOOO!*
+BBC-015 trung | BA.nguong.Rửa_bát@-.3 ONG.vui.vo@.4 | Bà tớ đứng sững, tay còn cầm miếng rửa bát. Rồi bà vuốt lại tóc. Rồi bà rửa thêm hai chục cái nữa. *Bát sạch bà cũng rửa.* ~BAT-271@.3:-6
+ can | BA.vui.noi | {BA} Ông nó ơi! Ông ăn gì không? *Ăn đi cho có cái bát!*
+BBC-023 trung | %1.hao@-.2*1.7 N235.ha@.7*1.0 | Mướp trèo tường. Camera hét: "Một cú bật nhảy không thể tin nổi! Trọng tài đâu? *Có việt vị không?*" Mướp nghe thấy tên mình. Mướp trèo lại lần nữa, chậm hơn, đẹp hơn. ~BAT-080@12:-6
+BBC-057 trung | %2.vui@-.2*1.6 N235.vui@.6*1.1 | Con Tương thì sủa cái xe đạp. Camera khen: "Tranh cãi với trọng tài, *thẻ vàng*!" Con Tương không hiểu thẻ vàng là gì. Nhưng nó thấy tự hào. ~BAT-081@.4:-4
+ can | N117.nghi.noi | {TT} Thẻ vàng mà cũng được xếp hạng à? *Mai tôi cũng sủa.*
+BBC-074 trung | N105.vui@-.4 | Bà bán chè cân đường. "Bà ấy cho một thìa! Bà ấy ngập ngừng! Bà ấy cho *thêm nửa thìa*! Hào phóng quá!" Khách nghe thế, ai cũng đòi bát ấy. ~BAT-271@8:-7
+BBC-057 trung | BO.Chạy@-.3 N235.vui@.6*1.1 | Bố đi làm muộn. Camera tường thuật từ lúc bố ra cửa: "Anh ấy quên chìa khóa! Anh ấy quay lại! Anh ấy *quên luôn cái cặp*! Kịch tính quá thưa quý vị!" ~BAT-271@11:-7
+ can | BO.nguong.noi | {BO} Anh ơi, anh nói nhỏ thôi. *Sếp tôi ở ngõ bên.*
+BBC-028 trung | N75.hao@-.4 N76.nghi@.4 | Bác Ba với bác Tư đánh cờ. Trước giờ hai bác đánh một ván mất cả buổi chiều. Nay camera cứ giục: "Còn ba mươi giây! *Bác Tư đang câu giờ!*" ~BAT-160@.3:-6
+ can | N76.gian.noi | {TT} Tôi câu đâu mà câu! Tôi *đau lưng*!
+BBC-073 trung | N105.nghi@-.4 N235.hao@.5*1.1 | Có hôm chẳng ai làm gì. Cả ngõ ngủ trưa. Camera tường thuật cái quạt trần nhà bác Ba: "Quay! Lại quay! *Vẫn chưa có dấu hiệu dừng lại!*" ~BAT-205@.3:-9
+BBC-107 trung | N340.nghi@-.1*1.3 | Hôm trời mưa, cụ Cóc nhảy qua cái vũng nước trước cửa. Một cú nhảy của người già. Thấp thôi. *Hơi hụt một tí.* ~BAT-061@8:-3
+BBC-107 rong! | N340.ha@-.1/.35*1.3 *120 =681@1.0,-.4*1.3^tinh | Camera chiếu lại chậm bốn lần. Có nhạc hùng tráng. Có mũi tên chỉ hướng gió. Có dòng chữ: "*Siêu phẩm mùa mưa*." ~BAT-271@3:-5
+ can | N340.vui | {COC} Hừm. Hồi trẻ... *ta còn nhảy bằng một chân*.
+BBC-023 rong | N117.hao@-.9 BA.vui@-.35 =680@.55,-.3*1.4^tinh N22.hao@1.4 | Rồi có bảng xếp hạng. Cái này thì to chuyện. Bà nội hạng nhất. Mướp hạng nhì. Bố hạng ba. Con Tương hạng tư, *vì dám sủa ngược gió*. ~BAT-044@.3:-7 ~BAT-081@13:-5
+ can | N117.gian.noi | {TT} Tôi mở tỷ số! *Tôi mở tỷ số mà!* Tôi đâu?
+ can | N235.meu@0*1.3 | {MAY} Bàn thắng của bác... *đang chờ xem lại*.
+BBC-023 trung | N117:149.hao.Tạo_dáng_catwalk@-.3 =243@.5,-.1*1.2 | Sáng hôm sau, bác tổ trưởng đi đổ rác. Bác mặc một bộ lấp lánh. Bác xoay ba vòng. Bác ném túi rác *qua lưng*. ~BAT-091@.3:-6
+ trung | N117:149.vui@-.2 =243@.5,-.1*1.2 | {MAY} Ôi không! Xà ngang! *Xà ngang rồi!* Túi rác bung ra, thưa quý vị!
+BBC-023 trung | N117:149.meu.Quét_nhà@0 | Bác quét mất một tiếng. Camera tường thuật *đủ một tiếng*, có cả hiệp phụ. ~BAT-101@.3:-8
+== THI NHAU ĐƯỢC KHEN
+# rac 41
+BBC-231 rong | BONG.vui.vo@0 *119 | Thế là cả ngõ thành sân vận động. Tối nào người ta cũng kê ghế ra ngồi xem lại. Có người bán hạt dưa. Có người bán *áo in hình cái chổi*. ~BAT-219@.3:-5
+ can | N40.vui.noi | {TT} Hạt dưa đây! Khăn quàng đây! *Kèn thổi được hai hiệp đây!*
+BBC-015 trung | ME.hao@-.3 N237.vui@.55*1.2 | Mẹ rán trứng thì tung chảo. Mẹ chưa tung chảo bao giờ. Quả trứng bay lên trần nhà. Nó *ở luôn trên ấy*. ~BAT-023@8:-4
+ can | ME.nguong.noi | {ME} Thôi, sáng nay cả nhà mình *ăn cơm ngước lên* nhé.
+BBC-055 trung | N22.hao@-.35 =031@.35,.2*1.7 | Bác bán phở thái thịt bịt mắt. Thái xong, bác bày ra: thịt thì ít, *khăn bịt mắt thì có hai miếng*. ~BAT-048@.3:-5
+BBC-073 trung | DUY.hao@-.35 | Duy thì đi học bằng cách giải toán. Vừa đi vừa hô to: "Ba nhân tám! Hai mươi tư!" Camera cổ vũ: "Đúng rồi! *Tính nhẩm không cần tay!*" ~BAT-271@9:-7
+BBC-057 trung | N40.hao@-.4 =682@.5,-.3*1.5^tinh | Bác xe ôm không chở khách nữa. Bác đi xe một bánh vòng quanh ngõ. Khách đợi bốn mươi phút, sốt ruột, *leo lên cổ vũ luôn*. ~BAT-034@.3:-5 ~BAT-072@11:-6
+BBC-028 trung | N75.hao@-.4 N76.hao@.4 | Ở quán trà đá, uống nước cũng thành môn thể thao. Bác Ba hớp một ngụm, giơ tay chào khán giả. Bác Tư *súc miệng có luyến láy*. ~BAT-073@9:-6
+BBC-001 trung | THAY.hao@-.35 TEO.nghi@.4 | Thầy Nghiêm cũng không thoát. Thầy chấm bài, bên ngoài cửa sổ vọng vào: "Thầy hạ bút! Điểm ba! *Quá tàn nhẫn!*" Thầy run tay, sửa thành điểm tám. ~BAT-271@6:-5
+ can | TEO.vui.noi | {TEO} Em cảm ơn anh camera ạ. *Mai anh lại tới nhé.*
+BBC-023 trung | BI.hao.Ngã_ngồi_toon@-.35 COM.hao@.35 | Bi với Cốm thi ngã. Ai ngã đẹp hơn thì được chiếu chậm. Cốm ngã xong thì xếp váy lại. Bi ngã xong thì *nằm luôn chờ trọng tài*. ~BAT-032@6:-5
+ can | BI.hao.noi | {BI} Chú camera ơi! Cháu đau *đúng góc này* ạ!
+BBC-057 rong | N235.gian@-.7*1.1 N236.hao@.0*1.1 N237.hao@.7*1.1 | Rồi hai cái camera khác nghe tiếng, kéo tới. Một cái ở đầu phố, đội mũ, giọng trầm. Một cái ở cửa hàng nơ, *điệu chảy nước*. ~BAT-129@.3:-6
+ can | N236.hao@0*1.3 | {MA} Bình luận như cậu thì hỏng. Phải *phân tích chiến thuật*.
+ can | N237.vui@0*1.3 | {MIT} Các anh quê quá. Phải có *cảm xúc* cơ! Ôi. Ôi. Em khóc mất.
+BBC-055 trung | N43.nghi@-.35 =031@.35,.2*1.7 | Thế là một việc có tới ba người nói. Anh sinh viên ăn bát phở. Một cái hô: "Anh ấy gắp!" Một cái phân tích: "Sai lầm, *phải húp trước*." Cái thứ ba thì nức nở. ~BAT-271@9:-8
+ can | N43.khoc.noi | {DUY} Em chỉ muốn ăn sáng thôi ạ. *Em xin các anh các chị.*
+BBC-001 trung | COM.hao@-.35 DUY.nghi@.35 | Ở lớp, giờ ra chơi chỉ còn một câu hỏi: "Hôm nay cậu được mấy lần *vào*?" Cốm được hai. Duy được ba. Duy vẽ hẳn biểu đồ. ~BAT-072@10:-6
+BBC-229 rong< | N171.vui@-.7 N238.hao@0 N235.vui@.7*1.1 | Rồi đài truyền hình tới thật. Họ dựng cả trường quay. Tên chương trình: "Ngõ Đêm Nay". Chiếu đúng giờ vàng. *Phim truyền hình phải nhường sóng.* ~BAT-049@.3:-6
+ can | N238.hao.noi | {CO} Góc một bấm máy! Góc hai bấm máy! Góc ba... *góc ba con mèo ngồi lên rồi*.
+ can | N171.vui.noi | {CO} Kính chào quý vị! Tối nay, trận chung kết: *Bà nội gặp Chồng bát*!
+BBC-231 trung | ONG.vui.vo@-.4 =682@.55,-.3*1.4^tinh | Ông nội làm băng rôn. Ông thổi kèn. Ông mặc áo in ảnh bà. Bà rửa xong ba mươi cái bát, sạch bóng. *Tỷ số ba mươi, không.* ~BAT-272@13:-5
+BBC-018 trung | BA.vui@-.2 =679@.55,.0*1.5^tinh | Bà nâng cúp. Cúp vàng, to bằng cái nồi. Tối ấy bà *nấu canh luôn trong cúp*. Bà bảo để không phí. ~BAT-065@.4:-5
+ can | ONG.vui.noi | {ONG} Canh hôm nay... *có vị chiến thắng*.
+BBC-023 trung | BONG.gian.Khoanh_tay_hờn_dỗi@0 *119 | Ai cũng được gọi tên. Bác bán phở. Con Tương. Cái *nồi cơm điện* nhà bác Ba cũng được gọi tên. Còn tớ? ~BAT-207@.3:-9
+ can | BONG.gian.noi | Tớ đi học, nó bảo: "Có một *bạn nhỏ* vừa đi qua." Bạn nhỏ! Bông Đại Tỷ mà là *bạn nhỏ*!
+ can | BI.vui.noi | {BI} Còn em được gọi là "*tài năng ngã trẻ*" đấy chị.
+BBC-170 trung | BONG.hao@-.3 N235.nghi@.45*1.2 | Tớ thử hết cách. Tớ đi bằng tay. Tớ đeo ba cái nơ. Tớ vừa đi vừa hát. Camera nhìn tớ, nhìn một lúc, rồi nói: "*Trời hôm nay hơi có gió*." ~BAT-222@10:-5
+ can | BONG.gian.noi | "Hơi có gió á? Tớ vừa *lộn một vòng trên không* đấy!"
+== KÊNH CỦA MỘT NGƯỜI
+# giai
+BBC-023 trung Đêm_đèn_đường | BONG.Đi_rón_rén@-.3 N235.nghi@.4*1.2 =683@1.1,-.2*1.0^tinh | Nửa đêm, tớ bắc cái ghế, trèo lên cột điện. Trong bụng camera có một cái núm nhỏ. Bên dưới ghi: "*Ưu tiên bình luận*." ~BAT-173@.3:-9
+ can | BONG.hao | Tớ vặn. Từ "cả ngõ" sang... "*chỉ mình Bông*". Tách một cái. ~BAT-048@7:-2
+ can | N235.nghi@0*1.3 | {MAY} Đang chuyển kênh... Đang chuyển kênh... *Bông!*
+BBC-017@-1.5,0,1.5 trung | BONG.vui.Ngái_ngủ@0 | Sáng hôm sau, tớ vừa mở một mắt... ~BAT-173@.3:-9 +.4s
+ trung! | BONG.hao@0 *119 | {MAY} Cô ấy mở mắt trái! Cô ấy *mở nốt mắt phải*! Đẳng cấp! Đẳng cấp thế giới!
+ can | BI.Ngái_ngủ.noi | {BI} Chị ơi... chị *mở mắt bé thôi*.
+BBC-015 trung | BONG.hao@-.2 =032@.5,.2*1.5 | Tớ ăn sáng: "Cô ấy cắn bánh mì!" Tớ đánh răng: "Hàm trên! Hàm dưới! *Súc miệng! VÀOOO!*" Ôi, sướng! Sướng nổi da gà! ~BAT-270@9:-3
+BBC-001 trung | BONG.hao@-.35 THAY.nghi@.35 | Tới trường, nó cũng nói vọng tới. Thầy gọi tớ lên bảng. "Bông cầm phấn! Bông viết số bảy! Đáp án là số chín, nhưng *số bảy này đẹp quá quý vị ơi*!" ~BAT-271@11:-5
+ can | THAY.gian.noi | {CT} Tôi *vẫn cho không điểm*! Điểm không của tôi cũng đẹp lắm!
+BBC-018 trung | BA.nghi.Rửa_bát@-.4 N235.hao@.5*1.1 =679@1.1,-.2*1.0^tinh | Bà nội rửa bát, đứng đợi. Không ai hô. Bà rửa to hơn. Vẫn không ai hô. Bà lau cái cúp, *cất vào tủ*. ~BAT-207@.3:-9
+ can | BA.long.noi | {BA} Ừ, thôi. Bát thì *vẫn phải rửa* mà.
+BBC-057 trung | N117:149.meu@0 =243@.8,-.2*1.0 | Bác tổ trưởng đổ rác. Im re. Bác đứng cạnh cái xe rác, mặc bộ lấp lánh, đợi năm phút. Rồi bác *cởi áo ra, gấp lại*. ~BAT-222@.3:-9
+BBC-230 rong | BONG.hao.Phát_biểu_trên_bục@0 *119 | Còn tớ thì nổi như cồn. Tớ đi đâu cũng có tiếng hô. Tớ ngồi: vào! Tớ đứng: vào! Tớ *gãi tai: chiếu chậm bốn lần*! ~BAT-270@.3:-7
+BBC-014 trung | BO.nghi@-.4 BONG.hao@.3 | Cả nhà ăn cơm mà không ai nói được câu nào. Bố mở miệng ra: "Con ơi..." "BÔNG GẮP RAU! BÔNG BỎ RAU LẠI!" Bố *ngậm miệng vào*. ~BAT-271@8:-6
+BBC-170 trung | TEO.nguong@-.6 COM.nghi@.0 DUY.nghi@.6 | Cốm rủ nhảy dây. Cốm vừa đếm "một, hai" thì camera đè lên: "Bông! Bông! Bông!" Cốm đếm lại. Lại bị đè. Cốm *cuộn dây lại*. ~BAT-207@.3:-9
+ can | COM.long.noi | {COM} Hay là... hôm nay tớ về sớm nhé. *Ồn quá, tớ không nghe thấy tớ.*
+# buon
+BBC-057 rong< | BONG.vui@0 | Chiều hôm sau, tớ ra ngõ. Đẹp trời. Tớ mặc áo số bảy. Tớ đá quả bóng. Quả bóng lăn, lăn mãi, *không ai đá lại*. ~BAT-222@.3:-8
+ rong> | BONG.nghi.Nghiêng_đầu@0 | Tớ mới để ý. Cửa nhà nào cũng đóng. Quán trà đá cất ghế. Bác Ba với bác Tư *sang ngõ bên đánh cờ*. ~BAT-207@.3:-9
+BBC-207 trung | N22.nghi@-.35 | Bác bán phở treo cái biển: "Quán chuyển sang ngõ Yên Tĩnh." Tớ gọi: "Bác ơi, cháu bát phở!" Bác vẫy tay, *chỉ chỉ vào tai*. Bác không nghe thấy tớ. ~BAT-207@.3:-9
+ trung | BONG.meu@-.3 N235.vui@.5*1.2 | {MAY} Cô ấy đứng một mình! Đứng rất đẹp! *Không ai đứng một mình đẹp bằng cô ấy!*
+BBC-023 trung | BONG.khoc.Lảo_đảo_say_xe@0 | Tớ chạy về nhà. Tớ vấp cái nắp cống. Tớ ngã. Ngã thật, không phải ngã để chiếu chậm. *Đau điếng.* ~BAT-032@6:-1
+ can | BONG.khoc.Ngồi_bệt_ôm_gối | Đầu gối tớ rớm một vệt đỏ bằng hạt gạo. Tớ nhìn quanh. Bình thường thì Cốm đã chạy ra, *thổi phù phù* rồi. ~BAT-207@.3:-9
+ can | BONG.khoc.noi | "Cốm ơi..." Tớ gọi. Mà tiếng camera to quá. *Tớ còn không nghe thấy tớ gọi.* ~BAT-207@.3:-9
+ can | BONG.khoc | {MAY} Một pha tiếp đất! *Quá đẹp! QUÁ ĐẸP!* Cả ngõ đâu? Vỗ tay nào!
+ can | BONG.khoc | Không có ai. Tớ ngồi giữa ngõ, ôm cái đầu gối. Lần đầu tiên tớ nghe cái giọng ấy gọi tên tớ mà tớ *chỉ muốn nó im đi*. ~BAT-207@.3:-9
+# nghi 41
+BBC-057 trung Hoàng_hôn_cam | BONG.khoc.ngoi@-.35 N132.long@.35 | Rồi có một bàn tay nhăn nheo, đưa ra một miếng băng dán. Tớ ngẩng lên. Một bà cụ. *Tớ thấy quen lắm*, mà không nhớ gặp ở đâu. ~BAT-207@.3:-9
+ can | N132.long.noi | {BAN} Cái nắp cống này nó vênh. Bà kê lại hai lần rồi. *Để mai bà kê nữa.*
+ can | BONG.nghi | Bà dán băng cho tớ. Dán rất khéo. Bà vuốt hai cái cho phẳng. Bà *không hỏi tớ là số mấy trên bảng xếp hạng*. ~BAT-207@.3:-9
+ can | BONG.long.noi | "Bà ơi, bà ở đâu ạ?" Bà cười, chỉ vào ngôi nhà nhỏ cuối ngõ. "Bà ở đây. *Ba mươi năm rồi.*" ~BAT-207@.3:-9
+ can | N132.vui.noi | {BAN} Khóc xong thì về ăn cơm. *Cơm nguội là không ngon đâu.*
+ trung | N235.vui@.5*1.2 BONG.nghi@-.3 | {MAY} Bông! Bông vừa nhận một miếng băng! Từ... từ... *xin lỗi, từ ai ấy nhỉ?*
+ can | N235.nghi@0*1.3 | {MAY} Lạ nhỉ. Bốn năm nay tôi không bỏ sót ai. Sao tôi *không có tên bà ấy*?
+== TUA LẠI
+# giai 47
+BBC-023 trung Đêm_đèn_đường | BONG.nguong@-.3 N235.meu@.45*1.2 | Việc đầu tiên, tớ trèo lên cột, vặn cái núm về chỗ cũ. Tớ xin lỗi. Camera im một lúc rồi bảo: nó cũng *thấy mệt từ hôm qua rồi*. ~BAT-048@4:-4
+BBC-232 trung | BONG.nghi@-.4 N235.nghi@.45*1.2 | Đêm ấy tớ với camera ngồi tua lại băng. Bốn năm hình. Tớ bảo: "Đừng nhìn chỗ giữa. *Nhìn vào góc.*" ~BAT-160@.3:-8
+BBC-126 trung | N132.long.Quét_nhà@.4,-.3 | Bốn giờ sáng. Trước khi có ai dậy đổ rác. Góc bên phải, sát mép hình. Có một bóng người nhỏ xíu *đang quét ngõ*. ~BAT-101@.3:-6
+ can | N235.nghi@0*1.3 | {MAY} Tôi tưởng đấy là... *cái bóng của cột điện*.
+ can | BONG.nghi | Tớ dừng hình. Tớ phóng to lên. To nữa. Áo hồng. Tóc búi. Cái lưng hơi còng. *Là bà.* ~BAT-331@8:-5
+BBC-057 trung | BI.khoc@-.35 N132.long@.35 | Hôm Bi thi ngã. Mọi người xem chiếu chậm ở giữa. Còn ở góc trái, bà cụ đang *phủi đầu gối cho nó*. ~BAT-207@.3:-9
+BBC-073 trung | %1.nghi@-.3*1.4 N132.long@.4 | Hôm Mướp nhảy tường, cú thứ ba, nó trượt chân. Ở góc dưới màn hình, bà cụ đã *đặt sẵn một cái rổ có lót khăn*. ~BAT-080@4:-6
+BBC-023 trung | N132.long.Cúi_chào@.0 =243@1.1,-.4*1.0 | Hôm bác tổ trưởng ném trật túi rác. Camera hô "xà ngang". Còn bà cụ thì cúi xuống, *nhặt cái vỏ chuối lăn ra xa nhất*. ~BAT-207@.3:-9
+BBC-107 trung Mưa_rào | N132.long@.2 | Hôm trời mưa, cụ Cóc nhảy siêu phẩm. Trước đó mười phút, có người đã khiêng viên gạch, *kê vào giữa vũng nước*. ~BAT-207@.3:-7
+ can | N340.long | {COC} Hừm. Bảo sao cú ấy... *ta tiếp đất êm thế*.
+BBC-170 trung | BONG.nghi@-.35 N132.long@.4 | Có hôm bà dắt một em bé lạc. Có hôm bà che cho cái xe đạp ai quên ngoài mưa. Có hôm bà *không làm gì cả*, chỉ ngồi canh cho con mèo đẻ. ~BAT-207@.3:-9
+ can | BONG.khoc | Ngày nào cũng có. Góc nào cũng có. Một nghìn bốn trăm sáu mươi buổi sáng. Camera chưa hô *lấy một tiếng nào*. ~BAT-207@.3:-9
+ can | N235.khoc@0*1.3 | {MAY} Tôi tưởng... việc nào không ồn thì *không phải là bàn thắng*.
+BBC-023 trung | BONG.hao.noi@-.4 N235.vui@.45*1.2 | Tớ với camera nghĩ ra ngay. Phải làm cho bà một trận thật to! Có băng rôn! Có pháo giấy! Có đài truyền hình! *Cả nước phải biết!* ~BAT-065@.4:-5
+ can | N235.hao@0*1.3 | {MAY} Tôi sẽ hô bù! Một nghìn bốn trăm sáu mươi tiếng! *Liền một hơi!*
+BBC-126 rong! | N132.ha.Dang_tay_che_chắn@.0 N171.vui@1.0 BONG.vui.vo@1.5 | Bốn giờ sáng, bà mở cửa, cầm cái chổi. Đèn pha bật rực! Kèn thổi! "*VÀ BÀ ẤY ĐÃ RA SÂN!*" ~BAT-271@6:-1
+ can | N132.so.noi | {BAN} Ối! Tắt đi! Tắt đi cháu ơi! *Người ta đang ngủ mà!*
+BBC-126 trung | N132.long@-.2 BONG.nguong@.4 | Bà đứng che mặt. Bà ngượng lắm. Bà bảo: bà quét vì *lúc ấy ngõ yên, bà nghe được tiếng chổi*. Bà thích thế. Chứ bà có đá trận nào đâu. ~BAT-207@.3:-9
+ can | BONG.nguong | Quanh ngõ, đèn các nhà lần lượt bật lên. Em bé khóc. Con gà gáy nhầm giờ. Tớ muốn làm quà cho bà, mà *làm hỏng mất buổi sáng của bà*. ~BAT-173@6:-6
+ can | N132.long.noi | {BAN} Có đứa đi học không vấp. *Thế là bà thắng rồi.*
+BBC-023 trung | BONG.suy@-.35 N235.suy@.4*1.2 | Tớ với camera ngồi bệt xuống vỉa hè. Khen to thì bà sợ. Mà không khen thì... không chịu được. *Làm thế nào bây giờ?* ~BAT-160@.3:-8
+ can | BONG.ha.noi | À! *Vặn nhỏ tiếng xuống!* Nhỏ nữa. Nhỏ nữa. Thôi, tắt hẳn cái mồm đi. ~BAT-048@7:-3
+BBC-126 trung | N132.vui.Quét_nhà@-.1 N235.vui@.7*1.1 | Bốn giờ sáng hôm sau. Bà mở cửa. Không có kèn. Không có pháo. Chỉ có một cái đèn nhỏ, *lặng lẽ sáng theo chân bà*. ~BAT-101@.3:-7
+ can | N235.long@0*1.3 | Camera không nói gì hết. Nó soi vào chỗ có cái đinh. Nó soi vào chỗ nắp cống vênh. Bà quét tới đâu, *nó soi tới đấy*. ~BAT-207@.3:-9
+ can | N132.cuoi.noi | {BAN} Ừ, soi thế thôi nhé. *Có bạn đi cùng cũng vui.*
+# ket
+BBC-126 trung | N117.vui.Đi_rón_rén@-.4 N132.vui.Quét_nhà@.4 | Hôm sau nữa, có thêm một cái chổi. Bác tổ trưởng. Bác không mặc áo lấp lánh. Bác quét rất khẽ, *vừa quét vừa nhìn trộm xem đúng cách chưa*. ~BAT-101@.3:-7
+ can | N117.vui.noi | {TT} Suỵt. *Tôi đi đổ rác thôi.*
+ can | N132.cuoi.noi | {BAN} Bác quét ngược rồi. Quét thế này... *rác nó về nhà bác*.
+BBC-198 trung | N22.Đi_rón_rén@-.35 =031@.3,.1*1.6 | Rồi bác bán phở để một bát phở trước cửa nhà bà. Gõ cửa một cái, rồi *chạy*. Bác bốn mươi tám tuổi, chưa bao giờ chạy nhanh thế. ~BAT-061@8:-5
+BBC-023 trung | BO.hao.Đẽo_gỗ@-.2 | Bố tớ đi vặn lại cái nắp cống. Nửa đêm. Bố soi đèn bằng mồm. Sáng ra không ai biết là ai làm. *Trừ cái đầu bố dính đầy bùn.* ~BAT-032@.3:-7
+ can | BO.nguong.Mắt_đảo_tìm_cớ | {BO} Anh á? Anh... *anh ngủ say lắm*.
+ can | ME.vui.noi | {ME} Ai làm mà *khéo thế nhỉ*? Anh có biết không?
+BBC-021 trung | ONG.vui.Cầm_bút_viết@-.35 BA.vui@.35 | Bà nội thì rửa bát xong, đi tưới mấy chậu cây ngoài ngõ. Ông nội cầm cái băng rôn ra, *may thành cái tạp dề* cho bà cụ. ~BAT-222@.3:-8
+BBC-170 rong | N76.vui@-1.2 N40.vui@-.4 TEO.vui@.4 COM.vui@1.1 | Cái bệnh ấy lây lắm. Bác xe ôm nhặt đinh. Tèo với Cốm lau cái ghế đá. Ai làm xong cũng *vờ như không phải mình*. ~BAT-224@.3:-8
+ can | TEO.nguong.noi | {TEO} Ghế này nó... *nó tự sạch* đấy ạ.
+BBC-229 trung | N171.nghi@-.4 N238.meu@.4 | Đài truyền hình tới, hỏi xin một trận kịch tính. Camera lắc đầu. Trong ngõ này không có trận nào nữa cả. *Chỉ có người thôi.* ~BAT-207@.3:-9
+ can | N238.nghi.noi | {CO} Thế thì... *chiếu lại phim* vậy.
+BBC-057 trung | N236.vui@-.5*1.1 N237.vui@.2*1.1 N235.vui@.9*1.1 | Hai cái camera kia cũng học theo. Cái giọng trầm thì đi tìm chìa khóa rơi. Cái điệu đà thì canh cho *lũ mèo con sang đường*. ~BAT-080@10:-6
+BBC-023 trung | N117.vui@-.35 =680@.55,-.2*1.4^tinh | Bảng xếp hạng thì gỡ xuống. Bác tổ trưởng lật mặt sau, đóng thành cái ghế, đặt ở đầu ngõ. Cho ai quét mỏi tay *thì ngồi*. ~BAT-032@5:-6
+ can | N117.vui.noi | {TT} Hạng nhất, hạng nhì gì. *Ngồi xuống thì bằng nhau hết!*
+BBC-198 trung | BONG.long@-.35 N132.long@.35 | Còn thiếu một việc. Tớ hỏi bà: "Bà ơi, *bà tên là gì ạ*?" Ba mươi năm. Cả ngõ chỉ gọi là bà cụ cuối ngõ. ~BAT-207@.3:-9
+ can | N132.long.noi | {BAN} Bà á? Bà tên là... *Na*. Lâu quá không ai gọi, bà cũng suýt quên.
+ can | BONG.vui.noi | "Bà Na! Bà Na ơi! *Cháu chào bà Na ạ!*" Tớ gọi ba lần liền. Gọi bù. ~BAT-331@4:-6
+BBC-023 trung | BONG.long@-.3 N235.long@.4*1.2 | Camera ghi lại. Nó cho tên bà vào chỗ trang trọng nhất, không phải trên bảng xếp hạng. Trong mục *danh bạ người nhà*. ~BAT-191@3:-7
+BBC-126 rong | N132.vui.Quét_nhà@-.2 N235.long@.8*1.0 | Bốn giờ sáng. Bà Na quét nhát chổi cuối cùng, sạch tới tận đầu ngõ. Rồi rất khẽ, khẽ hơn cả tiếng chổi, có một giọng thì thầm... ~BAT-101@.3:-7
+ can | N235.long@0*1.3 | {MAY} Bà Na. *Vào.*
+BBC-014 can | BONG.long.noi | Tớ học được một điều. Cái ống kính nào cũng có mép. Người tử tế thì hay *đứng ngoài khung hình*. Muốn thấy họ, mình phải chịu khó quay sang. ~BAT-331@11:-6
+# lat
+BBC-015 trung Đêm_đèn_đường | BONG:063.Đi_rón_rén@-.2 | Mười một giờ đêm. Cả nhà ngủ say. Tớ rón rén vào bếp. Tớ mở tủ lạnh, nhẹ như không. Còn đúng *một cái bánh flan của Bi*. ~BAT-207@.3:-9
+ trung! | BONG:063.ha.giat@0 *119 | {MAY} Bông mở tủ lạnh! Bông lấy cái thìa! Bông xúc! *Và... VÀOOOOO!* ~BAT-270@6:0 !!VÀOOO!
+BBC-015 rong! | BONG:063.nguong@-.2 ME.gian@.5 BI.gian@1.1 | Đèn bật sáng. Mẹ đứng đấy. Bi đứng đấy. *Cả ngõ mở cửa sổ.* ~BAT-271@.6:-1
+# chao
+BBC-023 can | BONG.cuoi.nghieng | Nếu ngõ nhà bạn có một cái camera biết bình luận, thì *hôm nay nó sẽ hô tên ai*? Kể tớ nghe với!
+ trung | BONG.cuoi.vay@-.3 | [[ket:XEM TIẾP PHIM NÀY NHA!]] Đăng ký cho Bông nhé, một cú *VÀOOO* ngay! Bông chào bạn! +7s
