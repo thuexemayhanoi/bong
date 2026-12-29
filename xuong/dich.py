@@ -93,6 +93,7 @@ def doc(f):
                 for v in ('toi', 'xam'):
                     if v not in q and tr.get(v): q[v] = [tr[v][1]] * 2
             q['canh'] = canh; q['mon'] = [mon(t) for t in re.findall(r'"[^"]+"\S*|\S+', b)]
+            if c.count('[[') > 1: raise Loi('một dòng chỉ được một thẻ [[…]], thẻ thứ hai sẽ bị đọc thành lời: tách ra hai dòng')
             m = re.search(r'\[\[(.+?)\]\]', c)  # thẻ chèn: [[so:3,8 cm/chữ/Nguồn: NASA]]
             if m:
                 q['the'] = [v.strip() for v in re.split(r'[:/]', m[1], maxsplit=1)]; q['the'] = [q['the'][0], *[v.strip() for v in (q['the'][1] if len(q['the']) > 1 else '').split('/') if v.strip()]]; c = c.replace(m[0], '')

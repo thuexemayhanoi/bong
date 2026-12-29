@@ -117,7 +117,7 @@ Mẫu thật: `phim/dai-062/`, `phim/dai-086/`. Phim thử các thẻ: `phim/thu
 | Viết | Ra gì |
 |---|---|
 | `[[luat:dòng 1/dòng 2/dòng 3]]` | bảng luật kỳ lạ |
-| `[[so:3,8 cm/nghĩa của số/Nguồn: NASA]]` | thẻ CON SỐ THẬT, **bắt buộc có nguồn tra được** |
+| `[[so:3,8 cm/nghĩa của số/Nguồn: NASA]]` | thẻ CON SỐ THẬT, **bắt buộc có nguồn tra được**. Mỗi dòng chỉ một thẻ `[[…]]`; trong thẻ, dấu `/` là dấu ngăn trường |
 | `[[tuong:câu ngắn]]` | thẻ CHỈ LÀ TƯỞNG TƯỢNG |
 | `[[ten:TÊN/vai]]` | thẻ tên nhân vật |
 | `[[mo:290/TIÊU ĐỀ/dòng 1/dòng 2/dòng 3]]` | mở phim: 289 biên bản phường, 290 thư tay, 291 bản đồ; 224 dừng hình, 225 bản tin, 226 nhật ký, 227 camera |
