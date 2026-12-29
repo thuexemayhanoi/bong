@@ -24,73 +24,129 @@ BBC-001 trung | N354.nghi.noi@.0 | {CT} Ộp. *Ộp ộp.* Ộp!
 BBC-323 trung | N340.nghi@.35*1.1 BONG.nguong@-.4 =885@-1.05,-.3*.7 | [[tuong:Nếu biến được người ta mà không biết cách biến lại]] Chuyện là hôm qua tớ học bài phép biến hình. Bước một, hít sâu. Bước hai, ộp một tiếng. Bước ba thì... *trang ấy rách mất rồi*. ~BAT-332@9:-6
  can | N340.nghi.noi | {COC} Cháu học tới *trang mấy* thì cháu làm thử?
  can | BONG.nguong.noi | "Dạ... *trang bìa* ạ."
+ can | BONG.nghi.noi | "Hay là cháu hô *ngược lại* ạ? Ếch thì ngược là... hcế?"
  can | N340.nghi.noi | {COC} Muốn biến lại thì phải hỏi chính người bị biến. *Chỉ người ấy mới biết mình đang chờ cái gì.*
+BBC-057 trung | BONG.nguong@-.35 N117.nghi@.35 | Tớ đi quanh phố hỏi thăm. Tớ hỏi bác tổ trưởng: "Bác ơi, nếu có người lỡ biến người khác thành ếch thì sao ạ?" Bác bảo thì phạt hành chính. Tớ hỏi: "Thế nếu *người ấy thích làm ếch* ạ?" Bác nghĩ. Bác bảo để bác hỏi phường. ~BAT-222@.3:-9
 BBC-016 trung | DUY.vui.noi@.35 | [[so:7.961 loài ếch nhái/Đã ghi nhận trên thế giới tới tháng 4 năm 2026/Nguồn: AmphibiaWeb]] Duy tra ngay. Trên thế giới đã ghi nhận bảy nghìn chín trăm sáu mươi mốt loài ếch nhái. Duy so ảnh từng loài một với thầy. *Không loài nào thắt cà vạt.* ~BAT-087@.4:-7
  can | TEO.vui.noi | {TEO} Thế thầy là loài thứ *bảy nghìn chín trăm sáu mươi hai*!
  can | COM.nghi.noi | {COM} Thầy mà nghe thấy là thầy *trừ điểm* đấy.
 BBC-018 trung | BONG.nghi@-.4 =888@.5,.0*1.0^tinh | [[luat:Ai bị biến thì người ấy mới biết cách giải/Người ấy chỉ nói được tiếng của loài mình/Nghe được nhau thì phép tự giải]] Đây là từ điển tiếng ếch, tớ mượn của Cụ Cóc. Tớ tra chữ "ộp". *Có bốn trăm nghĩa, từ "chào em" cho tới "em đứng góc lớp cho tôi".* ~BAT-087@.4:-7
 == LỚP DO ẾCH DẠY
 # rac 36
+BBC-001 trung | BONG.nguong@-.35 COM.nghi@.35 =887@.0,.3*.7^tinh | Cả lớp họp kín. Cốm bảo đi báo cô hiệu trưởng. Tèo bảo khoan, ếch thì không giao bài tập về nhà. Biểu quyết. *Hai mươi chín phiếu cho ếch ở lại, một phiếu trắng là của thầy.* ~BAT-191@10:-7
+ can | BONG.nguong.noi | "Phiếu trắng ấy... *hay là thầy chưa có bút*?"
 BBC-001 rong | N354.nghi@.0 =886@.7,.1*.9^tinh | Thầy là ếch, nhưng thầy không nghỉ. Đúng bảy giờ, thầy nhảy lên bục. Thầy gõ thước, thầy điểm danh. "Ộp." Có mặt. "Ộp." Có mặt. *Có một tiếng ộp hơi dài, cả lớp cùng nhìn tớ.* ~BAT-346@4:-5 ~BAT-346@8:-5
  can | BONG.nguong.noi | "Dạ, *em có mặt* ạ. Chắc thế ạ."
+ can | TEO.vui.noi | {TEO} Tớ ộp ba tiếng, tức là tớ *có mặt ba lần* đấy nhé!
 BBC-001 trung | N354.gian@.4 TEO.nguong@-.35 | Tèo thử nói chuyện riêng. Tèo nghĩ ếch thì tai ở đâu mà nghe. *Phập!* Một cái lưỡi dài ba mét thò ra, lấy đi cái kẹo trong tay Tèo, rồi rút về. *Thầy nhai, thầy ghi tên Tèo vào sổ.* ~BAT-347@7:-3 !!PHẬP!
  can | TEO.ha.noi | {TEO} Từ nay *ngồi bàn cuối cũng không thoát*!
+BBC-001 trung | N354.vui@.35 N175.nghi@-.45 | Môn Nhạc thì hay hẳn lên. Thầy đệm một tiếng ộp trầm. Cả lớp hát theo. Ngoài cửa sổ, ếch cả xóm hưởng ứng. *Bài đồng ca kéo dài tới lúc trời đổ mưa thật.* ~BAT-346@6:-8 ~BAT-341@12:-10
 BBC-001 trung | DUY.nghi@-.35 =887@.4,.1*1.0^tinh | Kiểm tra miệng thì lạ lắm. Thầy hỏi: "Ộp ộp?" Duy đứng lên, Duy nghĩ rất kỹ. Duy trả lời: "Ộp." Thầy gật đầu, thầy cho chín điểm. *Duy ngồi xuống, Duy cũng không biết mình vừa nói gì.* ~BAT-346@4:-6
  can | DUY.nghi.noi | {DUY} Tớ đọc theo *nhịp* thôi. Chắc là bảng cửu chương.
+BBC-001 trung | N354.nghi@.35 DUY.vui@-.35 | Bài về nhà thầy viết lên bảng bằng chân. Bốn cái chấm, một cái gạch, một vệt ướt. Mỗi đứa hiểu một kiểu. *Duy nộp bài toán, Cốm nộp tranh vẽ, Tèo nộp một lọ ruồi. Thầy cho Tèo điểm cao nhất.* ~BAT-346@9:-8
+BBC-057 trung | N354.nghi@.35 N22.vui@-.35 | Tan học thầy vẫn đi ăn phở như mọi hôm. Thầy ngồi lên ghế, thầy chống tay lên bàn. Bác bán phở nhìn. Bác hỏi: "Như cũ hả thầy?" *Bác không ngạc nhiên. Bác bảo khách nào đói cũng na ná thế.* ~BAT-222@.3:-9
+ can | N22.nghi.noi | {BO} Có điều hôm nay thầy *gắp ruồi ngoài bát trước*.
 BBC-001 trung | N354.vui@.35 COM.vui@-.35 | Mà thầy ếch cũng có cái hay. Hôm nào nóng thầy phun nước cho cả lớp mát. Ruồi thì không con nào dám vào. Giờ thể dục, thầy làm mẫu nhảy xa. *Thầy nhảy một cái, cả lớp đi tìm thầy hết giờ ra chơi.* ~BAT-347@10:-7
+ can | COM.vui.noi | {COM} Thầy ơi, thầy *nhảy ra tận đâu* rồi ạ?
+BBC-057 trung | THAY.nghi@.0 | Nhắc lại tí. Hồi còn là người, thầy Nghiêm nổi tiếng cả khu. Thầy đi tới đâu, chim ngừng hót tới đấy. Trẻ con đang khóc, mẹ bảo "thầy Nghiêm kìa", là nín. *Có hôm thầy định cười với một em bé, em bé nín luôn cả thở.* ~BAT-222@.3:-9
+ can | COM.vui.noi | {COM} Lọ ruồi của Tèo *có thắt nơ* đấy. Không công bằng!
+BBC-001 trung | N170.nghi@-.4 N354.nghi@.35 | Đoàn dự giờ của phường tới. Các bác ngồi cuối lớp, các bác nhìn thầy từ đầu tới chân. Thầy giảng bằng cả trái tim: "Ộp!" *Các bác ghi biên bản: "Phương pháp mới. Ngắn gọn. Học sinh tập trung."* ~BAT-191@9:-7
+ can | N170.vui.noi | {CT} Tiết này *không thừa một chữ nào*.
 BBC-001 rong | N354.nghi@.35 ME.nguong@-.7 BO.nguong@-.25 | Đúng tuần ấy họp phụ huynh. Thầy lên bục, thầy ộp ba mươi phút. Các bố các mẹ ngồi im phăng phắc, ghi chép kín cả trang. Không ai dám hỏi. *Hết buổi, bố tớ gật gù: "Thầy nói thấm thật."* ~BAT-346@6:-7
  can | ME.nghi.noi | {ME} Anh ghi được gì cho em xem? *Toàn chữ ộp* à?
  can | BO.nguong.noi | {BO} Thầy nhắc... *nhắc đi nhắc lại* mà em.
 == THỬ ĐẠI MỘT PHÁT
 # rac 38
+BBC-018 trung | BONG.nghi@-.4 =885@.4,.0*1.1^tinh | Tớ đi tìm cái trang bị rách. Tớ tìm dưới gầm giường, trong thùng rác, trong bụng con gấu bông. Hóa ra Bi lấy gấp máy bay từ tuần trước. *Máy bay ấy bay đẹp lắm, bay sang nhà hàng xóm, rồi bay luôn.* ~BAT-207@.3:-7
+ can | BI.nguong.noi | {BI} Trên cánh máy bay có chữ... *"chỉ cần nói..."* xong con gấp mất rồi.
+BBC-016 trung | DUY.nghi@.35 BONG.nghi@-.35 | "Chỉ cần nói..." Nói cái gì? Bọn tớ đoán cả buổi. Tèo đoán là "vừng ơi". Cốm đoán là "làm ơn". Duy lập danh sách bốn trăm hai mươi câu. *Tớ đọc hết danh sách cho thầy nghe, thầy ngủ gật từ câu thứ ba.* ~BAT-087@.4:-7
+ can | BONG.nghi.noi | "Câu ba trăm: *'Dạ em biết rồi ạ.'* ...Không phải. Thầy còn nhăn mặt."
+BBC-015 trung | BO.nghi@.35 BONG.nguong@-.35 | Tối đó bố khen thầy mãi. Bố bảo thầy dạo này da dẻ xanh tươi. Mẹ bảo thầy có vẻ thấp đi. *Bố bảo người giỏi hay khiêm tốn.* Tớ chỉ biết cúi xuống ăn cơm. ~BAT-222@.3:-9
 BBC-323 trung | BONG.hao@-.4 =842@.45,.1*1.0^tinh | Tớ phải biến thầy lại chứ. Tớ mở sách phép, tớ thử bừa. Câu thứ nhất: "Úm ba la, ếch hóa người!" Tớ hô rõ to, tớ chỉ vào thầy. *Phép đi chệch một tí, nó trúng cái sàn.* ~BAT-331@6:-5 ~BAT-347@12:-4
 BBC-343 rong! | N354.vui@.35 TEO.ha@-.65 BONG.ha@-.2 | *Bụp!* Lớp tớ thành cái ao sen. Bàn thành lá sen. Ghế thành ụ bùn. Ba mươi đứa mỗi đứa ngồi trên một cái lá, vở ướt nhẹp. *Thầy thì sướng lắm. Thầy bơi ngửa.* ~BAT-347@.2:-2 !!AO SEN!!!
  can | COM.meu.noi | {COM} Váy của tớ... *có con cá* chui vào này!
  can | DUY.nghi.noi | {DUY} Bài hôm nay là "thủy sinh". *Trực quan thật.*
+ can | TEO.vui.noi | {TEO} Bông ơi, lần sau cậu nhắm vào *quyển vở của tớ* nhé!
 BBC-343 trung | TEO.ha@.0 BONG.hao@-.6 | Không sao. Tớ thử câu thứ hai. Tớ hô chậm hơn, tớ chỉ kỹ hơn. Đúng lúc ấy thì Tèo giơ tay xin ra ngoài. *Phép tưởng Tèo xung phong.* ~BAT-331@8:-5 ~BAT-347@11:-3
 BBC-018 trung! | N356.nguong@.0 | *Bụp!* Tèo thành một cái chậu cây. Đầu Tèo mọc ra hai cái lá non và một bông hoa nhỏ. Tèo nhìn xuống. Tèo không có chân. *Tèo có đất.* ~BAT-347@.2:-3 !!TÈO CÂY!
 BBC-018 trung | N356.meu.noi@.0 | {TEO} Bông ơi... *tớ khát*. Mà uống nước thì đổ vào đâu?
+ can | BONG.nguong.noi | "Đổ vào... *chỗ nào cậu thấy là đất* ấy."
+ can | COM.vui.noi | {COM} Hay là *cắm thêm mấy cái đèn nháy*? Sắp Tết rồi.
+BBC-343 trung | N356.vui@.35 N354.nghi@-.4 | Hôm sau tớ bê Tèo tới lớp, đặt ở bậu cửa. Thầy ếch điểm danh. Tới tên Tèo, cái cây rung rung. Thầy nhìn cái cây rất lâu. *Thầy nhảy tới, thầy tưới cho Tèo nửa lít nước, thầy ghi: có phép.* ~BAT-346@6:-7
+BBC-018 trung | N356.vui@.35 COM.nghi@-.35 | Tèo cây cũng có cái tiện. Tèo không phải chạy bộ. Tèo không phải rửa chân. Có con ong bay tới, Tèo ngồi im cho nó đậu. *Mẹ Tèo bảo hai năm nay mới thấy con trai ngồi yên được mười phút.* ~BAT-222@.3:-9
 BBC-057 trung | N117.nghi@-.4 N356.nguong@.35 | Tớ bê Tèo về nhà Tèo. Bác tổ trưởng đi qua, bác khen cây đẹp. Bác tưới cho một gáo. Bác hỏi mua bao nhiêu. *Cái cây đỏ mặt, cái cây bảo: "Dạ cháu chào bác."* ~BAT-222@.3:-9
  can | N117.ha.noi | {TT} Ối! Cây này *lễ phép* quá!
 BBC-174 trung | N171.vui.noi@0 | {CO} Kính thưa quý vị, trường ta vừa đạt chuẩn "lớp học xanh". Lớp có ao, có sen, có cây cảnh biết nói. Riêng thầy giáo thì *xanh toàn thân*.
+BBC-057 trung | N171.nghi@-.35 N356.vui@.35 | Phóng viên đưa micro cho cái cây. Phóng viên hỏi: "Cảm giác làm cây thế nào?" Tèo cây bảo: "Dạ, mát chân." Phóng viên hỏi có mong ước gì không. *Tèo cây bảo: "Dạ, đừng ai hái hoa trên đầu cháu."* ~BAT-222@.3:-9
 BBC-015 trung | ME.nghi@.35 BONG.nguong@-.35 | Mẹ hỏi sao tớ đi học về mà ướt từ đầu tới chân. Tớ bảo học môn bơi. Mẹ hỏi sao có con nòng nọc trong cặp. *Tớ bảo đấy là bài tập về nhà.* ~BAT-222@.3:-9
 # vd
+ can | ME.nghi.noi | {ME} Thế *ngày mai con học gì* để mẹ còn chuẩn bị? Phao hay cuốc?
 BBC-343 rong | N354.vui@.35 BONG.nghi@-.5 DUY.nghi@-.95 | Duy để ý một chuyện. Từ hôm làm ếch, thầy Nghiêm cười nhiều hẳn. Thầy ngồi trên lá sen phơi bụng. Thầy ngân nga. Thầy không nhìn đồng hồ lần nào. *Duy hỏi: "Hay là thầy không muốn về?"* ~BAT-346@8:-9
  can | DUY.nghi.noi | {DUY} Ếch thì *không phải chấm bài*. Tớ cũng nghĩ ra rồi.
 == ĐỜI ẾCH VUI LẮM
 # rac 41
+BBC-354 rong | N354.vui@.2 | Từ hôm lớp hóa ao, thầy dọn hẳn ra đầm ở. Sáng thầy bơi. Trưa thầy ngủ trên lá sen. Chiều thầy ngồi nghe gió. *Cái cặp của thầy trôi lềnh bềnh, bên trong có năm mươi bài chưa chấm.* ~BAT-346@9:-9
+ can | DUY.ha.noi | {DUY} Trong ấy có *bài của tớ*. Nó đang tập bơi kìa!
 BBC-343 trung | N354.vui@.35 BONG.nguong@-.45 =889@-1.05,-.3*.6 | Tớ mang bài kiểm tra ra ao cho thầy. Thầy đẩy tập bài sang một bên. Thầy đưa cho tớ một con muỗi. *Mời. Hết sức chân thành.* Tớ bảo em cảm ơn thầy, em vừa ăn cơm. ~BAT-346@8:-8
  can | BONG.nghi.noi | "Thầy ơi, thầy *có muốn về làm người* không ạ?"
 BBC-343 trung | N354.nghi.noi@.0 | {CT} Ộp... *ộp*. Ộp ộp ộp.
+ can | BONG.nghi.noi | "Thầy nói *bốn tiếng ộp*. Tớ nhớ rồi! Để tớ về tra!"
 BBC-016 trung | BONG.nghi@-.35 DUY.nghi@.35 =888@.0,.4*.7^tinh | Tớ với Duy tra từ điển tới nửa đêm. Câu ấy có thể là "không". Có thể là "có". Cũng có thể là *"em đã làm bài tập chưa"*. Ba nghĩa, mà nghĩa nào nghe cũng giống thầy. ~BAT-087@.4:-7
  can | BONG.hao.noi | "Tớ biết rồi! Muốn nghe tiếng ếch *thì phải có tai ếch*!"
  can | MIT.nghi.noi | {MIT} Cậu *lại* định làm gì đấy?
+ can | BONG.hao.noi | "Tớ biến thành ếch, tớ hỏi thầy, rồi tớ biến lại! *Nhanh thôi mà!*"
+ can | MIT.nghi.noi | {MIT} Thế cậu biết cách *biến lại* rồi à?
+ can | BONG.vui.noi | "Thì... tới lúc ấy *sẽ biết*!"
 BBC-016 trung! | BONG.hao@0 *164@.0,-.5 | Nơ tớ lóe lên, lóe xong nó lấy tay che mắt. Tớ chỉ vào chính tớ. Tớ hít sâu. Tớ ộp một tiếng. *Bụp!* ~BAT-331@4:-4 ~BAT-347@12:-2 !!ĐỪNG MÀ!
+ can | MIT.ha.noi | {MIT} Bông ơi! *Bông đâu rồi?* Ơ... sao cái nơ nó nhảy?
 BBC-016 rong | N355.ha@.0 | Trần nhà cao vút lên. Cái giường to như quả núi. Tớ nhìn xuống tay tớ. Bốn ngón, xanh lè, có màng. *Tớ định hét lên. Tớ hét được một tiếng ộp.* ~BAT-346@12:-2
 BBC-016 trung | N355.meu.noi@.0 | {MAY} Ộp?! Ơ... tớ nghĩ được mà *tớ không nói được*!
 BBC-014 trung | ME.nghi@.35 N355.nguong@-.3 | Mẹ vào phòng gọi tớ dậy. Mẹ không thấy tớ đâu. Mẹ thấy một con ếch đeo nơ đen, ngồi trên gối tớ. Tớ vẫy tay. Tớ bảo: "Mẹ ơi, con đây!" *Mẹ nghe thấy: "Ộp."* ~BAT-346@11:-6
  can | ME.nghi.noi | {ME} Bi ơi! Con lại *mang ếch vào giường chị* à?
 # buon
-BBC-344 rong toi=.35 | N355.meu@.0 | Mẹ bế tớ ra bờ ao, mẹ thả xuống rất nhẹ. Mẹ còn dặn: "Đi cẩn thận nhé." Rồi mẹ quay vào, mẹ gọi tên tớ khắp nhà. *Tớ trả lời câu nào mẹ cũng không hiểu.* ~BAT-346@4:-8 ~BAT-103@6:-9
-BBC-344 trung toi=.35 | N355.khoc@.0 | Tớ ngồi trên lá sen. Tớ nghĩ tới thầy. Thầy đứng trên bục nói cả tuần nay, nói rất nhiều. *Mà cả lớp không ai hiểu thầy, chỉ gật đầu cho xong.* Chắc thầy cũng thấy thế này. ~BAT-207@.3:-7
+BBC-016 trung | N355.meu.noi@.0 | {MAY} Bình tĩnh nào. Tớ vẫn là Bông. *Bông... phiên bản bỏ túi.*
+BBC-014 trung | %1.hao@.35*1.4 N355.ha@-.35 | Con Mướp đi vào. Mọi hôm nó bé tí. Hôm nay nó to bằng cái ô tô. Nó cúi xuống ngửi tớ. Ria nó quét qua mặt tớ như cái chổi. *Nó liếm tớ một cái, rồi nó nhăn mặt. Nó nhận ra tớ. Nó chê tớ.* ~BAT-215@.3:-6
+BBC-014 trung | BI.nghi@.35 N355.meu@-.3 | Bi chạy vào. Bi nằm bò xuống nhìn tớ. Bi nhìn cái nơ. Bi thì thầm: "Chị Bông à?" Tớ gật lia lịa. Bi chạy đi gọi mẹ: "Mẹ ơi! Ếch này là chị Bông!" *Mẹ bảo: "Ừ, giống thật."* ~BAT-222@.3:-9
+BBC-014 trung | N355.meu.noi@.0 | {MAY} Bi giỏi quá! Nói lại đi Bi! *Nói lại lần nữa đi!*
+BBC-354 rong toi=.35 | N355.meu@.0 | Mẹ bế tớ ra bờ ao, mẹ thả xuống rất nhẹ. Mẹ còn dặn: "Đi cẩn thận nhé." Rồi mẹ quay vào, mẹ gọi tên tớ khắp nhà. *Tớ trả lời câu nào mẹ cũng không hiểu.* ~BAT-346@4:-8 ~BAT-103@6:-9
+BBC-354 trung toi=.35 | N355.meu.noi@.0 | {MAY} Con đây mà. *Con ngay đây mà mẹ.*
+BBC-354 trung toi=.35 | N355.meu.noi@.0 | {MAY} Có con muỗi bay qua. Lưỡi tớ tự thò ra. *Ơ không! Tớ không cố ý!* ...Mà cũng giòn.
+ can | BO.meu.noi | {BO} Bông ơi! *Về ăn cơm con ơi!* Có trứng rán đấy!
+BBC-057 trung toi=.3 | ME.meu@-.35 BO.meu@.35 | Từ dưới ao, tớ thấy đèn pin của bố quét qua quét lại. Bố gọi: "Bông ơi!" Mẹ gọi: "Bông ơi!" Tớ ộp thật to. Bố dừng lại. Bố nghe. *Bố bảo: "Sắp mưa hay sao mà ếch kêu to thế."* ~BAT-346@9:-6
+BBC-354 trung toi=.35 | N355.nghi@.0 | Đêm xuống. Lạnh. Tớ thử biến lại. Tớ hít sâu, tớ ộp một tiếng. Không có gì xảy ra. Tớ ộp hai tiếng. Có tiếng ộp đáp lại, *mà là tiếng vọng*. ~BAT-346@8:-10
+BBC-354 trung toi=.35 | N355.khoc.noi@.0 | {MAY} Trứng rán... *Con ở đây! Để phần con!*
+BBC-354 trung toi=.35 | N355.khoc@.0 | Tớ ngồi trên lá sen. Tớ nghĩ tới thầy. Thầy đứng trên bục nói cả tuần nay, nói rất nhiều. *Mà cả lớp không ai hiểu thầy, chỉ gật đầu cho xong.* Chắc thầy cũng thấy thế này. ~BAT-207@.3:-7
 == HAI CON ẾCH NÓI CHUYỆN
 # nguy 47
-BBC-344 rong! toi=.2 | N355.ha@-.1 %48.vui@.6*1.1 | *Xoạt.* Có cái bóng dài đổ xuống mặt ao. Một bác cò trắng đứng ngay sau lưng tớ. Bác cò nghiêng đầu. Bác cò nhìn tớ như nhìn một món khai vị. *Bác cò rút khăn ăn ra.* ~BAT-333@.2:-4 !!CÒ KÌA!!!
-BBC-344 trung! toi=.2 | N355.ha.noi@.0 | {MAY} Cứu với! *Cứu em với!* Ai cũng được! Ộp!!!
-BBC-344 rong! | N354.gian@.3 N355.ha@-.4 | *Ộp!* Một tiếng ộp to như tiếng trống trường. Thầy Nghiêm từ đâu nhảy tới, đứng chắn trước mặt tớ. Kính lệch một bên. Thầy giơ thước lên. *Bác cò tự dưng nhớ ra mình chưa thuộc bài, bác bay mất.* ~BAT-346@.2:-1 ~BAT-347@8:-7
+BBC-354 rong! toi=.2 | N355.ha@-.1 %48.vui@.6*1.1 | *Xoạt.* Có cái bóng dài đổ xuống mặt ao. Một bác cò trắng đứng ngay sau lưng tớ. Bác cò nghiêng đầu. Bác cò nhìn tớ như nhìn một món khai vị. *Bác cò rút khăn ăn ra.* ~BAT-333@.2:-4 !!CÒ KÌA!!!
+BBC-354 trung! toi=.2 | N355.ha.noi@.0 | {MAY} Cứu với! *Cứu em với!* Ai cũng được! Ộp!!!
+BBC-354 rong! | N354.gian@.3 N355.ha@-.4 | *Ộp!* Một tiếng ộp to như tiếng trống trường. Thầy Nghiêm từ đâu nhảy tới, đứng chắn trước mặt tớ. Kính lệch một bên. Thầy giơ thước lên. *Bác cò tự dưng nhớ ra mình chưa thuộc bài, bác bay mất.* ~BAT-346@.2:-1 ~BAT-347@8:-7
 # giai 47
-BBC-344 trung | N354.nghi.noi@.0 | {CT} Bông. *Giờ này sao em chưa ngủ?*
-BBC-344 trung | N355.ha@-.4 N354.vui@.35 | Tớ há hốc mồm. Tớ hiểu! Tớ hiểu từng chữ một! Mà thầy thì chẳng ngạc nhiên gì cả. Thầy tháo kính, thầy lau vào lá sen. *Thầy bảo: "Thầy đợi có người nghe được từ thứ hai tuần trước."* ~BAT-331@4:-6
-BBC-344 trung | N355.meu.noi@.0 | {MAY} Thầy ơi, thế hôm thầy họp phụ huynh, *thầy nói gì* ạ?
-BBC-344 trung | N354.nghi.noi@.0 | {CT} Thầy nói: *"Có ai hiểu tôi không ạ?"* Ba mươi phút. Mọi người ghi chép kỹ lắm.
-BBC-344 rong | N354.vui@.35 N355.nghi@-.4 *45@0,-.5 | Hai thầy trò ngồi trên hai cái lá. Đom đóm bay lên. Thầy kể làm ếch cũng vui, không ai gọi mình là ông kẹ. Hồi trước cứ thầy bước vào là lớp im bặt. *Thầy bảo: "Có hôm thầy cũng muốn nghe chuyện cười, mà không ai kể."* ~BAT-103@.3:-9
-BBC-344 trung | N355.nguong@.0 | Tớ nhớ ra. Hôm thầy bị biến, tớ hô nhầm là vì tớ đang bắt chước giọng thầy cho cả lớp cười. Thầy đứng ngay ngoài cửa. *Tớ biết. Mà tớ chưa nói câu ấy với thầy.* ~BAT-207@.3:-7
-BBC-344 trung | N355.khoc.noi@.0 | {MAY} Thầy ơi... *em xin lỗi thầy ạ*.
-BBC-344 rong! | &316(0>1)@0,-.2 | Mặt ao sáng lên. Thầy cao dần, cao dần, cà vạt vẫn thắt. Tớ cũng cao dần. Hai thầy trò đứng giữa ao, nước tới đầu gối, đầu đội lá sen. *Thầy nhìn tớ. Thầy bật cười trước.* ~BAT-331@.3:-2 ~BAT-347@5:-3 !!BIẾN LẠI RỒI!
+BBC-354 trung | N354.nghi.noi@.0 | {CT} Bông. *Giờ này sao em chưa ngủ?*
+BBC-354 trung | N355.ha.noi@.0 | {MAY} Ơ? Thầy vừa nói *tiếng người* ạ?
+BBC-354 trung | N354.nghi.noi@.0 | {CT} Không. *Em vừa nghe tiếng ếch.*
+BBC-354 trung | N355.ha@-.4 N354.vui@.35 | Tớ há hốc mồm. Tớ hiểu! Tớ hiểu từng chữ một! Mà thầy thì chẳng ngạc nhiên gì cả. Thầy tháo kính, thầy lau vào lá sen. *Thầy bảo: "Thầy đợi có người nghe được từ thứ hai tuần trước."* ~BAT-331@4:-6
+BBC-354 trung | N355.meu.noi@.0 | {MAY} Thầy ơi, thế hôm thầy họp phụ huynh, *thầy nói gì* ạ?
+BBC-354 trung | N354.nghi.noi@.0 | {CT} Thầy nói: *"Có ai hiểu tôi không ạ?"* Ba mươi phút. Mọi người ghi chép kỹ lắm.
+BBC-354 trung | N355.nguong.noi@.0 | {MAY} Bố em còn khen thầy *nói thấm* ạ.
+BBC-354 rong toi=.35 | N354.vui@.35 N355.nghi@-.4 %45@0,-.7*1.2 | Hai thầy trò ngồi trên hai cái lá. Đom đóm bay lên. Thầy kể làm ếch cũng vui, không ai gọi mình là ông kẹ. Hồi trước cứ thầy bước vào là lớp im bặt. *Thầy bảo: "Có hôm thầy cũng muốn nghe chuyện cười, mà không ai kể."* ~BAT-103@.3:-9
+BBC-354 trung | N355.nghi.noi@.0 | {MAY} Thế sao thầy *không cười* với bọn em ạ?
+BBC-354 trung | N354.nghi.noi@.0 | {CT} Thầy tưởng thầy cười thì *các em hết sợ*. Giờ nghĩ lại, thầy không nhớ sao phải sợ.
+BBC-354 trung | N355.vui.noi@.0 | {MAY} Thầy cũng thích nghe *chuyện con vịt đi dép* ạ?
+BBC-354 trung | N354.vui.noi@.0 | {CT} Thầy đứng ngoài cửa nghe *bốn lần rồi*. Lần nào cũng phải bịt miệng.
+BBC-354 trung | N355.nguong@.0 | Tớ nhớ ra. Hôm thầy bị biến, tớ hô nhầm là vì tớ đang bắt chước giọng thầy cho cả lớp cười. Thầy đứng ngay ngoài cửa. *Tớ biết. Mà tớ chưa nói câu ấy với thầy.* ~BAT-207@.3:-7
+BBC-354 trung | N355.khoc.noi@.0 | {MAY} Thầy ơi... *em xin lỗi thầy ạ*.
+BBC-354 trung | N354.vui@.0 | Thầy im một lúc. Gió thổi, lá sen rung rung. Thầy đặt một ngón tay ếch lên đầu tớ. *"Câu ấy thầy chờ từ hôm thứ hai."* Thầy bảo giọng thầy tớ bắt chước cũng giống lắm, chỉ hơi thiếu tiếng thở dài. ~BAT-103@.3:-9
+BBC-354 trung | N355.vui.noi@.0 | {MAY} "Chỉ cần nói..." À! *Chỉ cần nói lời xin lỗi!* Thế mà em đọc nhầm tới bốn trăm hai mươi câu!
+BBC-354 rong! | &316(0>1)@0,-.2 | Mặt ao sáng lên. Thầy cao dần, cao dần, cà vạt vẫn thắt. Tớ cũng cao dần. Hai thầy trò đứng giữa ao, nước tới đầu gối, đầu đội lá sen. *Thầy nhìn tớ. Thầy bật cười trước.* ~BAT-331@.3:-2 ~BAT-347@5:-3 !!BIẾN LẠI RỒI!
 # ket
 BBC-001 trung | THAY.vui@-.35 N175.vui@.4 | Hôm sau, đầu giờ, thầy gõ thước. Cả lớp im bặt. Thầy hỏi: "Hôm nay ai có chuyện gì vui, kể thầy nghe trước." *Ba mươi cánh tay giơ lên một lượt.* ~BAT-222@.3:-9
  can | THAY.vui.noi | {CT} Từng em một. *Năm phút thôi.* Rồi kiểm tra miệng.
+BBC-343 trung | THAY.vui@.35 TEO.vui@-.35 | Còn cái ao sen thì thầy xin giữ lại một góc cuối lớp. Bạn nào mệt thì ra đấy ngồi năm phút, thả chân xuống nước. *Thầy bảo đấy là chỗ thầy học được nhiều nhất.* ~BAT-222@.3:-9
+BBC-001 trung | THAY.vui@-.35 COM.vui@.35 | Cốm kể chuyện con mèo ngã vào chậu bột. Thầy cười. Cười một cái thì cả lớp giật mình. Cười cái thứ hai thì cả lớp cười theo. *Cô hiệu trưởng đi ngang, cô nhìn lại biển tên lớp.* ~BAT-222@.3:-9
 BBC-001 trung | TEO.vui@.35 BONG.vui@-.35 | Tớ cũng biến Tèo lại được rồi. Tớ ngồi cạnh cái chậu, tớ hỏi Tèo đang chờ câu gì. Tèo bảo: "Chờ cậu *tưới*." Hóa ra ba hôm nay tớ quên. *Tớ xin lỗi, tớ tưới, Tèo ra khỏi chậu.* ~BAT-347@12:-5
+ can | TEO.vui.noi | {TEO} Từ nay *cây nhà ai khát* là tớ biết liền. Nó gọi đấy, tại mình không nghe thôi.
+BBC-015 trung | ME.vui@.35 BONG.vui@-.35 | Tối về, tớ ôm mẹ chặt lắm. Mẹ hỏi có chuyện gì. Tớ bảo: "Mẹ ơi, con nói mẹ có nghe thấy không?" Mẹ bảo có chứ, nói to thế cơ mà. *Tớ nói thêm mấy câu nữa, chẳng để làm gì cả.* ~BAT-103@.3:-9
 BBC-018 trung | BONG.vui@0 | Muốn hiểu ai thì đoán mãi cũng chỉ ra bốn trăm nghĩa. *Thử ngồi ở chỗ của họ một lúc, thì ra đúng một nghĩa.* Mà nghĩa ấy nhiều khi chỉ là: em nghe thầy đi. ~BAT-222@.3:-9
 # lat
 BBC-001 trung | THAY.nghi@0 | Thầy Nghiêm về làm người được một tuần. Mọi thứ y như cũ. Chỉ có điều đang giảng bài, có con ruồi bay qua, *thầy ngừng một giây. Thầy nhìn theo.* ~BAT-207@.3:-7
