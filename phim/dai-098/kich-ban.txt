@@ -1,0 +1,164 @@
+tap: 1098
+khung: ngang
+phim: 98
+ten: Nếu phố nhà mình thành hiện vật bảo tàng
+nhom: Vũ trụ xàm xí
+do: BONG=011
+bia: PHỐ BỊ/ĐÓNG KHUNG
+bia_kieu: vat
+bia_lech: -.16
+bia_gan: 1.02,.6,.6
+bia_canh: 8
+bia_luc: .5
+tieude: Nếu Phố Nhà Mình Thành Hiện Vật Bảo Tàng? | Phim Hoạt Hình 3D Bông Đại Tỷ
+mota: Bông vừa cắt tóc mái xong thì tóc mọc lại như cũ. Bát rửa rồi lại bẩn, bài tập làm rồi lại trắng. Hóa ra cả con phố đã bị Bảo tàng Vũ trụ đóng khung kính để giữ gìn, đổi cái gì cũng trở về chỗ cũ. Vui được ba ngày, rồi Bi nhận ra mình không cao thêm nữa. Số liệu: tóc người mọc khoảng hơn 1 cm mỗi tháng (MedlinePlus). UNESCO: gìn giữ di sản sống không có nghĩa là đóng băng nó.
+tukhoa: bảo tàng vũ trụ, phố cổ, giữ gìn, di sản, không lớn lên, gia đình, hài hước, phim hoạt hình 3D
+ghim: Nếu mỗi năm phố nhà bạn chỉ được chụp một tấm ảnh, bạn muốn ai đứng ở giữa? 📷
+# mo
+BBC-018 trung | ME.vui@-.35 BONG.vui@.35 | Chiều thứ Bảy, mẹ cắt tóc mái cho tớ ở ngoài sân. Mẹ cắt khéo lắm. Xoẹt một cái, gọn gàng, mát cả trán. Tớ soi gương. *Xinh.* ~BAT-222@.3:-8
+BBC-018 trung! | BONG.ha@0 | Tớ chớp mắt một cái. *Bụp!* Tóc mái mọc lại y như cũ. Không ngắn đi một sợi. ~BAT-299@2.5:-3 !!BỤP!
+ can | ME.ha.noi | {ME} Ơ! Mẹ cắt *lần thứ tư* rồi đấy nhé!
+ can | BONG.nghi.noi | "Hay là tóc con nó... *không đồng ý*?"
+BBC-057 rong! | N332.vui@0 | Rồi trên trời vang lên một giọng nói ngọt ngào. Tớ ngẩng lên. Sau lớp mây là một tấm kính. Sau tấm kính là *ba cái mặt to đùng*, đang ngó xuống. ~BAT-331@.3:-6 ~BAT-325@6:-7
+ can | N332.vui.noi | {NHI} Mẹ ơi! Mẹ ơi! *Con hiện vật kia nó nhìn con!*
+ can | N331.vui.noi | {CT} Xin quý khách *không gõ vào kính* ạ. Hiện vật giật mình đấy ạ.
+BBC-314 rong | N331.vui@.7 BONG.ha@-.5 | Bạn đọc kỹ cái biển ở dưới kia giúp tớ. "*Phố Bông, Việt Nam*". Vâng. Phố nhà tớ. Đang nằm trong tủ kính. ~BAT-207@8:-9
+==! NẾU PHỐ NHÀ MÌNH THÀNH HIỆN VẬT BẢO TÀNG
+# vd
+BBC-313 trung | BONG.nghi.noi@-.35 =825@.5,.0*1.1^tinh | [[tuong:Nếu cả một con phố bị đóng khung để giữ gìn]] Bảo tàng Vũ trụ giữ đủ thứ. Một hành tinh cũ. Một cái đuôi sao chổi. Và từ thứ Hai tuần trước, có thêm *một con phố còn nguyên người ở*. ~BAT-087@.4:-7
+BBC-018 trung | DUY.vui.noi@.35 | [[so:Hơn 1 cm mỗi tháng/Tóc người mọc trung bình/Nguồn: MedlinePlus]] Bình thường tóc mình mọc chừng *hơn một xăng ti mét mỗi tháng*. Tóc Bông vừa mọc năm xăng ti mét trong một giây. Tớ đo rồi. ~BAT-087@.4:-7
+ can | BONG.vui.noi | "Mẹ tớ bảo: *thế thì tốn kéo*."
+BBC-057 trung | &295(0>1)@0,-.2 | [[luat:Đổi cái gì, nó cũng trở lại như cũ/Đã vào khung thì không ai lớn, không ai già/Khách được ngắm, không được chạm]] Luật của tủ kính thế này. Sơn lại tường, tường bay về màu cũ. Cắt cây, cây mọc lại. *Hôm nào cũng là hôm ấy.* ~BAT-087@.4:-7
+ can | TEO.nghi.noi | {TEO} Thế nếu tớ *ngã một cái*, tớ có tự đứng lên không?
+ can | DUY.nghi.noi | {DUY} Có. Xong rồi cậu *ngã lại*.
+== HIỆN VẬT SỐ MỘT
+# rac 36
+BBC-057 trung | N331.vui.noi@-.35 N117.vui@.4 | Chuyện là hôm thứ Hai, có một ông mặt xanh, đeo nơ vàng, tới gõ cửa từng nhà. Ông xưng là giám đốc bảo tàng. Ông khen phố mình đẹp, *đẹp nhất dải Ngân Hà*. ~BAT-222@.3:-9
+ can | N331.vui.noi | {CT} Chúng tôi chỉ xin một việc nhỏ. Cho phép chúng tôi *giữ gìn nguyên vẹn*.
+ can | N117.vui.noi | {TT} Giữ gìn à? Có mất tiền không? Không à? *Thế thì giữ đi!*
+ can | N42.vui.noi | {CO} Giữ hộ em cái dáng này với! *Em vừa giảm được hai cân!*
+BBC-057 rong | N42.vui@-.8 N22.vui@-.1 N43.vui@.6 | Cả phố giơ tay đồng ý. Ai mà chẳng thích được giữ gìn. Bác bán phở còn chải lại tóc. Rồi trên trời hạ xuống một cái nắp kính, nhẹ như *úp lồng bàn*. ~BAT-326@8:-4
+ can | N22.nghi.noi | {BO} Hay nhỉ. *Hết cả ruồi.*
+BBC-014 trung | N331.vui@-.35 BONG.hao@.35 =846@.0,.6*.7^tinh | Ông giám đốc đi dán nhãn. Món đầu tiên ông chọn là cái nơ phép trên đầu tớ. Nó đang nhấp nháy. "*Hiện vật số một!*" Tớ ưỡn ngực. Tớ số một! ~BAT-331@6:-6
+BBC-014 trung | ONG.nghi.noi@0 | Ông nội thì được dán ở ngay trán. "Hiện vật số tám. Ông nội đang ngủ gật." Ông cãi: ông có ngủ đâu, *ông nhắm mắt nghe thời sự*. ~BAT-044@2:-6
+BBC-015 trung | BA.nghi.noi@-.35 =826@.45,.1*1.2 | Bà nội đang nhặt rau thì bị dán vào vai một cái thẻ: "Hiện vật số bảy. Bà nội đang nhặt rau. *Chất liệu: thật*." Bà đọc xong, bà hỏi rau thì có số không. ~BAT-044@2:-6
+ can | BA.vui.noi | {BA} Bà bảy mươi rồi mới được *làm từ đồ thật*!
+BBC-057 trung | BONG.vui@-.35 TEO.vui.noi@.35 | Ba ngày đầu thì sướng. Tớ ăn kem, kem ăn hết lại đầy. Tèo đánh rơi cái bát, bát vỡ tan, rồi nó *tự nhặt mình lên*. ~BAT-331@7:-6
+ can | TEO.vui.noi | {TEO} Tớ tiêu năm nghìn, sáng ra ví lại có năm nghìn! *Tớ giàu rồi! Giàu đúng năm nghìn!*
+BBC-126 trung | N40.vui.noi@0 | Bác xe ôm chạy cả ngày không hết xăng. Bác chở khách một vòng quanh phố, rồi khách lại *bay về chỗ đứng đợi*. Khách hỏi: "Bác ơi, bao giờ thì đi?" ~BAT-034@2:-7
+ can | N40.nghi.noi | {ONG} Đi rồi đấy chứ! *Đi về rồi đấy!*
+BBC-015 trung | BI.vui.noi@0 | Bi thì mê nhất cái tủ lạnh. Trong ấy có đúng một hộp sữa chua. Bi ăn. Hộp sữa chua quay lại. Bi ăn. Tới hộp thứ chín thì Bi ôm bụng, nhìn hộp thứ mười, *van nó đừng quay lại nữa*. ~BAT-331@8:-6
+BBC-015 trung | ME.khoc.Rửa_bát@-.3 BO.nguong@.5 | Nhưng rồi mẹ rửa bát. Rửa xong, úp lên giá, quay đi. Quay lại, *bát bẩn nguyên*. Bẩn đúng những hạt cơm ấy. Mẹ rửa cái chồng bát ấy ba mươi hai lần. ~BAT-101@.3:-5
+ can | ME.khoc.noi | {ME} Bảo tàng gì mà không giữ cái bát *lúc nó sạch*!
+BBC-004 trung | N20.nghi.noi@0 | Bác bảo vệ trường thì quét sân. Quét sạch lá bàng, dựa chổi vào tường, uống ngụm trà. Quay ra: lá nằm nguyên. Bác nhìn cái chổi, bác hỏi nó: "*Mày có quét không đấy?*" ~BAT-101@1:-6
+BBC-001 trung | BONG.khoc@-.35 MIT.meu@.35 | Còn tớ thì làm bài tập toán. Hai trang. Mỏi cả tay. Sáng ra giở vở: *trắng tinh*. Tớ làm lại. Sáng sau lại trắng. Đấy là lúc tớ bắt đầu nghi ngờ hạnh phúc. ~BAT-191@2:-6
+ can | MIT.meu.noi | {MIT} Tớ học thuộc bảng cửu chương *bảy lần* rồi. Sáng nào cũng quên từ hai nhân hai.
+== HÔM NÀO CŨNG LÀ HÔM ẤY
+# rac 38
+BBC-057 trung | N22.meu.noi@-.35 N43.nghi@.35 | Bác bán phở thì nấu mãi một nồi nước dùng. Ngon thì vẫn ngon. Nhưng bác bảo bác vừa nghĩ ra công thức mới, *sáng nào ngủ dậy cũng quên*. ~BAT-207@9:-9
+ can | N22.nghi.noi | {BO} Hình như... có *hồi*. Hay là *quế* nhỉ? Thôi mai nhớ sau.
+BBC-057 trung | TEO.meu.noi@0 | Tèo có cái răng sữa lung lay. Hôm ấy ăn mía, răng rụng! Tèo mừng quá, chạy đi khoe. Chạy tới đầu ngõ thì cái răng nhảy tót về chỗ cũ, *lung lay tiếp*. ~BAT-299@9:-5
+ can | TEO.khoc.noi | {TEO} Nó rụng *mười chín lần* rồi! Lần nào cũng đau như lần đầu!
+BBC-017@-1.5,0,1.5 trung | N42.khoc.noi@-.35 =394@.4,.0*1.3^noi | Khổ nhất là chị văn phòng đầu ngõ. Chị vừa sinh em bé được một ngày. Bé khóc suốt đêm đầu tiên. Mà hôm nào thì cũng là... *đêm đầu tiên*. ~BAT-207@11:-9
+ can | N42.khoc.noi | {CO} Con em một ngày tuổi. *Đã bốn mươi ngày nay.*
+BBC-057 trung | N51.gian@-.35 BO.nghi.noi@.4 | Mái nhà tớ dột một chỗ. Bố trèo lên vá. Vá xong, nó dột lại *đúng cái chỗ ấy*, đúng số giọt ấy. Bố bảo bây giờ bố thuộc tên từng giọt rồi. ~BAT-061@3:-6 ~BAT-061@5:-6
+ can | BO.meu.noi | {BO} Con không hiểu đâu. Bố muốn *cái dột mới*.
+BBC-018 trung | BONG.meu@-.35 COM.nghi.noi@.35 | Cốm trồng một hạt đậu trong cốc. Cốm tưới, Cốm hát cho nó nghe. Nó nảy được đúng một cái mầm bé xíu. Sáng ra, *nó lại là hạt đậu*. ~BAT-207@9:-9
+ can | COM.meu.noi | {COM} Tớ hát cho nó *một bài, bốn mươi lần* rồi. Chắc nó thuộc.
+BBC-014 trung | BA.nghi.noi@-.35 ONG.vui@.35 | Bà nội thì soi gương, khen: "Lạ nhỉ, tôi *không già đi tí nào*." Ông nội bảo thế thì tốt quá. Bà nghĩ một lúc, bà bảo: "Nhưng mà cháu cũng có lớn đâu ông." ~BAT-207@11:-9
+BBC-014 trung | BI.vui.noi@-.1 =384@.5,.0*.95 BONG.vui@-.7 | Tháng nào Bi cũng đứng vào thước. Bi thiếu đúng một xăng ti mét nữa là được chơi cái cầu trượt xoắn ở công viên. Bi kiễng chân, bố gõ đầu: "*Không ăn gian!*" ~BAT-222@.3:-9
+ can | BI.hao.noi | {BI} Tháng sau em *đủ* cho mà xem! Em ăn hai bát rồi!
+BBC-014 trung | BI.nghi@-.1 =384@.5,.0*.95 BO.nghi@-.7 | Tháng sau, Bi đứng vào thước. Bố gạch một vạch bút chì. Vạch mới *nằm đè lên vạch cũ*. Bố dụi mắt. Bố gạch lại. Vẫn thế. ~BAT-191@3:-6 ~BAT-207@8:-9
+ can | BI.nghi.noi | {BI} Chắc tại hôm nay em *cắt móng chân*.
+# vd
+BBC-057 trung | N132.vui.noi@-.3 BONG.vui@.35 | Bà cụ ở số nhà mười hai thì ngày nào cũng ra cửa đứng. Bà đợi con trai đi làm xa. Con trai bà hẹn *cuối tháng này về*. ~BAT-222@.3:-9
+ can | N132.vui.noi | {BA} Nó thích ăn bánh đúc. Bà làm sẵn rồi. *Tháng này dài thế nhỉ.*
+ can | BONG.nguong | Tớ không biết trả lời bà thế nào. Tháng này đúng là dài. Tháng này *không có ngày cuối*. ~BAT-207@.3:-9
+ can | N132.nghi.noi | {BA} Hay là nó *lạc đường* hả cháu?
+== VÉ GIÁ MỘT NỤ CƯỜI
+# rac 36
+BBC-174 rong | N332.vui@.4 N99.nghi@-1.0 | Rồi khách vũ trụ đổ về. Xe buýt sao băng đỗ kín trời. Vé vào cửa giá *một nụ cười*. Có ông khách đi cả nhà mười hai người, cười mỏi cả hàm mới đủ vé. ~BAT-325@.3:-7
+BBC-174 trung | =830@-.5,.1*1.1 N332.vui@.6 | Họ chụp ảnh cái cột điện nghiêng. Họ chụp ảnh đôi dép tổ ong. Họ xếp hàng ba tiếng để được xem anh sinh viên *ăn mì úp nắp*. ~BAT-048@3:-6
+ can | N332.vui.noi | {NHI} Ôi! Nó úp quyển sách lên bát mì kìa! *Tập tính đẹp quá!*
+ can | N43.nguong.noi | {TT} Cho em... *cho em ăn riêng* được không ạ?
+BBC-057 trung | BI.ha@0 =143@.5,.6*1.0^noi | Có em bé vũ trụ còn thả bim bim qua khe kính. Miếng bim bim to bằng cái chăn, rơi đúng đầu Bi. Loa kêu: "*Xin đừng cho hiện vật ăn!*" Bi thì đã ăn hết nửa. ~BAT-299@6:-4
+ can | BI.vui.noi | {BI} Em *thích* làm hiện vật!
+BBC-315 rong | N333.gian@0 | Phố bên cạnh thì tức. Họ kéo sang tận bảo tàng để kiện: "Phố chúng tôi cũng có cột điện nghiêng! *Nghiêng hơn!* Sao không ai đóng khung chúng tôi?" ~BAT-230@6:-6
+ can | N333.gian.noi | {TT} Chúng tôi đứng im từ sáng rồi đây này! *Trông có cổ không?*
+ can | N331.nghi.noi | {CT} Dạ... trông có *mỏi* ạ.
+ can | N333.gian.noi | {TT} Thế thì chụp nhanh lên! *Muỗi đốt tôi rồi!*
+BBC-174 trung | BONG:177.hao.noi@-.35 N332.vui@.6 | Bảo tàng cần người hướng dẫn. Mà ai rành phố này bằng tớ? Ông giám đốc đưa tớ cái mũ xanh, lá cờ đỏ, và một cái loa. *Một cái loa.* Bạn biết tớ với loa rồi đấy. ~BAT-065@12:-6
+BBC-057 trung | BONG:177.hao.Gọi_loa_tay.noi@-.4 N43.nguong@.4 | "Mời quý khách nhìn bên phải! Đây là *anh sinh viên*. Loài này hoạt động về đêm, sống bằng mì, cuối tháng thì gọi điện về cho mẹ." ~BAT-222@.3:-9
+BBC-015 trung | BONG:177.hao.noi@-.5 BO.nguong@.35 | "Đây là *ông bố*. Ông bố đang tìm cái điều khiển. Mời quý khách giữ trật tự. Cái điều khiển ông ấy đang ngồi lên. *Đừng ai nhắc ạ.*" ~BAT-073@12:-5
+ can | BO.nghi.noi | {BO} Bông này. Bố nghe thấy hết đấy nhé. *Mà nó ở đâu thật hả con?*
+BBC-018 trung | BONG:177.hao.noi@-.4 ME.gian@.4 | "Còn đây là *bà mẹ*. Bà mẹ có thể gọi tên con từ khoảng cách ba trăm mét. Quý khách nào yếu tim xin lùi lại." Mẹ hít một hơi. Khách lùi thật. ~BAT-073@14:-6
+BBC-174 rong | BONG:177.vui@0 N332.vui@1.0 N99.vui@-1.2 | Khách vỗ tay. Khách xin chữ ký. Người ta in hình tớ lên cốc, lên áo, lên cả quạt giấy. Đi đâu cũng nghe: "*Hướng dẫn viên Bông kìa!*" Tớ thấy phố mình chưa bao giờ đẹp thế. ~BAT-072@.4:-5
+ can | TEO.nghi.noi | {TEO} Bông ơi, tan làm chưa? *Đi đá bóng không?*
+ can | BONG:177.hao.noi | "Suỵt! Hiện vật *không được gọi tên hướng dẫn viên*!"
+BBC-315 trung | N171.vui.noi@-.4 BONG:177.hao@.35 | Cô phóng viên phỏng vấn tớ: "Bí quyết nào khiến phố mình trăm phần trăm nguyên vẹn?" Tớ vuốt mũ, tớ đáp: "*Dạ, chúng cháu không làm gì cả ạ.*" ~BAT-065@11:-6
+BBC-057 trung | BONG:177.vui.noi@-.4 N132.meu@.4 | Tới số nhà mười hai, tớ giơ lá cờ lên. "Còn đây là hiện vật cảm động nhất. Bà cụ này đứng ở cửa suốt. Hiện vật này có tên là: *Chờ*." Khách ồ lên. Có người chấm nước mắt. ~BAT-219@13:-7
+ can | N132.vui.noi | {BA} Các bác đi đường... có gặp *con trai tôi* không ạ?
+ can | BONG:177.nguong.noi | "Dạ mời quý khách... *mời quý khách đi tiếp ạ*."
+BBC-313 trung | N331.vui.noi@-.4 BONG:177.hao@.35 =828@.0,.1*.8 | Hết mùa, ông giám đốc mời tớ lên văn phòng. Ông đặt trước mặt tớ một tờ hợp đồng. "Gia hạn thêm *một trăm năm*. Cháu sẽ làm Hướng Dẫn Viên Trưởng. Loa to gấp đôi." ~BAT-044@6:-6
+ can | COM.nghi.noi | {COM} Bông! Cậu *hỏi cả phố* chưa đã?
+ can | BONG:177.hao.noi | "Ai mà chẳng thích được giữ gìn! *Tớ ký hộ!*"
+BBC-313 trung | =828@0,.1*1.3 | Tớ ký. Ký to, có đuôi. Ở dưới còn một dòng chữ nhỏ. Tớ không đọc. *Dòng chữ nhỏ thì bao giờ chẳng chán.* ~BAT-191@1:-5 ~BAT-331@7:-5
+== MỘT TRĂM NĂM
+# buon
+BBC-014 trung | BI.meu@-.1 =384@.5,.0*.95 BONG:063.nghi@-.7 | Tối ấy tớ về, thấy Bi đứng một mình cạnh cái thước. Trên tường, chỗ bố gạch vạch bút chì, có một vệt *đen sì*. Tớ tưởng Bi vẽ bậy. ~BAT-207@.3:-8
+ can | BI.meu.noi | {BI} Không phải đâu chị. Hôm nào em cũng gạch. *Chín mươi vạch đấy.* Vạch nào cũng nằm đúng một chỗ.
+ can | BI.meu.noi | {BI} Chị ơi, hay là tại em *ăn chưa đủ*? Từ mai em ăn cả hành nhé?
+BBC-014 trung | BI.khoc.noi@.3 BONG:063.ha@-.35 | "Chị ơi, một trăm năm là bao nhiêu tháng?" Tớ bảo là một nghìn hai trăm tháng. Bi gật gật, rồi hỏi rất nhỏ: "*Thế bao giờ thì em được chơi cầu trượt?*" ~BAT-207@.3:-8
+ can | BONG:063.khoc | Tớ không nói được. Tớ là chị nó. Tớ vừa ký một tờ giấy bắt nó *năm tuổi thêm một trăm năm nữa*. ~BAT-061@2:-9
+BBC-057 trung Đêm_đèn_đường | N132.meu@-.35 N46.khoc@.45 | Tớ chạy ra ngõ. Số nhà mười hai vẫn sáng đèn. Bà cụ vẫn đứng. Và bên kia tấm kính, có một chú xách cái túi, *áp hai bàn tay lên kính*. ~BAT-207@.3:-8
+ can | N46.khoc.noi | {BO} Cháu ơi! Chú về rồi! *Chú về từ hôm thứ Ba!* Người ta bảo chú là... vật lạ, không được vào.
+ can | N132.nghi.noi | {BA} Ngoài kia có ai gõ kính ấy nhỉ. *Mắt bà kém, bà không nhìn ra.*
+BBC-057 trung Đêm_đèn_đường | BONG:063.khoc.Ngồi_bệt_ôm_gối@0 | Tớ ngồi thụp xuống. Tớ đã đứng đúng chỗ này, cầm loa, chỉ vào bà, và *thu tiền bằng nụ cười*. ~BAT-207@.3:-8
+ can | BONG:063.khoc.noi | "Phố đẹp thế này. *Mà chẳng ai trong ấy về nhà được cả.*"
+# nguy 47
+BBC-014 trung! | BONG:063.gian@-.3 =828@.4,.1*.9 | Tớ xé hợp đồng! Xé đôi, xé tư, xé vụn. *Bụp!* Nó lành lại. Tớ gập, tớ vò, tớ nhúng nước. Nó lại phẳng phiu, thơm mùi giấy mới. Đổi cái gì cũng trở lại như cũ mà. ~BAT-044@.5:-3 ~BAT-299@5:-3 !!XOẸT!
+ can | TEO.nghi.noi | {TEO} Để tớ ăn nó! *Nhoàm!* ... Ơ. Nó lại ở trên bàn rồi.
+BBC-014 trung | DUY.nghi.noi@.35 BONG:063.meu@-.35 | Duy cầm tờ giấy lên, tháo kính ra lau, rồi đọc từ đầu tới cuối. Đọc cả dòng chữ nhỏ. Đọc xong, Duy ngẩng đầu lên, *mắt sáng như đèn pin*. ~BAT-207@10:-9
+ can | DUY.vui.noi | {DUY} Bông! Dòng cuối ghi: "Giá thuê: *mỗi năm một ảnh*."
+ can | BONG:063.nghi.noi | "Thì sao? Họ có trả ảnh nào đâu."
+ can | MIT.vui.noi | {MIT} Khoan... tớ hiểu rồi! Tớ hiểu rồi mà *sáng mai tớ lại quên* mất!
+ can | DUY.vui.noi | {DUY} Họ không trả được! Trong tủ kính *làm gì có năm sau* mà chụp!
+BBC-313 trung! | BONG:063.hao.noi@-.35 N331.ha@.35 | Tớ lao lên văn phòng bảo tàng. Tớ không cầm loa. Tớ xòe tờ giấy ra: "Bác ơi! *Cháu tới đòi tiền thuê nhà!* Ảnh năm nay đâu ạ?" ~BAT-160@.2:-6
+ can | N331.nghi.noi | {CT} Năm nay thì... thì giống hệt năm ngoái. *Hôm nay cũng là hôm ấy mà cháu.*
+ can | BONG:063.nghi.noi | "Thế thì có phải là một năm đâu ạ."
+BBC-314 trung | N331.nghi@.35 BONG:063.noi.nghi@-.4 | Tớ kéo ông ra trước tủ kính. Tớ hỏi: trên biển bác ghi phố này *đang sống*. Bác có chắc không? Em bé khóc đúng một tiếng khóc. Em cháu chín mươi vạch một chỗ. ~BAT-207@.3:-9
+ can | BONG:063.khoc.noi | "Bác giữ được cái phố rồi. Nhưng bác *làm rơi mất ngày mai* của nó."
+BBC-313 trung | N331.meu@0 | Ông giám đốc đứng im rất lâu. Rồi ông sờ lên ngực áo mình. Ở đấy cũng có một cái thẻ, cũ lắm, chữ đã mờ: "Giám đốc. *Hiện vật số không.*" ~BAT-207@.3:-8
+ can | N331.meu.noi | {CT} Bác... bác làm ở đây ba nghìn năm. *Bác chưa được ăn sinh nhật lần nào.*
+ can | BONG:063.meu.noi | "Bác có muốn... *thêm một tuổi* không ạ?"
+ can | N331.khoc.noi | {CT} Có... có được *bánh kem* không cháu?
+# giai 47
+BBC-314 rong! | N331.vui@.6 BONG:063.vui@-.5 | Ông lấy chùm chìa khóa ra. Tay ông run run. Ông bảo: hợp đồng là hợp đồng. Muốn có ảnh năm sau, thì phải *có năm sau đã*. Tách! Khóa mở. ~BAT-048@9:-3 ~BAT-326@10:-4 !!TÁCH!
+BBC-057 trung | &296(0>1)@0,-.2 | Tấm kính nhấc lên. *Gió thổi vào phố.* Bạn không biết đâu, cả phố đứng ngẩn ra vì một cơn gió. Lá rụng, mà rụng thật. Rụng rồi nằm yên ở dưới đất. ~BAT-028@1:-6 ~BAT-326@3:-6
+BBC-057 trung! | TEO.vui.noi@0 | Răng Tèo rụng lần thứ hai mươi. Tèo bịt mồm đợi. Một giây. Hai giây. Mười giây. *Nó không về nữa!* Tèo khóc òa lên vì sướng. ~BAT-065@8:-4
+ can | ME.vui.noi | {ME} Bát sạch! *Bát sạch thật rồi các con ơi!* Đừng ai ăn gì hết nhé!
+BBC-017@-1.5,0,1.5 trung | N42.vui@-.35 =394@.4,.0*1.3 | Em bé đầu ngõ nín khóc. Nó mở mắt ra. Nó nhìn mẹ. Rồi nó cười, cái cười đầu tiên, *ở ngày thứ hai của đời nó*. ~BAT-226@7:-7
+ can | N42.khoc.noi | {CO} Nó cười! *Mà nó cũng vừa tè rồi! Tè mới các bác ơi!*
+BBC-018 trung | COM.vui.noi@-.35 BONG:063.vui@.35 | Hạt đậu của Cốm thì chẳng nói chẳng rằng, đẩy đất lên, thò ra một cái mầm. Hôm sau hai lá. Hôm sau nữa ba lá. Cốm bảo chắc nó *nghe hát mãi cũng ngại*. ~BAT-331@6:-7
+BBC-057 trung | N132.khoc.Ôm_nhau@-.25 N46.khoc@.25 | Còn ở số nhà mười hai, chú xách túi bước qua cái chỗ từng là tấm kính. Bà cụ nheo mắt nhìn. Bà hỏi: "Con đấy à?" Rồi bà bảo: "*Bánh đúc nguội rồi. Để mẹ hâm.*" ~BAT-226@9:-6
+ can | N46.khoc.noi | {BO} Mẹ... *mẹ có già đi tí nào không đấy?*
+ can | N132.vui.noi | {BA} Có! *Vừa mới!* Vui quá nên già đi một tí!
+# ket
+BBC-057 rong | N331.vui@-1.0 =831@-.55,.0*1.1 BONG.vui@.1 BI.vui@.5 ME.vui@.9 BO.vui@1.3 | Từ đó, mỗi năm một lần, ông giám đốc xuống phố, dựng cái máy ảnh to như cái tủ. Cả phố ra đứng. Một, hai, ba, *cười!* Tách một cái. Rồi ai về việc nấy. ~BAT-048@11:-4
+ can | N117.gian.noi | {TT} Anh sinh viên! *Bỏ bát mì xuống!* Cả năm có một tấm!
+BBC-313 trung | =829@0,.1*1.3 | Tủ kính trống. Thay vào đó là một quyển album. Mỗi trang là một năm. Có trang phố thêm một người. Có trang thiếu đi một người. *Nhưng trang nào cũng có tên.* ~BAT-222@.3:-9
+BBC-315 trung | N333.vui.noi@0 | Phố bên cạnh cũng được một quyển. Trang đầu tiên của họ hơi buồn cười: cả phố đứng im phăng phắc, *trông rất cổ*. Trang thứ hai thì đỡ rồi. ~BAT-073@8:-6
+ can | N333.vui.noi | {TT} Trang ba chúng tôi *cười hở lợi* rồi nhé!
+BBC-014 trung | DUY.vui.noi@.35 BONG.vui@-.35 | Duy kể: tổ chức UNESCO cũng nói vậy đấy. Gìn giữ những thứ đang sống thì *không có nghĩa là đóng băng nó*. ~BAT-222@.3:-9
+BBC-057 trung | BO.hao.noi@0 | Mái nhà tớ thì bố vá xong. Khô ráo được ba tuần. Tuần thứ tư, nó dột ra một chỗ khác. Bố mừng quá, gọi cả nhà ra xem: "*Dột mới! Dột mới các con ơi!*" ~BAT-061@6:-7
+BBC-030 trung | BI.vui.noi@0 | Còn Bi thì bốn tháng sau cao thêm hai phân. Nó ra công viên, leo lên cái cầu trượt xoắn. Trượt xuống, chạy lên. Trượt xuống, chạy lên. *Bốn mươi mốt lần.* ~BAT-073@9:-6
+ can | BI.hao.noi | {BI} Chị ơi! Lần nào cũng *khác nhau* chị ạ!
+ can | BO.long.noi | {BO} Từ từ thôi con! *Mai lại chơi! Có ngày mai rồi mà!*
+ can | BONG.vui | Tớ nhìn cái vạch bút chì mới trên tường. Nó nằm cao hơn cái vệt đen kia hai phân. Tớ nghĩ: giữ gìn không phải là bắt nó đứng yên. *Giữ gìn là để nó còn đi tiếp.* ~BAT-222@.3:-9
+# lat
+BBC-014 trung | N331.vui.noi@0 | À, ông giám đốc cũng có sinh nhật đầu tiên. Sáng hôm sau ông gọi điện, giọng run lên vì mừng: "Bông ơi! *Bác có một nếp nhăn rồi!*" ~BAT-065@9:-5
+BBC-018 trung | ME.vui@-.35 BONG.vui@.35 | Rồi tới chiều thứ Bảy, mẹ lại cắt tóc mái cho tớ. Xoẹt. Ừm. Lần này... mẹ hắt hơi. *Nó hơi lệch.* Không sao! Tớ nhắm mắt, đợi nó mọc lại. ~BAT-222@.3:-9 !!XOẸT!
+ can | ME.nguong.noi | {ME} Con ơi... *nó không mọc lại nữa đâu*.
+BBC-018 trung! | BONG.khoc.Vò_đầu_bứt_tóc@-.4 N331.vui@.5 =831@.95,.0*.8 | "Bác giám đốc ơi! *Cho cháu vào lại tủ kính đúng ba tháng được không ạ?*" Ông giám đốc cười hiền lắm. Ông bảo hôm nay là ngày chụp ảnh năm nay. *Tách!* ~BAT-048@11:-3
+# chao
+BBC-018 trung | BONG.nguong.noi@0 | [[ket:XEM TIẾP PHIM NÀY NHA!]] Tối nay bạn thử mở ảnh năm ngoái của nhà mình ra xem đã khác những gì nhé. Bông Đại Tỷ đây. Tóc tớ thì *hai tháng nữa mới bằng*. ~BAT-219@.3:-6 +7s
