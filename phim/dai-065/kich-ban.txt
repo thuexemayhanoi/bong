@@ -1,0 +1,144 @@
+tap: 1065
+khung: ngang
+phim: 65
+ten: Ngày cả phố không ai mất gì
+nhom: Phố xá kỳ quặc
+do: BONG=118
+bia: MỌI THỨ/BAY VỀ
+bia_kieu: vat
+bia_lech: -.14
+bia_canh: 1
+bia_luc: .55
+tieude: Mọi Thứ Từng Mất Bỗng Bay Về | Phim Hoạt Hình 3D Bông Đại Tỷ
+mota: Chiếc dép Bông làm mất từ lớp Hai bỗng rơi bộp xuống giữa mâm cơm. Rồi chìa khóa, ô, bút bi, răng sữa của cả phố bay về với chủ. Ai cũng mừng, cho tới khi bài kiểm tra hai điểm và những lời hứa bị quên cũng tìm được đường về. Bông gọi to thêm chút nữa để tìm một món quà của bà ngoại, và bầu trời kín đặc đồ thất lạc.
+tukhoa: đồ thất lạc, mất đồ, bà ngoại, vòng chỉ đỏ, phim gia đình cảm động, hoạt hình hài, phim hoạt hình 3D, kỷ niệm
+ghim: Nếu một món đồ đã mất được bay về với bạn, bạn muốn đó là món gì? Kể Bông nghe với! 🩴
+# mo
+BBC-014 trung! | N225.gian@0,.15^roi =089@0,.35*1.5 BONG.ha.giat@-.75,-.2 BO.ha.giat@.8,-.2 | *Bộp!* Một chiếc dép rơi trúng giữa bát canh cua. Cả nhà tớ ướt sũng. Chiếc dép bé tí, màu hồng, dính một cọng rau, *đang trừng mắt nhìn tớ*. ~BAT-031@.1 ~BAT-061@.3
+ can | N225.gian.noi | {NHI} *Sáu năm!* Cậu biết tớ nằm dưới cống sáu năm không hả? Cậu bảo cậu chạy đi mua que kem *rồi quay lại ngay*!
+ can | BONG.nguong | À. Dép lớp Hai của tớ. Tớ định xin lỗi thì trên mái nhà có tiếng lộp bộp. Rồi lộp bộp to hơn. *Có rất nhiều thứ đang về.* ~BAT-258@3:-5
+BBC-211 rong! | BONG.ha.Ngước_trời_chỉ_trỏ@-.3 COM.ha.Ngước_trời_chỉ_trỏ@.4 *113 | Ô. Chìa khóa. Bút bi. Tất. Cả bầu trời đầy *những thứ người ta từng đánh mất*. ~BAT-258@.2 !!BAY VỀ KÌA!
+==! NGÀY CẢ PHỐ KHÔNG AI MẤT GÌ
+# vd
+BBC-016 trung | BONG.roi.Cúi_nhặt@-.2 =028@.6,-.1*1.2 =067@-.9,-.3*1.1 | Thú thật, chuyện này là *tại tớ*. Sáng hôm ấy bà ngoại sắp lên chơi. Tớ lục tung cả phòng, tìm mãi không thấy cái vòng chỉ đỏ bà tết cho tớ năm ngoái. ~BAT-044@3:-6
+ can | BONG.so | Cái vòng bà ngồi tết *ba buổi tối*. Mắt bà kém, tết sai lại gỡ. Bà đeo vào tay tớ, dặn: "Giữ hộ bà nhé." Mà tớ thì... *làm mất rồi*.
+ trung | BI.suy.noi.nghieng@.35 BONG.Vò_đầu_bứt_tóc@-.4 | {BI} Chị cứ tìm ở *chỗ cuối cùng* chị để ấy.
+ can | BONG.gian | Nếu tớ biết chỗ cuối cùng là chỗ nào thì tớ *tìm làm gì nữa*! Người ta cứ khuyên câu ấy từ thời có đồ đạc tới giờ, mà chưa ai thấy nó có lý.
+BBC-141 trung | N140.Ngủ_gật@.45 BONG.Đi_rón_rén@-.35 =277@.05,.4*1.4 | Đầu ngõ có tiệm sửa đũa thần. Ông thợ đang ngủ trưa. Trên bàn có một hộp đũa hỏng, dán giấy: *Hỏng rồi. Đừng đụng. Nói thật đấy.* ~BAT-205@.4:-7
+ trung | BONG.Mắt_đảo_tìm_cớ@0 | Tớ chỉ mượn *một* cái. Tớ hứa trả. Tớ vẫy nhẹ, nói rất lễ phép: "Đũa ơi, cái gì tớ làm mất thì gọi nó về giúp tớ." ~BAT-039@8
+ trung! | BONG.ha.giat@0 *165@0,.2 | Đũa kêu xịt một cái, bốc khói, rồi hét to gấp mười: "*CÁI GÌ MẤT THÌ VỀ ĐI!*" Nó quên mất chữ "tớ". Thế là nó gọi hộ *cả phố*. ~BAT-193@.3 ~BAT-331@2.5
+== CHIẾC DÉP LỚP HAI
+# vd 33
+BBC-023 rong | N117.ha@-.8 N22.cuoi.gio@-.2,-.2 COM.cuoi@.35 =643@.9,.0*1.5 | [[luat:Đồ mất thì bay về với chủ/Mất càng lâu bay càng nhanh/Không trả lại được]] Lúc đầu thì vui như Tết! Hai trăm cái chìa khóa bay thành đàn, lượn một vòng, rồi *chui tọt vào đúng túi*. ~BAT-223@.2:-9 ~BAT-258@4:-7
+ trung | N117.cuoi.Đếm_ngón_tay@0 =642@.75,-.3*1.4 | Rồi tới đàn ô. Bác tổ trưởng nhận về *mười bảy cái*. Bác ngẩn ra: "Hóa ra mình không bị trộm. Mình bị *đãng trí*." ~BAT-154@.3:-6
+BBC-018 trung | BO.cuoi.vo@.35 =025@-.45,.2/.5*1.6^lo =025@-.05,.35/.8*1.3^lo | Bố tớ có bốn mươi bảy chiếc tất lẻ. Hôm nay bốn mươi bảy chiếc kia bay về. Chúng nó nhận ra nhau, ôm nhau quay vòng. Bố chủ trì luôn *đám cưới tập thể cho tất*. ~BAT-072@8:-4
+BBC-019 trung! | BA.so.Dang_tay_che_chắn@-.35 ONG.so.che@.4 | Nhà bà nội thì phải nằm rạp xuống sàn. Vì bà làm mất *ba trăm cái kim khâu*. Và chúng nó cũng về. Về rất đúng giờ. Về *theo đội hình*. ~BAT-028@6 ~BAT-029@7
+BBC-001 trung | TEO.ha@-.35 DUY.Đếm_ngón_tay@.45 =004@.05,.3*2 | Tới lượt bút bi. Tèo đang ngồi thì bút rơi xuống bàn như mưa. Một trăm. Hai trăm. *Hai trăm mười bốn* cái. Từ hồi lớp Một. ~BAT-056@2 ~BAT-056@3 ~BAT-056@4
+ trung | DUY.nghi.noi@.4 TEO.nguong@-.4 | {DUY} Có một trăm chín mươi cái là *của tớ*. Cậu mượn.
+ trung | TEO.nguong.noi@-.4 DUY.gian@.4 | {TEO} Thì tớ có làm mất đâu! Tớ... *để chỗ khác* thôi!
+BBC-018 trung | BI.cuoi.gio@-.3 =644@.4,.1*1.5 | Bi thì nhận lại răng sữa. Bốn cái, bay về cười nhăn nhở. Rồi *răng sữa của bố*. Rồi răng sữa của *ông nội*, bảy mươi năm mới gặp lại chủ, vẫn còn dính tí kẹo lạc. ~BAT-023@2 ~BAT-024@4
+ trung | ONG.ha.gio@-.35 BI.ha@.35 | {ONG} Ơ, cái răng này ông ném *lên mái nhà* cơ mà! Cả cái mái nhà ấy cũng dỡ từ năm ông hai mươi rồi!
+BBC-066 trung | HT.nguong@.35^mao N65.Đơ_cứng@-.4 =143@0,.3/.4*1.3 | Chị thu tiền điện thì nhận lại một gói bim bim ăn dở, từ *chuyến tham quan năm lớp Năm*. Chị nếm thử. Chị bảo vẫn giòn. Không ai dám hỏi thêm. ~BAT-161@5:-5
+BBC-030 trung | MIT.ha.Ngước_trời_chỉ_trỏ@-.2 =403@.45,-.2/1.5*1.1^lo | Mít đang ngồi ở công viên thì có một quả bóng bay hình con cá, xẹp một nửa, từ trên mây lững thững đi xuống. Dây buộc vẫn còn *thắt nơ*. ~BAT-017@.2:-8
+ can | MIT.long.noi | {MIT} Mày về rồi à? Tao cứ tưởng mày *thích bầu trời hơn* tao.
+BBC-014 trung | %1@-.35*1.6^tinh =645@.45,.0*1.6 ME.Vò_đầu_bứt_tóc@1.1,-.2 | Mèo Mướp nằm giữa nhà. Từ gầm tủ, gầm giường, gầm cả hàng xóm, *hai trăm cuộn len* lăn về, xếp hàng trước mặt nó. Mướp nhìn. Mướp ngáp. Mướp đẩy một cuộn *xuống lại gầm tủ*. ~BAT-043@3:-4 ~BAT-080@10
+BBC-073 trung! | HT.ha.giat@0^mao *42@0,.2 | Nhưng cảm động nhất là thầy hiệu trưởng. Thầy đang đứng dưới sân thì *tóc bay về*. Từng sợi. Tám mươi nghìn sợi. Không hiểu sao sợi nào cũng *đòi đứng chính giữa*. ~BAT-147@6
+ can | HT.khoc^mao | Thầy sờ lên đầu. Thầy khóc. Thầy bảo: "*Các em cứ ra chơi đi. Hôm nay thầy cho ra chơi tới chiều.*" ~BAT-067@7:-4
+BBC-007 trung | COM.cuoi.keo@-.4 HT.vui.ngoi@.3^mao =021@.95,.0*1.2 | Giờ ra chơi, học sinh xếp hàng xin *tết tóc cho thầy*. Chiều ấy thầy vào họp hội đồng với hai cái bím và một cái nơ hồng. Không ai dám hỏi. Ai cũng khen gọn. ~BAT-073@8:-4
+# vd 47
+BBC-001 trung | THAY.nghi.viet@.35 TEO.so@-.4 | Thầy Nghiêm dạy lớp tớ hai năm, hai năm ấy thầy mất rất nhiều thứ. Đang chấm bài Tèo, tự nhiên thầy khựng lại. Có gì đó đậu xuống vai thầy, ấm ấm. *Sự kiên nhẫn.* ~BAT-331@11:-6
+ can | THAY.vui.nghieng | Thầy nhìn bài Tèo thêm lần nữa. Thầy mỉm cười. Thầy nói một câu làm cả lớp nổi da gà: "*Không sao. Mình làm lại nhé.*" ~BAT-225@8:-5
+BBC-170 trung | N117.Ngái_ngủ.nghieng@0 | Bác tổ trưởng mất ngủ ba năm nay, ai cũng biết. Ba giờ chiều, *giấc ngủ của bác bay về*. Trông nó mềm mềm, giống cái chăn. Nó đậu lên vai bác. ~BAT-306@6:-9
+ trung | N117.Ngủ_gật@0 | {TT} A lô, a lô... bà con ch... *khò...* ~BAT-205@2.5
+ can | BONG.cuoi | Bác ngủ luôn trên loa phường. Cả phố nghe bác ngáy hai tiếng đồng hồ. *Không ai nỡ tắt loa.* ~BAT-205@.4:-5
+BBC-023 trung | N30.chan.ngoi@.35 N171.vui.Cầm_micro_kể_chuyện@-.4 | Người duy nhất không vui là chú giao hàng. Đồ tự tìm tới tận nhà, *không cần địa chỉ, không cần phí ship*. Chú ngồi xuống vỉa hè, được cô phóng viên phỏng vấn cho đỡ buồn.
+BBC-015 trung | ME.nguong.nghieng@.35 BO.nguong@-.4 =055@0,.4*1.4 | Còn mẹ tớ nhận lại một thứ lạ lắm. Một cái túi nhỏ, kêu tích tắc. Mở ra, bên trong là *ba nghìn tiếng đồng hồ*. Thời gian mẹ mất để... đứng chờ bố. ~BAT-160@4:-6
+ can | ME.long | Mẹ cầm cái túi, không biết làm gì. Rồi mẹ ngồi xuống ghế. Pha một tách trà. *Uống từ từ.* Tớ chưa thấy mẹ uống trà nóng bao giờ. ~BAT-078@4:-5
+== THỨ KHÔNG MUỐN GẶP LẠI
+# rac
+BBC-014 trung | BONG.hao.Khoanh_tay_hờn_dỗi@0 | Cả ngày hôm ấy, cả phố mở cửa sổ, *đứng chờ đồ về*. Tớ cũng chờ. Vòng chỉ đỏ của tớ chưa thấy đâu. Nhưng có một thứ khác đang bay tới. Trắng trắng. Mỏng mỏng. *Quen quen.* ~BAT-034@11
+ trung! | BONG.Đơ_cứng@-.4 ME.vui@.4 =086@0,.3/.6*1.4^lo | Bài kiểm tra Toán. *Hai điểm.* Bài tớ gấp thuyền thả xuống sông hồi tháng Ba. Nó về, còn ướt, có cả rong. Và nó *đậu đúng vào tay mẹ*. ~BAT-058@6 ~BAT-061@8
+ can | ME.gian.noi | {ME} *"Con quên không mang bài về."* Hôm ấy con nói với mẹ thế, đúng không Bông?
+ trung | BONG.nguong@-.4 %1@.35*1.5^tinh =224@.0,.4*1.2 | Chưa hết. Mảnh bình hoa vỡ tớ chôn sau vườn cũng về, *tự ghép lại*, đứng giữa bàn. Mèo Mướp nhìn bình hoa, nhìn tớ. Vụ ấy nó bị phạt nhịn cá *hai ngày*. ~BAT-120@3:-4
+ trung | BO.nghi.gio@-.35 ME.Mắt_đảo_tìm_cớ@.4 =026@0,.35/.7*1.8^lo | Mẹ đang mắng tớ thì một cái áo hoa màu cam chín, tay phồng như cái đèn lồng, đáp xuống đầu mẹ. Áo bố tặng mẹ *hồi mới cưới*. ~BAT-198@4:-5
+ can | BO.nghi.noi | {BO} Ơ. Em bảo cái áo ấy bị *gió cuốn ra biển* cơ mà?
+ can | ME.nguong | Mẹ im. Mẹ hết mắng tớ luôn. Trong nhà tớ, hôm ấy là lần đầu tiên *hai người cùng phe*.
+BBC-023 trung! | N117.ha@-.8,-.3 TEO.so.Che_miệng_cười@-.3 COM.so@.25 BO.so@.8 | Khắp phố bắt đầu có tiếng kêu. Vì không phải thứ gì mất đi cũng là *vô tình*. Có những thứ người ta mất... *rất có kế hoạch*. ~BAT-225@.3:-5
+BBC-001 trung | COM.khoc.che@.35 TEO.cuoi@-.4 =142@0,.35*1.5 | Cuốn nhật ký lớp Bốn của Cốm bay về, tự mở ra, *tự đọc to* trang mười hai: "Hôm nay bạn Tèo cho mình nửa cái bánh. Lớn lên mình sẽ cưới bạn ấy." ~BAT-179@4
+ trung! | TEO.Đơ_cứng@-.4 COM.khoc.Quay_lưng_bỏ_đi@.4 | Tèo đang cười thì hóa đá. Cốm bảo: "*Đấy là vì cái bánh!* Nhân đậu xanh! Tớ thích đậu xanh thôi!" ~BAT-066@2 ~BAT-073@8:-4
+BBC-014 trung | BO.so.lui@-.35 N226.meu.gio@.35 | Rồi tới những *lời hứa*. Lời hứa bị quên thì nhỏ xíu, áo rách, mắt to. Một đứa kéo ống quần bố tớ: ~BAT-068@4:-7
+ can | N226.meu.noi | {NHI} Chú hứa *Chủ nhật này đi thả diều*. Chủ nhật ấy là bốn năm trước. Cháu vẫn cầm dây đây ạ.
+ trung | BO.Hối_lỗi_cụp_mắt.ngoi@-.35 N226.nguong@.35 | Bố ngồi thụp xuống. Bố đếm. Đứng sau đứa ấy còn *ba mươi mốt đứa nữa*, xếp hàng ra tới tận cổng. Có đứa cầm cả cái cần câu. ~BAT-066@7
+BBC-039 rong | N34.khoc@.35 N181.nguong@-.4 N170.so@1,-.2 =569@-1.05,-.3*1.3 | Trên hội đồng thành phố còn khổ hơn. Lời hứa của các bác ấy bay về, *phải mượn thêm hai cái sân vận động* mới đủ chỗ đứng. ~BAT-219@.3:-7
+# buon
+BBC-019 trung | ONG.nghieng.nghi@-.2 =146@.45,.1*1.5 | Nhà ông bà nội thì khác. Cái đài cũ hỏng từ lâu, tự nhiên rè rè. Rồi trong đài có một giọng hát. *Giọng con trai, trẻ lắm.* ~BAT-143@3:-3 ~BAT-259@6
+ trung | BA.ha@.4 ONG.Đơ_cứng@-.35 | Bà nội đang nhặt rau, làm rơi cả rổ. Bà nói: "Ông ơi. *Giọng ông đấy.*" ~BAT-259@.3:-5
+ can | ONG.Ngẩn_ngơ_thương_nhớ | Ông nội hồi trẻ hát ở đội văn nghệ. Năm ông ba mươi, ốm một trận, khỏi rồi thì không hát được nữa. Ông chưa bao giờ kể. *Ông chỉ bảo: ông không thích hát.*
+ trung | ONG.Rưng_rưng_cố_nén.noi@-.35 BA.khoc@.4 | {ONG} Tôi tưởng... *nó bỏ tôi rồi* cơ đấy.
+ can | BONG.long | Hôm ấy tớ thấy, có những thứ mất đi mà người ta không dám nói là mình tiếc. Tớ cầm cái đũa hỏng, tớ thấy mình *vừa làm được việc tốt*. ~BAT-259@.4:-6
+== GỌI TO THÊM CHÚT NỮA
+# nghi
+BBC-016 toi=.2 trung | BONG.Bực_mà_nhịn.hong@0 | Chỉ có một thứ vẫn chưa về. *Vòng chỉ đỏ của bà.* Tớ chờ tới tối. Tớ kiểm tra cả hòm thư, cả ống khói. Chín giờ sáng mai là xe của bà tới bến.
+ can | BONG.suy | Dép sáu năm còn về được. Răng bảy mươi năm còn về được. Hay là cái vòng ở *xa quá*, nó không nghe thấy? ~BAT-057@7
+BBC-021 toi=.3 trung | BONG.Đắc_ý_nhếch_mép.gio@0 *165@0,.3 | Nửa đêm, tớ trèo lên ban công, giơ đũa thật cao: "Đũa ơi! *Gọi to thêm chút nữa!* Gọi xa thêm chút nữa! Gọi tất cả!" ~BAT-103@.2:-8 ~BAT-331@7
+ trung! | BONG.ha.giat@0 | Đũa run lên bần bật. Nó hít một hơi. Rồi nó hét to tới mức *vỡ luôn làm đôi*. ~BAT-193@3 ~BAT-120@5:-3 +.6s
+# nguy
+BBC-211 rong! | BONG.ha@0 =646@0,-1.2/1.9*3^tinh | Sáng hôm sau, trời *không sáng*. Tớ mở cửa sổ. Trên đầu thành phố treo một quả cầu khổng lồ. Toàn đồ là đồ. Nó *che mất Mặt Trời*. ~BAT-258@.2 !!TRỜI TỐI RỒI!
+BBC-213 rong | N172.ha@0 BONG.so@1.1 =057@-1.2,-.2*1.2 | Đồ mất của cả thành phố! Của cả nước! Vali từ sân bay! Bóng từ sân vận động! Một con thuyền! *Một cái cầu thang*, không rõ ai làm mất kiểu gì! ~BAT-258@.3:-4
+BBC-018 toi=.45 trung | %9@-.4*1.5^tinh ONG.roi@.35 | Gà tưởng còn đêm, ngủ tiếp. Hoa hướng dương không biết quay về đâu, *quay vòng vòng* tới chóng mặt. Ông nội giơ tay xem đồng hồ, rồi giơ tay soi đèn mới thấy cái đồng hồ. ~BAT-084@4:-6
+ trung | N117.Choáng_váng_mắt_xoáy@-.4 N22.so@.4 =067@0,.3*1.4 | Phố ngập tới đầu gối. Rồi ngập tới bụng. Ai cũng có lại tất cả những gì mình từng mất. Và *không ai còn chỗ để đứng*. ~BAT-146@4:-5
+BBC-212 trung | N224.chan.noi@0 | {CO} Kho đồ thất lạc của tôi bây giờ *trống trơn*. Hai mươi năm tôi mong có ngày này. Thế mà buồn cười thật. Sao chẳng ai trông *vui* cả?
+BBC-213 trung! | BO:140.so.che@-.35 ME:140.so@.35 | Quả cầu trên trời kêu rắc một cái. Rơi xuống cái tủ lạnh. Rồi một cái *xe đạp ba bánh*. Bố mẹ tớ đội nồi lên đầu mà đi. ~BAT-032@3 ~BAT-033@5
+ can | BONG.khoc | Tớ nhìn hai nửa cái đũa. Tớ chỉ muốn tìm một cái vòng bé tí. Mà bây giờ *cả thành phố sắp bị đè bẹp* bởi những thứ người ta đã quên từ lâu. ~BAT-037@7
+== BÀ NGOẠI TỚI
+# ket 44
+BBC-086 toi=.25 trung | N223.vui.vay@.35 BONG.khoc.chay@-.4 | Giữa lúc ấy, xe khách tới bến. Bà ngoại bước xuống, một tay xách làn, một tay che đầu. Bà nhìn trời, nhìn phố, rồi bà nói: "*Ôi giời, bừa thế này thì ai quét?*" ~BAT-109@.2:-8
+ trung | BONG.khoc.noi@-.4 N223.nghieng@.35 | "Bà ơi, cháu xin lỗi," tớ òa lên. "Cháu làm mất cái vòng của bà rồi. Cháu gọi nó mãi mà *nó không về*."
+ trung | N223.vui.noi@.35 BONG.khoc@-.4 | {BAN} *Cái Lan* đấy à? Sao gầy thế con? Đã ăn cơm chưa?
+ can | BONG.Rưng_rưng_cố_nén | Lan là tên *mẹ tớ*. Tớ nuốt nước mắt, nói: "Cháu ăn rồi ạ. Bà ơi, cái vòng chỉ đỏ bà cho cháu..."
+ can | N223.vui.noi | {BAN} Vòng nào hả con?
+ can | BONG.Rưng_rưng_cố_nén | Dạo này bà hay quên. Mẹ đã dặn tớ trước rồi. Bà quên tắt bếp. Quên đường ra chợ. Có hôm bà *quên cả tên con mèo* bà nuôi mười năm. ~BAT-207@2:-4
+BBC-086 trung! | N223.ha@.35 BONG.ha@-.4 =641@0,.3/.9*1.5^lo | Rồi từ trên trời, có một thứ rất nhẹ bay xuống. Không phải của tớ. Nó đậu vào *tay bà ngoại*. Một lá thư cũ. Nét chữ của bà. ~BAT-161@4:-4
+ trung | N223.Đọc_thư_run_tay@.35 BONG.nghieng@-.4 | Bà không nhớ mình viết bao giờ. Bà giơ ra xa, đọc từng chữ một: ~BAT-044@1:-6
+ can | N223.Đọc_thư_run_tay.noi | {BAN} "Gửi cái Bông. Nếu có ngày bà *quên mất tên con*, thì con đừng buồn. Con chỉ cần ngồi xuống cạnh bà, rồi... nói lại từ đầu."
+ trung | BONG.khoc.Ôm_nhau@-.2 N223@.2 | Tớ ngồi xuống cạnh bà. Tớ nói: "Cháu là Bông. Cháu mười ba tuổi. Cháu *hay làm mất đồ* lắm." Bà cười: "Ừ, thế thì *giống bà*." ~BAT-331@10:-5
+# giai
+BBC-213 toi=.3 trung | N223.vui.dua@.35 MIT.khoc@-.4 =049@0,.2/.5*1.1 | Trên đường về, một bé gái đứng khóc giữa đống đồ, đầu ướt nhẹp. Bà ngoại nhặt một cái ô vô chủ, xòe ra, *đặt vào tay nó*: "Cho con này."
+ trung! | MIT.ha@-.35 N223.vui@.35 *5@-.35,.2 | Và chuyện lạ xảy ra. Cái ô đang giãy đành đạch đòi bay, bỗng *nằm im*. Ngoan như con mèo. Nó không tìm chủ cũ nữa. *Nó có chủ mới rồi.* ~BAT-331@1 ~BAT-226@7:-6
+ can | BONG.ha | Tớ đứng sững. Đồ *mất* thì bay về. Nhưng đồ *tặng*... thì ở lại! ~BAT-057@4 !!TẶNG ĐI!
+BBC-034 rong! | BONG.gio.hao@0 =647@.65,.1*1.4 N22.ha@-.8,-.2 COM.long@1.15,-.2 | Tớ trèo lên nóc cái tủ lạnh vừa rơi, hét to: "Bà con ơi! Cái gì mình không dùng nữa thì *tặng cho người cần nó*! Tặng đi thì nó mới chịu nằm yên!" ~BAT-219@.2:-8
+ trung | N117.vui.dua@-.35 N30.cuoi.gio@.4 =642@.95,-.4*1.2 | Bác tổ trưởng, vừa ngủ dậy, tặng mười sáu cái ô cho các chú giao hàng. Bác giữ lại *một cái*. "Để còn có cái mà quên," bác bảo.
+BBC-019 trung | BA.vui.dua@-.35 N85.vui@.4 | Bà nội đem ba trăm cái kim tặng cô thợ may đầu phố. Lần đầu tiên sau bốn mươi năm, cả nhà nội được *ngồi xuống ghế mà không phải kiểm tra trước*.
+BBC-117 trung | %1@-.45*1.4^tinh N115.cuoi@.4 =223@0,.3*1.3 | Mèo Mướp cũng tặng. Nó đẩy từng cuộn len ra hẻm cho hội mèo hoang nằm. Nó giữ lại đúng một cuộn. Rồi nó đẩy cuộn ấy *xuống gầm tủ*. Cho đúng chỗ. ~BAT-080@9
+BBC-022 trung | N172.cuoi.vay@0 =109@1.3,-.4*.7 | Khu tập thể hỏng cầu thang nửa năm nay thì được tặng *cái cầu thang*. Lắp vào vừa khít, chỉ hơi lạ là nó có thảm đỏ. Chắc của ông vua nào đấy. ~BAT-032@6
+BBC-001 trung | TEO.nguong.dua@-.4 DUY.nghi@.4 =004@0,.35*1.8 | Tèo trả Duy một trăm chín mươi cái bút. Duy đếm đủ, rồi đưa lại cho Tèo một cái: "Này. Cái này tớ *tặng*. *Đừng làm mất.*"
+BBC-029 trung | HT.vui.gio@.35 N92.cuoi@-.4 | Thầy hiệu trưởng ra tiệm tóc, tặng cả mái tóc cho mấy bạn nhỏ đang ốm ở bệnh viện. Thầy giữ lại *đúng một sợi*. Vẫn là cái sợi ngày xưa. ~BAT-145@7:-8
+ can | HT.hao | Thầy bảo: "Nó về để thầy *chào một tiếng* cho tử tế thôi."
+BBC-172 trung Gió_giật_mạnh | BO.cuoi.Thả_diều@-.35 BI.cuoi.nhao@.4 N226.cuoi.nhao@.95,-.2 | Bố tớ xin nghỉ làm cả tuần. Ba mươi hai lời hứa, bố dắt từng đứa đi. Thả diều. Câu cá. Xem voi. Mỗi lời hứa được giữ thì *lớn phổng lên*, rồi vẫy tay tan vào nắng. ~BAT-222@.2:-7 ~BAT-281@1:-6
+BBC-015 trung | ME.vui.dua@.35 BO.ha@-.4 =055@0,.4*1.3 | Còn mẹ, mẹ mở cái túi ba nghìn tiếng, đếm ra một tiếng, *đặt vào tay bố*. Mẹ bảo: "Này. Đi dạo với em."
+ can | BO.Xúc_động_mím_môi | Bố nhìn cái tiếng đồng hồ bé tí trong tay mình. Bố bảo món này quý quá, *bố không dám tới muộn nữa*. ~BAT-160@4:-8
+BBC-019 trung | ONG.long.Cầm_micro_kể_chuyện@-.35 BA.Xúc_động_mím_môi@.4 =146@.0,-.4*1.2 | Ông nội hát suốt một buổi chiều cho bà nghe. Hết buổi, ông tặng giọng hát ấy cho *cái đài phường*. Từ đó, sáng nào cả phố cũng được một chàng trai hai mươi tuổi gọi dậy. ~BAT-259@.3
+BBC-171 trung | N222.Xúc_động_mím_môi@-.3 =298@.5,.1*1.4 | Con thuyền trên trời thì tự tìm ra bến sông. Ông lái đò già đứng đó, sờ tay lên mạn thuyền. Có một cái tên khắc bằng dao, *đã mờ*. ~BAT-220@.3:-8
+ can | N222.vui.noi | {ONG} Tên bà nhà tôi đấy. Lũ cuốn nó đi năm tôi hai mươi. Bà ấy cứ bảo: *rồi nó khắc về*. Ừ. Nó về rồi bà ạ.
+BBC-168 trung | N170.nguong.noi.gio@.35 N226.vui@-.4 | {CT} Tôi cũng có một lời hứa bay về. Tôi hứa vá cái *ổ gà* trước cổng chợ, từ hồi tôi còn ít tóc bạc. Vá rồi! Hôm nay vá luôn! Ai còn ổ gà nào nữa không?
+BBC-213 rong Nắng_vàng_sau_mưa | N172.cuoi.vo@0 BONG.cuoi.nhao@1.1 MIT.cuoi.nhao@-1.1 *36 | Mỗi món được tặng là quả cầu trên trời bớt đi một mảng. Một mảng. Một mảng nữa. Rồi *nắng rọi xuống*. ~BAT-226@.3 ~BAT-242@5:-5 !!NẮNG KÌA!
+== CÁI VÒNG CHỈ ĐỎ
+# buon 45
+BBC-023 trung | BONG.nguong.nghieng@-.35 N225.nghi@.35 | Chỉ còn chiếc dép lớp Hai, ngồi khoanh tay trên bậc cửa. Tớ hỏi nó có muốn làm dép của ai khác không. Nó bảo: "*Tùy. Miễn người ấy đừng có hứa mua kem.*" ~BAT-034@11
+ trung | MIT.cuoi.gio@.35 BONG.vui@-.4 =025@0,.2*1.2 | Tớ đem tặng Mít. Mít xỏ thử. *Vừa như in.* Mít nhảy lò cò vòng quanh sân, giơ tay lên trời reo. Và tớ thấy... trên cổ tay Mít. *Một sợi chỉ đỏ.* ~BAT-066@10
+ can | BONG.Đơ_cứng | Ba nút thắt. Một nút bị lệch. *Vòng của bà.*
+ trung | MIT.nguong.noi@.35 BONG.ha@-.4 | {MIT} Chị *cho em* mà! Hôm em ngã, em khóc to lắm. Chị tháo ra đeo cho em, chị bảo: *"Của bà chị đấy, đeo vào là hết đau."* Chị quên rồi ạ?
+ can | BONG.Rưng_rưng_cố_nén | Tớ quên thật. Hèn gì nó không về. Tớ gọi khản cả giọng, gọi vỡ cả đũa thần. Mà nó *đâu có mất*. ~BAT-331@6:-4
+ trung | N223.vui.Xoa_đầu@-.25 BONG@.25 | {BAN} Bà đưa cho con, thì là của con. Con đưa cho em, thì là của em. *Thế là nó đi đúng đường rồi đấy.*
+# ket
+BBC-061 trung | N223.vui.Đếm_ngón_tay@-.3 BONG.vui.nghieng@.35 =223@0,.4*1.2 | Chiều ấy bà ngồi ngoài hiên, tết một cái vòng mới. Mắt bà kém, tết sai lại gỡ. Thỉnh thoảng bà ngẩng lên hỏi: "Cháu tên gì ấy nhỉ?" ~BAT-105@.3:-9
+ can | BONG.cuoi | Và tớ ngồi sát vào bà, *nói lại từ đầu*. Cháu là Bông. Cháu mười ba tuổi. Cháu hay làm mất đồ lắm. Lần nào bà cũng cười, *như mới nghe lần đầu*.
+ trung | BI.vui.noi@.35 N223.long@-.35 | {BI} Cháu là Bi! Cháu bảy tuổi! Cháu thích khủng long, và cháu vừa làm mất... à không, *cháu vừa tặng* cái răng cho bà ạ!
+ rong | ME.vui.ngoi@-.8 N223.cuoi@-.2 BI.vui@.25 BONG.vui@.65,-.3 BO.vui.ngoi@1.05 | Rồi mẹ cũng ngồi xuống: "Con là Lan. Con gái mẹ." Bố ngồi xuống. Cả nhà ngồi thành một vòng, lần lượt *giới thiệu lại từ đầu*, vui như ngày đầu tiên đi học.
+BBC-061 rong Hoàng_hôn_cam | N223.vui@-.3 BONG.vui@.2 MIT.vui@.7 | Tớ không sợ mất nữa. Có những thứ mất đi vì mình không giữ. Nhưng cũng *có thứ mất đi, là để được trao lại*. ~BAT-331@8:-6
+# lat
+BBC-141 trung | N140.gian.hong@.4 BONG.nguong.dua@-.4 =277@0,.4*1.3 | Hôm sau tớ đem hai nửa cái đũa sang trả, xin lỗi ông thợ. Ông thợ gãi đầu: "Lạ nhỉ. Ông cũng vừa nhận lại một thứ, *mất năm mươi năm rồi*."
+ can | N140.cuoi.noi | {ONG} *Kính.* Hóa ra từ hồi trẻ tới giờ ông sửa đũa toàn *sửa mò*. ~BAT-073@4:-2 +.8s
+BBC-016 trung | N225.gian.hong@.3 BONG.nguong@-.4 | À, còn chiếc dép *bên kia* ấy hả? Nó có mất đâu. Nó ở dưới gầm tủ nhà tớ. Suốt sáu năm. *Ngày nào nó cũng nhìn ra cửa.* ~BAT-066@8
+# chao
+BBC-016 trung | BONG.cuoi.vay | [[ket:XEM TIẾP PHIM NÀY NHA!]] Hôm nay bạn thử tặng một món mình không dùng nữa cho người đang cần nhé. Và nếu trong nhà có ai hay quên, thì ngồi xuống, *nói lại từ đầu* cho họ nghe. Bông chào bạn! +7s
