@@ -1,0 +1,165 @@
+tap: 1051
+khung: ngang
+phim: 51
+ten: Nếu đồ đạc trong nhà đòi tiền thuê
+nhom: Nhà Bông
+do: BONG=012
+bia: NỢ/CÁI GỐI
+bia_kieu: vat
+bia_lech: -.14
+bia_gan: 1.02,.6,.6
+bia_canh: 18
+bia_luc: .5
+tieude: Nếu Đồ Đạc Trong Nhà Đòi Tiền Thuê? | Phim Hoạt Hình 3D Bông Đại Tỷ
+mota: Nửa đêm Bông mở tủ lạnh, tủ lạnh in ra tờ hóa đơn dài hai mét. Mở xem: một nghìn. Đứng nhìn mà không lấy gì: năm nghìn. Từ hôm ấy ghế đẩu đòi nợ hai mươi lăm năm, gối ôm tính phí chảy dãi, bút chì đòi tiền ở trường. Bông in hóa đơn ngược bắt đồ vật trả lại, và cả nhà đồ vật đình công. Số liệu: con người dành khoảng một phần ba thời gian để ngủ (NINDS, Viện Y tế Quốc gia Mỹ).
+tukhoa: đồ vật biết nói, hóa đơn, tủ lạnh, ghế của ông, gối ôm, biết ơn, gia đình, hài hước, phim hoạt hình 3D
+ghim: Món đồ nào trong nhà bạn làm việc chăm nhất mà chưa ai cảm ơn? 🪑
+# mo
+BBC-015 trung Đêm_đèn_đường | BONG:039.Đi_rón_rén@0 | Mười hai giờ đêm. Tớ rón rén xuống bếp. Tớ không đói. Tớ chỉ muốn mở tủ lạnh ra, *đứng nhìn một lúc*. Bạn cũng làm thế, đúng không? ~BAT-222@.3:-9
+BBC-015 trung! Đêm_đèn_đường | N177.vui@.4 BONG:039.ha@-.4 | *Cạch cạch cạch cạch!* Từ khe tủ, một tờ giấy tuôn ra. Tuôn mãi. Tuôn qua chân tớ, tuôn ra tận cửa. *Dài hai mét.* ~BAT-229@.2:-3 !!CẠCH CẠCH!
+ can | N177.vui.noi | {MAY} Kính gửi quý khách. Mở tủ: *một nghìn*.
+ can | N177.nghi.noi | {MAY} Đứng nhìn, không lấy gì: *năm nghìn*.
+ can | N177.vui.noi | {MAY} Đóng lại, rồi mở ra xem *có gì mới không*: mười nghìn.
+ can | BONG:039.nguong.noi | "Nhưng... nhưng đấy là *tủ lạnh nhà tớ* mà!"
+ can | N177.vui.noi | {MAY} Dạ vâng. Quý khách trả *tiền mặt hay chuyển khoản* ạ?
+ can | BONG:039.nguong.noi | "Cho tớ... *ghi sổ* được không?"
+==! NẾU ĐỒ ĐẠC TRONG NHÀ ĐÒI TIỀN THUÊ
+# vd
+BBC-014 trung | BONG.vui.noi@-.35 =555@.5,.0*1.1^tinh | [[tuong:Nếu mỗi lần dùng một món đồ là phải trả tiền thuê]] Mình ngồi lên ghế, mình nằm lên gối, mình mở cửa. Cả ngày mình dùng bao nhiêu thứ. Có bao giờ mình hỏi *thứ ấy có muốn không* đâu. ~BAT-087@.4:-7
+BBC-014 trung | DUY.vui.noi@.35 | [[so:Khoảng 1 phần 3/Thời gian mình dành để ngủ/Nguồn: NINDS, Mỹ]] Tính riêng cái gối nhé. Con người ngủ hết chừng *một phần ba thời gian* của mình. Tức là cái gối làm ca đêm, ngày nào cũng làm, không có Chủ nhật. ~BAT-087@.4:-7
+ can | BONG.nghi.noi | "Thế... nợ nhiều không?"
+ can | DUY.nghi.noi | {DUY} Tớ khuyên cậu *đừng hỏi cái gối*.
+ can | BONG.nguong.noi | "Tớ *lỡ hỏi rồi*."
+BBC-014 trung | &201(0>1)@0,-.2 | [[luat:Dùng một lần, in một hóa đơn/Nợ cũ tính từ ngày mua về/Không trả thì đồ nghỉ làm]] Cái nơ phép của tớ lóe lên một cái, cũng cạch ra một tờ. "Lóe sáng: hai nghìn." *Đến cả nơ cũng không tha.* ~BAT-087@.4:-7 ~BAT-229@8:-6
+== TỦ LẠNH THỦ QUỸ
+# rac 36
+BBC-014 rong | N177.vui@-.7 N178.gian@-.15 N179.nghi@.4 N176.meu@.9 | Sáng ra, đồ đạc đứng thành hàng giữa phòng khách. Tủ lạnh làm thủ quỹ, vì nó giữ được cái đầu lạnh. Gối ôm đi đòi nợ. *Quạt cây thì đứng gật gù cho có không khí.* ~BAT-222@.3:-9
+BBC-014 trung | N178.gian.noi@.35 BONG.nguong@-.35 | "Bông! Chín năm nằm lên mặt tôi! Tôi có kêu tiếng nào không? Mà còn *phụ phí chảy dãi*. Tôi có ảnh đây. Có cả bản đồ." ~BAT-229@9:-6
+ can | BONG.nguong.noi | "Cái đấy là... *mồ hôi*!"
+ can | N178.gian.noi | {CO} Mồ hôi mà có mùi *mì tôm* à?
+BBC-017@-1.5,0,1.5 trung | BONG.meu@0 | Cái chăn thì tính theo giờ. Bảy giờ sáng trở đi là *giờ cao điểm*. Tớ nằm nướng thêm mười phút, tốn bằng một bát phở. Mẹ đọc hóa đơn ấy xong, mẹ bắt tay cái chăn. ~BAT-229@8:-6
+ can | ME.vui.noi | {ME} Tính *gấp đôi* cho cháu nó, chú nhé!
+BBC-015 trung | BONG.nghi@-.35 ONG.vui.noi@.35 | Tới cái thìa cũng có giá. Múc canh: một trăm. Gõ vào nồi cho kêu: hai trăm. Soi mặt mình lộn ngược trong thìa: *năm trăm, vì đấy là dịch vụ giải trí*. Ông nội trả luôn ba lượt. ~BAT-229@9:-6
+BBC-014 trung | N179.nghi.noi@.35 BO.nghi@-.35 | Quạt cây thì tính tiền theo hướng. Quay sang trái: miễn phí. Quay sang phải: ba trăm. Đứng yên thổi vào một mình bố: *phí độc quyền*. ~BAT-229@8:-6
+ can | BO.nghi.noi | {BO} Thế anh vừa quay vừa *nghĩ tới tôi* thì bao nhiêu?
+ can | N179.vui.noi | {TT} Cái đấy thì *phải có hợp đồng*.
+BBC-015 trung | ME.nghi@-.35 N177.vui.noi@.4 | Cái gương ở cửa bếp cũng gửi hóa đơn cho mẹ. Soi một lần, một nghìn. Soi xong mà chê mình già: *phạt mười nghìn*. Mẹ đọc tới đó, mẹ soi lại, mẹ cười. ~BAT-229@4:-6
+ can | ME.vui.noi | {ME} Ừ thì... *cũng còn được* đấy chứ. Bao nhiêu?
+BBC-014 trung | BO.meu.noi@0 | Bố thì khốn khổ nhất vì cái điều khiển. "Tìm một lần: hai nghìn. Ngồi lên: năm nghìn. Đập vào tay cho nó ăn pin: *phí tổn thương*." ~BAT-229@8:-6
+ can | BO.khoc.noi | {BO} Con ơi, tháng này bố *đập nó ba trăm lần* rồi.
+BBC-014 trung | BA.nghi.noi@-.35 =555@.4,.0*1.1 | Cái cửa nhà vệ sinh treo bảng giá riêng. Năm phút đầu miễn phí. Ngồi quá mười phút: tính giờ thuê phòng. Mang điện thoại vào: *tính phòng hạng sang*. Bà nội nhìn bố. ~BAT-229@9:-6
+ can | BO.nguong.noi | {BO} Con... con ngồi trong ấy *suy nghĩ về gia đình* mà mẹ.
+BBC-014 trung | BI:125.hao.noi@-.35 =556@.45,.0*.9 | Bi mặc hẳn áo thu ngân, thắt nơ, đeo kính ông. Bi đứng xé hóa đơn: "Xin mời người tiếp theo! *Quý khách có thẻ thành viên chưa ạ?*" ~BAT-229@6:-5
+ can | BONG.gian.noi | "Bi! Em *đứng về phe nào* đấy?"
+ can | BI:125.vui.noi | {BI} Phe có áo ạ.
+BBC-014 trung | BONG.meu@-.35 BI:125.hao@.35 | Tớ thử không dùng gì nữa. Tớ đứng giữa nhà, một chân co, không chạm vào thứ gì. Được bốn phút thì cái sàn gạch cạch ra một tờ: "*Đứng một chân: giảm nửa giá.*" ~BAT-229@8:-5
+BBC-014 trung | ME.nghi@-.7 BO.meu@-.2 BONG.meu@.3 BI:125.vui@.75 | Cả nhà trút hết ống tiết kiệm ra bàn. Xu lăn lóc cóc. Đếm đi đếm lại, đủ trả cho đúng *một buổi sáng*. Mà mới chỉ tính tới lúc đánh răng. ~BAT-032@3:-6 ~BAT-032@4:-6
+ can | BO.meu.noi | {BO} Từ mai cả nhà mình *đánh răng bằng ngón tay* nhé.
+== MÓN NỢ CỦA ÔNG
+# rac 38
+BBC-014 trung | ONG.nghi@-.35 N176.meu@.4 | Món nợ lớn nhất nhà lại là của ông nội. Cái ghế đẩu bước ra. Nó cũ lắm rồi, một chân đóng ba cái đinh. Nó nói rất nhỏ, *như sợ ông buồn*. ~BAT-207@.3:-9
+ can | N176.meu.noi | {COC} Hai mươi lăm năm, ông ạ. *Chín nghìn một trăm hai mươi lăm lần ngồi.*
+ can | ONG.nghi.noi | {ONG} Nhiều thế cơ à? Tôi cứ tưởng tôi *mới ngồi xuống*.
+ can | BA.nghi.noi | {BA} Ông còn nợ nó cả *hôm ông đứng lên nó để bắt con chuột* nữa đấy.
+BBC-014 trung | =557@0,.1*1.3 | Sổ ghi rõ ràng từng dòng. Không sai một ngày. Tủ lạnh cầm bàn tính, tính cả lãi. Hạt gỗ nhảy lách cách một hồi, rồi nó đọc con số. Ông *phải ngồi xuống*. Lại thêm một lần nữa. ~BAT-032@5:-6 ~BAT-229@9:-6
+BBC-014 trung | ONG.nguong.noi@0 | Ông sờ túi áo. Ông có cái bút, cái kính, với hai viên kẹo để phần Bi. Ông đẩy hai viên kẹo ra: "*Tôi trả trước chừng này có được không?*" ~BAT-207@9:-9
+ can | BI:125.meu.noi | {BI} Ông ơi... *kẹo của em* mà.
+BBC-004 trung | N20.nghi.noi@-.35 BONG.nguong@.35 | Tới cổng trường, cánh cổng thu vé. Bác bảo vệ cũng phải mua vé. Bác phân trần với cái cổng: "Tôi *mở chú mười bảy năm nay* cơ mà!" Cái cổng bảo thế thì tính cả công mở. ~BAT-129@4:-7
+BBC-001 trung | BONG.nguong@-.35 =004@.4,.2*1.4^noi | Ở trường cũng chẳng yên. Cái bút chì đòi tiền theo chữ. Viết đúng: một trăm. Viết sai rồi tẩy đi: *tính hai lần*. Tớ làm xong bài văn thì tớ nghèo. ~BAT-229@8:-6
+ can | BONG.meu.noi | "Bút ơi, *câu cuối tớ viết tắt* được không?"
+BBC-001 trung | TEO.nguong@-.35 MIT.ha.noi@.35 | Tèo có tật cắn đuôi bút. Cây bút của Tèo gửi hẳn đơn kiện, kèm ảnh chụp vết răng. "*Nạn nhân bị nhai trong giờ Toán, bốn mươi lăm phút liền.*" ~BAT-044@2:-6
+ can | TEO.khoc.noi | {TEO} Tớ có nuốt đâu! *Tớ chỉ nếm thôi!*
+BBC-001 trung | COM.nghi@-.35 THAY.nghi@.4 | Cái bàn học thì đòi tiền theo khuỷu tay. Cái bảng đòi tiền theo bề mặt. Cái trống trường đòi *bồi dưỡng tổn thương tinh thần*, mười hai năm bị đánh không rõ lý do. ~BAT-098@9:-7
+BBC-001 trung | DUY.nghi.noi@-.3 =176@.4,.1*1.0 | Duy lấy bàn tính ra tính hộ cả lớp. Tính được ba phép thì bàn tính in hóa đơn: *mỗi hạt một trăm*. Duy lặng lẽ cất đi. Duy tính nhẩm. ~BAT-229@7:-6
+ can | THAY.meu.noi | {CT} Các em ơi. Thầy *thuê viên phấn* đến hết tháng này thôi đấy.
+# vd
+BBC-057 trung | N22.meu@-.35 N105.meu.noi@.35 | Ngoài phố còn căng hơn. Nồi phở tính tiền theo độ sôi. Gánh chè tính theo cây số. Bà bán chè phải vừa gánh vừa dỗ: "*Nốt ngõ này thôi, rồi bà cho nghỉ!*" ~BAT-230@7:-9
+BBC-177 rong | N177.vui@.6 N99.nghi@-.7 | Tới cuối tuần thì đồ vật mở hẳn ngân hàng ở giữa chợ. Biển đỏ chói. Cả phố xếp hàng. Người nợ cái nồi, người nợ cái xe, người *nợ đôi dép từ hồi cưới*. ~BAT-065@13:-6
+ can | N22.khoc.noi | {TT} Cái nồi phở nhà tôi nó tính tiền *từ đời ông nội tôi*!
+ can | N43.nguong.noi | {TT} Cái quạt mini của em... nó bảo em *nợ nó tuổi thanh xuân*.
+ can | N40.nghi.noi | {ONG} Xe tôi thì nó không đòi. Nó chỉ *thở dài* mỗi lần tôi leo lên.
+BBC-178 trung | N117.nghi@-.35 N43.nguong@.35 | Tiệm cầm đồ ghi "Giá thật" to đùng. Trên kệ có cái mũ bảo hiểm, cái nồi cơm, có cả một *hàm răng giả gửi tạm tới bữa tối*. Ai vào cũng thở dài. Cái cửa kính tính tiền hơi thở. ~BAT-226@10:-9
+BBC-178 trung | BO.nghi.noi@-.35 =556@.5,.0*.9 | Không có tiền thì đi cầm đồ. Bố đem cái quạt đi cầm, lấy tiền trả cái ghế. Cái quạt giận, tăng giá. Bố đem cái ghế đi cầm, lấy tiền trả cái quạt. *Bố đi vòng tròn tới trưa.* ~BAT-230@6:-7
+ can | BO.nghi.noi | {BO} Khoan... hình như bố vừa *cầm luôn cái xe chở bố ra đây*.
+BBC-057 trung | N117.meu.noi@-.35 N42.nghi@.35 | Bác tổ trưởng cầm cái loa phường để trả nợ cái ô. Hôm sau bác phải đi từng nhà, nói bằng mồm. Chị văn phòng thì *cầm luôn cái ví*, xong mới nhớ tiền ở trong ấy. ~BAT-230@8:-9
+== HÓA ĐƠN NGƯỢC
+# rac 41
+BBC-014 trung | BONG.gian@-.35 =555@.45,.0*1.2 | Tới lượt đôi tất của tớ cũng xin trợ cấp thì tớ chịu hết nổi. Tớ ngồi nhìn cái máy in hóa đơn. Rồi tớ nghĩ ra. *Máy thì in được cả hai chiều chứ!* ~BAT-207@9:-9
+ can | TEO.vui.noi | {TEO} Đòi lại đi Bông! *Đòi hộ tớ cây bút!*
+BBC-014 trung! | BONG.hao.noi@-.35 N177.ha@.4 | "Tủ lạnh! Tiền điện bốn năm! *Ai trả?* Tiền chỗ đứng trong bếp! *Ai cho?* Tiền lau cái vụn bánh ở ngăn dưới! Cạch cạch cạch! Của anh đây! Dài ba mét!" ~BAT-229@9:-3 !!TỚ ĐÒI LẠI!
+ can | N177.ha.noi | {MAY} Tôi... tôi có đòi được *đứng ở bếp* đâu ạ.
+BBC-014 trung | BONG.hao.noi@-.35 N178.meu@.4 | Tớ in cho cái gối: tiền giặt, tiền phơi, *tiền nằm giường nệm miễn phí*. Tớ in cho cái quạt: tiền lau bụi. Tớ in nhanh lắm. Tớ thấy hả hê lắm. ~BAT-229@4:-5 ~BAT-229@7:-5
+ can | N178.meu.noi | {CO} Bông... Tớ *ôm cậu ngủ* mà. Cái ấy cậu cũng tính à?
+ can | BONG.hao.noi | "Tính hết! *Dùng một lần, in một tờ!* Luật của các cậu đấy!"
+ can | N179.meu.noi | {TT} Bụi ấy... là *bụi nhà bạn* mà.
+BBC-014 trung | BI:125.nghi.noi@-.35 =556@.45,.0*.9 | Hóa đơn hai bên bay kín phòng khách. Đồ vật in cho người. Người in cho đồ vật. Bi xé tới mỏi tay, giấy ngập tới gối. Bi hỏi: "*Thế cuối cùng ai được tiền ạ?*" Không ai trả lời được. ~BAT-229@2:-6 ~BAT-229@4:-6
+BBC-014 trung | ONG.nghi.noi@-.6 BONG.hao@-.05 N176.meu@.5 | Tới cái ghế đẩu thì tớ hơi khựng lại. Ông nội giơ tay: "Bông, *thôi cháu*." Nhưng máy đang nóng. Tờ giấy đã chạy ra rồi. "Tiền ở nhờ: hai mươi lăm năm." ~BAT-229@8:-5
+ can | BONG.nguong | Tớ thấy tờ giấy ấy hơi dài. Tớ định rút lại. Nhưng nó *đã nằm trong tay cái ghế* mất rồi. ~BAT-207@.3:-8
+BBC-014 trung | N176.meu@0 | Cái ghế cầm tờ giấy. Nó đọc rất lâu. Nó không cãi. Nó chỉ gật đầu, rồi *gấp tờ giấy làm tư*, nhét xuống dưới cái chân đóng đinh, như kê cho khỏi khập khiễng. ~BAT-207@.3:-8
+# nguy 47
+BBC-018 rong! Đêm_đèn_đường | =558@.0,.0*1.5 N177.nghi@-.9 N179.nghi@1.0 | Đêm ấy, có tiếng lộc cộc ngoài sân. Đồ đạc nhà tớ xếp hàng đi ra cổng. Đi đầu là tấm biển: "*Đồ vật cũng biết mỏi.*" ~BAT-230@.3:-5 !!ĐÌNH CÔNG!
+ can | N178.meu.noi | {CO} Tối nay... cậu *gối đầu bằng cái hóa đơn* nhé.
+ can | N177.meu.noi | {MAY} Kính gửi quý khách. Chúng tôi *không đòi nợ nữa*. Chúng tôi đi.
+BBC-018 trung Đêm_đèn_đường | BONG:039.gian.noi@0 | Tớ mở cửa sổ, tớ hét theo: "Đi đi! Đi hết đi! *Càng rộng nhà!*" Tớ nói oai lắm. Rồi tớ quay vào, ngồi phịch xuống ghế. *Bịch.* Làm gì còn ghế. ~BAT-299@11:-3
+# buon
+BBC-350 trung Đêm_đèn_đường xam=.4 | BONG:063.nghi.Đi_rón_rén@0 | Tớ đi một vòng. Trên tường còn những khoảng sáng màu hơn, đúng hình cái tủ, đúng hình cái ghế. Đồ đi rồi mà *cái bóng thì vẫn ở lại giữ chỗ*. ~BAT-207@.3:-8
+BBC-350 trung Đêm_đèn_đường xam=.4 | BONG:063.meu.Ngồi_bệt_ôm_gối@0 | Nhà rộng thật. Rộng tới mức nói gì cũng *vọng lại*. Không có đèn. Không có tiếng tủ lạnh kêu rì rì. Tớ chưa bao giờ biết tiếng ấy là tiếng nhà mình đang thở. ~BAT-207@.3:-8
+ can | BONG:063.khoc | Tớ nằm xuống sàn. Tớ kê tay lên đầu. Tê. Tớ đổi tay. Lại tê. Cái gối của tớ thì *chưa bao giờ xin đổi tay* cả. ~BAT-207@.3:-8
+BBC-350 trung Đêm_đèn_đường xam=.4 | BO.meu@-.35 ME.meu@.35 | Đêm ấy cả nhà nằm sàn. Muỗi thì không đình công. Bố quạt cho mẹ bằng tờ hóa đơn. Mẹ gối đầu lên tay bố. Tờ mờ sáng, *cả hai cùng tê*. ~BAT-207@.3:-8
+BBC-351 trung xam=.4 | ME.nghi@-.35 BI.meu@.35 | Sáng ra, mẹ nấu xong bát mì thì không có bát. Bi ăn bằng nắp chai. Mẹ thì đứng. Cả nhà đứng. *Cả nhà ăn cơm mà như đang đợi xe buýt.* ~BAT-207@9:-9
+ can | BI.meu.noi | {BI} Mẹ ơi, canh *đựng vào đâu* ạ?
+ can | ME.nghi.noi | {ME} Ăn đi con. *Ăn nhanh kẻo... kẻo cái nắp chai nó tính tiền.*
+BBC-350 trung xam=.4 | ONG.meu@0 | Rồi ông nội từ ngoài hiên đi vào. Ông mỏi lưng. Ông đi tới đúng chỗ mọi khi, tay với ra sau, *tìm cái ghế*. Tay ông vịn vào khoảng không. Ông đứng yên một lúc như thế. ~BAT-207@.3:-8
+ can | BONG:063.khoc | Tớ chạy lại, tớ khom lưng xuống bảo: ông ngồi lên cháu này. Ông xoa đầu tớ. Ông bảo: "*Cháu lưng còn non.*" ~BAT-207@.3:-8
+ can | ONG.nguong.noi | {ONG} À... ừ. *Ông quên.*
+BBC-057 trung xam=.4 | N22.meu@-.35 N43.meu@.35 | Ngoài phố cũng im. Không nồi thì không phở. Không cửa thì không đóng. Nhà nào cũng rộng, cũng vang, và *nhà nào cũng có một người đang đứng*. ~BAT-207@.3:-8
+BBC-350 trung xam=.4 | BONG:063.khoc@-.4 =557@.4,.1*1.2 | Ở góc nhà, đồ vật bỏ lại đúng một thứ: quyển sổ ghi công. Tớ mở ra, định xem tớ còn nợ bao nhiêu. Tớ đọc trang đầu. *Rồi tớ không đọc nổi nữa.* ~BAT-044@5:-7
+BBC-350 trung xam=.4 | =557@0,.1*1.5 | "Tủ lạnh. Thức bốn nghìn đêm. *Được cảm ơn: không lần.*" ~BAT-207@.3:-8
+ can | BONG:063.khoc.noi | "Gối ôm. Hôm mèo Mướp ốm, thấm nước mắt cho Bông tới ba giờ sáng. *Không tính tiền.*"
+ can | BONG:063.khoc.noi | "Quạt cây. Hôm mất điện, Bi nóng không ngủ được. Áy náy cả đêm. *Không tính tiền.*"
+ can | BONG:063.khoc.noi | "Ghế đẩu. Hôm ông nội ốm, đứng cạnh giường bảy ngày, *sợ ông ngã*. Không tính tiền."
+BBC-350 trung xam=.4 | BONG:063.khoc@0 | Trang nào cũng có những dòng như thế. Họ ghi rất nhỏ, ở mép giấy. Chắc họ *ngại*. Còn tớ thì tớ tính tiền người ta cái chỗ đứng trong bếp. ~BAT-061@2:-9
+ can | BI:125.khoc.noi | {BI} Chị ơi. *Em xé hóa đơn to nhất nhà.* Em cũng hư ạ?
+== THẺ CÔNG
+# giai 47
+BBC-057 trung! | BONG:063.ha.Kéo_tay_nhau_chạy@-.25 BI:125.ha@.25 | Bảy giờ sáng mai người ta *thanh lý hết* ở tiệm cầm đồ! Tớ kéo tay Bi, tớ chạy. Chạy bằng chân đất, vì đôi dép cũng đình công rồi. ~BAT-160@.2:-6 !!CHẠY!
+ can | BI:125.ha.noi | {BI} Chị ơi chờ em! *Áo thu ngân này nặng lắm! Toàn hóa đơn thôi!*
+BBC-178 trung | N177.nghi@.6 N176.meu@.1 BONG:063.khoc.noi@-.6 | Trên kệ, cái nào cũng đeo một cái giá. Cái ghế của ông rẻ nhất. *Mười lăm nghìn.* Tớ dốc túi ra: "Cháu có mười hai nghìn với một viên kẹo. Cháu... cháu mua lại ông ghế." ~BAT-207@.3:-9
+ can | N176.long.noi | {COC} Cháu ơi. *Ai lại đi mua người nhà.*
+ can | N178.meu.noi | {CO} Chủ tiệm bảo có người hỏi mua tôi rồi. Người ta... *không chảy dãi*.
+ can | BONG:063.khoc.noi | "Tớ cũng sẽ không chảy nữa! *Tớ ngậm mồm ngủ!*"
+BBC-178 trung | BI:125.vui.noi@-.35 =559@.4,.1*1.3 | Bi lục túi áo thu ngân, lôi ra một xấp thẻ nhàu nát. "Chị ơi, hôm nào em cũng thấy cái này kẹt trong máy. *Thẻ công chăm sóc.* Em tưởng nó in hỏng." ~BAT-044@3:-6
+ can | BONG:063.nghi.noi | "Nấu cơm. Lau ghế. *Ôm Bi*... Bi ơi, đây là việc *của người* mà!"
+BBC-178 trung | &202(0>.4)@0,-.2 | Hóa ra cái máy vẫn in cả hai bên từ đầu. Chỉ là chẳng ai chịu đọc. *Ông đóng lại chân ghế, ba lần: trừ nợ.* Bà vá cái gối, bảy miếng: trừ nợ. ~BAT-331@.4:-5 ~BAT-229@6:-7
+BBC-178 trung | &202(.4>.75)@0,-.2 | Bố tra dầu cho quạt. Mẹ chùi tủ lạnh ba mươi Tết. Bi hôn cái cửa vì đóng vào mặt nó. *Trừ. Trừ. Trừ.* Con số nhỏ dần, nhỏ dần. ~BAT-331@.4:-5
+ can | N178.long.noi | {CO} Tối nào Bông cũng *vỗ tôi hai cái* trước khi ngủ. Cho tôi phồng lên. Tôi có ghi mà.
+ can | N176.long.noi | {COC} Năm bão to ấy, nước vào nhà. Ông bế tôi lên gác *trước cả cái tivi*. Tôi có quên đâu.
+BBC-178 trung | &202(.75>1)@0,-.2 | Trừ tới cùng, hai bên bằng không. Tủ lạnh xem đi xem lại, rồi bảo: "Còn thiếu đúng *một dòng*." Dòng ấy là: "Cảm ơn: không lần." ~BAT-207@8:-9
+BBC-178 trung | BONG:063.khoc.noi@-.4 N176.long@.4 | Tớ cúi xuống, ôm cái ghế. Nó thơm mùi áo ông. "Cháu cảm ơn ông ghế. *Ông bế ông cháu suốt hai mươi lăm năm.*" ~BAT-226@6:-7
+ can | BI:125.khoc.noi | {BI} Em cảm ơn tủ lạnh ạ. Em cảm ơn *cả cái đèn ở trong tủ lạnh* ạ.
+ can | N177.khoc.noi | {MAY} Tôi... tôi *bị chảy nước*. Không phải khóc đâu. Lỗi kỹ thuật.
+ can | N179.vui.noi | {TT} Để tôi *quạt cho khô*. Miễn phí!
+ can | BONG:063.khoc.noi | "Tớ cảm ơn cả cái nơ. Cảm ơn cái thìa. *Cảm ơn cái sàn cho tớ đứng một chân nữa.*"
+BBC-178 trung! | =555@0,.1*1.5 | Cái máy im một lúc. Rồi nó kêu một tiếng cạch, rất nhẹ. Tờ giấy chạy ra chỉ có ba chữ. "*Đã trả đủ.*" ~BAT-229@4:-4 ~BAT-331@6:-5 !!ĐÃ TRẢ ĐỦ!
+# ket
+BBC-057 rong | BONG.vui@-1.1 BI:125.vui@-.65 N176.vui@-.2 N177.vui@.35 N178.vui@.85 N179.vui@1.3 | Cả nhà dắt nhau về, đi hàng dài trên phố. Người ta nhìn, người ta tưởng nhà tớ chuyển nhà. Không phải. *Nhà tớ đang về nhà.* ~BAT-222@.3:-9
+ can | N178.vui.noi | {CO} Tối nay cậu cứ *chảy dãi thoải mái* nhé.
+BBC-014 trung | ONG.vui@-.3 N176.vui@.4 | Ông nội đang đứng ở chỗ cũ. Cái ghế bước vào, không nói gì, đứng sát sau lưng ông. Ông với tay ra sau. *Có rồi.* Ông ngồi xuống, thở ra một cái thật dài. ~BAT-226@11:-6
+ can | ONG.vui.noi | {ONG} Chín nghìn một trăm *hai mươi sáu* nhé.
+ can | N176.vui.noi | {COC} Lần này *tôi mời*.
+BBC-015 trung | BI.vui.noi@-.35 ME.vui@.35 | Từ đó nhà tớ có lệ mới. Ăn xong thì cảm ơn cái bát. Ra cửa thì chào cái dép. Bi thì chúc cả nhà vệ sinh *ngủ ngon*. Nhà tớ ồn hơn trước. Mà ấm. ~BAT-222@.3:-9
+BBC-177 rong | N99.vui@-.7 N22.vui@.1 N43.vui@.7 | Cả phố kéo nhau ra ngân hàng, không phải để trả tiền. Bác bán phở đánh cái nồi sáng bóng. Anh sinh viên *cho cái quạt mini nghỉ phép ba ngày*. Ngân hàng vắng dần, rồi đóng cửa. ~BAT-065@13:-6
+BBC-001 trung | TEO.vui@-.35 MIT.vui.noi@.35 | Ở lớp, Tèo dán băng cá nhân cho cây bút chì. Tèo hứa từ nay chỉ *cắn móng tay của mình*. Còn cái trống trường được nghỉ nguyên một buổi. Hôm ấy cả trường tan học muộn hai tiếng. ~BAT-098@9:-8
+BBC-014 trung | BONG.nghi@-.35 =560@.4,.1*1.3 | Tối ấy, tớ dọn cái máy in đi thì nó cạch thêm một tờ. Tờ cuối. Người gửi: Mẹ. Người nhận: Bông. Tớ run. *Chín năm. Chắc nhiều lắm.* ~BAT-229@4:-5
+BBC-014 trung | =560@0,.1*1.5 | "Thức khuya: miễn phí. Nấu cơm: miễn phí. Thương con: miễn phí. Tổng cộng: *một cái ôm*." ~BAT-207@.3:-8
+BBC-015 trung | BONG.khoc.Ôm_nhau@-.25 ME.vui@.25 | Tớ chạy vào bếp. Tớ trả ngay. Tớ trả *cả gốc lẫn lãi*. Mẹ đang cầm cái muôi, mẹ hỏi: "Lại làm vỡ cái gì rồi hả con?" ~BAT-226@9:-7
+ can | BONG.khoc.noi | "Không ạ. *Con tới trả nợ.*"
+ can | ME.vui.noi | {ME} Nợ gì. *Tính sai rồi con.* Mẹ còn đang nợ con cái cười hôm con mới đẻ kia kìa.
+ can | BONG.vui | Dùng cả đời mà quên cảm ơn, thì cái gì cũng thành món nợ. Còn nhớ cảm ơn rồi thì... *nó lại thành người nhà*. ~BAT-222@.3:-9
+# lat
+BBC-015 trung Đêm_đèn_đường | BO.Đi_rón_rén@-.4 N177.nghi@.45 | Mười hai giờ đêm. Bố rón rén xuống bếp. Bố mở tủ lạnh. Đứng nhìn. Đóng lại. *Rồi mở ra.* ~BAT-048@4:-5 ~BAT-048@6:-5 ~BAT-048@7:-5
+ can | N177.nghi.noi | {MAY} Thưa anh. Vẫn *không có gì mới* đâu ạ.
+ can | BO.nguong.noi | {BO} Anh biết. Anh chỉ... *qua thăm em* thôi.
+ can | N177.vui.noi | {MAY} Lần này miễn phí. *Lần thứ ba em tính tiền.*
+# chao
+BBC-014 trung | BONG.vui.noi@0 | [[ket:XEM TIẾP PHIM NÀY NHA!]] Bây giờ bạn thử nhìn xuống cái ghế bạn đang ngồi, nói nhỏ một câu cảm ơn nhé. Bông Đại Tỷ đây. *Cảm ơn cả cái màn hình đang bế tớ nữa!* ~BAT-219@.3:-6 +7s
