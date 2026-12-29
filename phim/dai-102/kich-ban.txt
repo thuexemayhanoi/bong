@@ -1,0 +1,161 @@
+tap: 1102
+khung: ngang
+phim: 102
+ten: Phép chỉ chạy khi xin phép
+nhom: Phép thuật ngõ nhỏ
+do: BONG=035
+bia: ĐÃ XIN/PHÉP CHƯA?
+bia_kieu: vat
+bia_lech: -.19
+bia_gan: 1.02,.6,.6
+bia_canh: 1
+bia_luc: .5
+tieude: Phép Chỉ Chạy Khi Xin Phép | Phim Hoạt Hình 3D Bông Đại Tỷ
+mota: Bông hô "Mở!", cái tủ kẹo khoanh tay hỏi: "Đã xin phép ai chưa?" Từ hôm ấy, muốn làm phép thì phải xin phép đúng người. Bông xin mẹ, xin cái tủ, xin cả con muỗi. Cả phố nhường nhau tới mức kẹt cứng ngoài ngã tư. Rồi Bông in phiếu xin phép hàng loạt, và phép dỗi thật. Số liệu: trên thế giới có hơn 3.700 loài muỗi (CDC Hoa Kỳ).
+tukhoa: xin phép, phép thuật Việt Nam, Cụ Cóc, lễ phép, tủ kẹo, nhường nhau, tôn trọng, hài hước, phim hoạt hình 3D
+ghim: Hôm nay bạn đã xin phép ai chưa? Và có ai nói "không" với bạn không? Kể tớ nghe nhé 🍬
+# mo
+BBC-014 rong | BONG.hao@-.4 N344.nghi@.4 | Tớ vừa học được bài phép mở tủ. Tớ đứng trước tủ kẹo, tớ giơ tay, tớ hô rõ to: "Mở!" Cái tủ không mở. Cái tủ khoanh tay lại. *Nó hắng giọng.* ~BAT-335@12:-9
+ can | N344.nghi.noi | {CO} Đã *xin phép ai* chưa?
+BBC-014 trung! | BONG.ha@-.4 N344.gian@.4 | Tớ học phép ba tuần rồi. Tớ biết nhấc đồ. Tớ biết gọi gió. Tớ chưa thấy cái tủ nào *hỏi ngược lại tớ bao giờ cả*. ~BAT-331@.3:-7 !!TỦ NÓI KÌA!
+ can | BONG.nghi.noi | "Tớ là phù thủy tập sự cơ mà. *Phù thủy mà cũng phải xin á?*"
+ can | N344.nghi.noi | {CO} Phù thủy thì càng phải xin. *Tay dài mà.*
+==! PHÉP CHỈ CHẠY KHI XIN PHÉP
+# vd
+BBC-323 trung | N340.vui@.35*1.1 BONG.nghi@-.4 =849@-1.0,-.3*.8 | [[tuong:Nếu phép thuật chỉ chạy khi đã xin phép]] Tớ chạy đi hỏi Cụ Cóc. Cụ cười khà khà. Cụ bảo: "Thế cháu tưởng *vì sao nó tên là phép*?" ~BAT-332@8:-6
+ can | N340.vui.noi | {COC} Xin thì mới có phép. *Không xin thì chỉ là nghịch thôi.*
+BBC-016 trung | DUY.vui.noi@.35 | [[so:Hơn 3.700 loài/Số loài muỗi trên thế giới/Nguồn: CDC Hoa Kỳ]] Duy tra sách rồi báo một tin xấu: nếu cái gì cũng phải xin phép thì riêng nhà muỗi đã có *hơn ba nghìn bảy trăm loài*. ~BAT-087@.4:-7
+ can | TEO.nghi.noi | {TEO} Thế trước khi đập nó, tớ phải nói *"xin phép em"* à?
+ can | DUY.nghi.noi | {DUY} Ừ. Và phải đợi *nó đồng ý*.
+ can | BONG.nghi.noi | "Cụ ơi, thế nhà cháu có *bốn trăm đồ vật*. Cháu phải xin hết ạ?"
+ can | N340.vui.noi | {COC} Cháu dùng cái nào thì xin cái ấy. *Đừng xin cả nhà một lượt, nhà nó ồn.*
+BBC-018 trung | =849@.4,.0*1.1^tinh BONG.vui@-.45 | [[luat:Xin đúng người thì phép chạy/Xin cho có thì phép dỗi/Người ta được quyền nói không]] Đây là nội quy. Ba dòng thôi. Tớ học thuộc hai dòng đầu, còn dòng thứ ba thì tớ *đọc nhỏ, đọc nhanh, rồi quên luôn*. ~BAT-087@.4:-7
+== XIN PHÉP CÁI TỦ
+# rac 36
+BBC-015 trung | ME.nghi@.35 BONG.vui.Khoanh_tay_xin_phép@-.35 | Bước một, xin mẹ. Tớ khoanh tay, tớ cúi đầu: "Con xin phép mẹ cho con ăn một cái kẹo ạ." Mẹ đang thái hành, mẹ buông luôn con dao. *Mẹ sờ trán tớ.* ~BAT-222@.3:-9
+ can | ME.nghi.noi | {ME} Con *sốt* à?
+ can | BONG.nguong.noi | "Dạ không. Con *lễ phép* ạ."
+ can | ME.vui.noi | {ME} Một cái. *Ăn xong cơm.* Mà đứng yên đấy, để mẹ chụp cái ảnh gửi bà ngoại.
+BBC-015 trung | BO.nghi@.35 BONG.nguong@-.35 | Bố đi làm về, nghe chuyện. Bố bảo để bố thử. Bố đứng trước tủ lạnh, bố khoanh tay: "Anh xin phép em cho anh lấy lon nước." Mẹ đi qua, mẹ dừng lại. *Mẹ tưởng bố nói với mẹ.* ~BAT-222@.3:-9
+ can | ME.vui.noi | {ME} Ôi, hôm nay *ai dạy anh nói câu ấy* đấy?
+ can | BO.nguong.noi | {BO} Anh... ừ. *Anh tự nghĩ ra.*
+BBC-014 trung | N344.vui@.35 BONG.vui.Khoanh_tay_xin_phép@-.4 *164@.35,-.5 | Bước hai, xin cái tủ. "Em xin phép chị Tủ ạ." Cái tủ đỏ mặt. Nó hắng giọng, nó sửa lại cái khóa. Rồi *tách một cái, cửa mở ra, nhẹ như không*. ~BAT-331@12:-3 ~BAT-335@6:-6
+ can | N344.vui.noi | {CO} Mười hai năm ở nhà này, *lần đầu có người gọi tôi là chị*.
+ can | BONG.vui.noi | "Dạ, tại từ trước tới giờ *em toàn gọi là 'cái kia'* ạ."
+BBC-014 trung | BONG.vui@-.35 =855@.35,.0*1.0^tinh | Bước ba, xin viên kẹo. Tớ hỏi nhỏ: "Em cho chị ăn nhé?" Viên kẹo dâu suy nghĩ. Nó bảo cho nó chào bạn bè đã. Nó chào *hết bốn mươi hai viên còn lại*. ~BAT-207@.3:-8
+ can | BONG.meu.noi | "Em ơi, *chị đói*..."
+BBC-018 trung | BONG.chan@0 | Ăn xong một viên kẹo mất bốn mươi phút. Tớ tính rồi. Nhai hết hai phút, *còn ba mươi tám phút là làm quen*. ~BAT-087@.4:-7
+BBC-057 rong | BONG.hao@-.3 TEO.ha@.35 | Mà bù lại, phép chạy mượt lắm. Tớ xin phép cái ghế, cái ghế tự kéo ra. Tớ xin phép cơn gió, nó thổi đúng chỗ tớ nóng. Tèo xin phép đôi dép, *đôi dép tự đi tới, còn đi đúng chân*. ~BAT-331@4:-5 ~BAT-331@9:-6
+ can | TEO.vui.noi | {TEO} Mười năm nay tớ toàn đi nhầm! *Hóa ra tại tớ không hỏi nó!*
+BBC-016 trung | BONG.nghi@0 | Buổi tối tớ xin phép cái chăn. Chăn bảo ừ. Tớ xin phép cái gối. Gối bảo ừ. Tớ xin phép cái gấu bông cho tớ ôm. *Gấu bông bảo hôm nay nó muốn nằm một mình, nó cũng cần suy nghĩ.* ~BAT-207@.3:-7
+BBC-018 trung | TEO.nguong@.35 COM.vui@-.35 | Cốm thì xin phép cái gương cho Cốm soi. Cái gương bảo: "Cứ tự nhiên." Rồi gương khen Cốm một câu. Tèo thấy thế, Tèo cũng xin. Cái gương nhìn Tèo. *Cái gương xin phép không bình luận.* ~BAT-222@.3:-9
+BBC-017 trung | BI.nghi@-.4 | Tới lượt con muỗi. Nó đậu trên tay Bi. Bi khoanh tay lại, Bi nói rất đàng hoàng: "Anh Muỗi ơi, em xin phép đập anh ạ." Im lặng. *Rồi có tiếng vo ve.* ~BAT-207@10:-8
+ can | BI.nghi | {MAY} Không. *Anh đang bận ăn.*
+ can | BI.meu.noi | {BI} Mẹ ơi! Anh ấy *không cho*!
+ can | BONG.nghi.noi | "Hay là mình *mời anh ấy ra bàn ngồi* ạ?"
+ can | ME.nghi.noi | {ME} Thế thì con thổi cho anh ấy bay đi. *Thổi thì không phải xin.*
+BBC-017 trung | BI.vui@-.4 | Bi thổi phù một cái. Con muỗi bay đi. Nó bay được một đoạn thì nó quay đầu lại. *Nó nói cảm ơn.* Cả nhà nhìn nhau. Chưa bao giờ nhà tớ thấy có lỗi với một con muỗi như thế. ~BAT-207@.3:-7
+BBC-019 trung | ONG.vui@.35 BA.nghi@-.35 | Ông bà nội thì cưới nhau bốn mươi năm. Hôm nay ông xin phép bà cho ông mở ti vi. Bà nhìn ông, bà nhìn cái ti vi. *Bà không biết trả lời thế nào, vì trước giờ ông có hỏi bao giờ.* ~BAT-222@.3:-9
+ can | BA.vui.noi | {BA} Ông mở đi. Mà... *ông hỏi lại lần nữa xem nào*.
+== CẢ PHỐ KẸT VÌ LỄ PHÉP
+# rac 38
+BBC-057 rong | N117.vui@-.4 N42.vui@.35 | Chuyện tới tai cả phố. Người ta thử. Xin phép cái xe thì xe nổ máy ngay. Xin phép nồi cơm thì cơm chín đều. Thế là ai cũng khoanh tay. Bác tổ trưởng *xin phép cái loa trước khi nói, cái loa bảo nói bé thôi*. ~BAT-336@.3:-7
+ can | N117.nguong.noi | {TT} Thưa bà con. *Loa cho tôi nói có ba câu.* Đây là câu thứ hai rồi.
+ can | N42.vui.noi | {CO} Chị xin phép đôi giày cao gót *cho chị đi bộ*. Nó đồng ý liền. Chị nghi nó mỏi từ lâu rồi.
+BBC-057 trung | N22.vui@-.35 BA.nghi@.4 | Ở hàng phở, bác bán phở xin phép nồi nước dùng. Nồi nước bảo: "Mười phút nữa." Khách ngồi đợi. Bác lại xin phép quả ớt. *Quả ớt bảo hôm nay ớt không muốn cay.* ~BAT-222@.3:-9
+ can | N22.nguong.noi | {BO} Các bác thông cảm. *Hôm nay phở theo ý phở.*
+BBC-328 rong | N40.nghi@-.4 N43.vui@.4 | Rồi tới ngã tư. Bốn cái xe tới cùng một lúc. Xe đỏ xin phép đi trước. Xe xanh mời xe đỏ. Xe đỏ bảo ai lại thế, mời bác. *Không xe nào đi. Đèn xanh, đèn đỏ, rồi đèn xanh.* ~BAT-336@.3:-6 ~BAT-065@14:-7
+ can | N40.vui.noi | {TT} Mời bác!
+ can | N43.vui.noi | {DUY} Dạ em mời bác trước!
+ can | N40.nghi.noi | {TT} Bác mà không đi là *em giận đấy*!
+ can | N43.nghi.noi | {DUY} Bác giận thì... *em xin phép cũng giận ạ*!
+BBC-057 trung | N117.nghi@-.35 N40.meu@.35 | Bác tổ trưởng chạy ra phân luồng. Bác chỉ tay: "Xe đỏ đi trước!" Xe đỏ bảo: "Bác chỉ thế em ngại." Bác chỉ xe xanh. Xe xanh xuống hẳn xe, *mở cửa mời xe đỏ lên xe xanh ngồi*. ~BAT-065@.2:-8
+ can | N117.meu.noi | {TT} Bà con ơi, *hay là ta oẳn tù tì*?
+ can | N40.nguong.noi | {TT} Thế thì ai ra trước ạ? *Mời bác ra trước.*
+BBC-328 rong! | N22.ha@-.45 N105.meu@.1 N30.meu@.6 | Một tiếng sau, xe kẹt ra tới tận cầu. Chú giao hàng ngồi trên thùng hàng, chờ. Bà bán chè bán luôn tại chỗ. Người ta mua chè, người ta mời nhau ăn trước. *Đá tan hết mà chưa ai dám cầm thìa.* ~BAT-336@.3:-5 !!MỜI BÁC!
+ can | N105.gian.noi | {CO} Ai ăn thì ăn đi! *Chè tôi thành súp rồi!*
+BBC-057 trung | N30.nghi@.0 | Chú giao hàng gọi cho khách: "Chị ơi, em xin phép giao muộn." Khách bảo: "Không cho." Chú gật đầu, chú ghi vào sổ. Chú cất điện thoại. *Rồi chú vẫn đứng yên đấy, vì có đi được đâu.* ~BAT-207@.3:-8
+BBC-070 trung | N72.nghi@.35 BO.nghi@-.4 | Ở cơ quan bố, sếp làm hẳn một tờ đơn: "Tôi xin phép được giận nhân viên, từ hai giờ tới hai rưỡi chiều." Bố ký duyệt. Tới hai rưỡi thì sếp *hết giận, dọn bàn, đi pha trà*. ~BAT-191@10:-6
+ can | N72.vui.noi | {CT} Giận có giờ giấc thế này *khỏe hẳn cái dạ dày*.
+BBC-001 trung | THAY.nghi@-.35 N175.vui@.4 | Lớp tớ thì ba mươi đứa cùng giơ tay: "Thưa thầy, em xin phép không thuộc bài ạ." Thầy Nghiêm tháo kính ra lau. Thầy bảo: "*Thầy xin phép không cho phép.*" Cả lớp nghĩ mãi mới hiểu là mình thua. ~BAT-222@.3:-9
+ can | TEO.nghi.noi | {TEO} Thưa thầy, em xin phép *hiểu câu ấy vào ngày mai* ạ.
+BBC-174 trung | N171.vui.noi@0 | {CO} Kính thưa quý vị, tôi xin phép đưa tin. Xin phép quay phim. Xin phép cái cây đằng sau. Xin phép *con chim trên cái cây đằng sau*. Dạ, hết giờ phát sóng rồi ạ.
+# vd
+BBC-323 trung | N340.nghi@.35*1.1 DUY.nghi@-.4 | Duy hỏi cụ: thế xin phép nhiều quá thì có hỏng không ạ? Cụ Cóc nghiến răng kèn kẹt. Cụ bảo: "Mời nhau để người ta đi, thì là lễ phép. *Mời nhau để mình được tiếng, thì là tắc đường.*" ~BAT-332@6:-4
+== PHÉP DỖI RỒI
+# rac 41
+BBC-016 trung | BONG.hao@0 =856@.55,.0*1.0^tinh =846@-.6,.3*.6 | Còn tớ thì bận. Một ngày phải xin phép hai trăm lần, mỏi cả tay. Tớ có một ý. Tớ in sẵn phiếu xin phép. Đủ màu, đủ cỡ. Cần gì thì dán một tờ. *Nơ tớ lóe lên, mà lóe rất ngập ngừng.* ~BAT-331@14:-6 ~BAT-191@7:-7
+ can | MIT.nghi.noi | {MIT} Dán xong thì cậu có *đợi người ta trả lời* không?
+ can | BONG.hao.noi | "Trả lời làm gì? *Có phiếu rồi mà!*"
+ can | BONG.vui.noi | "Tớ gọi nó là *phép tắt*. Bấm một cái, xin một trăm chỗ."
+ can | DUY.nghi.noi | {DUY} Thế khác gì *không xin*?
+ can | BONG.hao.noi | "Khác chứ! *Cái này có in màu.*"
+BBC-014 trung! | BONG.Nhảy@0 =856@-.55,.1*.7 =856@.55,-.1*.7 | Tớ dán phiếu lên tủ kẹo. Dán lên ti vi. Dán lên trán bố lúc bố đang ngủ. Tớ nói một lèo: "Xin phép xin phép xin phép cảm ơn cảm ơn." *Vừa nói vừa lấy luôn.* ~BAT-191@2:-5 ~BAT-191@4:-5 ~BAT-191@6:-5
+ can | BO.Ngái_ngủ.noi | {BO} Ơ... bố vừa *cho phép cái gì* đấy?
+BBC-017 trung | BONG.hao@-.75 BI.nghi@-.05 =856@.0,.4*.7^tinh | Bi đang xếp cái tháp gạch. Tớ dán bộp một tờ lên đỉnh tháp: "Xin phép lấy viên gạch đỏ nhé!" Tay tớ rút luôn viên dưới cùng. *Bi chưa kịp nói gì, thì cái tháp đã nói hộ.* ~BAT-200@10:-5
+ can | BI.khoc.noi | {BI} Chị Bông xin... mà chị Bông *lấy rồi*.
+BBC-018 trung | COM.vui@.35 BONG.hao@-.35 | Rồi tớ sang nhà Cốm. Cốm có một quyển sổ bìa hồng, có khóa. Tớ dán bộp một tờ phiếu: "Xin phép xem nhé!" Cốm vừa mở miệng. Cốm mới nói được chữ "Ơ". *Tớ đã đọc tới trang ba.* ~BAT-207@9:-7
+ can | COM.meu.noi | {COM} Bông. *Tớ chưa nói gì mà.*
+ can | BONG.hao.noi | "Thì tớ có xin rồi còn gì!"
+ can | COM.meu.noi | {COM} Cậu xin, nhưng mà cậu *có nhìn tớ đâu*.
+BBC-014 rong! | N343.gian@.35*1.1 BONG.ha@-.45 | *Phụt!* Đốm phép bay ra khỏi nơ tớ. Nó đứng giữa nhà, nó phồng má, nó quay mặt đi. "Xin phép là một câu hỏi. *Chị có hỏi đâu. Chị thông báo.*" ~BAT-331@.2:-3 ~BAT-334@1:-6 !!DỖI RỒI!
+ can | N343.gian.noi | {NHI} Em *nghỉ chơi với chị*!
+BBC-329 rong | BONG.ha@.0 | Thế là đồ đạc trong nhà quay lưng hết. Ti vi quay vào tường. Ghế quay ra cửa sổ. Tủ kẹo khóa hai lớp. Cái đồng hồ cũng úp mặt xuống. *Tớ muốn biết mấy giờ thì phải đoán.* ~BAT-334@.3:-6
+ can | N344.gian.noi | {CO} Ba mươi tám tờ phiếu dán lên mặt tôi. *Bóc ra còn dính hết cả sơn.*
+ can | BONG:063.meu.noi | "Có *cái dép* nào chơi với tớ không?"
+BBC-329 trung | BONG:063.nguong@0 | Tớ đi lấy nước. Cái vòi nước quay đi. Tớ đi mở đèn. Cái đèn nhắm mắt. Tớ bảo: "Tớ xin phép mà!" Cả nhà im lặng. *Rồi cái chổi ở góc nhà ho một tiếng, ho rất là không tin.* ~BAT-207@.3:-7
+ can | N344.nghi.noi | {CO} Cô ấy nói thế đấy. *Nói xong là thò tay.*
+BBC-329 trung | BO.nghi@-.35 ME.nghi@.4 =858@.0,.4*.9^tinh | Cây thước đo lễ phép tụt xuống tận vạch dưới cùng. Bố mẹ cũng bị vạ lây. Bố ngồi đâu ghế né chỗ ấy. Mẹ bật bếp, bếp hỏi: "*Có phải nhà cái cô dán phiếu không ạ?*" ~BAT-334@8:-6
+ can | ME.nghi.noi | {ME} Bông. Con có gì *muốn kể với cả nhà* không?
+ can | BONG:063.nguong.noi | "Dạ... con *xin phép chưa kể* ạ."
+# buon
+BBC-329 trung toi=.3 | BONG:063.nguong@0 | Tối ấy tớ ngồi dưới sàn, vì không ghế nào cho ngồi. Tớ vẫn cầm quyển sổ bìa hồng. Tớ mở ra xem nốt trang tư. Trang ấy viết: "*Mình định sinh nhật Bông thì đọc cho Bông nghe. Bông là người đầu tiên.*" ~BAT-103@.3:-9
+ can | BONG:063.meu.noi | "Thế mà tớ lại đọc trước. *Tớ đọc trộm đúng món quà của tớ.*"
+ can | BONG:063.ha.noi | "Tớ là người đầu tiên. *Thế mà tớ chen hàng.*"
+BBC-329 trung toi=.3 | BONG:063.khoc@0 | Tức là Cốm định cho tớ xem. Cốm chỉ chưa tới lúc thôi. Tớ gập quyển sổ lại. Tớ không đọc nữa. *Mà đọc rồi thì gập lại cũng muộn mất rồi.* ~BAT-207@.3:-7
+ can | BONG:063.khoc.noi | "Tớ xin phép bao nhiêu lần. *Mà chưa lần nào tớ chờ nghe câu trả lời.*"
+== NGHE CÂU "KHÔNG"
+# nguy 47
+BBC-328 rong! | N117.ha@-.45 N43.gian@.1 N40.gian@.6 | *Bíp bíp bíp!* Ngoài phố, sang ngày thứ ba vẫn kẹt. Phép của cả phố cũng dỗi theo. Loa quay lưng. Đèn đường quay lưng. Người ta hết lễ phép, *người ta bắt đầu hét "mời" vào mặt nhau*. ~BAT-065@.2:-4 ~BAT-336@3:-4 !!MỜI!!!
+ can | N43.gian.noi | {DUY} TÔI ĐÃ BẢO LÀ TÔI MỜI BÁC!
+ can | N40.gian.noi | {TT} KHÔNG! *TÔI MỜI BÁC TỪ HÔM KIA CƠ!*
+BBC-057 trung | THAY.ha@-.35 TEO.ha@.4 | Thầy Nghiêm bị kẹt ngay giữa ngã tư từ hôm qua. Thầy chấm bài luôn trên nóc xe buýt. Tèo mang cho thầy cái bánh mì. Tèo mời. Thầy mời lại. *Cái bánh mì đi qua đi lại mười một lần, rồi nó nguội.* ~BAT-222@.3:-9
+BBC-323 trung! toi=.2 | N340.nghi@.35*1.1 BONG:063.ha@-.4 | Tớ chạy tới Cụ Cóc. Cụ chỉ lên bảng nội quy, đúng cái dòng tớ đọc nhanh rồi quên. "Đọc to dòng ba." Tớ đọc: "*Người ta được quyền nói không.*" ~BAT-332@4:-6
+ can | N340.nghi.noi | {COC} Xin mà không chịu nghe chữ "không", *thì không phải là xin*.
+# giai 47
+ can | BONG:063.nghi.noi | "Nhưng mà cụ ơi, nhỡ người ta nói không thật *thì cháu mất à*?"
+ can | N340.vui.noi | {COC} Thì cháu mất cái cháu xin. *Còn người ta thì cháu còn.*
+BBC-018 trung | BONG:063.nguong@-.35 COM.nghi@.35 | Tớ sang nhà Cốm. Tớ đứng ngoài cửa. Tớ đưa quyển sổ bằng hai tay. Tớ không cầm phiếu nào cả. "Tớ xin lỗi. Tớ đọc trộm bốn trang. *Tớ xin lỗi trước, rồi tớ mới xin phép.*" ~BAT-181@.3:-9
+ can | BONG:063.meu.noi | "Cốm ơi, cậu... *cậu có cho tớ làm bạn tiếp không*?"
+BBC-018 trung | COM.nghi.noi@.0 | {COM} Hôm nay thì *không*. Hôm nay tớ còn giận.
+BBC-018 trung | BONG:063.nguong@0 | Tớ mở miệng ra định cãi. Rồi tớ ngậm lại. Tớ thấy câu ấy nó nhói một cái. Tớ gật đầu. "Ừ. *Tớ nghe rồi.*" Tớ quay về. Đấy là lần đầu tiên tớ xin phép mà *không lấy được cái gì cả*. ~BAT-207@.3:-7
+ can | COM.nghi.noi | {COM} Mai cậu hỏi lại đi. *Mai tớ nghĩ tiếp.*
+BBC-057 trung toi=.4 | BONG:063.nghi@0 | Đường từ nhà Cốm về nhà tớ có hai trăm bước. Mọi hôm tớ chạy ù một cái là tới. Hôm nay tớ đi từng bước một. Bước nào tớ cũng muốn quay lại hỏi thêm câu nữa. *Mà tớ không quay lại.* ~BAT-103@.3:-9
+BBC-329 rong | N343.nghi@.35*1.1 BONG:063.nghi@-.4 | Tớ về tới nhà thì thấy đốm phép ngồi ở bậc cửa. Nó hé một mắt. Nó hỏi: "Người ta nói không, chị có dán phiếu không?" Tớ lắc đầu. "*Chị có hỏi lại ba lần không?*" Tớ lắc đầu nữa. ~BAT-331@6:-6
+BBC-014 rong! | N343.vui@.35*1.1 BONG.vui@-.4 *134@0,-.5 | *Ting!* Phép hết dỗi. Ti vi quay ra. Ghế quay ra. Cái đồng hồ ngẩng mặt lên. Tủ kẹo mở hé cái cửa, nó bảo: "Kẹo thì chưa có đâu nhé. *Nhưng mà ngồi đi.*" ~BAT-331@.2:-2 ~BAT-335@4:-4 !!HẾT DỖI!
+BBC-014 trung | BO.vui@.35 BONG.nguong@-.35 | Bố lên tiếng: "Còn cái trên trán bố?" Tớ bóc nhẹ. Nó dính. Tớ bóc mạnh. Bố kêu á một tiếng. *Tờ phiếu mang theo đúng ba sợi lông mày.* ~BAT-222@.3:-9
+ can | BO.nghi.noi | {BO} Cái này thì đáng ra *phải xin phép bố thật*.
+ can | BONG.vui.noi | "Tớ gỡ hết phiếu rồi nhé! *Ba mươi tám tờ, gỡ mỏi tay hơn dán.*"
+BBC-328 rong | &303(0>1)@0,-.2 | Rồi tớ chạy ra ngã tư. Tớ chỉ hỏi từng bác một câu: "Bác có muốn đi trước không ạ? Không thì bác cứ bảo không." Bác xe đỏ nghĩ. "*Không. Thật ra tôi muốn đứng đây ngắm một tí.*" ~BAT-336@.3:-7
+ can | N43.vui.noi | {DUY} Ơ thế à? Thế thì *em đi thật nhé*!
+ can | N40.vui.noi | {TT} Ừ đi đi! Trời ơi, *nói thật có một câu mà mất ba ngày*!
+# ket
+BBC-328 trung | THAY.vui@-.35 TEO.vui@.35 | Thầy Nghiêm trèo từ nóc xe buýt xuống. Thầy hỏi Tèo: "Bánh mì ấy, em có muốn ăn thật không?" Tèo bảo: "Có ạ." Thầy bẻ đôi. *Cái bánh nguội từ hôm qua mà hai thầy trò ăn ngon như bánh mới.* ~BAT-222@.3:-9
+BBC-057 rong | N117.vui@-.45 N22.vui@.1 N105.vui@.6 | Đường thông trong đúng năm phút. Bác bán phở hỏi khách: "Bác ăn cay không?" Khách bảo không. Bác không cho ớt. Thế là xong. *Hóa ra hỏi thật thì nhanh hơn mời giả nhiều.* ~BAT-222@.3:-9
+ can | N105.vui.noi | {CO} Chè đây! *Ai ăn thì nói ăn, ai không thì nói không!*
+BBC-018 trung | COM.vui@.35 BONG.vui@-.35 | Ba hôm sau, Cốm gõ cửa. Cốm ôm quyển sổ bìa hồng. Cốm bảo: "Hôm nay thì có." Hai đứa ngồi ngoài hiên, Cốm đọc cho tớ nghe từ trang một. *Nghe Cốm đọc hay hơn tớ đọc trộm nhiều.* ~BAT-222@.3:-9
+ can | COM.vui.noi | {COM} Trang bốn là trang hay nhất. *Cậu đọc trộm tới đúng chỗ ấy thì gập lại.*
+ can | BONG.nguong.noi | "Thì tớ biết là *phải để dành cho cậu đọc* mà."
+BBC-017 trung | BI.vui@-.05 BONG.vui@-.75 | Tớ xếp lại tháp gạch cho Bi. Lần này tớ hỏi: "Cho chị viên đỏ được không?" Bi nghĩ rất lâu. Bi bảo: "Không ạ." Rồi Bi đi một vòng, *Bi mang ra cho tớ viên vàng*. ~BAT-222@.3:-9
+BBC-014 trung | N344.vui@.35 BONG.vui@-.4 =857@.0,.4*.8^tinh | Tớ treo một cái chuông nhỏ ở tủ kẹo. Muốn ăn thì rung chuông, hỏi một câu. Có hôm tủ bảo có, có hôm tủ bảo không. *Hôm nào nó bảo có, kẹo hôm ấy ngọt hơn.* ~BAT-142@4:-7
+BBC-018 trung | BONG.vui@0 | Xin phép không phải là câu thần chú để lấy cho bằng được. Xin phép là để *người ta được quyền nói không*. Mà khi người ta được nói không, thì câu "có" của người ta mới là thật. ~BAT-222@.3:-9
+# lat
+BBC-014 trung | N344.nghi@.35 BO.nguong@-.35 | À, còn một chuyện. Đêm nào tủ kẹo cũng nghe có tiếng chân rón rén. Có người khoanh tay, thì thầm: "Anh xin phép em Tủ." Tủ bảo không. Người ấy đứng thêm năm phút. *Người ấy cao một mét bảy mốt, có đeo kính.* ~BAT-207@.3:-7
+BBC-323 trung | N340.vui@.35*1.1 BONG.vui@-.4 | Tớ mang phiếu thừa trả lại Cụ Cóc. Cụ lật mặt sau tờ phiếu, cụ cầm bút viết mấy chữ, rồi cụ đưa lại cho tớ. Mặt trước ghi "Phiếu xin phép". Mặt sau cụ ghi: "*Chỗ này để người ta trả lời.*" ~BAT-332@8:-6
+ can | BONG.vui.noi | "Ơ, sao từ đầu tớ *không in mặt sau* nhỉ?"
+BBC-015 trung | BI.vui.Khoanh_tay_xin_phép@-.35 ME.nghi@.35 | Bi học rất nhanh. Tối nay Bi khoanh tay: "Con xin phép mẹ cho con ăn kẹo." Mẹ bảo: "Không." Bi gật đầu, Bi ngoan ngoãn lùi lại một bước. Bi hỏi câu nữa. ~BAT-222@.3:-9
+ can | BI.vui.noi | {BI} Thế con xin phép mẹ cho con *hỏi bố* ạ?
+BBC-015 trung! | BO.nguong@.35 ME.gian@-.35 | Mẹ quay sang nhìn bố. Bố đang nhai. Bố ngừng nhai. *Trên trán bố vẫn còn dính một tờ phiếu.* ~BAT-207@.3:-7 !!BỐ ƠI!
+ can | BO.nguong.noi | {BO} Anh có xin phép rồi! *Anh xin phép cái tủ!*
+# chao
+BBC-018 trung | BONG.vui.noi@0 | [[ket:XEM TIẾP PHIM NÀY NHA!]] Tớ xin phép bạn cho tớ kể thêm một chuyện nữa nhé? Bạn cứ nói không cũng được. *Tớ nghe thật đấy.* Bông Đại Tỷ đây. ~BAT-335@9:-7 +7s
