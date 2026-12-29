@@ -231,7 +231,7 @@ Mỗi thư mục `dai-xxx/` cũng có kịch bản, phụ đề, ảnh bìa, SEO
 | [64](dai-064/) | Ngõ Nhà Bông Trôi Khỏi Bản Đồ · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:27 | ✓ |
 | [65](dai-065/) | Mọi Thứ Từng Mất Bỗng Bay Về · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:24 | ✓ |
 | [66](dai-066/) | Mèo Mướp Trúng Cử Tổ Trưởng Khu Phố · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:19 | ✓ |
-| [67](dai-067/) | Nếu Đổi Mũi Với Con Chó? · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
+| [67](dai-067/) | Nếu Đổi Mũi Với Con Chó? · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:04 | ✓ |
 | [68](dai-068/) | Đàn Gà Bà Ngoại Đình Công · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:35 | ✓ |
 | [69](dai-069/) | Nếu Kiến Được Đi Bỏ Phiếu · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:23 | ✓ |
 | [70](dai-070/) | Nếu Phải Trả Công Cho Ong · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:22 | ✓ |
