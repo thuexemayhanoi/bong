@@ -1,0 +1,147 @@
+tap: 1060
+khung: ngang
+phim: 60
+ten: Phiếu bé ngoan thành tiền
+nhom: Phố xá kỳ quặc
+do: BONG=044
+bia: 1.000/LỜI KHEN
+bia_lech: -.14
+bia_kieu: vat
+bia_canh: 38
+bia_luc: .4
+tieude: Phiếu Bé Ngoan Bỗng Thành Tiền | Phim Hoạt Hình 3D Bông Đại Tỷ
+mota: Sáng thứ Hai, Bi mua cả một xe kem bằng ba phiếu bé ngoan. Hóa ra từ nay, cứ khen ai một câu là in ra tiền. Cả phố thi nhau khen: khen hàng xóm, khen cái ghế, khen cả cột đèn. Một mớ rau lên giá một nghìn lời khen. Rồi Bông chế ra cái máy khen tự động, và không ai còn thấy vui khi được khen nữa.
+tukhoa: phiếu bé ngoan, lời khen, tiền giấy, lạm phát cho trẻ em, chị em, phim hoạt hình 3D, hài gia đình, máy khen
+ghim: Khen một người bạn quý, nhưng phải có một chi tiết thật nhé! Bông đọc hết đấy 🌸
+# mo
+BBC-030 rong> | BI:135.hao.hong@-.35 N29.ha.giat@.35 =612@1.15,-.1*1.3 =608@-1,.1*1.1 | Em trai tớ vừa mua *cả một xe kem*. Không phải một cây. Cả xe. Có bánh xe, có chuông leng keng, có luôn cái ô. Nó bảy tuổi. Nó trả bằng *ba tờ phiếu bé ngoan*. ~BAT-017@.2:-8 ~BAT-175@4
+ trung | N29.long.Ôm_đồ@.4 BI:135.vui@-.4 | Cô bán kem không đuổi nó đi. Cô ôm ba tờ phiếu vào ngực, nước mắt lưng tròng, nói: "*Giữ lại tiền thừa đi cháu.*" ~BAT-065@6
+ can! | BONG.ha | Khoan. Khoan đã nào. *Ở nhà tớ có nguyên một hộp phiếu bé ngoan từ hồi mẫu giáo!* ~BAT-057@2 !!GIÀU TO!
+==! PHIẾU BÉ NGOAN THÀNH TIỀN
+# vd
+BBC-015 rong | ME.vui@-.55 BONG.vui.Ăn_bằng_đũa@.2 BI.vui@.75,-.2 | Mọi chuyện bắt đầu từ bữa sáng thứ Hai. Mẹ nấu canh cua. Bi húp một thìa, ngẩng lên, nói rất tự nhiên: ~BAT-007@.2:-9
+ can | BI.long.noi | {BI} Canh hôm nay có vị *giống hôm mẹ được nghỉ làm*.
+ trung! | ME.Xúc_động_mím_môi@-.35 BI.ha@.35 *166@0,.2 | Phụt! Một làn khói *ba màu* bay lên. Từ trong khói rơi ra một tờ giấy hồng hồng, có hoa, có con dấu, thơm mùi canh cua. ~BAT-331@.1 ~BAT-247@3
+ trung | N205.vui.Vẫy_tay@.3 BONG.ha@-.45 | [[luat:Khen một câu: ra một phiếu/Khen thật: có khói ba màu/Phiếu tiêu được như tiền]] Tờ phiếu mở mắt, chào cả nhà: "Tôi là *Phiếu Ngoan*. Khen một câu, tôi ra một tờ. Tiêu được khắp thành phố nhé!" ~BAT-087@.3:-8
+ can | BONG.long.suy | Tớ quay sang nhìn mẹ. Mẹ nhìn bố. Bố nhìn cái ghế. Trong nhà tớ, chưa bao giờ có nhiều người *muốn khen nhau* đến thế.
+BBC-014 trung | BO.cuoi.gio@-.4 ME.nguong@.4 =606@1,-.2*1 | {BO} Em ơi, hôm nay em đẹp! Tóc em đẹp! Tay em đẹp! *Cái khuỷu tay em* cũng đẹp! ~BAT-247@1 ~BAT-247@2.6 ~BAT-247@4.4
+ trung | ME.cuoi@.35 BO.hao@-.35 =608@0,.3*1.4 | Rẹt, rẹt, rẹt! Ba tờ. Mẹ khen lại bố: dáng đẹp, mũi đẹp, dép đẹp. *Hai người lấy nhau mười lăm năm*, sáng nay khen nhau nhiều hơn mười lăm năm cộng lại. ~BAT-247@.2
+BBC-016 trung | BONG.hao.Bóc_hộp@-.35 N205.nghi@.4 | Tớ lôi hộp phiếu mẫu giáo ra. Ba mươi tờ! Tờ trên cùng ghi: *bé Bông ngoan, ngủ trưa được mười phút*. Tớ chìa cho Phiếu Ngoan xem. ~BAT-161@.4:-5
+ can | N205.nguong.noi.lac | {NHI} Khen lâu quá rồi chị ạ, hết hạn mất rồi. Với cả... bây giờ chị *còn ngoan không*?
+BBC-093 trung | BONG.cuoi.cat@0 | Tớ đứng trước gương, tự khen: "Bông ơi, cậu xinh, cậu giỏi, cậu *khiêm tốn*!" Máy in kêu rẹt, nhả ra một mẩu giấy trắng: *Không nhận tự khen*. ~BAT-247@6 ~BAT-063@7.5
+ can | BONG.hao.Đắc_ý_nhếch_mép | Tới chín giờ sáng, nhà tớ có đủ tiền đi biển. Tới mười giờ, nhà tớ có đủ tiền *mua biển*. ~BAT-065@4
+== CẢ PHỐ KHEN NHAU
+# vd 33
+BBC-025 rong< | N21.cuoi.gio@-.8 N47.cuoi.vay@-.3,-.2 BONG.vui@.3 N39.cuoi.vay@.85 | Tin lan ra chợ. Bình thường, chợ là nơi người ta nói: "Rau gì mà héo thế?" Hôm nay cả chợ rộn ràng như *đám cưới của mớ rau*. ~BAT-104@.2:-6
+ trung | N21.cuoi.noi@.4 N47.nguong@-.4 | {BH} Ôi chị ơi, sao chị đi chợ mà *sang như đi dự tiệc* thế! Cái làn của chị cũng sang! Cái nón cũng có học thức! ~BAT-247@3 ~BAT-247@5.5
+ trung | N47.cuoi.chi@-.4 N21.cuoi@.4 *106 | Bà đi chợ khen lại cọng hành: thon thả, có chí tiến thủ. Hai người khen nhau suốt một tiếng. Tiền rơi đầy sạp. *Không ai bán được mớ rau nào.*
+BBC-001 trung | TEO.vui.noi@-.4 DUY.nghi@.4 | {TEO} Duy ơi, tớ khen cậu nhé. Cậu có... hai cái tai. *Đều nhau.* ~BAT-247@4
+ trung | DUY.suy.noi.Đếm_ngón_tay@.4 TEO.hao@-.4 | {DUY} Cảm ơn. Cậu cũng thở *rất đều*. Theo tính toán, mỗi phút hai đứa khen được mười hai câu, một giờ là bảy trăm hai mươi phiếu.
+BBC-001 rong | COM.cuoi@-.8 TEO.cuoi@-.3,-.3 DUY.vui@.25 BONG.cuoi@.75 =608@0,.5*1.2 | Thế là giờ ra chơi, không ai chơi. Cả lớp ngồi khen nhau *lấy năng suất*. Cốm khen tớ có cái bóng đẹp. Tớ khen Cốm đứng gần cửa sổ rất hợp. ~BAT-002@.2:-7
+BBC-053 trung! | TEO.hao.Cầm_micro_kể_chuyện@0 N79.ha@.9,-.3 | Thành phố mở cả giải *Khen Nhanh*. Tèo vô địch, chín mươi câu một phút. Muốn nhanh thì phải nói tắt, nên câu cuối cùng của nó nghe đúng như tiếng *ống nước bị nghẹt*. ~BAT-132@.3:-4 ~BAT-061@8
+BBC-001 trung | THAY.Đơ_cứng@.35 TEO.cuoi.gio@-.4 | Thầy Nghiêm bước vào. Cả lớp đồng thanh: "*Thầy ơi thầy đẹp trai quá ạ!*" Thầy đứng im một lúc. Rồi thầy vuốt lại cà vạt. Rồi thầy cho nghỉ năm phút. ~BAT-073@8:-4
+BBC-023 trung | N117.hao.Gọi_loa_tay.noi@0 | {TT} A lô, a lô! Bốn giờ sáng! Toàn thể bà con *thật tuyệt vời*! Tôi nhắc lại! Toàn thể bà con thật tuyệt vời! ~BAT-174@.2:-5 ~BAT-247@5
+ trung | COM.Ngái_ngủ@-.4 MIT.Ngái_ngủ@.35 =608@.9,-.2*1 | Bác nhắc lại đúng *hai trăm lần*. Cả phố mất ngủ, còn bác thì đủ tiền xây thêm một cái loa nữa. ~BAT-205@4:-6
+BBC-023 trung | BO.vui.noi@-.35 =001@.5 | {BO} Cột đèn ơi, em đứng *thẳng* quá! Em chiếu sáng *hết mình* quá! Em ơi em có người yêu chưa? ~BAT-247@3 ~BAT-247@5
+ can | BONG.nghi | Bố tớ đã khen hết người, bắt đầu khen sang đồ vật. Mà cái máy in vẫn chạy. *Rẹt.* Nó không cần biết mình khen ai. Nó chỉ cần nghe thấy *chữ "đẹp"*. ~BAT-034@7
+BBC-018 trung | BI.long.Ngồi_xuống@-.2 %13@.45*1.1^tinh | Chỉ có Bi là khen chậm. Nó ngồi xem kiến cả buổi, rồi thì thầm: "Kiến ơi, hạt cơm to *gấp ba* em, mà em không nhờ ai." ~BAT-008@.3:-8
+ trung | BI.cuoi@-.3 *166@.3,.1 | Phụt, khói ba màu! Cả ngày hôm ấy Bi chỉ kiếm được đúng *ba tờ*. Nhưng ba tờ của nó có khói. Và cô bán kem thì chỉ nhận loại *có khói*. ~BAT-331@.1
+== RAU MUỐNG MỘT NGHÌN
+# rac 36
+BBC-025 trung | BONG.ha@-.35 =609@.45,.1*1.6^tinh | Sáng thứ Tư, mẹ sai tớ đi mua rau. Bảng ghi: rau muống, hai lời khen. Nhưng đấy là giá lúc sáu giờ. Bây giờ là bảy giờ: *một nghìn lời khen một mớ*. ~BAT-058@6 !!MỘT NGHÌN?!
+ trung | N21.chan.noi@.35 BONG.khoc@-.4 | {BH} Thông cảm em ơi. Hôm qua có một trăm. Giờ ai cũng có cả bao tải phiếu, *tiền nhiều thì tiền rẻ*. Em khen chị câu nữa, chị bán chịu cho cọng hành.
+BBC-012 trung | DUY.hao.gio.noi@.35 BONG.roi@-.4 | {DUY} Cái này người lớn gọi là *lạm phát*. Kem chỉ có một xe, mà phiếu thì có một núi. Thế là một que kem ăn hết nửa núi.
+BBC-023 trung | BO.chay.roi@-.35 =154@.45,.1*1.2 =608@.45,0/.45*1.1 | Bố tớ đẩy cả một xe rùa phiếu đi mua *gói tăm*. Bố vào hàng hỏi giá, quay ra thì gặp trộm. Trộm lấy mất cái xe. *Phiếu thì nó đổ lại, xếp gọn bên đường.* ~BAT-043@1:-5 ~BAT-034@10
+BBC-020 trung | BA.vui.Cúi_nhặt@.35 %9@-.4*1.3^tinh =608@-.4,.3*.8 | Bà nội lấy phiếu lót ổ gà. Con gà nằm lên một triệu lời khen, đẻ liền *hai quả*. Có vẻ gà là người duy nhất dùng tiền đúng cách. ~BAT-084@6
+BBC-004 trung | TEO.vui.nem@-.4 MIT.cuoi.nhao@.4 =608@0,-.4*1 | Bọn trẻ con thì gấp phiếu thành máy bay. Trên cánh mỗi cái máy bay có dòng chữ "bé rất ngoan". Chúng nó ném nhau *bôm bốp* bằng chữ ngoan. ~BAT-028@4 ~BAT-029@5.5
+ trung | BONG.Đếm_ngón_tay.roi@-.35 =608@.4,.1*2 | Tớ thử tính. Muốn ăn một bát phở, tớ phải khen bác bán phở *sáu nghìn câu*. Khen tới câu thứ sáu nghìn thì phở trương thành bánh chưng mất rồi. ~BAT-034@8
+BBC-026 trung | N22.Ngủ_gật@.35 BONG.Há_miệng_nói.chan@-.4 | Tớ vẫn thử. Phở ngon quá. Bát tròn quá. Đũa có đôi quá. Tới câu bốn trăm thì bác *ngủ gật*, còn tớ thì đọc nhầm sang bảng cửu chương. ~BAT-205@6:-5
+BBC-070 trung | N72.gian.hong@.4 BO.nguong@-.4 | Văn phòng bố tớ đóng cửa luôn. Sếp bảo làm việc làm gì, *ngồi khen nhau nhiều tiền hơn*. Chỉ khổ cái máy tính, không ai khen, tủi quá, tự tắt. ~BAT-176@8
+BBC-168 trung | N170.Mặt_nghiêm_kiểu_thủ_tục.noi@.35 N169.viet@-.4 | {CT} Phường quyết định phát *quỹ khen* cho hộ nghèo! Mỗi nhà một trăm câu khen viết sẵn. Bà con chỉ việc... đọc lên và *cảm động*.
+ trung | BA.nghi.Đọc_thư_run_tay@-.35 ONG.nguong@.4 | Bà nội nhận được một câu viết sẵn: "*Bạn là một bông hoa.*" Bà đọc xong, lật mặt sau xem còn gì không. Mặt sau in: "Kính gửi: ông, bà, *hoặc cháu*." ~BAT-034@9
+== KHEN THẬT BỊ COI LÀ GIẢ
+# rac 34
+BBC-196 rong | N206.hao.Phát_biểu_trên_bục@0 N207.Đắc_ý_nhếch_mép@.85 =607@-1,-.2*1.2 | Ngân hàng Lời Khen được mở ra để dẹp loạn. Ngài Thống đốc tuyên bố: từ nay, khen phải *đúng mẫu*. Ai khen lạ, khen bậy, khen dài dòng, là *khen giả*! ~BAT-114@.2:-7
+ trung | N207.cuoi.noi@.4 N205.meu@-.4 | {MAY} Tôi là *Tờ Khen Giả*. Tôi mượt, tôi bóng, tôi giống hệt nhau từng chữ. Ngân hàng thích tôi lắm. *Bạn thật tuyệt vời.*
+ trung | N205.nghi.noi@-.4 N207.hao@.4 | {NHI} Anh ơi, sao anh *không có khói*?
+ can | N207.Đắc_ý_nhếch_mép.noi | {MAY} Khói để làm gì. Tốn giấy. Người ta có nhìn khói đâu. *Người ta chỉ đếm.*
+BBC-001 trung | THAY.nghi.viet@.35 DUY.roi@-.4 =611@.0,.35*1 | Thầy Nghiêm chấm bài cho Duy, phê một câu: "Chữ như gà bới, *nhưng ý thì bay được*." Ngân hàng gọi điện tới ngay: lời phê có gà, phạt thầy hai trăm phiếu. ~BAT-191@.4:-5 ~BAT-058@9
+BBC-050 trung | COM.chan.Đọc_thư_run_tay@-.4 TEO.chan.Đọc_thư_run_tay@.4 | Từ đó, cả lớp phải học thuộc khen mẫu. Mẫu số một: bạn thật tuyệt vời. Mẫu số hai: bạn thật tuyệt vời. *Mẫu số ba thì cũng thế, nhưng in đậm.*
+BBC-019 trung | ONG.vui.nghieng@-.35 BA.vui@.35 | Tối ấy bà nội nấu canh khế. Ông húp một ngụm, đặt bát xuống, nói chậm rãi: ~BAT-079@2:-6
+ can | ONG.long.noi | {ONG} Bà nấu vẫn y như cái hôm trời mưa năm bà hai mươi. *Hôm ấy bà cho quá tay muối.* Tôi ăn hết cả nồi, vì sợ bà buồn.
+ trung | BA.Xúc_động_mím_môi@.35 ONG.vui@-.35 *166@0,.2 | Khói ba màu bay lên kín cả gian bếp! Một tờ phiếu rơi ra, đẹp chưa từng thấy. Bà cất ngay vào túi áo trong. *Mặt bà hồng lên như con gái.* ~BAT-331@.1
+BBC-196 trung! | N206.gian.lac@.35 BA.ha@-.4 =611@.0,.4*1.2 | Hôm sau bà đem ra ngân hàng đổi lấy cân đường. Ngài Thống đốc soi kính lúp, rồi *đóng dấu đỏ*: "Có chi tiết lạ. Có muối. Có mưa. *Khen giả!*" ~BAT-233@8 ~BAT-051@9.5
+ can | BA.Rưng_rưng_cố_nén | Bà không cãi. Bà chỉ xin lại tờ giấy. Bà vuốt cho phẳng, rồi đi về. *Bà đi rất nhanh, như sợ người ta đòi lại.* ~BAT-069@3:-6
+BBC-016 trung | BI.cuoi.dua@.35 BONG.dt@-.35 | Cũng tối đó, Bi chạy vào phòng tớ, giơ lên một bức tranh. Nó vẽ cả buổi chiều. Tớ đang đếm phiếu. Tớ không ngẩng lên. Tớ nói: "*Đẹp đấy. Tuyệt vời.*" ~BAT-247@9:-3
+ trung | BI.vui.noi@.35 BONG.dt@-.35 | {BI} Chị ơi. *Chị có nhìn không?*
+ can | BI.meu | Rẹt. Máy in ra một tờ. Phẳng lì, bóng loáng. Không có khói. Bi cầm tờ phiếu, nhìn nó một lúc. Rồi nó cất bức tranh ra *sau lưng*. ~BAT-247@.2 ~BAT-066@5
+== MÁY KHEN TỰ ĐỘNG
+# nghi
+BBC-002 trung | BONG.Đắc_ý_nhếch_mép.gio@-.35 =610@.45,.1*1.5^tinh | Mỏi mồm quá, tớ nghĩ ra một ý thiên tài. Khen là việc lặp đi lặp lại. Mà việc lặp đi lặp lại thì *để máy làm*! Tớ lắp cái loa cũ vào cái máy giặt hỏng. ~BAT-057@3 ~BAT-035@9
+ trung | BONG.hao.vo@-.4 =610@.4,.1*1.6^tinh | {MAY} Bạn thật tuyệt vời. Bạn thật tuyệt vời. *Bạn thật tuyệt vời.* Bạn... thật... tuyệt... vời. ~BAT-248@.2:-6 ~BAT-247@1 ~BAT-247@3 ~BAT-247@5
+ rong! | BONG.cuoi.nhao@0 *106 =608@-.9,-.1*1.5 =608@.9,-.1*1.7 | Phiếu tuôn ra như thác! Tràn khỏi phòng, tràn ra cầu thang, tràn xuống phố! Một giờ, một triệu phiếu! *Tớ là người giàu nhất thế giới!* ~BAT-229@.2 !!MỘT TRIỆU!
+BBC-016 trung | BONG.hao.cat@0 =028@-.75,-.1*1.4 =028@.75,-.1*1.2 =067@1.2,-.3*1.2 | Tớ mua một tủ nơ. Mua luôn cả tiệm bán nơ. Mua một cái biển đèn ghi "*Bông giàu*", cắm ngay trước cửa. Buổi tối nó nháy sáng tới mức gà gáy nhầm. ~BAT-254@6 ~BAT-084@9
+ trung | BONG.vui.noi@-.4 TEO.Đơ_cứng@.4 =608@0,-.4*1.8 | Tớ ngồi trên đỉnh núi phiếu, gọi Tèo sang chơi: "Này, cậu thấy tớ thế nào?" Tèo đáp, mắt nhìn đâu đâu: "*Bạn thật tuyệt vời.*" ~BAT-034@8
+ can | BONG.roi | Tớ hỏi lại: "Không, *thật ấy*." Tèo nghĩ một lúc lâu, rồi nói: "Bạn thật... tuyệt vời... *ấy*."
+BBC-016 trung | BONG.hao.dua@-.4 BI.thuong@.4 =608@0,.3*1.2 | Tớ xách cho Bi hẳn một bao tải: "Này, cho em. *Một trăm nghìn lời khen!* Thích gì thì mua." Bi nhìn cái bao tải. Nó không cầm.
+ can | BI.nguong.noi | {BI} Em xin *một câu* thôi. Nhưng mà... chị nói cơ.
+ can | BONG.Mắt_đảo_tìm_cớ | Tớ bảo: "Để lúc khác nhé, máy đang chạy." Rẹt. Rẹt. Rẹt. *Câu "để lúc khác" thì không máy nào in ra tiền cả.* ~BAT-247@3 ~BAT-247@4
+# rac 38
+BBC-197 rong | N172.chan@0 BONG.ha@1.1 | Ngày hôm sau, có chuyện lạ. Tớ ra đường, khen cô hàng xóm: "Áo cô đẹp quá!" Cô quay lại nhìn tớ. *Mặt cô không có gì cả.* Không vui, không buồn. Như nghe báo giờ. ~BAT-207@.3:-4
+ trung | N22.Đơ_cứng@-.4 N117.Đơ_cứng@.4 | "Bạn thật tuyệt vời." "Vâng, bạn cũng thật tuyệt vời." Hai bác nói với nhau, mắt nhìn vào *hai cái cột điện khác nhau*. ~BAT-248@.3:-6
+ can | BONG.so | Máy tớ khen nhiều quá. Khen tới mức *lời khen hết chỗ để chui vào tai*. Cả phố phá sản. Không phải phá sản tiền. *Phá sản cảm xúc.*
+BBC-083 trung | N200.nghi.gio@.4 N117.Đơ_cứng.ngoi@-.35 | Bệnh viện đông nghịt. Bác sĩ cầm cái búa nhỏ gõ vào đầu gối bệnh nhân, nói: "Bác giỏi quá!" Chờ. *Không giật.* Bác sĩ ghi vào sổ: điếc lời khen, giai đoạn ba. ~BAT-107@.2:-7 ~BAT-032@3
+BBC-014 trung | N44.vui.Đi_thường@-.2 ME.Đơ_cứng@.5 | Em bé nhà bên hôm ấy bước được *bước đầu tiên* trong đời. Mẹ em nói đều đều: "Tuyệt vời." Em bé đứng im, nghĩ ngợi. Rồi em *ngồi xuống*, không bước nữa. ~BAT-068@2 ~BAT-066@7
+BBC-035 trung | COM.vui.Múa_nhịp_đơn@0 | Tối thứ Sáu, Cốm múa ở hội trường. Bài múa Cốm tập ba tháng. Có một đoạn phải xoay trên một chân, Cốm ngã *bốn mươi mốt lần* mới làm được.
+ can | COM.long.cui | Tối ấy Cốm xoay được. *Một vòng tròn hoàn hảo.* Cốm dừng lại, thở hổn hển, chờ. ~BAT-030@1 ~BAT-066@6
+BBC-053 rong | N172.Đơ_cứng.vo@0 N94.Đơ_cứng@1.1,-.3 N206.Đơ_cứng@-1.1 | Cả hội trường nói cùng một lúc, cùng một giọng: "*Bạn. Thật. Tuyệt. Vời.*" Rồi đứng dậy, đi về. Tiền rơi đầy sân khấu. ~BAT-248@3 ~BAT-247@6
+# buon
+BBC-006 trung | COM.khoc.Ngồi_bệt_ôm_gối@.3 BONG.nguong@-.4 | Tớ chạy ra sau cánh gà. Cốm ngồi trong góc, xung quanh toàn phiếu là phiếu. Tớ bảo: "Cậu kiếm được *mười nghìn* đấy!"
+ can | COM.khoc.noi | {COM} Có ai thấy tớ xoay *một chân* không? Cậu có thấy không, Bông?
+ can | BONG.Hối_lỗi_cụp_mắt | Tớ không trả lời được. Vì lúc Cốm xoay, tớ đang cúi xuống... *nhặt phiếu*. ~BAT-207@2:-4
+BBC-017@-1.5,0,1.5 toi=.25 trung | BONG.meu@-.4 =006@.4,.2*1.3 | Về nhà, tớ đi ngang phòng Bi. Hộp màu của nó đóng nắp. Cất gọn trên nóc tủ. Từ hôm ấy, em tớ *không vẽ nữa*. ~BAT-068@.4:-8
+ trung | BONG.Hối_lỗi_cụp_mắt@-.35 =610@.45,.1*1.3 | Ngoài kia cái máy vẫn đang nói. "Bạn thật tuyệt vời." Nó nói với cái cửa. Nó nói với con muỗi. Nó nói với *tớ*. Và tớ thấy mình chẳng tuyệt vời gì cả. ~BAT-248@.3:-8
+== CÁI TAY THỨ BA
+# nghi 41
+BBC-017@-1.5,0,1.5 toi=.25 trung | BONG.suy.Cúi_nhặt@0 =007@.5,.2/.0*1.5 | Dưới gầm bàn có một tờ giấy gấp tư. Bức tranh hôm nọ. Lần này tớ ngồi xuống sàn. Tớ bật đèn lên. Và tớ *nhìn*. ~BAT-044@5
+BBC-016 trung | BONG.nghi.Đọc_thư_run_tay@0 | Bi vẽ hai chị em đi trên phố. Trời màu cam. Mèo Mướp to bằng cái ô tô. Còn tớ thì có... một, hai, *ba cái tay*. Tớ định cười. Rồi tớ thôi. ~BAT-034@8
+ trung | BONG.nghieng@-.35 BI.nguong@.35 | Tớ gọi Bi sang, chỉ vào tranh, hỏi: "Em ơi, sao chị lại có *ba tay*?"
+ can | BI.nguong.noi | {BI} Tại chị hay cầm điện thoại một tay. Cầm bánh một tay. Thế thì phải có *thêm một tay*... để dắt em chứ.
+ can | BONG.Rưng_rưng_cố_nén | Tớ nhìn lại. Cái tay thứ ba ấy vẽ cẩn thận nhất. Đủ năm ngón. Nắm lấy một bàn tay bé xíu. *Tô đi tô lại, tới mức giấy hơi rách.* ~BAT-066@8
+ trung | BONG.long.noi@-.35 BI.long@.35 | "Bi này," tớ nói, mà giọng tớ nghe lạ lắm. "Chị thích nhất *cái tay thứ ba*. Vì em đã nghĩ hộ chị cái mà chị quên."
+# giai
+ trung! | BONG.ha@-.4 BI.cuoi.nhao@.4 *166@0,.2 | Phụt! *Khói ba màu!* Khói bay kín phòng, bay lên trần, bay ra cửa sổ! Một tờ phiếu rơi xuống. Trên tờ phiếu, ở chỗ ghi số tiền... *để trống*. ~BAT-331@.1:2 ~BAT-225@5:-6 !!KHÓI RỒI!
+ trung | N205.cuoi.noi@.3 BONG.ha@-.4 | {NHI} Tờ này *không có mệnh giá* đâu chị. Em làm phiếu bao nhiêu năm, chỉ gặp mấy tờ như thế. Người ta không đem tiêu. Người ta *cất vào túi áo trong*.
+ can | BONG.long | Túi áo trong. *Bà nội!* Tớ hiểu rồi. Tờ của bà đâu có giả. Tờ của bà là tờ *thật nhất* cả thành phố! ~BAT-057@2 ~BAT-070@5
+# giai 47
+BBC-034 rong! | BONG.gio.hao@0 N22.nghi@-.8,-.2 COM.nghi@.6,-.2 N206.gian@1.1 | Tớ trèo lên bục giữa quảng trường, hét thật to: "Bà con ơi! Từ giờ, khen ai thì phải kể được *một chi tiết thật*! Không nhìn kỹ thì *đừng khen*!" ~BAT-219@.2:-8
+ trung | BONG.Rưng_rưng_cố_nén@-.35 COM.ha@.35 | Rồi tớ quay sang Cốm: "Hôm ấy tớ không xem. Tớ xin lỗi. Tối qua tớ xin chú bảo vệ cho xem lại băng. Xem *mười một lần*."
+ trung | BONG.long.noi@-.35 COM.Rưng_rưng_cố_nén@.35 | "Vòng cuối, cậu suýt ngã. Ngón chân út của cậu *co lại*, rồi cậu đứng vững. Tớ chưa thấy ngón chân út nào *gan* như thế."
+ trung! | COM.cuoi.nhao@.35 BONG.cuoi@-.35 *166@0,.2 | Cốm vừa khóc vừa cười. *Khói ba màu!* Cả quảng trường ồ lên. ~BAT-225@1 ~BAT-331@.2
+BBC-034 trung | N22.nguong.gai@-.35 N117.nghi@.4 | Bác bán phở gãi đầu, quay sang bác tổ trưởng: "Bác này. Lần nào ăn xong, bác cũng *xếp ghế lại* cho em. Mười năm rồi. Em thấy hết, mà em quên chưa nói." ~BAT-331@11:-4
+BBC-034 trung | TEO.nguong.noi@-.4 DUY.nghi@.4 | {TEO} Duy này. Hôm tớ ngã xe, ai cũng hỏi xe có sao không. Có mỗi cậu ngồi đếm xem tớ xước *mấy chỗ*.
+ trung | DUY.nguong.noi@.4 TEO.long@-.4 *166@0,.1 | {DUY} Chín chỗ. Tớ mua có tám miếng băng. Chỗ thứ chín... *tớ dán bằng nhãn vở của tớ*. ~BAT-331@6
+ can | TEO.cuoi.noi | {TEO} Tớ biết. Cái nhãn vở ấy, tớ *vẫn giữ*.
+BBC-034 trung | ME.nguong.nghieng@.35 BO.long@-.35 | Bố hít một hơi: "Em có cái tật, ngủ rồi mà vẫn với tay *kéo chăn cho anh*." Mẹ bảo đồ khỉ. Mà mẹ đỏ mặt. Khói bay nhiều tới mức chuông báo cháy kêu. ~BAT-175@7
+ trung | BO.vui.noi@-.35 ME.ha@.35 | {BO} Còn cái *khuỷu tay* em, anh khen hôm trước ấy. Có cái sẹo, hồi em ngã xe lúc đèo anh đi thi. Anh đỗ. *Em thì sẹo.*
+BBC-196 trung | BA.vui.dua@-.35 N206.Hối_lỗi_cụp_mắt@.4 | Ngài Thống đốc đích thân trả lại con dấu đỏ, xin lỗi bà nội. Bà bảo không sao, rồi bà nhìn ngài một lúc: "Cháu thức khuya nhiều lắm phải không? *Cúc áo cháu cài lệch một hàng.*"
+ can | N206.khoc | Ngài Thống đốc òa khóc. Hai mươi năm làm ngân hàng, đó là lần đầu tiên *có người nhìn ngài*, chứ không nhìn cái két. ~BAT-331@7:-4
+BBC-014 trung | N44.cuoi.Đi_thường@-.4^di=.35 ME.cuoi.vo@.8 | Em bé nhà bên được mẹ nói lại: "Con bước chân *trái* trước, y như bố con!" Em bé đứng dậy, bước một mạch từ ghế ra tới tận cổng. Bằng chân trái trước. ~BAT-068@4 ~BAT-072@7
+BBC-001 trung | THAY.hao.dua@.35 DUY.long@-.4 =086@0,.35/.5*1.4 | Thầy Nghiêm phát lại bài cho Duy. Dưới dòng "chữ như gà bới", thầy viết thêm: "*Thầy vẫn đọc được, vì thầy muốn đọc.*" ~BAT-191@3:-4
+# ket
+BBC-035 trung! | COM.cuoi.Múa_nhịp_đơn@0 *36 | Tối ấy Cốm múa lại. Lần này tới đoạn xoay, Cốm ngã thật. Cả hội trường đứng dậy. Không ai nói tuyệt vời. Người ta hỏi: "*Có đau không con?*" Rồi mới vỗ tay. ~BAT-031@5 ~BAT-072@11
+BBC-196 trung | N206.vui.gio@.4 N205.cuoi.nhao@-.4 | Ngân hàng Lời Khen đổi biển, thành *Phòng Đọc Lời Khen*. Ai buồn thì vào, xin lại tờ phiếu cũ của mình, ngồi đọc. Trà nóng miễn phí. ~BAT-016@.3:-8
+BBC-014 rong | ME.cuoi@-.75 BO.cuoi.Ôm_bụng_cười_lăn@-.1,.1 BI.cuoi@.35,-.3 BONG.cuoi@.8 =089@.1,.5*1 | Bữa tối nhà tớ dài hẳn ra. Ai cũng kể một chuyện nhỏ về người ngồi cạnh. Canh nguội từ bao giờ, mà *không ai để ý*. ~BAT-073@4:-4
+BBC-002 trung | BONG.vui.keo@-.35 =610@.4,.1*1.5^tinh | Còn cái máy khen. Tớ định tháo nó ra. Tớ vặn con ốc thứ nhất, con ốc thứ hai. Tự nhiên nó lắp bắp: ~BAT-035@4 ~BAT-248@6:-9
+ trung | BONG.ha@-.4 =610@.4,.1*1.5^tinh | {MAY} Bạn thật... thật... *tay bạn ấm*. Con ốc thứ ba của tôi lỏng từ hôm đầu. Bạn là người đầu tiên *vặn lại*.
+ can | BONG.Xúc_động_mím_môi | Từ miệng loa, phun ra một sợi khói bé tí, méo mó, có đúng *một màu rưỡi*. Thế mà tớ để cái máy lại. Mỗi ngày nó học *một* câu. Có hôm nó học không ra câu nào, thì nó im. ~BAT-331@1:-6
+BBC-025 trung | N21.vui@.35 BONG.vui@-.4 =044@0,.3/.4*1.4 | Rau muống về giá cũ. Phiếu bé ngoan lại chỉ là phiếu bé ngoan. Đi chợ lại nghe: "Rau gì mà héo thế?" Rồi có người nói thêm: "*Nhưng hôm nay chị buộc lạt khéo.*" ~BAT-104@.2:-7
+BBC-019 trung | BA.vui@.35 ONG.vui.gai@-.35 | Bà nội có một cái hộp thiếc. Bên trong có ba tờ phiếu cũ. Không tờ nào ghi số tiền. Ông hỏi sao không tiêu đi. Bà bảo: "*Tiêu rồi đấy chứ. Mỗi hôm lấy ra đọc một lần.*"
+BBC-016 trung | BONG.vui.Xoa_đầu@-.3 BI@.3 | Còn tớ, tớ đóng khung bức tranh, treo ngay đầu giường. Tớ nghiệm ra một điều. *Lời khen thật không cần mệnh giá.* Nó chỉ cần người ta *ngẩng lên nhìn*.
+# lat
+BBC-030 trung | BI.hao.dua@-.35 N29.long@.35 =612@1.1,-.1*1.1 | Hôm sau Bi cầm tờ phiếu để trống ra xe kem. Cô bán kem nhìn tờ phiếu, nhìn Bi, rồi lắc đầu: "Tờ này quý quá. *Cô không đủ tiền thối.*" ~BAT-017@.2:-8
+ can | BI.suy.noi | {BI} Thế... cô cho cháu *nợ* tờ này, còn cháu ăn trước một que dâu, được không ạ?
+BBC-001 trung | TEO.hao.gio.noi@-.4 THAY.nghi@.4 | {TEO} Em thưa thầy, em khen thầy có chi tiết thật ạ! Hôm nay thầy... *dính hạt cơm trên ria mép*! ~BAT-066@5
+ can! | THAY.Đơ_cứng *166@0,.3 | Khói có bay. *Nhưng là bay từ tai thầy ra.* ~BAT-331@.3 ~BAT-182@2 !!HAI TIẾT PHẠT
+# chao
+BBC-016 trung | BONG.cuoi.vay | [[ket:XEM TIẾP PHIM NÀY NHA!]] Hôm nay bạn thử khen một người trong nhà nhé. Nhưng nhớ *nhìn kỹ* rồi hãy khen, kể đúng một chi tiết thật thôi. Xem có khói không. Đăng ký kênh, Bông chào bạn! +7s
