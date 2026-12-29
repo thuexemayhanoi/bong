@@ -1,0 +1,154 @@
+tap: 1088
+khung: ngang
+phim: 88
+ten: Nếu Mặt Trăng lùi xa theo lời hứa hão
+nhom: Nếu thì
+do: BONG=004
+bia: HỨA HÃO/MẤT TRĂNG
+bia_kieu: vat
+bia_lech: -.12
+bia_gan: 1.5,.62,.55
+bia_canh: 2
+bia_luc: .5
+tieude: Nếu Mỗi Lời Hứa Hão Đẩy Mặt Trăng Lùi Xa | Phim Hoạt Hình 3D Bông Đại Tỷ
+mota: Mặt Trăng thật vẫn lùi xa Trái Đất khoảng 3,8 xăng ti mét mỗi năm. Còn ở phố Bông, cứ một lời hứa không giữ là trăng kêu tách một cái rồi lùi thêm đúng chừng ấy. Cả phố hứa suông, trăng Trung thu bé bằng hạt đỗ, thủy triều lệch giờ, và chú Cuội phải viết thư trách.
+tukhoa: mặt trăng, giữ lời hứa, trung thu, chú Cuội, thủy triều, nếu thì, phim hoạt hình 3D, bài học giữ lời
+ghim: Bạn đang nợ ai một lời hứa nhỏ nào không? Làm luôn hôm nay đi, trăng đang nghe đấy 🌙
+# mo
+BBC-327 trung | BI.ha.Ngước_trời_chỉ_trỏ@-.4 BONG.nghi@.35 | [[mo:290/THƯ TRÁCH/Gửi phố Bông/Hứa nhiều quá, giữ ít quá/Trăng trôi xa rồi]] Tối hôm ấy, một lá thư rơi từ trên trời xuống mái nhà tớ. Người gửi: *chú Cuội*. Lý do: trăng nhà chú đang trôi đi mất. ~BAT-323@.4 ~BAT-332@8:-20
+ trung! | N161.ha@.45,-.6/.55*1.1^lo BONG.ha@-.45 | Tách! Đấy, bạn nghe không? Vừa có người hứa *"tí nữa tớ làm"*. Và Mặt Trăng vừa lùi thêm một nấc. ~BAT-305@.1:2
+ can | BONG.Mắt_đảo_tìm_cớ | Người vừa hứa xong câu ấy... *là tớ*. ~BAT-034@3
+==! NẾU MẶT TRĂNG LÙI XA THEO LỜI HỨA HÃO
+# vd
+BBC-327 trung | DUY.hao.gio@-.35 BONG.nghieng@.35 N161.vui@1.2,-1/1.2*1^lo | Chuyện bắt đầu từ Duy. Duy khoe trên mái nhà: "Cậu biết không, Mặt Trăng *đang bỏ đi* đấy. Mỗi năm nó lùi xa mình một tí." ~BAT-103@.2:-9
+ can | DUY.hao.noi | [[so:3,8 cm/Mặt Trăng lùi xa Trái Đất mỗi năm/Nguồn: NASA/JPL]] Khoảng *ba phẩy tám xăng ti mét* một năm. Người ta chiếu tia sáng lên gương đặt trên đó rồi đo được.
+ trung | BONG.ha@.35 DUY.vui@-.4 N161.vui@1.2,-1/1.2*1^lo | Tớ nhìn ông trăng tròn vành vạnh. Tớ thương quá: "Thế sao nó lại đi? *Mình làm gì cho nó giận à?*"
+ can | DUY.nghi.noi | {DUY} Tại thủy triều. Khoa học đàng hoàng. *Không giận ai hết.*
+ trung | BONG.nghi.Ngước_trời_chỉ_trỏ@0 *005 | Nhưng mà tối ấy tớ nằm nghĩ. Tớ hỏi chơi một câu: "*Nếu* nó đi thật vì giận thì sao nhỉ?" Bạn xem mấy phim trước thì biết rồi. Tớ mà hỏi chữ "nếu" là *kiểu gì cũng có chuyện*. ~BAT-331@6:-5
+# vd 33
+BBC-015 trung | ME.nghi.hong@-.4 BONG.nguong.dt@.4 =121@0,.1*1.2 | Sáng hôm sau, mẹ gọi: "Bông ơi, chồng bát còn nguyên kìa con!" Tớ đang xem dở cái clip. Tớ đáp như mọi ngày: "Dạ, *tí nữa con rửa*!" ~BAT-079@.3:-7
+ can! | BONG.ha.giat | Tách! ~BAT-305@.1:3
+ trung | BONG.nghi.nghieng@0 | Tớ dỏng tai lên. Tiếng gì nhỉ? Nghe như có ai *bấm bút bi*, mà cái bút ấy to bằng quả núi. ~BAT-207@.2:-9
+ trung | BI.Tham_ăn_thèm_thuồng@-.35 ME.nghi.chi@.4 =143@.1,.35*1.2 | Cùng lúc ấy, Bi ôm gói bim bim: "Em ăn *một miếng thôi*!" Tách! Rồi lại: "Miếng này là miếng cuối!" Tách! Nó còn hứa thêm được bốn lần nữa mới hết gói. ~BAT-305@6:2 ~BAT-305@9.5:2
+BBC-014 trung | BO.vui.dt@-.35 BI.long@.4 | Bi kéo áo bố: "Bố ơi, Chủ nhật này đi công viên nhé?" Bố gật, mắt vẫn dán vào điện thoại: "Ừ, *Chủ nhật bố đưa đi*!" Câu ấy bố đã nói từ hồi Bi còn bò. ~BAT-053@.3:-12
+ can! | BI.ha@0 | Tách! Tách! *Hai tiếng.* Vì bố có tiền án. ~BAT-305@.1:3 ~BAT-305@.7:3
+BBC-327 trung | DUY.ha@-.4 =769@.4,.35*.9 BONG.ha@.9,-.2 | Tối ấy Duy đo lại trăng. Nó đo ba lần, mặt tái đi: "Trăng lùi rồi! Một ngày bằng *cả ba năm cộng lại*!"
+ can | BONG.Đếm_ngón_tay.suy | [[luat:Hứa hão một câu: trăng lùi 3,8 cm/Trăng kêu TÁCH một cái/Hứa bù bằng miệng: không tính]] Tớ đếm. Tớ một câu. Bố hai câu. Ba tiếng tách. Ba lần ba phẩy tám. *Chết rồi. Là tại nhà tớ!* ~BAT-065@9
+== HỨA CÓ MẤT TIỀN ĐÂU
+# rac 34
+BBC-023 rong< | N117.vui.noi@-.8 N75.vui.vay@-.3,-.2 N47.cuoi@.3 N22.cuoi.gio@.85,-.2 | Tớ chạy ra phố nghe ngóng. Trời ơi. Bạn có biết một buổi sáng bình thường, *cả phố hứa bao nhiêu câu* không? ~BAT-010@.2:-5
+ trung! | N75.vui.noi@-.4 N117.vui.gat@.35 | "Hôm nào rảnh *qua nhà tôi ăn cơm* nhé bác!" "Vâng, nhất định rồi!" Tách! Tách! Hai bác ở cạnh nhà nhau. Hai bác hẹn bữa cơm ấy từ năm kia. ~BAT-305@3.5:2 ~BAT-305@4.3:2
+ trung | ME.vui.dt@-.3 BONG.chan.ngoi@.45 =091@1.05,.1*1 | Mẹ tớ gặp cô Ba ngoài ngõ: "Bông đợi mẹ nói chuyện *một phút thôi* nhé!" Một phút của mẹ dài bốn mươi phút. Tớ đã đo nhiều lần rồi. Tách! ~BAT-305@11:3
+BBC-004 trung | COM.vui.noi@-.35 MIT.vui.gat@.4 | Cốm ghé tai Mít: "Tớ kể cho mỗi cậu thôi nhé. Cậu *hứa đừng nói ai* đấy!" Mít gật. Tách một cái. Mà lạ, tiếng tách ấy kêu *từ cả hai phía*. ~BAT-305@9:2 ~BAT-305@9.6:2
+ trung | N30.vui.dt@0 =245@.8,-.3*1.1 | "Em *tới đầu ngõ* rồi chị ơi!" Chú giao hàng nói thế. Tớ đứng ở đầu ngõ. Đầu ngõ không có ai. Tách! ~BAT-305@8:3
+BBC-001 trung | TEO.vui.gio@-.4 THAY.chan@.4 | "Thưa thầy, *mai em nộp* ạ!" Tèo nói câu này đã quen miệng. Bầu trời trên mái trường kêu một tràng như bỏng ngô. ~BAT-305@4 ~BAT-305@4.4 ~BAT-305@4.7 ~BAT-305@5 ~BAT-305@5.4
+BBC-030 trung | N43.hao.Tạo_dáng_catwalk@-.35 N42.vui@.45 | "Từ *thứ Hai* tuần sau tớ tập thể dục!" "Tớ cũng thế!" Tớ xin thống kê: riêng câu này, cả nước nói mỗi tuần bảy lần, trừ thứ Hai. ~BAT-305@3:2
+BBC-170 trung! | N117.hao.Gọi_loa_tay@-.3 =226@.5,.1*1.3 | Rồi tới cái loa phường: "Kính thưa bà con, cái ổ gà ở ngõ Sáu *sẽ được sửa trong tuần này*!" Câu ấy phát lần đầu từ khi tớ học mẫu giáo. ~BAT-174@.2:-6
+BBC-327 rong! | N161.ha@.3,-1/1.3*1.2^lo *143@-.6,0 | *Rắc.* Không phải tách nữa. Là rắc. Mặt Trăng giật nảy mình, lùi hẳn một quãng, còn phải bám vào một đám mây cho khỏi ngã. ~BAT-032@.2 ~BAT-305@.3:4 !!RẮC!
+# rac 38
+BBC-025 trung | N297.hao.Tạo_dáng_catwalk@0*1.1 *129 | Và tớ nhìn thấy *nó*. Nó đi dạo trong chợ, tròn vo, bóng mượt. Cứ ai hứa một câu là nó phồng lên một tí, xoa bụng, liếm mép. ~BAT-282@6:-5
+ can | N297.Đắc_ý_nhếch_mép.noi | {CT} Chào em. Anh là *Lời Hứa Hão*. Hứa đi em! Hứa có mất tiền đâu!
+ trung | N297.cuoi.gio@.35 BONG.nghi@-.4 | "Nó dễ lắm! Người ta nhờ gì, em cứ *ừ*. Ừ xong là người ta vui. Em cũng vui. Còn làm hay không, *để anh lo*!"
+ can | BONG.nghi.noi | "Thế anh lo thế nào ạ?" Nó cười hì hì: "Anh... *cũng không làm*." ~BAT-034@6
+BBC-025 trung | N297.cuoi@-.1*1.4 N21.vui@.8,-.2 N39.vui@-.85,-.2 | Tới trưa nó đã to bằng cái tủ lạnh. Cô bán rau hứa mai cân đủ. Bác Tư hứa trả cái kìm. Anh sinh viên hứa *đây là gói mì cuối cùng*. ~BAT-282@.3:-6 ~BAT-305@5 ~BAT-305@8 ~BAT-305@11
+# nghi
+BBC-327 trung | %1.hao@0*1.7^tinh | Tớ xin nói công bằng: trong cả thành phố chỉ có mèo Mướp là *vô tội*. Mướp chưa hứa với ai điều gì bao giờ. Nó cũng chưa làm gì bao giờ. ~BAT-080@6:-4
+BBC-327 trung | BI.meu.Ngước_trời_chỉ_trỏ@-.35 BONG.suy@.4 N161.meu@1.2,-1/1.5*.6^lo | Tối thứ Tư, trăng chỉ còn *bằng cái đĩa*. Tối thứ Năm, bằng cái bánh quy. Bi đứng nhìn mãi: "Chị ơi, ai đang ăn ông trăng thế?" ~BAT-306@.2:-9
+ can | N161.khoc | {NHI} Tớ có muốn đi đâu. *Mỗi lần người ta quên, tớ lại nhẹ đi một ít.*
+== TRĂNG BÉ BẰNG HẠT ĐỖ
+# rac 14
+BBC-278 trung | N283.roi.gai@-.35 =298@.5,.1*1.4 BONG.ha@1.1,-.2 | Trăng đi xa thì biển nó loạn. Chú đánh cá ở làng chài gọi điện cho phường: "*Thủy triều nó quên giờ*! Tôi đi ngủ thì thuyền ở dưới nước, dậy thì thuyền ở trên cây!" ~BAT-306@.2:-5 ~BAT-202@.2:-10
+ trung | N283.nghi.noi@.35 BONG.suy@-.4 | Mặt Trăng kéo nước biển, bạn biết không? Nó nắm hai mép biển như nắm cái chăn, kéo lên, hạ xuống, ngày nào cũng thế. Giờ tay nó *với không tới*.
+ trung | =738@-.4,.1*1.3 =298@.5,.2*1.1 | Mấy con cua đang đi về nhà thì nước rút mất. Chúng đứng giữa bãi, chưng hửng, như người *lỡ chuyến xe buýt cuối cùng*. ~BAT-292@.2:-4
+BBC-327 trung | %1.meu@-.2*1.6^tinh BONG.meu@.55 | Mèo Mướp cũng buồn. Đêm nào nó cũng ngồi trên mái nhà hát cho trăng nghe. Giờ trăng xa quá, nó phải *hát to gấp đôi*. Cả xóm viết đơn. ~BAT-172@4:-4
+BBC-280 trung | N296.roi.keo@-.35 N161.so@.5^lo *128@0,.2 | Trên cung trăng, chú Cuội đang uống trà thì cả cái nhà giật một cái, chén trà *đổ hết vào râu*. Chú phải lấy dây buộc mặt trăng vào gốc đa. Buộc năm vòng. ~BAT-305@3:4 ~BAT-061@4.5
+ can | N296.Bực_mà_nhịn.noi | {TT} Ngày xưa chú hay nói dối thật. Nhưng mà các cháu bây giờ... *đông quá*!
+BBC-229 trung | N238.so@0 | Tivi đưa tin: "Theo tính toán, với tốc độ hứa hiện nay, tới *rằm Trung thu*, Mặt Trăng của chúng ta sẽ to bằng... một hạt đỗ. Đài chúng tôi *hứa* sẽ tiếp tục cập nhật." Tách. ~BAT-049@.3:-4 ~BAT-305@15:3
+BBC-179 trung | N181.nghi.noi@-.35 N170.hao@.4 | Hội đồng thành phố họp khẩn. Ông chủ tọa đập bàn: "Tình hình rất nghiêm trọng! Chúng tôi xin *hứa* sẽ giải quyết dứt điểm!"
+ can! | N181.Đơ_cứng | *Rắc!* Ông bịt miệng lại. Ông thư ký ghi vào biên bản: "Vừa mất thêm ba phẩy tám xăng ti mét." ~BAT-305@.1:4
+BBC-174 rong< | N172.hao.gio@-.6 N173.hao.gio@.6 | Cả thành phố kéo ra quảng trường. Ai cũng hối hận lắm. Ai cũng muốn sửa sai. Nên bốn nghìn người giơ tay lên, *cùng hô một câu*... ~BAT-219@.2:-5
+ trung! | N172.hao.Gọi_loa_tay@0 | "Chúng tôi xin hứa... từ nay sẽ *không bao giờ hứa hão nữa*!!!"
+BBC-327 rong! | N161.ha@.3,-1.6/2*.18^lo | Tớ nhắm mắt lại. Tớ biết trước mà. *Tách tách tách tách tách tách!* ~BAT-305@3:3 ~BAT-305@3.3:3 ~BAT-305@3.6:3 ~BAT-305@3.9:3 ~BAT-305@4.2:3 ~BAT-305@4.5:4 ~BAT-305@4.8:5
+ can | BONG.chan | Bốn nghìn câu một lúc. Trăng còn đúng *hạt đỗ*. Mà hạt đỗ xanh, không phải đỗ đen đâu nhé.
+# rac 36
+BBC-279 trung | N51.hao.Kéo_dây_cả_nhóm@-.7 N30.hao.Kéo_dây_cả_nhóm@-.15 N75.hao.Kéo_dây_cả_nhóm@.4 =772@1,-.3*1.1 | Phố tớ không chịu thua. Các chú bện một *cái dây kéo trăng*. Dây dài, chắc, đẹp. Bện bằng gì? Bằng tất cả những lời hứa của cả phố, buộc lại với nhau. ~BAT-219@.2:-7
+ trung! | N51.ha.nga@-.7 N30.ha.nga@-.1 N75.ha.nga@.5 *014 | Kéo một cái. *Phựt!* Tất nhiên là đứt. Dây bện bằng lời hứa hão thì khác gì bện bằng *hơi thở*. Ba chú ngã ngồi thành một chồng. ~BAT-285@1.5 ~BAT-031@2.2
+BBC-323 trung | N340.nghi.ngoi@.3 BONG.long.ngoi@-.4 | Bà nội bảo: "Cóc nghiến răng thì trời còn phải nghe. Ra hỏi *Cụ Cóc* xem." Cụ Cóc sống ở đình làng, già hơn cả cái đình, và rất ghét bị làm ồn. ~BAT-103@.2:-9
+ can | N340.nghi.noi | {COC} Kéo bằng dây hả? Vớ vẩn. Trăng nó có tai chứ có *cái móc* đâu.
+ trung | N340.nghi.gio@.3 BONG.ha@-.4 *164 | Cụ nghiến răng kèn kẹt một hồi, ghé tai nghe trời, rồi bảo: "Hứa mà quên thì nó lùi. Hứa mà *làm*, thì nó nhích về. Nhích có tí thôi. Nên phải kiên nhẫn." ~BAT-332@.3:-2
+ can | N340.Bực_mà_nhịn.noi | {COC} Mà nhớ: *bé thôi*. Trăng nó sợ mấy câu to lắm rồi.
+== LỜI HỨA TO NHẤT PHỐ
+# rac 37
+BBC-174 trung | BONG.hao.Phát_biểu_trên_bục@0 N172.vui@1.3,-1 | Tớ nghe câu ấy rõ lắm. Bé thôi. Nhớ rồi. Thế mà năm phút sau, tớ đứng trước cả thành phố, tay cầm micro, và tớ... *thấy mình rất quan trọng*. ~BAT-219@.2:-7
+ can! | BONG.hao.Gọi_loa_tay | "Bà con yên tâm! Cháu *hứa*! Đúng *tám giờ tối rằm*, cháu sẽ đưa Mặt Trăng về tận đầu ngõ!" ~BAT-072@6:-1
+BBC-174 rong< | N172.cuoi.vo@-.6 N173.cuoi.vo@.6 BONG.hao@0,.4 *036 | Cả quảng trường vỗ tay rầm rầm. Người ta công kênh tớ lên. Ôi, cái cảm giác lúc *vừa hứa xong* ấy, nó sướng y như lúc làm xong rồi vậy. ~BAT-072@.2:-1
+BBC-023 trung | BI.long.dua@.4 BONG.vui@-.35 =774@.95,.1*.9 | Trên đường về, Bi giơ cái đèn cá chép nó tự dán: "Chị ơi, tối rằm chị *dẫn em đi rước đèn* nhé? Em chờ ở cổng." Tớ xoa đầu nó: "Ừ, chị hứa!"
+ can | BONG.vui.di | Câu ấy tớ nói nhanh lắm. Nhanh tới mức... chính tớ cũng *không nghe thấy*. ~BAT-207@.2:-8
+# nguy
+BBC-279 trung | BONG.hao.chi@-.2 =325@.45,-.1*1.2 DUY.roi@1.1,-.1 | Ba hôm liền, tớ chỉ huy chiến dịch "Đưa Trăng Về". Tớ họp. Tớ vẽ sơ đồ. Tớ phát áo. Tớ đứng lên thang, chỉ tay lên trời, để các bạn *chụp ảnh*. ~BAT-219@.2:-10
+BBC-023 trung | BI.vui.dua@.4 BONG.roi.dt@-.35 =774@.95,.1*.9 | Chiều mười bốn, Bi chạy tới: "Chị ơi, *mai là rằm* rồi đấy! Em dán thêm vây cho cá rồi!" Tớ đang nghe điện thoại. Tớ vẫy tay: "Ừ ừ, chị biết rồi, chị *nhớ mà*!"
+ trung | N171.vui.Cầm_micro_kể_chuyện@.4 BONG.hao.Tạo_dáng_catwalk@-.35 | Phóng viên hỏi: "Em có chắc không?" Tớ đáp: "Dạ chắc ạ. Em *hứa* mà." Đêm nào tớ cũng hứa thêm một ít. Lời Hứa Hão đi sau lưng tớ, to bằng cái ô tô. ~BAT-305@5:0 ~BAT-282@8:-6
+BBC-279 rong< | N175.meu@-.4 =322@.5,.2*1.2 =774@1,.1*1 | Ở sân đình, trẻ con xếp hàng chờ rước đèn. Đèn ông sao, đèn cá chép, đèn hình con khủng long. Đủ cả. Chỉ thiếu đúng *một cái đèn to nhất*, treo trên trời. ~BAT-219@.2:-10
+BBC-279 trung | BONG.roi.chay@0 =314@.6,.3*1 | Tối rằm. Bảy giờ. Trời tối thui. Tớ chạy ngược chạy xuôi. Cái thang ngắn quá. Cái quạt yếu quá. Bảy rưỡi. *Tám giờ kém năm.* ~BAT-160@2:-3
+BBC-174 trung Đêm_không_trăng | N172.nghi.Ngước_trời_chỉ_trỏ@0 | Tám giờ. Cả thành phố ngẩng lên. Trên trời có một chấm sáng bé tí. Nó run run. Rồi... ~BAT-066@7:-3
+BBC-174 rong! Đêm_không_trăng | N172.ha@-.5 N173.ha@.5 BONG.ha@0,.4 | *TÁCH.* Tối đen. Không còn chấm nào nữa. ~BAT-305@.1:8 ~BAT-333@1:-3 !!TÁCH!
+ can | BONG.Đơ_cứng | Không ai mắng tớ câu nào. Người ta chỉ lặng lẽ thắp đèn pin, dắt con về. Giá mà có ai mắng thì *đỡ hơn*. ~BAT-207@.2:-5
+# buon
+BBC-327 trung | BONG.khoc.ngoi@-.3 DUY.meu@.4 | Tớ leo lên mái nhà ngồi khóc. Duy bật đèn pin đọc máy đo: "Lạ nhỉ. Trăng chưa mất hẳn vì câu tám giờ đâu. Nó mất vì *một câu khác*. Bé tẹo. Nói lúc tan học." ~BAT-103@.2:-9
+ can | BONG.nghi | Tớ lục trong đầu. Lúc tan học. Tớ đi với Bi. Nó giơ cái đèn... Ôi. *Ôi không.* ~BAT-066@6
+BBC-023 trung Đêm_không_trăng | BI.Ngủ_gật.ngoi@-.1 =774@.5,.2*.9 | Ở đầu ngõ, Bi ngồi trên bậc cửa, ôm cái đèn cá chép. Nến bên trong cháy hết từ lâu. Nó mặc cái áo đẹp nhất. Nó chờ tớ *từ sáu giờ*. Bây giờ là mười giờ. ~BAT-102@.2:-9
+ trung | BONG.khoc.chay@-.6 BI.Ngái_ngủ.ngoi@.2 | Tớ chạy tới. Bi dụi mắt, nó cười: "Chị về rồi à? *Em biết chị bận mà.* Em chỉ sợ em ngủ quên, chị đến lại không thấy em."
+ can | BONG.khoc | Cả thành phố có đèn pin để về nhà. Còn em tớ thì ngồi trong bóng tối, *vì nó tin tớ*. ~BAT-259@.2:-14
+== LỜI HỨA NHỎ
+# nghi 41
+BBC-023 trung Đêm_không_trăng | BI.nghieng@.3 BONG.Hối_lỗi_cụp_mắt.ngoi@-.35 | Tớ mở miệng định nói "Chị *hứa* lần sau..." Rồi tớ ngậm lại. Tớ không hứa nữa. Tớ lấy bao diêm, thắp lại cây nến trong bụng con cá chép. ~BAT-039@11:-6
+ trung | BONG.vui.Cõng@-.1 BI.cuoi@-.1,-.42/.4^lo =774@.85,.1*1 | Rồi tớ cõng nó lên lưng. Hai chị em tớ đi rước đèn. *Một cái đèn. Một con ngõ. Trời không có trăng.* Bi vẫn hát đủ ba lần bài hát. ~BAT-284@4:-6
+BBC-023 rong Đêm_không_trăng | N161.long@.3,-1/1.9*.18^lo BONG.ha.Ngước_trời_chỉ_trỏ@-.6 BI.ha@-.1 | Đi tới cuối ngõ thì tớ nghe thấy một tiếng. Không phải "tách". Nhỏ hơn. *Ấm hơn.* Như ai đặt cái chén xuống bàn. "Tạch." ~BAT-331@9:-3
+ can | BI.ha.Ngước_trời_chỉ_trỏ | {BI} Chị ơi! Có một *hạt đỗ*! Hạt đỗ sáng!
+# giai
+BBC-015 trung | BONG.hao.Rửa_bát@-.2 =121@.5,.1*1.2 ME.ha@1,-.3 | Tớ cõng Bi về, đặt nó lên giường. Rồi tớ đi thẳng vào bếp. Chồng bát từ sáng thứ Ba vẫn còn nguyên. Tớ rửa. *Mười hai cái bát, hai cái nồi.* "Tạch." ~BAT-078@6:-6 ~BAT-331@13:-3
+ trung | ME.ha.nghieng@.4 BONG.vui@-.35 | Mẹ sờ trán tớ xem có nóng không. Mẹ nhìn ra cửa sổ. Hạt đỗ đã thành *hạt lạc*.
+ can | BONG.vui.noi | Tớ không gọi loa. Không chụp ảnh. Tớ chỉ kể cho đúng một người: *Duy*. Duy kể cho mẹ Duy. Mẹ Duy kể ở chợ. Thế là xong, cả thành phố biết.
+BBC-014 trung toi=.3 | BO.long.dua@-.35 BI.ha@.4 | Mười một giờ đêm, bố lay Bi dậy: "Đi thôi con." "Đi đâu ạ?" "*Đi công viên*. Chủ nhật của bố... bắt đầu từ bây giờ." ~BAT-103@.2:-9
+BBC-030 trung toi=.35 | BO.cuoi@-.35 BI.cuoi.nhao@.35 =549@1.2,-.6*1.1 | Công viên đóng cửa từ chín giờ. Hai bố con đứng ngoài hàng rào *nhìn cái cầu trượt*. Nhìn thôi mà cười khúc khích suốt nửa tiếng. "Tạch. Tạch." Hai tiếng. Vì bố nợ lâu. ~BAT-331@11:-3 ~BAT-331@12:-3
+BBC-062 trung | N75.vui.dua@-.35 N117.cuoi@.35 =089@0,.35*1.3 | Sáng hôm sau, bác Ba sang gõ cửa bác tổ trưởng: "Hôm nào rảnh... à không. *Trưa nay.* Mười một giờ. Cá kho. Bác sang nhé!" ~BAT-079@6:-6
+ trung | N75.cuoi.Ăn_bằng_đũa@-.35 N117.khoc.Ăn_bằng_đũa@.35 | Hai bác ăn bữa cơm hẹn *từ năm kia*. Cá hơi mặn. Bác tổ trưởng vừa ăn vừa lau mắt. Bác bảo tại ớt. Cá kho hôm ấy không có ớt. ~BAT-331@5:-4
+BBC-001 trung | TEO.nguong.dua@-.35 THAY.ha@.4 | Ở lớp, Tèo đứng dậy, đặt lên bàn thầy một tập vở. Bài tập của hôm nay. Của hôm qua. Và *của cả học kỳ trước*. Thầy Nghiêm phải ngồi xuống ghế. ~BAT-098@.3:-6 ~BAT-331@10:-3
+ trung | THAY.nguong.dua@.35 TEO.ha@-.4 DUY.ha@-.95,-.3 | Rồi thầy cũng mở cặp, hơi đỏ mặt. Thầy lấy ra xấp bài kiểm tra thầy bảo "*tuần sau thầy trả*" từ tháng Chín. Hóa ra ai cũng có một chồng bát chưa rửa. ~BAT-331@12:-3
+BBC-019 trung | ONG.hao.dua@-.35 BA.ha@.35 =062@0,.4*1 | Còn ông nội thì chải đầu, mặc cái áo để dành, sang gõ cửa phòng bà: "Bà ơi. Tôi hứa đưa bà đi *chụp lại tấm ảnh cưới*. Hôm nay nhé." Ông hứa câu ấy năm tớ chưa đẻ. ~BAT-163@3:-6
+ can | BA.khoc.che | {BA} Cái ông này! *Tôi đã kịp chải đầu đâu!* ~BAT-331@4:-3
+BBC-023 trung | N117.hao.Cấy_lúa,_bới_đất@-.35 N51.hao@.4 =154@.95,.1*1 | Còn cái ổ gà ở ngõ Sáu? Bác tổ trưởng không phát loa nữa. Bác *vác xẻng ra sửa*. Con gà mái nằm trong đó sáu năm phải dọn nhà. ~BAT-280@5:-8 ~BAT-084@10:-6
+# rac
+BBC-025 trung | N297.meu@0*.7 | Lời Hứa Hão ngồi bệt giữa chợ. Nó xẹp đi trông thấy. Nó níu áo từng người: "Hứa gì đi mà! *Một câu thôi!* Hứa giảm cân cũng được!" ~BAT-283@.5:-5
+ trung | N21.vui.noi@.35 N297.ha@-.4*.6 | Cô bán rau lắc đầu: "Tôi *không làm được* thì tôi bảo không làm được. Thế thôi." Lời Hứa Hão ôm ngực: "Trời ơi, *nói thẳng*! Đau quá!" ~BAT-283@6:-5
+ can | BONG.vui.gio | Bạn để ý câu ấy nhé. Hóa ra nói "không làm được" thì trăng *không hề kêu tách*. Nó chỉ sợ mỗi chữ "ừ" mà không thật.
+ trung | N297.khoc.ngoi@.3*.35 BONG.nghieng@-.4 | Cuối cùng nó chỉ còn bé bằng quả quýt. Nó sụt sịt: "Em... em cũng *muốn được giữ* lắm chứ. Có ai giữ em bao giờ đâu." ~BAT-200@.4:-6
+ can | BONG.long.dua | Tớ chìa bàn tay ra: "Thế thì đi với tớ. *Làm từng cái một.*" ~BAT-331@4:-5
+# giai 47
+BBC-014 trung | =770@.4,-.1*1.4^tinh BONG.vui.viet@-.4 N297.vui@.55,.4*.35 | Tớ với nó làm *Sổ Lời Hứa*. Ai trong phố còn nợ câu nào thì ra ghi. Cái nào làm được, gạch. Cái nào không làm được, sang tận nhà nói một tiếng "xin lỗi". ~BAT-191@3:-6
+BBC-023 rong< | N76.vui.dua@-.8 N43.nguong@-.3 N47.cuoi.dua@.25 N30.vui.chay@.9,-.2 | Bác Tư trả cái kìm. Trả kèm hai quả cam. Chú giao hàng nhắn: "Em còn *mười lăm phút* nữa mới tới ạ." Chị kia đọc xong, cảm động muốn khóc. ~BAT-331@4:-3 ~BAT-331@6:-3
+BBC-004 trung | COM.nguong.noi@-.35 MIT.nguong@.4 | Cốm với Mít đứng đối diện nhau, cùng đỏ mặt: "Tớ... *lỡ kể mất rồi*." "Tớ cũng thế." Hai đứa cười lăn ra. Bí mật ấy là Cốm sợ con gián. Ai mà chẳng biết. ~BAT-331@5:-3
+BBC-030 trung | N43.roi.chay@-.35 N42.roi.chay@.4 | Hai bạn hẹn thứ Hai tập thể dục thì chạy bộ thật. Chạy được *bốn mươi mét*. Bốn mươi mét thật vẫn hơn mười cây số hứa. "Tạch." ~BAT-070@.3:-5 ~BAT-331@9:-3
+BBC-179 trung | N181.vui.noi@-.35 N170.vui@.4 | Hội đồng thành phố họp lại. Lần này ông chủ tọa nói: "Việc này chúng tôi làm được *một nửa*. Nửa kia chưa biết làm." Cả phòng sửng sốt. Rồi vỗ tay to chưa từng thấy. ~BAT-072@11:-2
+BBC-327 rong | N161.vui@.3,-1.3/1.6*.55^lo BONG.vui.Ngước_trời_chỉ_trỏ@-.7 BI.vui.nhao@-.2 | Tạch. Tạch. Tạch. Hạt lạc thành quả quýt. Quả quýt thành cái đĩa. Trăng về từng tí, từng tí một, như người *đi xa mang nhiều hành lý*. ~BAT-331@.3:-3 ~BAT-331@.9:-3 ~BAT-331@1.5:-3
+ trung | %1.vui@-.3*1.6^tinh N161.cuoi@.6,-.5/.6*.7^lo | Mèo Mướp lại leo lên mái hát. Lần này nó hát nhỏ thôi. Trăng nghe rõ, còn *vỗ tay*. Cả xóm rút đơn về. Riêng con chó nhà bên thì vẫn giữ nguyên ý kiến. ~BAT-172@3:-6 ~BAT-081@12:-6
+BBC-278 trung | N283.cuoi.vay@-.3 =298@.5,.1*1.4 | Ở làng chài, nước lên đúng giờ, xuống đúng giờ. Chú đánh cá đặt lại đồng hồ theo con sóng: "Đấy! *Biển mà cũng giữ lời* thì người ta mới dám ra khơi chứ!" ~BAT-202@.2:-7
+BBC-280 trung | N296.vui.Đọc_thư_run_tay@-.35 N161.cuoi@.5 | Trên cung trăng, chú Cuội hết phải buộc trăng vào gốc đa. Chú viết lá thư thứ hai, ngắn hơn nhiều: "Trăng về tới nơi rồi. *Cảm ơn cả phố.* Tái bút: trâu nhà chú lại ăn mất cái cuốc."
+ can | N296.vui.noi | {TT} Chú ngồi đây lâu lắm rồi. Mà nhìn xuống, thấy phố các cháu là *sáng nhất*!
+# giai
+BBC-162 rong< | BONG:114.cuoi@-.3 COM.cuoi.nhao@.75 TEO.cuoi.nhao@1.2,-.2 =774@-1.1,.1*1.1 | Trung thu năm ấy phố tớ ăn *muộn mất năm hôm*. Trăng thì tròn vành vạnh, to bằng cái mâm. Đèn cá chép của Bi được đi đầu hàng. ~BAT-211@.2:-6 ~BAT-224@.2:-8
+ trung | N161.cuoi@.4 BI.cuoi@-.4 *005 | Mặt Trăng cúi xuống nhìn cái đèn: "Đèn này *ai dán mà méo thế*?" "Em ạ!" "Đẹp lắm. Tớ cũng có chỗ lõm đây này." ~BAT-212@.2:-6
+BBC-162 trung | =773@.0,.35*1.5^tinh ME.vui.dua@-.5 N117.ha@.55 | Mẹ làm *bánh trung thu có lời hứa bên trong*. Ai cắn trúng câu nào thì phải làm câu ấy. Bác tổ trưởng bẻ đôi cái bánh, đọc: "Cho hàng xóm mượn thang."
+ can | N117.vui.noi | {TT} Ơ, được! *Mượn ngay bây giờ luôn!*
+ trung | BO.vui@-.35 ME.cuoi.vo@.4 | Bố tớ bẻ bánh. Trong đó ghi: "*Rửa bát một tuần*." Bố bẻ cái thứ hai, vẫn câu ấy. Bố nhìn mẹ. Mẹ nhìn trăng. Cả mâm hôm ấy có mười hai cái, giống nhau cả. ~BAT-073@10:-5
+# ket
+BBC-327 trung | DUY.vui.noi@-.4 BONG.vui@.35 =769@1.1,-.3*1.1 | Duy cất cái thước đi. Nó dặn tớ: "Trăng thật thì vẫn lùi ba phẩy tám xăng ti mét một năm đấy nhé. *Không phải tại ai cả.* Trong phim thôi." ~BAT-103@.2:-9
+ can | BONG.vui.nghieng | Tớ biết chứ. Trăng thật xa lắm, nó chẳng nghe thấy gì đâu. Nhưng mà người ngồi *chờ ở cổng* thì nghe thấy hết.
+BBC-327 trung | BONG:114.vui.Ngước_trời_chỉ_trỏ@-.3 N161.vui@1,-1/1*1^lo | Tối nay tớ không hứa câu nào to. Tớ chỉ bảo Bi: "*Mai chị vá lại cái vây cá cho em.*" Bé tẹo. Thế mà trên trời kêu "tạch" một tiếng, rõ to. ~BAT-331@11:0
+ trung | N161.long@0*1.2^lo *005 | Lời hứa nhỏ... *cũng có sức hút đấy*. ~BAT-212@.2:-6
+# lat
+BBC-014 trung | BO.hao.gio@0 ME.Bực_mà_nhịn@-.8 BI.ha@.7 | Sáng hôm sau, bố đứng giữa nhà, vươn vai, hào hứng: "Cả nhà ơi! Bố *hứa* từ nay..."
+ trung! | ME.ha.che@-.55 BI.ha.chay@.4 BONG.ha.Dang_tay_che_chắn@.9 BO.Đơ_cứng@-.1 | *ĐỪNG!!!* Ba mẹ con lao vào bịt miệng bố. Bên ngoài cửa sổ, Mặt Trăng đã lấy tay bám sẵn vào nóc nhà. ~BAT-073@4:-5 ~BAT-059@.3 !!ĐỪNG!!!
+# chao
+BBC-327 can | BONG.cuoi.nghieng | Còn bạn, bạn có đang nợ ai một câu "*để hôm nào*" không? Chọn cái nhỏ nhất ấy. Làm luôn hôm nay đi. Rồi ngẩng lên nghe thử xem.
+ trung | BONG.cuoi.vay@-.3 N161.cuoi@.6,-.4/.4*1^lo | [[ket:XEM TIẾP PHIM NÀY NHA!]] Bông không hứa là phim sau hay hơn đâu. Bông chỉ nói là *Bông đang làm rồi*. Đăng ký kênh để chờ nhé! +7s
