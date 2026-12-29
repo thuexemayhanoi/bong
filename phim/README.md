@@ -250,7 +250,7 @@ Mỗi thư mục `dai-xxx/` cũng có kịch bản, phụ đề, ảnh bìa, SEO
 | [89](dai-089/) | Nếu Sao Thổ Thả Được Vào Bồn Tắm? · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:29 | ✓ |
 | [90](dai-090/) | Nếu Một Thìa Đường Nặng Một Tỷ Tấn? · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:45 | ✓ |
 | [91](dai-091/) | Nếu Cả Nhà Sống Theo Giờ Sao Hỏa? · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:21 | ✓ |
-| [92](dai-092/) | Nếu Giọt Nước Chỉ Ở Trên Trời Chín Ngày? · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
+| [92](dai-092/) | Nếu Giọt Nước Chỉ Ở Trên Trời Chín Ngày? · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:27 | ✓ |
 | [96](dai-096/) | Nếu Khách Sao Xa Xuống Ăn Cỗ Làng? · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
 | [97](dai-097/) | Thư Hỏi Ý Kiến Từ Chính Mình Năm 2046 · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:15 | ✓ |
 | [98](dai-098/) | Nếu Phố Nhà Mình Thành Hiện Vật Bảo Tàng? · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
