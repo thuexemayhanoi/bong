@@ -1,0 +1,169 @@
+tap: 1068
+khung: ngang
+phim: 68
+ten: Đàn gà bà ngoại đình công
+nhom: Hội thú cưng
+do: BONG=088 BI=144 BAN=124
+bia: GÀ ĐÒI/QUYỀN
+bia_kieu: vat
+bia_lech: -.16
+bia_gan: 1.2,.6,.6
+bia_canh: 3
+bia_luc: .5
+tieude: Đàn Gà Bà Ngoại Đình Công | Phim Hoạt Hình 3D Bông Đại Tỷ
+mota: Về quê ăn sáng mà chuồng gà không có quả trứng nào. Đàn gà của bà ngoại treo biểu ngữ "8 giờ ngủ, 8 giờ bới" và tuyên bố: chưa ký thỏa thuận thì chưa đẻ. Vịt với trâu cũng tham gia, chợ huyện hết sạch trứng. Bông thuê một đàn gà nơi khác về thay, và cả làng chia làm hai phe.
+tukhoa: gà đình công, về quê bà ngoại, con gà, làng quê, hài hước, phim hoạt hình 3D, lời cảm ơn, tôn trọng
+ghim: Hôm nay ai vừa làm cho bạn một việc nho nhỏ? Bạn nói cảm ơn chưa? Kẻo họ đình công đấy 🐔
+# mo
+BBC-123 trung Sáng_sớm_tinh_mơ | BONG.nghi.Ngáp_vươn_vai@0 | Sáu giờ sáng, ở quê bà ngoại. Có gì đó *sai sai*. Yên quá. Không có con gà nào gáy. ~BAT-207@.3:-8
+BBC-219 trung | BONG.nghi@-.4 =664@.4,.2*1.7^tinh | Tớ xuống chuồng xin quả trứng làm món ốp la. Rổ trứng trống trơn. Trong rổ cắm một tấm bảng nhỏ. "*Hết trứng*." ~BAT-061@7:-4
+BBC-219 rong | %25.vui@.25*1.6 BONG.ha.giat@-.7 BI.ha@1.2 | Tớ ngẩng lên. Sau tấm biểu ngữ to đùng, mười hai con gà đứng *thành hàng*. Con gà mái hoa mơ cầm cái loa. ~BAT-264@6:-2 !!CỤC TÁC!!!
+ can | BI.ha.noi | {BI} Chị ơi, nó bảo: Tám giờ ngủ, tám giờ bới. Còn tám giờ nữa, *để chơi*!
+==! ĐÀN GÀ BÀ NGOẠI ĐÌNH CÔNG
+# vd
+BBC-249 rong< | BAN.vui@-.1 %9.vui@.55*1.3 %9.vui@.95,-.2*1.2 %9.vui@-.8*1.2 | Bà ngoại tớ nuôi mười hai con gà mái. Mỗi ngày mười hai quả trứng. Đều như vắt chanh, suốt *năm năm trời*. ~BAT-084@6:-5
+ trung | BAN.nghi.gat@-.35 %25.nghi@.5*1.3 | Sáng nào bà cũng ra chuồng, nhấc con gà lên, lấy quả trứng, đặt con gà xuống. *Không ai nói với ai câu nào.* ~BAT-084@4:-7
+ trung | BAN.cuoi.chi@-.45 %9.vui@.35*1.4 %9.vui@.85,-.2*1.3 | Bà đặt tên cho từng con, để dễ gọi. Con này là Xé Phay. Con kia là Rang Muối. Còn con hoa mơ, *đứa bà quý nhất*, tên là... Luộc. ~BAT-073@11:-5
+ can | BAN.vui.noi | {BAN} Gà thì phải đẻ. *Trời sinh ra thế*. Nói năng gì!
+BBC-249 trung | BI.hao@0 | Cả nhà chỉ có Bi là nghe được tiếng gà. Nhờ cái áo bà cụ để lại. Mặc vào là tiếng cục tác tự *đổi thành tiếng người*. ~BAT-331@6:-3
+BBC-219 trung | &235(0>1)@0,-.2 | [[luat:Chưa ký thì chưa đẻ/Gà nói, Bi dịch/Trứng đẻ dở cũng phải dừng]] Mà gà đã đình công là nghiêm túc lắm nhé. Có con gà nâu đang đẻ dở, nghe hô khẩu hiệu, nó... *nín lại*. ~BAT-087@.4:-7 ~BAT-063@12:-3
+== CỤC TÁC!
+# rac 35
+BBC-219 trung | %25.gian@.35*1.4 BI.hao.Đọc_thư_run_tay@-.45 | Con hoa mơ chìa ra một tờ giấy. Chữ như gà bới. Mà đúng là *gà bới thật*. Bi đọc to danh sách yêu cầu. ~BAT-044@2:-3
+ can | BI.hao.noi | {BI} Điều một: Muốn lấy trứng thì phải *gõ cửa*.
+ can | BI.hao.noi | {BI} Điều hai: Ai đá bóng dở thì cứ bảo là đá dở. *Cấm gọi người ta là gà.*
+ can | BI.nghi.noi | {BI} Điều ba: Cấm hát bài "Con gà cục tác lá chanh"... *trước mặt trẻ em*.
+ can | BI.nguong.noi | {BI} Điều bốn: Xin được... *đổi tên* ạ. Có bạn vừa biết nghĩa của tên mình. Bạn ấy khóc từ hôm qua.
+BBC-219 trung | BAN.gian.Chống_nạnh@-.35 %25.gian@.45*1.4 BI.nguong@1.15 | Bà ngoại chống nạnh. Bà bảo từ thuở cha sinh mẹ đẻ, bà chưa thấy gà nào *biết đòi hỏi*. Đẻ quả trứng thì có gì khó! ~BAT-084@8:-3
+ can | BI.nguong.noi | {BI} Bà ơi, nó bảo là... *mời bà đẻ thử một quả* ạ.
+ can | BAN.ha | ... ~BAT-066@.2 +1.6s
+BBC-123 trung | BAN.gian.day@-.3 %25.gian@.6*1.3 | Bà đóng sầm cửa bếp: "Không ký! Để xem nhịn được mấy hôm!" Ngoài sân, con hoa mơ cũng nói gì đó. Bi dịch: nó bảo *câu y hệt*. ~BAT-032@4:1 ~BAT-084@8:-3
+BBC-219 trung | ONGN.vui.noi@-.35 %25.nghi@.5*1.3 | Ông ngoại thử cách nhẹ nhàng. Ông vào chuồng, ngồi hát ru. Ông hát hay đến mức cả mười hai con gà ngủ hết. *Ông cũng ngủ luôn.* ~BAT-205@8:-5
+BBC-219 trung | BO.hao.Phồng_má_tự_đắc@-.35 %9.nghi@.4*1.4 | Bố tớ thì ra cửa chuồng, vỗ cánh, gáy một tràng thật oai. Lũ gà nhìn nhau. Rồi chúng nó *vỗ cánh cho bố đỡ ngượng*. ~BAT-173@4:-4 ~BAT-084@9:-4
+ trung | BI.vui.ngoi@0 | Còn Bi, nó tính tự đẻ. Nó ngồi lên quả bóng tennis, ngồi từ trưa tới chiều. Nó bảo quả bóng *bắt đầu động đậy rồi*. ~BAT-061@9:-6
+BBC-219 trung | BAN.hao@-.4 %25.nghi@.4*1.4 =664@1.0,.0*1.4 | Bà ngoại cao tay hơn. Bà lén đặt vào ổ một quả trứng gỗ để làm mồi. Sáng hôm sau bà ra xem, trên quả trứng có một dòng chữ gà bới: "*Hàng giả*." ~BAT-044@12:-3
+BBC-249 trung | BONG.nghi@-.4 %9.gian@.4*1.4 | Tớ thử ra ổ, định mượn tạm một quả. Con Xé Phay đang ngồi đọc báo. Nó hạ tờ báo xuống, nhìn tớ, rồi *nâng tờ báo lên*. ~BAT-044@6:-4 ~BAT-044@10:-4
+BBC-112 trung | ONGN.meu@-.35 BO.meu@.35 | Bữa sáng hôm ấy là cơm nguội chan nước mắm. Bố tớ nhớ ốp la quá, lấy nửa quả cà chua đặt lên cơm, rồi *nheo mắt lại* cho nó giống. ~BAT-079@2:-5
+ can | BO.khoc.noi | {BO} Nhìn thì giống. Ăn thì... *nó cứ là cà chua*.
+BBC-172 trung | %9.gian@-.6*1.2 %9.gian@.0*1.3 %9.gian@.6*1.2 | Tin bay nhanh hơn gió. Tới trưa, gà nhà bên đình công. Tới chiều, *gà cả làng*. Tám trăm con cùng ngồi xuống một lúc. ~BAT-264@3:-2
+BBC-172 trung | %9.nghi^mao@0*1.6 | Khó xử nhất là chú gà trống. Chú có đẻ đâu mà đình công. Chú suy nghĩ cả đêm. Sáng ra chú quyết định: *nghỉ gáy*. Từ đó cả làng đi làm muộn. ~BAT-160@6:-6
+ can | N234.Ngái_ngủ.noi | {TT} Mấy giờ rồi? Sao *mặt trời lên mà chẳng ai báo*?
+BBC-172 trung | %9.vui@-.5*1.4 %27.vui@.4*1.3 | Mà chúng nó không ngồi buồn đâu. Tám giờ để chơi thì chơi thật. Gà học bơi với vịt. Vịt học bới với gà. Con Rang Muối còn tổ chức *thi nhảy lò cò*. Nó thắng, vì nó vốn đứng một chân. ~BAT-065@13:-5
+BBC-220 trung | N234.Hốt_hoảng_mà_vẫn_lịch_sự.noi@-.35 BAN.nghi@.35 | Ông trưởng thôn chạy tới, thở hổn hển: "Không có trứng gà thì *ăn trứng vịt*! Có gì đâu mà phải cuống!" ~BAT-065@5:-6
+BBC-219 trung | %27.gian@.0*1.6 | Vừa dứt lời thì cửa chuồng mở ra. Đại biểu vịt bước vào, đội mũ, đeo bảng tên. ~BAT-047@3:-3 ~BAT-082@5:0 !!QUẠC!
+ can | BI.ha.noi | {BI} Nó bảo: "*Đoàn kết!*"
+# rac 39
+BBC-030 trung | %27.vui@0*1.6 %3@.9,-.2*1.3 | Thế là hết trứng gà, hết luôn trứng vịt. Mấy bác vịt còn cẩn thận *đi nói chuyện với ngỗng*. ~BAT-085@7:-3
+BBC-172 trung | %26.nghi@.3*1.5 N54.ha@-.75 | Rồi tới con trâu. Trâu nhà bác Năm không nói năng gì. Đang cày, nó dừng lại giữa luống, *ngồi phịch xuống*. Bác nông dân kéo. Nó nhìn bác. Nó thở dài. ~BAT-265@6:0
+ can | BI.nghi.noi | {BI} Nó bảo: "Tôi không đòi gì đâu. *Tôi mỏi thôi.*"
+ can | N54.nguong.noi | {TT} Mỏi à? Mười năm nay... *sao không nói*?
+ can | BI.nghi.noi | {BI} Nó bảo: "Tôi có nói. Tôi bảo *ò*. Bác tưởng tôi vui."
+BBC-115 trung | N54.nghi@-.4 %2.vui@.4*1.5 | Chó thì xin đứng gác cổng cho đại hội. Nó làm nghiêm lắm. Ai vào cũng phải *cho nó ngửi tay*. ~BAT-081@5:-3
+ can | N54.nguong.noi | {TT} Nó ngửi xong tay tôi, *nó ghi vào sổ* đấy cô chú ạ.
+BBC-249 trung | %1.nghi@0*1.8 | Chỉ có mèo Mướp là không tham gia. Bi hỏi vì sao. Nó liếm chân, đáp: "Mèo *có làm gì đâu* mà đình công." ~BAT-080@6:-3
+== CHỢ HUYỆN HẾT TRỨNG
+# rac 33
+BBC-220 rong< | N233.khoc@.1 N105.meu@-.7 N47.meu@.9 =664@1.6,-.1*1.5 | Ba ngày sau, chợ huyện sạch bóng trứng. Bánh mì trứng chỉ còn bánh mì. Bún riêu mất một nửa. Bánh flan thì... còn *mỗi cái đĩa*. ~BAT-219@.2:-6
+ can | N105.meu.noi | {CO} Tôi rưới ít nước hàng lên đĩa. Khách ăn xong khen *thanh đạm*.
+BBC-220 trung | N43.hao@-.3 %7.nguong@.45*1.5 | Có anh làm ảo thuật ở góc chợ. Mọi hôm anh thò tay vào mũ, lấy ra quả trứng. Hôm nay anh lấy ra một con thỏ. Con thỏ lắc đầu: "*Tôi ủng hộ các bạn gà.*" ~BAT-039@5:-2
+BBC-220 trung | COM.ha.chay@-.4 BI.cuoi.chay@.3 | Hội chợ có môn cầm thìa đựng trứng chạy thi. Không có trứng, người ta thay bằng củ khoai. Củ khoai *về nhất*. Người cầm thìa về nhì. ~BAT-072@7:-4
+BBC-220 trung | N233.hao.gio@0 "TRỨNG/CUỐI_CÙNG"^bang=4^tinh@1.0,-.2*.95 | Lái buôn trứng còn đúng một quả. Ông đem đấu giá. Người ta trả một con lợn. Trả một cái xe đạp. Cuối cùng có người trả *hai con lợn đi xe đạp*. ~BAT-219@4:-5 ~BAT-065@14:-5
+ can | N233.khoc.noi | {CT} Tôi giơ quả trứng lên cho mọi người xem... *rồi tôi hắt hơi*.
+BBC-220 trung | N132.meu@-.35 N41.meu@.35 =202@1.1,-.1*1.3 | Có đám cưới, cô dâu chú rể cắt bánh kem không trứng. Bánh kêu *cộp*. Phải mượn cái cưa của nhà trai. ~BAT-032@5.5:-1 ~BAT-061@9:-6
+BBC-220 trung | N42.vui.Cầm_micro_kể_chuyện@-.35 %25.hao@.45*1.4 BI.nghi@1.15 | Đài truyền hình huyện cũng về quay. Chị phóng viên chìa micro cho con hoa mơ: "Chị có điều gì muốn nói với khán giả không ạ?" ~BAT-049@.3:-6
+ can | BI.hao.noi | {BI} Nó bảo: "*Cho tôi xin lại góc quay bên trái. Bên này tôi béo.*"
+BBC-175 rong< | N234.nghi@0 BAN.gian@-.6 BONG.nghi@-1.15 %25.gian@.7*1.2 %27.gian@1.25*1.1 =663@.2,.7*1.0 | Hết cách, ông trưởng thôn mời hai bên ra *sân đình đàm phán*. Cả làng kéo tới xem, mang theo cả ghế. ~BAT-224@.2:-6
+ trung | N234.nguong.ngoi@-.35 BAN.gian.ngoi@.35 =663@0,.5*1.2 | Vấn đề đầu tiên: cái bàn đàm phán *cao đúng bằng con gà*. Người thì phải ngồi xổm. Bà ngoại đập bàn mấy lần, toàn đập hụt. ~BAT-032@11:-3
+ trung | %25.gian@.35*1.5 BI.nghi@-.5 | Con hoa mơ đứng lên phát biểu. Nó nói liền một mạch *năm phút*, vừa nói vừa vung cánh. Cả sân đình nín thở, quay sang nhìn Bi. ~BAT-264@2:-3 ~BAT-084@6:-3
+ can | BI.noi | {BI} Nó bảo: *Không.*
+ trung | %25.nghi@.35*1.5 BI.suy@-.5 | Bà ngoại hỏi: "Thế rốt cuộc nó muốn cái gì?" Con gà suy nghĩ rất lâu. Rồi nó kêu đúng một tiếng: "*Cục.*" ~BAT-084@9.5:-1
+ can | BI.hao.noi | {BI} Nó bảo: nó muốn xin một góc vườn phía đông, có nắng sáng, có giun, có một cái xích đu, và mỗi thứ Bảy được *nghe kể chuyện trước khi đi ngủ*.
+BBC-175 trung | BAN.nguong@-.35^cam=072 %25.nghi@.45*1.4 | Giải lao. Trời nắng. Bà ngoại bưng bát nước ra, quen tay, đặt xuống *ngay trước mặt con gà*. Đặt xong mới nhớ là đang giận. Bà bưng lên. Rồi lại đặt xuống. ~BAT-061@12:-6
+BBC-175 trung | BAN.gian.chi@-.35 N234.ha@.35 | Bà ngoại bật dậy: "Lại còn *đòi chia đất*! Nay một góc, mai cả vườn! Mốt nó vào nhà nó bật ti vi à?" Đàm phán... vỡ. ~BAT-230@.3:-6 ~BAT-064@13:-3
+ can | BI.nguong.noi | {BI} Bà ơi. Nó hỏi... *nhà mình có ti vi ạ*?
+BBC-175 trung | N234.nghi@-.4 %26.nghi@.5*1.4 | Ông trưởng thôn quay sang hỏi ý kiến con trâu. Con trâu nhai. Nó nghĩ. Mặt trời ngả về tây. Cuối cùng nó đáp: "*Ừm.*" Không ai biết là nó đồng ý với bên nào. ~BAT-265@10:-1
+ can | BI.nguong.noi | {BI} Cháu... cháu cũng *không dịch được câu này* ạ.
+== ĐÀN GÀ THUÊ
+# giai
+BBC-123 trung Đêm_đèn_đường | BI.Ngủ_gật@-.3 BONG.nghi@.4 | Đêm ấy Bi mệt lử. Cả ngày dịch tiếng gà cho người, tiếng người cho gà. Nó nói mơ, tớ nghe rõ ràng: "*Cục... cục tác... mẹ ơi...*" ~BAT-084@8:-8
+BBC-123 trung | BONG.hao.Phồng_má_tự_đắc@0 | Tới lúc Bông Đại Tỷ ra tay. Tớ tính thế này: gà nhà không chịu đẻ, thì mình *thuê gà khác*! Quá đơn giản! Sao cả làng không ai nghĩ ra nhỉ? ~BAT-191@6:-5
+BBC-249 rong! | %28.vui@.2*1.3 BONG.cuoi.gio@-1.0 | Chiều hôm ấy, một đàn gà từ huyện bên tới. Đi hàng dọc. Con nào cũng *đeo kính râm*. Con đi đầu không cười. ~BAT-091@.3:-6 ~BAT-084@8:-2
+ can | BONG.hao.noi | Thấy chưa! *Chuyên nghiệp chưa!* Kính râm đàng hoàng nhé!
+ can | BI.so.noi | {BI} Nó bảo: "Đẻ thì đẻ. *Tính tiền trước.*"
+ can | BONG.nguong | Tớ ký luôn. Tớ quên đọc dòng chữ nhỏ ở cuối. Dòng ấy ghi: "Thức ăn: *không giới hạn*." ~BAT-061@7:-5
+BBC-249 trung | %28.vui@.25*1.3 BONG.nghi.Đếm_ngón_tay@-.95 | Đàn gà thuê ăn hết ba bao thóc. Uống cạn chum nước mưa. Rồi cả đàn họp lại, đẻ ra... *một quả*. Kèm hóa đơn mười quả. ~BAT-044@11:-3
+ can | BI.so.noi | {BI} Nó bảo chín quả kia là... *phí đi lại*.
+BBC-123 trung | N234.meu@-.35 %28.vui@.55*1.1 | Chúng nó còn chê chuồng chật, đòi ngủ giường. Ông trưởng thôn đành nhường cái giường của ông. Ông ra ngủ chuồng gà. Mười hai con gà nhà nhìn ông, *nhích vào cho ông nằm*. ~BAT-261@11:-8
+ trung | %28.gian@.25*1.3 BAN.ha.lui@-1.0 | Chúng nó gáy lúc hai giờ đêm. Gáy lúc bốn giờ chiều. Gáy cả lúc *đang nhai*. Bà ngoại phải bịt tai bằng hai nắm xôi. ~BAT-173@.3:-2 ~BAT-301@4:-3
+# nguy
+BBC-221 rong | N234.ha@0 %25.gian@-.9*1.1 N54.gian@.8 | Mà chuyện tệ hơn là cả làng chia làm *hai phe*. Phe gà bên này, phe người bên kia. Giữa đường kẻ một vạch vôi trắng. ~BAT-230@3:-4
+BBC-221 trung | COM.nghi@-.4 TEO.nghi@.35 | Cây đa mọc đúng giữa vạch. Lá rụng bên nào, *bên ấy quét*. Trẻ con đá bóng, bóng lăn qua vạch thì phải viết đơn xin về. ~BAT-044@7:-5
+ can | N54.hao.noi | {TT} Phe người từ nay *cấm nói chữ "gà"*! Đi tàu thì ra... ra cái... *nhà tàu*!
+BBC-221 trung | ONGN.nguong@-.45 BAN.gian@.45 | Ông ngoại tớ thương gà, đứng phe gà. Bà ngoại đứng phe người. Từ hôm đó cơm nước phải *chuyền qua vạch*, bằng cái sào phơi quần áo. ~BAT-207@.3:-9
+ trung | %1.nghi@.05*1.7 ONGN.nghi@-.75 BAN.nghi@.8 | Mèo Mướp thì nằm đúng giữa vạch. Đầu bên này, đuôi bên kia. *Hai bên cùng cho nó ăn.* ~BAT-080@5:-4
+ can | ONGN.meu.noi | {ONG} Bà nó ơi... bát canh nó *đổ mất một nửa* rồi.
+ can | BAN.gian.noi | {BAN} Kệ ông! *Bảo gà nó nấu cho!*
+BBC-221 trung | BI.gian.Khoanh_tay_hờn_dỗi@-.4 BONG.gian.Khoanh_tay_hờn_dỗi@.4 | Đến tớ với Bi cũng cãi nhau. Nó bảo tớ rước gà lạ về là chơi xấu. Tớ bảo nó *bênh gà hơn bênh chị*. Tối ấy hai đứa quay lưng vào nhau mà ngủ. ~BAT-230@.3:-9
+# buon
+BBC-020 rong! Đêm_không_trăng | %28.gian@.2*1.3 *116 | Nửa đêm, có tiếng loạt soạt ngoài vườn. Đàn gà thuê chán thóc rồi. Chúng nó đang *phá vườn rau của bà*. Luống cải, luống hành, giàn đậu, tan hoang. ~BAT-170@.3:-3 ~BAT-084@5:-2
+BBC-020 trung Đêm_không_trăng | %25.gian@-.25*1.5 | Rồi một cái bóng nhỏ lao ra. Là con hoa mơ. Nó đứng chắn trước luống cải cuối cùng, *xòe hai cánh ra*. ~BAT-264@3:-2
+BBC-020 rong Đêm_không_trăng | %25.gian@-.75*1.3 %9.gian@-1.15,-.3*1.1 %9.gian@-.35,-.3*1.1 %28.nghi@.75*1.2 | Rồi mười một con gà mái nữa. Chúng nó đang đình công, chúng nó giận bà. Mà chúng nó vẫn *giữ vườn cho bà*. ~BAT-084@1:-2 ~BAT-264@7:-3
+BBC-123 trung Đêm_đèn_đường | BAN.Xúc_động_mím_môi@0 | Bà ngoại đứng sau cửa sổ, tay còn cầm cái chổi. Bà định chạy ra. Rồi bà *đứng im*. ~BAT-207@.3:-9
+BBC-020 trung Sáng_sớm_tinh_mơ | %25.nghi@0*1.6 BAN.long@-.75 | Trời hửng. Đàn gà thuê bỏ chạy. Con hoa mơ mệt quá, nằm ngủ ngay cạnh luống cải, một bên cánh xơ xác. Bà rón rén ra, *đắp cái khăn của bà lên cho nó*. ~BAT-207@.3:-9
+== CÂU BÀ CHƯA NÓI
+# nghi 41
+BBC-112 trung Đêm_đèn_đường | BAN.nghi.ngoi@-.3 BONG.nghi.ngoi@.4 | Tớ xuống bếp, thấy bà ngồi bên bếp củi. Bà nhìn lửa một lúc lâu. Rồi bà kể, mà *như kể cho cái nồi nghe*. ~BAT-207@.3:-7
+ can | BAN.long.noi | {BAN} Cái năm bà ốm, ông mày đi vắng. *Ba tháng*, không ai ra vườn.
+ can | BAN.long.noi | {BAN} Mà sáng nào mở cửa, cũng có *một quả trứng*, để đúng chỗ đôi dép.
+BBC-249 trung Sáng_sớm_tinh_mơ | %25.nghi@0*1.6 | Con hoa mơ hồi ấy còn bé, đẻ quả trứng bé bằng quả táo ta. Nó tha từ chuồng tới tận cửa. *Mất cả buổi sáng.* ~BAT-084@5:-6
+BBC-112 trung Đêm_đèn_đường | BAN.khoc@-.3 BONG.long@.4 | "Bà ăn, bà khỏi." Bà quệt mắt, đổ tại khói. "Thế mà năm năm rồi, bà chưa nói với nó *được một câu*." ~BAT-207@.3:-9
+ can | BONG.suy | Tớ ngồi im. Tớ nghĩ tới bát cơm sáng nào mẹ cũng xới. Đôi giày bố đánh sẵn. Cái chăn đêm nào cũng *tự nhiên đắp lại*. ~BAT-207@.3:-9
+ can | BONG.nguong | Tớ cũng chưa nói câu nào. Tớ tưởng mấy thứ ấy... *tự nó có*. ~BAT-160@4:-9
+# giai
+BBC-219 trung Sáng_sớm_tinh_mơ | BAN.nguong@-.35 %25.nghi@.45*1.4 BI.nghi.Ngái_ngủ@1.15 | Bốn giờ sáng, bà ra chuồng. Tớ lôi Bi dậy đi theo để dịch. Bà đứng trước cửa. Rồi bà... *gõ cửa*. ~BAT-032@11:-2 ~BAT-032@11.5:-2 ~BAT-032@12:-2
+ trung | BAN.nguong.ngoi@-.35 %25.nghi@.4*1.4 | Bà kéo cái ghế đẩu, ngồi xuống cho ngang tầm con gà. Bà vuốt cái khăn. Bà hắng giọng. Bà nhìn đi chỗ khác. ~BAT-207@.3:-10
+ can | BAN.Xúc_động_mím_môi.noi | {BAN} Này. Cái năm ấy... *Cảm ơn mày nhé.*
+ can | BI.ha.noi | {BI} Để cháu dịch! Cục, cục cục, cục...
+ trung | %25.long@.1*1.7 | Con hoa mơ nhìn Bi. Rồi nhìn bà. Rồi nó kêu khẽ, một tiếng. ~BAT-084@6:-4
+ can | BI.ha.noi | {BI} Nó bảo... thôi khỏi dịch. Nó *hiểu tiếng người lâu rồi*.
+ trung | BAN.khoc@-.35 %25.long@.35*1.5 | Bà ngoại vừa khóc vừa cười. Con gà thì ngó lơ, bới bới đống rơm. Bới ra một quả trứng. Ấm. Nó đẻ *từ hôm qua, mà giấu*. ~BAT-331@11:-5
+ can | BI.nguong.noi | {BI} Nó chỉ đợi xem... *bao giờ thì có ai nói*.
+# giai 47
+BBC-175 rong< | N234.vui@.35 BAN.vui@-.3 %25.vui@.95*1.2 %26.vui@1.9,-.2*1.0 =662@-1.0,.0*1.5^tinh | Sáng hôm ấy, ở sân đình, hai bên ký hợp đồng. À không, *ba bên*. Vì phải có con trâu làm chứng. Nó hiền, lại nhớ dai. ~BAT-224@.2:-6 ~BAT-265@11:-2
+ trung | BONG.hao.Đọc_thư_run_tay@-.4 =662@.4,.0*1.8^tinh | Tớ đọc to: Gà, mỗi ngày một trứng. Người, mỗi ngày *một lời cảm ơn*. Trâu, làm chứng. Ngắn thế thôi. Thêm bên dưới mấy dòng phụ lục. ~BAT-191@1:-7
+ can | BAN.vui.noi | {BAN} Có mỗi *hai chữ* mà để tám trăm con gà phải ngồi bệt ra đất. Bà cũng đến chịu bà!
+ can | BONG.vui.noi | Phụ lục một: Gà bới vườn giúp bà, *đúng chỗ bà chỉ*. Bà trả công bằng rau non. Nhặt sâu thì tính thêm giờ!
+ can | BI.vui.noi | {BI} Phụ lục hai: Chủ nhật nghỉ! Phụ lục ba: bài "Lá chanh"... *chỉ được hát nhỏ*!
+BBC-257 trung | &236(0>1)@0,-.2 *165@0 | Con hoa mơ ấn chân ký một cái. Trâu đóng dấu bằng móng. Và khắp làng, tám trăm con gà *cùng đứng dậy một lúc*. Trứng lăn ra, thành hàng, như đi diễu hành! ~BAT-084@8:-1 ~BAT-264@9:-2 ~BAT-065@11:-3
+BBC-172 trung | N54.nguong.noi@-.45 %26.vui@.45*1.4 | Cả làng tập nói cảm ơn. Lúc đầu ngượng lắm. Bác nông dân đỏ hết hai tai, nói với con trâu: "C... cảm... *ơn mày cày*." ~BAT-207@.3:-10
+ trung | %26.vui@0*1.8 | Con trâu đứng phắt dậy. Nó cày xong thửa ruộng nhà mình. Rồi cày luôn sang ruộng nhà bên. Tới tối nó còn định *cày cái sân đình*. ~BAT-265@.5:-1 ~BAT-065@8:-5
+ can | BI.vui.noi | {BI} Nó còn xin nghỉ thứ Bảy. Hỏi nghỉ để làm gì. Nó bảo để *ra đồng ngồi xem người ta cày*.
+BBC-249 rong< | %9.vui@-.5*1.4 %9.vui@0,-.2*1.3 %9.vui@.5*1.4 BAN.cuoi@1.1 | Bà ngoại làm một buổi lễ đổi tên. Xé Phay thành Mây. Rang Muối thành Sóng. Hấp Lá Chanh thì... xin giữ nguyên. Nó bảo *nghe sang*. ~BAT-073@12:-5
+ trung | %25.long@.35*1.6 BAN.long@-.45 | Còn con hoa mơ, bà hỏi muốn tên gì. Nó nghĩ mãi. Nó bảo: tên nào cũng được, *miễn là bà gọi*. ~BAT-331@8:-6
+BBC-172 trung | N39.Gánh_quang_gánh.cuoi@-.4 =845@.7,-.1*1.4^tinh | Trong kho đình có đôi quang gánh cũ. Hôm ấy nó tự đứng lên, tự đung đưa, *gánh trứng ra chợ huyện*. Không rơi quả nào. Đi ngang qua ai cũng gật đầu. ~BAT-331@4:-3 ~BAT-342@7:-7
+# ket
+BBC-220 trung | N41.cuoi@-.35 N132.cuoi@.35 =202@1.1,-.1*1.3 | Đám cưới hôm nọ cũng được cắt lại bánh. Lần này *cắt bằng thìa*. Cô dâu mời riêng con hoa mơ một miếng. Nó xin mang về cho cả đội. ~BAT-072@4:-5
+BBC-220 rong< | N233.cuoi@.1 N105.cuoi@-.7 N47.cuoi@.8 | Chợ huyện sáng đèn trở lại. Bánh flan có flan. Bún riêu có riêu. Còn ông lái buôn thì đứng cảm ơn *từng quả một*, tới trưa mới mở được hàng. ~BAT-219@.3:-7
+ can | N233.vui.noi | {CT} Cảm ơn quả hai trăm mười một. *Cảm ơn quả hai trăm mười hai...*
+BBC-112 trung | BO.khoc.Ăn_bằng_đũa@-.3 ONGN.cuoi@.4 | Bố tớ được ăn một quả trứng ốp la thật. Bố không nói gì. Bố chỉ *lặng lẽ xin lỗi quả cà chua*. ~BAT-077@.3:-5
+BBC-221 trung | ONGN.cuoi@-.35 BAN.nguong@.35 | Vạch vôi giữa làng thì mưa một trận là hết. Nhưng ông ngoại không đợi mưa. Ông bước qua, tay cầm *cái bát canh đã rửa sạch*. ~BAT-226@9:-6
+ can | BAN.nguong.noi | {BAN} Rửa bát à? Ừ thì... *cảm ơn ông*.
+ can | ONGN.ha.noi | {ONG} Năm mươi năm rồi! Bà nói lại câu ấy *cho tôi nghe với*!
+BBC-221 trung | BONG.nguong.noi@-.4 BI.nghi@.35 | Tớ với Bi cũng phải ký một bản. Tớ nói trước: "Cảm ơn em *dịch hộ chị* mấy hôm nay." Bi ngoáy tai. ~BAT-061@8:-6
+ can | BI.cuoi.noi | {BI} Hả? Chị nói tiếng gì đấy? *Em không dịch được!* Nói lại đi!
+BBC-249 trung | %28.vui@.25*1.2 BONG.nguong.Cúi_chào@-1.0 | Tớ đi xin lỗi con hoa mơ. Xin lỗi cả đàn gà thuê, vì đã gọi người ta tới để *đánh nhau hộ mình*. Chúng nó tháo kính râm ra. Mắt hiền khô. ~BAT-084@10:-5
+ can | BI.cuoi.noi | {BI} Nó hỏi: ở đây *còn thiếu người bới vườn không ạ*?
+ trung | %28.vui@.25*1.2 BAN.cuoi@-1.0 | Bà ngoại nhận cả. Hỏi ra mới biết, con đi đầu mặt lạnh như tiền ấy, tên thật là *Bông Gòn*. ~BAT-073@8:-5
+BBC-020 trung | %25.vui@.3*1.4 BAN.cuoi@-.45 "GÓC_VƯỜN/HOA_MƠ"^bang=2^tinh@1.35,-.2*.95 | Bà chia cho đàn gà một góc vườn phía đông. Có nắng, có giun, có cả xích đu. Thứ Bảy nào bà cũng ra đó *kể chuyện ngày xưa*. Kể hay lắm. Bà kể tới đâu, gà ngủ tới đó. ~BAT-205@12:-8
+BBC-123 trung Sáng_sớm_tinh_mơ | BONG.nghi.Trùm_chăn@0 | Hôm sau, gà gáy trở lại. Năm giờ kém mười. Gáy to, gáy dài, gáy *ngay dưới cửa sổ*. Tớ trùm chăn, lầm bầm: "Cảm... ơn... nhé..." ~BAT-173@3:-1
+BBC-249 trung | %1.vui@0*1.8 BI.vui.viet@-.9 | Mèo Mướp cũng đòi một bản hợp đồng. Bi viết hộ. Mèo: *nằm*. Người: *vuốt*. Hết. ~BAT-080@7:-4
+# lat
+BBC-014 trung | BONG.long.noi@-.35 ME.ha@.35 | Về tới thành phố, bữa cơm đầu tiên, tớ đặt đũa xuống: "Mẹ ơi, con *cảm ơn mẹ* nấu cơm ạ." Mẹ tớ đứng hình. Mẹ sờ trán tớ. ~BAT-207@.3:-9
+ can | ME.Xúc_động_mím_môi.noi | {ME} Không sốt mà nhỉ... Con... *con ăn thêm trứng không*?
+BBC-015 trung | BO.ha@-.6 BI.ha@-.1 BONG.ha@.35 "MẸ_NGHỈ/CHỦ_NHẬT"^bang=1^tinh@1.15,-.15*1.0 | Nhưng sáng Chủ nhật, ba bố con xuống bếp thì... trên cửa treo một tấm biểu ngữ. *Chữ của mẹ.* !!Ơ KÌA!
+ can | BI.nghi.noi | {BI} Mẹ bảo... *câu này khỏi cần dịch*.
+ trung | BO.hao.viet@-.35 BONG.cuoi@.4 | Bố đeo tạp dề, cầm bút, *ký luôn*. Không cần đàm phán. ~BAT-073@4:-4
+BBC-014 can | BONG.long.noi | Tớ học được một điều. Trứng, cơm, hay cái chăn đắp lại lúc nửa đêm, không có cái nào tự nhiên mà có. *Ai cũng muốn việc mình làm được nhìn thấy.* ~BAT-331@10:-6
+# chao
+BBC-014 can | BONG.cuoi.nghieng | Còn bạn? Hôm nay có ai vừa làm cho bạn một việc nho nhỏ không? *Nói cảm ơn đi*. Kẻo mai họ treo biểu ngữ đấy!
+ trung | BONG.cuoi.vay@-.3 | [[ket:XEM TIẾP PHIM NÀY NHA!]] Cảm ơn bạn đã xem tới tận đây! Câu này Bông nói thật lòng đấy. *Bông chào bạn!* +7s
