@@ -1,0 +1,155 @@
+tap: 1097
+khung: ngang
+phim: 97
+ten: Thư hỏi ý kiến từ năm 2046
+nhom: Vũ trụ xàm xí
+do: BONG=117
+bia: THƯ TỪ/NĂM 2046
+bia_kieu: vat
+bia_lech: -.14
+bia_gan: 1.2,.38,.6
+bia_canh: 2
+bia_luc: .5
+tieude: Thư Hỏi Ý Kiến Từ Chính Mình Năm 2046 | Phim Hoạt Hình 3D Bông Đại Tỷ
+mota: Bông mười ba tuổi nhận được thư của Bông năm 2046, hơn ba mươi tuổi, hơi mệt, xin lời khuyên. Khuyên một câu là tương lai đổi ngay một dòng. Khuyên bừa cho cả lớp thì thành phố 2046 rối tung. Tới khi Bông khuyên "đừng bao giờ làm sai", tương lai trống trơn. Và lá thư thật ra chỉ muốn hỏi một chuyện rất nhỏ.
+tukhoa: thư gửi tương lai, năm 2046, lời khuyên, gia đình, gọi về nhà, du hành thời gian, phim hoạt hình 3D, hài cảm động
+ghim: Nếu bạn của hai mươi năm nữa viết thư về hỏi, bạn sẽ khuyên câu gì? Xem xong nhớ gọi về nhà nhé 📮
+# mo
+BBC-016 trung | BONG.ha.Đọc_thư_run_tay@0 =819@.75,.1*1.1^tinh | [[mo:290/GỬI BÔNG BÉ/Chị cần hỏi ý kiến gấp/Ký tên: Bông/hơn 30 tuổi, hơi mệt]] Sáng nay tớ nhận được một lá thư xin lời khuyên. Người gửi *hơn ba mươi tuổi, hơi mệt*. Người ấy tên là Bông. ~BAT-323@.3 ~BAT-061@9:-8
+ trung | BONG.ha.gai@-.3 =819@.5,.1*1.5^tinh | Dấu bưu điện ghi năm *hai nghìn không trăm bốn mươi sáu*. Tức là... chính tớ. Của hai mươi năm nữa. Viết thư về hỏi... tớ. ~BAT-331@6:-5
+ can | BONG.Mắt_đảo_tìm_cớ | Bạn ơi, tớ còn chưa biết tối nay *ăn gì*. ~BAT-034@3
+==! THƯ HỎI Ý KIẾN TỪ NĂM 2046
+# vd
+BBC-016 trung | N330.vui.dua@.4 BONG.ha@-.4 | Người đưa thư là một chú *robot* cao tới thắt lưng tớ, đeo túi, chân kêu cọt kẹt. Nó chui ra từ... cái hộp bút của tớ. ~BAT-312@4:-6 ~BAT-033@9:-6
+ can | N330.vui.noi | {MAY} Thư hai thời. Phí vận chuyển: *một viên kẹo*. Không nhận thẻ.
+ trung | BONG.nghieng.noi@-.4 N330.vui@.4 | Tớ hỏi: "Năm ấy người ta vẫn viết thư tay à?" Robot lắc cái đầu kêu lọc xọc: "Hết lâu rồi. Cô ấy phải *tập viết lại* ba hôm mới xong lá này đấy." ~BAT-312@6:-6
+ trung | BONG.nghi@-.35 =819@.4,.1*1.5^tinh *165@.4,.3 | Con tem lạ lắm. Nó không phải hình in. Nó là *một nét bút phép* đang ngọ nguậy, vẽ đi vẽ lại một ngôi nhà. Vẽ xong lại xóa, vẽ lại. ~BAT-331@4:-7
+ trung | BONG.vui.Đọc_thư_run_tay@0 | Thư viết: "Bông bé ơi, chị là em đây. Sáng nay họp, chị nên mặc áo xanh hay *áo đen*? Trả lời giúp chị, chị rối quá." ~BAT-323@.3:-5
+ can | BONG.hao.viet | Dễ quá! Tớ viết ngay: "Áo đen! *Đeo thêm cái nơ thật to!*" Rồi tớ đưa cho robot. ~BAT-191@2:-5
+BBC-312 trung | N330.hao.chay@.2 =820@-.4,.0*1.4^tinh | Nó nhét lá thư vào cái *hộp thư hai thời*. Một bên sơn đỏ, ghi hai nghìn không trăm hai mươi sáu. Bên kia bóng loáng, ghi hai nghìn không trăm bốn mươi sáu. Vút! ~BAT-030@11
+BBC-308 rong< | N325.nguong.di@0 =021@0,.02/1.75*1.3^tinh | Và tớ nhìn thấy tương lai *đổi ngay trước mắt*. Trong phố năm ấy, có một chị áo đen bước xuống xe, trên đầu là cái nơ to bằng cái quạt trần. ~BAT-324@.2:-6 ~BAT-326@4
+ trung | N325.hao@0 =021@0,.02/1.75*1.2^tinh N172.cuoi@1.3,-1 | Cả cuộc họp cười ồ lên. Chị ấy cũng cười. Tuần sau, cả thành phố *đội nơ đi làm*. ~BAT-073@2:-6 ~BAT-072@6:-6
+BBC-016 trung | BONG.hao.Tạo_dáng_catwalk@0 | [[luat:Bông lớn hỏi, Bông bé trả lời/Trả lời xong, tương lai đổi ngay/Không đổi trả, không hoàn tiền]] Trời ơi, tớ *khuyên trúng* rồi! Hóa ra tương lai nó nghe lời thế! ~BAT-065@4
+== BÔNG TƯ VẤN, GIÁ HỮU NGHỊ
+# vd 25
+BBC-016 trung | N330.vui.dua@.4 BONG.vui@-.35 =823@1.15,-.3*1.1^tinh | Thư thứ hai: "Có người rủ chị bỏ nghề bác sĩ để đi làm phim. *Chị có nên không?*" Kèm theo là cái bảng ghi tương lai, chữ còn ướt mực. ~BAT-323@.2:-5
+ can | BONG.hao.noi | "Làm phim! Làm phim! *Có được xem phim miễn phí không?*" ~BAT-191@4:-6
+ trung | =823@.2,-.1*1.6^tinh BONG.ha@-.7 *158 | Roẹt. Trên bảng, chữ "Bác sĩ" bị gạch đi, hiện ra chữ *"Đạo diễn"*. Nhanh như gạch tên người nghỉ học. ~BAT-239@.3 ~BAT-331@4
+ trung | BONG.vui.viet@-.3 N330.vui.dua@.45 | Thư thứ ba: ở nhà số năm hay nhà số mười hai? "Nhà nào *có sân cho mèo* thì ở!" Roẹt. Thư thứ tư: có nên nuôi thêm mèo? "Có! Có! Có!" Roẹt. *Bốn con mèo.* ~BAT-239@6 ~BAT-239@13
+BBC-309 trung | N325.cuoi@-.2 %1@.45*1.2^tinh %1@.9,-.2*1^tinh %1@-.85,.1*.9^tinh | Trong căn hộ năm ấy, chị Bông lớn đang uống nước thì mèo hiện ra: một con trên đầu tủ lạnh, một con trong nồi cơm, một con *ngồi đúng lên bàn phím*. ~BAT-324@.2:-7 ~BAT-080@4:-3 ~BAT-080@6:-3
+ can | N325.cuoi.noi | {CO} Bé ơi! *Bốn con là hơi nhiều đấy!*
+# vd 33
+BBC-016 trung | BONG.vui.viet@-.3 N330.nghi@.45 =823@1.2,-.4*1^tinh | Thư thứ năm: "Sếp mắng chị giữa cuộc họp. *Nên cãi hay nên im?*" Tớ nghĩ ngay ra cách thứ ba, hay hơn cả hai cách kia: "*Đọc thơ!*" ~BAT-191@8:-6
+BBC-308 trung | N325.hao.Phát_biểu_trên_bục@0 | Và thế là giữa phòng họp năm ấy, chị Bông lớn đứng dậy, hắng giọng, đọc một bài thơ lục bát *về cái máy in kẹt giấy*. Ông sếp khóc. ~BAT-324@.2:-7 ~BAT-062@11:-5
+BBC-001 trung | BONG.hao.gio@-.35 TEO.ha@.4 COM.ha@.95,-.3 | Tất nhiên là tớ khoe cả lớp. Bạn mà nhận được thư từ tương lai thì *bạn có giữ mồm được không*? Tớ giữ được mười một phút. ~BAT-097@.2:-8
+ trung | TEO.vui.chi@.35 BONG.nghieng@-.4 | Tèo mắt sáng rực: "Hỏi xem tớ năm ấy *làm gì*! Tớ có xe bay không? Tớ có phải nộp bài tập nữa không?"
+BBC-308 trung | N329.nghi.gio@0 | Robot mang về tấm ảnh. Tớ cười suýt ngã khỏi ghế. Tèo hai mươi năm nữa đeo kính, ôm cặp. Tèo là... *thầy giáo*. ~BAT-324@.2:-6 ~BAT-073@9:-5
+ can | N329.Bực_mà_nhịn.noi | {DUY} Cả lớp chú ý! Bài tập đâu? Đừng có bảo thầy là *mai em nộp*!
+BBC-001 trung | TEO.Đơ_cứng@0 | Tèo ngồi im rất lâu. Rồi nó thì thầm: "Đấy là *quả báo* à?" ~BAT-034@5
+BBC-004 trung | COM.long.dua@.35 BONG.vui@-.4 | Cốm thì hỏi nhỏ thôi: "Tớ có còn *múa* không?" Tớ xem ảnh. Có. Cốm năm ấy đứng trên sân khấu to, váy tím, xoay một vòng là cả rạp nín thở. ~BAT-331@8:-6
+BBC-001 trung | DUY.hao.noi@-.35 BONG.vui@.4 | Duy thì không hỏi về nó. Duy hỏi: "Năm ấy người ta giải được *bài toán số bảy trang chín mươi* chưa?" Robot về báo: chưa. Duy thở phào. ~BAT-226@10:-9
+BBC-014 trung | BO.nghi.gio@-.35 ME.cuoi@.4 | Về nhà, bố lén hỏi nhỏ: "Con xem hộ, năm ấy bố *còn tóc không*?" "Còn ạ. Đủ cả. Màu trắng." Bố mừng tới mức quên mất nửa câu sau.
+BBC-023 trung | MIT.vui.gio@-.35 BONG.vui@.35 | Mít kiễng chân hỏi: "Năm ấy em có *cao* không chị?" Tớ xem hộ. Có. Cao hơn cả cái tủ lạnh. Mít chạy ngay về nhà, đứng cạnh cái tủ lạnh, dặn nó: "*Cứ chờ đấy!*" ~BAT-073@12:-6
+BBC-019 trung | ONG.vui.ngoi@-.3 BONG.nghieng@.4 =268@.05,.4*1 | Chỉ có ông nội là không hỏi gì. Ông rót chén trà, bảo: "Chuyện của ông thì *ông kể cháu nghe bây giờ*. Sao phải đợi thư?" ~BAT-078@3:-7
+BBC-023 rong< | TEO.vui.dua@-.9 DUY.vui.dua@-.4,-.2 MIT.vui.dua@.1 N75.vui.dua@.55,-.2 N21.vui.dua@1.05 | Tin lan ra cả phố. Sáng hôm sau trước cửa nhà tớ có *một hàng dài*. Ai cũng cầm thư gửi cho mình của hai mươi năm nữa. Ai cũng muốn được khuyên. ~BAT-234@.2:-7
+ trung | BONG.hao.ngoi@-.25 BI.hao.gio@.4 =114@.0,.45*1.3 =848@.75,.3*1 | Tớ mở hẳn cái bàn. Bi viết biển: "*Bông tư vấn. Giá hữu nghị.*" Tớ có cây bút lông phép mượn của lớp Cụ Cóc. Tớ thấy mình uyên bác hẳn lên. ~BAT-191@5:-6
+ trung | BI.hao.dua@-.35 N21.vui.dua@.4 =071@.0,.4*1.3 | Mỗi câu khuyên giá một viên kẹo. Bi làm thủ quỹ. Tới trưa, thu được hai mươi viên, *sổ ghi chín viên*. Mười một viên kia, thủ quỹ bảo là bị lạm phát. ~BAT-073@11:-6
+# rac 36
+BBC-023 trung | BONG.hao.viet@-.35 N75.nghi@.4 | Bác Ba hỏi có nên bán nhà không. "*Bán ạ!*" Tớ có biết gì về nhà cửa đâu. Nhưng người ta nhìn mình đầy hy vọng như thế, chẳng lẽ bảo "cháu không biết"? ~BAT-239@4
+ trung | BONG.hao.gio@-.35 COM.nghi@.4 | Cốm hỏi: "Bông ơi, tớ năm ấy hay đi diễn xa, *mệt lắm*. Làm sao cho đỡ mệt?" Tớ phẩy bút: "Thì nghỉ múa đi! Dễ ợt!" ~BAT-239@8
+ trung | BONG.hao@-.35 TEO.vui@.4 | Tèo hỏi: "Làm sao để tớ *không phải làm thầy giáo*?" "Mở quán trà sữa!" Roẹt, roẹt, roẹt. Một buổi sáng, tớ sửa cuộc đời của *sáu mươi hai người*. ~BAT-239@5 ~BAT-239@5.5 ~BAT-239@6
+BBC-023 trung | BONG.hao.viet@-.35 N117.roi@.4 | Bác tổ trưởng gãi đầu: "Già rồi, bác có nên bỏ cái loa phường không cháu?" "*Bỏ đi bác!* Ồn lắm ạ!" Bác gật, mà mặt bác hơi buồn. Tớ không kịp nhìn. Người sau đang đợi. ~BAT-239@8
+ can | BONG.Đắc_ý_nhếch_mép | Mỗi người mất chừng... *bốn giây*. ~BAT-034@3
+== THÀNH PHỐ ĐANG VIẾT LẠI
+# rac 38
+BBC-310 rong! | N325.ha@-.3 N330.roi.chay@.5 *158 | Trong lúc ấy, ở năm hai nghìn không trăm bốn mươi sáu, *nhà cửa bắt đầu chạy*. Nhà bác Ba biến thành bãi đỗ xe. Trường của thầy Tèo hóa thành quán trà sữa bảy tầng. ~BAT-258@.2:-5 ~BAT-250@5:-4
+ trung | N329.roi@-.35 N325.ha@.4 | Tèo lớn đang giảng dở câu "các em ghi vào vở" thì thấy tay mình cầm *cái cốc trân châu*. Học trò ngồi dưới giơ tay: "Thầy ơi, cho em thêm thạch ạ!" ~BAT-347@4
+ trung | N328.meu@0 *158 | Còn Cốm lớn đang bay giữa sân khấu thì sân khấu *biến mất*. Cốm đứng giữa một văn phòng trắng toát. Cốm cúi nhìn đôi giày múa. Nó cũng đang mờ dần. ~BAT-297@4:-3
+BBC-310 rong+ | N172.roi.chay@-.5 N173.roi.chay@.6 *158 | Tớ khuyên người này sang trái, khuyên người kia sang phải. Hai người ấy lại là *vợ chồng*. Cả thành phố chạy vòng quanh nhau, đi tìm cái nhà vừa mới còn ở đây. ~BAT-231@.2:-4 ~BAT-258@5:-6
+BBC-309 trung | N325.Choáng_váng_mắt_xoáy@-.2 =823@.6,-.2*1.4^tinh | Bảng tương lai của chị Bông lớn thì ghi: "đang viết lại... đang viết lại... *đang viết lại*..." Chị ấy ngủ dậy ba lần trong một buổi sáng, mỗi lần ở một nghề. ~BAT-239@.3 ~BAT-239@2 ~BAT-239@4
+# nghi
+BBC-016 trung | N330.chan.dua@.4 BONG.vui@-.35 | Chiều hôm ấy robot quay lại. Túi nó phồng to. Nó đổ ra sàn một đống thư. Tớ hớn hở: "*Thư cảm ơn* à?"
+ trung | =821@.35,.0*1.6^tinh BONG.ha@-.45 | Lá đầu tiên của Bi năm hai nghìn không trăm bốn mươi sáu. Nó viết to tướng: "*SAO CHỊ NÓI?* Chị nói trước hết, em chẳng còn gì để bất ngờ!" ~BAT-323@.2:-5
+ can | BONG.nguong | À. Hôm qua tớ lỡ kể cho Bi nghe *hết sạch* tương lai của nó. Từ chuyện nó thi đỗ, tới chuyện nó bị mèo cào hôm cưới. ~BAT-034@8
+ trung | N328.meu.noi@.35 BONG.meu@-.4 | Lá thứ hai của Cốm: "Bông à, tớ nghe cậu rồi. Tớ không múa nữa. Tớ *hết mệt* thật. Mà tối nào tớ cũng nằm mơ thấy sân khấu." ~BAT-259@.2:-14
+ can | BONG.Hối_lỗi_cụp_mắt | Cốm hỏi tớ làm sao cho đỡ *mệt*. Cốm có hỏi làm sao cho hết *múa* đâu. ~BAT-207@.2:-8
+BBC-016 trung | =819@.45,.1*1.5^tinh BONG.nguong.Đọc_thư_run_tay@-.35 | Lá tiếp theo của chính tớ: "Bé ơi, sáng nay chị là bác sĩ, trưa chị làm đạo diễn, chiều chị *huấn luyện mèo*. Tối chị không biết ngày mai dậy mặc đồng phục gì. Chị chóng mặt lắm." ~BAT-259@.2:-14
+BBC-016 trung | N329.chan@.35 BONG.meu@-.4 | Lá thứ ba của Tèo: "Trà sữa bán cũng được. Nhưng có thằng bé ngày nào cũng ra quán ngồi, nó không hiểu phân số. Tớ định giảng cho nó thì *quên mất cách rồi*." ~BAT-259@.2:-14
+ trung | BONG.roi.Vò_đầu_bứt_tóc@0 | Lá thứ tư. Lá thứ mười. Lá thứ năm mươi. *Không ai mắng tớ cả.* Ai cũng viết rất lịch sự. Giá mà họ mắng, tớ còn cãi được. ~BAT-323@1 ~BAT-323@2 ~BAT-323@3
+BBC-016 trung | BONG.hao.viet@-.3 N330.roi@.45 | Tớ vội viết lại: "Cốm ơi, *múa lại đi*! Nhưng đừng đi xa!" Roẹt. Cốm lớn múa. Múa trong bếp. Đá trúng cái nồi. ~BAT-239@4 ~BAT-033@8:-4
+ trung | BONG.roi.viet@-.3 N330.roi@.45 | "Tèo ơi, *dạy học lại đi*! Nhưng vẫn bán trà sữa cho vui!" Roẹt. Tèo lớn đứng lớp dạy môn... trân châu. Học kỳ hai thi thạch. ~BAT-239@5 ~BAT-034@11
+BBC-310 rong! | N172.ha.chay@-.4 N330.Choáng_váng_mắt_xoáy@.5 *158 | Tớ càng sửa, tương lai *càng rối*. Có tòa nhà bị xây đi xây lại chín lần trong một buổi chiều. Nó mệt quá, nó ngồi bệt xuống. ~BAT-250@.3:-4 ~BAT-236@8:-3
+== ĐỪNG BAO GIỜ LÀM SAI
+# nguy
+BBC-016 trung toi=.3 | BONG.suy.di@-.3 =319@.6,.1*1.2 | Đêm ấy tớ không ngủ. Tớ nghĩ: tại sao tương lai cứ hỏng? Vì người ta *làm sai*. Vì tớ khuyên sai. Sai, sai, sai! Vậy chỉ cần... ~BAT-103@.2:-8
+ can toi=.2 | BONG.ha.hao | Chỉ cần *không ai làm sai nữa*! ~BAT-065@2
+BBC-160 trung | DUY.nghi.noi@-.35 BONG.hao@.4 | Tớ gọi Duy sang khoe. Duy cau mày: "Khoan. Tớ làm toán *sai suốt*. Có sai thì tớ mới biết chỗ nào đúng chứ." Tớ bảo cậu không hiểu đâu. Tớ đang cứu thế giới. ~BAT-103@.2:-9
+ trung toi=.2 | BONG.hao.Vẽ_phép_trong_không_trung@0 *165@.4,.3 | Tớ chấm bút phép thật đậm. Tớ viết một lá thư gửi cho *tất cả mọi người* ở hai mươi năm sau. Chỉ có đúng một câu. ~BAT-191@2:-5
+ can toi=.2 | BONG.hao.noi | "*Đừng bao giờ làm sai.*" ~BAT-331@3:-4 !!GỬI!
+BBC-312 trung | N330.so.lui@.3 =820@-.4,.0*1.4^tinh | Robot cầm lá thư. Lần đầu tiên nó không chịu đi ngay. Nó hỏi: "Bông có chắc không? *Có chắc không? Có chắc không?*" Tớ gật. Vút. ~BAT-050@4:-5 ~BAT-030@13
+BBC-311 rong> | N325.Đơ_cứng@0 | Rồi tớ nhìn sang tương lai. Tớ chờ. Nó... *trắng tinh*. ~BAT-207@.2:-3 ~BAT-297@3:-3
+ trung | N325.Đơ_cứng@.2 | Không có quán ăn nào. Vì nấu thì có khi *mặn*. Không có đứa trẻ nào tập đi xe đạp. Vì tập thì *ngã*. Không ai hát. Hát thì lệch. ~BAT-207@.2:-3
+BBC-311 trung | N329.Đơ_cứng@-.4 N328.Đơ_cứng@.4 | Tèo lớn đứng trước lớp, há miệng, rồi khép lại. *Nhỡ giảng nhầm.* Cốm lớn đứng giữa sân khấu, một chân co lên, không dám hạ xuống. Nhỡ lệch nhịp. ~BAT-207@.2:-3
+BBC-311 trung | N172.Đơ_cứng@0 | Không ai nói chuyện với ai. Nói thì có thể *nói nhầm*. Người ta đứng yên giữa phố, thẳng tắp, sạch sẽ. Đúng tuyệt đối. Và lạnh ngắt. ~BAT-241@6:-6
+BBC-311 trung | N330.nghi.gai@-.2 =104@.5,.0*1.3 | Robot thử mua một cốc nước. Cái máy bán hàng nghĩ rất lâu, rồi hiện chữ: "Tôi *sợ đưa nhầm vị*. Mời quý khách nhịn." ~BAT-050@4:-6 ~BAT-058@9:-6
+BBC-309 trung xam=.7 | N325.Ngồi_bệt_ôm_gối.Đơ_cứng@0 | Chị Bông lớn ngồi giữa căn hộ trống. Không phim. Không mèo. Mèo thì *làm vỡ cốc*. Chị ấy cầm điện thoại lên, rồi lại đặt xuống. ~BAT-207@.2:-4
+ can xam=.7 | N325.Rưng_rưng_cố_nén | Tớ tự hỏi: chị ấy định gọi cho *ai* thế nhỉ? ~BAT-259@.2:-12
+# buon 48
+BBC-016 trung toi=.25 | N330.chan.dua@.35 BONG.ha@-.4 | Robot mang về lá thư cuối cùng. Tớ xé vội ra. Bên trong là... *một tờ giấy trắng*. Lật mặt sau. Cũng trắng. ~BAT-323@.2:-5 ~BAT-066@9
+ can toi=.25 | N330.meu.noi | {MAY} Người gửi báo: *sợ viết sai chính tả*.
+ trung toi=.25 | BONG.khoc.Ngồi_bệt_ôm_gối@0 | Tớ ôm tờ giấy trắng ngồi khóc. Tớ muốn cho mọi người một tương lai *không có vết xước nào*. Hóa ra không có vết xước thì... cũng không có gì hết. ~BAT-200@.4:-7
+== CỨ SAI RỒI SỬA
+# nghi 41
+BBC-016 trung toi=.2 | ME.long.dua@.4 BONG.khoc.ngoi@-.35 =039@.05,.4*1.2 | Mẹ mở cửa phòng, đặt xuống cho tớ một đĩa bánh. Bánh *cháy một góc*. Mẹ bảo mẹ mải nghe tiếng tớ khóc, quên mất cái lò. ~BAT-163@.2:-6
+ can | ME.long.noi | {ME} Cháy có tí thôi. *Cạo đi là ăn được mà con.*
+ trung | BONG.nghieng.Ăn_bằng_đũa@-.35 ME.vui.Xoa_đầu@.35 | Tớ cạo cái góc cháy. Tớ cắn một miếng. Ngon. Mà lạ lắm bạn ạ, tớ nhớ ra cái bánh cháy hôm sinh nhật mẹ năm ngoái. Tới giờ *cả nhà vẫn kể*, và vẫn cười. ~BAT-331@8:-5
+BBC-015 trung xam=.25 | BONG.cuoi@-.4 BI.cuoi@.1 BO.cuoi@.6 =207@0,.45*1.2 | Những cái bánh *không cháy* thì chẳng ai nhớ cả. ~BAT-073@.6:-7
+BBC-016 trung | BONG.ha.Đứng_dậy@0 | Tớ nhảy dựng lên. Tớ hiểu rồi! Người ta đâu có cần đừng sai. Người ta chỉ cần biết là *sai thì cạo đi được*! ~BAT-065@8
+# giai
+BBC-016 trung | BONG.hao.Vẽ_phép_trong_không_trung@-.2 N330.vui@.55 *165@.2,.3 | Tớ chộp cái bút. Mực đổ ra tay. Tớ viết, tớ gạch, tớ viết lại, *có hai lỗi chính tả*. Tớ kệ. Tớ gửi luôn cả hai lỗi ấy đi. ~BAT-191@2:-5 ~BAT-162@7:-6
+ can | BONG.hao.noi | "Mọi người ơi! *Cứ sai rồi sửa!* Sửa không được thì gọi tớ sang làm cùng!" ~BAT-331@4:-4 !!GỬI NGAY!
+BBC-311 rong< | N330.hao.chay@.3 N325.ha@-.4 *158 | Vút! Robot chạy hết tốc lực. Giữa thành phố trắng tinh, có một chị *thử* cất tiếng hát. Hát lệch. Lệch thảm hại. Mà chỗ chị đứng, vỉa hè bỗng *có màu*. ~BAT-259@6:-10 ~BAT-331@10:-3
+BBC-308 rong> | N172.cuoi@-.6 N325.cuoi.nhao@0,.2 N173.cuoi@.7 *158 | Một thằng bé tập xe đạp, ngã oạch. Bụp! Cả con đường xanh lại. Một bác nấu phở hơi mặn. Bụp! Đèn quán sáng lên. *Cứ mỗi cái sai là một mảng màu.* ~BAT-347@4 ~BAT-347@9 ~BAT-225@12:-7
+BBC-309 trung | N325.cuoi.nhao@-.1 %1@.55*1.2^tinh %1@-.8,.1*1^tinh %1@1.05,-.2*.9^tinh | Bốn con mèo hiện lại trong căn hộ. Việc đầu tiên chúng làm là đẩy vỡ *ba cái cốc*. Chị Bông lớn reo lên như trúng số độc đắc. ~BAT-080@.4:-3 ~BAT-224@8:-9
+BBC-308 trung | N328.cuoi.Múa_nhịp_đơn@-.35 N325.vui.vo@.45 | Cốm lớn đi giày múa vào. Lần này Cốm không diễn xa bảy ngày một tuần nữa. Cốm diễn ba. Bốn ngày còn lại Cốm *ngủ*. Thế là đỡ mệt. Dễ ợt. ~BAT-091@1:-8
+ trung | N329.hao.gio@-.3 N325.cuoi@.45 | Tèo lớn đóng quán trà sữa, về lại trường. Nhưng Tèo mang theo cái bình trà. Lớp thầy Tèo giờ là lớp *đông nhất thành phố*. Ai giải được phân số thì được thêm trân châu. ~BAT-073@11:-6
+ can | N329.vui.noi | {DUY} Còn bài tập thì... thôi, *mai nộp cũng được*. Thầy hiểu mà.
+BBC-001 trung | BONG.nguong.noi@-.35 DUY.hao@.4 | Tớ sang xin lỗi Duy: "Cậu nói đúng. *Tớ sai.*" Duy đẩy kính: "Tốt. Thế là cậu biết chỗ nào đúng rồi đấy." Nó đợi để nói câu ấy *từ tối hôm qua*. ~BAT-331@10:-5
+BBC-023 trung | BONG.nguong.dua@-.35 N75.cuoi@.4 | Còn tớ thì đi từng nhà, trả lại thư cho người ta: "Cháu xin lỗi, cháu *không biết ạ*. Bác hỏi bác gái xem." Bác Ba cười: "Ừ, bác cũng đang định hỏi." ~BAT-331@10:-5
+== CÂU HỎI THẬT
+# nghi
+BBC-016 trung toi=.15 | BONG.vui@-.35 =819@.4,.1*1.4^tinh | Tối ấy tớ dọn lại đống thư. Tới lá thư đầu tiên, tớ thấy có gì là lạ. Cái áo xanh hay đen ấy. *Sao phải viết thư qua hai mươi năm để hỏi một cái áo?* ~BAT-103@.2:-9
+ trung toi=.15 | BONG.nghi.Đọc_thư_run_tay@0 =319@.7,.1*1.2 | Tớ soi lá thư lên đèn. Dưới dòng cuối, có một câu bị gạch đi. Gạch kỹ lắm. Nhưng nét bút *hằn xuống giấy*. ~BAT-331@8:-6
+ can toi=.15 | BONG.ha | Tớ nhớ ra rồi. Tin nhắn hôm trước trôi lạc vào ngõ nhà tớ, bảy giờ sáng, *đã thu hồi*. Cũng là chị ấy. Chị ấy định hỏi, rồi lại thôi. ~BAT-276@4:-9
+ can toi=.15 | N325.Rưng_rưng_cố_nén.noi | {CO} Bé ơi... lâu rồi chị chưa về. Chị có nên... *về thăm bố mẹ* không? ~BAT-259@.2:-14
+# buon 45
+BBC-016 trung toi=.15 | BONG.Đơ_cứng@0 | Tớ đọc đi đọc lại câu ấy. Hơn ba mươi tuổi. Biết làm phim. Có bốn con mèo. Mà có mỗi thế... *cũng phải hỏi*. ~BAT-207@.2:-8
+BBC-014 trung | BO.vui.ngoi@-.35 ME.vui.ngoi@.3 | Tớ mở cửa phòng nhìn ra. Bố mẹ đang ngồi xem tivi. Bố kể chuyện cười cũ. Mẹ biết trước đoạn kết, mà *mẹ vẫn cười*. Tóc bố chưa bạc sợi nào. ~BAT-100@.2:-9
+ trung | BONG.khoc.chay@0 BO.ha@-.5 ME.ha@.5 | Tớ chạy ra, chui vào giữa hai người, ôm cả hai. Mẹ hỏi: "Ơ, làm sao thế con?" Tớ bảo: "Con *về thăm bố mẹ*." Bố ngơ ngác: "Con đi đâu mà về?" ~BAT-331@6:-5
+ can | BONG.khoc.vui | Con đi có... *hai mươi năm* thôi ạ. ~BAT-259@.2:-14
+# giai 47
+BBC-014 trung | BONG.nghi.noi@-.1 ME.vui@.45 | Tớ hỏi mẹ: "Mẹ ơi, sau này con lớn, con đi xa, lâu lâu không về... *thì mẹ có gọi con không*?" Mẹ nghĩ một lát. ~BAT-100@.2:-9
+ can | ME.Cười_gượng_méo_miệng.noi | {ME} Mẹ thì... chắc mẹ sợ *con bận*. Mẹ chờ con gọi thôi.
+ can | BONG.Xúc_động_mím_môi | Bạn nghe thấy chưa? Đầu này thì sợ con bận. Đầu kia thì sợ làm phiền bố mẹ. Hai cái điện thoại, *cùng nhìn nhau hai mươi năm*. ~BAT-259@.2:-14
+BBC-016 trung | BONG.hao.viet@-.3 N330.long@.45 | Tớ viết lá thư ngắn nhất từ trước tới giờ. Không cần bút phép. Tớ viết bằng bút chì: "*Gọi về nhà đi.* Ngay bây giờ. Đừng hỏi em nữa." ~BAT-191@4:-5
+BBC-309 trung | N325.long.dt@-.2 =822@.5,.1*1.2^tinh | Chị Bông lớn đọc xong, đứng lặng một lúc. Rồi chị cầm điện thoại lên. Tay chị run hơn cả tay tớ. Chuông reo một hồi. Hai hồi. ~BAT-175@8:-3 ~BAT-175@11:-3
+ trung | N327.ha.dt@0 | Đầu bên kia nhấc máy *ngay lập tức*. Như thể có người ngồi cạnh cái điện thoại từ sáng. ~BAT-331@3:-5
+ can | N327.long.noi | {ME} A lô? Bông hả con? *Ăn cơm chưa?* ~BAT-331@3.4:-4
+BBC-309 can | N325.khoc.dt | Câu ấy *hai mươi năm* rồi không đổi một chữ. Thành phố đổi hết, xe biết bay, nhà biết chạy. Riêng câu ấy thì không ai sửa được. ~BAT-259@.2:-14
+BBC-308 trung | N325.cuoi.chay@-.6 N327.cuoi.vay@.5 | Một tiếng sau, chị đứng trước cửa nhà. Không áo xanh, cũng chẳng áo đen. Chị mặc *cái áo len mẹ đan*, chật ních. Bố mẹ tóc bạc trắng, đứng ngóng từ đầu ngõ. ~BAT-324@.2:-10 ~BAT-226@9:-7
+ trung | N325.khoc@-.5 N327.cuoi@.4 *5@0,.3 | Mẹ nắm tay chị, mắng luôn: "*Có mỗi thế mà cũng phải hỏi!*" Còn bố thì kể lại chuyện cười hôm nọ. Chị biết đoạn kết rồi. Chị vẫn cười. ~BAT-073@11:-7
+BBC-308 trung | N326.cuoi.dua@-.4 N325.cuoi@.35 =040@.0,.35*1.2 | Cả cậu Bi lớn cũng chạy tới, cao hơn chị một cái đầu, tay cầm *que kem* chảy ròng ròng. Bữa cơm hôm ấy cá kho hơi mặn. Không ai sửa. ~BAT-079@5:-6
+# ket
+BBC-016 trung | =819@.3,.0*1.6^tinh BONG.long@-.45 *165@.4,.3 | Tớ nhìn lại con tem trên lá thư đầu tiên. Nét bút phép ấy, vẽ rồi xóa, vẽ rồi xóa, giờ *đã vẽ xong ngôi nhà*. Nó còn vẽ thêm một sợi khói bếp. Rồi nó nằm yên. ~BAT-331@6:-5
+BBC-016 trung | N330.vui.dua@.4 BONG.vui@-.35 | Robot sang chào tớ. Hộp thư hai thời sắp đóng cửa. Nó bảo tớ được hỏi lại *đúng một câu*. Một câu thôi. ~BAT-312@.3:-6
+ can | BONG.suy.Đếm_ngón_tay | Đề thi năm sau? Giá vàng? Có xe bay không? Tớ nghĩ mãi. Rồi tớ viết: "Chị ơi. *Lớn lên có vui không?*" ~BAT-191@7:-5
+BBC-312 trung | N330.long.dua@.3 =820@-.4,.0*1.4^tinh | Hộp thư kêu cạch một tiếng cuối cùng. Trong đó có một mẩu giấy nhỏ, dính tí mỡ cá kho. Chữ xấu y như chữ tớ. ~BAT-326@1 ~BAT-323@3
+ can | N325.cuoi.nhay.noi | {CO} Vui. Nhưng bé cứ *đi từ từ* thôi nhé. Đừng bỏ qua đoạn nào.
+BBC-019 trung | BONG.vui.dt@-.35 =299@.45,.1*1.2 | Tớ nhấc điện thoại, gọi cho *bà ngoại*. Bà hỏi: "Có chuyện gì không con?" "Dạ không ạ. Con gọi thôi." Bà im một lúc. Rồi bà cười, cười mãi. ~BAT-175@1:-3 ~BAT-331@11:-5
+BBC-014 trung | BONG.long@-.6 BO.cuoi@-.1 ME.cuoi@.35 BI.cuoi@.8 | Bạn thấy không, tớ khuyên cả thành phố, sửa bao nhiêu cuộc đời. Cuối cùng, *lời khuyên tốt nhất* mà tớ viết được chỉ có ba chữ: gọi về nhà. ~BAT-331@11:-5
+# lat
+BBC-014 trung | BI.hao.viet@-.3 =824@.45,.1*1.5^tinh | À, Bi cũng gửi được một lá trước khi hộp thư đóng. Nó viết bằng sáp màu: "*Gửi Bi già. Nhớ ăn kem.*" ~BAT-191@.3:-6
+ can | BI.ha.Đọc_thư_run_tay | Thư trả lời tới liền. Đúng hai chữ: "*Đang ăn.*" ~BAT-323@.4 ~BAT-034@4
+# chao
+BBC-016 can | BONG.cuoi.nghieng | Còn bạn, nếu bạn của hai mươi năm nữa viết thư về hỏi, bạn sẽ khuyên gì? Khoan, đừng nghĩ vội. *Nhấc điện thoại lên trước đã.*
+ trung | BONG.cuoi.vay | [[ket:XEM TIẾP PHIM NÀY NHA!]] Gọi cho người hay hỏi bạn "*ăn cơm chưa*" ấy. Gọi xong rồi quay lại đây xem tiếp với Bông nhé! +7s

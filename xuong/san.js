@@ -11,7 +11,7 @@ const TENPX={'PX-1':'Phố nhà ống','PX-2':'Phố nhà ống ban đêm','PX-3
 export const NEO={'BBC-005':[0,0,.75],'BBC-039':[0,0,1.6],'PX-1':[0,0,3.6],'PX-2':[0,0,3.6],'PX-3':[0,0,3.6],'PX-4':[1.25,0,2.2],'BBC-001':[.35,0,2.6],'BBC-017':[-1.1,0,1.3],'BBC-047':[.15,0,2.2],'BBC-035':[0,0,2.9]};
 const AN={'BBC-005':g=>{g.children.at(-1).visible=false;}};// ẩn hàng ghế trước sân khấu
 // cảnh tối: thêm đèn ấm phía trước cho rõ mặt
-const TOI={'BBC-238':1.5,'BBC-203':1.25,'BBC-204':1.1,'BBC-205':.9,'BBC-037':1.7,'BBC-003':1.6,'PX-2':1.1,'BBC-044':1.3,'BBC-045':1.2,'BBC-113':1.1,'BBC-117':1.1,'BBC-119':1.2,'BBC-133':1.1,'BBC-158':1.,'BBC-160':1.3,'BBC-161':1.2,'BBC-165':1.2,'BBC-166':1.2,'BBC-229':1.1,'BBC-270':1.5,'BBC-272':1.6,'BBC-273':1.5,'BBC-274':1.3,'BBC-279':1.3,'BBC-280':1.3,'BBC-278':1.4,'BBC-162':1.2,'BBC-323':1.1,'BBC-327':1.2,'BBC-326':1.1};
+const TOI={'BBC-238':1.5,'BBC-203':1.25,'BBC-204':1.1,'BBC-205':.9,'BBC-037':1.7,'BBC-003':1.6,'PX-2':1.1,'BBC-044':1.3,'BBC-045':1.2,'BBC-113':1.1,'BBC-117':1.1,'BBC-119':1.2,'BBC-133':1.1,'BBC-158':1.,'BBC-160':1.3,'BBC-161':1.2,'BBC-165':1.2,'BBC-166':1.2,'BBC-229':1.1,'BBC-270':1.5,'BBC-272':1.6,'BBC-273':1.5,'BBC-274':1.3,'BBC-279':1.3,'BBC-280':1.3,'BBC-278':1.4,'BBC-162':1.2,'BBC-323':1.1,'BBC-327':1.2,'BBC-326':1.1,'BBC-310':1.3};
 let TL=.5625;export const tiLe=v=>{TL=v;};// rộng chia cao của khung hình
 const hopCao=g=>{g.updateMatrixWorld(true);const b=new THREE.Box3().setFromObject(g);return b.isEmpty()?1:Math.max(.3,b.max.y);};
 const kho=new Map();
