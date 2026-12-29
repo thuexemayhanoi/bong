@@ -1,0 +1,162 @@
+tap: 1081
+khung: ngang
+phim: 81
+ten: Lời nhắc như nước đổ lá khoai
+nhom: Nhà Bông
+do: BONG=160 BAN=124
+bia: NHẮC LÀ/NGẬP
+bia_kieu: vat
+bia_lech: -.14
+bia_gan: 1.02,.6,.6
+bia_canh: 53
+bia_luc: .4
+tieude: Lời Nhắc Như Nước Đổ Lá Khoai | Phim Hoạt Hình 3D Bông Đại Tỷ
+mota: Mẹ nhắc mà Bông lờ đi, lời nhắc hóa thành nước. Lờ một câu, nước lên một phân. Phòng Bông ngập tới trần, trường mở lớp bơi, phố thành kênh, chợ nổi họp vui như hội. Chỉ có xóm toàn ông bà già là nứt nẻ, vì chẳng ai nhắc các cụ câu nào. Gợi từ thành ngữ Nước đổ lá khoai. Số liệu: giọt nước ngồi trên lá khoai môn ở góc khoảng 150 độ, tròn như viên bi (Scientific Reports, 2020).
+tukhoa: nước đổ lá khoai, thành ngữ, mẹ nhắc, nghe lời, ông bà, quan tâm, hài hước, phim hoạt hình 3D
+ghim: Câu mẹ nhắc bạn nhiều nhất là câu gì? Viết ra đây rồi đi làm luôn nhé 💧
+# mo
+BBC-255 rong | BONG.Ngái_ngủ@-.4 N271.vui@.6 %5.vui@.1*1.3 | Bảy giờ sáng. Tớ mở mắt ra. Có con cá vàng đang bơi ngang qua mặt tớ. Nó dừng lại, nó nhìn cái đồng hồ, nó nhìn tớ. *Nó lắc đầu.* ~BAT-111@.3:-8 ~BAT-023@6:-8
+ can | N271.vui.noi | {NHI} Chị ơi, *dậy đi học*! Em là câu thứ mười bảy rồi đấy ạ!
+BBC-255 trung | BONG.chan@0 | Phòng tớ ngập tới trần. Cái giường nổi lềnh bềnh. Đôi dép thì trôi ra cửa sổ. Tớ kéo chăn lên, tớ nói một câu *rất quen của tớ*. ~BAT-308@.3:-7
+ can | BONG.Ngái_ngủ.noi | "Vâng... *tí nữa con làm*..."
+BBC-255 trung! | N271.ha@.45 BONG.ha@-.35 | *Ục!* Nước dâng thêm một phân. Ở bên ngoài cửa, có tiếng mẹ tớ thở dài. Tiếng thở dài ấy *cũng nổi bong bóng*. ~BAT-308@.2:-3 ~BAT-196@1:-7 !!NGẬP RỒI!
+==! LỜI NHẮC NHƯ NƯỚC ĐỔ LÁ KHOAI
+# vd
+BBC-018 trung | BONG.vui.noi@-.45 =730@.4,.0*1.0^tinh | [[tuong:Nếu lời nhắc bị lờ đi thì hóa thành nước]] Các cụ có câu: *nước đổ lá khoai*. Đổ bao nhiêu trôi bấy nhiêu, lá vẫn khô rang. Câu ấy dùng để nói về những người nghe mà như không nghe. Tớ không nói tên ai. ~BAT-087@.4:-7
+ can | ME.nghi.noi | {ME} *Để mẹ nói tên hộ nhé?*
+BBC-018 trung | DUY.vui.noi@.35 | [[so:Khoảng 150 độ/Góc giọt nước ngồi trên lá khoai môn/Nguồn: Scientific Reports, 2020]] Lá khoai có thật đấy. Mặt lá toàn hạt sáp li ti. Giọt nước rơi xuống thì co lại, tròn như viên bi, đo được góc *chừng một trăm năm mươi độ*, rồi lăn tuột đi. ~BAT-087@.4:-7
+ can | TEO.vui.noi | {TEO} Thế thì tớ cũng có thật. *Tai tớ cũng toàn hạt sáp.*
+ can | DUY.nghi.noi | {DUY} Tèo. *Cái ấy là ráy tai.*
+BBC-016 trung | &261(0>1)@0,-.2 | [[luat:Lời nhắc bị lờ đi thì hóa thành nước/Lờ một câu, nước lên một phân/Nghe rồi làm ngay thì nước bốc hơi]] Còn đây là luật ở nhà tớ. Dòng cuối đơn giản lắm. Đơn giản tới mức *cả thành phố không ai để ý*. ~BAT-087@.4:-7
+== NHÀ NGẬP TỚI TAI
+# rac 36
+BBC-014 trung | ME.gian.noi@-.35 BONG.vui@.35 | Tối thứ Hai, mẹ nhắc tớ mười bảy lần. Làm bài đi con. Gấp chăn đi con. Đánh răng đi con. Tớ "vâng ạ" đủ mười bảy lần. *Mông tớ thì vẫn ở trên ghế.* ~BAT-222@.3:-9
+ can | ME.gian.noi | {ME} Trời ơi, nói với mày đúng là *nước đổ lá khoai*!
+BBC-014 trung | BONG.nguong@0 =846@.6,.2*.8 | Nơ tớ lóe lên một cái. Rồi tớ thấy tai trái tớ mát mát. Có một giọt nước chui ra. Nó rơi xuống sàn, nó đứng dậy, *nó có hai chân*. ~BAT-331@.3:-5 ~BAT-061@6:-3
+ can | N271.vui.noi | {NHI} Em chào cả nhà! Em là *"Làm bài đi con"* ạ!
+ can | BONG.nguong.noi | "Ơ... thế *cậu chui từ tai tớ ra* à?"
+ can | N271.ha.noi | {NHI} Dạ! Em đi thẳng từ tai trái sang tai phải, *không gặp cái gì ở giữa hết*!
+BBC-014 rong | N271.vui@.0 BI.vui@-.6 BO.ha@.6 | Theo sau là "Gấp chăn", "Đánh răng", "Tắt đèn khi ra khỏi phòng". Mười bảy giọt, rồi mười bảy lít, rồi mười bảy xô. Chưa tới giờ ngủ, *nước đã ngang mắt cá chân*. ~BAT-290@.3:-3 ~BAT-226@8:-6
+BBC-014 trung | %1.long@.0*1.6 | Cả nhà xem lại từng người. Con mèo Mướp cũng ướt. Vì mẹ nhắc nó "đừng cào ghế" đã bốn năm nay. ~BAT-080@7:-6
+BBC-015 trung | ME.gian@-.35 BO.nguong@.35 | Mẹ quay sang bố: "Anh nữa! Cái vòi nước em nhắc anh sửa *từ ba năm trước*!" Bố há mồm ra định cãi. Từ hai tai bố, nước phun ra như vòi rồng. ~BAT-196@7:-2 !!BA NĂM!
+ can | BO.ha.noi | {BO} Anh... ục... *anh định cuối tuần* mà... ục ục...
+BBC-015 trung | ONG.nguong@.35 BA.nghi@-.35 =733@1.0,-.2*.8 | Ông nội thì bị bà nhắc uống thuốc. Bà nhắc ngày ba lần. Ông đáp: "Biết rồi, khổ lắm." Ông đáp ngày ba lần. *Phòng ông bà có sóng.* ~BAT-202@8:-6
+BBC-014 rong | =732@.0,.1*1.2^tinh | Chỉ có Bi là sướng. Bi lấy cái chậu giặt, Bi lướt từ phòng khách vào bếp, từ bếp ra phòng khách. Bi hét: "Mẹ ơi mẹ nhắc thêm đi! *Con đang thiếu sóng!*" ~BAT-226@.3:-5
+ can | BI.ha.noi | {BI} Mẹ ơi, con lỡ uống một ngụm. Con vừa nuốt câu *"rửa tay trước khi ăn"*.
+ can | ONG.vui.noi | {ONG} Câu này nặng đấy. *Nó ngồi trong bụng tới mai.*
+BBC-015 trung | =733@.45,.0*1.0^tinh ME.gian@-.4 | Mẹ mở cái vòi hỏng ra. Nước chảy thành từng chữ. "Nhớ." "Ăn." "Rau." Mẹ hứng được đầy một chậu. Mẹ đem *luộc rau* luôn. Rau hôm ấy ai cũng ăn hết, vì mỗi miếng đều nghe tiếng mẹ. ~BAT-142@.3:-8 ~BAT-222@9:-9
+BBC-014 trung | =734@.35,.0*1.1^tinh BONG.nghi@-.45 | Mẹ dựng một cái cột đo nước ở giữa nhà. Vạch thấp nhất ghi "Chân". Rồi tới "Tai". Trên cùng là vạch đỏ: "*Chịu hết nổi.*" Mẹ không giải thích ai là người chịu. ~BAT-207@.3:-9
+ can | BO.nghi.noi | {BO} Em ơi, thế cái chỗ *vạch đỏ* ấy, bây giờ mình đang ở đâu?
+ can | ME.nghi.noi | {ME} Anh cứ *lờ thêm một câu nữa* thì biết.
+BBC-255 trung | BONG.nghi@0 | Có hôm tớ ngụp xuống, tớ áp tai vào nước. Hóa ra nước ấy nói được. Rì rầm rì rầm. "Mang ô nhé con." "Ăn thêm miếng nữa." Tớ nghe ba giây. Rồi *tớ ngoi lên xem điện thoại*. ~BAT-203@.3:-7
+== PHỐ THÀNH KÊNH
+# rac 38
+BBC-001 rong | THAY.gian.noi@-.5 N175.vui@.45 | Hóa ra không phải mình nhà tớ. Ở trường, thầy Nghiêm nhắc trật tự bốn mươi lần một tiết. Hết tiết hai, *lớp tớ học bơi*. ~BAT-226@8:-4 ~BAT-219@.3:-9
+ can | THAY.nghi.noi | {CT} Em nào ngụp được dưới nước ba mươi giây thì *mới được nói chuyện riêng*!
+ can | TEO.vui.noi | {TEO} Ục ục ục... *ục ục*!
+ can | DUY.nghi.noi | {DUY} Thưa thầy, bạn Tèo vừa hỏi *tối nay thầy ăn gì* ạ.
+BBC-012 trung | DUY.nghi.noi@.0 | Duy ngồi trong thư viện, Duy tính. Một lớp ba mươi đứa. Mỗi đứa một ngày bị nhắc hai mươi câu. Sáu trăm câu. Duy đẩy kính lên: "Tớ có tin tốt với tin xấu. Tin tốt là *trường mình sắp có hồ bơi*." ~BAT-207@.3:-9
+ can | TEO.vui.noi | {TEO} Thế tin xấu?
+ can | DUY.nghi.noi | {DUY} Tin xấu là *trường mình là cái hồ bơi*.
+BBC-057 trung | N117.gian.noi@0 =226@.7,-.2*.9 | Bác tổ trưởng thì có cái loa phường. "Đề nghị bà con đổ rác đúng giờ! Đề nghị bà con không để xe trên vỉa hè!" Cả phố nghe rất rõ. Cả phố *đóng cửa sổ lại*. ~BAT-174@.3:-6 ~BAT-129@12:-6
+BBC-256 rong! | N117.ha@-.35 =731@.45,.0*1.0 | *Ào!* Nước tràn ra từ cả dãy cửa sổ. Sáng hôm sau, phố nhà tớ thành con kênh. Bác tổ trưởng đứng ngẩn người. Cái loa trong tay bác *phun ra một con cá rô*. ~BAT-196@.2:-1 ~BAT-255@5:-5 !!ÀO!
+ can | N117.khoc.noi | {TT} Tôi nói cả đời, bây giờ mới có người *đắm chìm trong lời tôi nói*.
+BBC-256 trung | N40.vui.Chèo_thuyền@0 =735@.75,-.2*.8 | Người ta quen nhanh lắm. Xe ôm thành thuyền ôm. Bác tài ngồi đầu bè, chèo một nhát, quay lại nhắc khách: "Em ơi mặc áo phao vào." Khách bảo lát nữa. *Nước lại dâng.* ~BAT-291@.3:-5 ~BAT-196@12:-6
+ can | N40.hao.noi | {TT} Dâng càng tốt! *Đường càng rộng!*
+BBC-208 trung | COM.vui.noi@-.35 =293@.4,.0*1.0 | Cốm thì gấp thuyền giấy. Cốm viết lời nhắc lên thuyền, Cốm thả cho trôi. "Bạn nào lấy cục tẩy của tớ thì trả nhé." Thuyền trôi qua mười hai nhà. *Nhà nào cũng đẩy nó ra giữa dòng.* ~BAT-196@8:-7
+BBC-256 trung | TEO.hao.Chèo_thuyền@-.35 =731@.45,.1*1.1^tinh | Tèo mở luôn hãng vận tải. Chở lời nhắc. Ai có câu nào bị lờ thì gửi lên thuyền, Tèo chở ra ngã ba sông đổ đi. *Đổ xong nó lại trôi về.* Tèo thu tiền hai lượt. ~BAT-291@.3:-5 ~BAT-065@13:-6
+ can | TEO.vui.noi | {TEO} Quý khách chú ý! Chuyến này chở mười hai câu *"nhớ tắt đèn"* với một câu *"bao giờ lấy vợ"*! Câu ấy nặng, *ngồi giữa thuyền*!
+BBC-256 rong | N105.vui.noi@.35 N22.vui@-.35 =735@.0,-.6*1.0 | Chợ nổi họp vui như hội. Thuyền chè gặp thuyền phở, khách với tay sang là có bát. Nước dùng nhạt thì múc thêm. *Không ai hỏi múc ở đâu.* ~BAT-257@.3:-5 ~BAT-078@9:-6
+ can | N43.nghi.noi | {DUY} Bác ơi, sao phở hôm nay có vị *"nhớ gọi điện về cho mẹ"* thế ạ?
+ can | N22.nguong.noi | {BO} Thì... *thì cháu gọi đi*.
+BBC-208 trung | %3.long@-.3*1.4 %4.long@.4*1.2 | Đàn vịt ngoài hồ dọn hẳn vào phố ở. Vịt đi theo hàng một, vịt rẽ trái thì kêu một tiếng. Người ta mới nhận ra: vịt mẹ quạc một câu, *cả đàn làm ngay*. Vịt không bao giờ bị ngập. ~BAT-082@6:-6 ~BAT-082@11:-6
+BBC-256 trung! | BONG.ha@-.3 N271.gian@.45*1.15 | Còn cái giọt "Làm bài đi con" của tớ thì lớn bằng tớ rồi. Nó đi theo tớ khắp phố. Ai hỏi, nó cũng khoe: "Em là câu bị lờ *lâu nhất phường* đấy ạ!" ~BAT-061@4:-6
+ can | BONG.nguong.noi | "Suỵt! *Nói bé thôi!*"
+BBC-256 trung | N171.vui.noi@0 | Chị phóng viên lên thuyền đưa tin: "Kính thưa quý vị, thành phố chúng ta đã thành thành phố du lịch! *Bí quyết là không ai chịu nghe ai.*" ~BAT-219@.3:-9
+BBC-083 trung | N30.vui@.35 ONG.vui@-.4 | Bệnh viện cũng ngập. Bác sĩ dặn bớt mặn, bớt ngọt, bớt thức khuya. Bệnh nhân ai cũng gật. Gật rất đều. Bác sĩ phải mặc áo phao đi khám, và *đơn thuốc phải ép nhựa*. ~BAT-226@.3:-7
+BBC-070 trung | N42.nguong@-.35 N72.gian@.4 | Ở cơ quan thì sếp nhắc nộp báo cáo. Mười hai người, mười hai câu "em đang làm ạ". Đến trưa thì cả phòng họp trong tư thế *bơi đứng*. Sếp vẫn đeo cà vạt. Cà vạt nổi. ~BAT-226@9:-5
+# vd
+ can | N72.nghi.noi | {CT} Tôi nhắc lần cuối! Lần này là lần cuối *của lần cuối tuần trước*!
+BBC-257 rong | BAN.nghi@.35 BONG.vui@-.35 | Rồi nghỉ lễ, tớ về quê ngoại. Tớ mang theo cả phao. Xuống xe, tớ đứng sững lại. Ruộng nhà bà *nứt ra như cái bánh đa*. ~BAT-222@.3:-8
+ can | BONG.ha.noi | "Bà ơi! *Sao chỗ bà không có nước ạ?*"
+ can | BAN.vui.noi | {BAN} Nước ở đâu ra hả cháu. *Có ai nhắc bà đâu.*
+BBC-257 trung | BAN.nghi.noi@0 | Bà dắt tớ đi trên những vết nứt. Bà kể: hồi các con bà còn nhỏ, chỗ này nước mênh mông. Bà nhắc sáu đứa con từ sáng tới tối. Chúng nó cãi. *Lúa tốt lắm cháu ạ.* ~BAT-222@.3:-8
+BBC-258 rong | N174.chan@.3 BONG.nghi@-.6 | Cả xóm bà ngoại toàn ông bà già. Con cháu ở xa cả. Các cụ ngồi trước hiên, mỗi cụ ôm một cái chậu. Chậu khô. Các cụ đợi. ~BAT-222@.3:-8
+ can | BONG.nghi.noi | "Các cụ đợi mưa ạ?"
+ can | BAN.meu.noi | {BAN} Ừ. Đợi một câu gì đấy. Đại loại như là *"trời trở lạnh rồi, ông mặc ấm vào"*. Một câu là đủ rửa mặt rồi.
+ can | N174.nghi.noi | {ONG} Hôm trước có cái điện thoại gọi tới, nhắc tôi *đóng tiền mạng*. Tôi mừng quá, tôi đóng luôn ba lần.
+ can | BONG.nghi.noi | "Thế... con cháu các cụ *không gọi về* ạ?"
+ can | BAN.vui.noi | {BAN} Có chứ. Chúng nó hỏi bà khỏe không. Bà bảo khỏe. Thế là *hết cuộc gọi*.
+BBC-258 trung | BONG.nguong@0 | Tớ thấy hơi kỳ kỳ trong cổ. Tớ định nói một câu. Nhưng tớ chưa nghĩ ra câu gì cho hay. Rồi xe về thành phố bấm còi. *Tớ bảo để lần sau.* ~BAT-181@9:-6 ~BAT-207@.3:-8
+== NÚT BỊT TAI
+# rac 41
+BBC-014 trung | ME.gian@-.45 BONG.chan@.35 | Về tới nhà thì mẹ đứng đợi ở cửa. "Sao không gọi về? Áo ướt sao không thay? Mai thi rồi đấy, ôn chưa?" Ba câu. *Ba phân.* Tớ nghe mà ong cả đầu. ~BAT-196@9:-6
+ can | ME.gian.noi | {ME} Mà đi đâu về không chào ai à? Rửa tay chưa? *Dép để kia hả?*
+ can | BONG.gian.noi | "Mẹ ơi! *Mẹ nói ít thôi thì nhà mình đã khô rồi!*"
+BBC-016 trung | =228@.45,.0*2.4^tinh BONG.hao@-.5 | Tớ ra chợ, tớ mua một đôi nút bịt tai. Loại to. Nhét vào thì không nghe thấy gì hết. *Im phăng phắc.* Mẹ đứng trước mặt tớ, mồm mẹ cử động như con cá. ~BAT-207@4:-8 ~BAT-186@2:-5
+ can | BONG.hao.noi | "Sướng! *Sao không ai nghĩ ra từ đầu!*"
+BBC-057 trung | BONG.hao@-.35 MIT.gian@.4 | Tớ đi học, không nghe tiếng trống. Tớ qua đường, không nghe tiếng còi. Có người gọi tên tớ ba lần, tớ vẫn đi thẳng. Người ấy là Mít. Mít định bảo tớ là *tớ mặc ngược áo*. ~BAT-207@.3:-9
+BBC-255 rong | ME.ha.noi@-.35 BONG.Bịt_tai@.35 | Mẹ nói tới đâu, nước dâng tới đấy. Qua tai. Qua nóc tủ. Mẹ vẫn nói. Tớ thì gật đầu theo nhịp nhạc. *Nước tràn ra khỏi mái nhà.* ~BAT-196@.3:-4 ~BAT-308@7:-5
+BBC-160 rong! | BO.ha@-.55 BI.ha@-.1 ONG.ha@.3 %1.chan@.75*1.3 | Cả nhà tớ phải trèo lên nóc. Bố ôm cái ti vi. Ông ôm bàn cờ. Bi ôm con mèo. Con mèo Mướp nhìn nước, nó nhìn tớ, *nó thở dài y như mẹ*. ~BAT-080@10:-4
+ can | ONG.vui.noi | {ONG} Trên này mát. *Mà sóng ti vi cũng khỏe hơn.*
+ can | BO.ha.noi | {BO} Bông! Tháo cái nút ra! Mẹ đang nói với con đấy! *Bố cũng đang nói đấy!*
+ can | BONG.vui.noi | "Dạ? Bố bảo *ngon* ạ? Vâng, con ăn rồi!"
+BBC-160 trung | ME.meu@.0 | Rồi một buổi tối, tớ thấy mồm mẹ không cử động nữa. Tớ tháo nút tai ra. Yên lặng. Mẹ ngồi ở mép mái nhà, cổ quấn khăn. *Mẹ mất tiếng rồi.* ~BAT-207@.3:-7
+BBC-160 trung | BI.nghi@-.35 ME.meu@.35 | Bác sĩ bảo: nói nhiều quá, mà không câu nào tới nơi, nên giọng nó bỏ đi. Mẹ cầm bút, mẹ viết ra giấy một chữ: "Nhớ..." Rồi mẹ dừng lại. *Mẹ gạch đi.* ~BAT-191@8:-5 ~BAT-191@13:-3
+# buon
+BBC-160 trung | BONG:063.vui@0 | Nước ngừng dâng. Không ai bảo tớ làm gì nữa. Tớ thức tới một giờ sáng. Tớ ăn bim bim thay cơm. Tớ để tóc ướt đi ngủ. *Ba ngày liền, tự do tuyệt đối.* ~BAT-103@.3:-9
+ can | BI.meu.noi | {BI} Chị ơi. Tối qua *không ai nhắc em đánh răng*. Em nằm mãi, em chờ.
+BBC-148 trung | BONG:063.nguong@0 | Ngày thứ tư, tớ tới lớp. Quên vở. Quên bút. Quên cả hôm nay thi. Ngoài trời mưa, tớ không có áo mưa, vì *không có ai nói câu "mang áo mưa vào"*. ~BAT-116@.3:-7 ~BAT-207@.3:-9
+ can | MIT.nghi.noi | {MIT} Ơ, thế mẹ cậu *không dặn à*?
+ can | BONG:063.nguong.noi | "Mẹ tớ... *mẹ tớ hết dặn rồi*."
+BBC-117 trung | BONG:063.meu.Run_cầm_cập@0 | Tớ đi bộ về, ướt từ đầu tới chân. Tớ đứng dưới mái hiên, tớ cố nhớ lại một câu nhắc, câu nào cũng được. Tớ nhớ ra là *nó ấm*. Trước giờ tớ cứ tưởng nó ồn. ~BAT-116@.3:-7
+ can | BONG:063.khoc.noi | "Mẹ ơi. Mẹ nhắc con một câu đi. *Một câu thôi cũng được.*"
+BBC-117 trung | BONG:063.meu@.0 | Tớ tự nhắc tớ thử. "Bông ơi, mặc áo vào kẻo lạnh." Tớ nói to lắm. Nhưng nó cứ rơi xuống đất, nó không ấm. *Lời nhắc hình như phải có người đưa thì mới ấm.* ~BAT-207@.3:-8
+BBC-160 trung | ME.meu@.35 BONG:063.khoc@-.35 | Mẹ há miệng ra. Không có tiếng nào. Mẹ chỉ kéo cái khăn trên cổ mẹ, *mẹ quấn sang cổ tớ*. ~BAT-207@.3:-7
+== NGHE MỘT CÂU, LÀM MỘT VIỆC
+# nguy 47
+BBC-256 rong! | =734@.4,.1*1.4 BONG:063.ha@-.45 | *Ầm!* Đê vỡ. Bao nhiêu câu nhắc bị lờ đi của cả thành phố, từ mấy chục năm nay, dồn lại thành một con sóng. Nó cao bằng tòa nhà. *Mực nước chạm vạch đỏ.* ~BAT-196@.2:0 ~BAT-129@1:-3 !!CHỊU HẾT NỔI!
+ can | N117.ha.noi | {TT} Chạy đi! Mang cái gì quý nhất theo! *Tôi mang cái loa!*
+ can | BO.ha.noi | {BO} Tát nước! Cả nhà tát nước! *Lấy cái nồi cơm điện!*
+BBC-256 trung | BO.ha@-.4 BI.ha@.4 =732@.0,.2*.7 | Cả phố xếp hàng tát nước. Xô, chậu, mũ bảo hiểm. Tát ra khỏi ngõ thì nó chảy sang ngõ bên. Ngõ bên tát lại. Bác tổ trưởng quát: "Đề nghị bà con tát đúng nơi quy định!" *Nước lại dâng.* ~BAT-196@.3:-5 ~BAT-196@6:-5
+BBC-256 trung | N340.nghi.noi@-.2*1.1 =730@.55,-.2*1.2 | Có một ông cụ cóc, đeo kính vàng, che cái lá khoai, lội nước đi ngang qua. Cụ Cóc nhìn bố tớ tát nước. Cụ lắc đầu: "*Nước này không tát được đâu. Nước này phải làm.*" ~BAT-332@.3:-4
+ can | BONG:063.ha.noi | "Làm gì ạ?"
+ can | N340.nghi.noi | {COC} Ta làm trời mưa sáu trăm năm. Ta chưa thấy ai *tát được một câu nói*.
+ can | N340.nghi.noi | {COC} Thì nó bảo gì, *cháu làm nấy*.
+# giai 47
+BBC-255 trung! | BONG:063.nghi@-.35 N271.nghi@.35 | Tớ hít một hơi, tớ lặn xuống. Dưới đáy phòng tớ, giọt đầu tiên vẫn ngồi đấy. Nó bé tí, nó ôm gối. Trên ngực nó vẫn đeo cái biển: "*Nhớ làm bài.*" ~BAT-308@.3:-6 ~BAT-207@5:-8
+ can | N271.meu.noi | {NHI} Chị... chị *nghe thấy em* ạ?
+ can | BONG:063.meu.noi | "Nghe thấy. *Chị nghe thấy từ thứ Hai cơ.* Chị chỉ... giả vờ thôi."
+BBC-001 trung | BONG:063.nghi.Cầm_bút_viết@0 | Tớ ngồi xuống. Tớ làm bài. Không nói vâng, không nói tí nữa. Bài một. Bài hai. Bài ba tớ làm sai, *nhưng mà tớ có làm*. ~BAT-191@.3:-5 ~BAT-191@5:-5
+BBC-255 trung! | N271.vui@.0*1.2 *134@0,-.4 | *Xèo...* Giọt nước sáng lên. Nó cười. Nó nhẹ dần, nhẹ dần, rồi nó bay lên thành một sợi mây trắng. *Nước rút xuống một phân.* ~BAT-062@.2:-3 ~BAT-331@2:-4 !!RÚT RỒI!
+ can | BONG:063.ha.noi | "Được rồi! Gấp chăn! Đánh răng! Tắt đèn! *Còn câu nào nữa không ạ?!*"
+BBC-014 trung | BI.vui@-.35 N271.ha@.35 *134@.7,-.4 | Bi đánh răng. *Xèo.* Bi rửa tay. *Xèo.* Bi thích quá, Bi đánh răng thêm bốn lần nữa. Giọt nước phải can: "Đủ rồi ạ! *Em bay từ lần đầu rồi ạ!*" ~BAT-062@2:-5 ~BAT-062@5:-5
+BBC-256 rong | &262(0>1)@0,-.2 | Thế là cả thành phố xắn tay lên. Bố sửa cái vòi nước ba năm. Ông uống thuốc. Bác bán phở đổ rác đúng giờ. Cả lớp tớ im phăng phắc đúng *một phút, lần đầu tiên trong lịch sử*. ~BAT-062@4:-5 ~BAT-062@8:-5
+ can | N43.khoc.noi | {DUY} Mẹ ạ? Con đây. Không, con có làm sao đâu. *Con gọi thôi.*
+ can | N72.vui.noi | {CT} Mười hai báo cáo! Đủ mười hai! *Tôi xin phép khóc một tí.*
+ can | N117.vui.noi | {TT} Bà con đã đổ rác đúng giờ! *Tôi biết nói gì bây giờ?!*
+BBC-290 rong | N340.nghi@.0 *134@.7,-.4 | Trời đầy mây. Mây hình chữ. "Mặc ấm vào." "Ăn thêm đi." "Về sớm nhé." Cụ Cóc ngồi giữa đám mây, cụ hỏi tớ: "Mây này *cháu muốn cho mưa ở đâu?*" ~BAT-207@.3:-8
+ can | N340.vui.noi | {COC} Ta chở mưa bao nhiêu năm, *mưa này nhẹ nhất*. Mà cũng ấm nhất.
+ can | BONG:063.vui.noi | "Dạ, cháu biết *một chỗ đang khát lắm ạ*!"
+BBC-258 rong! | N340.gian@.6 N174.ha@-.2 | Cụ Cóc nghiến răng. *Kèn kẹt!* Sấm đáp lại. Mây kéo về quê ngoại. Các cụ ngẩng đầu lên. Rồi tí tách, tí tách, mưa rơi xuống xóm già. ~BAT-332@2:-1 ~BAT-129@4:-5 ~BAT-290@8:-2 !!MƯA!
+BBC-257 rong Mưa_rào | BAN.long@.0 | Hạt nào cũng biết nói. Mà nói bằng giọng trẻ con. "Ông ơi nhớ mặc áo ấm." "*Bà ơi nhớ uống thuốc.*" Các cụ giơ chậu ra hứng. Cười móm mém. Có cụ *không hứng bằng chậu, cụ hứng bằng mặt*. ~BAT-290@.3:-4
+ can | BAN.khoc.noi | {BAN} Nghe thấy rồi. *Bà nghe thấy rồi đây.* Mặc đây, bà mặc áo vào đây.
+# ket
+ can | N174.khoc.noi | {ONG} Mưa này *mặn mặn*, bà ạ. À không, chắc là tại tôi.
+BBC-172 trung | BAN.vui@.05 BONG.vui@-.65 =730@.7,.0*1.0^tinh | Ruộng bà ngoại xanh lại. Cây tốt nhất là cây khoai. Lá nó vẫn thế, nước đổ lên thì trôi đi. Nhưng bà bảo: "*Trôi khỏi lá thì nó xuống gốc. Có mất đi đâu.*" ~BAT-222@.3:-8
+BBC-057 trung | N40.vui@-.35 N105.vui@.35 | Phố tớ thì cạn. Bác xe ôm hơi tiếc. Người ta giữ lại đúng một đoạn kênh ngắn, để *thỉnh thoảng có ai lờ thì còn biết*. Đoạn ấy bây giờ vịt ở. ~BAT-082@9:-5 ~BAT-220@.3:-9
+BBC-014 trung | ME.vui@.35 BONG.vui@-.35 | Mẹ có tiếng lại rồi. Hôm đầu tiên, mẹ hắng giọng, mẹ gọi: "Bông." Tớ bật dậy: "Dạ con làm rồi ạ!" Mẹ ngẩn ra. ~BAT-222@.3:-9
+ can | ME.vui.noi | {ME} Mẹ *đã nói gì đâu*?
+ can | BONG.vui.noi | "Dạ. *Nhưng con nghe thấy rồi.*"
+ can | BO.vui.noi | {BO} Em nhắc anh câu nữa đi. Câu nào *dễ dễ* ấy.
+BBC-014 trung | BI.nghi.noi@0 =061@.55,.1*.9 | Tối nào nhà tớ cũng gọi điện về xóm bà ngoại. Mỗi đứa nhắc một câu. Bi cầm máy, Bi nghĩ mãi: "Bà ơi, bà nhớ... bà nhớ... à, *bà nhớ con nhé*!" ~BAT-206@.3:-8
+ can | BAN.ha.noi | {BAN} Nhớ chứ! *Ngày nào bà chẳng nhớ.* Thế cháu ăn cơm chưa?
+ can | BI.ha.noi | {BI} Con ăn *ngay bây giờ* đây ạ!
+BBC-018 trung | BONG.vui@0 | Lời nhắc mà lờ đi thì nó thành nước, mỗi ngày một ít, tới lúc ngập nhà thì đã muộn. Còn nghe một câu, làm một việc, thì nó thành mây. Mây thì biết *bay tới chỗ đang cần*. ~BAT-222@.3:-9
+# lat
+BBC-015 trung | BO.hao@-.35 =733@.45,.0*1.0^tinh | À, còn cái vòi nước bố sửa sau ba năm. Bố siết con ốc cuối cùng, bố đứng dậy, chống nạnh, bố hỏi mẹ: "Thấy anh giỏi không?" *Cái vòi rung lên.* ~BAT-142@10:-5
+BBC-015 trung! | BO.ha@-.35 ME.nghi@.4 | *Phụt!* Nước phun lên tận trần. Mà lần này không phải lời nhắc. *Nước thật.* Mẹ đứng yên cho nước chảy từ đầu xuống cằm, mẹ nói rất nhẹ. ~BAT-196@.2:-1 !!NƯỚC THẬT!
+ can | ME.nghi.noi | {ME} Em nhắc anh *gọi thợ*. Em có nhắc anh *tự sửa* đâu.
+ can | N271.ha.noi | {NHI} Dạ em lại về đây ạ! Em là *"Đã bảo rồi mà"*!
+# chao
+BBC-018 trung | BONG.vui.noi@0 | [[ket:XEM TIẾP PHIM NÀY NHA!]] Giờ tớ nhắc bạn một câu nhé. Đứng dậy, vươn vai, uống cốc nước đi. Ấy, đừng bảo tí nữa. *Tớ nghe thấy tiếng ục ục rồi đấy.* Bông Đại Tỷ đây. ~BAT-308@13:-4 +7s
