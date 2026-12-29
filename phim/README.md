@@ -218,7 +218,7 @@ Mỗi thư mục `dai-xxx/` cũng có kịch bản, phụ đề, ảnh bìa, SEO
 | [53](dai-053/) | Bi Chưa Duyệt Thì Trứng Không Chín · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
 | [60](dai-060/) | Phiếu Bé Ngoan Bỗng Thành Tiền · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
 | [62](dai-062/) | Ma Phải Đăng Ký Tạm Trú · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:40 | ✓ |
-| [65](dai-065/) | Mọi Thứ Từng Mất Bỗng Bay Về · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
+| [65](dai-065/) | Mọi Thứ Từng Mất Bỗng Bay Về · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:24 | ✓ |
 | [66](dai-066/) | Mèo Mướp Trúng Cử Tổ Trưởng Khu Phố · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
 | [74](dai-074/) | Tin Nhắn Đã Thu Hồi Đi Lang Thang Tìm Người Nhận · Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
 | [76](dai-076/) | Ai Góp Ý Thì Phải Tự Làm Phần Đó · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
