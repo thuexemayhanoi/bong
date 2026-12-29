@@ -1,0 +1,172 @@
+tap: 1083
+khung: ngang
+phim: 83
+ten: Góp gió thành bão thật
+nhom: Cổ tích bị lỗi
+do: BONG=081
+bia: BÃO/LỜI TRÊU
+bia_kieu: vat
+bia_lech: -.16
+bia_gan: 1.3,.7,.62
+bia_canh: 87
+bia_luc: .5
+tieude: Góp Gió Thành Bão Thật | Phim Hoạt Hình 3D Bông Đại Tỷ
+mota: Ở phố Bông, lời nói cộng dồn lại thành thời tiết. Mẹ mắng thì có sấm, bố nói đùa nhạt thì có sương mù. Một hôm Tèo trêu bạn Bơ một câu, cả lớp cười theo, và một cơn gió nhỏ thổi bay cái mũ của Bơ. Rồi mỗi người góp thêm một câu. Dựa trên thành ngữ Góp gió thành bão.
+tukhoa: góp gió thành bão, lời trêu chọc, tình bạn, xin lỗi, thành ngữ, hài hước, phim hoạt hình 3D, thời tiết
+ghim: Hãy góp một làn gió ấm: viết một câu tử tế cho một người bạn ở ngay đây nhé 🪁
+# mo
+BBC-001 trung | N168.vui@-.3 TEO.cuoi@.5 | Giờ Tập viết. Cả lớp nộp bài rồi. Chỉ còn Bơ. Bơ viết chậm, nắn từng nét, viết xong một chữ thì ngồi ngắm chữ ấy một tí. *Tèo ngáp.* ~BAT-160@.3:-8
+ can | TEO.vui.noi | {TEO} Bơ ơi, cậu viết hay cậu *trồng chữ* đấy?
+BBC-001 trung! | N168.ha@-.4 =741@.3/.6,.0*1.2^tinh TEO.cuoi@1.1 *136 | Cả lớp cười ồ. Mà lạ chưa! Từ chỗ Tèo có một làn gió thổi ra. Mát mát thôi. Nó luồn qua ba cái bàn, *hất bay cái mũ len của Bơ*. ~BAT-073@.3:-4 ~BAT-028@4:-5 !!VÙ!
+ can | N275.cuoi.noi | {RU} Hí hí! Trồng chữ! *Hay! Nói nữa đi!*
+ can | BONG.ha | Tớ dụi mắt. Cơn gió có mắt, có mũi, có cả một nụ cười *hơi nham nhở*. Nó bé bằng quả bóng bàn thôi. Nhìn cũng... dễ thương? ~BAT-061@9:-6
+==! GÓP GIÓ THÀNH BÃO THẬT
+# vd
+BBC-174 trung | BONG.vui.noi@0 | [[tuong:Nếu lời nói cộng dồn lại thành thời tiết]] Các cụ có câu "góp gió thành bão". Các cụ nói thế để dạy mình chăm chỉ. Chứ các cụ *đâu có ngờ nó xảy ra thật*. ~BAT-087@.4:-7
+BBC-023 trung | &265(0>1)@0,-.2 | [[luat:Mỗi câu nói là một chút thời tiết/Nhiều câu cộng lại thì to dần/Ai nói cũng tính]] Ở phố tớ, từ hôm ấy, lời nói không bay đi mất nữa. Nó ở lại. Nó *cộng dồn*. ~BAT-087@.4:-7
+== DỰ BÁO THỜI TIẾT NHÀ BÔNG
+# rac 36
+BBC-014 trung | ME.gian.noi@-.3 BI.nguong@.4 | Nhà tớ thì thời tiết phong phú lắm. Mẹ gọi "Bi ơi" một tiếng, trời quang. Mẹ gọi cả họ tên đầy đủ của Bi, *sấm nổ đùng một phát*. ~BAT-246@11:-3
+ can | BI.so.noi | {BI} Con dọn đồ chơi đây ạ! *Con dọn trước khi mưa ạ!*
+ can | ME.nguong.noi | {ME} Mẹ mới gọi có *hai chữ đầu* thôi đấy nhé.
+BBC-014 trung Sương_mù | BO.vui.noi@-.3 BONG.nghi@.4 | Bố thì hay kể chuyện cười. Chuyện của bố nhạt. Bố kể tới chuyện thứ hai thì sương mù xuống. Tới chuyện thứ năm, *cả nhà đi lạc trong phòng khách*. ~BAT-207@.3:-8
+ can | BO.cuoi.noi | {BO} Đố cả nhà biết con gì đập thì sống, không đập thì chết? ... Ơ. *Cả nhà đâu rồi?*
+BBC-014 trung Sương_mù | ME.nghi.noi@.3 BO.nguong@-.4 | Mẹ phải thắp đèn đi tìm. Mẹ quy định: mỗi tuần bố chỉ được kể một chuyện, và *phải kể ngoài sân*. ~BAT-207@.3:-8
+BBC-021 trung | BA.vui.noi@-.3 ONG.vui@.4 | Bà nội phơi quần áo mà trời râm. Bà bèn khen ông: "Hôm nay ông cạo râu trông sáng sủa." Nắng lên ngay. Bà khen thêm câu nữa, *cho khô nốt cái chăn*. ~BAT-222@.3:-8
+ can | ONG.nguong.noi | {ONG} Bà khen thật hay là... *bà phơi đồ đấy*?
+ can | BA.vui.noi | {BA} Thì ông cứ *sáng sủa thêm mười phút nữa* cho tôi.
+BBC-028 trung Mưa_rào | N75.gian.noi@-.4 N76.gian.noi@.4 | Bác Ba với bác Tư cãi nhau một nước cờ. Mưa rào, nhưng mưa đúng một mét vuông, *đúng trên cái bàn cờ*. Hai bác che ô, cãi tiếp. ~BAT-230@.3:-6
+ can | N76.gian.noi | {TT} Bác đi lại hai lần! *Đấy! Đấy! Sét đánh trúng con tốt rồi đấy!*
+BBC-015 trung | BONG.vui.noi@-.3 BI.vui@.4 | Bi thì có thời tiết riêng của nó. Nó hỏi "tại sao" một trăm lần một ngày. Trong nhà tớ lúc nào cũng có *gió xoay vòng vòng*, giấy tờ của bố không bao giờ nằm yên. ~BAT-028@.3:-7
+ can | BI.nghi.noi | {BI} Tại sao gió lại xoay ạ? *Tại sao em hỏi thì nó lại xoay ạ?*
+BBC-216 trung | N47.vui.noi@-.4 N39.nghi@.4 =742@1.2,-.2*1.0^tinh | Ngoài chợ có gió mặc cả. Bớt một thêm hai, bớt một thêm hai, thổi tới trưa. Rau muống ngả rạp. Ai mua xong mà đi luôn thì *trời đứng gió*. ~BAT-219@.3:-6
+BBC-179 trung Sương_mù | N170.vui.noi@0 =742@.8,-.2*1.2^tinh | Phường họp ba tiếng. Bác chủ tịch bảo "sẽ xem xét", "sẽ cố gắng", "sẽ sớm thôi". Trên đầu bác tụ một đám mây rất to, rất đẹp, *mà mãi không thấy mưa*. ~BAT-217@.3:-7
+ can | N169.nghi.noi | {CO} Thưa bác, mây hứa hẹn thì *không tưới được cây* ạ.
+ can | N170.nguong.noi | {CT} Thế thì... *tôi sẽ xem xét cái mây này*.
+BBC-229 trung | N171.vui.noi@-.35 =742@.5,-.1*1.4^tinh | Đài truyền hình có cả máy đo gió lời nói. Bản tin mỗi tối: "Khu tập thể có mây tâm sự. Phía đông có mưa than thở rải rác. *Bà con nhớ mang ô khi đi họp họ.*" ~BAT-049@.3:-6
+BBC-057 trung | N42.meu.noi@-.35 N43.nghi@.4 | Chị văn phòng nhắn tin với sếp thì trời hanh khô. Anh sinh viên gọi về cho mẹ thì trời dịu. Anh nói "con ăn rồi, con khỏe". Tự nhiên *có mấy giọt mưa*. ~BAT-207@.3:-8
+ can | N43.Rưng_rưng_cố_nén.noi | {DUY} Con khỏe mà mẹ. *Trời trên này... trời trên này đẹp lắm ạ.*
+BBC-030 trung | DUY.vui.noi@-.3 COM.vui@.4 | Bọn tớ thì thích mê. Muốn thả diều mà thiếu gió hả? Cứ gọi Tèo ra, bảo nó kể chuyện hôm qua. *Tèo kể mười phút là diều lên tới nóc nhà.* ~BAT-028@9:-6
+ can | TEO.vui.noi | {TEO} ... rồi con chó nó nhìn tớ, rồi tớ nhìn nó, rồi nó nhìn tớ, *rồi tớ lại nhìn nó*...
+ can | COM.vui.noi | {COM} Nói tiếp đi Tèo! *Diều sắp tới mây rồi!* Rồi con chó nó làm sao?
+ can | TEO.nghi.noi | {TEO} Rồi nó... *đi về*.
+== MỖI ĐỨA MỘT CÂU
+# rac 41
+BBC-001 trung | N168.nghi@-.3 N275.vui@.5*1.1 | Nhưng có một cơn gió không chịu đi đâu cả. Cơn gió ở lớp tớ, hôm Tập viết. Nó cứ lẽo đẽo *theo sau lưng Bơ*. ~BAT-294@.3:-5
+ can | N275.vui.noi | {RU} Ai có câu nào nữa không? *Góp cho tớ với!*
+ can | N168.nguong.noi | {NHI} Cậu đi chỗ khác chơi được không ạ? *Tớ đang chép bài.*
+ can | N275.vui | Nó không đi. Nó ngồi lên cái hộp bút của Bơ, *đung đưa chân*. Nó đợi. Gió này nó lạ lắm. Nó không ác. Nó chỉ đói thôi. ~BAT-294@.3:-5
+BBC-001 trung | DUY.cuoi.noi@-.35 COM.cuoi@.35 | Hôm sau, Duy góp một câu, về cái kính của Bơ. Cốm góp một câu, về cái cặp của Bơ. Bạn bàn cuối góp một câu, chẳng về cái gì cả, *chỉ góp cho vui*. ~BAT-294@.3:-4
+ can | COM.cuoi.noi | {COM} Tớ đùa thôi mà! *Đùa thì có sao đâu?*
+BBC-262 trung | N168.so@-.4 N275.cuoi@.4*1.3 | Mỗi câu bé tí. Mỗi câu chỉ đủ lay một tờ giấy. Nhưng lớp tớ có ba mươi hai đứa. *Vở bắt đầu tự lật. Rèm bắt đầu tự bay.* ~BAT-028@.3:-3 ~BAT-044@8:-5
+ can | N168.nguong.noi | {NHI} Không sao đâu ạ. *Tớ buộc mũ lại là được.*
+ can | BONG.nghi | Bơ nói "không sao" nhanh lắm. Nhanh hơn cả lúc Bơ viết. Tớ thấy hơi lạ. Nhưng rồi trống đánh ra chơi, và *tớ quên luôn*. ~BAT-098@9:-5
+BBC-004 trung | N168:162.nghi@-.3 COM.vui@.5 | Bơ buộc mũ. Hôm sau Bơ quàng khăn. Hôm sau nữa Bơ bỏ hai viên gạch vào cặp. Trời thì nắng chang chang, mà quanh Bơ *lúc nào cũng có gió*. ~BAT-294@.3:-5
+BBC-107 trung | N168:162.Đi_ngược_gió.nghi@-.2 N275.cuoi@.7*1.2 | Giờ ra chơi, cả lớp nhảy dây, còn Bơ thì đi vòng quanh sân, *ngược chiều một cơn gió chỉ thổi vào mình*. Ai nhìn thấy cũng tưởng bạn ấy tập thể dục. ~BAT-294@.3:-5
+BBC-001 trung | THAY.nghi.noi@-.3 =742@.5,-.1*1.3^tinh | Thầy Nghiêm thấy lạ. Thầy mượn cái máy đo gió về, hỏi: "Đứa nào làm ra gió này?" Cả lớp nhìn nhau. *Ai cũng ngạc nhiên thật lòng.* ~BAT-207@.3:-9
+ can | TEO.nguong.noi | {TEO} Em có nói gì đâu ạ. *Em nói đúng một câu.*
+ can | COM.nguong.noi | {COM} Em cũng một câu thôi ạ.
+ can | DUY.nghi.noi | {DUY} Một câu thì *về mặt toán học* là không đáng kể ạ.
+ can | THAY.nghi.noi | {CT} Ba mươi hai cái không đáng kể. *Duy lên bảng cộng cho thầy xem.*
+ can | DUY.Vò_đầu_bứt_tóc.noi | {DUY} Một. Cộng một. Cộng một. Cộng... *Thưa thầy, nó đáng kể dần ạ.*
+BBC-017@-1.5,0,1.5 trung Đêm_đèn_đường | TEO.cuoi@-.3 =743@.45,.0*1.5^tinh | Rồi tới tối, về nhà, cơn gió vẫn chưa được nghỉ. Vì lớp tớ có một cái nhóm chat. Ai đó gửi cái ảnh Bơ ngồi giữ mũ. *Điện thoại bắt đầu thổi phù phù.* ~BAT-028@13:-4
+BBC-256 trung | =743@-.7,.0*1.5^tinh =743@.1,-.2*1.7^tinh =743@.9,.0*1.5^tinh N275.vui@.5,-.8*1.3 | Haha: gió cấp một. Haha có ba cái mặt cười: gió cấp hai. "Gửi cho tớ xem với": gió cấp ba. Rồi có người không biết Bơ là ai, *cũng bấm haha*. ~BAT-049@.3:-7 ~BAT-049@4:-7 ~BAT-049@8:-7 ~BAT-028@10:-3
+ can | N43.nghi.noi | {DUY} Cái này buồn cười chỗ nào nhỉ? Thôi, *thấy mọi người bấm thì mình bấm*.
+BBC-057 rong! | N275.cuoi@.2*1.9 N40.ha@-1.0 N22.ha@1.3 | Sáng ra, cơn gió đã to hơn cái cổng trường. Nó đi ra phố. Nó không cần đi theo Bơ nữa. *Nó thổi tất.* ~BAT-028@.3:0 ~BAT-294@.5:-3
+ can | N40.ha.noi | {TT} Ối cái mũ! Ối cái xe! *Ối cái ông khách!*
+BBC-055 trung | N22.ha.Dang_tay_che_chắn@-.3 =031@.4,.2*1.7 | Bánh phở của bác bán phở bay thành từng dải, quấn quanh cột điện. Khách phải *vừa chạy theo vừa húp*. ~BAT-028@.3:-2 ~BAT-078@6:-5
+ can | N22.khoc.noi | {TT} Các bác ơi! Bát nào của bác nào thì... *bám vào bát ấy nhé!*
+BBC-057 trung | N117.ha.Đi_ngược_gió@-.3 N26.ha@.6 | Tóc giả của chú thợ cắt tóc bay sang đầu bác tổ trưởng. Bác tổ trưởng soi gương, thấy cũng hợp, nhưng *không dám nói, sợ thành gió*. ~BAT-028@.3:-2
+ can | N117.hao.noi | {TT} Ừm. *Tôi đứng đây trông gió giúp phố thôi mà.*
+BBC-023 trung | =744@-.3,.0*1.6^tinh N171.hao@.9 | Đài truyền hình dựng bảng. "Tin bão lời trêu. Cấp chín. Tâm bão: nhóm lớp. *Khuyến cáo: xin lỗi.*" Cả phố đọc, gật gù, rồi hỏi nhau: ai phải xin lỗi nhỉ? ~BAT-295@.3:-7
+ can | N75.nghi.noi | {TT} Chắc là *cái nhà bên kia đường*.
+ can | N132.nghi.noi | {BAN} Bên kia đường họ cũng vừa bảo... *là cái nhà bên này*.
+BBC-263 rong | BO.ha.Đi_ngược_gió@-.9 ME.ha.Đi_ngược_gió@-.2 BI.ha.Đi_ngược_gió@.5 =746@1.4,-.3*1.3^tinh | Thành phố phải sơ tán. Nhà nào cũng chằng mái bằng bao cát. Chữ bay đầy trời: chậm, dở, lùn, hậu đậu. Chữ nào va vào mặt thì *rát chữ ấy*. ~BAT-295@.3:-2
+ can | BI.khoc.noi | {BI} Mẹ ơi, chữ "lùn" nó *đập trúng con* rồi!
+ can | BO.ha.noi | {BO} Bố cũng bị chữ "nhạt" đập vào đầu! *Nhạt mà đau lắm con ạ!*
+== AI GÂY BÃO?
+# giai
+BBC-263 trung | COM.so@-.35 DUY.so.noi@.35 | Trường nghỉ học. Lớp tớ ngồi co ro trong nhà văn hóa. Duy đếm mãi, đếm lại lần nữa. Ba mươi mốt. *Thiếu một.* Thiếu Bơ. ~BAT-295@.3:-6
+ can | COM.so.noi | {COM} Có ai... *có ai có số điện thoại của Bơ không*?
+ can | DUY.nguong | Không ai có. Nhóm lớp có ba mươi hai người. Cái ảnh của Bơ thì ai cũng có. Còn Bơ thì... *chưa ai cho vào nhóm*. ~BAT-207@.3:-9
+ can | TEO.khoc.noi | {TEO} Thế... Bơ *không biết là bọn mình gửi cái ảnh ấy à*?
+ can | COM.khoc.noi | {COM} Tớ nghĩ là... *cậu ấy biết*. Gió nó thổi tới tận nhà mà.
+ can | DUY.nguong.noi | {DUY} Cái ngày hôm ấy, giá mà *chỉ cần một đứa không góp*... thì tớ tính rồi, nó tắt ngay từ bàn thứ ba.
+BBC-174 trung Gió_giật_mạnh | BONG.hao.noi@0 | Không được! Phải có người tìm ra thủ phạm! Bông Đại Tỷ đứng ra. Tớ vác cái máy đo gió, đi gõ cửa *từng nhà một*. ~BAT-032@8:-5
+BBC-023 trung | BONG.nghi@-.35 =742@.35,.0*1.4^tinh TEO.nguong@1.1 | Máy chỉ vào Tèo: một câu. Chỉ vào Duy: một câu. Vào Cốm: một câu. Vào chị văn phòng không quen Bơ: nửa câu. Cả thành phố, *không ai quá một câu*. ~BAT-049@.3:-8
+ can | BONG.gian.noi | "Vô lý! Bão to thế này mà *không ai làm ra à*?" ~BAT-064@.6:-6
+ can | N42.nguong.noi | {CO} Chị chỉ gửi cái mặt cười thôi mà em. *Cái mặt cười có mồm đâu.*
+BBC-023 trung! | BONG.ha@-.3 =742@.4,.0*1.6^tinh | Tớ đập vào cái máy một phát. Cái kim quay tít. Rồi nó dừng lại. Nó chỉ thẳng *vào tớ*. ~BAT-032@2:-3 ~BAT-331@8:-4
+ can | BONG.nguong.noi | "Máy hỏng rồi! Tớ có nói câu nào đâu! Hôm ấy tớ... *tớ chỉ cười thôi mà*!"
+ can | BONG.nghi | Cái kim vẫn không nhúc nhích. Trên mặt máy hiện ra một dòng chữ nhỏ: "*Cười to. Cười thứ nhất.*" ~BAT-207@.3:-9
+BBC-001 trung | TEO.cuoi@.5 BONG.cuoi@-.3 | Tớ nhớ ra rồi. Hôm ấy, sau câu của Tèo, có đúng một giây im lặng. Rồi có một tiếng cười phá lên, đầu tiên. Rồi cả lớp mới cười theo. *Tiếng ấy là tiếng tớ.* ~BAT-207@.3:-9
+ can | BONG.nguong | Tớ cất cái máy vào túi. Tớ nhìn quanh xem có ai thấy không. *Cái kim vẫn chọc vào lưng tớ, qua lớp vải.* ~BAT-207@.3:-9
+# nguy
+BBC-057 trung Gió_giật_mạnh | BONG.gian@0 | Tớ xấu hổ. Mà tớ xấu hổ thì tớ hay làm ầm lên. Tớ nghĩ: được rồi, tớ sẽ bênh Bơ! Đứa nào trêu Bơ, tớ trêu lại! *Trêu cho biết mặt!* ~BAT-028@.3:-4
+BBC-174 trung Gió_giật_mạnh | BONG.hao.Phát_biểu_trên_bục@-.3 TEO.meu@.8 | Tớ trèo lên bục, tớ đọc to từng tật xấu của Tèo. Tèo nói nhịu. Tèo sợ gián. Hồi lớp hai Tèo tè dầm lúc ngủ trưa. *Cả quảng trường cười vang.* ~BAT-073@9:-1
+ can | TEO.khoc.noi | {TEO} Bông... cái ấy tớ chỉ kể *cho mình cậu* thôi mà.
+ can | N275.cuoi.noi | {RU} Ôi! Câu này *to bằng ba mươi câu trước cộng lại*! Cảm ơn chị!
+BBC-263 rong! | N276.gian@.2*1.9 BONG.ha@-1.0 *137 | Gió rú lên. Hai cơn gió đâm sầm vào nhau, quấn thành một. Cái bảng tin nhảy từ cấp chín lên cấp mười lăm, rồi *cái bảng cũng bay luôn*. ~BAT-295@.3:1 ~BAT-246@5:-1 !!SIÊU BÃO!
+ can | BONG.ha.Bám_víu_trên_dốc | Tớ bám vào cột đèn. Tớ hét: "Tớ bênh cậu ấy cơ mà!" Gió nhét cái câu ấy *trở lại vào mồm tớ*. ~BAT-028@.3:-1
+ can | N276.gian.noi | {MA} Câu bênh thì cũng là gió! *Gió nào tôi cũng ăn!*
+# buon
+BBC-263 trung | N168:162.khoc@.3 =745@.8,-.1*1.1^tinh | Rồi tớ thấy Bơ. Ở xa tít, bé như cái cúc áo. Hai tay Bơ không giữ mũ nữa. Bơ đang ôm một con diều vào bụng. *Gió nhấc cả hai lên.* ~BAT-295@.3:-3
+ can | BONG.khoc.noi | "Bơ!" Tớ buông cái cột đèn ra. ~BAT-207@1.2:-6
+BBC-264 rong | BONG.nghi@-.7 N168:162.nghi@.4 | Tớ rơi bịch xuống. Và rồi... im phắc. Không một tiếng gió. Cỏ xanh. Trên cao là một vòng tròn trời xanh ngắt. *Đây là mắt bão.* ~BAT-207@.3:-9
+ can | N276.nghi.noi | {MA} Khẽ thôi. *Trong này có người đang ngồi.*
+# nghi 41
+BBC-264 trung | N168:162.long.ngoi@.35 BONG.nguong@-.4 | Bơ ngồi trên cỏ, vuốt lại cái đuôi diều. Bơ nhìn thấy tớ, nhích sang một bên, *nhường chỗ*. Như thể ở đây ngày nào cũng có khách. ~BAT-207@.3:-9
+ can | BONG.nguong | Tớ ngồi xuống. Quần áo tớ rách tả tơi. Tóc tớ dựng ngược như cái chổi. Bơ nhìn tớ, rồi Bơ lấy cái mũ len trong túi ra, *đội vào cho tớ*. ~BAT-207@.3:-9
+ can | N168:162.vui.noi | {NHI} Cậu cũng tới à. Ở đây yên lắm. *Tớ hay ngồi đây.*
+ can | BONG.nghi.noi | "Hay ngồi á? Cậu ở trong này... *từ hôm nào*?" ~BAT-207@.3:-9
+ can | N168:162.long.noi | {NHI} Từ hôm Tập viết. Bên ngoài ồn, nên tớ chui vào giữa. *Ở giữa thì không ai nhìn thấy mình khóc.*
+ can | BONG.khoc | Bơ nói câu ấy rất bình thường. Như người ta nói hôm nay thứ mấy. Tớ nhìn xuống cỏ. Trên cỏ có một chỗ lõm, *vừa đúng một người ngồi*. ~BAT-207@.3:-9
+BBC-264 trung | N168:162.nghi@.35 =745@.9,.0*1.2^tinh BONG.long@-.4 | Bơ kể: con diều này Bơ tự làm. Con diều đầu tiên trong đời. Bơ làm chậm nên mất ba tháng. Bơ định hôm ấy đem khoe với tớ. Vì tớ *ngồi bàn trên, hay quay xuống mượn tẩy*. ~BAT-207@.3:-9
+ can | N168:162.long.noi | {NHI} Tèo nói thì tớ không buồn mấy. Nhưng tớ nghe thấy cậu cười. *Tớ nhận ra tiếng cậu.*
+ can | BONG.khoc | Cơn bão to cấp mười lăm ngoài kia không làm tớ đau. Câu ấy thì có. Nó nhẹ như không. Mà nó *thổi vào tận trong này*. ~BAT-207@.3:-9
+ can | BONG.khoc.noi | "Tớ xin lỗi. Tớ cười, vì mọi người cười. Tớ còn trêu Tèo nữa. Tớ *góp gió*, Bơ ạ. Tớ góp nhiều nhất." ~BAT-207@.3:-9
+ can | N168:162.long.noi | {NHI} Ừ. *Tớ biết mà.* Tớ đợi mãi xem cậu có tới không.
+== GÓP LẠI
+# giai 47
+BBC-264 trung | N277.long@.6*1.0 BONG.nghi@-.4 N168:162.ha@.1 | Có cái gì đó phả nhẹ vào má tớ. Âm ấm. Một cơn gió bé xíu, màu cam, bằng quả quýt. Nó vừa sinh ra. *Từ câu xin lỗi.* ~BAT-331@.6:-5
+ can | N277.vui | {NHI} Chào cậu. Tớ còn bé lắm. *Có ai góp thêm không?*
+ can | N168:162.vui.noi | {NHI} Tớ góp với. Bông này. *Lần sau cậu cứ quay xuống mượn tẩy nhé.* Tớ mang hai cục.
+ can | N277.cuoi | {NHI} Ôi. Câu này *ấm quá*. Tớ lớn lên một tí rồi này!
+BBC-264 trung | BONG.hao.noi@-.4 =844@.5,-.1*1.4^tinh N168:162.vui@1.1 | Tớ hiểu ra rồi! Bão thì không đánh lại được. Càng đánh càng to. Bão do góp mà thành. Thì mình... *góp gió khác vào*! ~BAT-331@11:-3
+BBC-263 trung | BONG.hao.Đi_ngược_gió@-.3 =844@.4,-.1*1.4^tinh | Cụ Cóc cho tớ mượn cái quạt mo phép. Quạt mo không đuổi được bão. Nó chỉ mở ra được một lối nhỏ, *đủ cho một câu nói đi qua*. ~BAT-028@.3:-2 ~BAT-331@10:-5
+BBC-263 trung | BONG.khoc.noi@-.35 TEO.khoc@.4 | Người đầu tiên tớ tìm là Tèo. Tèo nấp sau cái thùng thư. Tớ nói: "Tèo ơi, tớ sai. Chuyện cậu kể riêng cho tớ, tớ *không được đem ra nói*. Tớ xin lỗi." ~BAT-207@.3:-9
+ can | TEO.khoc.noi | {TEO} Tớ trêu Bơ... là vì tớ sợ *có ngày tới lượt tớ*.
+ can | BONG.long.noi | "Tớ biết rồi. Đi với tớ. *Trong kia yên lắm, mà có người đang đợi.*" ~BAT-331@.6:-7
+BBC-264 trung | TEO.nguong.noi@-.35 N168:162.long@.4 | Tèo chui vào mắt bão, đứng trước mặt Bơ, chân di di xuống cỏ. Tèo nói nhịu mất hai lần. "Tớ xin nỗi. Tớ xin nõi. Tớ... *tớ xin lỗi cậu*." ~BAT-207@.3:-9
+ can | N168:162.cuoi.noi | {NHI} Không sao. Cậu *trồng câu ấy* hơi lâu. Mà lên đẹp.
+ can | TEO.cuoi | Tèo ngẩng lên. Bơ đang cười. Tèo cười theo. Lần này thì hai đứa *cười cùng một chỗ*. ~BAT-331@.6:-6
+BBC-264 trung | N277.vui@.5*1.4 COM.nguong@-.6 DUY.nguong@0 | Cơn gió màu cam to bằng quả bưởi. Rồi Cốm vào. Rồi Duy vào. Mỗi người một câu. Không ai nói hay cả. *Có câu chỉ có mỗi chữ "tớ" rồi khóc.* ~BAT-331@.6:-6
+ can | DUY.nguong.noi | {DUY} Một câu cộng ba mươi hai lần thì... *đáng kể lắm*. Tớ tính sai rồi. Tớ xin lỗi cậu.
+BBC-256 trung | =743@-.6,.0*1.5^tinh =743@.3,-.2*1.6^tinh N277.vui@1.0*1.2 | Rồi tới cái nhóm chat. Cái ảnh được gỡ xuống. Người bấm haha thì bấm lại. Người không quen Bơ thì gõ: "Mình không biết bạn. *Mình xin lỗi bạn.*" ~BAT-049@.3:-7 ~BAT-049@6:-7
+ can | N43.nguong.noi | {DUY} Mình thấy mọi người bấm thì mình bấm. *Lần sau mình sẽ đọc đã.*
+ can | N42.nguong.noi | {CO} Chị cũng xin lỗi nhé. Chị *gỡ cái mặt cười xuống* rồi.
+BBC-057 rong | N277.cuoi@.2*1.9 N22.vui@-1.0 N40.vui@1.2 | Mỗi câu chỉ bé bằng một hơi thở. Nhưng cả thành phố thì *đông lắm*. Gió ấm tràn qua phố, đi tới đâu, bao cát được tháo ra tới đó. ~BAT-222@.3:-4 ~BAT-028@.6:-9
+ can | N26.vui.noi | {TT} Bác tổ trưởng ơi! Tôi xin lại... *thôi bác cứ đội*. Bác đội trông bác tươi.
+BBC-264 trung | N276.nghi@.3*1.3 N277.vui@-.6*1.2 | Mắt Bão nhìn quanh, chớp chớp. Nó không biết mình đang thổi cái gì nữa. Nó hết chữ rồi. Nó *xẹp xuống, ngáp một cái, thành buổi chiều*. ~BAT-226@9:-4
+ can | N276.nghi.noi | {MA} Hết rồi à? Cũng được. *Tôi quay cũng chóng mặt lắm.*
+BBC-057 trung | N75.nguong@-.4 N132.vui@.4 | Bác Ba sang tận nhà bên kia đường gõ cửa. Bác định hỏi: "Nhà bác gây bão à?" Mà cửa mở ra, bác lại nói: "*Nhà bác có tốc mái không, tôi sang lợp giúp.*" ~BAT-032@5:-6
+# ket
+BBC-030 rong | N168:162.vui.Thả_diều@-.2 BONG.vui@.6 TEO.vui@1.2 *136 | Trời quang. Bơ đứng giữa bãi cỏ, cầm con diều. Bơ sợ. Lỡ nó không bay thì sao? Cả lớp đứng sau lưng, im thin thít. *Không ai cười.* ~BAT-207@.3:-9
+ can | N168:162.nguong.noi | {NHI} Tớ... tớ chạy *chậm lắm* đấy.
+ can | BONG.vui.noi | "Thì cứ chậm. *Bọn tớ có đi đâu mà vội.*" ~BAT-331@.6:-6
+ can | TEO.vui.noi | {TEO} Có cần gió không Bơ? *Tớ kể chuyện con chó nhé?*
+BBC-030 trung | &266(0>1)@0,-.2 | Một câu "bay cao nhé". Một câu "đẹp ghê". Ba mươi hai câu, gió vừa đủ. Con diều lắc lư, rùng mình một cái, rồi *lên. Lên. Lên mãi.* ~BAT-222@.3:-5 ~BAT-331@11:-3
+ can | TEO.vui.noi | {TEO} Bơ ơi! Cậu thả diều hay cậu *trồng diều* đấy? Cao thế!
+ can | N168.cuoi | Bơ ngửa cổ lên, cười. Tớ chưa bao giờ nghe Bơ cười to thế. Tớ nhận ra luôn. Từ nay *đi đâu tớ cũng nhận ra tiếng ấy*. ~BAT-331@11:-5
+BBC-229 trung | N171.vui.noi@-.3 =742@.5,-.1*1.4^tinh | Bản tin tối hôm ấy: "Gió nhẹ. Có nơi ấm. Trong lớp thầy Nghiêm có một cơn mưa nhỏ, *do thầy chấm bài văn của em Bơ*." ~BAT-049@.3:-6
+ can | THAY.khoc.noi | {CT} Bụi phấn. *Bụi phấn thôi.*
+BBC-001 trung | N168.vui@-.3 BONG.vui@.4 TEO.vui@1.1 | Giờ Tập viết. Cả lớp nộp bài rồi. Chỉ còn Bơ. Bơ nắn từng nét. Cả lớp ngồi đợi. Viết xong một chữ, Bơ ngẩng lên, *cả lớp cùng ngắm chữ ấy một tí*. ~BAT-222@.3:-9
+BBC-018 can | BONG.long.noi | Tớ học được một điều. Không ai làm ra bão một mình. Nhưng cũng *không ai vô can*. Gió nào ngoài kia cũng có một hơi của mình ở trong đấy. ~BAT-331@11:-6
+# lat
+BBC-014 trung Trưa_nắng_gắt | BA.meu@-.4 BI.hao.noi@.3 | Trưa hè, mất điện. Nóng ơi là nóng. Bà nội phe phẩy cái quạt giấy, mồ hôi nhỏ giọt. Bi chạy tới, ngồi xuống trước mặt bà, *hít một hơi thật sâu*. ~BAT-207@.3:-8
+ can | BI.vui.noi | {BI} Bà ơi, hôm nay con chó nhìn cháu, rồi cháu nhìn con chó, *rồi con chó lại nhìn cháu*...
+BBC-014 rong | BI.vui.noi@0 BA.vui@-.6 N75.vui@.7 N76.vui@1.3 N22.vui@-1.3 | Nó nói từ mười hai giờ tới năm giờ chiều. Gió hiu hiu, mát rượi. Cả phố bê ghế sang *ngồi nhờ*. ~BAT-222@.3:-5
+ can | N22.vui.noi | {TT} Kể nữa đi cháu! *Con chó nó về tới nhà chưa?*
+# chao
+BBC-030 can | BONG.cuoi.nghieng | Nếu mỗi câu mình nói đều thành thời tiết, thì *hôm nay quanh bạn trời thế nào*? Kể tớ nghe với!
+ trung | BONG.cuoi.vay@-.3 | [[ket:XEM TIẾP PHIM NÀY NHA!]] Đăng ký cho Bông nhé, để lại một câu, *góp một làn gió ấm*. Bông chào bạn! +7s
