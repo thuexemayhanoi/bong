@@ -254,4 +254,4 @@ Mỗi thư mục `dai-xxx/` cũng có kịch bản, phụ đề, ảnh bìa, SEO
 | [96](dai-096/) | Nếu Khách Sao Xa Xuống Ăn Cỗ Làng? · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:31 | ✓ |
 | [97](dai-097/) | Thư Hỏi Ý Kiến Từ Chính Mình Năm 2046 · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:15 | ✓ |
 | [98](dai-098/) | Nếu Phố Nhà Mình Thành Hiện Vật Bảo Tàng? · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:08 | ✓ |
-| [100](dai-100/) | Nếu Kể Gì Thì Xảy Ra Nấy? · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
+| [100](dai-100/) | Nếu Kể Gì Thì Xảy Ra Nấy? · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:13 | ✓ |
