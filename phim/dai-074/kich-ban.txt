@@ -1,0 +1,150 @@
+tap: 1074
+khung: ngang
+phim: 74
+ten: Tin nhắn thu hồi đi lang thang
+nhom: Công nghệ dở khóc dở cười
+do: BONG=031
+bia: ĐÃ/THU HỒI...
+bia_kieu: vat
+bia_lech: -.12
+bia_canh: 3
+bia_luc: .5
+tieude: Tin Nhắn Đã Thu Hồi Đi Lang Thang Tìm Người Nhận | Hoạt Hình 3D Bông Đại Tỷ
+mota: Nửa đêm có tiếng gõ cửa bé xíu. Ngoài cửa là một cục lông xù đeo vòng cổ, ghi: Gửi Bông, từ Cốm, đã thu hồi lúc 21 giờ 04. Từ hôm ấy, tin nhắn nào bị thu hồi cũng mọc lông, mọc chân, đi khắp phố tìm người nhận. Nhiều nhất là lời xin lỗi. Cũ nhất là một tin bố gửi ông nội mười năm trước. Và đáng sợ nhất là một tin có gai, của chính Bông.
+tukhoa: tin nhắn thu hồi, xin lỗi, tình bạn, bố và ông nội, phim cảm động, hoạt hình hài, phim hoạt hình 3D, điện thoại
+ghim: Bạn có tin nhắn nào viết rồi lại xóa đi không? Hôm nay thử nói thẳng với người ấy xem 📱💌
+# mo
+BBC-016 toi=.35 trung | BONG:003.Ngái_ngủ.Trùm_chăn@0 | Mười một giờ đêm. Tớ sắp ngủ thì nghe tiếng gõ cửa. Cộc cộc cộc. *Bé lắm.* Như ai đó gõ bằng... một ngón chân. ~BAT-103@.1:-8 ~BAT-032@3:-8
+ trung | BONG:003.nghi.Mở_cửa_nhìn_trộm@0 | Tớ mở cửa. Không có ai. Tớ định đóng lại thì có cái gì đó *kéo ống quần tớ*. ~BAT-047@.4:-4
+BBC-022 trung! | N245.long.gio@.35 BONG:003.ha@-.45 | Một cục lông xù. To bằng quả bưởi. Mắt tròn xoe, ướt nhẹp. Cổ nó đeo cái vòng, ghi ba dòng chữ. ~BAT-276@.3
+ can | N245.Rưng_rưng_cố_nén | Gửi: *Bông*. Từ: *Cốm*. Đã thu hồi lúc hai mươi mốt giờ không bốn phút. !!ĐÃ THU HỒI
+ can | N245.nguong.noi | {NHI} Tớ... tớ... *tớ không được phép nói ạ*. Tớ bị thu hồi rồi.
+==! TIN NHẮN THU HỒI ĐI LANG THANG
+# vd
+BBC-001 trung | BONG.gian.Khoanh_tay_hờn_dỗi@-.45 COM.gian.Khoanh_tay_hờn_dỗi@.45 | Nói cho dễ hiểu nhé. Tớ với Cốm đang giận nhau. Vì chuyện gì thì tớ *không kể*. Tớ chỉ kể là hai đứa ngồi cạnh nhau ba ngày, không nói câu nào. ~BAT-098@.3:-8
+ can | BONG.dt.nghi | Tối nào tớ cũng cầm điện thoại. Tớ thấy ba dấu chấm nhấp nháy: *Cốm đang nhập...* Rồi hết. Rồi lại nhập. Rồi hiện ra một dòng xám xịt: "Tin nhắn đã được thu hồi." ~BAT-057@5
+ trung | BONG.gian.hong@0 =700@.75,-.2*1.2 | Bạn có ghét cái dòng ấy không? Nó như kiểu người ta gọi "Này!" Mình quay lại. Rồi người ta bảo: "*Thôi, không có gì.*" ~BAT-034@7
+BBC-126 rong> | N245@-.9 N250@-.45,-.3 N248@.05 N249@.5,-.3 BONG.ha.giat@1.05 | Sáng hôm sau tớ mở cửa. Cả ngõ *đầy lông*. Con vàng, con hồng, con cụt đuôi. Hàng trăm con, con nào cũng đeo vòng cổ, con nào cũng *đang tìm số nhà*. ~BAT-277@.3 ~BAT-180@.1:-9
+ trung | N245.nguong@-.4 N249.cuoi.nhao@.35 | [[luat:Tin thu hồi thì mọc lông/Nó tự đi tìm người nhận/Tới nơi thì ngượng, không nói]] Hóa ra những gì mình đã viết rồi thì *không mất đi*. Thu hồi chỉ là đuổi nó ra khỏi nhà. Nó vẫn còn địa chỉ, và nó đi bộ. ~BAT-276@.4:-5
+== CỤC LÔNG TRƯỚC CỬA
+# vd 17
+BBC-023 rong | BO.so.lui@-.4 N250.nhao@.3 ME.nghi.hong@.95 | Nhà nào cũng có khách. Bố tớ mở cửa, gặp ngay một con đeo vòng: "Gửi sếp. *Em ốm nặng, xin nghỉ một hôm.*" Đã thu hồi, vì bố gửi kèm nhầm ảnh... *bố đang câu cá*. ~BAT-034@12
+ can | ME.nghi.noi | {ME} Thứ Ba tuần trước anh bảo *đi họp* cơ mà?
+ trung | BO.nguong.gai@-.35 ME.ha@.4 N246@1.1,-.2 | Bố chưa kịp trả lời thì có con thứ hai chạy tới, đeo vòng: "Gửi chồng. *Về muộn nữa thì ra sân mà ngủ.*" Bố nhìn mẹ. Mẹ nhìn trời. *Hòa nhau.* ~BAT-277@2:-5
+BBC-007 trung | THAY.Đơ_cứng@.35 N249@-.3 COM.cuoi.nhao@-.9,-.2 | Trước cổng trường, một con lông vàng bám chặt vào chân thầy Nghiêm. Vòng cổ ghi: "Gửi lớp 7A. *Ngày mai cả lớp nghỉ nhé.*" Thu hồi sau một phút. Vì thầy gửi nhầm. ~BAT-225@9:-3
+ can | THAY.Mắt_đảo_tìm_cớ | Cả lớp nhìn thầy. Thầy hắng giọng: "Tin đã thu hồi thì... *không có giá trị pháp lý*."
+BBC-001 trung | TEO.nguong@-.4 N250@.25 N250@.65,-.3 DUY.nghi@1.05 | Nhiều nhất là của Tèo. Bốn trăm mười hai con. Con nào vòng cổ cũng ghi: "Gửi Duy. *Cho chép bài với.*" Chúng nó xếp hàng dài từ cửa lớp ra tới cổng. ~BAT-277@4:-4
+ trung | DUY.suy.noi@.4 TEO.nguong@-.4 | {DUY} Sao cậu lại thu hồi? Tớ có *đọc được câu nào đâu*.
+ trung | TEO.nguong.noi@-.4 DUY.nghi@.4 | {TEO} Thì gửi xong tớ thấy... ngại. Nên tớ *tự làm*. Sai hết. Nhưng mà tự làm.
+BBC-066 trung | HT.vui.Ngồi_bệt_ôm_gối@0 N249.cuoi@-.6 N249.cuoi@.6 | Thầy hiệu trưởng thì được hai trăm con mặt cười kéo tới, nhảy tưng tưng trên bàn. Của Bi. Bi gửi nhầm số. Thầy bảo đừng đuổi, *mười năm nay không ai gửi mặt cười cho thầy*. ~BAT-073@9:-4
+BBC-019 trung | BA.nghi.Đọc_thư_run_tay@-.35 ONG.nghi@.4 N250@1.05,-.1 | Bà nội thì toàn nhắn *không dấu*. Nên con của bà không có tai. Vòng cổ ghi: "Ong oi mua ho ba qua bi." Ông đọc cả buổi. Ông mua về *một quả bí, một cái ví và ba quả bi*.
+BBC-022 trung | N43.so@-.4 N248.Trôi_lơ_lửng_không_trọng_lực@.4 | Tin nhắn thoại thì to đùng, vừa đi vừa thở. Muốn biết nó nói gì, phải ngồi nghe đủ *sáu mươi giây*. Năm mươi giây đầu toàn tiếng "à" với tiếng xe máy. ~BAT-287@.4:-5
+BBC-117 trung | N248.hao@-.2 N250.roi.Vấp_ngã_sấp@.5 | Con Khoe Khoang bụng to, đi giữa đường, cứ gặp ai cũng ưỡn ra. Con Viết Dở thì cụt mất đuôi, đang đi quên mất đi đâu, *đâm sầm vào tường*. ~BAT-032@9
+BBC-015 trung | BI.long.Cúi_nhặt@-.3 N245.long@.35 =698@.05,.4*1.4 | Bi thì thích lắm. Nó đem bát ra, đổ vào một nắm *mì chữ cái*. Mấy cục lông ăn rào rào. Ăn xong ợ ra một dấu chấm phẩy. ~BAT-079@4:-5 ~BAT-061@8
+ can | BI.vui.noi | {BI} Chị ơi, nó đói thật đấy. Nó bảo từ hôm *bị thu hồi* tới giờ, chưa ai hỏi nó câu nào.
+== TRẠI CỨU HỘ
+# vd 33
+BBC-236 rong< | BONG:152.hao.hong@-.3 BI.vui@.3 N245@.85,-.3 N250@-.95,-.2 N249@1.2 | Thế là hai chị em tớ mở *trại cứu hộ tin nhắn*. Có chuồng, có bát, có chăn. Có cả áo cứu hộ. Ai nhận được tin của mình thì tới đón về. Miễn phí, tặng kèm nắm mì chữ. ~BAT-276@.4:-6
+BBC-236 trung | N248.cuoi.vay@.3 BI.nghi.Xua_tay_từ_chối@-.4 | Có con áo quần bóng bẩy, đứng cổng trại từ sáng: "*Quý khách đã trúng thưởng!*" Bi hỏi vòng cổ nó đâu. Nó không có. Con này chẳng ai thu hồi. *Nó tự đi.* ~BAT-151@3:-5
+ trung | BONG:152.nghieng@-.35 N249.nguong@.35 | Con bé nhất trại chỉ to bằng hạt nhãn. Cả tin của nó có đúng một chữ: "*Ơ.*" Tớ tìm cho nó ba ngày. Người nhận nhìn thấy nó, ngồi thụp xuống khóc. *Ai hiểu thì hiểu.*
+BBC-236 trung | BI.hao.noi.gio@-.3 N249.cuoi.nhao@.4 =271@1,-.4*1.3 | {BI} Nội quy trại! Một, không ôm chặt quá! Hai, không đọc trộm! Ba, *không cho ăn hình trái tim*, nó đầy bụng!
+ trung | DUY.hao.Đếm_ngón_tay@.35 BONG:152.nghi@-.4 =711@1.05,-.4*1.1 | Duy tới làm thống kê. Nó đếm hai ngày. Rồi nó gập sổ lại, *rất lâu không nói gì*.
+ can | DUY.long.noi | {DUY} Cứ mười con thì có một con khoe, một con cáu, một con gửi nhầm. Còn *bảy con* là lời xin lỗi.
+ can | BONG:152.ha | *Bảy trên mười.* Cả thành phố viết lời xin lỗi. Viết xong, đọc lại, thấy ngượng. Rồi bấm nút. ~BAT-066@4
+BBC-236 trung | N245.Rưng_rưng_cố_nén@-.4 N245.meu@.1,-.3 N245.Hối_lỗi_cụp_mắt@.55 | Tin xin lỗi là loại mềm nhất. Lông nó xù lên vì *viết đi viết lại nhiều lần*. Đi tới tận cửa nhà người ta rồi, nó chỉ ngồi xuống thềm. Nó không dám gõ. ~BAT-276@6:-7
+BBC-055 trung | N22.nghi@-.4 N245.nguong@.0,.3 N21.nghi@.5 | Như con này. Từ bác bán phở, gửi cô bán rau. Chuyện từ hai năm trước, vì *một mớ hành*. Hai hàng cách nhau đúng một bức tường, hai năm không chào nhau.
+ trung | BONG:152.vui.gio@-.75 N22.nguong.gai@-.1 N21.nguong@.55 | Tớ dắt con lông xù vào giữa hai người. Nó run run. Bác bán phở đỏ mặt: "Thì... hôm ấy *hành không héo*. Tại hôm ấy tôi cãi nhau với vợ, tôi tìm cớ."
+ can | N21.khoc.noi | {BH} Có thế thôi mà *hai năm* tôi phải đi mua phở tận bên kia cầu!
+ trung | N245.Ngủ_gật@0 =697@.5,.3*.6 | Bác vừa nói xong câu ấy, cục lông ngáp một cái thật dài, cuộn tròn lại, và *ngủ*. Vòng cổ tự tuột ra. Trên vòng, chữ "đã thu hồi" *mờ dần rồi mất*. ~BAT-331@6:-4
+ can | BONG:152.long | Tớ hiểu rồi. Tin nhắn không cần được gửi lại. Nó chỉ cần *có người nói ra bằng miệng*. Thế là nó ngủ yên. ~BAT-057@2
+BBC-083 trung | N86.vui.dua@-.4 N245.long@.35 | Cứ thế, trại đưa về nhà được một trăm con mỗi ngày. Có cô y tá nhận được tin của bệnh nhân cũ: "*Cháu khỏi rồi, mà cháu quên cảm ơn cô.*" Cô khóc ướt cả khẩu trang.
+BBC-022 trung | N43.nguong.gai@-.35 N42.ha@.4 N245@.05,.3 | Có anh sinh viên tầng ba, chị văn phòng tầng bốn. Con lông hồng leo cầu thang bốn hôm mới tới. Vòng cổ ghi: "*Chị ơi, tiếng giày của chị nghe hay lắm.*" ~BAT-225@9:-4
+ can | N42.nguong | Chị văn phòng bảo: "Dở hơi." Từ hôm sau, chị đi giày *kêu to hơn một tí*. ~BAT-069@4:-3
+# rac 34
+BBC-016 toi=.3 trung | BONG:003.nghi.ngoi@-.35 N245.long.ngoi@.35 | Còn cục lông của tớ, tối nào nó cũng ngồi ở chân giường. Tớ giả vờ không quan tâm. Tớ hỏi rất to với cái trần nhà: "*Không biết con này định nói gì nhỉ?*"
+ can | N245.nguong.noi | {NHI} Tớ chỉ nói được, khi *chủ tớ nói* ạ. Hay cậu... sang hỏi cậu ấy đi?
+ can | BONG:003.Bực_mà_nhịn | "*Còn lâu.*" Tớ trùm chăn. Trong chăn, tớ nghe tiếng nó thở. Nó thở y hệt như lúc *Cốm sắp khóc*. ~BAT-207@4:-6
+BBC-236 rong Mưa_rào | BONG:152.roi@-.5 BI.roi@.0 N250@.5,-.3 N249@.9 N245@-1,-.3 | Nhưng tin mới tới còn nhanh hơn. Cả thành phố vẫn đang bấm nút thu hồi. Một nghìn con. Hai nghìn con. Trại hết chuồng. *Hết cả dấu chấm phẩy.* ~BAT-277@.3:-3 ~BAT-116@.2:-8
+BBC-179 rong | N181.nghi.gio@0 N170.Vò_đầu_bứt_tóc@.6,-.2 N171.viet@-.6,-.2 | Thành phố phải họp khẩn. Có người đề nghị xây hàng rào. Có người đề nghị cấm nhắn tin sau chín giờ tối, là giờ *người ta hay nói thật nhất*. ~BAT-219@.3:-9
+ trung | N181.Đơ_cứng@0 N248@.6,.2 | Đang họp thì một con chạy vào, trèo lên đùi ông chủ tọa. Vòng cổ ghi: "Gửi vợ. *Em nấu dở lắm nhưng anh thích ăn cơm nhà.*" Ông chủ tọa xin phép về sớm. ~BAT-277@1:-4
+== CON GIÀ NHẤT
+# buon 45
+BBC-236 toi=.3 trung | N247.meu@.3 BONG:152.nghieng@-.4 | Một đêm, có một con rất lạ tới trại. Nó không mềm. Lông rụng gần hết. Mắt mờ. Nó đi chậm, mỗi bước lại *nghỉ một lúc*. ~BAT-068@4:-9
+ can | N247.nguong.noi | {MA} Cô cho tôi hỏi. Đây có phải... *năm nay* không ạ?
+ trung | BONG:152.ha.Đọc_thư_run_tay@-.4 N247.nguong@.35 =697@0,.45*.6 | Tớ soi đèn vào cái vòng cổ. Chữ gần mất hết. "Đã thu hồi." Ngày tháng thì... *mười năm trước*. Nó đi bộ mười năm nay. ~BAT-066@8
+ can | BONG:152.Đơ_cứng | Tớ lau bụi, đọc dòng trên. Từ: *Bố tớ*. Gửi: *ông nội*.
+BBC-014 toi=.2 trung | BO.Đơ_cứng@.4 N247.long@-.3 | Tớ bế nó về nhà. Bố tớ đang xem bóng đá. Bố nhìn thấy nó. Bố *tắt ti vi*. Đội của bố đang dẫn trước đấy nhé. ~BAT-066@5
+ trung | BO.Hối_lỗi_cụp_mắt.Ngồi_xuống@.35 N247.nguong@-.35 =699@.95,.1*1.4 | Bố ngồi xuống sàn. Bố lôi trong ngăn kéo ra một cái điện thoại nắp gập, màn hình nứt. Mười năm trước, bố đi làm xa, lần đầu tiên xa nhà. Đêm đó bố nhắn cho ông.
+ can | BO.Rưng_rưng_cố_nén.noi | {BO} Bố viết được *bốn chữ*. Bố gửi đi. Rồi bố thấy... đàn ông con trai ai lại viết thế. Ba giây sau, bố bấm thu hồi.
+ can | BONG.nghieng | "Bốn chữ gì hả bố?" Bố không trả lời. Bố vuốt đầu cục lông già. Tai nó *cụp xuống*.
+ trung | ONG.vui.gio@-.35 BO.nguong@.4 | Bạn phải biết nhà tớ. Ông nội với bố thương nhau lắm. Mà gặp nhau thì chỉ nói: "*Ăn cơm chưa?*" "Rồi ạ." "Ừ." Hết. Mười năm nay vẫn thế.
+BBC-093 trung | BO.nguong.gio.noi@0 | {BO} Bố ơi, con *th*... Con *th*... Con *thấy trời nóng quá* bố ạ.
+ trung | BONG.chan.Che_miệng_cười@-.45 BO.roi.Vò_đầu_bứt_tóc@.4 | Bố tập trước gương cả buổi tối. Bố họp với giám đốc thì nói vanh vách hai tiếng. Thế mà bốn chữ thì *vấp ngay chữ thứ ba*. ~BAT-034@9
+BBC-061 trung | BO.nguong.gai@.4 ONG.vui.ngoi@-.35 N247@1.05,.1 | Hôm sau bố dắt cục lông già sang nhà ông. Hai bố con ngồi ngoài hiên. Bố nói chuyện thời tiết. Ông nói chuyện cái *máy bơm*. Cục lông ngồi giữa, nhìn bên này, nhìn bên kia. ~BAT-105@.3:-9
+ trung | BO.nguong.Gãi_đầu@.4 ONG.vui.gat@-.35 | Một tiếng sau bố đứng dậy: "Thôi con về." Ông bảo: "Ừ, đi cẩn thận." Bố dắt cục lông đi. Nó ngoái lại *ba lần*. ~BAT-069@6:-7
+ can | BONG.gian.hong | Bố ơi là bố! Tớ định bảo bố là đồ nhát gan. Nhưng rồi tớ nhớ ra. *Tớ cũng có một cục lông đang ngủ ngoài cửa phòng.* Của Cốm. Mà tớ thì vẫn chưa hỏi.
+== TIN NHẮN CÓ GAI
+# rac 37
+BBC-117 trung! | N246.gian@.2 BONG.ha.lui@-.6 | Đang nghĩ thì có một cái bóng vụt qua chân tớ. Con này *không có lông*. Nó có gai. Nó nhọn hoắt, đen sì, chạy rất nhanh. ~BAT-028@2 ~BAT-086@6:-4
+ can | N246.Đắc_ý_nhếch_mép.noi | {CT} Tránh ra. Ta là *tin nói xấu*. Loại như ta thì không ngồi thềm ngượng ngùng đâu. Ta tới nơi là *ta nói*.
+ trung | BONG.nghi@-.45 N246.hao@.35 =697@0,.45*.6 | Tớ cúi xuống nhìn vòng cổ nó, định bụng xem đứa nào mà ác thế. Từ: *Bông*. ~BAT-058@6
+ can | BONG.Đơ_cứng | Tớ quên mất. Tối thứ Hai, lúc giận quá, tớ nhắn cho Tèo: "*Cốm múa như con vịt mắc mưa.*" Gửi xong tớ thu hồi ngay. Tèo chưa đọc. Tớ tưởng thế là *chưa từng có*.
+ trung! | N246.cuoi.Chạy@-.3^di=1.1 BONG.so.gio@-.8 | {CT} Ta nói về ai thì ta *tìm người ấy*! Nhà Cốm ở số mười bốn, đúng không? ~BAT-139@.3 !!CHẾT RỒI!
+BBC-023 rong! | N246.chay@.6^di=1.2 BONG.so.chay@-1^di=-.2 | Tớ đuổi theo. Qua chợ. Qua cầu. Nó chui qua hàng rào, tớ *mắc ở hàng rào*. Nó lách qua chân con chó, tớ thì không lách được qua con chó. ~BAT-093@.3:-5 ~BAT-081@7
+BBC-025 trung! | BONG.so.nem@-.35 N246.hao.lui@.45 =221@.05,-.2/.7*1.2 | Tớ quăng cái giỏ úp lên đầu nó. Úp trúng rồi! Gai đâm thủng giỏ, nó đội luôn cái giỏ *chạy tiếp*, trông như con nhím đi chợ. ~BAT-045@4
+BBC-116 trung! | N246.hao.Cầm_micro_kể_chuyện@.35 BONG.ha@-.45 | Nó lao vào quán karaoke. Nó giật lấy mi-crô, hắng giọng: "*Sau đây là một tin nóng về bạn Cốm...*" May quá. Tớ kịp *rút phích cắm*. ~BAT-058@7 ~BAT-052@9
+# nghi 42
+BBC-238 rong | BONG.nghi.Ngước_trời_chỉ_trỏ@0 =700@.85,-.3*2 | Chỉ còn một cách. Duy bảo ở cuối đường hầm mạng, chỗ các tin nhắn chạy qua, có một cái *nút thu hồi khổng lồ*. Bấm nó thì tin nào cũng phải quay lại. ~BAT-315@.3:-7
+ trung | BONG.Đắc_ý_nhếch_mép.gio@-.35 =700@.4,-.1*2 | Thu hồi thêm lần nữa! Lần này cho nó *mất hẳn*! Tớ nhảy lên, đập cả hai tay xuống. ~BAT-048@7 ~BAT-233@7.2
+# nguy
+BBC-238 trung! | BONG.ha.giat@-.4 *125@.2,.2 | Rầm! Cả đường hầm tối om. Rồi tớ nghe thấy một tiếng rất nhỏ. Rồi *hàng nghìn* tiếng rất nhỏ. Tiếng khóc. ~BAT-052@.5 ~BAT-276@7
+BBC-236 toi=.45 trung | N245.khoc@-.45 N249.khoc@.05 N250.khoc@.5 BI.khoc.ngoi@1.05 | Cái nút ấy không phân biệt. Nó thu hồi *tất cả*. Tin xin lỗi rụng hết lông. Tin mặt cười *mất cái cười*. Con nào con nấy co lại, bé như hạt đậu, run cầm cập. ~BAT-207@.3:-4
+ can | BI.khoc.noi | {BI} Chị ơi! Bọn nó *đau*! Sao chị lại đuổi bọn nó thêm lần nữa?
+BBC-022 trung | N43.meu@-.4 N42.meu@.4 | Trong khu tập thể, chị văn phòng quên mất vì sao mình đi giày kêu. Ở phố, bác bán phở với cô bán rau lại *nhìn đi chỗ khác*. Những gì vừa nói được, giờ nghẹn lại. ~BAT-297@6:-4
+BBC-238 trung | DUY.nghi.noi@.4 BONG.khoc@-.4 | {DUY} Tớ vừa tính lại. Nút này xóa được chữ. Nhưng nó *không xóa được việc mình đã nghĩ*.
+ trung | BONG.Đơ_cứng@-.4 N246.cuoi@.35 | Chỉ có một con không bé đi. Con có gai. Nó *to gấp đôi*. ~BAT-042@4
+ can | N246.Đắc_ý_nhếch_mép.noi | {CT} Cảm ơn nhé. Lời nói xấu thì càng *giấu* càng lớn. Ngươi không biết à?
+== NÓI THẲNG
+# buon
+BBC-023 toi=.35 trung | BONG.khoc.chay@0 | Tớ chạy. Không đuổi theo nó nữa. Tớ chạy *đường khác*. Đường tắt sau chợ, đường mà chỉ tớ với Cốm biết, hồi hai đứa còn đi học chung. ~BAT-070@.1
+BBC-115 toi=.3 trung | BONG.khoc.Gõ_cửa@-.35 COM.nghi@.6 | Số mười bốn. Tớ gõ cửa. Cốm mở. Ba ngày rồi mới nhìn thẳng mặt nhau. Tớ thở không ra hơi. Phía sau, tiếng gai cào xuống đường, *mỗi lúc một gần*. ~BAT-032@2
+ can | BONG.khoc.noi | "Cốm ơi, để tớ nói trước. Tớ đã viết một câu xấu về cậu. Tớ viết: *cậu múa như con vịt mắc mưa*." ~BAT-207@4:-4
+ can | COM.Đơ_cứng | Mặt Cốm trắng bệch. Tớ muốn dừng lắm. Nhưng nói nửa câu thì cũng là *tin nhắn cụt đuôi*.
+ can | BONG.Hối_lỗi_cụp_mắt.noi | "Không phải vì cậu múa xấu. Mà vì cô chọn cậu *múa chính*. Tớ ghen. Tớ tập ở nhà mãi, tớ ngã, tớ tức. Tớ không dám nói là tớ ghen, nên tớ nói cậu xấu."
+ trung | COM.khoc.Quay_lưng_bỏ_đi@.4 BONG.khoc@-.4 | Cốm quay lưng lại. Vai Cốm run run. Cánh cửa *khép lại trước mặt tớ*. ~BAT-047@5
+ trung | BONG.khoc.Ngồi_bệt_ôm_gối@0 | Tớ ngồi xuống thềm nhà nó. Đúng cái chỗ mà mấy cục lông hay ngồi. Bây giờ tớ mới biết *thềm nhà người ta lạnh thế nào*. ~BAT-103@.3:-7
+BBC-115 toi=.3 trung! | N246.ha.lui@.3 BONG.khoc@-.4 | Con có gai chạy tới, phanh két lại. Nó há miệng ra. Rồi nó ngơ ngác: "Ơ... *nói rồi à?*" ~BAT-063@7
+ trung | N246.meu.Ngủ_gật@.3 *138@.3,.2 | Một cái gai rụng xuống. Rồi hai cái. Rồi cả người nó xẹp đi như quả bóng xì hơi. Lời xấu mà mình *tự nhận*, thì nó hết chỗ để bám. ~BAT-283@2 ~BAT-056@4
+# giai 45
+BBC-115 trung | COM.khoc@.4 N245.long@.0,.3 BONG.ha@-.45 | Cửa mở ra lần nữa. Cốm đứng đó, mắt đỏ hoe. Trong tay Cốm là một cục lông. *Cục lông của tớ.* Nó đi theo tớ từ lúc nào.
+ can | COM.khoc.noi | {COM} Cậu có biết hôm ấy tớ nhắn gì cho cậu không? Tớ nhắn là: "*Tớ nhường cậu múa chính nhé. Vì tớ thích múa CÙNG cậu hơn.*"
+ can | COM.khoc | "Gửi xong tớ lại sợ cậu bảo tớ *thương hại* cậu. Nên tớ thu hồi." ~BAT-207@3:-5
+ trung | BONG.khoc.Ôm_nhau@-.2 COM@.2 | Hai đứa đứng khóc như hai cái vòi hỏng. Trời ạ. Ba ngày. Hai cái điện thoại. *Một câu nói mất đúng bốn giây.* ~BAT-331@7:-3
+ trung | COM.cuoi.noi@.4 BONG.nguong@-.4 | {COM} Mà này. Vịt mắc mưa thì *múa thế nào*? Cậu múa thử tớ xem!
+ trung! | BONG.nguong.Múa_nhịp_đơn@-.35 COM.cuoi.Ôm_bụng_cười_lăn@.45,.1 | Tớ múa thử. Cốm cười tới mức ngồi bệt xuống đất. Tớ vừa khóc vừa vẫy cánh. *Hàng xóm mở cửa sổ ra vỗ tay.* ~BAT-082@3 ~BAT-072@8:-5
+ trung | N245.Ngủ_gật@-.3 N246.Ngủ_gật@.25 | Dưới chân bọn tớ, cục lông xù với cục hết gai cuộn vào nhau, *ngủ khò*. ~BAT-205@3:-6
+BBC-061 trung | BO.Rưng_rưng_cố_nén.noi@.4 ONG.nghieng@-.35 N247@1,.1 | Tối ấy, tớ kéo bố quay lại nhà ông. Bố đứng ở cổng mười phút. Rồi bố đi vào. Ông ngẩng lên: "Ăn cơm chưa?" Bố bảo: "Rồi ạ." Rồi bố *hít một hơi*. ~BAT-105@.3:-9
+ can | BO.khoc.noi | {BO} Bố ơi. Mười năm trước con có nhắn cho bố một câu. *Con thương bố ạ.*
+ can | ONG.Đơ_cứng | Ông nội không nói gì. Con dế kêu một hồi. Cục lông già ngẩng cái đầu mờ mịt của nó lên. *Cả sân nín thở.* ~BAT-066@7
+ can | ONG.Ngẩn_ngơ_thương_nhớ.noi | {ONG} Ừ. *Bố đọc rồi.*
+ trung | BO.ha@.4 ONG.vui.nghieng@-.35 | Bố tớ há hốc mồm. Bố thu hồi sau có *ba giây* cơ mà!
+ can | ONG.Xúc_động_mím_môi.noi | {ONG} Đêm ấy bố cầm sẵn điện thoại, chờ con nhắn là *tới nơi chưa*. Ba giây... bố đọc nhanh lắm. Bố đọc được *ba lần*.
+ trung | ONG.Rưng_rưng_cố_nén.noi@-.35 BO.khoc@.4 | {ONG} Bố định trả lời. Mà nó mất rồi. Bố nghĩ chắc con ngại. Nên thôi, *bố để dành*.
+ trung | BO.khoc.Ôm_nhau@-.2 ONG@.2 | Mười năm "ăn cơm chưa". Mười năm "ừ". Hóa ra câu "ăn cơm chưa" chính là *câu trả lời*. ~BAT-331@6:-3
+ trung | ONG.nguong.dua@-.35 BO.khoc@.4 =061@0,.35/.6*2 | Ông mở điện thoại cho bố xem. Trong mục tin nháp có đúng một tin, soạn từ mười năm trước, *chưa gửi*: "Bố cũng thế."
+ can | N247.vui.Ngủ_gật | Cục lông già nhất thành phố cuộn tròn trong lòng ông. Nó thở dài một tiếng. Nó *tới nơi rồi*. ~BAT-182@5:-5
+# ket
+BBC-237 rong | N172.vui.vay@-.6 N228.vui@.6 BONG.cuoi.Cầm_micro_kể_chuyện@0,.4 | Tối thứ Bảy, cả thành phố họp ở quảng trường. Mỗi người dắt theo cục lông của mình. Không có mi-crô, không có bài phát biểu. Chỉ có một luật: *quay sang người bên cạnh, nói đi*. ~BAT-219@.3:-7
+ trung | N75.nguong@-.8 N76.long@-.35 N43.nguong.dua@.35 N42.cuoi@.8 | Có tiếng khóc, có tiếng cười, có người bị *véo tai*. Có người nói xong thì người kia bảo: "Biết rồi. Biết từ lâu rồi." Hóa ra khối người *đọc nhanh hơn ba giây*. ~BAT-287@.3:-5
+ trung | TEO.nguong.noi@-.4 DUY.nghi@.4 | {TEO} Duy ơi. Cảm ơn cậu, vì bao nhiêu lần ấy, cậu *không cho tớ chép*.
+ trung | DUY.nguong.noi@.4 TEO.ha@-.4 | {DUY} Câu bảy hôm trước. Cậu tự làm. *Đúng đấy.*
+BBC-066 trung | HT.cuoi.dt@0 N249.cuoi.nhao@-.7 N249.cuoi.nhao@.7 | Thầy hiệu trưởng ngồi trả lời Bi, từng mặt cười một, *đủ hai trăm cái*. Còn thầy Nghiêm thì nhắn lại cho lớp: "Ngày mai cả lớp nghỉ nhé." Lần này không thu hồi. ~BAT-225@9:-3
+BBC-119 rong Đêm_đèn_đường | N245.Ngủ_gật@-.9 N249.Ngủ_gật@-.4,-.3 N250.Ngủ_gật@.1 N248.Ngủ_gật@.6,-.3 | Nửa đêm, cả phố đầy những cục lông ngủ. Trên mái hiên, trên yên xe, trong chậu hoa. Sáng ra, chúng nó tan thành sương, *thơm mùi mì chữ*. ~BAT-103@.3:-6
+BBC-006 trung | BONG.cuoi.Múa_nhịp_đơn@-.4 COM.cuoi.Múa_nhịp_đơn@.4 | Còn bài múa ấy à? Bọn tớ xin cô cho *hai đứa múa chính*. Bài tên là "Hai con vịt mắc mưa". Được giải Nhì. Giải Nhất là một con vịt thật. ~BAT-082@9
+BBC-014 trung | BO.dt.cuoi@.35 BONG.vui@-.4 | Bố tớ bây giờ tối nào cũng nhắn cho ông một tin. Không thu hồi. Ông trả lời bằng đúng hai chữ: "*Đã đọc.*" Bố lưu lại hết. ~BAT-057@7
+BBC-016 trung | BONG.vui.nghieng@0 =700@.8,-.3*1 | Tớ vẫn có cái nút thu hồi trong máy. Ai mà chẳng có lúc gõ nhầm. Nhưng tớ nhớ một điều: *lời chưa gửi vẫn chờ người nói*.
+# lat
+BBC-016 toi=.35 trung | BONG:003.Ngái_ngủ.Trùm_chăn@-.3 N250.nguong.gio@.4 | Mười một giờ đêm hôm sau. Cộc, cộc, cộc. Tớ mở cửa. Một cục lông lạ hoắc, sáng loáng, đeo cái vòng *phát ra ánh xanh*. ~BAT-032@3:-8 ~BAT-331@7:-6
+ can | BONG:003.ha.Đọc_thư_run_tay | "Gửi: Bông. Từ: *Bông*." Tớ dụi mắt, đọc dòng cuối. "Đã thu hồi lúc bảy giờ sáng, *năm 2046*." ~BAT-323@6 !!NĂM 2046?!
+# chao
+BBC-016 trung | BONG.cuoi.vay | [[ket:XEM TIẾP PHIM NÀY NHA!]] Hôm nay, nếu có câu nào bạn viết rồi lại xóa, thử *nói thẳng* với người ấy xem. Bốn giây thôi. Biết đâu người ta đã đọc rồi, và đang để dành. Bông chào bạn! +7s
