@@ -246,7 +246,7 @@ Mỗi thư mục `dai-xxx/` cũng có kịch bản, phụ đề, ảnh bìa, SEO
 | [79](dai-079/) | Nhặt Thóc Cho Cả Thành Phố · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:28 | ✓ |
 | [80](dai-080/) | Mất Bò Mới Mọc Chuồng · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:11 | ✓ |
 | [81](dai-081/) | Lời Nhắc Như Nước Đổ Lá Khoai · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:20 | ✓ |
-| [82](dai-082/) | Đếm Cua Trong Lỗ · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
+| [82](dai-082/) | Đếm Cua Trong Lỗ · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:12 | ✓ |
 | [83](dai-083/) | Góp Gió Thành Bão Thật · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:29 | ✓ |
 | [84](dai-084/) | Nói Có Sách, Sách Mọc Ra Thật · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:39 | ✓ |
 | [85](dai-085/) | Ăn Quả, Người Trồng Cây Ngồi Cùng Mâm · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:34 | ✓ |
