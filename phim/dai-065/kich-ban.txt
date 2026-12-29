@@ -83,7 +83,7 @@ BBC-016 toi=.2 trung | BONG.Bực_mà_nhịn.hong@0 | Chỉ có một thứ vẫ
 BBC-021 toi=.3 trung | BONG.Đắc_ý_nhếch_mép.gio@0 *165@0,.3 | Nửa đêm, tớ trèo lên ban công, giơ đũa thật cao: "Đũa ơi! *Gọi to thêm chút nữa!* Gọi xa thêm chút nữa! Gọi tất cả!" ~BAT-103@.2:-8 ~BAT-331@7
  trung! | BONG.ha.giat@0 | Đũa run lên bần bật. Nó hít một hơi. Rồi nó hét to tới mức *vỡ luôn làm đôi*. ~BAT-193@3 ~BAT-120@5:-3 +.6s
 # nguy
-BBC-211 rong! | BONG.ha@0 =646@0,-1.2/1.9*3^tinh | Sáng hôm sau, trời *không sáng*. Tớ mở cửa sổ. Trên đầu thành phố treo một quả cầu khổng lồ. Toàn đồ là đồ. Nó *che mất Mặt Trời*. ~BAT-258@.2 !!TRỜI TỐI RỒI!
+BBC-211 toi=.35 thap! | BONG.ha@-.5 =646@.1,-1.1/1.5*1.7^tinh | Sáng hôm sau, trời *không sáng*. Tớ mở cửa sổ. Trên đầu thành phố treo một quả cầu khổng lồ. Toàn đồ là đồ. Nó *che mất Mặt Trời*. ~BAT-258@.2 !!TRỜI TỐI RỒI!
 BBC-213 rong | N172.ha@0 BONG.so@1.1 =057@-1.2,-.2*1.2 | Đồ mất của cả thành phố! Của cả nước! Vali từ sân bay! Bóng từ sân vận động! Một con thuyền! *Một cái cầu thang*, không rõ ai làm mất kiểu gì! ~BAT-258@.3:-4
 BBC-018 toi=.45 trung | %9@-.4*1.5^tinh ONG.roi@.35 | Gà tưởng còn đêm, ngủ tiếp. Hoa hướng dương không biết quay về đâu, *quay vòng vòng* tới chóng mặt. Ông nội giơ tay xem đồng hồ, rồi giơ tay soi đèn mới thấy cái đồng hồ. ~BAT-084@4:-6
  trung | N117.Choáng_váng_mắt_xoáy@-.4 N22.so@.4 =067@0,.3*1.4 | Phố ngập tới đầu gối. Rồi ngập tới bụng. Ai cũng có lại tất cả những gì mình từng mất. Và *không ai còn chỗ để đứng*. ~BAT-146@4:-5
