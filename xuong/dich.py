@@ -12,7 +12,7 @@ PX = {'PX-1': 'Phố nhà ống', 'PX-2': 'Phố nhà ống ban đêm', 'PX-3': 
 CHO = {1: [(0, 0)], 2: [(-.42, 0), (.42, 0)], 3: [(-.72, 0), (0, -.35), (.72, 0)], 4: [(-.78, .1), (-.28, -.45), (.28, .1), (.78, -.45)], 5: [(-.95, 0), (-.48, -.5), (0, .1), (.48, -.5), (.95, 0)]}
 NHAC = dict(mo=31, vd=1, rac=2, nguy=37, buon=44, nghi=42, giai=3, ket=48, lat=49, chao=50)  # 1, 2, 3 = bài của nhóm chủ đề
 MUA2 = dict(mo=[31, 114, 115, 116], nguy=[37, 117, 118], ket=[48, 119, 120], chao=[50, 121, 122])  # từ tập 101: đổi nhạc luân phiên cho khỏi giống nhau; nhóm Nếu thì dùng NBG-111, 112, 113
-NHOM = ['Tủ đồ phép thuật', 'Nhà Bông', 'Sân trường', 'Ăn gì hôm nay', 'Hội thú cưng', 'Công nghệ dở khóc dở cười', 'Phố xá kỳ quặc', 'Thi đấu mà như diễn hài', 'Cổ tích bị lỗi', 'Vũ trụ xàm xí', 'Nếu thì']
+NHOM = ['Tủ đồ phép thuật', 'Nhà Bông', 'Sân trường', 'Ăn gì hôm nay', 'Hội thú cưng', 'Công nghệ dở khóc dở cười', 'Phố xá kỳ quặc', 'Thi đấu mà như diễn hài', 'Cổ tích bị lỗi', 'Vũ trụ xàm xí', 'Nếu thì', 'Phép thuật ngõ nhỏ']
 THUOC = {'di', 'nhay', 'run', 'xoay', 'to', 'nho', 'roi', 'nang', 'lo', 'm2', 'd2', 'cham', 'noi', 'lat', 'cam', 'kinh', 'non', 'mao', 'net', 'mo', 'gian', 'truot', 'tinh', 'bang'}
 TAT = {k: v.replace('_', ' ') for k, v in (p.split('=') for p in ('vui=Cười_nhẹ cuoi=Cười_hết_cỡ nguong=Cười_ngượng so=Sợ_nhẹ ha=Há_hốc khoc=Khóc_toon meu=Mếu gian=Giận_dỗi nghi=Nheo_mắt_nghi_ngờ suy=Nhíu_mày_suy_nghĩ long=Mắt_long_lanh hao=Tự_hào nhay=Nháy_mắt chan=Chán_nản roi=Bối_rối thuong=Trung_tính '
     'vay=Vẫy_tay chi=Chỉ_tay hong=Chống_nạnh gio=Giơ_tay_phát_biểu vo=Vỗ_tay nhao=Nhảy chay=Chạy_tại_chỗ di=Đi_thường giat=Phản_ứng_giật_mình gai=Gãi_đầu lac=Lắc_đầu gat=Gật_đầu nga=Ngã_ngồi_toon truot=Trượt_chân_toon om=Ôm_đồ mua=Múa_nhịp_đơn keo=Kéo day=Đẩy cui=Cúi_chào che=Che_miệng_cười viet=Cầm_bút_viết dt=Gõ_điện_thoại ngoi=Ngồi_xuống nghieng=Nghiêng_đầu thi=Thì_thầm nem=Ném_nhẹ da=Đá_bóng dua=Đưa_nhận_đồ nang=Nâng_đồ nhat=Cúi_nhặt cat=Tạo_dáng_catwalk coi=Thổi_còi lui=Bật_lui dap=Đạp_xe').split())}
@@ -257,7 +257,7 @@ def main(thu, tam):
     for i, q in enumerate(C): q['t'] = 0. if i == 0 else round(max(0, q['bd'] - .08) * FPS) / FPS; q['wipe'] = bool(i and q['doan'] != C[i - 1]['doan'] and q['canh']['ma'] != C[i - 1]['canh']['ma'])
     for i, q in enumerate(C): q['giay'] = round((C[i + 1]['t'] if i + 1 < len(C) else dai) - q['t'], 4)
     CG = C; ng0 = D.get('khung') == 'ngang'
-    nh = NHOM.index(D['nhom']) * 3 if 'nhom' in D else 0; NH = dict(NHAC); nh = 110 if nh == 30 else nh; NH |= dict(vd=nh + 1, rac=nh + 2, giai=nh + 3); t_ = int(D['tap']); NH |= {a: L[t_ % len(L)] for a, L in MUA2.items()} if t_ > 100 else {}; ng_ = D.get('khung') == 'ngang'; NH |= {a: CHUDE[D['phim']] for a in ('mo', 'ket', 'chao')} if D.get('phim') in CHUDE else {}; NH |= {a: int(b) for a, b in re.findall(r'(\w+)=(\d+)', D.get('nhac', ''))}; doan = []
+    nh = NHOM.index(D['nhom']) * 3 if 'nhom' in D else 0; NH = dict(NHAC); nh = {30: 110, 33: 0}.get(nh, nh); NH |= dict(vd=nh + 1, rac=nh + 2, giai=nh + 3); t_ = int(D['tap']); NH |= {a: L[t_ % len(L)] for a, L in MUA2.items()} if t_ > 100 else {}; ng_ = D.get('khung') == 'ngang'; NH |= {a: CHUDE[D['phim']] for a in ('mo', 'ket', 'chao')} if D.get('phim') in CHUDE else {}; NH |= {a: int(b) for a, b in re.findall(r'(\w+)=(\d+)', D.get('nhac', ''))}; doan = []
     for q in C:
         k_ = q.get('nhr') or NH[q['doan']]
         if not doan or doan[-1][0] != q['doan'] or doan[-1][2] != k_: doan.append([q['doan'], q['t'], k_])
