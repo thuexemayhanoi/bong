@@ -1,0 +1,168 @@
+tap: 1077
+khung: ngang
+phim: 77
+ten: Khoe gì, món đó lớn gấp đôi
+nhom: Cổ tích bị lỗi
+do: BONG=085
+bia: KHOE LÀ TO!
+bia_kieu: vat
+bia_lech: -.16
+bia_gan: 1.2,.6,.6
+bia_canh: 73
+bia_luc: .4
+tieude: Khoe Gì, Món Đó Lớn Gấp Đôi | Phim Hoạt Hình 3D Bông Đại Tỷ
+mota: Ở phố Bông có một phép lạ: cứ khoe món gì thì món ấy to gấp đôi. Đôi giày mới của Tèo to bằng chiếc xuồng. Tà áo mới quét hết cả phố. Điện thoại to bằng người. Rồi bố khoe con, và Bông phồng lên như quả bóng. Bông nghĩ ra cách khoe rằng mình không thích khoe. Lấy cảm hứng từ truyện cười dân gian Lợn cưới áo mới.
+tukhoa: khoe khoang, lợn cưới áo mới, truyện cười dân gian, khen thật lòng, hài hước, phim hoạt hình 3D, giả tưởng
+ghim: Hãy khen một người bạn thật lòng ở ngay đây! Khen xong xem có món nào nhỏ lại không nhé 🎈
+# mo
+BBC-001 trung | TEO.hao.noi@-.35 =136@.4,.1*.8 COM.vui@1.0 | Sáng thứ Hai, Tèo tới lớp, bước đi rất chậm. Chậm để ai cũng phải nhìn xuống chân. Tèo có một *đôi giày mới*. ~BAT-061@.3:-7
+ can | TEO.hao.noi | {TEO} Giày tớ mới nhé! Có đèn nhé! *Đi vào là chạy nhanh gấp ba nhé!*
+BBC-001 trung! | TEO.ha@-.8 =712@.35,.1*1.5^tinh *129 | *Phụt!* Đôi giày to gấp đôi. Tèo khoe tiếp với Duy. *Phụt!* Khoe với Cốm. *Phụt!* Khoe tới người thứ tư thì đôi giày... to bằng chiếc xuồng. ~BAT-282@.3:-1 ~BAT-282@6:-1 ~BAT-282@9:-1 !!PHỤT!
+ can | TEO.meu.noi | {TEO} Bông ơi... *tớ đang ở trong chiếc bên trái*.
+ can | COM.ha.noi | {COM} Thế chiếc bên phải *có ai ở chưa*?
+==! KHOE GÌ, MÓN ĐÓ LỚN GẤP ĐÔI
+# vd
+BBC-174 trung | BONG.vui.noi@0 | [[tuong:Nếu khoe món gì thì món ấy to gấp đôi]] Chuyện này là tưởng tượng thôi. Chứ nếu thật thì cái cúp thi vẽ của tớ hồi lớp một giờ chắc *to bằng nhà văn hóa*. ~BAT-087@.4:-7
+BBC-249 trung | N258.vui.noi@-.45 N259.hao@.45 | Chuyện bắt đầu từ hai anh này. Hai anh bước ra từ một truyện cười rất cũ. Một anh thì mất con lợn cưới. Một anh thì *mặc áo mới, đứng đợi cả ngày*. ~BAT-044@.3:-7
+ can | N258.nghi.noi | {DUY} Bác có thấy con lợn *cưới* của tôi chạy qua đây không?
+ can | N259.hao.noi | {RU} Từ lúc tôi mặc cái *áo mới* này, tôi chẳng thấy con lợn nào cả!
+ can | BONG.vui | Thật ra câu hỏi chỉ cần "con lợn". Câu trả lời chỉ cần "không". Chữ "cưới" với chữ "áo mới" là *hai chữ thừa*. Mà đúng hai chữ thừa ấy làm khổ cả phố tớ. ~BAT-207@.3:-9
+BBC-023 trung | &253(0>1)@0,-.2 | [[luat:Khoe món gì, món ấy to gấp đôi/Khoe càng nhiều càng to/Không ai biết cách làm nhỏ lại]] Hai anh khoe nhau một câu, *phụt* một cái. Từ hôm ấy, cả phố tớ dính luật. ~BAT-087@.4:-7
+== TO GẤP ĐÔI, GẤP BỐN, GẤP TÁM
+# rac 37
+BBC-001 trung | COM.hao.noi@-.4 =713@.6,-.1*1.4^tinh THAY.ha@1.6 | Hôm sau, Cốm đeo cặp mới. Cốm chỉ khoe có ba lần thôi. Cái cặp *kẹt luôn ở cổng trường*. Bốn trăm học sinh phải đi vào lớp bằng... ngăn phụ của cặp. ~BAT-282@8:-3
+ can | THAY.gian.noi | {CT} Em nào vào sau thì *kéo khóa lại* cho thầy!
+ can | COM.nguong.noi | {COM} Dạ thưa thầy... thầy đang đứng ở *ngăn để hộp sữa* ạ.
+BBC-001 trung | THAY.hao.noi@-.3 =197@.6,-.1*1.4 | Thầy Nghiêm thấy thế thì lắc đầu, bảo học sinh bây giờ hay khoe quá. Thầy nói thêm: "Như thầy đây, viên phấn này thầy dùng *ba tháng chưa hết*." ~BAT-207@.3:-8
+ can | THAY.ha.noi | {CT} Phụt! ... Em nào *vác hộ thầy viên phấn* ra khỏi lớp với.
+BBC-001 trung | DUY.hao.noi@-.35 =197@.35,.1*2.2 | Duy khoe hộp bút. Hộp bút to bằng cái giường. Duy bảo có lợi: từ nay *ngủ trưa trong hộp bút*. Có điều đầu bút chì thì hơi chọc vào lưng. ~BAT-282@4:-4 ~BAT-205@12:-9
+ can | DUY.hao.noi | {DUY} Theo tính toán, khoe thêm hai lần nữa là *tớ có nhà riêng*.
+BBC-015 trung | ME.hao.noi@-.35 =072@.4,.1*2.6 | Mẹ khoe nồi canh với bác hàng xóm. Mẹ chỉ nói đúng một câu: "Canh hôm nay ngọt nước lắm chị ạ." *Phụt!* Cái nồi to bằng cái ao. Cả nhà tớ ăn canh bằng *mái chèo*. ~BAT-282@9:-3
+ can | BI.vui.noi | {BI} Mẹ ơi, con *bơi ra vớt miếng thịt* nhé!
+ can | BO.nghi.noi | {BO} Mẹ nó ơi, lần sau... khoe *miếng thịt* trước nhé.
+BBC-021 trung | ONG.hao@-.35 =BSC-055@.55,-.1*2.0 | Ông nội khoe cây hoa giấy. Nó leo qua ban công, leo qua nhà bác Ba, leo sang phố bên. Người phố bên mở cửa sổ, *tưởng mùa xuân tới sớm*. ~BAT-222@.3:-8
+BBC-107 trung | BI.hao.noi@-.35 | Bi khoe nó mới mọc thêm một cái răng. *Phụt.* Cái răng to tới mức Bi phải ngậm miệng lại bằng hai tay. Nó sướng lắm. *Nó cắn được cả quả dưa hấu không cần bổ.* ~BAT-282@6:-3
+BBC-028 trung | N75.hao.noi@-.4 N76.nghi@.4 | Bác Ba khoe bộ râu. Bác Tư khoe cái quạt nan. Quạt to quá, bác Tư phe phẩy một cái, *bộ râu bác Ba bay sang quận khác*. ~BAT-028@9:-3
+ can | N75.ha.noi | {TT} Râu tôi! *Râu mới của tôi!* ... Phụt! Ôi đừng, tôi lỡ mồm!
+ can | N76.cuoi.noi | {TT} Bác khoe tiếp đi. Tôi đang *thiếu cái chổi*.
+BBC-057 rong< | N259:155.hao@0 N40.ha@-1.2 | Anh áo mới thì ngày nào cũng khoe áo mới. Tà áo dài ra, dài nữa, quét từ đầu phố tới cuối phố. Bác tổ trưởng mừng lắm: *khỏi thuê người quét rác*. ~BAT-101@.3:-6
+ can | N117.vui.noi | {TT} Anh ơi! Mai anh *khoe thêm về phía ngõ mười hai* giúp tôi nhé!
+ can | N259.hao.noi | {RU} Đường phố sạch là nhờ *vải tốt* đấy các bác ạ!
+BBC-057 trung | N51.Vấp_ngã_sấp@-.3 N259:155.nghi@.5 | Người thì ngã vì vấp. Người thì ngã vì mải nhìn. Con Tương thì *ngủ luôn trên tà áo*, được kéo đi một vòng quanh hồ, về tới nhà vẫn chưa dậy. ~BAT-032@.4:-4 ~BAT-205@8:-8
+ can | N40.hao.noi | {TT} Ai lên xe áo không? *Tà áo về tới bến cuối nhé! Không thu tiền!*
+BBC-206 trung | N42.hao.noi@-.4 =230@.4,.0*1.7^tinh | Rồi tới điện thoại. Chị văn phòng khoe máy mới: bốn cái camera nhé, mỏng dính nhé. *Phụt. Phụt.* Máy to bằng người. Giờ thì *cái điện thoại dắt chị đi làm*. ~BAT-282@8:-3 ~BAT-282@9.5:-3
+ can | N42.meu.noi | {CO} Dạ em chào sếp. Sếp ơi, em đến muộn vì... *điện thoại em hết pin giữa đường*. Em phải cõng.
+BBC-095 trung | N26.hao.noi@-.35 N43.ha@.4 | Chú thợ cắt tóc khoe cái kéo. Kéo to như hai cái cánh cửa. Từ hôm ấy, chú cắt tóc cho cả một *hàng người cùng lúc*. Ai cũng ra cùng một kiểu: kiểu... đứng im. ~BAT-048@11:-4
+BBC-129 rong | N43.hao@-1.0 =086@.2,-.2*3.0^tinh N124.meu@1.5 | Anh sinh viên khoe bài thi bốn điểm. Khoe, vì lần trước được ba. Tờ giấy che kín cả ngã tư. Xe cộ phải đi *luồn dưới số bốn*. ~BAT-102@.3:-6
+ can | N43.hao.noi | {DUY} Đi chậm thôi các bác ơi! *Đọc kỹ lời phê đi ạ!*
+BBC-095 trung | %36.vui@-.1*1.6 N258.hao@.9 | Con lợn cưới thì được tìm thấy rồi. Anh chủ sướng quá, đi khoe suốt ba phố. Con lợn đeo nơ, to bằng cái xe buýt. Người ta *đứng đợi nó ở trạm*. ~BAT-034@13:-5
+ can | %36.vui@0*1.4 | {MIT} Dạ, tuyến này *không đi qua chợ thịt* ạ.
+BBC-057 trung | N39.vui.noi@-.35 N50.ha@.4 | Cô hàng rong rút kinh nghiệm. Khách hỏi xôi ngon không, cô bảo: "*Bình thường.*" Khách hỏi dẻo không: "Tàm tạm." Cả phố chỉ còn mỗi gói xôi của cô là *cầm vừa tay*. ~BAT-207@.3:-8
+== HAI NGƯỜI KHOE GẶP NHAU
+# rac 41
+BBC-245 rong | N258.hao@-.7 N259:155.hao@.6 %36.nghi@-1.5*1.2 | Một người khoe thì phố chật. Hai người khoe gặp nhau thì phố... kẹt. Sáng thứ Bảy, anh lợn cưới gặp lại anh áo mới, ở đúng cái ngõ *hẹp nhất*. ~BAT-219@.3:-6
+ can | N117.so.noi | {TT} Hai anh ơi! Bình tĩnh! Nói chuyện *thời tiết* thôi! Chuyện thời tiết thôi nhé!
+ trung | N258.gian.noi@-.4 N259.gian.noi@.4 *129 | "Lợn của tôi hai nơ!" *Phụt!* "Áo của tôi năm khuy!" *Phụt!* "Lợn tôi biết cười!" *Phụt!* "Áo tôi giặt bằng nước mưa!" *Phụt! Phụt!* ~BAT-282@2:-2 ~BAT-282@5:-2 ~BAT-282@8:-2 ~BAT-282@12:-2
+BBC-245 rong! | BONG.ha.Chạy@-.6 BI.ha.Chạy@0 COM.ha.Chạy@.6 | Con lợn phình ra bên này. Tấm áo phình ra bên kia. Ở giữa là cả phố tớ, *bẹp như cái bánh đa*. ~BAT-129@.3:-3
+ can | BONG.meu.noi | "Các bác ơi... *cháu là Bông*... bản tiết kiệm diện tích ạ." ~BAT-129@.3:-6
+ trung | %2.meu@-.5*1.5 COM.nghi@.5 | Con Tương nằm bẹp, dài ra như cái thảm chùi chân. Nó vẫn vẫy đuôi. *Vẫy theo chiều ngang thôi, chiều dọc hết chỗ.* ~BAT-081@6:-5
+BBC-179 trung | N170.Hốt_hoảng_mà_vẫn_lịch_sự.noi@-.3 =714@.6,-.2*1.4^tinh | Phường phải họp khẩn. Bác chủ tịch đem ra cái thước đo độ khoe. Vạch thấp nhất: to như con gà. Vạch cao nhất: *to như nhà*. Bác nói: "Nhờ có cái thước mới này của phường..." ~BAT-217@.3:-7
+ trung! | N170.ha@-.6 =714@.45,-.2*2.6^tinh | *Phụt!* Cái thước chọc thủng trần. Cả phòng họp nhìn lên trời xanh. *Biên bản ghi: thoáng mát.* ~BAT-282@.3:-1 ~BAT-023@2:-3
+ can | N170.nguong.noi | {CT} Thôi. Họp tới đây. *Kẻo mưa.*
+ can | N169.nghi.noi | {CO} Thưa bác... bác *đừng khen cái mái mới* nhé ạ.
+BBC-129 rong< | N124.khoc@0 =712@-1.1,-.3*1.4^tinh =713@1.1,-.3*1.4^tinh | Tới trưa thì cả thành phố kẹt cứng. Xe không đi được vì giày. Giày không đi được vì cặp. *Còi xe cũng khoe to, nên to gấp đôi.* ~BAT-102@.3:-1
+ can | N124.gian.noi | {MA} Tôi đỏ đấy nhé! Tôi đỏ *đẹp lắm*... Phụt! Ôi thôi chết.
+ trung | N124.ha@0*2.0 =246@.9,-.2*.8 | Cái đèn giao thông to bằng tòa nhà. Đứng ở *tỉnh bên cạnh* cũng thấy đèn đỏ. Và thế là tỉnh bên cạnh cũng phải dừng lại. ~BAT-282@.3:-2
+BBC-026 trung | N22.hao.noi@-.35 =031@.4,.1*3.0 | Chỉ có bác bán phở là vui. Bác khoe "phở tôi nhiều thịt". Bát phở to bằng cái bể bơi. Bác bán một bát, cả phố ăn. *Tiền thì vẫn thu có một bát.* ~BAT-282@6:-4 ~BAT-064@14:-5
+ can | N22.khoc.noi | {TT} Khoan. Khoan đã. *Tôi tính sai ở đâu rồi.*
+BBC-229 trung | N171.hao.noi@-.35 | Đài truyền hình phát khuyến cáo: "Bà con hạn chế khoe từ sáu giờ tới tám giờ. Chương trình của chúng tôi *hay nhất nước*..." Phụt. ~BAT-282@13:-1
+ can | N171.ha | Cả thành phố, nhà nào cũng thấy một cô phóng viên *thò đầu ra khỏi ti vi*. ~BAT-271@.3:-6
+ can | ONG.nghi.noi | {ONG} Chào cô. Cô ăn cơm chưa? *Ngồi xuống đây luôn cô ơi.*
+ can | N171.nguong.noi | {CO} Dạ cháu cảm ơn bác. Cho cháu xin... *cái chăn đắp vai* ạ.
+BBC-018 trung | BA.hao.noi@-.35 =755@.5,.0*2.2^tinh | Bà nội khoe quả xoài. Quả xoài to bằng cái nhà kho. Bà bảo khoét ra ở cũng được. Ông nội dọn vào ở thật. *Ông thích, vì trong ấy không có ti vi, cũng không ai sai đổ rác.* ~BAT-032@8:-6
+# giai
+BBC-014 trung | BO.vui.noi@-.3 BONG.vui@.35 | Rồi tới tối hôm ấy. Bố mời chú đồng nghiệp tới chơi. Tớ đang ngồi vẽ. Bố rót trà, chỉ vào tớ, và bố nói một câu *mà bố nào cũng hay nói*. ~BAT-073@4:-8
+ can | BO.hao.noi | {BO} Con bé nhà tôi đấy. *Nhất khối môn Vẽ!*
+ can | BONG.vui | Tớ định bảo bố: bố ơi, không phải nhất đâu. Nhưng chú kia đang gật gù. Mà bố thì *đang vui*. Thế là tớ im. ~BAT-207@.3:-9
+BBC-014 trung! | BO.ha@-.8 BONG.ha@.2*1.3 *129 | *Phụt.* Tớ thấy hai má mình tê tê. Tay áo tớ chật lại. Cái bút trong tay tớ *bé tí như que tăm*. ~BAT-282@.3:-1
+ can | BO.hao.noi | {BO} Cháu nó còn hát hay! Cháu nó biết nấu mì! *Cháu nó tự buộc dây giày từ năm bốn tuổi!*
+BBC-246 rong! | N260.ha@0*1.35 *129 | *Phụt! Phụt! Phụt!* Tớ phồng lên như quả bóng bay. Đầu tớ chạm trần. Một bên má tớ thò ra cửa sổ. Bác hàng xóm *phơi nhầm quần áo lên tai tớ*. ~BAT-282@.3:0 ~BAT-282@1.5:0 ~BAT-282@2.8:0
+ can | N260.nguong.noi | "Bác ơi... cháu *hắt hơi* một cái được không ạ?"
+ rong! | N260.ha@0*1.35 | Tớ hắt hơi. Ba con phố mất điện. Quần áo của bác hàng xóm *bay về tới tận quê ngoại*, bà ngoại gấp lại, gửi trả theo đường bưu điện. ~BAT-028@.6:0
+ can | BI.ha.noi | {BI} Chị ơi! Chị *to bằng cái kiêu của chị* rồi!
+ can | N260.gian.noi | "Bi! Em đứng *yên ở lỗ mũi bên phải* cho chị nói chuyện!"
+BBC-246 trung | N260.meu@-.3*1.25 N261.vui@.9*.9 | Đã chật, Mướp còn chui vào. Lúc nãy mẹ lỡ khen Mướp "con mèo này khôn lắm". Giờ nó to như đám mây. Nó nằm đè lên chân tớ. *Nó kêu một tiếng, rung cả nhà.* ~BAT-080@14:0
+ can | BO.khoc.noi | {BO} Bố xin lỗi! Bố chỉ... *tự hào một tí thôi mà*!
+ can | ME.gian.noi | {ME} Anh nói thêm câu nữa là *cái nhà bung nóc* đấy!
+ can | BO.nguong.noi | {BO} Anh có vợ hiểu chuyện nhất... ưm! Ưm! *Anh ngậm rồi!*
+# buon
+BBC-246 trung | N260.khoc@0*1.3 | Đêm ấy cả nhà ngủ ngoài hiên. Trong nhà chỉ có tớ, vì tớ *là cái nhà luôn rồi*. Tớ không gập được tay để dụi mắt. ~BAT-207@.3:-9
+ can | BA.long.noi | {BA} Bông ơi, bà đắp cho cháu bốn cái chăn rồi. *Mới tới đầu gối thôi.*
+ can | ONG.long.noi | {ONG} Ông hát ru nhé. Nhưng ông phải *hát ba lần*, mỗi tai một lần, còn một lần dự phòng.
+ can | N260.long | Bà với ông ngồi dựa vào bắp chân tớ, ngủ gật. Tớ to thế mà *không ôm được ai cả*. Tay tớ mà vòng lại thì đổ tường. ~BAT-205@4:-9
+ can | N260.khoc | Mà các bạn biết tớ sợ nhất điều gì không? Tớ có nhất khối môn Vẽ đâu. Tớ *hạng nhì*. Bố nhớ nhầm. Tớ phồng lên vì *một cái mà tớ không có*. ~BAT-207@.3:-9
+ can | N260.nghi | Tớ nằm nghe tiếng mưa rơi lên lưng mình. Tớ nghĩ mãi. Phải có cách chứ. Khoe thì to. Vậy nếu tớ khoe rằng... *tớ không thích khoe* thì sao? ~BAT-160@6:-8
+== EM KHÔNG THÍCH KHOE ĐÂU
+# nguy
+BBC-246 trung | N260.hao.noi@0*1.25 | Tớ hắng giọng. Tớ nói rất to, cho cả phố nghe: "Tôi thì khác mọi người nhé! *Tôi là người khiêm tốn nhất cái phố này!*" ~BAT-065@10:-3
+ can | N260.ha | Yên lặng một giây. Tớ đợi mình xẹp xuống. Nhưng tớ không xẹp. Mà cái câu nói của tớ thì... *phụt*. ~BAT-207@.3:-9 ~BAT-282@9:0
+BBC-245 rong! | "KHIÊM_TỐN/NHẤT_PHỐ"^bang=1^tinh@.4,-.3*2.4 N117.ha@-1.3 COM.ha@-.8 | Câu nói phình ra, to bằng cái cổng chào. Nó lơ lửng trên phố, chữ đỏ, nhấp nháy. Rồi nó *rơi xuống, chắn luôn lối đi cuối cùng*. ~BAT-129@.3:-2 ~BAT-032@8:0
+ can | N117.gian.noi | {TT} Khiêm tốn gì mà *to thế này*!
+BBC-245 trung | "KHIÊM_TỐN/NHẤT_PHỐ"^bang=1^tinh@.7,-.3*1.9 N40.nghi@-.4 | Bác xe ôm đi vòng quanh cái biển ba lượt, tìm đường ra. Bác bảo: ở phố này lạc vì cái cặp đã đành, *giờ lại lạc vì sự khiêm tốn*. ~BAT-034@.3:-6
+BBC-245 trung | N171.vui.noi@-.4 "KHIÊM_TỐN/NHẤT_PHỐ"^bang=1^tinh@.7,-.3*1.7 | Đài truyền hình tới quay. Cô phóng viên hỏi mọi người nghĩ gì về bạn nhỏ khiêm tốn nhất phố. *Ai cũng chỉ vào cái biển, không nói gì.* ~BAT-219@.3:-7
+ can | N75.nghi.noi | {TT} Cháu nó khiêm tốn thật. Khiêm tốn tới mức... *mất điện cả cái ngõ tôi*.
+BBC-246 trung | N260.khoc@0*1.3 | Tớ úp mặt vào tường. Tường kêu răng rắc. Xấu hổ mà to thì *không trốn vào đâu được*. ~BAT-129@4:-4
+ can | N260.khoc.noi | "Tớ chỉ muốn nhỏ lại thôi... *tớ không muốn ai nhìn tớ nữa*." ~BAT-207@.3:-9
+# nghi 41
+BBC-246 trung Đêm_đèn_đường | N260.khoc@-.4*1.2 COM.long@.8 | Tối, Cốm trèo qua cửa sổ vào. Cốm không cười tớ. Cốm ngồi lên cái móng tay của tớ, lấy ra một tờ giấy gấp tư. Là bức tranh tớ vẽ *tuần trước, vứt trong sọt rác*. ~BAT-044@12:-6
+ can | COM.long.noi | {COM} Tớ nhặt đấy. Cậu vẽ con mèo ngủ mà tớ nhìn tớ cũng buồn ngủ. *Tớ thích lắm.*
+BBC-246 trung | N260.long@-.4*1.2 COM.vui@.8 | Cốm nói nhỏ xíu. Không có ai khác nghe thấy. Cốm cũng không đợi tớ cảm ơn. Rồi có một tiếng, mảnh như tiếng ấm nước: *xì...* ~BAT-283@10:-3
+ can | COM.ha.noi | {COM} Ơ! Bông ơi! *Cái tai cậu nhỏ lại kìa!*
+ can | N260.ha.noi | "Thật á? Nhỏ thật á? *Cậu nói lại xem nào!*"
+ can | COM.nghi.noi | {COM} Tớ có nói gì về cái tai đâu. Tớ chỉ nói... *tớ thích bức tranh*.
+ can | N260.long | Cái tai bên trái tớ nhỏ lại thật. Vừa đúng cái tai *nghe Cốm nói*. Tớ sờ lên. Nó ấm ấm. ~BAT-331@8:-5
+== XÌ
+# giai 47
+BBC-023 trung | &254(0>1)@0,-.2 | Hóa ra cách làm nhỏ lại nằm ở đấy. Khoe mình thì phình. *Khen người khác, khen thật lòng*, thì xẹp. Không phải khen lấy được đâu nhé. ~BAT-331@5:-5
+BBC-246 trung | N260.vui.noi@-.4*1.1 COM.vui@.8 | Tớ thử liền: "Cốm ơi, cậu là bạn tốt nhất quả đất, đẹp nhất, giỏi nhất, thơm nhất!" Không có gì xảy ra. Còn có tiếng *lạch cạch như kẹt máy*. ~BAT-048@11:-3
+ can | COM.nghi.noi | {COM} Nghe như *quảng cáo dầu gội* ấy.
+ can | N260.suy | Tớ phải nghĩ thật. Khen thật thì khó hơn khoe nhiều. Khoe thì cứ há mồm ra. Còn khen thì *phải nhìn người ta trước đã*. ~BAT-160@.3:-8
+ can | N260.long.noi | "Cốm này. Hôm trời mưa, cậu nhường ô cho tớ, rồi cậu bảo là *cậu thích ướt*. Tớ biết là cậu không thích." ~BAT-207@.3:-9
+ can | COM.khoc.noi | {COM} Sao cậu... *sao cậu biết*?
+BBC-246 trung! | BONG.vui@-.3 COM.long@.4 *129 | *Xììììì!* Trần nhà rộng ra. Cửa sổ rộng ra. Tớ rơi bịch xuống sàn, vừa khít trong cái áo mưa vàng của tớ. *Vừa khít là Bông.* ~BAT-283@.3:0 ~BAT-032@5:-2
+ can | COM.nghi.noi | {COM} Bông ơi, cậu vừa *hét vào tai bác xe ôm* đấy.
+BBC-245 rong | BONG.hao.Gọi_loa_tay@-.3 COM.vui@.4 BI.vui@1.0 | Tớ chạy ra phố, bắc loa tay: "Các bác ơi! Đừng khoe nữa! *Khen nhau đi! Khen thật vào!*" Cả phố nhìn nhau. Ngượng. Ngượng ơi là ngượng. ~BAT-207@11:-9
+ can | N117.nguong.noi | {TT} Khen á? Khen... *khen thì bắt đầu từ đâu hả cháu?*
+ can | BONG.vui.noi | "Bác bắt đầu bằng chữ *'tôi thấy'* ạ! Tôi thấy anh làm gì, tôi thấy chị thế nào. Thấy thật rồi hẵng nói!" ~BAT-331@6:-6
+ trung | N258.nguong@-.4 N259.nguong@.4 | Hai anh kia đứng đối mặt. Anh lợn cưới gãi đầu. Anh áo mới nhìn xuống đất. Mấy trăm năm nay, hai anh *chưa hỏi nhau được câu nào tử tế*. ~BAT-207@.3:-9
+ can | N259.nguong.noi | {RU} Này. Anh đi tìm con lợn từ sáng tới giờ... *anh ăn gì chưa?*
+ can | N258.khoc.noi | {DUY} Tôi... tôi thấy anh đứng đợi ở cửa cả ngày. *Chắc anh mỏi chân lắm.*
+ can | N259.khoc.noi | {RU} Mỏi thật. *Chưa ai hỏi tôi thế bao giờ.*
+BBC-245 rong! | N258.long.Ôm_nhau@-.35 N259.long.Ôm_nhau@.35 %36.vui@1.4*.7 | *Xìììììì!* Con lợn nhỏ lại, vừa một vòng tay. Tà áo ngắn lại, vừa một dáng người. Lối đi mở ra. Một cơn gió mát lùa qua phố. ~BAT-283@.3:0 ~BAT-222@6:-5
+BBC-057 trung | N75.nguong.noi@-.4 N76.nghi@.4 | Rồi lây ra cả phố. Bác Ba nói với bác Tư: "Bác đi lại nước cờ giúp tôi mãi, mà bác cứ giả vờ không biết." Bác Tư ho một tiếng. *Cái quạt xẹp lại, vừa tay.* ~BAT-283@13:-4
+ can | N76.nguong.noi | {TT} Tôi có giả vờ đâu. *Tôi không biết thật.*
+BBC-206 trung | N40.nguong.noi@-.35 N22.nghi@.35 | Bác xe ôm nói với bác bán phở: "Hôm vợ tôi ốm, anh để phần nước dùng, không lấy tiền. Anh bảo là *nấu thừa*. Quán anh có thừa bao giờ đâu." Bát phở xì một hơi dài. ~BAT-283@15:-4
+ can | N22.nguong.noi | {TT} Thì... hôm ấy *tôi nấu hơi quá tay*.
+BBC-028 trung | N42.vui.noi@-.35 N105.long@.4 | Chị văn phòng cất điện thoại đi, nói với bà bán chè: "Bác ơi, sáng nào cháu cũng đi vội, mà bác vẫn *nhớ cháu ăn ít đường*." Cái điện thoại xì một tiếng, chui tọt vào túi. ~BAT-283@14:-4
+BBC-018 trung | ONG.nguong.noi@-.35 BA.nghi@.35 | Ông nội từ trong quả xoài chui ra. Ông bảo bà: "Ở trong ấy yên tĩnh lắm. Mà... *yên tĩnh quá thì tôi lại nhớ tiếng bà*." Quả xoài xẹp xuống còn vừa một đĩa. ~BAT-283@14:-4
+ can | BA.nguong.noi | {BA} Ông này. *Đi đổ rác đi.*
+ can | ONG.cuoi.noi | {ONG} Bà ấy vừa *khen tôi khỏe* đấy.
+BBC-129 trung | N124.long@-.2 N117.vui.noi@.45 | Bác tổ trưởng vỗ vào cột đèn giao thông: "Mưa bão chú cũng đứng đấy, bốn mùa, *chưa nghỉ buổi nào*." Cái đèn đỏ lên một cái. Đỏ vì ngượng. Rồi nhỏ lại. ~BAT-283@13:-4
+ can | N124.nguong.noi | {MA} Bác... bác *đi đi*. Đèn xanh rồi đấy.
+BBC-001 trung | THAY.nguong.noi@-.35 TEO.ha@.35 | Thầy Nghiêm đứng trước lớp rất lâu. Rồi thầy nói với Tèo: "Bài này em làm sai. Nhưng em là đứa duy nhất *lau bảng mà không đợi thầy nhắc*." ~BAT-207@.3:-9
+ can | TEO.khoc.noi | {TEO} Thầy ơi... giày em *nhỏ lại rồi*. Mà mắt em thì *to ra*.
+# ket
+BBC-014 trung | BO.nguong.noi@-.3 BONG.vui@.35 | Tối, bố ngồi xuống cạnh tớ. Bố bảo bố xin lỗi, vì bố nhớ nhầm là hạng nhất. Tớ bảo tớ hạng nhì. Bố gật đầu. Rồi bố không khoe với ai cả. Bố chỉ *nói với tớ thôi*. ~BAT-207@.3:-9
+ can | BO.long.noi | {BO} Bố thích cái lúc con vẽ hỏng, con vò tờ giấy, rồi con *vuốt nó ra vẽ tiếp*.
+ can | BONG.khoc | Tớ không phồng lên tí nào. Nhưng trong ngực tớ thì có cái gì đấy... *ấm và to lắm*. Cái ấy thì cứ để nó to, chẳng chật nhà ai. ~BAT-331@11:-5
+ can | BONG.vui.noi | "Bố ơi. Bố rót trà cho chú kia, bố *lấy cái chén mẻ về phần bố*. Con nhìn thấy đấy." Bố quay mặt đi, bảo bụi bay vào mắt. ~BAT-207@.3:-9
+BBC-057 trung | N259.vui@-.4 N258.vui@.3 %36.vui@1.1*.8 | Hai anh truyện cười về lại quyển sách cũ. Nhưng anh lợn cưới cho anh áo mới mượn con lợn đi dạo. Anh áo mới cho anh lợn cưới *mượn cái áo đi ăn cưới*. ~BAT-044@14:-6
+ can | N259.vui.noi | {RU} Bác ơi, bác có thấy *bạn tôi* chạy qua đây không?
+BBC-018 can | BONG.long.noi | Tớ học được một điều. Thứ quý thì không cần to. Nó chỉ cần *có người nhìn thấy*. Và muốn được nhìn thấy, thì mình cứ nhìn người khác trước đi. ~BAT-331@11:-6
+# lat
+BBC-014 trung | BI.hao.Đi_rón_rén@-.3 BONG.nghi@.4 | Tưởng thế là hết. Tối ấy Bi đi rón rén vào bếp. Nó cầm cái bánh flan cuối cùng, bé bằng nắm tay. Nó nhìn trước nhìn sau. Rồi nó *hắng giọng*. ~BAT-061@.3:-8
+ can | BI.hao.noi | {BI} Bánh của em *ngon nhất nhà* nhé! Mềm nhé! Của em nhé!
+BBC-015 trung! | BI.cuoi@-.7 =414@.4,.0*2.6 BONG.ha@1.4 *129 | *Phụt! Phụt! Phụt!* Nó ôm cái bánh to bằng cái giường, cười tít mắt. Đấy. Trong nhà này có một đứa *hiểu luật nhanh nhất*. ~BAT-282@.3:0 ~BAT-282@1.4:0 ~BAT-282@2.6:0
+# chao
+BBC-023 can | BONG.cuoi.nghieng | Còn bạn, nếu khoe gì cũng to gấp đôi, thì *hôm nay bạn sẽ khoe món gì*? Nhớ chọn món ăn được nhé!
+ trung | BONG.cuoi.vay@-.3 | [[ket:XEM TIẾP PHIM NÀY NHA!]] Đăng ký cho Bông nhé, Bông không khoe đâu, Bông chỉ *nói nhỏ thế thôi*. Bông chào bạn! +7s
