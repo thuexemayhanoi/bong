@@ -8,7 +8,7 @@ bia: BỐ ĐI/HỌC PHÉP
 bia_kieu: vat
 bia_lech: -.19
 bia_gan: 1.02,.6,.6
-bia_canh: 1
+bia_canh: 27
 bia_luc: .5
 tieude: Giấy Báo Học Phép Gửi Nhầm Cho Bố | Phim Hoạt Hình 3D Bông Đại Tỷ
 mota: Bông đợi giấy báo học phép ba tháng trời. Giấy tới, mà bố lại là người cầm lên đọc. Thế là bố phải đi học: ngồi bàn trẻ con, đầu gối chạm cằm, bị ba điểm, còn Bông phải ký sổ liên lạc cho bố. Rồi Bông ghen, Bông giấu tờ giấy ấy đi. Chuyện thật: cụ Kimani Maruge người Kenya vào lớp Một ngày 12 tháng 1 năm 2004, lúc 84 tuổi (Guinness World Records).
@@ -24,6 +24,7 @@ BBC-323 rong | =896@.45,.0*1.1^tinh BONG:180.nghi@-.4 | Đây là lớp phép. �
 BBC-018 trung | %49.vui@.35*1.1 BONG:180.vui@-.45 | [[tuong:Nếu giấy báo học phép tới, mà bố lại là người cầm lên]] Chuyện là thế này. Tớ học ké ở lớp phép ba tháng rồi, tớ chờ giấy báo chính thức. Sáng hôm ấy có tiếng gõ cửa. *Tờ giấy nó tự gõ.* Bác Cào Cào đưa thư đứng đằng sau. ~BAT-350@13:-3
 BBC-014 trung | BO.vui@.35 BONG:180.ha@-.4 =894@.0,.4*.7^tinh | Tớ đang đánh răng. Tớ hét: "Của con đấy!" Mà bố đứng gần cửa hơn. Bố cầm lên, bố bảo để bố đọc hộ cho. *Bố vừa đọc tới chữ "Mời" thì tờ giấy sáng lóe lên.* ~BAT-331@11:-3
  can | BO.ha.noi | {BO} "Mời... *mời người đang cầm giấy này* đi học phép. Bảy giờ. Không đi muộn." Ơ?
+ can | BONG:180.gian.noi | "Con đợi ba tháng! *Con đánh răng có hai phút!*"
 BBC-057 trung | BONG:180.ha@-.35 %49.nghi@.4*1.1 | Tớ chạy theo bác Cào Cào. Tớ bảo bác ơi bác đưa nhầm người. Bác lật đi lật lại cái túi thư. Bác nhìn trời, bác nhìn đất, bác nhìn cái giày của bác. *Bác nhảy một cái, bác đi luôn.* ~BAT-342@11:-8
 BBC-323 trung | N340.nghi@.35*1.1 BONG:180.meu@-.4 | Tớ chạy đi kiện Cụ Cóc. Tớ bảo gửi nhầm rồi ạ. Cụ lật sổ ra xem, cụ đẩy kính lên, cụ đẩy kính xuống. *Cụ bảo: "Ai cầm giấy báo thì người ấy phải đi học. Sổ ghi thế."* ~BAT-332@13:-6
  can | BONG:180.meu.noi | "Nhưng bố cháu *ba mươi sáu tuổi* rồi ạ!"
@@ -34,9 +35,13 @@ BBC-016 trung | DUY.vui.noi@.35 | [[so:84 tuổi vào lớp Một/Cụ Kimani Ma
 BBC-018 trung | BONG:180.nghi@-.4 =895@.45,.0*1.1^tinh | [[luat:Ai cầm giấy báo thì phải đi học/Học trò nào cũng phải có phụ huynh ký sổ/Quên mất mình từng mong gì thì phép tắt]] Đây là sổ liên lạc của bố. Chỗ ghi tên học sinh là Bố. Chỗ ghi phụ huynh thì để trống. *Bố nhìn tớ. Bố chìa cái bút ra.* ~BAT-191@13:-7
 == TRÒ BỐ
 # rac 36
+BBC-015 trung | ME.vui@.35 BO.nghi@-.35 =898@.0,.4*.8^tinh | Tối trước ngày đi học, bố bảo bố chẳng quan tâm. Bố bảo người lớn ai lại đi học phép. Mười giờ đêm, mẹ thấy đèn bếp sáng. *Bố đang gọt mười hai cây bút chì, cây nào cũng nhọn hoắt.* ~BAT-207@.3:-7
+ can | BO.nguong.noi | {BO} Anh... *anh gọt để đi làm ấy mà*.
 BBC-015 trung | BO:188.nguong@.35 BONG.nghi@-.35 =898@.0,.4*.8^tinh | Buổi học đầu tiên, tớ mặc áo vest, tớ đeo thẻ phụ huynh, tớ đưa bố đi học. Bố mặc cái áo the mượn của Bi, chật căng, hở cả rốn. Bố đeo cặp hình con mèo. *Tới cổng đình, bố níu tay tớ.* ~BAT-222@.3:-9
  can | BO:188.meu.noi | {BO} Con ơi... *con đón bố đúng giờ nhé*.
  can | BONG.vui.noi | "Bố vào đi. *Có gì thì bố thưa cô... thưa cụ nhé.*"
+BBC-325 trung | BO:188.nguong@.35 COM.vui@-.4 | Bố đứng ở cổng, bố chào các bạn học. Bố chìa danh thiếp ra. Cốm cầm lên đọc: "Trưởng nhóm Tổ Đếm Số." Cốm chìa lại cho bố cái nhãn vở. *Trên nhãn vở ghi: "Cốm, tổ trưởng tổ một."* ~BAT-222@.3:-9
+ can | COM.nghi.noi | {COM} Bác ngồi *tổ của cháu* nhé. Tổ cháu trực nhật hôm nay.
 BBC-323 trung | N340.nghi@.35*1.1 BO:188.nguong@-.4 | Bố chui mãi mới vào được chỗ ngồi. Đầu gối bố đội cả cái bàn lên. Cụ Cóc bảo trò Bố đi xuống cuối lớp, vì các bạn đằng sau không nhìn thấy bảng. *Bố xuống cuối lớp. Các bạn đằng sau vẫn không nhìn thấy bảng, vì bố hay giơ tay.* ~BAT-222@.3:-9
 BBC-323 rong! | BO:188.hao@.35 BONG:180.ha@-.45 *177@.35,-.5 | Bài một: thắp đèn. Bi thắp cái được ngay. Tới lượt bố. Bố xắn tay áo, bố hô rõ to. Phép bắn ra tám hướng. *Đèn không sáng. Nhưng râu của Cụ Cóc thì sáng.* ~BAT-331@11:-3 ~BAT-333@14:-7
  can | N340.nghi.noi | {COC} Ta *làm gì có râu*.
@@ -46,10 +51,14 @@ BBC-323 trung | BO:188.vui@.35 BI:181.vui@-.35 | Bố ngồi cạnh Bi. Bố h�
  can | BI:181.meu.noi | {BI} Thưa cụ, *tại bố con trước* ạ!
 BBC-324 trung | BO:188.vui@.35 TEO.vui@-.35 | Giờ ra chơi, bố chơi bắn bi với bọn tớ. Bố ăn được mười hai viên. Bố bảo hồi trước bố vô địch cả xóm. Trống vào lớp rồi mà bố còn gỡ. *Cụ Cóc phải ra tận nơi, véo tai bố dắt vào.* ~BAT-222@.3:-9
  can | TEO.nghi.noi | {TEO} Bố cậu *ăn gian* đấy. Mà ăn gian giỏi thật.
+ can | BO:188.vui.noi | {BO} Một chầu nữa thôi mà cụ! *Em đang thắng!*
+BBC-323 trung | N340.nghi@.35*1.1 BO:188.vui@-.4 | Bài hai là bài xin phép. Bố đứng trước cái ấm trà, bố hỏi: "Ấm ơi, tôi rót được chưa?" Rồi bố đợi. Cả lớp sốt ruột. Bố vẫn đợi. *Cái ấm tự nghiêng vòi, rót đúng một chén, không rớt giọt nào.* ~BAT-335@13:-5
+ can | BI:181.ha.noi | {BI} Ơ, *bố làm được bài khó nhất* kìa!
 BBC-323 trung | N340.nghi@.35*1.1 BO:188.nguong@-.4 =897@-1.05,-.1*.9^tinh | Bài kiểm tra đầu tiên, bố được ba điểm. Lời phê của Cụ Cóc: "Trò Bố thông minh, nhưng *hay kể chuyện hồi trước*." Bố xin cụ cho gỡ điểm. Bố hỏi có cần rửa chén hộ cụ không. ~BAT-191@8:-6
 BBC-014 rong | &320(0>1)@0,-.2 | Tối ấy bố đứng trước mặt tớ rất lâu. Bố giấu tay sau lưng. Bố bảo: "Con ơi, hôm nay con có vui không?" Tớ biết ngay là có chuyện. *Bố rút sổ liên lạc ra. Tớ ký.* ~BAT-207@.3:-7
  can | BONG.nghi.noi | "Ba điểm. *Mấy đứa khác được mấy điểm hả bố?*"
  can | BO.nguong.noi | {BO} Bạn Bi được chín... Nhưng mà *bài khó lắm con ạ, ai cũng kêu*!
+ can | BONG.nghi.noi | "Lần sau bố *ngồi học trước tám giờ*. Con kiểm tra đấy."
 BBC-015 trung | ME.vui@.35 BO.nguong@-.35 | Mẹ thì cười suốt bữa cơm. Mẹ hỏi: "Thế hôm nay ở lớp con ăn hết suất không?" Bố bảo hết ạ. *Bố còn khoe được phiếu bé ngoan, bố dán lên tủ lạnh, đè lên giấy khen của tớ.* ~BAT-222@.3:-9
 == CẢ CƠ QUAN XIN NHẬP HỌC
 # rac 38
@@ -59,6 +68,11 @@ BBC-070 trung | BO:188.vui@-.4 N72.nghi@.35 | Bố đi làm mà vẫn mặc áo 
 BBC-323 rong | N72.vui@-.6 BO:188.vui@-.1 N117.vui@.4 N22.vui@.9 | Tuần sau lớp phép có thêm bốn mươi học trò. Sếp ngồi cạnh bố. Bác tổ trưởng ngồi bàn đầu để tiện nhắc bài. Bác bán phở mang theo hộp cơm, *cả lớp quay xuống nhìn hộp cơm*. ~BAT-222@.3:-8
  can | N117.vui.noi | {TT} Thưa cụ! *Bạn Sếp chưa làm bài tập ạ!*
  can | N72.gian.noi | {CT} Tôi *để quên ở nhà*! Mẹ tôi... vợ tôi làm chứng!
+BBC-057 trung | N105.vui@-.35 N30.vui@.35 | Chú giao hàng học phép gọi gió, để đi cho nhanh. Bà bán chè học phép ướp lạnh. Hai người thực hành cùng một lúc. *Cả phố có một trận gió mát lịch sử, chè bay lên tận tầng ba.* ~BAT-342@9:-6
+ can | N105.ha.noi | {CO} Ai ở tầng ba *thì trả tiền chè nhé*!
+BBC-015 trung | ONG.vui@.35 BONG.vui@-.35 | Ông nội cũng đòi đi. Ông hỏi lớp có bạn nào biết đánh cờ không. Tớ phải làm phụ huynh của hai người. Sáng ra tớ chuẩn bị hai hộp cơm. *Ông chê hộp của bố to hơn.* ~BAT-222@.3:-9
+ can | ONG.nghi.noi | {ONG} Bố nó ngồi bàn đầu, *sao ông lại ngồi bàn cuối*?
+ can | BONG.vui.noi | "Tại ông *hay ngủ gật*, cụ xếp cho gần cái gối ạ."
 BBC-323 trung | N22.nguong@.35 N340.nghi@-.35*1.1 | Lớp toàn người lớn thì ồn khủng khiếp. Người thì xin ra ngoài nghe điện thoại. Người thì kể bệnh đau lưng. Cụ Cóc gõ gậy ba lần, không ai nghe. *Cụ dọa: "Ai còn nói, ta gọi con người ấy tới đây." Im phăng phắc.* ~BAT-332@12:-5
 BBC-070 rong | N171.nghi@.0 | Còn các cơ quan thì vắng tanh. Điện thoại reo không ai nhấc. Máy in tự in mấy tờ cho đỡ buồn. Phóng viên vào quay, chỉ gặp một chậu cây. *Chậu cây bảo sếp đi học rồi, mời để lại lời nhắn.* ~BAT-337@.3:-7
  can | N171.nghi.noi | {CO} Kính thưa quý vị, hôm nay cả thành phố xin nghỉ... *để đi thi học kỳ*.
@@ -68,6 +82,8 @@ BBC-348 rong | BONG.nghi@.0 | Rồi tới buổi họp phụ huynh ngược. Cá
  can | TEO.hao.noi | {TEO} Mẹ cháu ở nhà cũng hay *nói một đằng làm một nẻo* ạ. Tôi rất phiền lòng.
  can | COM.nghi.noi | {COM} Nhà tôi thì cháu xem điện thoại *quá nhiều*. Tôi đã cất đi rồi.
 # vd
+ can | BO:188.meu.noi | {BO} Con ơi... *về nhà rồi hẵng nói*...
+BBC-348 trung | DUY.vui@.35 TEO.vui@-.4 | Bọn tớ thống nhất nội quy mới cho bố mẹ. Không xem điện thoại lúc ăn. Không nói "đợi tí" rồi quên luôn. Tan làm phải về thẳng nhà. *Ba mươi ông bố bà mẹ ký cam kết, có người xin khất tới thứ hai.* ~BAT-191@10:-7
 BBC-348 trung | BONG.hao@.0 | Tới lượt tớ. Tớ đứng lên, tớ vuốt cái vest. Tớ bảo bố nhà tôi học thì chậm, nhưng được cái cháu ăn khỏe. *Ở cuối lớp, bố tớ thụt đầu xuống gầm bàn, mà cái bàn thì bé.* ~BAT-222@.3:-9
 BBC-323 trung | N340.vui@.35*1.1 DUY.nghi@-.4 | Duy hỏi Cụ Cóc: người lớn học phép thì có vào không ạ? Cụ nghĩ. Cụ bảo người lớn học chậm, tay thì cứng, mồm thì cãi. *"Nhưng mà lúc phép chạy được, thì họ reo to nhất lớp."* ~BAT-332@13:-7
 == TỜ GIẤY TRONG NGĂN TỦ
@@ -78,6 +94,7 @@ BBC-014 trung | BO.vui@.35 BONG.nghi@-.35 | Về nhà bố còn kể lại ba l�
 BBC-016 trung toi=.3 | BONG.gian@0 =894@.55,.0*.9^tinh | Tối ấy tớ không ngủ được. Giấy ấy đáng ra là của tớ. Chỗ ngồi ấy là của tớ. Tớ đợi ba tháng, bố có đợi ngày nào đâu. *Tớ lấy tờ giấy báo trong cặp của bố. Tớ cất vào ngăn tủ. Tớ khóa lại.* ~BAT-207@.3:-6
  can | MIT.nghi.noi | {MIT} Cậu làm thế thì *bố cậu sao*?
  can | BONG.nguong.noi | "Thì bố lại *đi làm bình thường* thôi. Bố có mất gì đâu."
+BBC-016 trung toi=.3 | BONG.nghi@0 | Nằm một lúc tớ lại nghĩ. Hay là mai tớ trả. Mà mai bố lại khoe. Thôi để tuần sau. *Tớ kéo chăn trùm kín đầu, để khỏi nhìn thấy cái ngăn tủ.* Nó cứ sáng lên, rồi tối đi, rồi sáng lên. ~BAT-331@15:-10
 BBC-015 trung | BO.chan@.35 BONG.nghi@-.35 | Sáng ra bố mặc áo sơ mi. Bố thắt cà vạt. Tớ hỏi bố không đi học à. Bố hỏi: "Học gì con?" Bố không nhớ. *Bố uống hết cốc cà phê, bố không khen nóng cũng không chê nguội.* ~BAT-337@11:-7
 BBC-323 trung toi=.2 | N340.nghi@.35*1.1 BI:181.nghi@-.4 =896@-1.1,-.2*.7 | Ở lớp phép, cái bàn thấp nhất để trống. Cụ Cóc điểm danh. Tới tên trò Bố, không ai thưa. Bi giơ tay, Bi thưa hộ: "Dạ, bố con quên rồi ạ." *Cụ Cóc để nguyên cái tên, cụ không gạch.* ~BAT-103@.3:-9
 BBC-014 trung | BO.chan@.0 | Bố đi làm về, bố ngồi xuống ghế. Mọi hôm bố kể chuyện cơ quan, chuyện nào cũng dở, mà bố cười to nhất. Hôm nay bố không kể. *Cái ghim giấy trong túi áo bố rơi ra. Bố nhìn nó, bố không biết nó để làm gì.* ~BAT-207@.3:-7
@@ -86,6 +103,9 @@ BBC-014 trung | BO.chan@.0 | Bố đi làm về, bố ngồi xuống ghế. Mọ
 # buon
  can | ME.nghi.noi | {ME} Bông này. Bố con dạo này *có chuyện gì* phải không?
  can | BONG.nguong.noi | "Dạ... *con không biết* ạ."
+BBC-057 trung | N117.nghi@-.35 N22.nghi@.35 | Cả phố cũng lạ đi. Thiếu trò Bố, lớp phép vắng tiếng reo. Người ta tới lớp thưa dần. Sếp quay về họp. Bác tổ trưởng lại bật loa. *Hóa ra hôm nào cả lớp cũng chờ xem bố tớ nghĩ ra trò gì.* ~BAT-337@13:-8
+BBC-015 trung | BONG.nghi@-.35 BO.chan@.35 | Tớ thử. Tớ rót trà vào chén, tớ đẩy cái ấm lại gần bố. Bố cầm luôn cái ấm, bố rót. Cái ấm nghiêng vòi chờ câu hỏi, mà không có câu hỏi nào. *Trà rớt ra bàn. Bố lau, bố không cười.* ~BAT-207@.3:-7
+ can | BO.chan.noi | {BO} Trà... *thì là trà thôi* con.
 BBC-016 trung toi=.35 | BONG:063.nguong@-.3 =894@.45,.0*1.0^tinh | Tớ mở ngăn tủ. Tờ giấy đã xám lại. Con dấu sáp nứt ra làm đôi. Tớ soi lên đèn. Ở góc có một dòng ngày tháng rất mờ mà tớ chưa để ý. *Nó không phải năm nay.* ~BAT-103@.3:-9
 BBC-016 trung toi=.35 | BONG:063.ha@0 | Tớ nhẩm tính. Tớ tính lại lần nữa, bằng ngón tay. *Tờ giấy này viết từ hai mươi sáu năm trước.* ~BAT-207@.3:-7
  can | BONG:063.khoc.noi | "Hai mươi sáu năm trước... *bố tớ mười tuổi*."
@@ -100,6 +120,7 @@ BBC-324 trung toi=.2 | %49.nguong@.35*1.1 BONG:063.nghi@-.45 | Bác Cào Cào đ
 # giai 47
  can | BONG:063.ha.noi | "Thế là... thư này đi *hai mươi sáu năm* mới tới nhà cháu?"
 BBC-349 rong | BONG:063.nghi@-.6 | Cụ Cóc gõ gậy một cái. Sân đình mở ra một căn phòng. Phòng nhỏ, tường xanh, trên tường có tờ lịch ngày mười hai. Có một cậu bé ngồi bên cửa sổ. *Cậu ấy có cái mũi giống tớ.* ~BAT-331@.3:-4
+ can | BONG:063.meu.noi | "Bạn ơi... *bạn đợi ai* đấy?"
 BBC-349 trung | BONG:063.nghi@-.6 | Trên bàn cậu có cái cặp hình con mèo. Có quyển vở vẽ đầy những cái đèn. Có một cái ghim giấy, bẻ thành hình người đang cúi chào. *Cậu bé dạy cái ghim giấy chào tớ.* ~BAT-331@9:-8
 BBC-349 trung | BONG:063.khoc@-.6 | Cậu bé viết đi viết lại một câu lên giấy nháp: "Thưa cụ, cháu xin học phép ạ." Tối nào cậu cũng ngồi đợi. Mẹ gọi đi ngủ, cậu bảo năm phút nữa. *Cậu đợi hết mùa hè năm ấy. Rồi cậu lớn, rồi cậu quên.* ~BAT-103@.3:-9
  can | BONG:063.khoc.noi | "Hóa ra không phải *gửi nhầm*. Là gửi muộn."
@@ -109,6 +130,7 @@ BBC-014 rong! | BO:188.ha@.3 BONG:063.vui@-.4 =894@.0,.3*.8^tinh *134@0,-.5 | B�
  can | BO:188.khoc.noi | {BO} Nó tới rồi! *Mẹ ơi, thư tới rồi!* Con đỗ rồi mẹ ơi!
  can | BONG:063.khoc.noi | "Bố ơi, con giấu của bố. *Con ghen với bố.*"
  can | BO:188.vui.noi | {BO} Bố biết mà. *Hồi bé bố cũng giấu thư của chú con.* Lại đây.
+BBC-014 trung | BI:181.vui@-.35 BO:188.vui@.35 | Cái ghim giấy trên bàn đứng dậy cúi chào. Bi lon ton chạy ra, mặc ngược áo ngủ. Bi hỏi bố nhớ ra Cụ Cóc chưa. Bố bế Bi lên quay ba vòng. *Bố vẽ luôn Cụ Cóc lên bụng Bi.* ~BAT-222@.3:-8
 BBC-019 trung toi=.2 | BA.khoc@-.35 BO:188.vui@.35 | Bà nội từ phòng bên đi ra. Bà nhìn tờ giấy. Bà ôm lấy cái đầu của bố, dù bố cao hơn bà một cái rưỡi. *Bà bảo: "Cái thằng này. Hồi ấy mẹ thức đợi cùng, con có biết đâu."* ~BAT-103@.3:-9
 # ket
  can | BO:188.nguong.noi | {BO} Mẹ... *mẹ thức* ạ?
@@ -116,9 +138,12 @@ BBC-019 trung toi=.2 | BA.khoc@-.35 BO:188.vui@.35 | Bà nội từ phòng bên 
 BBC-323 rong | =896@.5,.0*1.0^tinh BONG:180.vui@-.1 BI:181.vui@-.7 %49.vui@.95*.9 | Hôm sau bác Cào Cào gõ cửa nhà tớ lần nữa. Lần này bác tới đúng giờ. Giấy đề rõ ràng: "Gửi Bông." *Bác xin tớ ký nhận, bác bảo để bác khỏi ngủ quên.* ~BAT-350@.3:-4
  can | BONG:180.vui.noi | "Bố ơi! *Con ngồi cạnh bố nhé!* Mà bố đừng chuyền giấy cho con đấy!"
 BBC-323 trung | BO:188.vui@.35 BONG:180.vui@-.35 *164@.0,-.5 | Hai bố con cùng thắp một ngọn đèn. Phép của bố vẫn bắn lệch. Phép của tớ thì hay vội. Chập vào nhau thì lại vừa. *Đèn sáng đúng một tiếng "tách", rất tròn.* ~BAT-331@14:-4
+ can | BO:188.vui.noi | {BO} Tại con vội. *Tại bố lệch.* Thế mà vừa khít, con nhỉ!
 BBC-324 rong | N72.vui@-.5 N117.vui@.0 BO:188.vui@.45 BONG:180.vui@.9 | Cuối khóa, lớp phép làm lễ ở sân đình. Sếp thắp được một ngọn nến. Bác tổ trưởng làm cho cái loa hót như chim. Người lớn nào cũng reo, reo to thật. *Bọn trẻ con ngồi dưới vỗ tay, có đứa lau nước mắt.* ~BAT-351@11:-6
 BBC-018 trung | BONG.vui@0 | Người lớn cũng từng là đứa ngồi đợi thư. Có lá tới sớm, có lá tới muộn, có lá đi lạc hai mươi sáu năm. *Nhưng mà thư đã tới thì tuổi nào mở cũng được.* ~BAT-222@.3:-9
 # lat
+ can | BONG:180.vui.noi | "Bác ơi, bác *đừng ngủ quên trong bông lúa* nữa nhé!"
+BBC-323 trung | BO:188.vui@.35 %49.vui@-.4*1.1 | Bố xin Cụ Cóc cho bác Cào Cào học cùng. Bác học môn xem bản đồ. Ngày đầu tiên bác tới lớp muộn. *Muộn có hai tiếng thôi, cả lớp vỗ tay khen bác tiến bộ.* ~BAT-222@.3:-9
 BBC-015 trung | ME.vui@.35 BO:188.nguong@-.35 | Giờ nhà tớ có ba người đi học phép. Tối nào cũng ba quyển sổ liên lạc xếp hàng trên bàn. Mẹ ký mỏi cả tay. *Mẹ bảo mẹ chỉ mong có một buổi tối yên tĩnh.* ~BAT-191@8:-7
 BBC-015 trung! | ME.ha@.0 =894@.6,.1*1.0^tinh | *Cộc cộc cộc.* Lại có giấy báo tự gõ cửa. Mẹ cầm lên. Cả nhà nín thở. Mẹ đọc: "Kính gửi mẹ Bông. *Mời về làm hiệu trưởng.*" ~BAT-350@.2:-2 !!HIỆU TRƯỞNG?
  can | ME.vui.noi | {ME} Môn đầu tiên: *phép rửa bát*. Cả ba trò lên bảng!
