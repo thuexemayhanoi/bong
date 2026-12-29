@@ -231,6 +231,7 @@ Mỗi thư mục `dai-xxx/` cũng có kịch bản, phụ đề, ảnh bìa, SEO
 | [64](dai-064/) | Ngõ Nhà Bông Trôi Khỏi Bản Đồ · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:27 | ✓ |
 | [65](dai-065/) | Mọi Thứ Từng Mất Bỗng Bay Về · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:24 | ✓ |
 | [66](dai-066/) | Mèo Mướp Trúng Cử Tổ Trưởng Khu Phố · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:19 | ✓ |
+| [67](dai-067/) | Nếu Đổi Mũi Với Con Chó? · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
 | [68](dai-068/) | Đàn Gà Bà Ngoại Đình Công · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:35 | ✓ |
 | [69](dai-069/) | Nếu Kiến Được Đi Bỏ Phiếu · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:23 | ✓ |
 | [70](dai-070/) | Nếu Phải Trả Công Cho Ong · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:22 | ✓ |
@@ -248,7 +249,7 @@ Mỗi thư mục `dai-xxx/` cũng có kịch bản, phụ đề, ảnh bìa, SEO
 | [88](dai-088/) | Nếu Mỗi Lời Hứa Hão Đẩy Mặt Trăng Lùi Xa · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:16 | ✓ |
 | [89](dai-089/) | Nếu Sao Thổ Thả Được Vào Bồn Tắm? · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:29 | ✓ |
 | [90](dai-090/) | Nếu Một Thìa Đường Nặng Một Tỷ Tấn? · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:45 | ✓ |
-| [91](dai-091/) | Nếu Cả Nhà Sống Theo Giờ Sao Hỏa? · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
+| [91](dai-091/) | Nếu Cả Nhà Sống Theo Giờ Sao Hỏa? · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:21 | ✓ |
 | [92](dai-092/) | Nếu Giọt Nước Chỉ Ở Trên Trời Chín Ngày? · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
 | [96](dai-096/) | Nếu Khách Sao Xa Xuống Ăn Cỗ Làng? · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
 | [97](dai-097/) | Thư Hỏi Ý Kiến Từ Chính Mình Năm 2046 · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:15 | ✓ |
