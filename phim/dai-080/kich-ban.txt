@@ -1,0 +1,149 @@
+tap: 1080
+khung: ngang
+phim: 80
+ten: Mất bò mới mọc chuồng
+nhom: Cổ tích bị lỗi
+do: BONG=159
+bia: MẤT RỒI/MỚI CÓ
+bia_kieu: vat
+bia_lech: -.14
+bia_gan: 1.02,.6,.6
+bia_canh: 106
+bia_luc: .5
+tieude: Mất Bò Mới Mọc Chuồng | Phim Hoạt Hình 3D Bông Đại Tỷ
+mota: Ở phố Bông, cứ mất cái gì xong thì cái để giữ nó mới mọc ra. Mất xe đạp thì trời rơi xuống ổ khóa, mất vở thì mọc ra cặp ba lớp khóa. Cả phố rủ nhau đi làm mất đồ để lấy chuồng, hàng rào mọc kín thành mê cung. Bông giả vờ làm mất ông nội để ông được bảo vệ, và ông bị nhốt vào lồng. Gợi từ câu tục ngữ Mất bò mới lo làm chuồng. Số liệu: hàng rào ngăn chó dingo ở Úc dài 5.614 km (Australian Geographic).
+tukhoa: mất bò mới lo làm chuồng, tục ngữ, ông nội, hàng rào, mê cung, lòng tin, hài hước, phim hoạt hình 3D
+ghim: Bạn từng mất món gì rồi mới tiếc? Kể ở đây, biết đâu mọc ra cái chuồng cho nó 🐮
+# mo
+BBC-057 trung | =056@.4,.0*1.2^tinh BONG.vui@-.4 | Tớ dựng cái xe đạp trước cửa hàng. Tớ vào mua một cái bánh rán. Một cái thôi. Tớ quay ra. *Mười bảy giây.* ~BAT-222@.3:-9
+BBC-057 trung | BONG.ha@0 | Xe mất. ~BAT-066@.2:-6 +.8s
+BBC-057 trung! | =729@.35,.0*1.2^tinh BONG.ha@-.65 | *Bịch!* Từ trên trời rơi xuống một cái ổ khóa. To bằng cái xe. Thép hai lớp, chống cưa, chống nước. Trên khóa có dòng chữ: "*Muộn ba ngày.*" ~BAT-032@.2:0 ~BAT-129@1:-5 !!BỊCH!
+ can | N269.vui.noi | {NHI} Dạ em xin lỗi, *đường đông quá ạ*! Xe đâu để em khóa?
+ can | BONG.gian.noi | "Mất rồi!"
+ can | N269.nguong.noi | {NHI} Thế ạ... Thế em *khóa tạm cái bánh rán* cho chị nhé?
+==! MẤT BÒ MỚI MỌC CHUỒNG
+# vd
+BBC-018 trung | BONG.vui.noi@-.5 %39.nghi@.45*1.5 | [[tuong:Nếu mất rồi thì cái để giữ nó mới mọc ra]] Các cụ có câu: *mất bò mới lo làm chuồng*. Tức là bò đi rồi mới cuống. Tớ nghe câu ấy từ bé. Tớ cười. Vì tớ nghĩ tớ làm gì có bò. ~BAT-087@.4:-7
+BBC-018 trung | DUY.vui.noi@.35 | [[so:5.614 km/Hàng rào ngăn chó dingo bắt cừu ở nước Úc/Nguồn: Australian Geographic]] Ở nước Úc, chó hoang bắt cừu mãi, người ta mới dựng một cái hàng rào. Dựng rồi nối, nối rồi dựng, bây giờ nó dài *hơn năm nghìn sáu trăm cây số*. ~BAT-087@.4:-7
+ can | TEO.ha.noi | {TEO} Thế ai *quên chìa khóa ở bên kia rào* thì sao?
+ can | DUY.nghi.noi | {DUY} Thì *đổi nghề*.
+BBC-254 trung | &259(0>1)@0,-.2 | [[luat:Mất thứ gì thì chuồng của thứ ấy mới mọc/Mọc muộn, nhưng mọc rất chắc/Chưa mất thì chưa mọc]] Luật ở phố tớ là thế này. Bạn thấy nó vô lý không? Tớ cũng thấy thế. *Cho tới lúc tớ đếm lại cái năm ngoái của tớ.* ~BAT-087@.4:-7
+== CHUỒNG ĐẾN MUỘN
+# rac 36
+BBC-019 trung | ONG.vui.noi@.35 BONG.hao@-.35 | Chuyện bắt đầu từ ông nội. Ông vừa nhặt hộ tớ cái ô thứ tư trong tháng. Ông bảo: "Mày thì mất bò mới lo làm chuồng." Tớ đang dỗi. Tớ đáp lại *một câu rất ngu*. ~BAT-222@.3:-9
+ can | BONG.hao.noi | "Ông ơi, giá mà *chuồng nó tự mọc* thì cháu khỏi phải lo!"
+BBC-019 trung | =846@.0,.3*1.2^tinh | Cái nơ của tớ, đang để trên bàn, lóe lên một phát. ~BAT-331@.3:-5 +.6s
+BBC-254 trung | N54.ha@-.45 N268.vui.noi@.4 | Nạn nhân đầu tiên là bác nông dân ngoại thành. Sáng ra, bác mất con bò. Bác chưa kịp khóc thì *phập phập phập*, một cái chuồng mọc lên. Mái lá mới tinh, cột gỗ lim, máng cỏ tự rửa. ~BAT-288@7:-3 ~BAT-289@4:-7 !!CHUỒNG ĐÂY!
+ can | N268.vui.noi | {COC} Chuồng đây! Chuồng tới rồi! *Bò đâu, bò đâu?*
+ can | N54.meu.noi | {TT} Mất rồi. *Mất từ lúc nửa đêm.*
+ can | N268.nguong.noi | {COC} Ơ. Thế... *thế tôi đứng đây làm gì*?
+BBC-254 trung | N268.chan@.0 | Cái chuồng ngồi phịch xuống, thở dài. Nó đợi. Từ hôm ấy, ngày nào nó cũng *thay một lượt cỏ mới*, phòng khi bò về muộn. ~BAT-182@.3:-6
+BBC-057 trung | %39.vui@0*2.0 | Còn con bò thì có mất đâu. Nó đi dạo. Nó đi vào thành phố, cổ đeo cái biển "Đi lạc". Nó ăn một chậu hoa. *Nó thấy thành phố cũng được.* ~BAT-289@.3:-5
+BBC-014 trung | BO.ha@-.35 ME.gian@.4 | Rồi tới nhà tớ. Bố mất ví, một tiếng sau bố mọc ra cái ví mới có *dây xích nối vào thắt lưng*. Trong ví không có đồng nào. Mẹ nhìn cái dây xích, mẹ bảo: "Giờ thì mất cả bố lẫn ví." ~BAT-141@7:-6
+ can | BI.vui.noi | {BI} Chị ơi, em gãy cái răng! *Sao không mọc ra hàm răng sắt ạ?*
+BBC-015 trung | ME.nghi@.0 | Mẹ để quên nồi cá, cháy đen. Cháy xong thì trên trần mới mọc ra cái chuông báo cháy. Nó kêu to tới mức ba nhà bên cạnh *cùng tắt bếp, cùng chạy ra đường*. ~BAT-165@.3:-7 ~BAT-058@6:-6
+BBC-030 trung | COM.meu@-.35 =728@.4,.0*1.0^tinh | Cốm đánh rơi điện thoại xuống hồ vịt. *Tõm.* Vớt lên thì nó đã đi. Lúc ấy cái bao chống nước mới mọc ra. Chống nước, chống sốc, chống cả *vịt mổ*. ~BAT-138@2:-4 ~BAT-082@12:-5
+ can | COM.meu.noi | {COM} Bao đẹp quá... *mà chẳng có gì để bao*.
+BBC-019 trung | BA.ha@-.35 ONG.nghi@.35 | Bà nội đánh rơi cái kim khâu. Mọc ra một cục nam châm cao hai mét. *Keng.* Cái kim về thật. Kèm theo là xoong, nồi, chảo, chìa khóa, *và cái kính của ông, trong lúc ông vẫn đang đeo*. ~BAT-035@7:-3 ~BAT-033@8:-5
+ can | ONG.ha.noi | {ONG} Bà nó ơi! *Tôi đang đi về phía bà mà tôi có bước đâu!*
+BBC-001 trung | TEO.hao@-.55 =713@.1,-.2*.55 THAY.nghi@.65 | Tèo mất vở bài tập, mọc ra cái cặp ba lớp khóa, mở bằng vân tay. Tèo khoe cả lớp. Thầy hỏi vở đâu. Tèo mở khóa một, mở khóa hai, mở khóa ba. Tèo *giơ cái cặp rỗng cho thầy xem*. ~BAT-048@7:-6 ~BAT-048@8.4:-6 ~BAT-048@9.8:-6
+ can | TEO.vui.noi | {TEO} Thưa thầy, vở thì mất rồi. *Nhưng từ nay thầy yên tâm ạ!*
+ can | THAY.nghi.noi | {CT} Tôi thì tôi *mất kiên nhẫn*. Để xem mọc ra cái gì.
+BBC-001 trung | THAY.nguong@-.3 =254@.6,-.1*.9^tinh | *Phập.* Bên cạnh bàn thầy mọc lên một cái ghế nghỉ, êm ơi là êm. Thầy đứng nhìn nó một lúc. Thầy nhìn đồng hồ. Rồi thầy bảo cả lớp *tự đọc trang bốn mươi hai*. ~BAT-288@.2:-3
+== CẢ PHỐ ĐI LÀM MẤT ĐỒ
+# rac 38
+BBC-057 trung | N43.hao@0 =056@.7,-.2*.9 | Mọi người bắt đầu để ý: chuồng thì xịn hơn bò. Anh sinh viên là người nghĩ ra đầu tiên. Anh lấy một đồng xu năm nghìn, *ném qua vai*, rồi kêu thật to: "Ôi mất rồi!" ~BAT-056@7:-4
+BBC-057 trung! | N43.vui.nhao@-.5 N252.nghi@.4*1.1 | *Phập!* Một cái két sắt mọc lên, đội vương miện, cao bằng đầu người. Anh ôm chầm lấy nó. Năm nghìn đổi một cái két. *Anh mang bán ngay trong buổi sáng.* ~BAT-288@.2:-3 ~BAT-065@8:-6
+BBC-174 rong | N99.vui@.5 N105.hao@-.7 | Thế là cả phố rủ nhau đi làm mất. Bác bán phở làm mất một cái thìa, được cái tủ bát. Bà bán chè làm mất cái ô, được hẳn *một gara để ô*. Có người làm mất đôi tất, được cái nhà. ~BAT-219@.3:-7 ~BAT-288@8:-5
+ can | N22.vui.noi | {BO} Ai nhặt được cái thìa thì *đừng có trả tôi nhé*!
+BBC-018 trung | BO.hao.noi@-.35 ME.nghi@.4 | Bố tớ tính rất kỹ. Bố bảo mẹ: "Mình làm mất cái xe máy cũ, mình được cái ga-ra mới." Mẹ chưa kịp nói gì thì bố đã làm mất rồi. Nhà tớ *có ga-ra*. ~BAT-288@11:-4
+ can | ME.nghi.noi | {ME} Ừ. Đẹp. *Thế mai anh lái cái ga-ra đi làm nhé.*
+BBC-168 trung | N117.hao@-.35 N182.nghi@.4 | Ở phường, bác tổ trưởng lỡ làm mất con dấu nửa tiếng. Tìm thấy rồi thì con dấu đã có *hai vệ sĩ, một thư ký riêng*, muốn đóng dấu là phải hẹn trước ba ngày. ~BAT-222@.3:-9
+BBC-023 trung | N270.meu.noi@0 | Khổ nhất là anh bán đồ phòng mất. Bán khóa, bán dây, bán còi. Cả phố chẳng ai mua nữa. Anh ngồi trước sạp, chống cằm. Rồi anh đổi biển: "*Nhận làm mất hộ. Có hóa đơn.*" ~BAT-207@.3:-9
+ can | N270.vui.noi | {DUY} Chị muốn mất cho ra cái tủ hay ra cái *biệt thự* ạ?
+BBC-057 trung | N117.nghi@0 =725@.7,.0*1.1 | Có điều, chuồng thì phải có rào. Mỗi cái chuồng mọc lên là kèm một vòng hàng rào. Nhà này một vòng. Nhà kia hai vòng. *Phập phập phập phập.* Cả ngày lẫn đêm. ~BAT-288@6:-4 ~BAT-288@8:-5
+ can | ME.gian.noi | {ME} Tôi phơi có cái chăn, quay đi quay lại *nó thành của ba nhà*!
+BBC-253 rong | N30.ha.noi@-.3 *132@.8,-.3 | Một tuần sau, phố tớ thành mê cung. Chú giao hàng vào từ sáng, tối chưa ra được. Chú nhắn tin cho khách: "Em *nhìn thấy nhà chị rồi*. Em nhìn thấy nó từ hôm qua." ~BAT-207@.3:-9
+ can | N105.nghi.noi | {CO} Cứ rẽ trái ba lần chú ạ! *Tôi cũng đang đi tìm nhà tôi đây!*
+BBC-253 trung | BONG.nghi@-.35 DUY.nghi@.35 | Đi học thì tớ phải mang theo la bàn, đèn pin với cơm nắm. Sáng nào tớ cũng gặp bác bảo vệ ở một góc khác nhau. Bác bảo bác đang *trên đường về ca đêm hôm kia*. ~BAT-222@.3:-9
+BBC-253 trung | TEO.hao@-.35 =695@.5,.0*1.0 | Tèo bán bản đồ mê cung, năm nghìn một tờ. Sáng in xong, trưa rào mọc thêm, chiều bản đồ sai. Khách quay lại mắng. Tèo thản nhiên: "Đấy là bản đồ *cổ* rồi. Mười nghìn." ~BAT-044@3:-7
+BBC-253 trung | %39.nghi@.0*1.9 | Con bò cũng đi lạc trong mê cung. Nó thì không lo. Rào làm bằng gỗ, dưới chân rào có cỏ. *Nó đi tới đâu, nó ăn thành lối tới đấy.* ~BAT-289@.3:-5
+# vd
+BBC-030 trung | %40.meu@.0*1.9 | Và có một con chó hoang. Nó đi qua hết cái chuồng này tới cái chuồng kia. Cái nào cũng rỗng, cũng ấm, cũng đẹp. Mà không cái nào của nó. Vì *đã có ai mất nó bao giờ đâu*. ~BAT-207@.3:-8
+BBC-025 trung | N105.meu@-.35 =725@.5,-.1*1.0 | Rồi tới một thứ không ai tính trước. Xe chè của bà bán chè có cái hộp tiền, khách tự bỏ vào, tự lấy tiền thừa. Mười năm nay vẫn thế. Hôm ấy, trong hộp *thiếu năm nghìn*. ~BAT-044@11:-7 ~BAT-207@.3:-9
+ can | N105.chan.noi | {CO} Năm nghìn thì chẳng đáng gì. *Nhưng mà... là ai nhỉ?*
+BBC-253 rong! | N105.meu@.0 | *Rầm!* Bà mất lòng tin. Và cái mọc ra để giữ lòng tin là một bức tường. Cao nhất phố. Không có cửa. Bà bán chè ở bên trong, *bán chè cho một mình bà*. ~BAT-129@.2:-1 ~BAT-032@1.4:-2 !!RẦM!
+BBC-001 trung | COM.gian@-.4 MIT.gian@.4 | Ở lớp tớ, Mít không thấy cục tẩy đâu. Mít nhìn sang Cốm. Chỉ nhìn thôi, chưa nói gì. *Rầm.* Ở giữa cái bàn hai đứa mọc lên một bức tường, *cao tới tận quạt trần*. ~BAT-129@7:-2
+ can | MIT.meu.noi | {MIT} Ơ. *Cục tẩy tớ đang ngồi lên nó đây này.* Cốm ơi? Cốm nghe thấy tớ không?
+BBC-253 trung | N22.nghi@-.4 N47.nghi@.4 | Một người mất lòng tin thì nhà bên cạnh cũng nhìn sang, cũng giật mình. "Hay là nó nghĩ mình lấy?" *Rầm.* "Thế ra nó nghi mình à?" *Rầm. Rầm.* Tường mọc nhanh hơn rào nhiều. ~BAT-129@6:-3 ~BAT-129@10:-3 ~BAT-129@11.4:-4
+== LÀM MẤT ÔNG
+# rac 41
+BBC-019 trung | ONG.vui@.35 BONG.nghi@-.35 | Còn tớ thì tớ sợ một chuyện khác. Ông nội tớ bảy mươi tám tuổi. Sáng nào ông cũng đi bộ một mình ra mua báo. Không mang điện thoại. Mà bây giờ ngoài kia là *mê cung*. ~BAT-207@.3:-9
+ can | ONG.vui.noi | {ONG} Tao đi đường này từ hồi nó *còn là ruộng*. Lạc thế nào được.
+ can | BONG.nguong.noi | "Hay ông đợi cháu tan học, *cháu đi cùng ông*?"
+ can | ONG.vui.noi | {ONG} Báo buổi sáng mà đợi mày tan học thì nó *thành báo hôm qua* rồi.
+BBC-016 trung toi=.4 | BONG.nghi@0 | Đêm ấy tớ không ngủ được. Tớ nghĩ: mất ví thì mọc ra xích. Mất xe thì rơi xuống khóa. Thế nếu tớ *giả vờ làm mất ông*, thì ông sẽ được bảo vệ. Trước khi ông mất thật. ~BAT-103@.3:-9
+ can | BONG.vui.noi | "Mày thông minh quá Bông ơi. *Sao chưa ai nghĩ ra nhỉ?*"
+BBC-030 trung | ONG.nghi@.35 BONG.vui.noi@-.35 | Sáng sau, tớ dắt ông ra công viên. Tớ bảo ông đứng nấp sau cái cây. Ông bảy mươi tám tuổi, ông hỏi: "Trốn ai?" Tớ bảo: "Trốn cháu." *Ông trốn luôn. Ông trốn rất nghiêm túc.* ~BAT-222@.3:-9
+ can | BONG.ha.noi | "Ôi! Ông nội tớ đâu rồi! *Tớ mất ông rồi!*"
+BBC-030 trung! | =726@.2,.0*1.3^tinh BONG.vui@-.75 | *KENG!* Một cái lồng sập xuống. Thép không gỉ. Có đệm, có nóc, có bảng điện tử ghi: "An toàn cho ông". Ông nội tớ đứng ở trong. *Tớ nhảy cẫng lên vì sướng.* ~BAT-033@.2:0 ~BAT-129@1:-4 !!AN TOÀN CHO ÔNG!
+ can | ONG.nghi.noi | {ONG} Trò này *hay đấy*. Rồi giờ mở ra thế nào?
+ can | BONG.nguong.noi | "Dạ... cháu... *cháu tưởng nó có nút*."
+BBC-030 trung | =726@.0,.0*1.4^tinh | Cái lồng rất thông minh. Ông đứng lâu, nó kêu: "Mời ông ngồi." Ông ngồi lâu, nó kêu: "Mời ông đứng." Ông hắt xì, *nó mặc thêm cho ông ba lớp áo*. ~BAT-049@4:-5 ~BAT-049@7.4:-5 ~BAT-049@10:-5
+ can | ONG.gian.noi | {ONG} Tao muốn ăn *một miếng cà muối* thôi mà nó báo động cả công viên!
+BBC-030 trung | N136.nghi@-.45 ONG.nguong@.35 | Bạn cờ của ông tới. Hai ông chơi cờ qua song sắt. Tới nước quyết định, cái lồng nhấc quân mã của ông lên, cất đi, vì "*quân này đi xa quá, nguy hiểm*". ~BAT-189@6:-5 ~BAT-049@8:-5
+BBC-030 trung | BA.nghi@-.4 ONG.vui@.35 | Bà nội ra thăm, bà hỏi: "Ông ở trong ấy có sướng không?" Ông bảo: "Sướng. *Không phải rửa bát.*" Nhưng tới tối bà vẫn chưa về. Bà bê cái ghế nhựa ra ngồi cạnh. ~BAT-222@.3:-9
+BBC-030 trung toi=.25 | BA.Ngủ_gật@-.25 ONG.nghi@.25 | Bà ngồi ngoài, lưng dựa vào song sắt. Ông ngồi trong, lưng cũng dựa vào song sắt. *Ở giữa chỉ cách nhau có một thanh thép.* Ông không dám ho. Ho thì cái lồng nó kêu. ~BAT-103@.3:-9
+# buon
+BBC-030 trung | =726@.3,.0*1.3^tinh BI.nghi.noi@-.5 | Bi ra thăm ông, Bi áp mặt vào song sắt. Bi hỏi: "Ông ơi, ông *bị phạt tội gì* ạ?" Ông nghĩ một lúc. Ông đáp: "Tội được thương quá." ~BAT-207@.3:-9
+BBC-030 trung toi=.25 | =726@.3,.0*1.3^tinh BONG.meu@-.5 | Bốn ngày. Thợ khóa tới, thợ khóa về. Cưa gãy. Tớ mang cơm ra cho ông. Ông ngồi trên cái đệm êm, ông nhìn ra con đường ngày nào ông cũng đi. *Ông không trách tớ câu nào.* ~BAT-207@.3:-8
+ can | BONG.khoc.noi | "Cháu chỉ sợ ông ngã thôi ạ. *Cháu chỉ muốn ông không bị làm sao.*"
+ can | ONG.vui.noi | {ONG} Tao biết. Tao ngã nhiều rồi. Ngã xe, ngã cây, *ngã cả vào bà mày*. Lần nào cũng đứng dậy được.
+ can | ONG.nghi.noi | {ONG} Ngồi trong này thì không ngã nữa thật. Nhưng mà cháu ạ, *cũng chẳng đi tới đâu*.
+BBC-030 trung toi=.3 | BONG:063.khoc@0 | Tớ làm mất ông để giữ ông. Bây giờ ông ở ngay trước mặt tớ, *mà tớ thấy như mất thật*. ~BAT-207@.3:-7 ~BAT-061@6:-8
+== MẤT CÁI GÌ BÂY GIỜ?
+# nguy 47
+BBC-253 rong! toi=.3 | BONG:063.ha@-.3 DUY.ha@.35 | *Phập phập phập!* Rào với tường lại mọc thêm. Lần này nó mọc cao quá, nó cong vào nhau, *nó sắp khép kín cả bầu trời*. Cả phố, ai ở chuồng nào, bị nhốt luôn trong chuồng ấy. ~BAT-288@.2:-2 ~BAT-288@2:-2 ~BAT-129@5:-3 !!KHÉP RỒI!
+ can | DUY.ha.noi | {DUY} Bông! Nghĩ đi! Mất cái gì thì mọc ra cái giữ nó. Thế muốn mọc ra *cái cửa* thì phải mất cái gì?
+ can | TEO.ha.noi | {TEO} Mất cái cửa! *Tớ mất ba lần rồi! Nó mọc ra ba cái then!*
+BBC-253 trung toi=.3 | BONG:063.nghi@0 | Tớ đứng trước bức tường của bà bán chè. Tớ nghĩ tới cái hộp tiền. Năm nghìn. Hôm thứ Ba. Tớ vội đi học, tớ lấy cốc chè, *tớ bảo để lát cháu trả*. ~BAT-207@.3:-8
+ can | BONG:063.ha.noi | "Là cháu. *Trời ơi. Là cháu.*"
+BBC-057 trung xam=.4 | BONG.nguong@0 | Hôm thứ Tư tớ có nhớ ra. Tớ đi ngang xe chè, thấy bà đang đếm lại hộp tiền, đếm tới lần thứ ba. Tớ định nói. Rồi tớ *cúi xuống buộc dây giày*, rồi tớ đi thẳng. ~BAT-207@.3:-8
+BBC-253 trung toi=.3 xam=0 | BONG:063.nguong@0 | Tớ có thể im. Không ai biết cả. Nhưng tớ sờ thấy trong bụng tớ có một thứ, nhỏ thôi, cứng như hòn sỏi. Cái *chỉ-lo-cho-mình*. Hay là... mất cái này đi thì sao? ~BAT-207@.3:-8
+# giai 47
+BBC-253 trung! | BONG:063.khoc.noi@0 | Tớ hét qua bức tường: "Cô ơi! Năm nghìn là cháu ạ! *Cháu quên, rồi cháu nhớ, rồi cháu xấu hổ quá, cháu lờ đi!* Cháu xin lỗi cô ạ!" ~BAT-163@.3:-5
+BBC-253 trung | N105.ha@0 | Bên kia tường im lặng. Rồi có tiếng bà, nghe nghèn nghẹn. ~BAT-207@.3:-8
+ can | N105.long.noi | {CO} Ôi giời. Năm nghìn. Cô có tiếc năm nghìn đâu. *Cô tiếc cái hộp không có nắp.*
+BBC-253 rong! | =727@.0,.0*1.7^tinh *164@0,-.7 | Hòn sỏi trong bụng tớ *biến mất*. Và chỗ nó mất đi thì mọc lên một thứ. Không phải rào. Không phải khóa. Hoa văn trống đồng quay tròn, và một *cây cầu* vươn ra, bắc qua nóc tường. ~BAT-331@4:-2 ~BAT-065@10:-4 !!CẦU!
+ can | TEO.ha.noi | {TEO} Mất tính xấu thì *mọc ra cầu*! Ai có tính xấu mang hết ra đây!
+ can | DUY.nghi.noi | {DUY} Tèo, *cậu thì đủ xây một đường cao tốc*.
+BBC-253 rong | &260(0>1)@0,-.2 | Thế là cả phố trèo lên nóc chuồng, thi nhau làm mất. Bác tổ trưởng mất cái tật càu nhàu. Bố tớ mất cái tật vừa ăn cơm vừa xem điện thoại. Bác bán phở mất cái tật... *tính nhầm tiền thừa*. ~BAT-331@4:-4 ~BAT-331@8:-4 ~BAT-331@12:-4
+ can | THAY.nguong.noi | {CT} Tôi... tôi xin mất cái tật *kiểm tra mười lăm phút không báo trước*.
+ can | TEO.long.noi | {TEO} Thầy! *Đây là cây cầu đẹp nhất hôm nay!*
+ can | N117.vui.noi | {TT} Mất tật càu nhàu rồi mà sao tôi thấy *trống trống trong mồm* thế nhỉ? Cho tôi xin viên kẹo.
+ can | ME.vui.noi | {ME} Anh mất tật xem điện thoại, thế giờ anh *nhìn em ăn cơm à*? Quay mặt đi, em ngại.
+BBC-001 trung | MIT.khoc@.35 COM.cuoi.nhao@-.35 | Mít thì mất cái tật nghi oan. Bức tường giữa bàn sụp xuống, lộ ra Cốm ở bên kia. Cốm vẫn ngồi nguyên chỗ cũ, tay cầm *nửa cục tẩy của Cốm, bẻ sẵn từ bao giờ*. ~BAT-032@4:-4 ~BAT-065@9:-6
+ can | N43.nguong.noi | {TT} Còn cháu, cháu mang *cái két* tới trả ạ. Đồng xu thì cháu vẫn nhớ nó rơi ở đâu.
+BBC-030 trung | ONG.vui@.3 BONG:063.nghi@-.4 | Tớ chạy ra chỗ ông. Tớ đứng trước cái lồng. Lần này tớ không giả vờ mất cái gì cả. Tớ hỏi ông câu mà đáng ra *tớ phải hỏi từ đầu*. ~BAT-207@.3:-8
+ can | BONG:063.nghi.noi | "Ông ơi. Ông muốn cháu *lo cho ông kiểu gì ạ*?"
+ can | ONG.long.noi | {ONG} Kiểu gì á? Thì... *đi mua báo với tao*. Đi chậm thôi. Đầu gối tao nó kêu.
+BBC-030 trung! | ONG.cuoi@.3 BONG:063.cuoi@-.35 *164@0,-.5 | *Keng.* Song sắt mềm ra, uốn cong xuống, thành hai cái tay vịn ở hai bên lối đi. Ông bước ra. Ông vươn vai. *Khớp gối kêu răng rắc nghe như pháo.* ~BAT-033@.2:-5 ~BAT-331@1:-3 ~BAT-117@8:-3
+# ket
+BBC-254 trung | N268.ha@.45 %39.vui@-.4*1.9 | Con bò đi qua cây cầu cuối cùng, và nó đứng trước một cái chuồng. Cỏ trong máng vẫn mới nguyên. Cái chuồng nhìn nó. *Cái chuồng òa lên khóc.* ~BAT-289@.3:-5 ~BAT-207@4:-9
+ can | N268.khoc.noi | {COC} Bò! Bò đấy à! *Tôi đợi mình ba tuần rồi mình ơi!*
+ can | N54.long.noi | {TT} Tôi khóc hết ba tuần. *Mà cái chuồng này nó khóc hơn cả tôi.*
+BBC-254 trung | N54.vui@-.45 N268.vui@.45 | Bò vào nằm, ngủ một giấc tới chiều. Còn cái cửa chuồng thì bác nông dân không cài nữa. Bác bảo: "*Nó biết đường rồi. Thích thì nó về.*" Mà lạ, từ đấy nó không đi đâu cả. ~BAT-222@.3:-9
+BBC-057 trung | N30.vui.noi@0 | Rào thì người ta dỡ dần, đem làm ghế, làm bàn, làm chuồng bồ câu. Chú giao hàng ra khỏi mê cung sau chín ngày. Chú vẫn *giao đủ, không thiếu đơn nào*, chỉ có hộp sữa chua là đã thành pho mát. ~BAT-222@.3:-9
+BBC-057 trung | N270.vui.noi@0 | Anh bán đồ phòng mất thì lại đắt hàng. Bây giờ anh bán thứ khác. Anh đi từng nhà, gõ cửa, nhắc: "Bác ơi, *bác đang có cái gì quý thế ạ?*" Người ta ngẩn ra, rồi người ta kể. ~BAT-163@7:-6
+BBC-025 trung | N105.vui@.35 BONG.vui@-.35 | Bà bán chè lại để hộp tiền ra ngoài, không nắp. Hôm đầu tiên mở ra đếm, bà thấy *thừa hai mươi nghìn*. Bà hỏi ai bỏ nhầm. Không ai nhận. ~BAT-065@8:-7 ~BAT-222@.3:-10
+BBC-018 trung | %40.vui@.35*1.7 ONG.vui@-.35 | Còn con chó hoang, sáng nào nó cũng đi mua báo cùng hai ông cháu tớ. Tuần sau, một hôm nó tới muộn. Ông tớ đứng ở cửa, ngóng: "*Con Muộn đâu rồi nhỉ? Mất đâu rồi?*" ~BAT-207@.3:-9
+BBC-115 trung | %40.long@.0*1.9 *164@0,-.5 | *Phập.* Cái chuồng của chó Tương tự rộng ra gấp đôi. Thêm một cái chăn. Thêm một cái bát, có đề chữ "Muộn". Hóa ra phải có người ngóng, *thì mới gọi là mất*. ~BAT-288@.2:-3 ~BAT-331@2:-5
+BBC-057 trung | BONG.vui.noi@-.35 ONG.vui@.35 | Lo trước thì tốt. Lo sau thì hơi muộn, nhưng mà vẫn hơn không lo. Chỉ có điều này tớ mới học được: lo cho ai thì *đi cạnh người ta*, đừng đứng ngoài mà cài khóa. ~BAT-222@.3:-9
+# lat
+BBC-070 trung | BO.vui@-.3 =056@.5,.0*1.1^tinh | À, còn cái xe đạp của tớ. Cái xe mất trong mười bảy giây ấy. Hôm qua người ta tìm thấy nó. Ở *cơ quan bố*. ~BAT-044@8:-6
+ can | BO.nguong.noi | {BO} À... hôm ấy bố thấy cái xe dựng đấy, *bố đi nhờ ra đầu phố* mua phở. Xong bố... đi bộ về.
+BBC-018 trung! | BONG.gian@-.35 BO.ha@.35 | Cả thành phố. Ba tuần. Mê cung. Bò. Lồng. *Vì một bát phở.* ~BAT-207@.3:-7
+ can | BONG.gian.noi | "Bố! *Con sắp mất bình tĩnh rồi đấy nhé!*"
+ can | N269.vui.noi | {NHI} Dạ có em đây ạ! *Lần này em tới sớm!* Khóa mồm hay khóa cửa ạ?
+# chao
+BBC-018 trung | BONG.vui.noi@0 | [[ket:XEM TIẾP PHIM NÀY NHA!]] Xem xong bạn thử nhìn quanh nhà, xem có thứ gì, có ai, mà mình cứ tưởng lúc nào cũng còn đấy. Ra ngồi cạnh một tí đi. Bông Đại Tỷ đây. *Khóa xe chưa đấy?* ~BAT-048@14:-5 +7s
