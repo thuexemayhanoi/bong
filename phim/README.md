@@ -239,7 +239,7 @@ Mỗi thư mục `dai-xxx/` cũng có kịch bản, phụ đề, ảnh bìa, SEO
 | [72](dai-072/) | Ông Nội Nhận Bản Cập Nhật · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:53 | ✓ |
 | [73](dai-073/) | Wi-Fi Chỉ Mạnh Khi Ngồi Gần Nhau · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:03 | ✓ |
 | [74](dai-074/) | Tin Nhắn Đã Thu Hồi Đi Lang Thang Tìm Người Nhận · Hoạt Hình 3D Bông Đại Tỷ | 10:22 | ✓ |
-| [75](dai-075/) | Khóa Chỉ Mở Bằng Lời Khen Thật · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
+| [75](dai-075/) | Khóa Chỉ Mở Bằng Lời Khen Thật · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:18 | ✓ |
 | [76](dai-076/) | Ai Góp Ý Thì Phải Tự Làm Phần Đó · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:20 | ✓ |
 | [77](dai-077/) | Khoe Gì, Món Đó Lớn Gấp Đôi · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:26 | ✓ |
 | [78](dai-078/) | Rồng Rắn Lên Mây Thật · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:36 | ✓ |
@@ -273,3 +273,5 @@ Mỗi thư mục `dai-xxx/` cũng có kịch bản, phụ đề, ảnh bìa, SEO
 | [106](dai-106/) | Thi Bằng Lái Chiếu Bay · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
 | [107](dai-107/) | Bùa Chăm Học Dán Nhầm Mướp · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
 | [108](dai-108/) | Biến Được Mà Không Biết Biến Lại · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
+| [109](dai-109/) | Phù Thủy Ác Thi Trượt Môn Ác · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
+| [110](dai-110/) | Giấy Báo Học Phép Gửi Nhầm Cho Bố · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
