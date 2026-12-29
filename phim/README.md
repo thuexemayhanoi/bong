@@ -232,7 +232,7 @@ Mỗi thư mục `dai-xxx/` cũng có kịch bản, phụ đề, ảnh bìa, SEO
 | [69](dai-069/) | Nếu Kiến Được Đi Bỏ Phiếu · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:23 | ✓ |
 | [70](dai-070/) | Nếu Phải Trả Công Cho Ong · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:22 | ✓ |
 | [71](dai-071/) | Camera Ngõ Làm Bình Luận Viên · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:53 | ✓ |
-| [72](dai-072/) | Ông Nội Nhận Bản Cập Nhật · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
+| [72](dai-072/) | Ông Nội Nhận Bản Cập Nhật · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:53 | ✓ |
 | [74](dai-074/) | Tin Nhắn Đã Thu Hồi Đi Lang Thang Tìm Người Nhận · Hoạt Hình 3D Bông Đại Tỷ | 10:22 | ✓ |
 | [76](dai-076/) | Ai Góp Ý Thì Phải Tự Làm Phần Đó · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:20 | ✓ |
 | [77](dai-077/) | Khoe Gì, Món Đó Lớn Gấp Đôi · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
