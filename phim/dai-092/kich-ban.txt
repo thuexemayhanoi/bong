@@ -1,0 +1,177 @@
+tap: 1092
+khung: ngang
+phim: 92
+ten: Nếu giọt nước chỉ ở trên trời chín ngày
+nhom: Nếu thì
+do: BONG=030
+bia: BẠN TÔI LÀ/GIỌT MƯA
+bia_kieu: vat
+bia_lech: -.18
+bia_gan: 1.15,.6,.6
+bia_canh: 3
+bia_luc: .5
+tieude: Nếu Giọt Nước Chỉ Ở Trên Trời Chín Ngày? | Phim Hoạt Hình 3D Bông Đại Tỷ
+mota: Một giọt mưa đập vào cửa sổ nhà Bông rồi mở mắt. Nó tên là Chín, vì nó ở trên trời đúng chín ngày. Bông ghét chia tay, nên Bông giấu Chín trong tủ lạnh, rồi buộc luôn cả đám mây lại. Thế là không còn ai mưa, và ruộng bà ngoại nứt nẻ. Số liệu: hơi nước ở trong khí quyển trung bình khoảng 9 ngày rồi rơi trở lại mặt đất (NOAA). Chín ngày là con số trung bình, không phải giọt nào cũng đúng chín ngày.
+tukhoa: vòng tuần hoàn nước, giọt mưa, nước ở trên trời bao lâu, tình bạn, chia tay, nếu thì, khoa học vui, phim hoạt hình 3D
+ghim: Bạn có ai mà lần nào chia tay cũng thấy buồn không? Chúc hai bạn sớm gặp lại 💧
+# mo
+BBC-014 trung | BONG:063.meu@0 | Mưa to. Cốm vừa theo mẹ về quê, tận một tháng. Tớ không ra tiễn. Tớ trốn trong nhà, giả vờ đau bụng. Tớ *ghét nhất là chào tạm biệt*. ~BAT-341@.2:-5
+BBC-014 trung! | N309.ha@.35 BONG:063.ha@-.4 | *Bẹp!* Một giọt mưa đập vào cửa kính. To bằng quả bưởi. Nó trượt xuống, lăn qua khe cửa, rơi bịch xuống sàn. ~BAT-314@.2:-1 !!BẸP!
+BBC-014 trung | N309.vui@.35 BONG:063.nghi@-.4 | Rồi nó ngồi dậy. Nó có cái nơ xanh, có số chín ở trước bụng. Nó sờ đầu, sờ chân, đếm đủ hết các thứ. Rồi nó *mở mắt nhìn tớ*. ~BAT-313@11:-4
+ can | N309.vui.noi | {NHI} Chào cậu! Đây có phải là *ruộng lúa* không?
+ can | BONG:063.ha.noi | "Không! Đây là... *phòng khách nhà tớ*!"
+ can | N309.nguong.noi | {NHI} Ôi. Lại rẽ nhầm rồi. *Tại gió đấy.*
+ can | BONG:063.ha.noi | "Khoan đã. Cậu... *cậu là nước mưa mà cậu biết nói*?"
+ can | N309.vui.noi | {NHI} Ai trong bọn tớ chẳng biết nói. Tại các cậu toàn *che ô* thôi.
+==! NẾU GIỌT NƯỚC CHỈ Ở TRÊN TRỜI CHÍN NGÀY
+# vd
+BBC-290 trung | N312.vui@-.3 N309.vui.noi@.6 | [[tuong:Nếu giọt mưa cũng có tên, có mắt và có việc phải làm]] Nó tên là Chín. Nhà nó ở trên mây. Mẹ nó là đám mây. Trên ấy đông lắm, đông như lớp tớ, mà *đứa nào cũng ướt*. ~BAT-087@.4:-7
+BBC-018 trung | DUY.vui.noi@.35 | [[so:Khoảng 9 ngày/Thời gian trung bình nước ở trong khí quyển/Nguồn: NOAA]] Duy tra rồi. Nước bay lên trời thì ở trên ấy trung bình chừng *chín ngày*. Rồi rơi xuống. ~BAT-087@.4:-7
+BBC-018 trung | &283(0>1)@0,-.2 | [[luat:Ở trên trời chín ngày thì phải rơi/Rơi rồi thì phải đi làm việc/Xong việc lại bay lên]] Sông, ruộng, ao, chum, cốc. Chỗ nào cũng có việc. Giọt nào cũng *có một địa chỉ*. ~BAT-087@.4:-7
+== BẠN Ở TRONG TỦ LẠNH
+# rac 36
+BBC-015 trung | N309.vui.noi@.35 BONG.vui@-.35 | Địa chỉ của Chín là ruộng bà ngoại tớ. Trùng hợp ghê chưa! Nhưng tớ thì đang buồn. Tớ bảo: "Mai hẵng đi. Ở lại chơi với tớ *một hôm thôi*." ~BAT-222@.3:-8
+ can | N309.nghi.noi | {NHI} Một hôm thì được. Mà cậu có *chỗ nào mát mát* không? Tớ hay bị bốc hơi lắm.
+ can | BONG.vui | Tớ dẫn nó đi xem nhà. Cái quạt thì nó sợ. Cái khăn mặt thì nó *cực kỳ sợ*. Nó bảo có ông chú bị khăn mặt thấm, cả tháng sau mới về được. ~BAT-222@.3:-8
+ can | N309.nghi.noi | {NHI} Thế *máy sấy* nhà cậu để ở đâu? Tớ hỏi để tớ tránh.
+BBC-293 trung | N309.vui.noi@0 | Chỗ mát nhất nhà tớ thì ai cũng biết. Chín có hẳn một ngăn riêng, giữa quả cà chua và hộp sữa chua. *Đèn tự tắt khi đi ngủ.* Nó khen khách sạn này xịn. ~BAT-048@14:-6
+ can | N309.nghi.noi | {NHI} Bạn cà chua ở đây *lâu chưa* ạ? Trông bạn ấy hơi mệt.
+BBC-015 trung | BI.vui.noi@-.35 N309.ha@.35 | Hôm đầu tớ để nhầm nó lên ngăn đá. Mở ra, Chín cứng đơ, giơ một tay chào, *không hạ tay xuống được*. Bi thổi phù phù mười phút nó mới nói tiếp được nửa câu. ~BAT-048@7:-5
+ can | N309.vui.noi | {NHI} ...Chào buổi sáng! Tớ định nói *từ tối qua* cơ.
+BBC-015 trung | BO.Uống_nước@-.3 BONG.ha@.4 | Nuôi một giọt nước khó hơn nuôi mèo nhiều. Sáng ra, tớ để Chín trong cái cốc. Bố đi tập thể dục về, mồ hôi nhễ nhại, *cầm cái cốc lên*. ~BAT-222@.3:-8
+ can | BONG.ha.noi | "BỐ ƠI ĐỪNG UỐNG! *BẠN CON ĐẤY!*" ~BAT-064@.4:-3
+ can | BO.ha.noi | {BO} Phụt! ... *Bạn con ngọt thế?*
+ can | N309.nguong.noi | {NHI} Cháu cảm ơn bác ạ. *Hôm qua cháu có đi qua nồi chè.*
+BBC-014 trung | ME.vui@-.35 N309.ha@.4 | Mẹ thì lau nhà. Mẹ thấy vũng nước giữa sàn, mẹ úp cái giẻ xuống. Giẻ kêu: "Ối!" Mẹ vắt cái giẻ ra chậu. Chín chui ra, *người xoắn như cái quẩy*. ~BAT-101@.3:-6
+ can | N309.Choáng_váng_mắt_xoáy.noi | {NHI} Cho tớ hỏi... *đầu tớ đang ở phía nào*?
+ can | ME.ha.noi | {ME} Cái nhà này! *Tới vũng nước cũng có tên!*
+BBC-001 trung | =795@-.4,.0*1.3 BONG.vui@.4 | Tớ đeo ba lô bình nước, mang Chín tới trường. Trên ba lô có dán chữ "nhẹ tay". Giờ thể dục, Tèo khát quá, *mượn tớ ngụm nước*. Tớ ôm ba lô chạy ba vòng sân. ~BAT-219@.3:-7
+ can | TEO.gian.noi | {TEO} Có ngụm nước mà cũng *keo*!
+ can | BONG.nguong.noi | "Không phải keo! *Nó đang ngủ!*"
+BBC-001 trung | THAY.vui.noi@-.35 N309.vui@.35 | Thầy giảng bài "Nước đi đâu về đâu". Thầy hỏi ai biết nước từ biển lên mây bằng đường nào. Cả lớp im re. Có một cánh tay giơ lên. *Cánh tay nhỏ giọt.* ~BAT-222@.3:-8
+ can | N309.vui.noi | {NHI} Dạ thưa thầy, *em đi suốt ạ*! Đường ấy buổi trưa hơi nóng.
+ can | THAY.Choáng_váng_mắt_xoáy.noi | {CT} Lần đầu tiên... *nhân chứng tới lớp*.
+ can | DUY.ha.noi | {DUY} Cho tớ hỏi! Lúc bay lên có *say máy bay* không?
+ can | N309.nghi.noi | {NHI} Lúc bay lên thì êm. *Lúc rơi xuống mới gọi là.*
+BBC-001 trung | N309.vui.noi@0 TEO.ha@-.8 DUY.vui@.8 | Chín kể chuyện hay lắm. Nó từng ở trong biển, trong sương, trong nước mắt một ông vua. Có lần nó ở trong *một con khủng long*, tận hai ngày. ~BAT-222@.3:-8
+ can | TEO.ha.noi | {TEO} Trong bụng khủng long á! Thế cậu *ra bằng đường nào*?
+ can | N309.nguong.noi | {NHI} ... *Đừng hỏi.*
+BBC-057 trung | N309.vui.noi@.35 BONG.vui@-.35 | Đi với Chín ngoài phố vui lắm. Nó gặp người quen suốt. Nó chào vũng nước, chào cốc trà đá, chào cả mồ hôi trên lưng bác xe ôm. "Kia là *bạn học lớp mầm* của tớ đấy!" ~BAT-313@14:-6
+BBC-107 trung | N309.vui@.35 BONG.vui@-.35 | Chiều về hai đứa thả thuyền giấy. Chín không cần thuyền. Nó nằm ngửa ra mặt nước, trôi. Tớ gọi nó một tiếng, *mười hai giọt khác cùng thưa*. ~BAT-313@12:-5
+ can | N309.long.noi | {NHI} Vui quá. Mai tớ phải đi rồi. *Ruộng nhà bà đang đợi.*
+ can | BONG.nguong.noi | "Ừ... mai. *Mai* rồi tính."
+ can | BONG.meu | Tớ nói "mai" rất nhỏ. Tớ mong nó không nghe thấy. Từ bé tới giờ, cứ cái gì tớ không thích là tớ *để tới mai*. ~BAT-207@.3:-9
+# rac 41
+== TỚ KHÔNG CHO CẬU ĐI
+BBC-015 trung | BONG.nguong.noi@-.35 =793@.45,.1*1.3 | Rồi mai lại mai. Ngày thứ hai, tớ bảo trời đang nắng, đi hại da. Ngày thứ ba, tớ bảo xe buýt đình công. Ngày thứ tư, tớ *vặn lùi quyển lịch*. ~BAT-160@.3:-7
+BBC-018 trung | BONG.hao.noi@-.35 =796@.4,.1*1.3 | Tớ chăm nó kỹ lắm. Tớ quàng cho nó cái khăn để khỏi bay hơi. Cái khăn hút mất một nửa người nó. Tớ sợ quá, vắt khăn ra, *vắt cả đêm mới đủ*. ~BAT-101@8:-6
+BBC-293 trung | N309.meu@0 | Mà Chín thì cứ bé dần. Hôm đầu nó bằng quả bưởi. Giờ nó bằng quả cam. Nó cười ít hơn. Đêm đêm nó áp tai vào cửa tủ, *nghe tiếng mưa*. ~BAT-207@.3:-9
+ can | N309.meu.noi | {NHI} Bông ơi. Tớ *ngứa chân*. Giọt nước mà không đi thì ngứa chân lắm.
+BBC-014 trung | N309.nghi@.35 BONG.nguong@-.35 | Ngày thứ năm, Chín tự đeo ba lô, đứng ở cửa sổ, lễ phép chào từng người. Tớ hoảng quá. Tớ nói: "Bà ngoại tớ gọi điện. *Bà bảo ruộng đủ nước rồi.*" Bà có gọi đâu. ~BAT-207@.3:-9
+ can | N309.nghi.noi | {NHI} Đủ rồi á? Lạ nhỉ. *Ruộng nào mà lại chê nước?*
+BBC-015 trung | BONG.nguong.noi@-.35 =794@.4,.1*1.4 | Tớ sợ nó bốc hơi mất. Tớ cho nó vào lọ, vặn nắp thật chặt. Tớ khoét cho nó một lỗ để thở. Rồi tớ nghĩ lại, tớ *dán luôn cái lỗ*. ~BAT-048@7:-5 ~BAT-044@15:-6
+ can | N309.ha.noi | {NHI} Ơ... Bông ơi? *Cậu vặn hơi chặt thì phải.*
+ can | BONG.nguong.noi | "Tại tớ quý cậu mà. *Quý thì phải giữ chứ.*"
+BBC-172 trung | BAN:124.nghi@0 | Cùng lúc ấy, ở quê, bà ngoại ra bờ ruộng, ngửa cổ nhìn trời. Bà nhẩm tính. Mọi năm tầm này là có mưa. Bà bảo con cóc ở bờ ao: "*Chắc nó kẹt xe.*" ~BAT-222@.3:-8
+BBC-290 rong | N312.nghi.noi@0 | Trên trời, Mây Mẹ điểm danh. Một, hai, ba... tới tám. "Chín đâu rồi? Chín ơi?" Mây Mẹ sà xuống thấp, thấp mãi, tìm từng mái nhà. ~BAT-222@.3:-8
+ can | N312.meu.noi | {CO} Con nhà cháu mặc *nơ xanh*. Có ai thấy không ạ?
+ can | N310.meu.noi | {NHI} Mẹ ơi, bạn ấy đi *đường gió* mà. Đường ấy hay lạc lắm.
+BBC-018 trung | N312.meu@.35/.5 BONG.ha@-.5 =798@1.2,.0*1.2 | Mây Mẹ dừng ngay trên nóc nhà tớ. Tớ hoảng quá. Mẹ nó đón nó về thì tớ mất bạn. Tớ nhìn quanh. Tớ thấy *cuộn dây phơi*. ~BAT-207@14:-9
+BBC-018 trung! | N312.ha@.2/.4 BONG.hao@-.6 | Tớ quăng dây. Tớ buộc. Một đầu ở chân mây. Một đầu ở cái cột điện. *Ba nút thắt.* Cả nhà nó ở lại đây luôn! Không ai phải đi đâu hết! ~BAT-129@8:-4 !!THẮT NÚT!
+ can | BONG.hao.noi | "Đấy! Thế là *không phải tạm biệt ai cả*!" ~BAT-065@.6:-5
+ can | N312.ha.noi | {CO} Ơ kìa cháu ơi... *cô vướng chân rồi*. Cháu gỡ hộ cô với?
+ can | BONG.nguong.noi | "Dạ cô cứ... *cứ ngồi chơi* đã ạ!"
+BBC-057 rong | N22.vui@-1.0 N42.vui@-.3 N117.vui@.4 N43.vui@1.1 | Cả phố khen mát. Mây che nắng, tiện quá. Thế là ai cũng ra bắt một đám. Nhà nào cũng buộc một đám mây trước cửa, *như buộc bóng bay*. ~BAT-219@.3:-6
+ can | N42.vui.noi | {CO} Mây nhà em *trắng hơn* mây nhà chị nhé! Em chải lông hằng ngày đấy!
+ can | N43.vui.noi | {DUY} Có ai *cho thuê mây theo giờ* không ạ? Phòng trọ em nóng quá!
+BBC-057 trung | N105.vui.noi@-.35 N40.vui@.35 | Bà bán chè treo mây trên gánh, đỡ phải che ô. Bác xe ôm buộc mây sau yên, khách ngồi êm như ghế nệm. Có nhà còn *cho mây đội mũ*, chụp ảnh gửi họ hàng. ~BAT-219@.3:-7
+ can | N40.vui.noi | {ONG} Xe này *có điều hòa* nhé! Tăng năm nghìn!
+BBC-229 trung | N171.vui.noi@-.3 | Ti vi dự báo thời tiết cũng đổi hẳn. "Hôm nay trời nắng. Ngày mai trời nắng. Ngày kia... thôi, *tôi xin phép nghỉ tới tháng sau*, có gì thay đổi tôi gọi." ~BAT-219@.3:-8
+BBC-057 trung | DUY.nghi.noi@-.35 BONG.vui@.35 | Chỉ có Duy là đứng nhìn trời. Trời xanh lơ, sạch bong, không còn một sợi mây. Duy bảo: "Mây buộc lại hết rồi. *Thế thì ai mưa?*" ~BAT-160@14:-6
+ can | BONG.gian.noi | "Ối dào! Mưa ướt quần áo. *Không mưa càng tốt!*"
+ can | DUY.nghi.noi | {DUY} Thế cậu *tắm bằng gì*?
+== TRỜI KHÔNG AI MƯA
+# giai
+BBC-292 rong Trưa_nắng_gắt | BONG.ha@0 | Tuần đầu thì vui. Tuần thứ hai thì hồ công viên cạn. Tuần thứ ba thì vòi nước nhà tớ khạc ra một tiếng, một con thằn lằn, *rồi thôi*. ~BAT-129@13:-5
+BBC-055 trung | N22.khoc.noi@-.3 N43.nghi@.4 | Bác bán phở nhìn cái nồi. Có bánh, có thịt, có hành. *Không có nước.* Bác dọn ra một bát phở khô, khách ăn, khách ho ra cả bột. ~BAT-222@.3:-8
+ can | N43.Choáng_váng_mắt_xoáy.noi | {DUY} Khụ... bác ơi... cho cháu xin *một thìa... canh của nhà bên*...
+ can | N22.khoc.noi | {TT} Nhà bên thì đang *nhai canh* chú ạ!
+BBC-014 trung | BI.vui.noi@.35 ME.meu@-.35 | Nhà tớ sáu người, đánh răng chung một cốc nước. Rửa mặt bằng khăn ướt của hôm qua. Chỉ có Bi là mừng. Nó hỏi: "Thế là *khỏi tắm* ạ? Tới bao giờ ạ?" ~BAT-222@.3:-8
+BBC-292 trung Trưa_nắng_gắt | N41.meu@-.35 N43.nghi@.35 | Hồ công viên trơ đáy. Mấy con cá thì cả xóm bưng về nuôi nhờ trong chậu. Bác tập dưỡng sinh đứng giữa lòng hồ, *múa bài "Bơi lội" trên cạn*. ~BAT-222@.3:-8
+BBC-001 trung Trưa_nắng_gắt | THAY.meu.noi@-.3 TEO.Choáng_váng_mắt_xoáy@.4 | Ở lớp, thầy ra đề văn tả cơn mưa. Cả lớp cắn bút. Tèo nộp giấy trắng. Tèo thưa: "Em tả rồi đấy ạ. *Em tả lúc nó không tới.*" Thầy cho chín điểm, rồi thầy khóc. ~BAT-207@15:-9
+ can | THAY.khoc.noi | {CT} Khóc đi các em. *Để dành vào cốc.*
+BBC-292 trung Trưa_nắng_gắt | N340.khoc.noi@0 | Khổ nhất là Cụ Cóc. Các cụ nói cóc nghiến răng thì trời mưa. Cụ nghiến từ sáng tới tối. *Nghiến mòn hai cái răng.* Trời vẫn trong veo. ~BAT-332@8:-3
+ can | N340.gian.noi | {COC} Ta gọi mà *không ai nhấc máy*! Mây đâu? Mây đi đâu hết rồi?
+ can | BONG.nguong | Tớ ngước lên. Trước cửa nhà nào cũng có một đám mây, xám xịt, héo rũ, *buộc bằng dây phơi*. Tớ nuốt nước bọt. Mà cũng chẳng còn nước bọt. ~BAT-207@.3:-9
+# buon
+BBC-057 trung Trưa_nắng_gắt | N105.khoc@-.35 N40.meu@.4 | Bà bán chè bán được đúng món đậu rang. Bác xe ôm rửa xe bằng chổi lông gà. Phố tớ bây giờ, ai mà có nước mắt là *cả xóm mang cốc tới hỏi thăm*. ~BAT-222@.3:-8
+BBC-014 trung | ME.meu.noi@-.35 BONG:063.nghi@.4 | Tối ấy bà ngoại gọi điện. Giọng bà vẫn vui. Bà kể con gà đẻ, kể cây na. Rồi bà bảo: "Năm nay *lúa nó thấp tí*. Không sao đâu. Đừng lo cho bà." ~BAT-207@.3:-9
+ can | ME.nghi.noi | {ME} Bà mà bảo "không sao" là *có sao* đấy con ạ.
+BBC-257 trung Trưa_nắng_gắt | BAN:124.meu@.35 BONG:063.ha@-.4 | Hôm sau tớ về quê. Ruộng bà ngoại nứt toác. Vết nứt to bằng bàn tay tớ. Lúa vàng cháy, chạm vào là gãy. *Bà thì đang ngồi quạt cho từng gốc lúa.* ~BAT-028@.3:-7
+ can | BAN:124.vui.noi | {BAN} Ơ, Bông về đấy à! Nắng thế này. Vào đây. *Uống nước đi cháu.*
+ can | BONG:063.meu.noi | "Bà ơi... *bà quạt lúa làm gì ạ*?"
+ can | BAN:124.long.noi | {BAN} Cho nó đỡ nóng. Bà bảo nó: *cố tí nữa, mưa sắp tới rồi*.
+BBC-123 trung | BAN:124.long@.35 BONG:063.khoc@-.35 | Bà vét cái chum. Tiếng gáo cạo vào đáy, rin rít. Được đúng nửa cốc. Bà đưa hết cho tớ. *Bà bảo bà không khát.* Môi bà nứt như ruộng. ~BAT-129@3:-7 ~BAT-207@8:-9
+BBC-123 can | BONG:063.khoc | Tớ cầm nửa cốc nước. Tớ không uống được. Tớ biết ruộng này đợi ai. *Người ấy đang ở trong ba lô của tớ.* ~BAT-207@.3:-9
+# nghi 41
+BBC-257 trung Hoàng_hôn_cam | BAN:124.nghi.noi@.35 BONG:063.nguong@-.35 | "Bông này. Cháu đeo cái gì mà cứ *ôm khư khư* thế?" Bà nhìn cái ba lô. Bà không hỏi thêm. Bà chỉ dịch cái nón, che nắng cho tớ, và che luôn cả cái ba lô. ~BAT-207@.3:-9
+BBC-257 trung Hoàng_hôn_cam | =794@.3,.1*1.4 BONG:063.khoc@-.4 | Tớ mở ba lô, lấy cái lọ ra. Trong lọ mờ hơi nước. Chín bé bằng hạt lạc. Nó ngồi ở đáy lọ, *vẫn nhìn về phía cánh đồng*. ~BAT-207@.3:-9
+ can | N309.long.noi | {NHI} Tới ruộng rồi à? Đẹp nhỉ. *Tớ nhìn thấy nó từ trên cao suốt.*
+ can | BONG:063.khoc.noi | "Tớ xin lỗi. Tớ tưởng... giữ thật chặt thì *không mất*."
+ can | N309.long.noi | {NHI} Cậu giữ được cái lọ thôi. *Tớ thì cứ bé đi.*
+ can | N309.meu.noi | {NHI} Tớ không giận cậu đâu. Tớ cũng *thích cậu lắm*. Nhưng ở đây có người đang chờ tớ từ đầu tháng.
+BBC-257 trung Hoàng_hôn_cam | BAN:124.long.noi@.35 BONG:063.nghi@-.35 | Bà ngồi xuống cạnh tớ. Bà bảo: "Mỗi lần cháu về phố, bà đều ra cổng đứng. Bà buồn chứ. Nhưng mà bà nghĩ: *nó có đi thì nó mới về được*." ~BAT-226@.3:-8
+ can | BONG:063.nghi.noi | "Thế... bà không *buộc cháu lại* à?"
+ can | BAN:124.vui.noi | {BAN} Còn cháu, lần nào cũng *trốn trong bếp*. Bà chào cái cửa bếp bao nhiêu năm rồi.
+# nguy
+BBC-018 trung! Gió_giật_mạnh | N312.khoc@.2/.4 BONG:063.ha@-.5 | Tớ chạy về phố. Mây Mẹ bị buộc lâu quá, người xám xịt, nặng trĩu. Dây thít vào chân. Ba cái nút tớ thắt, giờ *chặt như đá*. ~BAT-028@.3:-3 ~BAT-129@8:-3 !!GỠ RA!
+ can | N309.ha.noi | {NHI} Mẹ ơi! *Con đây! Con ở trong ba lô đây!*
+ can | N312.khoc.noi | {CO} Cháu ơi... cô không giận. *Cô mỏi thôi.*
+ can | BONG:063.ha.noi | "Bà con ơi! Thả mây ra! *Thả hết ra đi ạ!*"
+ can | N42.meu.noi | {CO} Nhưng chị *quen có nó* rồi... Thả ra rồi nó có về không?
+ can | BONG:063.long.noi | "Em không biết. Nhưng mà *giữ thì nó chết khô* mất ạ."
+ can | N22.khoc.noi | {TT} Thả đi chị ơi! *Phở nhà em chờ mây nhà chị đấy!*
+BBC-057 rong Gió_giật_mạnh | N42.long@-1.0 N43.long@-.3 N22.long@.4 N117.khoc@1.1 | Cả phố im lặng. Rồi chị văn phòng ôm đám mây của chị một cái thật lâu. Chị thì thầm gì đó. Và chị *tháo dây*. ~BAT-207@.3:-9
+BBC-018 trung Gió_giật_mạnh | N340.hao.noi@-.35 BONG:063.hao@.35 | Cái nút cuối cùng thì tớ gỡ mãi không ra. Cụ Cóc nhảy tới. Cụ còn đúng một cái răng tốt. Cụ ghé vào sợi dây, *cụ nghiến*. ~BAT-332@11:-1
+ can | N340.vui.noi | {COC} Ta giữ cái răng này *để dành cho hôm nay*!
+BBC-290 rong! | N312.vui@0 | *Phựt!* Mây Mẹ bật lên trời. Bốn mươi đám mây bay theo. Trời tối sầm lại, thơm mùi đất. ~BAT-331@.3:-3 ~BAT-028@3:-4 !!PHỰT!
+ can | N312.khoc.noi | {CO} Chín! Con đây rồi! *Chín ơi, mẹ thấy con rồi!*
+== HẸN CHÍN NGÀY
+# giai 47
+BBC-290 trung | N312.long.noi@-.35 N309.khoc@.45 | Mây Mẹ cúi xuống đón Chín. Nó bé quá, không đi một mình được nữa. Mây Mẹ thổi cho nó một hơi. *Nó lại tròn bằng quả bưởi.* ~BAT-313@12:-4
+ can | N312.long.noi | {CO} Con đi làm về muộn thế? Cả nhà *chờ cơm* mãi.
+ can | N309.nguong.noi | {NHI} Con *đi chơi nhà bạn* ạ. Mẹ ơi, bạn con tốt lắm. Bạn ấy chỉ thắt nút hơi giỏi thôi.
+BBC-257 trung | N309.vui@.35 BONG:063.khoc@-.35 | Chín sà xuống bờ ruộng, tìm tớ. Tới lúc rồi. Tay tớ cứ thò ra, định nắm lấy nó. Tớ đút cả hai tay *vào túi áo*. ~BAT-207@.3:-9
+ can | BONG:063.khoc.noi | "Tớ... tớ chưa bao giờ nói câu này. Tớ *không biết nói thế nào*."
+ can | N309.vui.noi | {NHI} Lần nào đi tớ cũng nói. Nói với mây, với sông, với bà bán chè. *Nói nhiều nó quen.*
+ can | N309.long.noi | {NHI} Dễ mà. Cậu nói "tạm biệt". Có chữ *"tạm"* ở đằng trước đấy.
+BBC-257 can | BONG:063.khoc.noi | "*Tạm*... biệt. Chín nhé." ~BAT-207@.3:-9
+BBC-172 trung! Mưa_rào | N313.vui@0 | Và trời mưa. Mưa ào ào. Mưa như thể mười ngày dồn lại một lúc. Lúa ngẩng đầu lên. Bà ngoại đứng giữa ruộng, *há miệng ra uống*. ~BAT-314@.3:-2 ~BAT-073@12:-6 !!MƯA RỒI!
+ can | BAN:124.cuoi.noi | {BAN} Ngọt quá! *Ngọt quá các cháu ơi!*
+BBC-057 rong Mưa_rào | N22.vui@-1.0 N43.vui@-.3 BI.meu@.4 N42.vui@1.1 | Ở phố, cả phố ùa ra đường, bưng xô, bưng chậu, bưng cả mũ bảo hiểm. Bác bán phở đặt nồi giữa trời. Chỉ có Bi là đứng trong hiên, mặt buồn thiu: *phải tắm rồi*. ~BAT-073@6:-6
+BBC-018 trung | &284(0>1)@0,-.2 | Trước khi thấm xuống đất, Chín dặn: nắng lên là nó bay hơi, lên trời, ở trên ấy chừng chín ngày. "*Chín ngày nữa cậu mở cửa sổ nhé!*" ~BAT-331@14:-5
+BBC-014 trung | BONG:063.nghi@-.35 =793@.4,.1*1.3 | Tớ đếm. Ngày thứ nhất. Ngày thứ hai. Tới ngày thứ chín, tớ mặc áo đẹp, ngồi ở cửa sổ từ sáu giờ sáng. Trời... *nắng chang chang*. ~BAT-160@.3:-7
+ can | BONG:063.meu | Tớ ngồi tới tối. Mẹ mang cơm lên tận cửa sổ. Mẹ không hỏi gì cả. Mẹ ngồi xuống, *ngó trời cùng tớ một lúc*. ~BAT-207@.3:-9
+BBC-014 trung | DUY.nguong.noi@.35 BONG:063.khoc@-.35 | Ngày thứ mười cũng nắng. Duy gãi đầu, lật sách: "Tớ quên bảo cậu. Chín ngày là *trung bình* thôi. Có giọt về sớm, có giọt về muộn." ~BAT-222@.3:-8
+ can | BONG:063.meu.noi | "Thế... thế có giọt nào *không về* không?"
+ can | DUY.long.noi | {DUY} Nước thì *không mất đi đâu cả*. Chỉ là đang ở chỗ khác thôi.
+ can | BONG:063.nghi | Tớ nhìn cốc nước. Nhìn nồi canh. Nhìn cả giọt mồ hôi trên mũi Duy. Tớ chào tất cả, *cho chắc*. ~BAT-222@.3:-8
+BBC-014 trung | BONG:063.meu.Ngồi_bệt_ôm_gối@-.2 =794@.5,.1*1.2 | Tối ngày thứ mười một, tớ mang cái lọ cũ ra. Tớ rửa sạch. Tớ không vặn nắp nữa. Tớ cắm vào đấy một bông hoa, rồi đặt ở cửa sổ, *cho nó nhận ra nhà*. ~BAT-226@.3:-8
+BBC-014 trung! Đêm_đèn_đường | N309.vui@.35 BONG:063.ha@-.4 | Đêm thứ mười hai. *Bẹp!* ~BAT-341@.2:-6 ~BAT-314@3:-1 !!BẸP!
+ can | N309.vui.noi | {NHI} Tớ đây! Xin lỗi nha! *Tớ đi vòng qua Thanh Hóa!* Bà con dưới ấy cũng đang cần!
+ can | BONG:063.khoc.noi | "Cậu về rồi! *Cậu về thật rồi!*" ~BAT-331@.6:-5
+# ket
+BBC-018 trung | BONG:063.vui@-.35 COM.vui@.35 | Năm ấy, Chín về nhà tớ bốn lần. Lần nào cũng ở một hôm. Lần nào tớ cũng ra tận sân tiễn. *Tớ nói câu ấy giỏi lắm rồi.* ~BAT-226@.3:-8
+ can | COM.vui.noi | {COM} Hôm tớ về quê, cậu *đau bụng* cơ mà?
+ can | BONG:063.nguong.noi | "Ừ... tớ hết đau rồi. *Lần sau tớ ra tiễn.* Tớ mang cả khăn tay để vẫy."
+BBC-123 trung | BAN:124.vui@.35 BONG:063.vui.noi@-.35 | Tớ về quê thăm lúa. Lúc ra về, tớ không trốn trong bếp nữa. Tớ ra cổng, ôm bà một cái thật chặt, rồi tớ *buông ra*. "Tạm biệt bà! Tết cháu về!" ~BAT-331@17:-6
+ can | BAN:124.khoc.noi | {BAN} Ừ. Đi đi cháu. ... *Đi rồi về.*
+BBC-018 can | BONG:063.long.noi | Tớ học được một điều. Giữ chặt thì chỉ giữ được cái lọ. Còn ai mình thương, thì phải *mở nắp ra*, người ta mới có đường mà về. ~BAT-331@13:-6
+# lat
+BBC-015 trung | BONG:063.vui@-.35 BO.vui@.4 | Lần thứ năm Chín tới chơi, trời nóng quá. Nó bảo nó *chợp mắt một tí trong cái cốc*. Tớ chạy đi lấy gối cho nó. ~BAT-222@.3:-8
+BBC-015 trung! | BONG:063.ha.noi@-.35 BO.Uống_nước@.4 | "Bố ơi! *Cốc nước ở trên bàn đâu rồi?!*" ~BAT-064@.4:-4 !!CỐC ĐÂU?
+ can | BO.vui.noi | {BO} À, bố vừa uống xong. Mát thế! Ợ... ... *Ơ. Bụng bố vừa chào bố.*
+ can | N309.nguong | {NHI} Không sao đâu Bông ơi! *Tớ quen rồi!* Vài tiếng nữa gặp lại nha! ... Đừng hỏi bằng đường nào.
+# chao
+BBC-018 can | BONG.cuoi.nghieng | Lần tới trời mưa, bạn thử nhìn giọt nước trên cửa kính. *Biết đâu là người quen cũ.* Bạn sẽ hỏi nó câu gì? Kể tớ nghe với!
+ trung | BONG.cuoi.vay@-.3 | [[ket:XEM TIẾP PHIM NÀY NHA!]] Đăng ký cho Bông nhé. *Tạm* biệt bạn. Có chữ "tạm" ở đằng trước đấy! +7s
