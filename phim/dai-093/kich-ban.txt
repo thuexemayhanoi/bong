@@ -1,0 +1,165 @@
+tap: 1093
+khung: ngang
+phim: 93
+ten: Nếu đồng hồ cả phố nhanh 38 micro giây
+nhom: Nếu thì
+do: BONG=018 ONG=171
+bia: LỆCH 38/MICRO GIÂY
+bia_kieu: vat
+bia_lech: -.19
+bia_gan: 1.02,.6,.6
+bia_canh: 38
+bia_luc: .5
+tieude: Nếu Đồng Hồ Cả Phố Nhanh 38 Micro Giây | Phim Hoạt Hình 3D Bông Đại Tỷ
+mota: Chỉ lệch 38 phần triệu của một giây mà bản đồ báo nhà Bông ở giữa sông. Shipper giao nhầm, xe buýt dừng nhầm, cả lớp học nhầm trường, chỉ có ông nội là nhớ đường. Bông vặn ngược để sửa, vặn quá tay, cả phố lạc sang hôm qua. Số liệu: đồng hồ trên vệ tinh định vị chạy nhanh hơn dưới đất khoảng 38 micro giây mỗi ngày, nếu không bù thì sai số dồn lên khoảng 10 km mỗi ngày (Đại học Bang Ohio, giáo sư Richard Pogge).
+tukhoa: 38 micro giây, định vị, GPS, vệ tinh, bản đồ, nếu thì, đi lạc, ông nội, hài hước, phim hoạt hình 3D
+ghim: Mất định vị thì bạn có tự về nhà được không? Tả đường về nhà bạn bằng ba cái mốc xem nào 📍
+# mo
+BBC-294 rong | BONG.nghi@-.45 | Điện thoại tớ vừa kêu ting một cái. Nó nói bằng cái giọng rất tự tin. ~BAT-023@3:-9
+ can | BONG.nghi | {MAY} Bạn đã về đến nhà. *Nhà bạn ở bên phải.*
+BBC-171 trung! | BONG.ha@0 | Tớ nhìn sang bên phải. Bên phải là *sông*. Có một con thuyền chở cát. Có một bác đang câu cá. Bác câu cá nhìn tớ, bác nhấc cái phao ra chỗ khác. ~BAT-196@6:-5 !!NHÀ TỚ ĐÂU?
+ can | BONG.ha.noi | "Bác ơi! Bác có thấy *cái nhà ba tầng màu vàng* nào trôi qua đây không ạ?"
+ can | N43.nghi.noi | {TT} Không thấy nhà. Nhưng mà sáng giờ có *sáu người hỏi bác câu ấy* rồi cháu ạ.
+==! NẾU ĐỒNG HỒ CẢ PHỐ NHANH 38 MICRO GIÂY
+# vd
+BBC-295 trung | N314.vui@.35 BONG.vui@-.5 | [[tuong:Nếu cả phố quên bù 38 micro giây cho đồng hồ định vị]] Trên trời có những cái vệ tinh đeo đồng hồ. Điện thoại của bạn hỏi giờ chúng nó, rồi tính ra bạn đang đứng ở đâu. *Tính đường bằng giờ.* Nghe vô lý, mà nó đúng thế thật. ~BAT-087@.4:-7
+ can | N314.vui.noi | {RU} Xin chào! Em ở trên cao, em bay nhanh, nên *đồng hồ của em hơi hấp tấp*!
+BBC-016 trung | DUY.vui.noi@.35 | [[so:38 micro giây mỗi ngày/Đồng hồ vệ tinh chạy nhanh hơn dưới đất/Nguồn: Đại học Bang Ohio, GS Richard Pogge]] Ba mươi tám micro giây là ba mươi tám *phần triệu* của một giây. Bạn chớp mắt một cái là đã lâu gấp mấy nghìn lần rồi. ~BAT-087@.4:-7
+ can | TEO.vui.noi | {TEO} Có tí thế thì *kệ đi*!
+ can | DUY.nghi.noi | {DUY} Kệ một ngày, thì bản đồ sai *khoảng mười cây số*.
+ can | TEO.ha.noi | {TEO} Mười cây số?! Thế đi vệ sinh thì *sang tỉnh khác* à?
+BBC-018 trung | =801@.45,.0*1.0^tinh BONG.vui@-.45 | [[luat:Người ta vẫn bù 38 micro giây cho vệ tinh mỗi ngày/Hôm nay cả phố quên bù/Càng để lâu càng lệch xa]] Người ta tính được từ lâu, nên ngày nào cũng bù. Còn phim này kể chuyện *đúng cái hôm người ta quên*. ~BAT-087@.4:-7
+== NHÀ TỚ Ở GIỮA SÔNG
+# rac 36
+BBC-057 trung | N315.ha@.35*1.8 N314.vui@-.5 | Thủ phạm bé lắm. Nó tên là Micro Giây. Nó chạy nhanh tới mức nhìn chỉ thấy cái bóng. Ba mươi tám đứa như nó, nắm tay nhau, *cũng chưa đủ để bạn kịp nói chữ "ơ"*. ~BAT-023@.3:-7 ~BAT-061@5:-5
+BBC-057 trung | N315.ha.noi@0*2.3 | {MAY} Em-chỉ-nhanh-có-tí-thôi-ạ!
+ can | N314.nghi.noi | {RU} Dưới đất dặn em mỗi ngày bớt ba mươi tám. Hôm nay *không thấy ai dặn*. Em tưởng được nghỉ.
+BBC-018 rong! | N30.ha@.4 =800@-.4,-.1*1.1 | Sáng thứ nhất, sân nhà tớ có một núi thùng hàng. Chú giao hàng đứng trên đỉnh, chú lau mồ hôi. Bản đồ báo cả phường *đều ở nhà tớ*. ~BAT-065@.3:-6 ~BAT-222@8:-9
+ can | N30.nghi.noi | {TT} Đơn này của chị Hoa, đơn này của anh Tuấn, đơn này là *một con dê*. Cháu ký cho chú nhé.
+ can | BI.ha.noi | {BI} Con dê này sao *giống cừu* thế ạ chú?
+ can | N30.nghi.noi | {TT} Chú cũng thấy thế. Nhưng mà bản đồ bảo là *dê*.
+BBC-018 trung | =435@.4,.0*1.1^tinh BI.vui@-.35 | Con dê bước xuống, nó đeo cái va li bé tí. Nó nhìn quanh sân. Nó ngửi cái giàn phơi. Rồi nó nhai luôn cái ống quần của bố, *nhai rất từ tốn*, như người đi xa mới về nhà. ~BAT-207@.3:-8
+ can | BO.ha.noi | {BO} Ấy ấy! Cái quần ấy mai anh *mặc đi họp*!
+BBC-015 trung | ME.nghi@.4 BO.vui@-.35 | Mẹ mở thử một thùng. Bên trong là bộ váy cưới. Bố mở một thùng, là năm mươi cái nắp nồi. Còn cái quạt mẹ đặt thì đang nằm ở *một ngôi chùa cách đây mười cây*. Sư thầy bảo là mát lắm. ~BAT-222@.3:-9
+ can | ME.nghi.noi | {ME} Alo, cho em hỏi cái quạt của em... Dạ? Dạ *A Di Đà Phật* ạ.
+BBC-047 trung | N30.ha@.35 BONG.nghi@-.35 | Tớ đi học bằng xe buýt số ba mươi sáu. Loa báo: "Trạm tới: Trường học." Cửa mở ra. Trước mặt là *trại vịt*. Cả xe nhìn nhau. Có một con vịt bước lên, nó tìm chỗ ngồi. ~BAT-142@6:-6 ~BAT-082@13:-5
+ can | N40.nghi.noi | {TT} Bà con thông cảm, bản đồ bảo *đây là trường*. Thôi thì cứ xuống học tạm.
+ can | BONG.ha.noi | "Chú ơi, cô giáo cháu *không có lông*!"
+BBC-047 trung | %3.vui@.45*1.4 N40.vui.noi@-.35 | {TT} Con vịt này *có vé tháng* đấy nhé! Mấy cháu nhường ghế đi!
+BBC-001 rong | THAY.nghi@-.5 N175.ha@.45 | Lớp tớ thì ba mươi đứa tới được bốn. Hai mươi sáu đứa kia ngồi ở một trường khác, cách sáu cây số. Bên ấy đang học tiếng Đức. *Tèo được điểm mười.* Không ai hiểu vì sao. ~BAT-222@.3:-9
+ can | TEO.hao.noi | {TEO} Tớ có biết gì đâu. Cô hỏi, tớ *hắt hơi một cái*, cô khen phát âm chuẩn.
+ can | THAY.nghi.noi | {CT} Hôm nay lớp vắng hai mươi sáu bạn. Bạn nào vắng *giơ tay cho thầy ghi*.
+BBC-194 trung | COM.nghi@.0 | Còn Cốm về nhầm nhà. Nhà ấy cũng có cái ghế sô pha hồng, cũng có người gọi "con ơi vào ăn cơm". Cốm ngồi xuống ăn hết hai bát. Tới lúc rửa bát xong, Cốm mới thấy *cái ảnh trên tường không phải mẹ mình*. ~BAT-207@14:-8
+ can | COM.vui.noi | {COM} Tớ định về. Mà bác ấy *cho cả tráng miệng*.
+BBC-070 trung | BO.nghi@.35 N72.nghi@-.4 | Bố tớ thì làm việc nguyên một ngày ở cơ quan người khác. Bố họp ba cuộc. Bố ký hai tờ giấy. Đến chiều mới có người hỏi: "Anh là ai thế?" Lúc ấy *bố vừa được lên chức*. ~BAT-222@.3:-9
+ can | BO.nguong.noi | {BO} Mình ơi, anh có nên... *đi làm tiếp ở đấy* không?
+ can | N72.vui.noi | {CT} Anh ấy là người duy nhất *không cãi tôi* trong cả năm nay! Giữ lại!
+BBC-294 trung | =236@.4,.0*1.0^tinh BONG.gian@-.45 | Tới tối, cái ghim bản đồ nhà tớ trôi ra tận giữa sông. Tớ phóng to, tớ thu nhỏ, tớ lắc điện thoại. Cái ghim nhìn tớ. *Nó nhún vai.* Mà ghim thì làm gì có vai. ~BAT-207@8:-8
+== CẢ THÀNH PHỐ ĐI LẠC
+# rac 38
+ can | BONG.gian.noi | "Tớ đang *ngồi trong nhà tớ* mà! Tớ đang sờ vào cái tường đây này!"
+ can | BONG.nghi | {MAY} Bạn đang ở dưới nước. *Bạn có biết bơi không?*
+BBC-057 rong | N117.ha@-.4 N43.nghi@.35 | Ngày thứ hai lệch hai mươi cây. Ngày thứ ba, ba mươi cây. Đi mua mớ rau thì ra tới biển. Đi ra biển thì *vào đúng phòng họp phường*. Có bác mặc đồ bơi ngồi họp hết buổi, còn giơ tay phát biểu. ~BAT-065@.3:-7
+ can | N117.vui.noi | {TT} Hôm nay phường ta họp *đông chưa từng có*! Không ai biết đường ra!
+BBC-083 trung | N43.nghi.noi@.0 | {DUY} Tôi đặt taxi ra sân bay. Taxi đưa tôi tới đây. Bác sĩ khám cho tôi luôn rồi. *Tôi khỏe lắm.* Nhưng mà máy bay của tôi thì bay rồi.
+BBC-171 trung | N105.vui.noi@.35 N40.nghi@-.4 | Bến sông thì đông nghịt. Vì bản đồ dồn hết mọi địa chỉ ra đấy. Bà bán chè gánh hàng ra luôn. Một buổi chiều bà bán được bốn trăm bát, toàn cho *người đi tìm nhà mình*. ~BAT-065@.3:-7
+ can | N105.vui.noi | {CO} Uống miếng cho mát rồi lạc tiếp! *Lạc no mới có sức!*
+BBC-174 trung | N42.meu@-.35 N22.vui@.4 | Đám cưới đầu phố, cô dâu tới nơi thì chú rể đang ở đám khác. Đám khác ấy cũng thiếu chú rể, nên người ta giữ lại. *Bác bán phở đứng thay tạm mười lăm phút.* Vợ bác tới kịp. ~BAT-222@.3:-9
+ can | N22.ha.noi | {BO} Em ơi! Anh chỉ đứng *giữ chỗ* thôi mà em!
+ can | N42.gian.noi | {CO} Thế chú rể nhà tôi thì *đang đi giao phở* à?!
+BBC-012 trung | MIT.nghi@-.4 =842@.35,.0*1.0^tinh | Mít nghĩ ra một cách: hỏi sách phép. Quyển sách rung lên, nó mở phăng ra, nó đọc rõ to: "Muốn về nhà Bông, đi thẳng, rẽ trái, xem *trang năm mươi*." Mít lật trang năm mươi. Trang ấy dạy muối dưa. ~BAT-331@4:-5 ~BAT-332@6:-7
+ can | MIT.gian.noi | {MIT} Nó lệch đúng *ba mươi tám trang*! Đến sách phép cũng nhiễm!
+ can | COM.nghi.noi | {COM} Hay mình cứ muối dưa đi. *Lúc nào xong thì chắc tới nơi.*
+BBC-057 trung | COM.nghi@.35 BONG.nghi@-.35 =235@.0,.4*.8 | Cốm lôi ra một tờ bản đồ giấy. Tờ giấy thì không lệch. Nhưng cả bọn đứng nhìn nó mười phút. Xoay ngang, xoay dọc. Rồi Tèo lấy hai ngón tay *bấm vào tờ giấy, kéo ra cho to lên*. ~BAT-207@12:-9
+ can | TEO.nghi.noi | {TEO} Nó *không phóng to được*. Hỏng rồi.
+ can | DUY.nghi.noi | {DUY} Khoan. Muốn dùng bản đồ thì phải biết *mình đang đứng ở đâu* đã.
+ can | COM.nghi.noi | {COM} Mà mình cần bản đồ là vì *không biết mình đứng ở đâu* mà.
+BBC-174 trung | N171.vui.noi@0 | Chị phóng viên đứng giữa ngã tư: "Kính thưa quý vị, tôi đang có mặt tại hiện trường. *Hiện trường nào thì tôi chưa rõ.*" ~BAT-219@.3:-9
+# vd
+ can | N171.nghi.noi | {CO} Quay phim ơi? *Quay phim đâu rồi?* Dạ vâng, quay phim của tôi cũng lạc rồi ạ.
+BBC-057 trung | BO.nghi.noi@-.35 ME.gian@.35 | {BO} Em cứ tin anh. Đi thẳng, rồi rẽ trái, rồi lại rẽ trái, rồi lại rẽ trái, rồi rẽ trái.
+ can | ME.gian.noi | {ME} Anh ơi. Rẽ trái bốn lần là *mình đang đứng chỗ cũ* đấy.
+BBC-296 rong | ONG.vui@.2 BONG.nghi@-.55 | Cả phố có đúng một người vẫn về tới nhà. Ông nội tớ. Tối nào ông cũng về đúng bữa cơm, một tay cầm gậy, tay kia còn xách hộ hàng xóm mớ rau. ~BAT-222@.3:-9
+ can | BONG.ha.noi | "Ông ơi, *ông dùng ứng dụng gì* thế ạ?"
+ can | ONG.vui.noi | {ONG} Ông dùng *cây đa*.
+ can | BONG.nghi.noi | "Cây đa... tải ở đâu ạ?"
+ can | ONG.vui.noi | {ONG} Không tải được. *Phải đi tới tận nơi.*
+BBC-296 trung | ONG.vui.noi@-.35 =803@.4,.0*1.0^tinh | Ông có quyển sổ nhớ đường. Trong ấy không có số nhà. Chỉ có: "Tới cây đa thì rẽ phải. Ngửi thấy mùi cá kho là nhà bà Tư. *Chó sủa hai tiếng là sắp tới, sủa ba tiếng là đi quá rồi.*" ~BAT-222@.3:-8
+ can | BA.vui.noi | {BA} Hồi trẻ ông ấy đi *lạc sang nhà tôi*. Lạc một lần, bốn mươi năm chưa ra.
+ can | BONG.nghi.noi | "Thế nếu con chó *hôm nay đau họng* thì sao ạ?"
+ can | ONG.nghi.noi | {ONG} Thì mình vào nhà bà Tư, *mình hỏi thăm con chó*.
+BBC-296 rong | ONG.vui@.35 N43.vui@-.35 N117.ha@-.75 | Thế là cả phố rồng rắn đi theo ông. Người trước nắm áo người sau. Tới gốc đa, ông giơ gậy lên, cả đoàn rẽ phải. Có người còn quen miệng, *cúi xuống cảm ơn ông bằng câu "đã đến nơi"*. ~BAT-065@.3:-7
+ can | ONG.vui.noi | {ONG} Nhớ nhé. Ai lạc thì *đứng yên một chỗ*, kể xem mình ngửi thấy gì.
+ can | N43.ha.noi | {DUY} Cháu ngửi thấy mùi cá kho! *Cháu tới nhà bà Tư rồi!*
+== VẶN QUÁ TAY
+# rac 41
+BBC-019 trung | ONG.vui@.35 N30.vui@-.35 | Chú giao hàng xin ông đi cùng để học. Ông dạy chú: nhà cô Hoa thì có giàn mướp, nhà anh Tuấn thì hay cãi nhau lúc sáu giờ. Chú ghi vào sổ. Hôm ấy chú giao được bảy đơn, *đúng cả bảy, trừ con dê*. ~BAT-191@7:-7
+ can | N30.vui.noi | {TT} Bác ơi, đi thế này lâu hơn. Mà lạ lắm. *Người ta nhớ tên cháu.*
+BBC-046 trung | BONG.hao@0 =802@.55,.0*1.0^tinh | Nhưng mà đi theo ông thì chậm. Tớ sốt ruột. Tớ mặc áo thí nghiệm, tớ đeo kính. Tớ tìm ra cái máy chỉnh giờ cho cả thành phố. Trên máy ghi rõ to: "*Chỉnh đúng 38.*" ~BAT-065@.3:-8
+ can | DUY.nghi.noi | {DUY} Nhanh ba mươi tám thì *vặn ngược ba mươi tám*. Một nấc cũng không được hơn đâu.
+ can | BONG.hao.noi | "Biết rồi! Nhưng mà nó nhanh *ba ngày* rồi. Tớ vặn dư ra một tí cho *chắc*."
+ can | MIT.nghi.noi | {MIT} Lần gần nhất cậu nói "cho chắc" là lần cậu *đổ cả gói bột giặt*.
+BBC-046 trung! | BONG.hao@-.35 =802@.35,.0*1.2 | Tớ vặn một nấc. Hai nấc. Ba mươi tám. Rồi cái núm nó trơn quá. Rồi tớ thấy vui tay. Rồi tớ nghe một tiếng *rắc*. ~BAT-023@2:-6 ~BAT-023@4:-6 ~BAT-293@10:-2 !!RẮC!
+ can | BONG.nguong.noi | "Hình như... tớ vặn *ba mươi tám nghìn* rồi."
+BBC-046 trung | N315.ha.noi@0*2.3 | {MAY} Chị ơi! Ba mươi tám nghìn là em phải *chạy lùi* đấy ạ!
+ can | N314.ha.noi | {RU} Ối ối ối! Ai kéo em lùi thế?! *Em say xe! Em có đi xe bao giờ đâu!*
+BBC-297 rong! | BONG.ha@-.35 | *Vù.* Cả phố nhòe đi. Màu bay hết, chỉ còn màu nâu nâu như ảnh cũ. Trên cao treo cái biển to tướng: "*Hôm qua.*" Đường thì không lạc nữa. Nhưng cả thành phố *lạc sang ngày hôm qua rồi*. ~BAT-315@.2:-3 ~BAT-316@6:-6 !!HÔM QUA!
+ can | N117.ha.noi | {TT} Ơ! Bữa sáng hôm qua *tôi lại phải ăn lại* à?!
+ can | N72.ha.noi | {CT} Tuyệt vời! Hôm qua là *thứ Hai*! Mọi người họp lại từ đầu!
+ can | ME.nghi.noi | {ME} Nồi cơm hôm qua khê. Hôm nay lại hôm qua. *Tức là tôi phải ăn cơm khê hai lần.*
+BBC-297 trung | TEO.meu@-.35 MIT.gian@.35 | Tèo khóc, vì điểm mười tiếng Đức chưa có. Mít thì phải làm lại bài kiểm tra Mít vừa làm xong. Cô dâu phải cưới lại từ lúc trang điểm. *Bác bán phở trốn luôn.* ~BAT-222@.3:-9
+# buon
+ can | TEO.khoc.noi | {TEO} Thế... thế hôm qua tớ *có hắt hơi lại đúng cái ấy được không*?
+BBC-297 trung | N30.khoc.noi@.0 =800@.7,-.2*.9 | {TT} Bảy đơn hôm qua cháu giao đúng hết rồi. *Bây giờ nó lại quay về lưng cháu đây này!* Cả con dê nữa! Nó còn nặng hơn!
+ can | N105.nghi.noi | {CO} Bốn trăm bát chè hôm qua bán hết, hôm nay lại đầy nồi. *Tôi bán lại, mà tiền thì không được thu lại.* Thế là thế nào?
+BBC-297 trung | BONG.nguong@.0 | Tớ đi giữa cái phố hôm qua. Rồi tớ thấy một chuyện mà hôm qua tớ không thấy. Ông nội đứng ở đầu ngõ, đội cái mũ, cầm gậy. *Ông đang đợi ai đấy.* ~BAT-103@.3:-9
+BBC-297 trung | ONG.vui@.35 BONG.vui@-.4 | Hóa ra hôm qua, ông hỏi tớ: "Bông, đi bộ với ông một vòng không? Ông chỉ cho cây đa." Còn cái đứa đứng trước mặt ông, đứa ấy là tớ. Nó không ngẩng lên. *Nó đang nhìn điện thoại.* ~BAT-103@.3:-9
+ can | BONG.vui.noi | "Thôi ông ạ. *Cháu có bản đồ rồi.*"
+ can | ONG.vui.noi | {ONG} Ừ. Có bản đồ thì tốt. *Thế ông đi một vòng rồi ông về.*
+BBC-297 trung toi=.25 | ONG.nghi@.35 | Ông cười, ông bảo ừ. Rồi ông đi một mình. Ông vừa đi vừa ghi vào quyển sổ, chữ to thật to, *để người mắt kém nhất cũng đọc được*. Tớ đứng đấy, tớ xem ông ghi hết một trang. ~BAT-191@8:-7 ~BAT-191@12:-7
+ can | BONG.khoc.noi | "Ông viết cho cháu. *Cháu có ngẩng lên đâu mà biết.*"
+== ĐÚNG BA MƯƠI TÁM
+# nguy 47
+BBC-297 rong! | N315.ha@.4*1.7 BONG.ha@-.4 | *Reng reng reng!* Micro Giây chạy tới, thở không ra hơi: "Hôm qua sắp hết rồi ạ! Hết hôm qua là *hôm kia*! Rồi hôm kìa! Cứ thế này thì tối nay cả phố *cưỡi khủng long*!" ~BAT-023@.2:-2 ~BAT-023@1:-2 !!SẮP HẾT HÔM QUA!
+ can | N117.ha.noi | {TT} Không được! Hôm kia tôi *đau răng*!
+ can | TEO.ha.noi | {TEO} Khủng long á? *Có được chọn con không?*
+ can | MIT.gian.noi | {MIT} Tèo!!
+BBC-046 trung! | =802@.4,.0*1.1 BONG.ha@-.45 | Tớ chạy về cái máy. Kim thì loạn. Tớ không biết ba mươi tám nằm ở chỗ nào nữa. Tớ bật điện thoại hỏi. Điện thoại nói: "*Rẽ trái. Hôm kia ở bên phải.*" ~BAT-023@3:-4
+ can | DUY.ha.noi | {DUY} Phải hỏi vệ tinh! Nhưng mà vệ tinh *cũng lạc rồi*!
+BBC-295 trung! | N314.meu.noi@.0 | {RU} Hu hu. Em bay vòng vòng ba ngày nay rồi. Em chỉ biết mỗi *giờ*. Em có biết *chỗ* đâu. Ai chỉ cho em một cái mốc với!
+# giai 47
+ can | BONG.nghi.noi | "Cái mốc... Cái mốc không cần sóng... *Cái mốc mà mất điện vẫn còn đấy...*"
+BBC-297 trung | BONG:063.nghi@-.35 ONG.vui@.35 | Tớ nhìn quanh. Rồi tớ chạy tới chỗ ông. Lần này tớ cất điện thoại vào túi. Tớ ngẩng lên. "Ông ơi. *Ông dẫn cháu đi xem cây đa đi ạ.*" ~BAT-207@8:-9
+ can | ONG.vui.noi | {ONG} Ừ. Ông đợi câu ấy *từ hôm nay tới hôm qua*.
+BBC-297 trung | N315.ha.noi@0*2.3 | {MAY} Nhanh lên ạ! Còn *mười hai tiếng hôm qua* nữa thôi ạ!
+ can | ONG.vui.noi | {ONG} Đi bộ thì *không vội được* đâu cháu. Vội là lạc.
+BBC-296 rong | ONG.vui.noi@.1 BONG:063.vui@-.4 | Hai ông cháu đi. Ông chỉ từng chỗ: đây là cây đa, đây là cái giếng, đây là chỗ bà nội cháu mắng ông lần đầu. Tớ chép hết. Tớ nhắm mắt, tớ *ngửi thấy mùi cá kho thật*. ~BAT-191@11:-6 ~BAT-222@.3:-9
+ can | BONG:063.vui.noi | "Ông ơi, chỗ này cháu đi học qua *mỗi ngày hai lần*. Mà cháu chưa thấy cái giếng bao giờ."
+ can | ONG.nghi.noi | {ONG} Nó cũng thấy cháu đi qua mỗi ngày hai lần đấy. *Nó tưởng cháu bận.*
+BBC-296 trung | BONG:063.vui.noi@.0 | "Đây là chỗ con chó sủa. Một tiếng. Hai tiếng." Tớ đứng lại. Cửa nhà bà Tư mở ra thật. Bà Tư bưng ra đĩa cá kho, bà bảo ông: "*Hôm qua ông tới có một mình.*" ~BAT-142@8:-7
+BBC-295 rong | N314.vui@.35 =803@-.4,.0*1.1^tinh | Tối, tớ mở quyển sổ ra, tớ giơ thật cao, tớ đọc to lên trời: "Cây đa! Rẽ phải! Nhà bà Tư!" Trên kia, cái vệ tinh nín khóc. *Nó nhìn xuống. Nó thấy cây đa.* ~BAT-331@11:-4
+ can | N314.ha.noi | {RU} A! Em thấy rồi! *Cả mùi cá kho em cũng thấy!*
+ can | BONG:063.vui.noi | "Thế bây giờ em nhanh *bao nhiêu*?"
+ can | N314.vui.noi | {RU} Vẫn ba mươi tám ạ! Em nhanh có tí, *mà đúng tí ấy thì chị phải trả lại em*.
+BBC-046 trung | BONG:063.nghi@-.15 ONG.vui@-.75 =802@.6,.0*1.0^tinh | Tớ đặt tay lên núm. Ông đứng cạnh, ông đếm. Một nấc. Hai nấc. Tớ không vội. Ba mươi sáu. Ba mươi bảy. *Tay tớ run lắm.* Ông bảo: "Khoan. Thở đã." ~BAT-023@6:-5 ~BAT-023@8:-5 ~BAT-023@10:-5
+BBC-046 trung! | BONG:063.ha@-.3 N315.vui@.4*1.7 *134@0,-.5 | *Tách.* Ba mươi tám. Không hơn. Không kém. ~BAT-023@.2:0 ~BAT-331@1:-3 !!ĐÚNG 38!
+BBC-046 trung | N315.vui.noi@0*2.3 | {MAY} Em về chỗ đây ạ! *Lần này em đi bộ!*
+BBC-057 rong | &286(0>1)@0,-.2 | Màu tràn về phố. Xanh, đỏ, vàng. Biển "Hôm qua" lật lại thành "Hôm nay". Các ghim bản đồ bay rợp trời như chim về tổ, cái nào *cắm phập xuống đúng nhà cái nấy*. ~BAT-315@.3:-4 ~BAT-293@8:-4 ~BAT-293@9:-6
+ can | N30.khoc.noi | {TT} Đúng nhà rồi! Chị Hoa ơi! *Váy cưới của chị đây! Còn con dê thì...* thôi cho cháu bé.
+# ket
+ can | N22.vui.noi | {BO} Hôm nay rồi à? Thế thì tôi... *tôi về nhà tôi*! Nhà tôi! Vợ tôi!
+ can | N72.meu.noi | {CT} Ơ kìa, mọi người đâu? Họp *chưa xong thứ Hai* mà.
+BBC-018 trung | BI.vui@-.55 BONG.vui@.6 =435@.0,.0*1.0^tinh | Con dê ở lại nhà tớ. Bi đặt tên nó là Ba Mươi Tám. Cái quạt của mẹ thì mẹ cho nhà chùa luôn. Bố thì về lại cơ quan cũ. *Bên kia vẫn gọi điện hỏi bao giờ bố đi họp.* ~BAT-222@.3:-9
+ can | TEO.vui.noi | {TEO} Tớ thì được bốn điểm tiếng Việt. *Điểm này mới đúng địa chỉ.*
+BBC-296 trung | ONG.vui@.4 BONG.vui@-.35 | Từ hôm ấy, chiều nào tớ cũng đi bộ một vòng với ông. Tớ vẫn mang điện thoại. Nhưng mà tới cây đa thì *tớ cất vào túi*. Tới đấy tớ tự biết đường. ~BAT-222@.3:-9
+ can | ONG.nghi.noi | {ONG} Thế lỡ có hôm *ông quên đường* thì sao?
+ can | BONG.vui.noi | "Thì ông đứng yên một chỗ. *Cháu có quyển sổ mà.*"
+BBC-057 trung | N30.vui@.35 N105.vui@-.35 | Chú giao hàng giờ mang hai thứ: một cái điện thoại, một quyển sổ. Điện thoại chỉ tới đúng nhà. Còn quyển sổ thì nhắc: nhà này có em bé đang ngủ, *đừng bấm chuông, gõ nhẹ thôi*. ~BAT-222@.3:-9
+BBC-018 trung | DUY.vui.noi@.35 BONG.vui@-.35 | Duy bảo: ba mươi tám phần triệu giây thì bé thật. Nhưng ngoài đời, *ngày nào cũng có người ngồi bù cho đúng*, nên điện thoại của bạn mới biết đường về. Bé mà không ai để ý, thì nó hết bé. ~BAT-087@.4:-9
+BBC-018 trung | BONG.vui@0 | Cho nên máy thì phải chỉnh, chỉnh từng tí một. Còn người thì phải nhớ, *nhớ từng cái cây một*. Có cả hai thứ ấy thì đi đâu cũng về được nhà. ~BAT-222@.3:-9
+# lat
+BBC-017 trung | BI.hao@.0 | À, cái máy chỉnh giờ thì tớ cất kỹ rồi. Cất dưới gầm giường Bi. Tối nay, tới giờ đi ngủ, Bi vẫn ngồi chơi. Mẹ nhìn đồng hồ. Đồng hồ chỉ *ba giờ chiều*. ~BAT-023@9:-7
+BBC-017 trung! | ME.gian@.6 BI.nguong@-.55 =435@.05,.0*1.0^tinh | Mẹ mở cửa sổ. Ngoài trời có trăng. Mẹ quay lại nhìn Bi. Con dê đứng cạnh, *con dê đang ngậm cái núm vặn*. ~BAT-222@.3:-8 !!BA MƯƠI TÁM ƠI!
+ can | BI.nguong.noi | {BI} Mẹ ơi, con chỉ chỉnh có *ba mươi tám cái một phút* thôi mà.
+# chao
+BBC-018 trung | BONG.vui.noi@0 | [[ket:XEM TIẾP PHIM NÀY NHA!]] Bạn thử tả đường về nhà bạn bằng ba cái mốc xem. Không được dùng số nhà nhé. Tớ trước: cây đa, cá kho, *con dê*. Bông Đại Tỷ đây. ~BAT-223@.3:-9 +7s
