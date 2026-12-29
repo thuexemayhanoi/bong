@@ -224,7 +224,7 @@ Mỗi thư mục `dai-xxx/` cũng có kịch bản, phụ đề, ảnh bìa, SEO
 | [60](dai-060/) | Phiếu Bé Ngoan Bỗng Thành Tiền · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:34 | ✓ |
 | [61](dai-061/) | Cả Ngõ Đổi Nhà Lúc Chín Giờ Tối · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:06 | ✓ |
 | [62](dai-062/) | Ma Phải Đăng Ký Tạm Trú · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:40 | ✓ |
-| [63](dai-063/) | Biển Hiệu Ghi Gì, Phố Thành Thế · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
+| [63](dai-063/) | Biển Hiệu Ghi Gì, Phố Thành Thế · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:21 | ✓ |
 | [64](dai-064/) | Ngõ Nhà Bông Trôi Khỏi Bản Đồ · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
 | [65](dai-065/) | Mọi Thứ Từng Mất Bỗng Bay Về · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:24 | ✓ |
 | [66](dai-066/) | Mèo Mướp Trúng Cử Tổ Trưởng Khu Phố · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:19 | ✓ |
