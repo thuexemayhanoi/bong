@@ -244,7 +244,7 @@ Mỗi thư mục `dai-xxx/` cũng có kịch bản, phụ đề, ảnh bìa, SEO
 | [77](dai-077/) | Khoe Gì, Món Đó Lớn Gấp Đôi · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:26 | ✓ |
 | [78](dai-078/) | Rồng Rắn Lên Mây Thật · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:36 | ✓ |
 | [79](dai-079/) | Nhặt Thóc Cho Cả Thành Phố · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:28 | ✓ |
-| [80](dai-080/) | Mất Bò Mới Mọc Chuồng · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
+| [80](dai-080/) | Mất Bò Mới Mọc Chuồng · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:11 | ✓ |
 | [81](dai-081/) | Lời Nhắc Như Nước Đổ Lá Khoai · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
 | [82](dai-082/) | Đếm Cua Trong Lỗ · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
 | [83](dai-083/) | Góp Gió Thành Bão Thật · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:29 | ✓ |
