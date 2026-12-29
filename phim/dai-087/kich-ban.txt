@@ -26,7 +26,8 @@ BBC-014 trung | ME.gian.noi@-.3 BONG:063.nguong@.45 | Tớ chạy về tới nh�
  can | BONG:063.nguong.noi | "Dạ con về ngay lúc con nghe thấy mà! *Tại câu của mẹ nó đi bộ!*"
 ==! NẾU TIẾNG NÓI ĐI CHẬM NHƯ NGƯỜI ĐI BỘ
 # vd
-BBC-275 trung | BONG.vui.noi@-.3 | [[tuong:Nếu tiếng nói chỉ đi nhanh bằng người đi bộ]] Ngoài đời, tiếng nói chạy nhanh khủng khiếp. Bạn vừa mở mồm, người ta đã nghe xong rồi. [[so:343 mét mỗi giây/Tốc độ tiếng nói thật, ở 20 độ C/Nguồn: HyperPhysics, Georgia State University]] Ba trăm bốn mươi ba mét, *trong một giây*! ~BAT-087@.4:-7
+BBC-275 trung | BONG.vui.noi@-.3 | [[tuong:Nếu tiếng nói chỉ đi nhanh bằng người đi bộ]] Ngoài đời, tiếng nói chạy nhanh khủng khiếp. Bạn vừa mở mồm, người ta đã nghe xong rồi. Bạn nói 'bố ơi' ở đầu ngõ, *cuối ngõ đã có người 'ơi'*. ~BAT-087@.4:-7
+BBC-057 trung | BONG.ha.noi@.35 | [[so:343 mét mỗi giây/Tốc độ tiếng nói thật, ở 20 độ C/Nguồn: HyperPhysics, Georgia State University]] Ba trăm bốn mươi ba mét, *trong một giây*! Tớ chạy hết hơi cũng phải hơn một phút. ~BAT-087@.4:-7
 BBC-275 trung | N291.vui@-.5 N293.vui@.5 | [[luat:Tiếng nói ra là phải đi bộ/Mỗi giây được một mét rưỡi/Đã nói ra thì phải có người nghe]] Còn hôm nay, mỗi câu nói mọc ra hai cái chân. Một giây, được một mét rưỡi. Và *câu nào cũng phải đi tới nơi*. ~BAT-087@.4:-7 ~BAT-302@12:-5
 == NÓI BÂY GIỜ, LÁT NỮA NGHE
 # rac 36

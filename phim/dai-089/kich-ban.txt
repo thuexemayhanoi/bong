@@ -1,0 +1,198 @@
+tap: 1089
+khung: ngang
+phim: 89
+ten: Nếu Sao Thổ thả được vào bồn tắm
+nhom: Vũ trụ xàm xí
+do: BONG=168
+bia: SAO THỔ/NỔI?
+bia_kieu: vat
+bia_lech: -.2
+bia_gan: 1.2,.6,.6
+bia_canh: 1
+bia_luc: .5
+tieude: Nếu Sao Thổ Thả Được Vào Bồn Tắm? | Phim Hoạt Hình 3D Bông Đại Tỷ
+mota: Bông mở vòi nước, và Sao Thổ rơi xuống bồn tắm. Nó nổi! Thế là cả khu phố mở hội thi thả hành tinh: quả nào nổi, quả nào chìm, và vì sao Trái Đất lại chìm nhanh nhất? Rồi Bông tin vào tấm biển "sâu trung bình một mét". Đây là thí nghiệm tưởng tượng. Số liệu khối lượng riêng trung bình: Sao Thổ 687 kg/m³, Trái Đất 5.514 kg/m³, Sao Mộc 1.326 kg/m³, nước 1.000 kg/m³ (NASA NSSDC, Planetary Fact Sheet). Sao Thổ thật là quả cầu khí khổng lồ có lõi đặc, thả xuống nước sẽ tan ra chứ không bập bềnh như trong phim.
+tukhoa: Sao Thổ nổi trên nước, khối lượng riêng, hành tinh, Hệ Mặt Trời, trung bình cộng, khoa học vui, hài hước, phim hoạt hình 3D, nếu thì
+ghim: Bạn đã bao giờ bị con số "trung bình" đánh lừa chưa? Kể tớ nghe với 🪐
+# mo
+BBC-093 trung | BONG.vui.noi@-.4 N299.vui@.4 | Bảy giờ tối. Tớ vào nhà tắm. Trong bồn đã có người tắm trước tớ rồi. *Người ấy tròn vo, và đeo một cái vòng.* ~BAT-307@.4:-5 ~BAT-061@8:-5
+ can | N299.vui.noi | {TT} Ồ, chào em. *Nước hơi nguội nhỉ?*
+ can | BONG.ha.noi | "Ơ... *anh là ai đấy ạ?*"
+ can | N299.cuoi.noi | {TT} Đưa hộ anh *cái khăn nhỏ* với. Vành đai của anh dính bọt.
+BBC-093 trung! | N299.cuoi@0 | Anh ấy xoay một vòng. Cái vành đai quét qua kệ, *gạt phăng ba chai dầu gội*. ~BAT-048@7:-3 !!SAO THỔ!
+ can | N299.vui.noi | {TT} Anh là *Sao Thổ*. Anh đang nổi. Em thấy anh nổi không? *Nổi lắm nhé.*
+ can | BONG.nghi | Bạn đã bao giờ mở cửa nhà tắm ra, mà thấy *một hành tinh* đang kỳ lưng chưa? Tớ thì rồi. Hôm nay là lần đầu. ~BAT-207@.3:-9
+==! NẾU SAO THỔ THẢ ĐƯỢC VÀO BỒN TẮM
+# vd
+BBC-093 trung | BONG.vui.noi@-.45 =777@.5,-.1*1.3^tinh | [[tuong:Nếu Sao Thổ bé bằng quả bưởi và thả được vào bồn tắm]] Chuyện này có thật một nửa. Tớ không bịa đâu, *có số hẳn hoi*. ~BAT-087@.4:-7
+BBC-093 trung | DUY.vui.noi@.4 | [[so:687 cân/Một mét khối Sao Thổ, tính trung bình/Nguồn: NASA NSSDC]] Một mét khối nước nặng một nghìn cân. Một mét khối Sao Thổ, tính trung bình, chỉ có *sáu trăm tám mươi bảy cân*. ~BAT-087@.4:-7
+ can | BONG.vui.noi | "Nhẹ hơn nước! Tức là *nổi được*! Tính ra thì còn nhẹ hơn cả bố tớ ở dưới bể bơi."
+BBC-093 trung | &277(0>1)@0,-.2 | [[luat:Nhẹ hơn nước thì nổi/Nặng hơn nước thì chìm/Tính trung bình cả quả]] Thứ gì nhẹ hơn nước thì nổi. Nặng hơn nước thì chìm. Mà phải tính *trung bình*. Nhớ hai chữ ấy nhé. *Tí nữa nó lừa tớ đấy.* ~BAT-087@.4:-7
+== QUẢ BƯỞI CÓ VÀNH ĐAI
+# rac 36
+BBC-093 trung | BONG.nguong.noi@-.4 N299.nghi@.4 | Lỗi tại tớ. Tớ khuấy xà phòng thành vòng tròn, cho nó giống hoa văn trống đồng. Bọt xoay tít, trần nhà mở ra, và *tõm*. ~BAT-331@6:-5 ~BAT-307@12:-3
+ can | N299.vui.noi | {TT} Đang bay yên lành. *Tự nhiên thơm mùi sả chanh.*
+ can | BONG.nguong.noi | "Dạ... em xin lỗi. *Để em xả nước ấm cho anh nhé?*"
+BBC-093 trung | BI.vui@-.4 N299.vui@.35 | Bi chạy vào, sướng rơn. Nó tưởng đồ chơi mới. Nó thả vịt cao su lên vành đai, cho vịt *chạy bộ vòng quanh Sao Thổ*. ~BAT-073@.3:-8
+ can | BI.vui.noi | {BI} Anh ơi, cái vòng này *tháo ra ném được không ạ*?
+ can | N299.ha.noi | {TT} Không! Vòng này *toàn băng* đấy! Hàng tỷ cục băng! *Anh xếp mỏi tay lắm!*
+ can | BI.nghi.noi | {BI} Băng ạ? Thế có *vị dâu* không ạ?
+BBC-093 trung | BONG.vui.noi@-.4 N299.nghi@.4 =775@1.4,-.3*1.0 | Tắm chung với một hành tinh khó lắm. Anh ấy quay suốt ngày. Mười tiếng rưỡi là xong một vòng. Tớ vừa xoa xà phòng vào lưng thì *lưng đã đi đâu mất rồi*. ~BAT-222@.3:-8
+ can | N299.nguong.noi | {TT} Anh xin lỗi. *Anh ngồi yên không quen.*
+ can | BONG.vui.noi | "Thôi anh cứ quay đi ạ. *Em đứng yên một chỗ, xoa là đủ!*"
+BBC-093 trung | BI.hao.noi@-.35 =776@.4,.1*1.5^tinh | Bi còn tổ chức hẳn cuộc đua. Vịt vàng chạy ngược chiều quay. Xà bông chạy xuôi chiều quay. *Bàn chải đánh răng của bố thì văng ra ngoài ở vòng thứ ba.* ~BAT-048@14:-5
+BBC-093 trung | ME.gian.noi@-.35 N299.nguong@.4 | Mẹ đi vào cọ bồn. Mẹ thấy một cái vòng quanh bồn. Mẹ kêu trời: "Ai tắm mà để lại *cả vòng ghét* thế này!" Mẹ lấy bàn chải ra cọ. ~BAT-101@13:-5
+ can | N299.cuoi.noi | {TT} Hí hí! Nhột! *Bốn tỷ rưỡi năm rồi chưa ai kỳ cho anh!*
+ can | ME.ha.noi | {ME} Ơ kìa! *Cái ghét nó biết nói!*
+BBC-014 trung | BO.vui.Tham_ăn_thèm_thuồng@-.35 =547@.4,.1*1.3^tinh | Tớ bê anh ra phòng khách cho khô. Bố đi làm về, thấy một quả vàng ươm trên đĩa. Bố xoa tay, *cầm dao lên*. ~BAT-222@.3:-8
+ can | BO.vui.noi | {BO} Ái chà, *bưởi Diễn*! Sao năm nay nó *có quai* nhỉ?
+ can | BONG.ha.noi | "BỐ ƠI ĐỪNG! *Đấy là hành tinh thứ sáu!*" ~BAT-064@.4:-4
+ can | BO.ha.noi | {BO} Hành tinh thứ sáu? Thế *năm quả trước* con cất ở đâu?
+BBC-014 trung | BO.nguong@-.35 N299.vui.noi@.4 | Sao Thổ chẳng giận. Anh ấy còn khoe: "Anh to gấp hơn *bảy trăm năm mươi lần* Trái Đất đấy. To thế mà vẫn nổi. Trung bình, anh rất nhẹ nhàng." ~BAT-222@.3:-8
+ can | BO.nghi.noi | {BO} Bảy trăm năm mươi lần... *thế bao nhiêu múi*?
+ can | ME.nghi.noi | {ME} Nhà mình thì *trung bình* ai cũng bình tĩnh. Trừ bố con.
+BBC-093 trung | %1.gian@-.3*1.6 N299.vui@.4 | Con Mướp thì ngồi trên bồn cầu, nhìn anh ấy trừng trừng. Nó thò chân, ấn anh ấy xuống nước. Anh nổi lên. Nó ấn xuống. *Anh lại nổi lên.* ~BAT-061@6:-5 ~BAT-061@9:-5
+ can | %1.gian.noi | {MA} Meo. *Bực thật chứ.*
+ can | N299.cuoi.noi | {TT} Mèo nhà em *nặng trung bình bao nhiêu* đấy?
+BBC-018 trung | DUY.vui.noi@-.35 BONG.vui@.35 =776@1.1,.1*1.2 | Duy sang chơi, mắt sáng như đèn pha. "Nếu Sao Thổ nổi... thế *bảy quả còn lại thì sao*?" Tớ nhìn Duy. Duy nhìn tớ. *Tụi tớ cùng nhìn chai xà phòng.* ~BAT-160@12:-6
+ can | DUY.hao.noi | {DUY} Vì khoa học!
+ can | BONG.hao.noi | "Vì khoa học! ... Và vì *tớ muốn xem*!" ~BAT-331@4:-4
+# rac 41
+== HỘI THI THẢ HÀNH TINH
+BBC-283 rong! | N300.vui@-1.0 N301.vui@0 N302.vui@1.2 | *Tõm, tõm, tõm, tõm, tõm, tõm, tõm!* Cả Hệ Mặt Trời rơi xuống hồ đầu phố. Quả nào cũng đòi thi. Ai nổi thì thắng. ~BAT-307@.2:-3 ~BAT-307@.8:-3 ~BAT-307@1.4:-3 ~BAT-307@2:-3 ~BAT-307@2.6:-3
+BBC-283 trung | =776@-.1,.1*1.7 BONG.hao.noi@.8 | Trọng tài là vịt cao su. Lý do: *vịt là người nổi giỏi nhất khu này*. Vịt thổi còi. Bà con mang ghế, mang hạt dưa ra ngồi kín bờ hồ. ~BAT-058@10:-4 ~BAT-219@12:-6
+ can | N47.vui.noi | {BA} Tôi cược quả *to to có vằn* kia nhé! Nhìn chắc tay!
+ can | N105.vui.noi | {BA} Tôi cược quả đỏ đỏ! *Trông như quả hồng nhà tôi!*
+ can | =776@0,.0*2.2 | {MIT} Chít! *Không cá cược!* Đây là hội thi khoa học! ~BAT-058@.3:-6
+BBC-283 trung | N300.hao.noi@0 | Quả to có vằn là Sao Mộc. To nhất Hệ Mặt Trời. Anh ấy vặn người, khởi động, rồi vỗ bụng: "*Khí thôi mà. Nhẹ như bông ấy mà.*" ~BAT-222@.3:-8
+ can | N299.vui.noi | {TT} Cố lên em! *Thả lỏng cái vằn ra!*
+BBC-283 trung! | N300.ha@0 | Sao Mộc nhảy. *ÙM!* Nước bắn ướt ba dãy ghế. Anh ấy nổi được đúng một giây. Rồi anh ấy *từ từ... từ từ...* ~BAT-307@.8:0 ~BAT-219@4:-7 !!ÙM!
+BBC-282 trung | N300.meu.noi@0 | {TT} Ơ. ... *Sao trong này tối thế?*
+ can | N303.vui.noi | {CO} Thí sinh số một: *chìm*. Mời thí sinh lấy khăn ở quầy bên trái.
+BBC-283 trung | DUY.vui.noi@-.35 =777@.5,-.1*1.3^tinh | Duy giơ bảng. Sao Mộc nặng hơn nước một phần ba. "Vẫn là khí đấy, nhưng mà bị nén chặt quá. *Như cái va li của mẹ tớ.*" ~BAT-065@.6:-7
+ can | N300.nguong.noi | {TT} Anh có *ăn gì* đâu nhỉ... Dạo này anh chỉ hít vào thôi.
+BBC-283 rong | N302.ha@0 | Tới năm bạn tiếp theo. Sao Thủy chìm kiểu viên bi. Sao Kim chìm mà vẫn giữ dáng. Sao Hỏa chìm, còn cãi. Hai bạn cuối *nắm tay nhau chìm cho đỡ buồn*. ~BAT-307@3:-4 ~BAT-307@6:-4 ~BAT-307@9:-4 ~BAT-307@12:-4
+ can | N302.gian.noi | {TEO} Em không chìm! *Em đang lặn!* Lặn có chủ đích!
+ can | =776@0,.0*2.2 | {MIT} Chít. *Trọng tài ghi nhận: chìm có chủ đích.*
+BBC-283 trung | N299.hao.noi@0 | Sao Thổ thì nằm ngửa giữa hồ, gác chân lên vành đai, uống nước dừa. "Có người *nổi từ trong trứng*, biết làm sao được." ~BAT-078@6:-6 ~BAT-072@10:-5
+ can | N42.vui.noi | {CO} Anh ơi cho em xin *chữ ký lên phao* ạ!
+BBC-283 trung | N301.vui@.35 BONG.hao.noi@-.4 | Còn một quả cuối cùng. Xanh biếc, cài nơ đỏ, bé tí. Tớ nhận ra ngay. Đội nhà! *Trái Đất!* Tớ đứng lên ghế, tớ gào khản cả cổ. ~BAT-219@.3:-6
+ can | BONG.hao.noi | "TRÁI ĐẤT! CỐ LÊN! Cả nhà tớ *đang ở trên cậu* đấy!" ~BAT-072@.4:-5
+ can | N301.vui.noi | {NHI} Em sẽ cố ạ! Em... em cũng *có nhiều nước lắm* mà!
+ can | BONG.vui | Đúng mà! Ở lớp thầy bảo rồi. Ba phần tư mặt Trái Đất là nước. Nước thì làm sao mà chìm trong nước được! *Tớ chắc thắng một trăm phần trăm.* ~BAT-065@14:-6
+BBC-283 trung! | N301.ha@0 | Trái Đất nhảy. *Bủm.* Không nổi được giây nào. Rơi thẳng một mạch, như hòn sỏi. Vịt còn chưa kịp thổi còi. ~BAT-307@1:-2 ~BAT-207@4:-9 !!BỦM!
+ can | BONG.ha.noi | "Đợi đã! *Chắc bạn ấy đang lấy đà!*" ... Ba phút sau, vẫn chưa thấy lấy đà xong. ~BAT-160@6:-6
+BBC-283 trung | DUY.nguong.noi@.35 BONG.ha@-.35 | [[so:5.514 cân/Một mét khối Trái Đất, nặng nhất trong tám hành tinh/Nguồn: NASA NSSDC]] Duy lật bảng, nói lí nhí: "Trái Đất... đặc nhất cả hội. Một mét khối nặng *năm tấn rưỡi*. Giải... giải bét ạ." ~BAT-064@13:-6
+ can | BONG.meu.noi | "Nhưng mà... *ba phần tư là nước* cơ mà?"
+ can | DUY.nghi.noi | {DUY} Nước chỉ có một lớp mỏng ngoài da thôi. *Bên trong toàn đá với sắt.*
+BBC-283 rong | N47.cuoi@-1.1 N43.cuoi@-.4 N50.cuoi@.4 N40.cuoi@1.1 | Cả bờ hồ cười ầm. Cười xong thì khựng lại. Bà bán cá hỏi: "Khoan. *Thế là mình cũng chìm à?*" ~BAT-073@.3:-3 ~BAT-207@9:-8
+ can | N43.nguong.noi | {DUY} Dạ... *về mặt kỹ thuật* thì vâng ạ.
+BBC-283 trung | BONG.nguong@-.3 N301.khoc@.4 | Trái Đất ngoi lên được một chút, ngơ ngác nhìn quanh tìm tớ. Tớ là người reo to nhất hồ. Mà lúc ấy tớ... *tớ giả vờ buộc dây giày*. ~BAT-207@.3:-9
+ can | BONG.nguong | Mà hôm ấy *tớ đi ủng*. Làm gì có dây. ~BAT-207@.3:-9
+# buon
+BBC-282 trung | N301.khoc.Ngồi_bệt_ôm_gối@0 | Dưới đáy hồ, Trái Đất ngồi một mình. Nơ xẹp lép. Bên trên thì người ta đang vỗ tay. *Vỗ tay cho người khác.* ~BAT-207@.3:-9
+ can | N301.khoc.noi | {NHI} Em nặng quá. *Em xấu hổ quá.*
+ can | N300.long.noi | {TT} Ngồi xích vào đây em. Dưới này *vắng nhưng mà mát*.
+ can | N301.khoc.noi | {NHI} Bạn cài nơ đỏ trên kia... *bạn ấy có nhìn em không ạ*?
+== SÂU TRUNG BÌNH MỘT MÉT
+BBC-229 trung | N171.vui.noi@-.35 N299.hao@.4 | Tối đó, Sao Thổ lên ti vi. Cô phóng viên hỏi bí quyết. Anh ấy bảo: "Anh sinh ra đã thế rồi." Cả nước đi tìm cách *sống cho nhẹ*. ~BAT-219@.3:-7
+ can | N171.vui.noi | {CO} Vâng, xin nhắc lại quý vị: *sống trung bình thôi ạ*!
+ can | BO.vui.noi | {BO} Từ mai nhà mình *nhịn dọn nhà* nhé. Dọn nhà nặng lắm.
+BBC-281 rong | N299.hao@.5 BONG.vui@-.6 =776@-1.5,.1*1.3 | Sao Thổ thành ngôi sao. Phố mở luôn bể bơi hành tinh. Sao Thổ dạy lớp "Nổi Cơ Bản", ba mươi nghìn một buổi, *không cần học gì, cứ nằm đấy*. ~BAT-224@.3:-6
+ can | N299.vui.noi | {TT} Bí quyết hả? Trung bình phải nhẹ. *Trung bình là tất cả.*
+ can | TEO.vui.noi | {TEO} Em học một buổi rồi! *Em nằm giỏi lắm!* Mỗi tội cứ nằm là ngủ.
+BBC-281 trung | BONG.hao.noi@-.2 | Ở cửa bể có một tấm biển to: "Bể sâu trung bình *một mét*." Tớ cao một mét ba. Tớ tính nhẩm. Một mét thì nước tới ngực. *Tắm rửa thôi mà.* ~BAT-065@8:-6
+ can | COM.nghi.noi | {COM} Cậu cứ *mặc áo phao vào* đi nha. Biển là biển, nước là nước.
+ can | BONG.gian.noi | "Tớ là Bông Đại Tỷ! Tớ mặc... *cho đẹp thôi đấy nhé*!"
+ can | N303.vui.noi | {CO} Mời em. Nước hôm nay *trung bình là ấm*.
+ can | BONG.ha | Tức là một nửa bể thì *lạnh toát*, còn một nửa thì tớ nghi lắm. ~BAT-207@.3:-9
+BBC-281 trung | BONG.hao@0 | Tớ bước xuống. Nước tới cổ chân. Bước nữa, tới đầu gối. Dễ ợt. Tớ vẫy tay chào khán giả. Tớ bước thêm *một bước nữa*. ~BAT-061@3:-6 ~BAT-061@7:-6
+BBC-282 trung! | BONG.ha@0 | *ỤC!* Hết sàn. Dưới chân tớ là một cái hố sâu ba mét! ~BAT-307@.3:0 !!ỤC ỤC!
+BBC-281 trung | BONG.Choáng_váng_mắt_xoáy@-.3 N303.gian.noi@.4 | May có áo phao, tớ bật lên như cái nút chai. Cô cứu hộ kéo tớ vào bờ. "Chỗ này nửa mét, chỗ kia ba mét! *Cộng vào chia ra, trung bình là một mét!*" ~BAT-058@.4:-5
+ can | N303.gian.noi | {CO} Toán lớp bốn đấy! *Tôi đã cộng hai lần!*
+ can | =776@0,.0*2.2 | {MIT} Chít! *Tôi soát lại rồi. Vẫn đúng!* ~BAT-058@.3:-7
+ can | BONG.khoc.noi | "Thế sao cô không viết *'có hố'*?!"
+ can | N303.nguong.noi | {CO} Ờ nhỉ. Viết trung bình nghe nó *sang* hơn.
+BBC-281 trung | DUY.nghi.noi@-.35 TEO.vui@.35 | Duy gãi đầu: "Trung bình hay lừa lắm. Hai người ăn một con gà. Trung bình mỗi người nửa con. Nhưng nếu Tèo ăn hết *cả con* thì trung bình *vẫn là nửa con*." ~BAT-160@.3:-7
+ can | TEO.nguong.noi | {TEO} Sao tự nhiên... *lại lấy tớ làm ví dụ*?
+ can | COM.vui.noi | {COM} Thế người kia thì *đói meo*, mà trên giấy vẫn được nửa con gà hả?
+ can | DUY.nghi.noi | {DUY} Ừ. *Trên giấy thì no.*
+ can | BONG.gian | Tớ nhìn cái biển. Tớ nhìn cái hố. Một mét! Con số ấy đúng. Đúng y như trong sách. *Mà tớ thì vẫn uống ba ngụm nước.* ~BAT-078@13:-7
+ can | N303.nguong.noi | {CO} Ngụm to hay ngụm bé? *Để tôi tính trung bình.*
+BBC-001 trung | THAY.vui.noi@-.3 TEO.meu@.5 | Tớ sực nhớ hôm trước. Thầy trả bài, thầy khen: "Trung bình cả lớp *tám điểm*! Giỏi lắm!" Ai cũng vỗ tay. Tèo cũng vỗ tay. Mà Tèo thì *giấu bài xuống ngăn bàn*. ~BAT-072@7:-5 ~BAT-044@16:-6
+ can | THAY.vui.noi | {CT} Cả lớp mình *không có gì phải lo*! Tám điểm cơ mà!
+ can | TEO.meu | Bài ấy được ba điểm. Không ai biết cả. Vì con số tám nó *đẹp quá*, nó che mất Tèo rồi. ~BAT-207@.3:-9
+ can | BONG.nghi | Hôm ấy tớ ngồi ngay cạnh. Tớ có thấy Tèo giấu bài. Mà tớ được chín điểm, *tớ mải vỗ tay*. ~BAT-207@.3:-9
+# giai
+BBC-281 trung Hoàng_hôn_cam | N299.meu@.2 BONG:063.nghi@-.5 | Chiều hôm ấy bể vắng. Tớ quay lại lấy khăn. Sao Thổ vẫn nằm giữa bể. Nhưng anh ấy nghiêng. Lắc qua, lắc lại. *Vành đai chìm mất một nửa.* ~BAT-207@.3:-9
+ can | BONG:063.ha.noi | "Anh ơi! Anh *sắp chìm* à?"
+ can | N299.meu.noi | {TT} Không, không. Anh ổn. *Trung bình thì anh ổn.*
+ can | BONG:063.nghi | Câu này tớ nghe quen lắm. Bố hay nói. Mẹ hay nói. *"Nói chung là ổn."* Cứ nói chung, là y như rằng có chuyện riêng. ~BAT-160@.3:-8
+ can | BONG:063.nghi.noi | "Em không hỏi trung bình. *Em hỏi anh cơ.*"
+BBC-281 can Hoàng_hôn_cam | N299.khoc.noi | {TT} ... Ở giữa bụng anh có một cái lõi. *Nặng lắm.* Bên ngoài toàn khí, nên cộng vào chia ra thì vẫn nổi. Chẳng ai hỏi bên trong cả. ~BAT-207@.3:-9
+BBC-281 can Hoàng_hôn_cam | BONG:063.long | Hóa ra người đang nổi cũng có chỗ nặng. *Chỉ là không ai nhìn thấy thôi.* Tớ ngồi xuống thành bể, ngồi với anh ấy một lúc. ~BAT-207@.3:-9
+ can | N299.long.noi | {TT} Em cứ ngồi đấy. *Không phải nói gì đâu.* Có người biết là được.
+== CÁI NÚT DƯỚI ĐÁY
+# nguy
+BBC-282 trung! | N300.ha@.5 N301.so@-.4 | Đúng lúc đó, dưới đáy, Sao Mộc trở mình. Lưng anh ấy cọ vào một cái dây xích. *BỤP.* Cái nút xả nước bật ra! ~BAT-299@11:-1 ~BAT-129@8:-5 !!BỤP!
+BBC-282 trung | N301.khoc@0 | Nước xoáy ào ào xuống lỗ. Bọn hành tinh to thì mắc lại. Nhưng Trái Đất thì bé tí. *Trái Đất vừa khít cái lỗ.* ~BAT-028@.3:-4
+ can | N301.khoc.noi | {NHI} Cứu em với! *Trên em có người đấy ạ!*
+BBC-057 rong! | N22.Bám_víu_trên_dốc@-1.0 ME.Bám_víu_trên_dốc@0 N40.Bám_víu_trên_dốc@1.0 | Mà Trái Đất nghiêng một cái, thì *cả phố tớ cũng nghiêng*! Nồi phở trượt. Xe trượt. Mẹ tớ ôm cột điện! ~BAT-129@.3:-3 ~BAT-048@6:-4 ~BAT-048@7:-4
+ can | ME.ha.noi | {ME} BÔNG ƠI! *Con lại nghịch cái gì đấy hả?!*
+BBC-281 trung Hoàng_hôn_cam | N299.ha.noi@.4 BONG:063.ha@-.4 | "Để anh!" Sao Thổ hít một hơi, lao đầu xuống. *Nổi lên.* Lao xuống nữa. *Lại nổi lên.* Anh ấy đập nước đến đỏ cả mặt. ~BAT-307@5:-4 ~BAT-061@8:-5 ~BAT-307@10:-4
+ can | N299.khoc.noi | {TT} Anh... *anh nhẹ quá. Anh không xuống được!*
+ can | BONG:063.ha.noi | "Anh nín thở vào! *Anh nghĩ tới chuyện buồn đi!*"
+ can | N299.khoc.noi | {TT} Cả đời anh khoe mình nổi. *Tới lúc cần chìm thì không chìm nổi.*
+ can | BONG:063.so.noi | "Trái Đất ơi! Đừng buông tay! *Lần này tớ không giả vờ buộc dây giày đâu!*"
+BBC-281 trung Hoàng_hôn_cam | BONG:063.ha@-.2 =144@.5,.1*1.3 | Tớ ném cái phao xuống. Phao nổi. Ném cả con vịt xuống. *Vịt nổi, còn kêu "chít".* Mọi thứ nổi được thì đều không tới được chỗ cần tới. ~BAT-061@4:-5 ~BAT-061@8:-5
+ can | =776@0,.0*2.2 | {MIT} Chít! *Tôi đã cố hết sức!*
+ can | N303.ha.noi | {CO} Tôi lặn! ... *Trời ơi, tôi cũng mặc áo phao!*
+# nghi 41
+BBC-281 can Hoàng_hôn_cam | BONG:063.nghi.noi | "Nhẹ thì không xuống được. Nặng thì không lên được. Thế thì... *nặng đem xuống, nhẹ kéo lên*!" ~BAT-065@13:-5
+ can | DUY.ha.noi | {DUY} Đúng rồi! Tụi mình cứ thi xem *ai hơn ai*. Mà quên mất là *ghép vào được*!
+BBC-281 trung Hoàng_hôn_cam | N299.nghi@.35 BONG:063.hao.noi@-.4 | "Anh Sao Thổ! *Cho em mượn cái vòng!*" Anh ấy nhìn cái vành đai. Cái vành đai anh ấy xếp mất bao nhiêu năm. Rồi anh ấy *tháo ra*. ~BAT-207@.3:-9 ~BAT-331@13:-5
+ can | N299.long.noi | {TT} Băng thì nổi. *Cầm lấy đi em.*
+ can | BONG:063.long.noi | "Anh không tiếc à?"
+ can | N299.cuoi.noi | {TT} Tiếc chứ. *Trung bình thì hơi tiếc.* Nhưng mà nhanh lên!
+# giai 47
+BBC-282 trung | &278(0>1)@0,-.2 | Vành đai biến thành cái phao cứu hộ. Nhưng một cái phao thì không kéo nổi Trái Đất. Tớ hét gọi cả phố. *Có gì nổi thì mang hết ra đây!* ~BAT-331@.6:-4
+BBC-281 rong Hoàng_hôn_cam | N47.ha@-1.3 N43.ha@-.7 COM.ha@-.1 TEO.ha@.5 DUY.ha@1.1 | Can nhựa, xốp, thùng cá, ba mươi cái áo phao. Bà bán cá mang cả *hai buồng chuối*. Buộc vào nhau, buộc hết vào cái vòng. ~BAT-219@.3:-4 ~BAT-044@6:-5
+ can | N47.hao.noi | {BA} Chuối nổi đấy! *Tôi thử rồi!* Rơi xuống ao cả buồng, vớt lên vẫn bán!
+ can | DUY.hao.noi | {DUY} Một mình bạn ấy thì chìm! Nhưng *cộng thêm tất cả tụi mình*, chia trung bình ra, thì *nổi*!
+BBC-282 trung | N300.hao.noi@.2 =778@-.6,.1*1.4^tinh | Còn ai đem dây xuống đáy? Người nặng! Sao Mộc ngậm đầu dây, lặn một mạch, móc vào cái nơ đỏ. "*Lần đầu tiên anh thấy nặng cũng hay phết.*" ~BAT-307@.4:-4 ~BAT-048@11:-4
+ can | N301.khoc.noi | {NHI} Anh Sao Mộc ơi, *anh nặng tuyệt vời*!
+BBC-281 rong Hoàng_hôn_cam | BONG:063.hao@-.8 N299.hao@0 N303.hao@.9 | *Hai, ba, kéo!* Cả phố nằm rạp ra kéo. Phao căng dây. Chuối căng dây. Vịt cũng căng dây. Nước cuộn lên ùng ục. ~BAT-098@.4:-4 ~BAT-129@4:-4
+ can | BONG:063.hao.noi | "*KÉO!* Trên ấy có mẹ tớ! Có con Mướp! Có *cả nồi cá kho chưa ăn*!" ~BAT-098@.3:-4
+ can | N303.hao.noi | {CO} *Hai! Ba!* Ai nặng ngồi sau! Ai nhẹ ngồi trước! *Ai trung bình thì hô!* ~BAT-098@.3:-4
+BBC-281 trung! Hoàng_hôn_cam | N301.vui@0 =778@.5,-.1*1.3^tinh | *Ọp!* Trái Đất bật ra khỏi cái lỗ, trồi lên mặt nước, ngồi lọt thỏm trong vành đai Sao Thổ. Nơ lệch, *mồm còn ngậm một quả chuối*. ~BAT-307@.3:-1 ~BAT-072@4:-3 !!NỔI RỒI!
+ can | N301.khoc.noi | {NHI} Em... *em nổi này!* Em nổi này mọi người ơi!
+ can | BONG:063.khoc.noi | "Tớ nhìn thấy rồi! *Cậu nổi đẹp nhất hồ!*" ~BAT-331@.6:-5
+ can | N47.khoc.noi | {BA} Hoan hô! *Trả tôi hai buồng chuối nhé!*
+BBC-281 trung Hoàng_hôn_cam | N301.nguong.noi@-.35 N299.long@.4 | Trái Đất cúi đầu: "Em xin lỗi, tại em nặng quá." Sao Thổ bật cười: "Em nặng vì trong em có sắt, có đá. *Lại còn có cả nhà của người ta nữa.*" ~BAT-226@12:-6
+ can | N299.long.noi | {TT} Anh nhẹ, vì anh *chẳng chở ai cả*.
+ can | N301.cuoi.noi | {NHI} Thế hôm nay anh *chở em* rồi còn gì!
+BBC-281 trung Hoàng_hôn_cam | BONG:063.long@-.4 N299.cuoi@.35 | Rồi tớ thấy anh ấy không lắc nữa. Tớ hỏi cái lõi còn nặng không. Anh ấy bảo vẫn nặng. Nhưng mà hôm nay *có người hỏi rồi*. ~BAT-331@12:-6
+BBC-057 trung | ME.gian.noi@-.3 N22.nghi@.4 | Phố hết nghiêng. Nồi phở trôi về chỗ cũ. Mẹ buông cột điện ra, chỉnh lại tóc, *đứng rất bình tĩnh*, như chưa ôm bao giờ. ~BAT-226@.3:-7
+ can | N22.vui.noi | {TT} Chị ôm cột điện của tôi *chặt phết đấy* chị ạ.
+# ket
+BBC-283 trung Đêm_đèn_đường | N300.vui@-1.0 N299.vui@-.2 N301.vui@.6 | Tối muộn, tớ khuấy xà phòng lần nữa. Khuấy ngược lại. Bọt xoay thành vòng, sáng lên, và các hành tinh *bay từng quả về trời*. ~BAT-331@6:-4
+ can | N300.vui.noi | {TT} Chào em nhé! Lần sau nhớ *cho anh cái bể sâu hơn*!
+ can | N299.vui.noi | {TT} Vành đai anh để lại một mẩu. *Cho Bi ném.* Nhớ là không có vị dâu đâu nhé.
+BBC-001 trung | TEO.nguong@.35 BONG:063.long.noi@-.35 | Sáng hôm sau, tớ tới sớm. Tớ ngồi xuống cạnh Tèo. Tớ không hỏi cả lớp mấy điểm. Tớ hỏi: "*Còn cậu? Cậu thì sao?*" ~BAT-207@.3:-9
+ can | TEO.meu.noi | {TEO} Tớ... được ba điểm. *Tớ không hiểu bài phân số.*
+ can | TEO.nguong.noi | {TEO} Mà lúc cả lớp vỗ tay, *tớ cũng không dám nói*.
+ can | BONG:063.vui.noi | "Thế thì chiều nay sang nhà tớ. *Duy giảng, tớ rán chuối.*" ~BAT-065@.6:-6
+ can | TEO.cuoi.noi | {TEO} Hai buồng chuối ấy hả? *Phân số thế này thì tớ học được!*
+BBC-281 trung | N303.cuoi.noi@-.3 COM.vui@.4 | Còn ở bể bơi, cô cứu hộ đã thay tấm biển mới. Chữ to đùng: "Chỗ này nửa mét. *Chỗ kia ba mét. Mặc áo phao vào.*" Không sang nữa. Nhưng mà đúng. ~BAT-191@.3:-7
+BBC-093 can | BONG.vui.noi | Nói thật với bạn nhé. Sao Thổ ngoài đời là quả cầu khí khổng lồ. Chẳng có bồn nào vừa. Mà có vừa, thì thả xuống nó cũng *tan ra mất*, chứ không nằm uống nước dừa đâu. ~BAT-222@.3:-8
+ can | BONG.long.noi | Nhưng con số trung bình thì có thật. Nó cho bạn biết cả đám. Nó *không cho bạn biết từng người*. Muốn biết thì phải hỏi. ~BAT-331@12:-6
+ can | TEO.vui.noi | {TEO} Hỏi xong thì *rán chuối* ạ!
+# lat
+BBC-014 trung | ME.vui.noi@-.4 BI.vui@.2 BONG:063.vui@.8 | Tối ấy nhà tớ ăn nem. Mẹ rán bốn cái, dặn: "Hai chị em, mỗi đứa hai cái." Tớ đi rửa tay. *Rửa có hai mươi giây.* ~BAT-101@14:-6
+BBC-014 trung! | BI.nguong@.35 BONG:063.ha@-.35 | Tớ quay lại. Cái đĩa trống trơn. *Bi thì phồng cả hai má.* ~BAT-064@.6:-4 !!NEM ĐÂU?
+ can | BI.vui.noi | {BI} Bình tĩnh chị ơi! *Trung bình mỗi đứa vẫn là hai cái mà!*
+ can | BONG:063.gian | ... *Nó học nhanh thật.*
+ can | BONG:063.hao.noi | "Được. Thế từ mai chị em mình rửa bát. *Trung bình mỗi đứa một nửa.* Chị sẽ rửa phần không có gì!" ~BAT-065@11:-5
+# chao
+BBC-281 can | BONG.cuoi.nghieng | Nếu được thả một thứ thật to vào bồn tắm nhà bạn, *bạn sẽ thả cái gì*? Kể tớ nghe với!
+ trung | BONG.cuoi.vay@-.3 | [[ket:XEM TIẾP PHIM NÀY NHA!]] Đăng ký cho Bông nhé, và nhớ *mặc áo phao*, dù biển có ghi cái gì đi nữa. Bông chào bạn! +7s
