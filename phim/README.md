@@ -208,3 +208,20 @@ Giọng, nhạc và tiếng mới chỉ được máy kiểm (đo độ to, đ�
 | [198](tap-198/) | Mưa Rào, Đồ Đạc Nhà Tớ Tự Trèo Lên Cao! · Bông Đại Tỷ | 2:32 | ✓ |
 | [199](tap-199/) | Chạy Bộ Trên Vành Đai Sao Thổ! · Bông Đại Tỷ | 2:30 | ✓ |
 | [200](tap-200/) | Nếu Cả Thành Phố Là Cầu Trượt Thì Sao? · Bông Đại Tỷ | 2:30 | ✓ |
+
+## Phim dài khung ngang (10–15 phút, 1920×1080)
+
+Mỗi thư mục `dai-xxx/` cũng có kịch bản, phụ đề, ảnh bìa, SEO. Chưa phim nào đăng YouTube; chờ chủ kênh chốt kênh.
+
+| Phim | Tiêu đề | Dài | Dựng xong |
+|---|---|---|---|
+| [53](dai-053/) | Bi Chưa Duyệt Thì Trứng Không Chín · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
+| [60](dai-060/) | Phiếu Bé Ngoan Bỗng Thành Tiền · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
+| [62](dai-062/) | Ma Phải Đăng Ký Tạm Trú · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
+| [65](dai-065/) | Mọi Thứ Từng Mất Bỗng Bay Về · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
+| [66](dai-066/) | Mèo Mướp Trúng Cử Tổ Trưởng Khu Phố · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
+| [74](dai-074/) | Tin Nhắn Đã Thu Hồi Đi Lang Thang Tìm Người Nhận · Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
+| [76](dai-076/) | Ai Góp Ý Thì Phải Tự Làm Phần Đó · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
+| [86](dai-086/) | Nếu Nhà Ở Trên Trạm Vũ Trụ: Một Ngày 16 Bình Minh · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
+| [88](dai-088/) | Nếu Mỗi Lời Hứa Hão Đẩy Mặt Trăng Lùi Xa · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
+| [97](dai-097/) | Thư Hỏi Ý Kiến Từ Chính Mình Năm 2046 · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |

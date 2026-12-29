@@ -91,7 +91,7 @@ PX-1 rong> | COM@-.95^di=.5 TEO.Chạy@.2,-.7^di=-1 | Ra phố cũng phải *nh�
 Mẫu chạy được: `phim/thu-ngang/` (15 giây). Thêm vào đầu kịch bản:
 
 ```
-khung: ngang      // 1920×1080, không ép 150 giây; phim thật phải 10–15 phút
+khung: ngang      // 1920×1080, không ép 150 giây; phim thật phải 10–15 phút (600–900 giây)
 phim: 3           // số phim dài (1–110), máy lấy bài chủ đề NBG cho mở và kết
 ```
 
@@ -100,7 +100,48 @@ phim: 3           // số phim dài (1–110), máy lấy bài chủ đề NBG c
 - **Thời tiết:** ghi ngay sau bối cảnh: `BBC-089 Mưa_rào`. Có: `Sáng_sớm_tinh_mơ Trưa_nắng_gắt Hoàng_hôn_cam Đêm_đèn_đường Mưa_rào Sương_mù Không_khí_Tết Đêm_Trung_thu Gió_giật_mạnh Nắng_xiên_bóng_dài Đêm_không_trăng Nắng_vàng_sau_mưa`.
 - **Chuyển cảnh:** `>>218` trang sách, `>>219` giấy xé, `>>220` thu tròn, `>>221` ngăn kéo, `>>222` khói, `>>223` vật bay che khung, `>>286` đóng dấu che màn, `>>287` kéo rèm, `>>288` lật tờ biên bản.
 - **Tên 45 động tác và 14 nét mặt mới:** BMD-139 đến BMD-197 trong `tai-san/danh-muc-phim.json`. Thêm 36 động tác, 5 nét mặt BMD-239→275 và 296→299 trong `tai-san/danh-muc-phim-2.json`.
-- **Chưa nối vào kịch bản, phải gọi bằng mã:** 12 kiểu máy quay BMD-206→217, 4 kiểu mở phim BMD-224→227, thẻ tên, bảng luật, chữ chương, màn kết (BMD-229→237); và của kho phim 51–110: máy quay BMD-280→285, mở phim 289→291, bìa ngang 292, 293, thẻ CON SỐ THẬT 294, thẻ CHỈ LÀ TƯỞNG TƯỢNG 295.
+
+### Cú pháp chỉ có ở phim dài (đã nối vào xưởng 29/12/2026)
+
+Mẫu thật: `phim/dai-062/`, `phim/dai-086/`. Phim thử các thẻ: `phim/thu-ngang-3/`.
+
+**Dòng riêng giữa các cảnh**
+
+- `==! TÊN PHIM`: thẻ tên phim, đặt sau phần mở.
+- `== TÊN CHƯƠNG`: thẻ chương. Máy tự đánh số và tự viết mục lục vào mô tả trong `seo.json`.
+- `# rac 37`: vào đoạn "rắc rối" nhưng dùng bài NBG-037. Đổi số để nhạc các chương khác nhau.
+
+**Đặt ở đầu phần lời**
+
+| Viết | Ra gì |
+|---|---|
+| `[[luat:dòng 1/dòng 2/dòng 3]]` | bảng luật kỳ lạ |
+| `[[so:3,8 cm/nghĩa của số/Nguồn: NASA]]` | thẻ CON SỐ THẬT, **bắt buộc có nguồn tra được** |
+| `[[tuong:câu ngắn]]` | thẻ CHỈ LÀ TƯỞNG TƯỢNG |
+| `[[ten:TÊN/vai]]` | thẻ tên nhân vật |
+| `[[mo:290/TIÊU ĐỀ/dòng 1/dòng 2/dòng 3]]` | mở phim: 289 biên bản phường, 290 thư tay, 291 bản đồ; 224 dừng hình, 225 bản tin, 226 nhật ký, 227 camera |
+| `[[ket:CHỮ]]` kèm `+7s` ở cuối lời | màn kết có hai ô gắn video |
+
+**Vai phụ nói:** `{BI} câu nói` đọc cả câu bằng giọng vai ấy. Khóa: `COM MIT ME CO BA BAN BH BO ONG TT CT BI TEO DUY MAY MA COC NHI RU` (BGI-004 đến BGI-022). Người kể vẫn luôn là Trúc Ly. Mỗi phim nên có 15–25 câu như vậy.
+
+**Ảnh bìa ngang:** `bia_kieu: vat` (mặc định nên dùng), `mat`, `hang` (kèm `bia_so`), `hoang`; `bia_lech: -.14` đẩy hình sang phải chừa chỗ chữ; `bia_gan: 1.4,.6,.5` phóng to 1,4 lần quanh điểm ngang 0,6, dọc 0,5.
+
+**Máy tự làm:** cảnh dài quá 6 giây tự tách thành nhiều góc, nhắm vào người đang nói. Cảnh không ghi bối cảnh thì giữ luôn thời tiết, `toi`, `xam` của cảnh trước.
+
+**Độ dài:** phải ra 600–900 giây. Đo thật: khoảng 2.950 chữ, 115–120 dòng cảnh mới đủ 10 phút.
+
+**Lỗi hay gặp**
+
+- Bộ đồ nhóm (BTR-114, 165, 167…) vẽ ra cả nhóm người. Chỉ ghi cho một nhân vật trong cảnh, đừng để trong `do:`.
+- `BBC-160`, `BBC-161`, `BBC-119` có sẵn trăng khuyết. Phim có nhân vật Mặt Trăng thì dùng `BBC-327` hoặc `BBC-279`.
+- `BBC-017` có xe đạp che trước mặt, `BBC-247` có đám đông sẵn.
+- Đồ to đặt cạnh người dễ che mặt: để z âm hoặc đẩy ra ngoài x ±0,9.
+- Áo dài trắng (BTR-035) đi với cảnh đêm trông như đồ tang.
+- Bối cảnh tối mà mặt người đen thì thêm mã vào `TOI` trong `san.js`.
+
+### Dựng phim dài trên GitHub
+
+Ghi số phim vào `phim/hang-doi-dai.txt` (cách nhau bằng dấu cách), đẩy lên nhánh `dung-phim-dai`. Một máy đọc giọng và trộn tiếng, mười máy cùng quay, một máy ghép. Phim nằm ở artifact `dai-XXX`, giữ 5 ngày. Lấy về, kiểm, chép `phu-de.srt`, `anh-bia.jpg`, `seo.json` vào `phim/dai-XXX/` rồi chạy `python3 cong-cu/bang-tap.py`.
 
 ## Độ dài
 
