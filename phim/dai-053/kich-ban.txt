@@ -1,0 +1,143 @@
+tap: 1053
+khung: ngang
+phim: 53
+ten: Con dấu của Bi
+nhom: Nhà Bông
+do: BONG=033
+bia: BI CHƯA/DUYỆT
+bia_kieu: vat
+bia_canh: 6
+tieude: Bi Chưa Duyệt Thì Trứng Không Chín | Phim Hoạt Hình 3D Bông Đại Tỷ
+mota: Một buổi sáng, mẹ rán trứng hai mươi phút mà chảo vẫn lạnh. Trên không trung hiện hai chữ đỏ: CHƯA DUYỆT. Hóa ra từ hôm nay, việc gì chưa có dấu của Bi thì việc đó không xảy ra. Bố xin dấu để cạo râu, trường xin dấu để đánh trống, cả thành phố xếp hàng trước phòng ngủ của một cậu bé. Rồi Bông khắc một con dấu giả...
+tukhoa: em trai, chị em, con dấu, phim gia đình hài, hoạt hình chị em, quyền trẻ con, phim hoạt hình 3D, chuyện nhà
+ghim: Nhà bạn ai là người ít được hỏi ý kiến nhất? Hôm nay hỏi người ấy một câu xem sao nhé! 🔖
+# mo
+BBC-015 trung! | ME.nghi.nghieng@-.35 N183.chan@.3,.1 | Bảy giờ sáng. Mẹ tớ rán trứng. Lửa cháy to đùng. Hai mươi phút rồi mà quả trứng vẫn *lạnh ngắt*. Mẹ chọc chọc cái chảo. Cái chảo nhìn mẹ, nhún vai. ~BAT-007@.1:-8 ~BAT-034@7
+ trung | BO.ha.giat@0 *96@0,.3 | Bố vặn vòi nước. Nước chảy ra được nửa gang thì *đứng lại giữa không trung*. Trên dòng nước hiện hai chữ đỏ chót: *CHƯA DUYỆT*. ~BAT-058@6 !!CHƯA DUYỆT!
+ can | BONG.Rưng_rưng_cố_nén | Tớ định hắt xì một cái. *Hắt...* Hết. Chữ "xì" không ra. Nó nằm trong mũi tớ, chờ giấy tờ. ~BAT-053@2
+BBC-016 trung | ME.ha@-.7,-.2 BO.ha@.1,-.3 BONG.Rưng_rưng_cố_nén@.7 | Cả nhà nhìn nhau. Rồi cánh cửa phòng Bi mở ra, kêu két một cái. ~BAT-047@4
+BBC-181 trung | BI:127.Đắc_ý_nhếch_mép.noi@0 =567@0,.45*1 | {BI} *Người tiếp theo!* Nhớ mang theo đơn, một thức hai bản. Ai chưa rửa tay thì ra rửa tay.
+ rong+ | BI:127.hao.hong@-.35 =566@.5,0*1.7 =569@-1.05,-.3*1.3 | Em trai tớ. Bảy tuổi. Mặc vest. Đứng cạnh một con dấu *to hơn cả nó*. ~BAT-233@4
+==! CON DẤU CỦA BI
+# vd
+BBC-014 rong | ME.vui.chi@-.75 BO.vui.dt@-.25,-.3 BONG.hao.gio@.35 BI.nguong.gio@.85 | Muốn hiểu chuyện này, phải quay lại tối hôm trước. Cả nhà tớ họp gia đình, có ba việc: Chủ nhật đi đâu, tối mai ăn gì, và *sơn lại phòng Bi màu gì*. ~BAT-119@.1:-4 ~BAT-006@.3:-9
+ trung | BI.long.gio.noi@.4 ME.vui.chi@-.4 | {BI} Em thích màu xanh! Xanh kiểu con khủng long lúc nó *vừa tắm xong* ấy!
+ trung | ME.vui.noi@-.4 BI.nguong@.4 | {ME} Màu kem nhé, cho sạch. Thế là xong một việc.
+BBC-014 trung | BO.vui.dt@-.4 BONG.Đắc_ý_nhếch_mép.gat@.4 | Việc thứ hai: bố chọn lẩu, mẹ chọn cá, tớ chọn gà. Bi giơ tay, chọn *bánh sinh nhật*. Tớ bảo: "Có phải sinh nhật ai đâu." Cả nhà gật. Xong việc thứ hai.
+ can | BI.meu.gio | Việc thứ ba, Bi giơ cả hai tay. Tớ nói một câu mà sau này tớ ước gì *nuốt lại được*: "Trẻ con biết gì mà hỏi." ~BAT-066@7
+ trung | BI.Hối_lỗi_cụp_mắt.Quay_lưng_bỏ_đi@0 | Bi hạ tay xuống. Từng tay một. Rồi nó đi về phòng. Không ai để ý cả. *Vì cả nhà đang bận quyết định.* ~BAT-068@3:-4
+BBC-014 rong | ME.hao@-.95 BA.vui@-.5,-.3 BO.vui@0 BONG.hao@.45,-.3 %1@.8*1.3 BI.meu@1.2,-.1 | Trong nhà tớ, thứ tự có ý kiến như sau: mẹ, bà, bố, tớ, mèo Mướp, cái tủ lạnh, rồi mới tới Bi. *Mà Bi thì cũng ít khi tới lượt.* ~BAT-227@1:-5
+BBC-017@-1.5,0,1.5 toi=.25 trung | BI.meu.ngoi@-.35 =066@.4,.1*1.2 | Bi mở cái hộp đồ nhặt được ngoài chợ đồ cũ. Trong hộp có một nắm ốc vít, một cái răng khủng long giả, và một thứ gì đó... *đang ngáy*. ~BAT-205@7:-6
+ trung! | BI.ha.giat@-.45 N182.Ngái_ngủ@.35 *5@.35 | Một con dấu gỗ. Có mắt. Có miệng. Có cái cán bóng lộn vì ngày xưa nhiều người cầm. Nó mở một mắt ra nhìn Bi. ~BAT-331@.2:-3
+ can | N182.Mặt_nghiêm_kiểu_thủ_tục.noi | {COC} Ta là *Cộp*. Ta chỉ nghe lời một người thôi. Trong nhà này, *ai ít được hỏi ý kiến nhất*?
+ trung | BI.nguong.Chỉ_vào_mình@-.4 N182.vui@.35 | Bi nghĩ một lúc. Mèo Mướp thì được hỏi ăn cá gì. Cái tủ lạnh thì được hỏi có kêu không. Bi chỉ ngón tay vào ngực mình. *Cộp!* ~BAT-233@9.5
+== VĂN PHÒNG BI
+# vd 33
+BBC-181 rong< | BI:127.hao.Đóng_dấu@-.55 ME:121.nguong.Xếp_hàng_cầm_số@.15 BO.nguong.Xếp_hàng_cầm_số@.6,-.3 BONG.Bực_mà_nhịn.Xếp_hàng_cầm_số@1.05 | [[luat:Chưa có dấu Bi: việc đứng im/Có dấu rồi: việc mới chạy/Lệ phí: đọc một quyển truyện]] Thế là sáng nay, muốn làm gì cũng phải xin. Đơn viết tay. Lệ phí không lấy tiền. *Lệ phí là đọc truyện.* Đọc phải có giọng khủng long. ~BAT-217@.3:-8
+ trung | ME:121.nguong.Đọc_thư_run_tay@-.4 BI:127.suy@.4 =570@.02,.45*1 | Mẹ mặc nguyên bộ đồ đi họp, đọc truyện Khủng Long Đi Nha Sĩ, đủ cả tiếng khoan răng. Cộp! *Quả trứng chín cái xèo.* ~BAT-234@.3:-4 ~BAT-233@6 ~BAT-077@7
+ trung | BO.cuoi@-.35 BI:127.Mặt_nghiêm_kiểu_thủ_tục@.4 | Bố xin dấu để cạo râu. Bố viết vội quá, đơn chỉ ghi "cạo râu bên trái". Cộp! Bố đi làm hôm đó với *đúng một nửa bộ râu*. ~BAT-233@6 ~BAT-073@8:-4
+BBC-181 trung | ONG.nguong.gio@-.35 BI:127.nghi.noi@.4 | {BI} Ông xin ngủ trưa ạ? Ông ngủ *mấy phút*? Có ngáy không? Ngáy thì ông điền thêm mẫu số hai.
+ trung | %1@-.3*1.6^tinh BI:127.Mặt_nghiêm_kiểu_thủ_tục.lac@.35 | Mèo Mướp nộp đơn xin được meo. Bi đọc rất kỹ, rồi trả lại: đơn *thiếu chữ ký bằng chân sau*. Mướp há miệng. Không có tiếng nào phát ra. Lần đầu tiên nhà tớ yên tĩnh lúc bốn giờ sáng. ~BAT-048@4
+BBC-181 trung | BA.roi.Đọc_thư_run_tay@-.35 BI:127.vui.chi.noi@.4 | {BI} Bà xin duyệt cho tìm thấy kính ạ? Bà ơi, kính đang ở *trên đầu bà* mà. Việc này không cần duyệt đâu ạ.
+BBC-014 trung | N30.nguong.Gõ_cửa@0 | Ngoài cửa, chú giao hàng giơ tay gõ. Gõ mãi mà nắm tay cứ dừng cách cửa đúng một gang. Chú đứng đó, lịch sự, *gõ vào không khí*. ~BAT-053@5:-5
+ can | BONG.Rưng_rưng_cố_nén | Còn tớ xin nốt chữ "xì". Bi nhìn tớ một lúc, rồi nói: "Hồ sơ của chị... *để em nghiên cứu*." Tớ biết ngay. Nó vẫn nhớ câu hôm qua.
+# rac
+BBC-181 trung | BONG.nguong.Đọc_thư_run_tay@-.4 BI.thuong.ngoi@.4 =570@0,.45*1 | Tớ nộp lệ phí trước cho chắc. Truyện Gấu Con Tìm Mật, bốn mươi trang. Tớ đọc trang một, trang hai, rồi lật cái *vèo* sang trang bốn mươi. Hết truyện! ~BAT-179@6
+ can | BI.vui.ngoi | Lúc nghe truyện, Bi cởi vest, cởi kính, ngồi khoanh chân dưới đất. Nhìn lại thì vẫn là *thằng em bảy tuổi* của tớ, răng cửa còn thiếu một cái.
+ trung | BI.Bực_mà_nhịn.noi@.4 BONG.ha@-.4 | {BI} Chị đọc thiếu *ba mươi bảy trang*. Trang mười hai gấu con bị ong đuổi. Trang hai mươi gấu con khóc.
+ can | BONG.nghi | Tớ hỏi sao em biết, em đã biết đọc đâu. Bi bảo: "Em *xem hình một mình*. Em thuộc hết rồi. Tại hôm nào mọi người cũng bận."
+ can | BI.long.nghieng | Tớ quay lại trang ba, đọc cho tới hết. Lúc tớ đọc, Bi không nhìn trang sách. *Nó nhìn tớ.* Tớ hơi thấy lạ, rồi cũng quên luôn. ~BAT-234@.3:-6
+BBC-004 rong | HT.ha.Vò_đầu_bứt_tóc@-.7 THAY.Đơ_cứng@-.15,-.3 COM.ha@.4 TEO.cuoi.nhao@.95 =189@.1,-.9*1.2 | Tới trường mới thấy to chuyện. Bác bảo vệ đánh trống, trống không kêu. *Trống không kêu thì chưa vào lớp.* Bảy trăm học sinh đứng ngoài sân, sung sướng tột độ. ~BAT-003@.2:-6 ~BAT-225@8:-4
+ trung | TEO.hao.noi@-.4 DUY.suy@.4 | {TEO} Khoan! Nếu chưa duyệt thì bài kiểm tra ba điểm hôm qua của tớ cũng *chưa hề xảy ra* đúng không?
+ trung | DUY.hao.noi.Đếm_ngón_tay@.4 TEO.ha@-.4 | {DUY} Về mặt lô-gích thì đúng. Nhưng về mặt lô-gích thì *món quà sinh nhật của cậu* cũng thế.
+BBC-181 rong | THAY.Mặt_nghiêm_kiểu_thủ_tục.Xếp_hàng_cầm_số@-.2 HT.nguong.Xếp_hàng_cầm_số@.35,-.3 COM.vui.Xếp_hàng_cầm_số@.85 BI:127.hao.Đóng_dấu@-.85 | Mười giờ, cả trường kéo tới phòng ngủ em tớ. Thầy Nghiêm ngồi xổm trên cái ghế nhựa bé tí, đọc truyện *Voi Con Mất Dép*, giọng run run. Đọc xong thầy lau kính. Thầy bảo truyện hay. ~BAT-234@.4:-5 ~BAT-233@11
+BBC-168 trung | N170.nguong.noi@.35 N169.Vò_đầu_bứt_tóc@-.45 | {CT} Cả phường tôi *đứng im* từ sáng! Đèn đỏ không chịu chuyển xanh. Nước máy đứng giữa vòi. Ai là người ký duyệt? *Bao nhiêu* tuổi cơ?!
+BBC-026 trung | N22.khoc.gio@-.4 N50.Tham_ăn_thèm_thuồng.ngoi@.4 =031@.05,.5*1.2 | Quán phở đầu ngõ: nước dùng chưa được duyệt sôi. Khách ngồi *cắn đũa* từ sáng. Cái xe buýt số chín thì mới được duyệt đi nửa ngã tư, nên nó đứng đúng *giữa ngã tư*. ~BAT-012@.3:-7
+BBC-021 trung Nắng_xiên_bóng_dài | BONG.ha.Ngước_trời_chỉ_trỏ@-.3 COM.ha.Ngước_trời_chỉ_trỏ@.4 | Tới sáu giờ chiều, Mặt Trời vẫn treo trên nóc nhà. Nó cũng phải *nộp đơn xin lặn*. Nó đứng ngoài cửa sổ phòng Bi, chờ tới lượt, mặt đỏ lên từng phút. ~BAT-034@7
+BBC-004 trung | COM.Đơ_cứng.Múa_nhịp_đơn@0 | Cốm nộp đơn xin xoay ba vòng cho buổi múa. Bi cân nhắc rồi duyệt *hai vòng rưỡi*. Cốm biểu diễn xong, đứng quay lưng về phía khán giả, cúi chào... *cái tường*. ~BAT-067@7:-3
+BBC-181 trung | MIT.long.Đọc_thư_run_tay@.35 BI:127.suy@-.35 | Mít nộp đơn xin cao thêm mười phân. Bi đọc đi đọc lại, rồi thở dài: "Đơn này em cũng nộp từ *năm ngoái*. Chưa ai duyệt cho em cả."
+BBC-181 rong< | N170.cuoi.dua@-.1 N184.vui@.5,-.2 BI:127.ha@-.65 =569@1.1,-.35*1.5 | Chiều hôm đó, phòng ngủ của Bi chính thức treo biển: *VĂN PHÒNG BI*. Có trợ lý. Có máy phát số. Có cả một chồng hồ sơ cao tới trần nhà. ~BAT-227@.3 ~BAT-233@8
+ trung | N184.vui.noi@.4 BI:127.roi@-.35 | {MAY} Thưa sếp, còn *bốn nghìn hai trăm* đơn. Mặt Trời xin lặn lúc sáu giờ. Con sông xin chảy tiếp. Và một con ốc sên xin... rẽ trái.
+ trung | N171.vui.Cầm_micro_kể_chuyện@-.4 BI:127.nguong@.4 | Đài thành phố tới phỏng vấn trực tiếp: "Thưa ngài Bi, ngài có điều gì muốn nhắn tới *năm triệu người dân*?" ~BAT-219@.3:-9
+ can | BI:127.thuong.noi | {BI} Dạ có. Cô ơi, cô đang *ngồi lên con khủng long* của cháu.
+ can | BI:127.Choáng_váng_mắt_xoáy | Lúc đầu Bi thích lắm. Bi đọc từng đơn, hỏi từng câu, cân nhắc xem ốc sên rẽ trái có *hợp lý* không. Nhưng bốn nghìn hai trăm... thì em tớ mới học đếm tới *một trăm*.
+== DUYỆT BỪA
+# rac 37
+BBC-181 toi=.25 trung | BI:127.Ngủ_gật@-.3 N182.ha.noi@.45 | {COC} Này cậu nhỏ, đọc đã rồi hãy đóng! *Đừng nhắm mắt mà đóng!* Này! Này! ~BAT-205@.2:-6
+ trung! | BI:127.Ngái_ngủ.Đóng_dấu@0 *95 | Muộn rồi. Chín giờ tối, em tớ vừa ngủ gật vừa đóng. *Cộp. Cộp. Cộp. Cộp.* Đơn nào cũng duyệt. Kể cả những cái không phải đơn. ~BAT-233@4 ~BAT-233@4.8 ~BAT-233@5.6 !!CỘP CỘP CỘP!
+BBC-018 rong! | %9@-.5*1.6^tinh ONG.ha.giat@.35 =042@-.05,.4*2.2 | Sáng hôm sau, gà nhà ông nội được duyệt đẻ *trứng vuông*. Con gà đẻ xong, đứng dậy, quay lại nhìn, rồi nhìn ông nội. Hai bên cùng không biết nói gì. ~BAT-084@6
+BBC-019 trung | BA.ha.giat@.35 ONG.Đơ_cứng@-.4 =016@0,.5/.05*1.1 | Đơn tìm kính của bà nội lỡ được duyệt tới *bốn mươi lần*. Thế là kính mọc khắp nhà. Kính trong tủ lạnh. Kính trên cành khế. Con mèo cũng đeo kính, nhìn bà rất thông thái. ~BAT-023@4 ~BAT-024@6
+BBC-023 rong! | TEO.hao.cat@-.4 HT.ha@.4 COM.cuoi.che@1,-.2 | Tèo được duyệt làm *hiệu trưởng một ngày*. Việc đầu tiên thầy Tèo làm là bãi bỏ môn Toán. Việc thứ hai là hỏi: "Còn mấy tiếng nữa thì hết ngày?" Rồi nhận ra mình vừa *bãi bỏ môn cần để trả lời*.
+ trung! | BO.khoc.Quỳ_xin@-.35 =090@.4,.1*1.2 | Bố tớ được duyệt đi làm *cả Chủ nhật*. Cốm được duyệt chân trái đi hướng khác chân phải. Còn mưa thì được duyệt... *rơi ngược lên trời*. ~BAT-116@8:-4
+BBC-168 trung | N170.ha.noi.Vò_đầu_bứt_tóc@.35 N169.Đơ_cứng@-.4 | {CT} Ai duyệt cho *cột đèn đi dạo*?! Ai duyệt cho cái cầu nghỉ phép?! Nó gửi cho tôi cái bưu thiếp chụp ở biển đây này! ~BAT-219@.3:-9
+BBC-001 trung | THAY.nguong@-.4 COM.khoc@.1,-.2 BONG.Đơ_cứng@.6 =569@1.15,-.5*1.2 | Và bài tập về nhà. Ôi, bài tập về nhà. Có một cái đơn ghi "xin nhân đôi". Không ai nhận là *mình viết đơn ấy*. Cả lớp nhìn Duy. Duy nhìn trần nhà. ~BAT-067@.3:-9
+BBC-181 trung | BONG.gian.hong@-.45 BI:127.Rưng_rưng_cố_nén@.4 | Tớ đập cửa Văn phòng Bi: "Em duyệt cái gì thế này?!" Bi ngẩng lên. Hai mắt thâm quầng như gấu trúc. Tay phải nó sưng đỏ. Nó nói đúng ba chữ: *"Chị giúp em."* ~BAT-163@.2:-6
+BBC-181 trung | N182.Mặt_nghiêm_kiểu_thủ_tục.noi@.4 BONG.nghi@-.4 | {COC} Muốn giúp nó thì dễ thôi. Ngồi xuống. *Đọc từng tờ một.* Mất chừng ba ngày.
+ can | BONG.Mắt_đảo_tìm_cớ | Đáng lẽ lúc ấy tớ phải ngồi xuống đọc đơn cùng nó. Nhưng tớ đang đói. Và khi đói, tớ thường nghĩ ra những ý *rất nhanh và rất dở*. ~BAT-034@7
+== DẤU KHOAI TÂY
+# nghi
+BBC-015 trung | BONG.Đắc_ý_nhếch_mép.viet@-.3 =571@.4,.2*1.5 | Tớ lấy một củ khoai tây, cắt đôi, khắc hai chữ: *ĐÃ DUYỆT*. Khắc ngược cho nó in xuôi. Thực ra tớ khắc nhầm, nó thành *ĐÃ DUYỆT* có dấu nặng bay lên trời. Thôi kệ. ~BAT-191@.4:-4
+ trung | BONG.hao.Đóng_dấu@-.1 =089@.75,.1*1.3 | Đơn xin ăn trưa. *Cộp!* Tiếng nghe hơi bẹp. Nhưng nồi cơm sôi ngay, cá chín ngay, canh tự bốc khói! Khoai tây muôn năm! ~BAT-031@2 ~BAT-065@5
+BBC-014 rong | ME.vui@-.8 BO.vui.Ăn_bằng_đũa@-.3,-.3 BONG.cuoi.Ăn_bằng_đũa@.25 BA.vui@.75,-.3 =089@0,.45*1.4 | Cả nhà ngồi vào mâm. Hai hôm rồi mới có một bữa trưa không phải đọc khủng long. Ai cũng khen ngon. Tớ gật gù, không nói gì về củ khoai. *Người khôn thì không khoe.* ~BAT-079@3:-4 ~BAT-298@.3:-10
+# rac 117
+BBC-014 trung! | N182.gian.noi@.4 BONG.Đơ_cứng@-.4 | {COC} Dừng tay! *Bữa trưa này ai duyệt?* Mực gì mà... có mùi *bột*?
+ can | BONG.nguong.gai | Tớ định giải thích. Cộp ngửi một cái nữa. Rồi nó hét lên hai chữ mà cả đời tớ không quên: *HỦY NGƯỢC!* ~BAT-119@6 !!HỦY NGƯỢC!
+BBC-182 trung! | BO.ha.giat@-.4 BONG.ha.giat@.4 *38 | Miếng cá trong miệng bố *bay ra*. Cơm bay ngược từ bát về nồi, chín ngược thành gạo, gạo chui ngược vào bao. Con cá nhảy khỏi đĩa, kêu tạch một cái, *bơi đi mất*. ~BAT-120@.3 ~BAT-208@3
+ trung | BONG.Ngã_ngồi_toon.ha@-.3 ME.Choáng_váng_mắt_xoáy@.4 | Bụng tớ đang no thì *đói lại ngay lập tức*. Không phải đói thường. Là đói của một người chưa bao giờ được ăn bữa trưa ấy. ~BAT-034@3
+BBC-015 trung | ME.khoc.Vò_đầu_bứt_tóc@.35 =121@-.35,.1*1.3 | Mà bữa trưa chưa từng xảy ra, thì chồng bát mẹ vừa rửa cũng *chưa từng được rửa*. Bát bẩn lại. Bẩn cả bát hôm qua. Bẩn cả bát hôm kia. Mẹ nhìn tớ. Tớ ước gì mình là củ khoai. ~BAT-120@4
+# nguy
+BBC-182 trung! | N182.gian.gio.noi@0 | {COC} Có một dấu giả, thì *mọi dấu đều phải xem lại*! Tất cả đứng im! Chờ ta kiểm tra! ~BAT-058@6
+PX-1 rong! | N22.Đơ_cứng@-1 TEO.Đơ_cứng@-.45,-.3 COM.Đơ_cứng@.1 N117.Đơ_cứng@.6,-.3 MIT.Đơ_cứng@1.05 *96@0,.3 | Rắc. *Cả thành phố đông cứng.* Xe máy đứng giữa đường. Phở đứng giữa đũa. Một con chim sẻ treo trên trời như cái móc áo. ~BAT-231@.1 ~BAT-066@2
+ trung | BONG.ha.chi@0 | Tớ cũng cứng đờ, một tay chỉ lên trời, miệng còn há. Chỉ có mắt với tai là vẫn chạy. *Cả thành phố năm triệu người, không ai nói được câu nào.*
+BBC-190 rong | BI.ha.di@-.6^di=.5 | Trừ một người. ~BAT-068@.5:-3 +1.2s
+ trung | BI.meu.cui@0 =026@.5,.2*1.3 | Bi cởi áo vest, gấp lại, đặt xuống đường. Làm sếp để làm gì, khi *không còn ai để duyệt*.
+ trung | BI.so.Quay_người@0 | Bi đi giữa phố. Nó gọi bố. Bố không quay lại. Nó gọi mẹ. Nó gọi cả bác bán phở. *Yên tới mức nghe thấy tiếng giày mình.* ~BAT-207@.3:-3 ~BAT-068@5:-5
+BBC-024 trung | BI.long.gio@-.3 N29.Đơ_cứng@.4 =040@.05,.4/.4*1.8 | Bi đi qua xe kem. Cô bán kem đứng im, tay chìa ra một cây dâu. Bi muốn ăn bao nhiêu cũng được. Bi cầm lên. Rồi Bi đặt lại. *Vì không có ai bảo: "Một cây thôi nhé."* ~BAT-066@9
+BBC-015 trung | BI.nguong.nga@.3 =036@-.25,.3*1.4 | Bi vào bếp, tự rót sữa. Sữa đổ lênh láng. Bi nhắm tịt mắt, chờ bị mắng. Không ai mắng. Chờ thêm một lúc. Vẫn không ai mắng. *Thế mới đáng sợ.* ~BAT-078@2 ~BAT-066@8
+BBC-014 trung | BI.Mặt_nghiêm_kiểu_thủ_tục.gio@0 BO.Đơ_cứng.gai@-.7,-.2 ME.Đơ_cứng@.7,-.2 | Bi trèo lên ghế, hắng giọng: "*Cả nhà họp!* Ai đồng ý sơn phòng con màu xanh thì giơ tay." Bố đang giơ tay. Bi mừng quá. Rồi Bi nhìn kỹ. Bố đang *gãi đầu*. ~BAT-034@11
+ trung | BI.meu.Đọc_thư_run_tay.noi@-.3 ME.Đơ_cứng@.45 | {BI} Để con đọc truyện cho mẹ nhé. Kh... khờ... ủng... khủng. Khủng long. *Đi.* Mẹ ơi, chữ này đọc là gì hả mẹ?
+ can | BI.Rưng_rưng_cố_nén | Mẹ không trả lời. Bi lật sang trang sau, tự đọc bằng hình. *Như mọi hôm.* ~BAT-200@3:-6
+== CON DẤU CUỐI CÙNG
+# buon
+BBC-190 can | BI.meu.Đếm_ngón_tay | Bi thử đếm tới một trăm, xem đếm xong có ai tỉnh dậy không. Không ai tỉnh. Bi đếm lại lần nữa. Lần này đếm *chậm hơn*, cho mọi người có thời gian. ~BAT-207@.3:-6
+BBC-181 toi=.3 trung | BI.Rưng_rưng_cố_nén.Đóng_dấu@0 =568@.75,.2*1.3 | Bi chạy về, đóng dấu lấy đóng dấu để. Đơn của bố, đơn của mẹ. Nhưng hộp mực *cạn khô* rồi. Đóng vào chỉ còn cái vòng trắng. ~BAT-233@4:-6 ~BAT-056@7:-5
+BBC-181 trung | BI.meu.nghieng@-.4 N182.Ngẩn_ngơ_thương_nhớ.noi@.4 | {COC} Cậu hỏi sao ta nằm trong hộp đồ cũ à? Người ta cần *cái dấu*, chứ có ai cần ta đâu. Đóng xong là cất. Chẳng ai hỏi ta có mệt không.
+ can | BI.Rưng_rưng_cố_nén.noi | {BI} Thế... bác Cộp *có mệt không ạ*?
+ can | N182.Xúc_động_mím_môi | Con dấu một trăm hai mươi tuổi chớp mắt. Một giọt mực đỏ rơi xuống bàn. *Tách.* ~BAT-061@5
+ trung | BI.meu.Lau_bàn@-.35 N182.nguong@.35 | Bi lấy vạt áo lau mực cho nó, lau rất kỹ, như lau mặt cho em bé. Hai sếp ngồi cạnh nhau, *không ai duyệt ai*.
+ trung | N182.Hối_lỗi_cụp_mắt.noi@.4 BI.khoc@-.4 | {COC} Ta còn đúng *một dấu* cuối cùng thôi, cậu nhỏ ạ. Một dấu, một việc. Cậu muốn duyệt *việc gì*?
+BBC-014 trung | BONG.ha.chi@-.4 BI.khoc.ngoi@.45 | Bi ôm Cộp đi ra phòng khách. Nó ngồi xuống trước mặt tớ. Tớ đang đứng như cái giá treo mũ. *Nó không biết là tớ nghe được.* ~BAT-068@.3:-6
+ can | BI.khoc.noi | {BI} Chị ơi. Em có thích làm sếp đâu. Hôm nọ em chỉ muốn... *có ai hỏi em một câu thôi*.
+ trung | BI.Rưng_rưng_cố_nén.Kéo@.35 BONG.Đơ_cứng@-.3 | {BI} Chị hỏi em đi. Hỏi câu gì cũng được. Hỏi em *thích màu gì* ấy. Em có câu trả lời sẵn rồi mà.
+ can | BONG.Rưng_rưng_cố_nén | Tớ muốn hỏi lắm. Câu hỏi nằm ngay đầu lưỡi. Mà *chưa duyệt*. Hóa ra đây là cảm giác của em tớ. Có điều muốn nói, *mà cả nhà không ai chờ mình nói*. ~BAT-207@2:-4
+ trung | BONG.Xoa_đầu@-.2 BI@.2 | Bi với lên, kéo bàn tay cứng đờ của tớ xuống, đặt lên đầu nó. Nó đứng yên như thế một lúc lâu. *Coi như chị đang xoa đầu em.* ~BAT-207@.3:-4
+# nghi 41
+BBC-014 trung | BI.suy.nghieng@-.35 N182.nghi@.35 | Bi lau mũi vào tay áo. Nó nghĩ. Nó có thể duyệt cho chị Bông nói được. Hoặc duyệt cho mẹ. Hoặc duyệt cho... *cái bánh sinh nhật*.
+ can | BI.long | Nhưng một dấu thì chỉ cứu được một người. Mà nhà mình bốn người. Phố mình hai trăm người. *Thế thì phải viết một cái đơn thật khôn.* ~BAT-057@7
+ trung | BI.Mặt_nghiêm_kiểu_thủ_tục.viet@-.2 =572@.6,.1*1.5 | Nó lấy bút sáp, lè lưỡi ra viết. Chữ to chữ nhỏ, dòng lên dòng xuống. Viết mất đúng *hai mươi phút*. Tớ biết, vì tớ đứng một chân suốt hai mươi phút ấy. ~BAT-191@.4:-3 ~BAT-160@7:-7
+# giai
+BBC-014 trung+ | BI.vui.Đọc_thư_run_tay.noi@0 | {BI} *Giấy ủy quyền.* Từ nay, ai thương nhau thì *tự duyệt cho nhau*. Không phải xin em nữa. Nhưng trước khi quyết, phải *hỏi nhau một câu*. Ký tên: Bi.
+ can | N182.Xúc_động_mím_môi.noi | {COC} Một trăm hai mươi năm làm con dấu. Ta từng đóng cho ông huyện, ông tổng, cả ông vua. *Chưa ai dùng quyền của mình để... chia nó ra.*
+BBC-181 trung! | BI.hao.Đóng_dấu@0 *165@0,.2 | *Cộp.* Tiếng cuối cùng. Nhỏ thôi. ~BAT-233@.2 ~BAT-331@1 +1s
+PX-1 rong! | N22.cuoi.nhao@-1 TEO.cuoi@-.45,-.3 COM.cuoi.nhao@.1 N117.vui.vay@.6,-.3 MIT.cuoi.nhao@1.05 *36 | *BÙNG!* Xe chạy. Đèn xanh. Phở vào miệng. Con chim sẻ rơi một đoạn rồi mới nhớ ra là phải vỗ cánh. Cả thành phố thở ra cùng một lúc. ~BAT-242@.1 ~BAT-226@3 ~BAT-101@.5:-8 !!DUYỆT RỒI!
+BBC-014 trung! | BONG.khoc.nhao@-.35 BI.ha@.35 | Còn tớ, việc đầu tiên tớ làm là nhào tới. Câu nói mắc ở đầu lưỡi nãy giờ, tuột ra: "*Bi ơi, em thích màu gì?!*" ~BAT-070@.5
+ can | BI.Xúc_động_mím_môi | Bi mở miệng. Rồi ngậm lại. Rồi nói rất nhỏ: "Em... *em quên mất rồi*. Tại chờ lâu quá." ~BAT-066@5
+ trung | BONG.Ôm_nhau@-.3 BI@.3 | Không sao. Tớ bảo: "Em cứ nghĩ đi. *Bao lâu chị cũng chờ.*"
+# ket
+BBC-181 trung | N184.vui@.45 BI.vui.Xua_tay_từ_chối@-.3 =569@1.05,-.4*1.2 | Bốn nghìn hai trăm lá đơn được trả về tận tay từng người. Con ốc sên muốn rẽ trái thì quay sang hỏi *con ốc sên bên cạnh*. Con bên cạnh bảo: "Rẽ đi, tớ chờ." Thế là xong một hồ sơ. ~BAT-161@.4:-5
+BBC-018 trung | BO.nguong.gai@-.4 ME.nguong.nghieng@.35 | Bố hỏi mẹ: "Em có mệt không?" Mẹ suýt đánh rơi cái chậu. Mười lăm năm nay hai người bàn nhau đủ thứ chuyện, mà *câu ấy thì chưa ai xin duyệt bao giờ*. ~BAT-065@7:-5
+BBC-014 rong | ME.vui.nghieng@-.75 BO.vui@-.25,-.3 BI.suy@.25 BONG.vui@.75 | Tối hôm đó nhà tớ họp lại từ đầu. Có đúng một việc. Cả nhà ngồi nhìn Bi, *không ai nhắc bài*. Bi nghĩ mười lăm phút. Bố ngủ gật hai lần. ~BAT-006@.3:-9 ~BAT-053@6:-6
+ can | BI.cuoi.gio.noi | {BI} Màu xanh! Xanh khủng long! Loại *vừa tắm xong*!
+BBC-014 trung | BI.cuoi.vo@-.35 BONG.cuoi.gio@.45 =202@.05,.4*1.4 | Và tối đó cả nhà ăn *bánh sinh nhật*. Không phải sinh nhật ai hết. Trên mặt bánh, mẹ bắt kem sáu chữ: *Chúc mừng ngày hỏi Bi*. Bi đếm chữ hai lần, vẫn thấy vừa đủ. ~BAT-072@4:-5
+BBC-017@-1.5,0,1.5 trung | BO.cuoi@-.55 BI.cuoi.nhao@.05 BONG.cuoi@.6 | Phòng Bi bây giờ xanh lè. Xanh tới mức bố bước vào, *da mặt bố cũng xanh theo*. Bố vẫn còn đúng nửa bộ râu. Bố bảo để thế, đi họp ai cũng nhớ mặt. ~BAT-073@8:-3
+BBC-001 trung | TEO.vui.noi@-.4 DUY.thuong@.4 | {TEO} Duy ơi, tớ hỏi cậu một câu đúng quy trình nhé. *Cho tớ chép bài được không?*
+ can | DUY.hao.noi | {DUY} Cảm ơn cậu đã hỏi. *Không.*
+BBC-168 trung | N170.vui.noi.gio@.35 N169.Ngủ_gật@-.4 | {CT} Từ nay, trước khi ký giấy gì, tôi đều hỏi: *bà con thấy sao?* Tôi hỏi từ tám giờ sáng. Bây giờ là ba giờ chiều. Bà con... vẫn đang thấy. ~BAT-218@.3:-9
+BBC-168 trung | N170.vui@.35 N182.vui@-.35 N169.vui@.95,-.3 | Cộp về hưu, sang phường làm... *cái chặn giấy*. Nó bảo đời nó chưa bao giờ nhàn thế. Ai tới hỏi "chuyện này có được không ạ", nó chỉ nói: "*Hỏi người nhà cậu đi.*"
+BBC-014 trung | BONG.vui.Xoa_đầu@-.3 BI.vui@.3 | Tớ từng nghĩ người có quyền to nhất là người được nói "không". Em trai tớ dạy tớ khác. *Quyền to nhất là cho phép người khác.*
+# lat
+BBC-015 trung | ME.ha.giat@-.45 N183.chan@.3,.1 | Sáng hôm sau. Mẹ rán trứng. Lửa to đùng. Quả trứng... *lạnh ngắt*. Trên không hiện lên bốn dấu chân mèo. ~BAT-034@6
+ trung | N182.nguong@.35 %1@-.35*1.7^tinh | Mèo Mướp đang ngồi *trên đầu con dấu*. Nó liếm chân. Nó nhìn cả nhà. Nó chưa duyệt. ~BAT-080@7 !!MÈO CHƯA DUYỆT
+# chao
+BBC-014 can | BONG.cuoi | À quên. Tờ đơn của tớ, Bi trả lại từ hôm qua rồi. Nó duyệt. Có cả hình trái tim. *Hắt... XÌ!* ~BAT-062@7.5 +.6s
+ trung | BONG.cuoi.vay | [[ket:XEM TIẾP PHIM NÀY NHA!]] Hôm nay bạn thử hỏi người ít nói nhất nhà một câu xem: *"Bạn thích gì?"* Rồi chờ. Chờ lâu cũng được. Đăng ký kênh nhé, Bông chào bạn! +7s
