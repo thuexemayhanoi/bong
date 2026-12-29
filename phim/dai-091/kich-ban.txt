@@ -1,0 +1,165 @@
+tap: 1091
+khung: ngang
+phim: 91
+ten: Nếu cả nhà sống theo giờ Sao Hỏa
+nhom: Nếu thì
+do: BONG=029
+bia: NGÀY DÀI/24:39
+bia_kieu: vat
+bia_lech: -.12
+bia_gan: 1.02,.6,.6
+bia_canh: 8
+bia_luc: .5
+tieude: Nếu Cả Nhà Sống Theo Giờ Sao Hỏa? | Phim Hoạt Hình 3D Bông Đại Tỷ
+mota: Một ngày trên Sao Hỏa dài hơn ngày của mình 39 phút 35 giây. Bông mê quá, bắt cả nhà sống theo giờ Sao Hỏa để được ngủ thêm. Rồi bữa sáng trôi dần tới nửa đêm, Bông tới trường thì trường đã tan, phố chia hai múi giờ, và cả nhà mỗi tuần chỉ gặp nhau được 15 phút. Số liệu: ngày mặt trời trên Sao Hỏa dài 24 giờ 39 phút 35 giây, trên Sao Kim dài khoảng 116 ngày 18 giờ (Royal Museums Greenwich).
+tukhoa: giờ Sao Hỏa, một ngày trên Sao Hỏa dài bao lâu, Sao Hỏa, gia đình, nếu thì, khoa học vui, hài hước, phim hoạt hình 3D
+ghim: Nếu mỗi ngày nhà bạn có thêm 39 phút, cả nhà sẽ làm gì cùng nhau? 🕯️
+# mo
+BBC-288 trung | BONG.vui.noi@0 | Bảy giờ sáng. Tớ dậy đúng giờ, ăn sáng no, mặc quần áo sạch. Tớ tới trường. Hôm nay tớ là người *tới sớm nhất*! Cổng trường chẳng có ai! ~BAT-222@.3:-8
+BBC-288 trung | BONG.nghi@-.4 N20.ha.noi@.4 | Bác bảo vệ cầm chùm chìa khóa, nhìn tớ, nhìn cái mặt trời đang lặn, rồi lại nhìn tớ. "Cháu ơi, trường *tan được ba tiếng rồi*." ~BAT-207@11:-8
+ can | BONG.ha.noi | "Tan ạ? Nhưng đồng hồ nhà cháu mới có *bảy giờ sáng*!"
+ can | N20.nghi.noi | {TT} Nhà cháu ở *hành tinh nào* đấy?
+ can | BONG.nguong.noi | "Dạ... *Sao Hỏa* ạ."
+ can | N20.vui.noi | {TT} À. Thế mai cháu nhớ *đi sớm hơn một tí*. Đường xa đấy.
+==! NẾU CẢ NHÀ SỐNG THEO GIỜ SAO HỎA
+# vd
+BBC-018 trung | BONG.vui.noi@-.35 =787@.6,.0*1.2^tinh | [[tuong:Nếu một nhà ở Trái Đất lại sống theo giờ Sao Hỏa]] Trái Đất quay một vòng hết hai mươi bốn giờ. Sao Hỏa thì quay thong thả hơn, như bố tớ sáng Chủ nhật. ~BAT-087@.4:-7
+BBC-018 trung | DUY.vui.noi@.35 | [[so:24 giờ 39 phút 35 giây/Một ngày trên Sao Hỏa/Nguồn: Royal Museums Greenwich]] Một ngày ở trên ấy dài hơn ngày của mình *ba mươi chín phút ba mươi lăm giây*. Sáng nào cũng được cho không! ~BAT-087@.4:-7
+ can | BONG.vui.noi | "Cho không! *Bạn có nghe thấy hai chữ ấy không?*" Tớ thì nghe rõ lắm.
+BBC-014 trung | &281(0>1)@0,-.2 | [[luat:Mỗi ngày dài thêm 39 phút/Mai lại muộn hơn hôm nay 39 phút/Đã theo là phải theo mãi]] Ba mươi chín phút, nghe thì có tí teo. Nhưng nó *cộng dồn*. Nhớ hai chữ ấy nhé. ~BAT-087@.4:-7
+== BA MƯƠI CHÍN PHÚT CHO KHÔNG
+# rac 36
+BBC-017@-1.5,0,1.5 trung | BONG:039.Ngái_ngủ@0 | Chuyện bắt đầu từ cái giường. Sáng nào mẹ gọi, tớ cũng xin "cho con ngủ thêm một tí". Mẹ hỏi một tí là mấy phút. Tớ tính rồi: vừa đẹp là *ba mươi chín phút*. ~BAT-205@.3:-7
+ can | ME.gian.noi | {ME} Mẹ đếm tới ba! *Một! Hai! Hai rưỡi!*
+BBC-001 trung | THAY.vui.noi@-.35 BONG.vui@.35 | Hôm ấy ở lớp, thầy giảng bài Hệ Mặt Trời. Thầy bảo ngày trên Sao Hỏa dài hơn ngày của mình ba mươi chín phút. Cả lớp chép vào vở. Riêng tớ thì *buông bút, há hốc mồm*. ~BAT-065@16:-5
+BBC-014 trung | BONG.hao.Phát_biểu_trên_bục@0 | Thế là tớ họp cả nhà. Tớ trình bày: theo giờ Sao Hỏa thì không ai mất gì, ngày nào cũng *được thêm*. Tớ hỏi ai không thích được thêm thì giơ tay. ~BAT-065@15:-6
+ can | BO.vui.noi | {BO} Thêm ba mươi chín phút *ngủ* à? Bố đồng ý! Bố đồng ý cả hai tay!
+ can | ME.vui.noi | {ME} Thêm ba mươi chín phút không ai gọi "mẹ ơi"... *Mẹ ký ở đâu?*
+ can | BI:170.vui.noi | {BI} Em được chơi thêm đúng không? Em theo! *Em mặc quần áo rồi!*
+ can | BI:170.vui | Bộ đồ ngủ của Bi là bà may. Một nửa ban ngày, một nửa ban đêm. Hai cái đồng hồ ở bụng. *Bi chưa biết xem giờ*, nên cái nào nó cũng thích. ~BAT-222@.3:-9
+BBC-014 trung | ONG.nghi.noi@-.35 BA.meu@.35 | Riêng ông bà nội thì không. Ông bảo: "Ông hẹn uống trà với mấy ông bạn lúc sáu giờ, *bốn mươi năm nay rồi*. Sao Hỏa có trà không mà theo?" ~BAT-222@.3:-8
+BBC-015 trung | N340.vui.noi@-.3 =847@.5,.0*1.4 | Cụ Cóc nghe nói, cho tớ mượn cái đèn bão. Đèn này lạ lắm. Thắp lên thì cháy đúng ba mươi chín phút, *rồi tự tắt*. Không hơn, không kém một giây. ~BAT-331@6:-5
+ can | N340.nghi.noi | {COC} Nhớ nhé. Đèn này soi được đường, soi được sách. Nhưng nó *sáng nhất khi có đông người*.
+ can | BONG.vui.noi | "Vâng ạ!" ... Tớ gật đầu. Tớ chẳng hiểu gì. *Tớ đang tính giờ ngủ.*
+BBC-014 trung | BONG.hao@-.35 =788@.4,.1*1.3^tinh | Tớ xé quyển lịch cũ, vẽ quyển lịch mới. Trên Sao Hỏa, một ngày gọi là một "sol". Thứ Hai thành Sol Một. Còn Chủ nhật thì tớ xếp *hai lần cho chắc*. ~BAT-044@.3:-6
+BBC-014 trung | BO.vui@-.5 ME.vui@.1 BI:170.vui@.6 | Ngày thứ nhất, tuyệt vời. Bố ngủ nướng. Mẹ uống hết một tách trà *lúc nó còn nóng*, lần đầu tiên sau bảy năm. Ngày thứ hai, vẫn tuyệt vời. ~BAT-226@.3:-7
+BBC-001 trung | THAY.nghi.noi@-.35 BONG.vui@.35 | Ngày thứ ba, tớ tới lớp muộn hai tiếng. Thầy hỏi lý do. Tớ thưa: "Dạ, em *không muộn* ạ. Tại Trái Đất quay nhanh quá." Thầy ngồi xuống ghế. ~BAT-207@13:-9
+ can | THAY.khoc.noi | {CT} Ba mươi năm dạy học. *Lý do này tôi chưa nghe bao giờ.*
+ can | TEO.vui.noi | {TEO} Thưa thầy, em cũng muộn ạ! Nhưng tại *em ngủ quên thôi* ạ.
+BBC-057 trung | BO.nguong@-.3 N42.ha@.4 | Ngày thứ năm, bố tới cơ quan lúc mười một giờ trưa. Bố chào "chúc buổi sáng tốt lành", rồi bật máy tính. Cả phòng thì đang *cầm hộp cơm*. ~BAT-219@.3:-8
+ can | N42.nghi.noi | {CO} Anh ơi, hôm nay anh làm *nửa ngày sau* hay nửa ngày trước ạ?
+ can | BO.vui.noi | {BO} Anh làm *ngày của Sao Hỏa*. Thế... còn hộp cơm nào không em?
+BBC-216 trung | ME.ha@-.35 N47.nghi@.4 | Ngày thứ bảy, mẹ xách làn đi chợ sớm. Chợ vãn từ bao giờ. Chỉ còn bà bán cá đang ngồi đếm tiền. Trong chậu còn đúng một con cá. *Con cá cũng đang ngáp.* ~BAT-222@.3:-8
+ can | ME.nguong.noi | {ME} Dạ... thế *con cá kia* bao nhiêu ạ? Con đang buồn ngủ ấy.
+ can | N47.vui.noi | {BA} Chị đi chợ *sớm cho ngày mai* hả? Chăm thế!
+BBC-015 trung Đêm_đèn_đường | =790@-.3,.1*1.3 BI:170.vui@.6 | Ngày thứ hai mươi chín, nhà tớ ăn sáng lúc hai giờ đêm. Trứng ốp la. Sữa nóng. Ngoài cửa sổ trăng sáng vằng vặc. Bi hỏi: "Mẹ ơi, *mặt trời hôm nay bị ốm à*?" ~BAT-160@.3:-7
+ can | ME.Ngái_ngủ.noi | {ME} Không, con. *Mặt trời dậy muộn thôi.* ... Ơ. Hay là mình dậy sớm nhỉ?
+ can | BO.nghi.noi | {BO} Em ơi, bây giờ là bữa sáng hôm nay hay *bữa đêm hôm qua*? Anh rót sữa hay anh rót bia?
+BBC-021 trung Đêm_đèn_đường | N75.gian.noi@-.3 | Hai giờ đêm thì mẹ bật máy giặt. Ba giờ đêm bố tập thể dục theo nhạc. Bác Ba thò đầu ra ban công, tóc dựng đứng: "Nhà cô chú *không ngủ à*?!" ~BAT-230@.3:-7
+ can | BO.vui.noi | {BO} Dạ có chứ bác! Nhà em *vừa mới dậy*! Chúc bác buổi sáng vui vẻ!
+ can | N75.khoc.noi | {TT} Vui vẻ cái gì! Tôi *vừa mới nhắm mắt*!
+BBC-018 trung Đêm_đèn_đường | %2.Ngái_ngủ@-.35*1.4 %1.nghi@.35*1.4 | Con Tương thì không biết phải sủa vào lúc nào. Ai cũng đi lại lung tung, trộm cũng chẳng dám vào. Còn con Mướp thì vẫn thế. *Nó theo giờ của nó từ trước tới nay.* ~BAT-081@3:-6 ~BAT-080@14:-6
+BBC-023 trung Đêm_đèn_đường | N20.nghi@-.35 BO.vui.noi@.35 | Bốn giờ sáng, bố xách cặp đi làm, gặp bác bảo vệ đang đi tuần. Bác soi đèn pin vào mặt bố, hỏi đi đâu. Bố trả lời rất thật thà: "Dạ, *em đi ăn trưa*." ~BAT-207@15:-9
+BBC-018 trung Đêm_đèn_đường | %9.ha@0*1.8 | Khổ nhất là con gà nhà bên. Nó thấy nhà tớ sáng đèn, nó tưởng sáng thật. Nó gáy. Gáy xong nó nhìn trời, nó ngượng, *nó giả vờ ho*. ~BAT-301@8:-4
+ can | %9.nghi@0*2.2 | {CT} Ò ó... *e hèm*... khụ khụ.
+BBC-023 trung Đêm_đèn_đường | N308.vui.noi@-.35 BONG.vui@.35 | Chỉ có một người vui. Cô bán hàng nửa đêm. Cô ngồi bán bánh bao từ mười giờ tối tới bốn giờ sáng. Bao nhiêu năm, *tớ là học sinh đầu tiên mua bánh của cô để đi học*. ~BAT-222@.3:-8
+ can | N308.long.noi | {CO} Cháu lấy mấy cái? Lấy một cái, cô *cho thêm một câu chuyện*. Đêm dài lắm cháu ạ.
+# rac 41
+== PHỐ CHIA HAI MÚI GIỜ
+BBC-170 trung | DUY.nghi.noi@-.35 BONG.gian@.35 | Duy tính cho tớ: ngày thứ mười tám là lệch hẳn nửa vòng. Phải tới ngày thứ ba mươi bảy, giờ nhà tớ mới *vòng về đúng chỗ cũ*. Rồi hôm sau lại lệch tiếp. ~BAT-160@.3:-7
+ can | DUY.nghi.noi | {DUY} Hay là cậu quay về giờ cũ? Dễ mà. *Ngủ một giấc là xong.*
+ can | COM.meu.noi | {COM} Tớ rủ cậu nhảy dây, cậu bảo đang ăn tối. Tối tớ rủ cậu ngắm trăng, *cậu bảo đang học Toán*.
+ can | BONG.gian.noi | "Quay về là thua! Tớ không lệch với phố. *Phố đang lệch với tớ!*"
+BBC-174 rong | BONG.hao.Gọi_loa_tay@0 N43.vui@-1.1 N105.nghi@1.1 | Thế là tớ đi vận động. "Bà con ơi! Theo Sao Hỏa đi! Mỗi ngày lãi ba mươi chín phút!" Người mình thì cứ nghe *chữ "lãi"* là xếp hàng. ~BAT-219@.3:-5
+ can | N105.nghi.noi | {BA} Lãi thật không? Có *thu phí ẩn* không cháu?
+ can | BONG.hao.noi | "Không phí ạ! Chỉ là... *mỗi ngày bác sẽ hơi lạc một tí* thôi ạ!"
+BBC-287 rong | N117.nghi@-.8 =791@.1,.0*1.5 | Nửa phố theo tớ. Nửa phố không theo. Bác tổ trưởng đau đầu quá, kẻ một cái vạch vàng giữa đường. Bên này là đêm. Bên kia *là chiều*. ~BAT-191@8:-6
+ can | N117.khoc.noi | {CT} Ai muốn sang ngày mai thì *đi bên trái*. Ai muốn về hôm qua thì *đi bên phải*. Cấm đứng ở giữa!
+BBC-287 trung | N40.ha.noi@-.35 N50.vui@.35 | Bác xe ôm chở khách từ bên này sang bên kia, tính tiền *thành hai ngày công*. Khách tây thì mê lắm, nhảy qua nhảy lại cái vạch, quay phim, hét: "Hôm qua! Hôm nay! Hôm qua!" ~BAT-034@.3:-7
+BBC-287 trung | N22.vui.noi@0 | Quán phở nằm trúng vạch. Bác bán phở phải nấu hai nồi. Khách ngồi bàn này chúc "ngon miệng bữa sáng", khách bàn kia chúc "ngủ ngon". *Cùng một bát phở.* ~BAT-078@.3:-7
+ can | N22.nghi.noi | {TT} Anh ở bên nào? Bên kia à? Thế thì anh *trả tiền từ hôm qua rồi*. À không. Mai anh mới trả.
+ can | N43.vui.noi | {DUY} Thế cháu ngồi *đúng giữa vạch* thì có được miễn không bác?
+BBC-287 trung | N75.vui@-.5 N76.nghi@.5 | Bác Ba theo Sao Hỏa. Bác Tư theo Trái Đất. Hai bác đánh cờ qua vạch. Bác Ba đi con xe, rồi bác Tư đi ngủ. Bác Tư dậy đi con mã, thì *bác Ba đi ngủ*. Ván cờ được chín ngày. ~BAT-032@12:-5
+ can | N76.gian.noi | {TT} Ông ấy *đi hai nước lúc tôi đang mơ*! Tôi biết hết!
+ can | N75.vui.noi | {TT} Trong mơ bác cũng *thua rồi* mà! Bác nói mớ tôi nghe thấy!
+BBC-287 trung | N105.nghi.noi@-.35 N47.vui@.35 | Bà bán chè gánh hàng qua vạch, thì chè hôm nay thành *chè hôm qua*. Bà gánh ngược lại, thì nó lại mới tinh. Bà gánh qua gánh lại cả buổi, chẳng bán được bát nào. ~BAT-219@.3:-7
+BBC-287 trung | N43.vui@-.4 N42.vui@.4 | Có người thì lợi dụng. Chú sinh viên ăn sinh nhật bên này, bước qua vạch, *ăn sinh nhật lần nữa*. Chú nợ tiền trọ, thì chú đứng luôn ở bên chưa tới hạn. ~BAT-073@12:-6
+BBC-014 trung | ME.meu@-.4 BI:170.meu@.1 BONG.nghi@.7 | Nhưng rồi nhà trẻ của Bi gọi điện. Bi tới lớp toàn ngủ. Mà mẹ thì không bán hàng lúc nửa đêm được. Mẹ thở dài: mẹ với em *phải về giờ Trái Đất thôi*. ~BAT-207@.3:-9
+ can | BONG.gian.noi | "Con với bố không về! Bố nhỉ? *Bố nhỉ?*"
+ can | BO.Ngủ_gật | {BO} Khò... *lãi*... khò...
+BBC-014 trung | =792@.0,.1*1.4 | Thế là nhà tớ cũng có một cái vạch. Duy kẻ bảng giúp. Tớ thức thì Bi ngủ. Bi thức thì tớ ngủ. Cả tuần, hai chị em trùng nhau được đúng *mười lăm phút*. ~BAT-191@.3:-7
+ can | DUY.nguong.noi | {DUY} Thứ Năm. Từ bảy giờ kém mười lăm. *Đừng để lỡ nha.*
+BBC-014 trung | BI:170.vui.noi@-.35 BONG.vui@.35 | Thứ Năm đầu tiên, hai chị em có đúng mười lăm phút. Mất năm phút tìm chỗ ngồi. Mất năm phút Bi kể dở một chuyện. Còn năm phút thì *hai đứa ngồi nhìn đồng hồ*. ~BAT-160@.3:-6
+ can | BI:170.meu.noi | {BI} Hết giờ rồi ạ? Em mới kể tới *con kiến thứ hai* thôi mà.
+== MƯỜI LĂM PHÚT MỘT TUẦN
+# giai
+BBC-015 trung Đêm_đèn_đường | BONG:039.vui@0 | Ban đầu thì sướng thật. Cả cái nhà là của tớ. Không ai tranh ti vi. Không ai hỏi "tại sao". Tớ ăn hết phần kem mà *không phải chia cho ai*. ~BAT-078@.3:-7
+BBC-017@-1.5,0,1.5 trung Đêm_đèn_đường | BO.Ngủ_gật@-.3 BONG:039.vui.noi@.4 | Còn bố thì theo Sao Hỏa được hai hôm. Hôm thứ ba, bố về Trái Đất *lúc nào không biết*. Bố bảo tại cái gối. Cái gối nó theo giờ Trái Đất. ~BAT-205@4:-6
+BBC-014 trung Đêm_đèn_đường | BONG:039.nghi.Ngồi_bệt_ôm_gối@0 | Rồi tới đêm thứ ba. Tớ kể một chuyện cười rất hay. Kể xong tớ đợi. *Cái ghế không cười.* Tớ kể lại cho cái tủ lạnh. Tủ lạnh kêu ù ù. ~BAT-207@.3:-9
+ can | BONG:039.nghi.noi | "Cậu là khán giả *lạnh nhất* tớ từng gặp đấy."
+BBC-030 trung Đêm_đèn_đường | BONG:039.nghi@0 | Tớ mang diều ra công viên lúc ba giờ sáng. Không tranh chỗ với ai cả. Diều bay cao lắm. Tớ quay lại định khoe. Sau lưng tớ là *một cái ghế đá*. ~BAT-028@.3:-7
+BBC-015 trung Đêm_đèn_đường | BONG:039.long@-.2 | Trên cửa tủ lạnh có một bức tranh. Bi vẽ. Hôm sau lại thêm một bức. Bi không biết viết nhiều, nên nó vẽ. Nó vẽ cái giường của tớ, và *một mũi tên hỏi*. ~BAT-044@.3:-7
+BBC-287 trung Đêm_đèn_đường | N307.vui@.3 BONG.ha@-.4 | Đêm ấy có tiếng bíp bíp trong đài của ông. Là robot trên Sao Hỏa. Nó nói tiếng rè rè. Nó hỏi: "Alô. Cho tôi *xin giờ Trái Đất*." ~BAT-312@.3:-3
+BBC-289 trung | N307.vui.noi@0 | {MAY} Tôi có đồng hồ rồi. Nhưng tôi muốn biết: bây giờ, ở nhà, mọi người *đang làm gì*?
+ can | BONG.vui.noi | "Cậu ở Sao Hỏa thật à! Sướng thế! Ngày nào cũng được thêm ba mươi chín phút!"
+BBC-289 can | N307.meu.noi | {MAY} Có. Ngày nào cũng có. Tôi để dành được *nhiều lắm*. Mà tôi chưa tìm được ai để đưa.
+ can | BONG:039.nghi.noi | "Thế... cậu làm gì với *ba mươi chín phút* ấy?"
+ can | N307.meu.noi | {MAY} Ở đây hoàng hôn đẹp. Tôi quay sang bên cạnh, định nói "đẹp nhỉ". Bên cạnh là *một hòn đá*.
+BBC-014 can Đêm_đèn_đường | BONG:039.meu | Tớ nhìn sang bên cạnh. Bên cạnh tớ là *cái gối ôm*. ~BAT-207@.3:-9
+BBC-289 can | N307.meu.noi | {MAY} Bạn còn đó không? Bạn đang ngồi với ai? *Tả cho tôi nghe với.*
+BBC-014 can Đêm_đèn_đường | BONG:039.nguong.noi | "Tớ... tớ ngồi với... *đông lắm*. Cả nhà tớ. Đông lắm." ... Đèn đài tắt. Tớ nói dối một con robot. ~BAT-207@7:-9
+# buon
+BBC-015 trung Đêm_đèn_đường | BONG:039.khoc@0 | Sáng của tớ hôm sau, trên tủ lạnh có bức tranh mới. Bi vẽ một cái miệng cười rất to. Ở giữa có *một cái lỗ đen*. Mẹ viết hộ nó một dòng ở dưới. ~BAT-207@.3:-9
+ can | BI:170.long.noi | {BI} Chị ơi em *rụng cái răng đầu tiên* rồi. Em gọi chị mà chị ngủ say quá. Em để dành cho chị xem.
+BBC-015 can Đêm_đèn_đường | BONG:039.khoc | Tớ hứa với nó từ hồi nó bốn tuổi. Tớ hứa cái răng đầu tiên của nó, *tớ sẽ là người ném lên mái nhà*. ~BAT-207@.3:-9
+# nguy
+BBC-017@-1.5,0,1.5 trung! Đêm_đèn_đường | BONG:039.ha@0 | Hôm ấy là thứ Năm. Bảy giờ kém mười lăm. Tớ mở cửa phòng Bi, tay cầm sẵn cái đèn bão. *Giường trống trơn.* ~BAT-064@14:-4 !!BI ĐÂU?
+ can | BONG:039.ha.noi | "Bi! Bi ơi! *Mẹ ơi, Bi có ở với mẹ không?!*"
+ can | ME.ha.noi | {ME} Nó bảo nó *sang tìm con* từ nãy rồi!
+ can | BO.ha.noi | {BO} Bố dậy rồi! *Bố dậy hẳn rồi!* Con đi bên trái, bố đi bên phải!
+BBC-287 trung! Mưa_rào | BONG:039.ha.Đi_ngược_gió@0 | Tớ chạy ra phố. Bên này là đêm, đèn tắt hết. Bên kia là chiều, mà mưa trắng trời. Tớ thắp đèn bão. *Ba mươi chín phút.* Tớ chỉ có ngần ấy ánh sáng thôi. ~BAT-331@11:-5
+ can | N308.ha.noi | {CO} Thằng bé mặc áo hai màu hả? Nó hỏi cô: "Cô ơi, *chị cháu đang ở mấy giờ*?"
+ can | N22.ha.noi | {TT} Nó đi về phía *cái vạch*! Bác gọi mà mưa to quá, nó không nghe!
+BBC-287 trung Mưa_rào | BI:170.Ngủ_gật.ngoi@0 | Rồi tớ thấy nó. Nó ngồi đúng trên cái vạch vàng giữa phố. Nửa người bên này, nửa người bên kia. Ướt như chuột. Tay nắm chặt *một cái hộp diêm*. ~BAT-207@.3:-9
+ can | BI:170.Ngái_ngủ.noi | {BI} Em ngồi ở giữa. Để chị dậy giờ nào thì *chị cũng thấy em*.
+ can | BONG:039.khoc.noi | "Em ngồi đây *bao lâu rồi*?"
+ can | BI:170.Ngái_ngủ.noi | {BI} Em không biết. Em có biết xem giờ đâu. *Em cứ đợi thôi.*
+BBC-287 can Mưa_rào | BONG:039.khoc | Tớ không nói được gì cả. Tớ có thêm bao nhiêu là phút. Tớ để dành được cả một đống phút. Mà em tớ thì phải ra giữa đường *ngồi đợi mười lăm phút*. ~BAT-207@.3:-9
+== GIỜ CHUNG
+# nghi 41
+BBC-014 trung Đêm_đèn_đường | BONG:039.long@-.4 BI:170.long@.2 =847@.8,.0*1.3 | Cả nhà quấn chăn ngồi quanh cái đèn bão. Mẹ lau tóc cho Bi. Bố pha sữa. Ông bà sang. Lạ thật: có đông người, cái đèn *sáng gấp ba*. ~BAT-331@16:-5
+ can | ME.khoc.noi | {ME} Mẹ tưởng con ngủ với bà. Bà tưởng con ngủ với mẹ. Nhà mình có *sáu người*, mà không ai cùng giờ với ai.
+ can | BONG:039.nghi.noi | "Ơ... Cụ Cóc bảo đèn này *sáng nhất khi có đông người*..."
+BBC-014 can Đêm_đèn_đường | BONG:039.long.noi | Tớ hiểu rồi. Tớ cứ tưởng thiếu phút. Tớ đi xin thêm phút của Sao Hỏa. Mà cái tớ thiếu *không phải là phút*. ~BAT-331@11:-5
+ can | BA.long.noi | {BA} Thì ông với bà có phút nào thừa đâu. *Chỉ là sáu giờ nào cũng có người ngồi đợi trà.* Bốn mươi năm đấy cháu ạ.
+# giai 47
+BBC-014 trung Đêm_đèn_đường | BONG:039.hao.noi@-.35 BO.nghi@.35 | "Con không theo Sao Hỏa nữa. Nhưng con vẫn muốn có ba mươi chín phút!" Bố gãi đầu: ngày có hai mươi bốn tiếng, lấy đâu ra? "*Mỗi người góp ba phút!*" ~BAT-065@17:-5
+ can | BO.vui.noi | {BO} Ba phút á? Bố có! *Bố có mấy tiếng lướt điện thoại cơ!*
+BBC-014 trung | &282(0>1)@0,-.2 | Bố góp ba phút lướt điện thoại. Mẹ góp ba phút lau cái bếp đã sạch. Ông góp ba phút chê ti vi. Mười ba người, từ ông bà tới nhà Cốm, nhà Duy. *Vừa đủ ba mươi chín.* ~BAT-331@14:-4
+ can | ONG.vui.noi | {ONG} Ông góp luôn *mười phút tìm kính*. Kính ở trên đầu, hôm nào ông cũng tìm.
+ can | BI:170.vui.noi | {BI} Em góp *ba phút hỏi "tại sao"*! ... Tại sao lại là ba phút ạ?
+BBC-287 rong | N117.vui@-1.1 N75.cuoi@-.4 N76.cuoi@.4 N308.vui@1.1 | Phố xóa cái vạch vàng. Cứ bảy giờ tối, thắp đèn bão lên là cả phố bỏ hết việc, kéo ghế ra ngõ. Ba mươi chín phút. Người ta gọi là *Giờ Chung*. ~BAT-224@.3:-5
+ can | N76.cuoi.noi | {TT} Ván cờ chín ngày, ngồi xuống đánh *bốn phút là xong*. Mà tôi thắng nhé!
+ can | N75.gian.noi | {TT} Tại tôi *ngái ngủ*!
+BBC-287 trung | N43.vui@-.4 N42.cuoi@.4 | Tuần đầu, nhiều người ngồi ra ngõ mà chẳng biết nói gì. Tay cứ sờ vào túi tìm điện thoại. Tới hôm thứ tư thì chú sinh viên mới phát hiện ra: hàng xóm sát vách nhà chú *tên là gì*. ~BAT-222@.3:-8
+BBC-287 trung | N308.long.noi@-.3 BONG.vui@.35 | Cô bán bánh bao cũng ra. Ban đêm cô vẫn bán. Nhưng giờ thì trước khi đi bán, cô có ba mươi chín phút để kể chuyện cho người *đang thức*. ~BAT-226@.3:-7
+BBC-018 trung Đêm_đèn_đường | BONG:039.vui@-.4 BI:170.vui@.3 | Còn cái răng thì hai chị em ném lên mái nhà. Bi ném trượt. Tớ ném trúng con gà. Lần thứ ba thì được. *Con gà gáy một tiếng, đúng giờ.* ~BAT-173@16:-5
+ can | BI:170.vui.noi | {BI} Chị ơi, em còn *mười chín cái răng* nữa! Chị nhớ nhé!
+ can | BONG:039.long.noi | "Chị nhớ. *Mười chín cái. Chị có mặt đủ.*"
+# ket
+BBC-289 trung | N307.nghi@0 | Tối thứ Bảy, tớ xin ông mượn cái đài. Tớ gọi lên Sao Hỏa. Tớ bảo: "Alô, robot ơi. Bây giờ là *bảy giờ tối, giờ Trái Đất*." ~BAT-312@.3:-4
+ can | BONG.long.noi | "Ở nhà mọi người đang ngồi ngoài ngõ. Bố tớ đang kể chuyện nhạt. Mẹ tớ đang bóc lạc. *Bên cạnh tớ có để một cái ghế trống cho cậu.*"
+ can | BONG.nguong.noi | "Với cả... hôm nọ tớ nói dối cậu đấy. Hôm nọ tớ ngồi một mình. *Hôm nay thì đông thật.*"
+BBC-289 can | N307.khoc.noi | {MAY} Đã nhận. ... Tôi xin góp *tất cả số phút* của tôi. Tôi có hơi nhiều. ~BAT-312@.3:-5
+BBC-018 can | BONG.long.noi | Tớ học được một điều. Thêm giờ thì ai cũng thích. Nhưng một phút *có người ngồi cùng* thì dài hơn cả một ngày trên Sao Hỏa. ~BAT-331@12:-6
+# lat
+BBC-014 trung | ME.gian.noi@.35 ONG.vui@-.35 | Mọi chuyện êm đẹp, trừ ông nội. Mẹ gọi ông đi tắm. Ông ngồi rung đùi, lật quyển sách thiên văn của Duy. Ông bảo: "Bố tắm *hôm nay rồi* mà." ~BAT-222@.3:-8
+ can | ME.gian.noi | {ME} Bố tắm từ *tuần trước*!
+ can | ONG.vui.noi | {ONG} Ừ thì hôm nay. Từ giờ bố theo giờ *Sao Kim*.
+BBC-014 trung | DUY.nguong.noi@0 | [[so:116 ngày 18 giờ/Một ngày trên Sao Kim/Nguồn: Royal Museums Greenwich]] Duy đỏ mặt, đưa quyển sách ra. Một ngày trên Sao Kim dài gần *bốn tháng* của mình. ~BAT-087@.4:-8
+ can | ONG.cuoi.noi | {ONG} Đấy. *Tháng Tư ông tắm.*
+ can | ME.gian.noi | {ME} Thế thì *cơm tối nay* của bố... con dọn lúc tháng Tư nhé!
+ can | ONG.so.noi | {ONG} Ấy! Khoan! *Bố về Trái Đất ngay đây!*
+# chao
+BBC-018 can | BONG.cuoi.nghieng | Nếu mỗi người nhà bạn góp ba phút, *thì được bao nhiêu phút Giờ Chung*? Tính thử rồi kể cho tớ nhé!
+ trung | BONG.cuoi.vay@-.3 | [[ket:XEM TIẾP PHIM NÀY NHA!]] Đăng ký cho Bông nhé, rồi gọi cả nhà *ra ngồi cùng*. Bông chào bạn! +7s
