@@ -1,0 +1,157 @@
+tap: 1059
+khung: ngang
+phim: 59
+ten: Học sinh gương mẫu bị phạt
+nhom: Sân trường
+do: BONG=013
+bia: NGOAN QUÁ/BỊ PHẠT!
+bia_kieu: vat
+bia_lech: -.12
+bia_gan: 1.3,.55,.6
+bia_canh: 2
+bia_luc: .5
+tieude: Học Sinh Ngoan Nhất Trường Bị Phạt | Phim Hoạt Hình 3D Bông Đại Tỷ
+mota: Bơ có ba trăm mười hai tờ giấy khen và chưa phạm lỗi nào. Sáng thứ Hai, Bơ bị phạt quét sân vì quá ngoan. Bảng thi đua đã đổi dấu: ai thật lòng nhận lỗi thì được cộng điểm. Cả lớp tranh nhau phạm lỗi, phụ huynh thuê gia sư dạy phạm lỗi, và Bơ khóc vì tìm mãi không ra lỗi của mình.
+tukhoa: học sinh giỏi, sợ sai, nhận lỗi, áp lực học tập, trường học vui, phim hoạt hình 3D, bài học cuộc sống, tuổi học trò
+ghim: Lần gần nhất bạn dám nói "tớ sai rồi" là lúc nào? Nói ra xong có nhẹ hơn không? 💚
+# mo
+BBC-004 rong | HT.Mặt_nghiêm_kiểu_thủ_tục.noi@-.5 N202.hao@.2 THAY.Đơ_cứng@.9,-.2 =133@-.15,.35*1 | Chào cờ sáng thứ Hai. Thầy hiệu trưởng cầm tờ giấy, đọc một câu mà cả trường tớ tưởng mình *nghe nhầm*: ~BAT-003@.2:-7
+ trung | N168:134.meu@.1 =604@.75,0*1.25 N202.hao.hong@-.75,-.15*1.1 | "Phạt quét sân trường một tuần: em *Bơ*, lớp Bảy A. Lý do: *quá ngoan*." ~BAT-058@6 !!PHẠT!
+ can | BONG.ha.noi | Bơ ấy hả? Bơ là đứa *chưa bao giờ hắt xì mà không xin phép*! ~BAT-225@.4:-5
+ trung | TEO.ha@-.35 HT.vui.dua@.4 =600@.02,.4*1.3 | "Và phần thưởng tuần này: em *Tèo*. Vì đã thật lòng nhận... bốn mươi mốt lỗi." Tèo nhìn quanh, tìm xem *còn ai tên Tèo nữa không*. ~BAT-072@6:-4
+==! HỌC SINH GƯƠNG MẪU BỊ PHẠT
+# vd
+BBC-001 trung | N168.vui.ngoi@0 | Để tớ kể về Bơ cho bạn nghe. Bơ gấp giấy nháp *vuông góc*. Bút của Bơ xếp theo chiều cao. Mười hai năm đi học, Bơ có ba trăm mười hai tờ giấy khen. ~BAT-098@.3:-9
+ can | DUY.nghi.noi | {DUY} Khoan. Lớp Bảy thì mới học *bảy năm* thôi mà.
+ can | BONG.Phồng_má_tự_đắc.noi | Thì Bơ *được khen trước* năm năm. Cho chắc.
+BBC-004 trung | N168.vui.ngoi@0 =266@.7,.1*1.2 | Giờ ra chơi, Bơ ngồi đánh cờ một mình. Đi bên này một nước, chạy sang bên kia đi một nước. Thắng thì Bơ *bắt tay chính mình*, rất lịch sự.
+BBC-001 trung | THAY.vui.noi@-.35 N168.Mặt_nghiêm_kiểu_thủ_tục.gio@.4 | Cuối tuần nào thầy Nghiêm cũng hỏi: "Tuần này ai có lỗi gì không?" Bơ đứng lên, thẳng như cái thước: "*Dạ em không có lỗi gì ạ.*" Tuần nào cũng thế.
+BBC-007 toi=.3 trung | N202.khoc@0 *091 | Mà cái bảng thi đua treo ngoài hành lang thì nghe hết. Nó treo ở đấy hai mươi năm. Tối Chủ nhật vừa rồi, bác bảo vệ nghe thấy nó... *sụt sịt*. ~BAT-103@.2:-8 ~BAT-200@7:-4
+ can | N202.Bực_mà_nhịn.noi | {RU} Hai mươi năm! Tuần nào cũng "không có lỗi gì"! *Tôi treo ngay cửa lớp, tôi biết thừa nhé!*
+BBC-323 toi=.2 trung | N340.nghi.ngoi@.3 =268@-.4,.2*1 | Ở ngoài đình, Cụ Cóc đang uống trà thì nghe thấy tiếng khóc ấy. Cụ già lắm, cụ ghét hai thứ: ồn ào, và *nói không thật*. Cụ nghiến răng một cái. ~BAT-332@8:-1
+BBC-004 trung | &217(0>1)@0,-.2 | [[luat:Ngoan vì sợ: bị trừ điểm/Thật lòng nhận lỗi: được cộng/Lỗi giả: Cụ Cóc nghiến răng]] Sáng ra, bảng thi đua đổi dấu. Cộng thành trừ. *Trừ thành cộng.* Và nó cười, rất tươi. ~BAT-087@.4:-7
+ can | N168.Đơ_cứng.noi | {NHI} Thưa thầy... *trừ ba trăm mười hai điểm* ạ?
+== TRANH NHAU PHẠM LỖI
+# rac 34
+BBC-001 trung | TEO.nguong.Đếm_ngón_tay@-.35 THAY.ha@.4 | Tèo thì chỉ định đùa thôi. Hôm thứ Sáu nó lên bục, xòe tay: "Em ngủ gật. Em ăn vụng xôi. Em bảo vở để quên ở nhà, mà em *làm gì có vở*..." ~BAT-073@11:-6
+ trung! | N202.cuoi.vo@.3 TEO.ha@-.4 *104@.3 | *Cộng mười! Cộng mười! Cộng mười!* Bốn mươi mốt lần. Bảng reo như máy trúng thưởng. Tèo thành học sinh xuất sắc nhất lịch sử trường tớ. ~BAT-065@.2 ~BAT-065@1.2 ~BAT-065@2.2 !!CỘNG 410!
+BBC-004 rong< | COM.hao.chay@-.8 MIT.hao.chay@-.3,-.2 DUY.so@.25 N148.hao.chay@.8,-.2 | Thế là hôm sau, cả trường *thi nhau phạm lỗi*. Tám giờ kém năm, bốn trăm đứa đứng nép ngoài cổng, chờ trống đánh xong mới vào, để được đi muộn. ~BAT-219@.3:-5 ~BAT-159@9:-8
+BBC-087 trung | BV.hao.ngoi@-.1 =227@.7,.2*1.1 N202.vui@-1,-.2 | Bác bảo vệ thú thật là hay *ngủ gật trong giờ trực*. Cộng mười. Hôm sau bác được bằng khen "Nhân viên thức tỉnh nhất năm". Bác nhận xong thì ngủ tiếp. ~BAT-205@11:-6
+BBC-001 trung | N148.hao.noi@-.35 THAY.Vò_đầu_bứt_tóc@.4 | Lớp trưởng thì nói chuyện riêng. Nhưng vì bình thường bạn ấy nghiêm quá, chẳng ai dám nói cùng. Nên bạn ấy *nói chuyện riêng một mình*.
+ trung | DUY.khoc.viet@0 =011@.75,.1*1.3 | Duy cố viết "hai cộng hai bằng năm". Tay nó run. Nó viết tới số năm thì khóc: "Tớ không làm được! *Số năm nó nhìn tớ!*" ~BAT-259@8:-14
+BBC-002 trung | COM.nguong.che@-.35 CO.nghi@.4 | Cốm nhận là đã làm vỡ lọ hoa. Cô giáo nhìn lọ hoa. Lọ hoa còn nguyên. Cốm nói nhỏ: "Dạ... *để lát nữa em làm* ạ." ~BAT-034@8
+BBC-012 trung | HT.roi.Đọc_thư_run_tay@-.3 =569@.6,-.1*1.5 | Bản tự thú nộp lên chất thành núi. Có ba trăm bản giống hệt nhau, chép trên mạng, *quên cả xóa tên người viết*: "Em là Nguyễn Văn A, em sai rồi." ~BAT-044@.3:-7
+BBC-004 trung | N204.hao.gio@.2 TEO.nghi@-.5 MIT.long@.95,-.2 | Và rồi *hắn* xuất hiện. Áo tím, mặt nạ trắng, tay xách một túi hàng. Hắn dựng cái sạp nhỏ ngay cổng trường. ~BAT-033@3
+ can | N204.Đắc_ý_nhếch_mép.noi | {CT} Lỗi đây! Lỗi xinh, lỗi nhẹ, *lỗi không ai giận* đây! Mua hai tặng một nào!
+ trung | N204.cuoi.thi@.35 N148.long.viet@-.4 | "Em cứ nói là: 'Lỗi của em là... *em chăm học quá*.' Hoặc: 'Em có tật là quá cầu toàn.' Nghe như lỗi, mà thật ra là khoe!" ~BAT-073@8:-6
+ trung! | N340.gian@.35 N148.ha.giat@-.4 *013@.35 | *Kèn kẹt kèn kẹt!* Cả sân trường ê hết cả răng. Cụ Cóc đã ngồi trên nóc cổng từ bao giờ. ~BAT-332@.1:2 !!KÈN KẸT!
+ can | N340.Bực_mà_nhịn.noi | {COC} Lỗi gì mà *thơm như nước hoa* thế hả!
+BBC-001 trung | THAY.hao.chi@-.45 =599@.4,0*1.7 TEO.ha@1.2,-.3 | Thầy Nghiêm phải mang tới một cái *Máy Đo Thật Lòng*. Nhận lỗi thật, kim nhảy sang xanh. Lỗi giả, kim nhảy sang đỏ, máy còn "xì" một tiếng rất vô duyên. ~BAT-245@3 ~BAT-193@11
+ trung | N148.vui.noi@-.4 =599@.35,0*1.7 | "Thưa thầy, em có lỗi là *em hay giúp bạn quá*." Xì! "Em có lỗi là em khiêm tốn." Xì! "Em..." Xì! Nó còn chưa nói gì. ~BAT-193@4 ~BAT-193@8 ~BAT-193@9.5
+ trung | MIT.nghieng.noi@-.4 =599@.35,0*1.7 | Tới lượt Mít. Mít đứng nghĩ mãi: "Em có lỗi là... em *chưa hiểu lỗi là gì* ạ." Cả lớp nín thở. Kim máy nhảy cái tách: xanh lè. ~BAT-245@8 ~BAT-331@9:-6
+# rac 38
+BBC-064 rong | ME:121.nghi@-.8 N66.roi@.3 THAY.nguong@1.4,-.3 | Tối thứ Tư, họp phụ huynh khẩn cấp. Chưa bao giờ phòng họp đông thế. Các bố các mẹ xếp hàng xin gặp thầy, *mặt ai cũng tái*. ~BAT-219@.2:-6
+ trung | N203.Hốt_hoảng_mà_vẫn_lịch_sự.noi@-.35 THAY.nguong.gai@.4 | {CO} Thưa thầy! Con tôi *chưa có lỗi nào*! Thầy xem có lỗi nào nhẹ nhẹ, thầy cho cháu xin một cái!
+ trung | N47.hao.Phát_biểu_trên_bục.noi@0 | Mẹ Tèo thì lần đầu tiên trong đời được mời lên bục, *chia sẻ kinh nghiệm*: "Dạ, bí quyết của gia đình em là... cứ để cháu tự nhiên ạ." ~BAT-072@10:-3
+ trung | N66.long.viet@0 =094@1.2,.1*1.2 | Các phụ huynh ghi chép lia lịa: "Để... cháu... *tự nhiên*." Có bác giơ tay hỏi: "Thưa chị, tự nhiên thì ngày mấy tiếng ạ? Có cần thuê gia sư không?" ~BAT-191@.3:-6
+BBC-158 trung | N100.vui.chi@-.4 N148.suy.viet@.35 =011@1.1,.1*1.3 | Một tuần sau, phố tớ mọc lên *lò luyện lỗi cấp tốc*. Học thêm ba buổi. Buổi một: quên khăn quàng. Buổi hai: ngáp sao cho tự nhiên. ~BAT-210@.3:-8
+ trung | N148.khoc@-.35 N100.vui.dua@.4 =601@0,.45*1.3 | Có hẳn sách tham khảo: "Một trăm lỗi hay gặp, *có lời giải*". Bạn nào thuộc hết thì được tặng cái huy hiệu, sai chính tả sẵn. ~BAT-179@4:-7
+ can | BONG.chan.noi | Có bạn học giỏi quá, đạt *điểm mười môn Phạm Lỗi*. Thế là lại bị trừ điểm vì quá giỏi. Bạn ấy ngồi khóc ở cầu thang.
+# giai
+BBC-014 trung | BONG.nghi.noi@.4 BO.roi@-.35 | Tối ấy ở nhà, tớ hỏi bố: "Bố ơi, thế bố có lỗi gì không?" Bố cười. Rồi bố *thôi cười*. Bố nhìn lên cái ảnh trên tường. ~BAT-100@.2:-9 ~BAT-066@8
+ can | BO.Hối_lỗi_cụp_mắt.noi | {BO} Hồi bằng tuổi con, bố làm vỡ cái bình của ông. Bố *đổ cho con mèo*.
+BBC-019 trung | BO.nguong.cui.noi@-.35 ONG.nghi@.4 =224@0,.45*1.2 | Hai bố con sang nhà ông. Bố đứng khoanh tay, kể hết. Ông nội gật gù: "Ba mươi năm rồi đấy. *Con mèo nó kể với ông ngay hôm ấy.*" ~BAT-073@11:-3
+BBC-061 trung Hoàng_hôn_cam | BO.long.ngoi@-.3 ONG.vui.ngoi@.35 | "Thế sao bố không nói với con?" "Bố đợi con nói. Mà con nói rồi thì... *thấy nhẹ chưa*?" Bố tớ ngồi im một lúc, rồi thở ra một hơi dài lắm. ~BAT-226@9:-7
+BBC-023 rong< | N75.nguong.dua@-.85 N76.ha@-.35,-.2 N47.nguong@.25 N22.nguong@.8,-.2 =143@1.3,.1*.9 | Chuyện lan ra phố. Bác Ba trả bác Tư cái thang mượn *chín năm trước*. Bác bán phở nhận hôm trời mưa có pha thêm nước. Trời ơi, cả phố thi nhau thở ra. ~BAT-226@8:-4
+BBC-229 trung | N171.vui.Cầm_micro_kể_chuyện@-.35 N132.nguong@.4 | Đài thành phố mở chuyên mục "*Mỗi ngày một lỗi*". Bà cụ cuối ngõ gọi tới, thú nhận: "Tôi vẫn bấm chuông nhà hàng xóm rồi chạy. Tôi tám mươi mốt tuổi." ~BAT-049@.2:-7 ~BAT-073@13:-4
+BBC-070 trung | N72.nguong.noi@-.35 BO.ha@.4 | Sếp của bố gọi cả phòng lại: "Tôi hay quát các anh chị. Thật ra là vì... *tôi sợ các anh chị giỏi hơn tôi*." Cả phòng im phắc. Máy in tự nhả ra tờ giấy trắng. ~BAT-128@.2:-9
+BBC-023 trung | N117.nguong.Gọi_loa_tay@-.2 =226@.7,-.2*1.3 | Bác tổ trưởng nhận qua loa: "Tôi hô to... là vì tôi sợ *không ai nghe*." Từ hôm ấy ai đi qua cũng dừng lại, nghe bác nói hết câu. ~BAT-174@.2:-5
+BBC-025 trung | N21.nguong.noi@-.35 N47.cuoi@.4 =042@0,.5*1 | Cô bán rau nhận: "Hôm nọ em tính nhầm của bác năm nghìn." Bà đi chợ đỏ mặt: "Ừ. Tôi cũng *biết em tính nhầm*, mà hôm ấy em nhầm có lợi cho tôi." ~BAT-104@.2:-7 ~BAT-073@11:-6
+BBC-015 trung | %1.nghi@-.2*1.5^tinh =043@.45,.35*1.2 ME.ha@1.1,-.3 | Tới mèo Mướp cũng tha con cá khô ăn vụng ra, đặt giữa bàn, nhìn mẹ tớ. Mẹ cảm động quá. Rồi nó *ngậm con cá lên, đi tiếp*. ~BAT-080@8:-4
+BBC-168 trung | N170.nguong.Phát_biểu_trên_bục.noi@0 | {CT} Kính thưa bà con. Cái ổ gà ngõ Sáu... *là tại tôi*. Tôi quên. Quên thật. Mai tôi đi vá.
+ can | BONG.long.noi | Không ai mắng ông cả. Người ta *vỗ tay*. Hóa ra nghe một người nhận lỗi, tự dưng mình thấy quý người ấy hơn. ~BAT-072@4:-4
+== BƠ KHÔNG TÌM RA LỖI
+# buon
+BBC-004 trung | N168:134.meu.Quét_nhà@0 =604@.8,-.1*1.2 | Cả thành phố vui. Chỉ có một người không vui. Tuần thứ hai, Bơ *vẫn quét sân*. Lá rụng tới đâu, Bơ xếp thành hàng tới đó, lá to đứng sau. ~BAT-207@.3:-7
+ trung | N168:134.meu.noi@.35 BONG.nghi.nghieng@-.4 | {NHI} Tớ tìm cả đêm rồi, Bông ạ. Tớ tìm trong cặp, trong vở, trong đầu. *Tớ không có lỗi nào cả.*
+ can | N168:134.khoc | Rồi Bơ ngồi thụp xuống, khóc. Tớ chưa thấy ai khổ như thế bao giờ. *Khóc vì không có lỗi.* ~BAT-259@.3:-14
+ can | BONG.hao.noi | Tớ là Bông Đại Tỷ. Bạn tớ khóc thì tớ phải ra tay. Bơ thiếu lỗi chứ gì? *Tớ kiếm cho Bơ một cái!* ~BAT-087@6:-7
+ trung | BONG.hao.noi@-.35 N168:134.so@.35 | "Thử nhé. Sáng mai cậu *đừng gấp chăn*." Hôm sau Bơ mếu máo: "Tớ không gấp. Nhưng mà nửa đêm tớ mộng du, *tớ gấp luôn chăn của cả nhà*."
+ trung | BONG.nghi.noi@-.35 N168:134.Run_cầm_cập@.35 | "Thế thì nói dối một câu đi! Câu bé tí thôi!" Bơ hít một hơi, nhắm mắt: "Tớ... *tớ tên là Bi*." Rồi Bơ xin lỗi tớ mười bốn lần. ~BAT-073@11:-6
+ can | BONG.chan | Khó thật. Có người sinh ra đã *không có năng khiếu hư*.
+BBC-004 trung | %2.vui@-.45*1.4^tinh =603@.05,.4*1.5 BONG.hao.nhat@.8 | Vừa hay chó Tương đi ngang, miệng ngậm một chiếc dép. *Dép của thầy Nghiêm.* Gặm mất nguyên cái gót. ~BAT-081@4:-4
+ trung | BONG.hao.thi@-.35 N168.so@.35 =603@1,.2*1.3 | "Cậu cứ bảo là *cậu gặm*." Bơ tái mặt: "Nhưng mà... tớ có gặm đâu?" "Nói thế thôi! Thầy cộng điểm, là cậu hết phải quét sân!"
+BBC-001 trung | N168.so.noi@-.4 THAY.ha@.1 =599@.75,-.1*1.6 =603@-.95,.3*1.2 | {NHI} Thưa... thưa thầy. Em... em *gặm dép của thầy* ạ. ~BAT-066@5
+ can | THAY.Đơ_cứng | Thầy Nghiêm nhìn Bơ. Nhìn cái dép. Nhìn hàm răng của Bơ. Hai mươi lăm năm dạy học, thầy *chưa có mẫu câu* cho trường hợp này. ~BAT-034@10
+ trung! | =599@.35,0*1.8 BONG.hao.day@-.4 | Kim máy lao sang đỏ. Nhưng mà tớ đã đứng sẵn sau cái máy. Tớ lấy cái kẹp tóc, *ghim luôn cây kim vào ô xanh*. ~BAT-245@.2 ~BAT-048@8
+# nguy
+BBC-004 trung! | N202.Choáng_váng_mắt_xoáy@0^gian=1.6 *104@0 | Bảng thi đua rung lên. Cộng mười. Cộng trăm. *Cộng nghìn.* Nó phồng to, to nữa, mặt nó tím lại: "Khoan... cái này... *khó tiêu quá*!" ~BAT-282@1 ~BAT-065@4 ~BAT-065@5
+ trung! | N340.gian.gio@.8 N202.so@0*1.5 BONG.ha@-.9 | *KÈN KẸT!!!* ~BAT-332@.05:5
+BBC-004 rong! | *105@0,-.2 BONG.ha.giat@-.7 THAY.ha.giat@.6 | *BÙM!* ~BAT-246@.1:4 !!BÙM!
+BBC-004 rong< | HT.Vò_đầu_bứt_tóc@-.3 COM.so@.4 %2.hao@1.1,.1*1.3 *104 *011 | Điểm số rơi như mưa giấy vụn. Rơi vào ai người ấy được. Chó Tương được *chín trăm điểm*. Cái thùng rác được học sinh giỏi cấp thành phố. ~BAT-025@.4 ~BAT-081@8:-5
+BBC-026 trung | N22.ha@-.3 =031@.2,.45*1.4 *104 | Một con mười rơi tõm vào nồi nước dùng. Thế là bác bán phở thành *thủ khoa đại học*. Người ta mang vòng hoa tới. Bác hỏi: "Ăn mấy bát?" ~BAT-061@3 ~BAT-012@.2:-9
+BBC-001 trung | N148.gian.chi@-.4 COM.gian.chi@.1 TEO.gian.chi@.6 | Không ai biết ai đúng ai sai nữa. Và khi không biết ai sai, thì người ta làm gì? Người ta *chỉ vào người bên cạnh*. ~BAT-230@6:-6
+BBC-023 trung | N75.gian.keo@-.4 N76.gian.keo@.35 =241@0,.1*1.2 | Bệnh ấy lan ra cả phố. Bác Ba đòi lại cái thang. Ổ gà đổ tại mưa, mưa đổ tại mây, mây *đổ tại mèo Mướp*. Mướp thì xưa nay vẫn là Mướp. ~BAT-219@.3:-5
+ trung | MIT.cuoi.chi@-.6 N148.cuoi.che@-.1 N168.Rưng_rưng_cố_nén@.6 | Còn Bơ thì có tên mới. "*Bơ Gặm Dép.*" Đi tới đâu có tiếng cười khúc khích tới đó. ~BAT-073@5:-5
+ can | N168.khoc.Quay_lưng_bỏ_đi | Bơ không nói gì. Bơ gấp cái khăn quàng, vuông góc, đặt lên bàn. Rồi Bơ *đi về*. ~BAT-068@6:-5
+ can | BONG.khoc.noi | Mà cái dép ấy, bạn nhớ không? *Là tớ xui.* ~BAT-066@4
+== BA TRĂM MƯỜI HAI TỜ GIẤY KHEN
+# nghi 41
+BBC-016 toi=.4 trung | BONG:003.so.ngoi@-.3 N340.nghi.ngoi@.7,-.2 | Đêm ấy tớ nằm mà không ngủ được. Kèn kẹt. *Kèn kẹt.* Cụ Cóc ngồi trên bậu cửa sổ phòng tớ. "Cụ ơi... cháu đang ngủ." ~BAT-332@3:-6 ~BAT-332@5:-6
+ can | N340.nghi.noi | {COC} Cháu có ngủ đâu. *Cháu đang nằm cạnh một câu chưa nói.*
+BBC-194 trung | BONG.nguong.Gõ_cửa@-.2 N203.meu@.6 | Ba hôm Bơ không đi học. Tớ tới nhà Bơ. Dép ở cửa xếp thẳng như lính. Cả cái cây trong chậu cũng *đứng nghiêm*. ~BAT-032@.4:-4 ~BAT-102@.2:-10
+BBC-195 trung toi=.2 | N168.meu.Ngồi_bệt_ôm_gối@.3 BONG.ha@-.45 | Phòng Bơ dán kín giấy khen. Kín bốn bức tường. *Kín cả cửa sổ.* Ban ngày mà trong phòng tối om, vì nắng không vào được. ~BAT-207@.3:-8
+ trung toi=.2 | BONG.Hối_lỗi_cụp_mắt.ngoi@-.35 N168.meu.ngoi@.35 | Tớ ngồi xuống sàn. Tớ định nói một câu thật hay. Nhưng rồi tớ chỉ nói: "*Tớ sai rồi. Tớ xin lỗi cậu.*" ~BAT-331@8:-5
+ can | N168.nghieng.noi | {NHI} Cậu... nói ra dễ thế à? Cậu *không sợ* à?
+ can | BONG.nghi.noi | "Sợ chứ. Nhưng mà không nói thì nó cứ *ngọ nguậy* trong bụng ấy. Như nuốt phải con cá." ~BAT-061@7:-8
+ trung toi=.2 | N168.suy.ngoi@.1 =602@.75,.2*1.3 | Bơ im một lúc lâu. Rồi Bơ kể. Năm lớp Hai, Bơ làm *đổ lọ mực* lên cái áo mới của mẹ. Bơ xin lỗi. Mẹ không mắng. Mẹ không nói gì hết, suốt cả buổi tối. ~BAT-061@6
+ can | N168.Rưng_rưng_cố_nén.noi | {NHI} Từ hôm ấy, tớ nghĩ... chỉ cần sai một lần thôi, là *không ai nói chuyện với tớ nữa*.
+BBC-195 trung toi=.2 | N168.meu.Đếm_ngón_tay@0 | Nên Bơ không đá bóng, sợ trượt. Không hát, sợ phô. Biết câu trả lời cũng không giơ tay, trừ khi *chắc một trăm phần trăm*. ~BAT-207@.3:-8
+ trung toi=.2 | =270@-.05,.35*1.6^tinh BONG.nghieng@-.8,-.1 N168.nguong@.8,-.1 | Tờ cũ nhất dán ngay đầu giường, mép đã quăn. Của trường mầm non: "Khen bé Bơ, *không khóc khi tiêm*." Bơ bảo hôm ấy Bơ muốn khóc lắm. ~BAT-259@.3:-15
+ can | BONG.long | Ba trăm mười hai tờ giấy khen. Tớ nhìn lên tường. Tự dưng tớ thấy nó không giống phần thưởng. Nó giống... *áo giáp*. ~BAT-331@10:-7
+# nghi
+BBC-195 trung toi=.2 | N168.Hối_lỗi_cụp_mắt.noi@.35 BONG.nghi.nghieng@-.35 | {NHI} Mà... có một chuyện. Tớ *chưa kể với ai*. Hồi tháng Mười. Cái cửa kính lớp mình ấy.
+BBC-001 trung xam=.5 | TEO.khoc@-.1 THAY.gian.chi@-.75 N168.so@.75,-.2 *011@.2,-.4 | Tớ nhớ chứ. Kính vỡ. Quả bóng của Tèo nằm ngay dưới. Cả lớp bảo Tèo. Tèo cãi, *không ai tin*. Tèo quét sân đúng một tháng. ~BAT-120@.4:-3
+ can | N168.khoc.noi | {NHI} Hôm ấy tớ ở trong lớp. *Tớ thấy.* Gió đập cánh cửa vào tường. Không phải Tèo. ~BAT-294@3:-8
+BBC-195 trung xam=0 toi=.2 | N168.khoc.noi@.35 BONG.ha@-.35 | {NHI} Tớ định nói. Nhưng tớ sợ... nhỡ tớ *nhìn nhầm* thì sao? Nhỡ tớ sai thì sao? Nên tớ... im.
+BBC-195 trung toi=.2 | BONG.long.noi@-.35 N168.ha@.35 | Tớ nắm tay Bơ. "Bơ ơi. *Tìm thấy rồi.* Lỗi của cậu ấy. Không phải cậu hư. Mà là... cậu *sợ sai* tới mức để bạn mình chịu oan." ~BAT-331@4:-3
+ can | N168.ha | Bơ mở to mắt. Mặt Bơ tái đi, rồi đỏ lên. Rồi lạ chưa. Bơ... *thở ra một hơi*. ~BAT-226@7:-6
+== TỚ SAI RỒI
+# giai
+BBC-004 rong | HT.nghi@-1 THAY.nghi@-.5,-.2 =599@.5,-.1*1.6 BONG.so.di@0,.2 COM.nghi@1.2,-.3 | Sáng thứ Hai. Chào cờ. Bảng thi đua chỉ còn một nửa, dán băng dính. Tớ bước lên trước. Chân tớ *run như thạch*. ~BAT-003@.2:-8
+ can | BONG.Hối_lỗi_cụp_mắt.noi | "Thưa thầy, thưa các bạn. Tớ là đứa *ghim cây kim*. Bơ không gặm dép. Tớ xui đấy. Tớ tưởng là tớ giúp." ~BAT-066@8
+ trung | =599@.4,0*1.8 BONG.so@-.5 *005@.4 | Sân trường im phăng phắc. Cây kim rung rung. Nó đi qua đỏ. Đi qua vàng. Rồi... *xanh*. ~BAT-245@4 ~BAT-331@8:-2
+BBC-004 trung | N168.so@0 =599@.8,-.1*1.6 | Rồi Bơ bước lên. Khăn quàng hôm nay *hơi lệch*. Tớ biết Bơ có thấy. Nhưng Bơ để nguyên thế. ~BAT-068@.4:-6
+ trung | N168.khoc.noi@.35 TEO.nghi@-.4 | {NHI} Tèo ơi. Cái cửa kính... là *tại gió*. Tớ nhìn thấy mà tớ không nói. Tớ... *tớ sai rồi*.
+ trung! | =599@0,0*2^tinh *005@0 | Cây kim bật dậy, *quay ba vòng*, chỉ thẳng lên trời, xanh lè! Cái máy khóc. Tớ không biết máy cũng biết khóc. ~BAT-245@.2 ~BAT-065@2.5 !!THẬT LÒNG!
+ can | TEO.ha | Tèo đứng ngẩn ra. Nó nhìn Bơ. Cả trường nhìn nó. ~BAT-066@2
+ can | TEO.nguong.gai.noi | {TEO} Ơ... tớ *quên lâu rồi*. Nhưng mà... ừm. Cảm ơn cậu đã *không quên hộ tớ*.
+ trung | TEO.cuoi.Khoác_vai@-.1 N168.cuoi@.2 | Rồi Tèo quàng vai Bơ: "Mà này, quét sân mệt nhỉ?" "Ừ. Mệt." "Lần sau bị phạt thì *gọi tớ, tớ có kinh nghiệm*." ~BAT-073@10:-4
+ can | N340.vui.gat | Trên nóc cổng, Cụ Cóc thôi nghiến răng. Lần đầu tiên tớ thấy *cụ cười*. Thật ra nhìn cũng... hơi ghê. ~BAT-331@6:-5
+BBC-004 trung | N203.khoc.noi@.35 N168.ha@-.35 | {CO} Bơ ơi... Mẹ cũng có một lỗi. Hôm lọ mực ấy. Mẹ im lặng *không phải vì giận con*.
+ trung | N203.khoc.Ôm_nhau@0 N168.khoc@.2 | Hôm ấy mẹ Bơ vừa bị mất việc. Mẹ không biết nói với con thế nào nên mẹ im. Mẹ *quên mất là có một đứa bé đang đợi*. Năm năm liền. ~BAT-259@.3:-13 ~BAT-331@12:-4
+BBC-004 trung | MIT.meu.noi@-.6 N148.nguong.cui@-.1 N168.ha@.45 | Rồi Mít chạy lên: "Tớ cười cậu. *Tớ sai rồi.*" Lớp trưởng cũng lên. Rồi cả một hàng dài. Hôm ấy trường tớ chào cờ tới tận mười giờ. ~BAT-219@.3:-9
+ trung | N204.nguong.cui.noi@.3 =599@-.5,-.1*1.5 | Người cuối cùng trong hàng gỡ mặt nạ ra. Lỗi Giả gãi đầu: "Tôi... *tôi bán hàng giả ạ*." Kim máy nhảy sang xanh. Hắn mừng tới mức suýt ngất. ~BAT-245@9 ~BAT-065@10
+# giai 47
+BBC-066 trung | THAY.nguong.cui.noi@-.35 TEO.ha.lui@.4 | Thầy Nghiêm tới trước mặt Tèo, bỏ kính ra: "Tèo. Hôm ấy *thầy không chịu nghe em*. Thầy sai." Tèo hoảng quá, xin lỗi ngược lại thầy hai lần. ~BAT-073@12:-4
+BBC-004 trung | THAY.vui.Quét_nhà@-.3 TEO.Đơ_cứng@.5 =604@1.1,-.1*1.2 | Rồi thầy cầm lấy cây chổi. "Em quét oan một tháng, thì *thầy quét trả em một tháng*." Sáng nào cũng thế, thầy quét, Tèo đứng bên cạnh chỉ: "Chỗ này còn lá ạ." ~BAT-161@.3:-10
+BBC-007 trung | N202.vui@-.4 =605@.4,-.1*1.6 HT.vui.dua@1.3,-.2 | Bảng thi đua xin thôi việc chấm điểm. Nó được sơn lại, thành *Bảng Lớn Lên*. Không cộng, không trừ. Chỉ có hai cột. ~BAT-331@8:-6
+ can | N202.cuoi.noi | {RU} Cột một: *Tớ sai ở đâu*. Cột hai: *Tớ học được gì*. Giờ thì tôi treo... sướng cả người!
+ trung | DUY.cuoi.viet@-.4 COM.cuoi.viet@.35 =605@1.25,-.2*1.4 | Duy viết: "Tớ sai vì tưởng ai cũng thích nghe tớ giảng bài. Tớ học được là... *nên hỏi trước*." Cốm viết: "Tớ có làm vỡ lọ hoa thật. Sáng nay." ~BAT-073@11:-5
+BBC-001 trung | N168.gio.noi@-.35 CO.vui@.4 | Giờ Địa, Bơ giơ tay khi mới chắc *sáu mươi phần trăm*. Bơ trả lời. Sai bét. Bơ đứng đợi trời sập. Trời không sập. Cô bảo: "Gần đúng rồi, thử lại nhé." ~BAT-098@.3:-9 ~BAT-331@13:-6
+BBC-068 trung | N168.cuoi.Ăn_bằng_đũa@-.35 TEO.cuoi.Ăn_bằng_đũa@.35 =100@0,.45*1.2 | Trưa ấy Bơ ăn cơm cùng Tèo. Tèo dạy Bơ cách gắp trộm miếng nem. Bơ dạy Tèo cách *xin phép trước khi gắp trộm*. ~BAT-126@.3:-10 ~BAT-073@10:-6
+BBC-008 trung | N168.so.da@-.2 TEO.cuoi.vo@.7 =046@.15,.35*1.2 | Chiều hôm đó, Bơ đá quả bóng *đầu tiên trong đời*. Bơ lấy đà. Bơ sút. Bơ trượt. Bơ ngã ngửa, văng cả giày. ~BAT-101@.3:-9 ~BAT-041@7
+ can | N168.cuoi.nhao | Cả sân im lặng. Rồi Bơ nằm giữa cỏ, *cười tới chảy nước mắt*: "Tớ sút trượt rồi! Các cậu thấy không? Tớ *trượt*!" ~BAT-073@4:-2
+BBC-195 trung | N168.vui.keo@-.3 N203.cuoi.vo@.5 *090 | Tối ấy Bơ gỡ mấy tờ giấy khen che cửa sổ xuống. Không vứt đi. Chỉ gỡ xuống thôi. Sáng hôm sau, *nắng vào đầy phòng*. ~BAT-331@9:-5
+# ket
+BBC-004 trung | BONG.vui@-.3 N168.cuoi@.35 | Bơ vẫn gấp giấy vuông góc. Bút vẫn xếp theo chiều cao. Bơ vẫn ngoan. Nhưng giờ Bơ ngoan *vì Bơ thích thế*, chứ không phải vì sợ.
+ trung | TEO.hao.gio@.35 THAY.cuoi.dua@-.4 =270@0,.45*1.3 | Còn Tèo thì có tờ giấy khen đầu tiên. Không phải vì nhiều lỗi. Mà vì *cả tuần không quên vở lần nào*. Mẹ Tèo đóng khung bằng vàng, à, bằng giấy vàng. ~BAT-072@8:-5
+ can | BONG.long.noi | Còn tớ học được một điều. Người giỏi không phải người không sai bao giờ. *Biết mình sai, và nói ra được*, cũng là một kiểu giỏi. ~BAT-331@9:-6
+# lat
+BBC-016 toi=.35 trung | BONG:003.Ngái_ngủ.dt@0 | Chỉ có một chuyện. Mười một giờ đêm, điện thoại tớ reo. ~BAT-057@4 ~BAT-103@.2:-8
+ can | N168.long.dt.noi | {NHI} Bông ơi! Tớ vừa nhớ ra! Năm lớp Ba tớ mượn cậu *cục tẩy hình con thỏ*! Tớ sai rồi!
+ trung | BONG:003.chan.dt@0 =740@.8,-.1*1.2 | Đấy là cuộc thứ *mười bốn* trong tuần. Bơ nhận lỗi rất khoa học. Theo thứ tự thời gian. Mới tới năm lớp Ba thôi. ~BAT-034@9
+BBC-004 trung | %2.meu@-.3*1.4^tinh THAY.ha@.5 =603@.1,.45*1.3 | Sáng hôm sau, trước cửa lớp, chó Tương ngồi chờ sẵn. Nó đặt *chiếc dép còn lại* xuống chân thầy. Nó cụp tai. Kim máy trong kho... tự nhảy sang xanh. ~BAT-081@9:-8 ~BAT-245@13
+# chao
+BBC-023 can | BONG.cuoi.nghieng | Còn bạn, có con cá nào đang *ngọ nguậy trong bụng* không? Chọn một người, nói ba chữ thôi: "Tớ sai rồi". Nhẹ lắm, thật đấy.
+ trung | BONG.cuoi.vay@-.3 N168.cuoi.vay@.35 | [[ket:XEM TIẾP PHIM NÀY NHA!]] Lỗi của tớ là phim nào cũng nói hơi nhiều. *Đăng ký kênh để tha lỗi cho tớ nhé!* Bông chào bạn! +7s
