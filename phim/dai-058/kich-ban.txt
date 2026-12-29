@@ -1,0 +1,156 @@
+tap: 1058
+khung: ngang
+phim: 58
+ten: Nếu cả phố phải đi học lại
+nhom: Sân trường
+do: BONG=076
+bia: BỐ/HỌC VẼ
+bia_kieu: vat
+bia_lech: -.14
+bia_gan: 1.02,.6,.6
+bia_canh: 25
+bia_luc: .5
+tieude: Nếu Cả Phố Phải Đi Học Lại? | Phim Hoạt Hình 3D Bông Đại Tỷ
+mota: Mỗi sáng thùng thăm nhả ra một môn, cả phố phải học môn ấy, kể cả người lớn. Bố giấu phiếu điểm dưới gối, chợ cân cà chua bằng phân số, bác sĩ khám bệnh bằng hát, chú cảnh sát thổi phạt bằng thơ. Bông giấu thăm để ngày nào cũng là Hình học, và quên mất bà cụ cuối ngõ đợi cả đời một buổi học viết. Số liệu: cụ Kimani Maruge (Kenya) vào lớp một năm 84 tuổi (Guinness World Records).
+tukhoa: người lớn đi học, thời khóa biểu, bố học vẽ, phân số, học viết, học không có tuổi, hài hước, phim hoạt hình 3D
+ghim: Bố mẹ bạn hồi bé học dốt nhất môn gì? Hỏi xong nhớ kể tớ nghe 📚
+# mo
+BBC-174 trung | N117:133.ha@0 | Sáu giờ sáng. Bác tổ trưởng chạy bộ quanh quảng trường. Áo thể dục đỏ chót, còi đeo ở cổ. Bác vừa chạy vừa hét: "Tôi *có muốn chạy đâu*! Chân nó tự chạy!" ~BAT-058@.3:-7
+BBC-174 rong! | N99.ha@.4 N117:133.ha@-.9 | Sau lưng bác là cả phố. Bác bán phở chạy, tay vẫn bưng bát. Bà bán chè chạy, vai vẫn gánh. Anh sinh viên *chạy mà mắt vẫn nhắm*. ~BAT-243@.3:-6 !!MỘT HAI!
+ can | N22.ha.noi | {TT} Ai cứu tôi! *Phở sóng sánh hết rồi!*
+ can | N42.ha.noi | {CO} Em đang *đi giày cao gót* bác tổ trưởng ơi!
+BBC-174 trung | BONG.nghi@-.4 N199.vui@.4 | Còn cái thùng tròn tròn này thì đứng giữa quảng trường, quay tít, mắt cũng quay tít. Nó vừa nhả ra một lá thăm. Trên lá thăm ghi: "*Thể dục*." ~BAT-244@.3:-6
+ can | N199.vui.noi | {MAY} Tiết một bắt đầu! *Kể cả cô chú lớn tuổi ạ!*
+==! NẾU CẢ PHỐ PHẢI ĐI HỌC LẠI
+# vd
+BBC-174 trung | BONG.vui.noi@-.5 =595@.45,.0*1.0^tinh | [[tuong:Nếu mỗi sáng bốc trúng môn nào, cả phố học môn ấy]] Người lớn hay nói: "Hồi bé tao học giỏi lắm." Tớ nghe câu ấy nhiều rồi. Tớ chỉ thắc mắc một điều. *Bảng điểm đâu ạ?* ~BAT-087@.4:-7
+ can | BO.nguong.noi | {BO} Bảng điểm ấy à... Nó... *nó bị lụt cuốn mất* rồi con.
+ can | BA.nghi.noi | {BA} Nhà mình *có lụt bao giờ* đâu con.
+BBC-001 trung | DUY.vui.noi@.35 | [[so:84 tuổi/Tuổi vào lớp một của cụ Kimani Maruge, Kenya/Nguồn: Guinness World Records]] Đi học muộn thì có làm sao đâu. Ở nước Kenya có một cụ ông vào lớp một năm *tám mươi tư tuổi*. Cụ còn được bầu làm lớp trưởng danh dự. ~BAT-087@.4:-7
+ can | BI.nghi.noi | {BI} Thế cụ có phải *ngủ trưa* không ạ?
+BBC-174 trung | &215(0>1)@0,-.2 | [[luat:Mỗi sáng bốc một lá thăm/Trúng môn nào, cả phố học môn ấy/Không thuộc bài thì mai học lại]] Còn ở phố tớ, luật thế này. Không chừa một ai. Không có giấy xin phép. *Đã có người thử nghỉ ốm. Bác sĩ cũng đang đi học.* ~BAT-087@.4:-7
+ can | N117.nghi.noi | {TT} Tôi là tổ trưởng, tôi *có được miễn* không?
+ can | N199.vui.noi | {MAY} Tổ trưởng thì *trực nhật* ạ.
+== BỐ HỌC VẼ
+# rac 36
+BBC-014 trung | BO.vui.noi@-.35 BONG.gian@.35 | Tất cả là tại câu nói của bố. Tối Chủ nhật, tớ ngồi vật vã với bài tập. Bố nằm xem ti vi, gác chân, buông một câu: "Học thì *có gì mà khó*. Ngày xưa bố toàn mười." ~BAT-222@.3:-9
+ can | BONG.gian.noi | "Thế bố *học lại thử xem*!"
+BBC-014 trung | =846@.0,.3*1.2^tinh | Cái nơ của tớ lóe lên một phát. Ngoài quảng trường có tiếng gì quay lạch cạch. Sáng hôm sau, cả phố nhận được cặp sách. *Bố tớ được cả mũ.* ~BAT-331@.3:-6 ~BAT-244@4:-7
+BBC-057 rong | BO:132.nguong@0 | Người lớn đeo cặp đi thành hàng. Bố đi cạnh ông nội. Ông nội là bạn cùng lớp của bố. Mẹ kiểm tra cổ áo từng người, hỏi: "*Đi vệ sinh chưa?*" ~BAT-224@.2:-10
+ can | ONG.vui.noi | {ONG} Tao ngồi bàn đầu nhé. *Mày đừng có nhìn bài tao.*
+BBC-001 trung | THAY.vui.noi@-.35 BO.nguong@.4 | Thầy giáo của tớ thì mừng lắm. Ba mươi năm nay thầy mới có dịp hỏi câu này với người lớn: "Em kia. *Em nhai cái gì trong mồm đấy?*" ~BAT-222@.3:-9
+ can | BO.nguong.noi | {BO} Thưa thầy... *kẹo cao su* ạ.
+BBC-018 trung | BO.nghi@-.4 =899@.45,.0*1.1 | Ngày đầu tiên: Mỹ thuật. Đề bài: vẽ gia đình em. Bố ngồi trước giá vẽ, cầm bút, mồ hôi chảy thành dòng. Mười lăm phút. Bố vẽ được *bốn hình tròn*. ~BAT-191@4:-6
+BBC-018 trung | BONG.nghi.noi@-.6 BO.nguong@-.02 =899@.62,.0*1.1 | "Bố ơi, đây là mẹ ạ?" Bố lắc đầu: "Không, đấy là cái ấm." "Thế còn đây?" Bố nhìn trước nhìn sau, rồi bố thì thầm: "... *Đấy mới là mẹ.*" ~BAT-207@11:-9
+ can | ME.nghi.noi | {ME} Tôi *nghe thấy rồi* đấy nhé.
+ can | BO.ha.noi | {BO} Không, ý anh là... em *tròn trịa về tâm hồn*!
+ can | BI.vui.noi | {BI} Bố ơi, *cái ấm cười đẹp hơn con* ạ.
+BBC-018 trung | ONG.hao.noi@-.35 =187@.45,.1*1.0 | Ông nội thì vẽ bà nội. Vẽ xong ông mang đi khoe. Bà nhìn bức tranh, bà hỏi: "Sao tôi có mỗi một mắt?" Ông đáp: "*Mắt kia bà đang nháy với tôi.*" Ông được chín. ~BAT-222@.3:-9
+BBC-018 trung | TEO.vui@-.35 N22.nguong.noi@.35 | Bác bán phở vẽ con mèo, ai cũng khen con bò đẹp. Bác tổ trưởng vẽ xong thì *đóng dấu lên tranh*. Chỉ có bà bán chè là được mười. Bà vẽ cả phố đang ăn chè. ~BAT-222@.3:-9
+BBC-057 trung | BO:132.nguong@0 | Tan học, người lớn đi về từng nhóm. Người thì đá lon. Người thì rủ nhau mua kem. Có hai chú to cao, râu quai nón, *giận nhau vì một chú không cho mượn tẩy*. ~BAT-222@.3:-9
+ can | ME.nghi.noi | {ME} Hai anh kia! *Bắt tay nhau đi rồi mới được về!*
+BBC-017@-1.5,0,1.5 trung | BONG.nghi@-.35 =597@.4,.1*1.1 | Tối thứ Tư, tớ dọn phòng bố mẹ. Dưới gối của bố có một tờ giấy gấp tư. Tớ mở ra. Phiếu điểm. "Bố: Nhạc, *bốn*." Tớ hít một hơi thật sâu. ~BAT-044@5:-6 ~BAT-207@9:-9
+ can | BONG.gian.noi | "Bố! *Bố giải thích cho con cái này!*"
+ can | BI.vui.noi | {BI} Chị ơi, bố có *bốn* kìa! Bốn là nhiều hơn ba đấy!
+ can | BO.nguong.noi | {BO} À... cái đấy... cả lớp *đều thấp* con ạ. Bác tổ trưởng còn có ba.
+ can | BONG.gian.noi | "Con hỏi bố. *Con không hỏi bác tổ trưởng.*"
+BBC-014 trung | BONG.vui@0 | Bạn có biết tớ đợi để nói câu ấy bao lâu rồi không? *Chín năm.* Từng chữ một. Tớ còn chống nạnh nữa. ~BAT-222@.3:-9
+BBC-015 trung | ME.vui@-.35 BO.meu.noi@.35 | Từ hôm ấy nhà tớ đảo lộn hết. Tám giờ tối, tớ đi một vòng kiểm tra: bố học bài chưa, mẹ soạn cặp chưa. Bố xin xem nốt trận bóng. Tớ nói: "*Mười phút nữa tắt.*" ~BAT-222@.3:-9
+ can | ME.vui.noi | {ME} Nghe quen quen nhỉ. *Câu này của ai ấy nhỉ?*
+== CÀ CHUA HAI PHẦN BA CÂN
+# rac 38
+BBC-216 trung | N47.gian@-.35 =596@.45,.0*1.1 | Thứ Năm: Toán. Cả chợ chuyển sang phân số. "Cho em hai phần ba cân cà chua!" "Bớt một phần tám!" "*Một phần tám của cái gì?*" ~BAT-230@6:-7
+ can | N47.gian.noi | {BH} Cô muốn mua *năm phần bảy con cá* thì cô chỉ cho tôi: cắt chỗ nào?
+ can | N105.nghi.noi | {CO} Chè nhà em thì bán *một phần tư cốc*. Nhưng mà cốc thì phải trả nguyên cái.
+BBC-216 trung | ME.hao.noi@-.35 N47.ha@.35 | Mẹ tớ thì lột xác. Mẹ tính nhẩm trong ba giây: "Một phần hai cộng một phần ba, trừ đi tiền túi, *chị còn nợ em một phần sáu quả chanh*." Mẹ được chín điểm Toán. Cả chợ né đường cho mẹ. ~BAT-065@13:-6
+BBC-216 trung | N43.nguong@-.35 N47.nghi.noi@.4 | Anh sinh viên tưởng khôn, hỏi mua "một phần nghìn con tôm", định xin miễn phí. Bà bán cá nhìn anh, bà lấy ra *cái râu tôm*, gói lại cẩn thận, tính tiền cả cái túi. ~BAT-044@11:-7
+BBC-192 trung | N200.vui.noi@0 | Thứ Sáu: Âm nhạc. Bệnh viện khám bằng hát. Bác sĩ cất giọng: "*Há miệng ra nào, a... a... à...*" Bệnh nhân hát lại. Người nào ho đúng nhịp thì được cho về. ~BAT-284@.3:-9
+ can | N43.ha.noi | {TT} Bác sĩ ơi, sao cứ tới nốt cao thì bác lại *tiêm* ạ?
+ can | N200.vui.noi | {TT} Để cháu *lên được nốt ấy* chứ!
+BBC-192 trung | N117.ha@-.35 N200.vui@.35 | Bác tổ trưởng bị điểm ba Nhạc, nên khám mãi không xong. Bác hát tới đâu, máy đo huyết áp nhảy tới đấy. Bác sĩ kê cho bác một đơn thuốc: "*Ngày hai lần, hát nhỏ thôi.*" ~BAT-284@.3:-10
+BBC-193 trung | N201.vui.noi@0 | Thứ Bảy: Ngữ văn. Cả phố nói bằng thơ. Chú cảnh sát giao thông chặn một chiếc xe lại, chào, hắng giọng: "Đèn hồng vừa mới bật lên. Anh ơi dừng lại, *kẻo quên lối về*." ~BAT-058@.3:-8
+ can | N40.vui.noi | {ONG} Dạ thưa em vội chở hàng. *Lần sau em sẽ dừng đàng hoàng hơn.*
+ can | N201.vui.noi | {TT} Biên lai xin gửi tới chàng. *Hai trăm nghìn chẵn, xếp hàng đóng đi.*
+BBC-055 trung | N22.hao.noi@-.35 N43.vui@.35 | Quán phở cũng ra thơ. Bác bán phở bưng bát ra, lim dim mắt: "Bát này ít bánh nhiều hành. Ăn xong nhớ trả, *đừng nhanh chân chuồn*." Anh sinh viên cảm động, xin nợ bằng một bài thơ tám câu. ~BAT-078@13:-7
+ can | ME.gian.noi | {ME} Con ơi mẹ gọi ba lần. *Lần thứ tư xuống thì mông ăn đòn.*
+# vd
+BBC-126 trung | N40.nghi@-.35 N30.nghi.noi@.4 | Hôm học Địa lý thì đường phố tự đổi hướng để kiểm tra bài cũ. Bác xe ôm hai mươi năm thuộc đường, hôm ấy *lạc ngay trong ngõ nhà mình*. Bác phải hỏi đường con mèo Mướp. ~BAT-034@3:-7
+ can | N30.meu.noi | {TT} Tôi giao gói hàng này *từ sáng*. Số nhà mười hai vừa chạy sang phố bên kia rồi!
+BBC-057 rong | N132.gian@-.8 N105.gian@-.2 N117.nghi@.4 | Nhưng căng nhất là hôm học Lịch sử. Ai cũng phải nhớ lại chuyện cũ. Mà nhớ ra thì mới thấy: "Tết năm ấy nhà bác *mượn tôi cái chày*! Hai mươi bảy năm rồi!" ~BAT-230@9:-7
+ can | N105.gian.noi | {CO} Thế nhà chị còn *mượn tôi cái cối* đấy! Hai nhà mỗi nhà một nửa, bảo sao không giã được giò!
+ can | ONG.nghi.noi | {ONG} Tôi thì tôi nhớ. *Cái chày ấy là của nhà tôi.*
+BBC-057 trung | N20.vui.noi@-.35 N42.vui@.35 | Hôm học tiếng Anh thì cả phố chào nhau rất lịch sự. "Hê lô, hao a diu?" "Am phai, thanh kiu, en diu?" "Am phai, thanh kiu, *en diu*?" Không ai biết câu tiếp theo. Họ đứng đấy tới tối. ~BAT-222@.3:-9
+ can | N42.nguong.noi | {CO} En... *en diu*?
+BBC-015 trung | ME.vui.noi@-.35 BI.ha@.35 | Hôm học Hóa thì mẹ là vua. Mẹ đứng trong bếp, giơ thìa muối lên: "Đây là phản ứng canh nhạt." Mẹ thả vào. "Còn đây là *phản ứng canh mặn*." Cả lớp ghi chép. Bi xin nếm lại thí nghiệm ba lần. ~BAT-078@13:-7
+BBC-030 trung | N41.vui.noi@-.35 N117:133.meu@.4 | Hôm học Vật lý, cả phố ra công viên học lực ma sát. Bác dưỡng sinh ngồi lên cầu trượt. Bác không trượt. Bác ngồi đấy nửa buổi, bác kết luận: "*Quần tôi học giỏi quá.*" ~BAT-222@.3:-9
+BBC-198 trung | BI.vui.noi@0 | Bi thì học lớp nào cũng thấy vui. Bi còn bé, Bi chưa biết môn nào khó. Bi giơ tay phát biểu suốt: "Em thưa thầy, *em không biết ạ!*" Thầy khen Bi trung thực, cho tám điểm. ~BAT-072@11:-9
+BBC-198 trung | N132.vui.noi@-.3 BONG.vui@.35 | Có một người chưa vắng buổi nào. Bà cụ cuối ngõ. Bảy mươi tám tuổi. Bà đến sớm nhất, ngồi bàn đầu, cặp ôm trước bụng. Trong cặp có *một cái bút chì, gọt cả hai đầu*. ~BAT-222@.3:-9
+ can | N132.vui.noi | {BA} Hôm nay học môn gì hả cháu? *Đã tới môn tập viết chưa?*
+ can | BONG.vui.noi | "Chưa bà ạ. Chắc mai!" Tớ trả lời rồi tớ chạy đi chơi. Tớ *không hỏi vì sao bà cứ hỏi*.
+ can | THAY.vui.noi | {CT} Bà cụ này ngoan nhất lớp. *Mười hai buổi, chưa xin ra ngoài lần nào.*
+== NGÀY NÀO CŨNG LÀ HÌNH HỌC
+# rac 41
+BBC-174 trung | =597@-.45,.1*1.0 BONG.chan@.4 | Hết tuần, thùng thăm dán bảng điểm cả phố. Mẹ nhất Toán. Bà bán chè nhất Vẽ. Bi nhất Thể dục. Tớ tìm tên tớ. Tìm từ trên xuống. *Tìm mãi. Xuống tận dưới.* ~BAT-207@10:-9
+ can | BI.vui.noi | {BI} Chị ơi! Chị đứng *ngay trên bác tổ trưởng* này!
+BBC-174 trung | BONG.gian@-.35 =594@.4,.1*1.2 | Tớ chỉ giỏi đúng một món. Hình học. Tớ vẽ tam giác đẹp lắm. Đêm ấy, tớ lẻn ra quảng trường. Tớ giấu hết mười lá thăm vào cặp, rồi bỏ vào thùng *mười lá khác*. ~BAT-044@8:-6
+ can | N199.nghi.noi | {MAY} Khò... khò... *Ai đấy? Ai cù bụng tôi đấy?* ... Khò...
+BBC-191 rong! | BONG.hao@-.3 | Sáng hôm sau, thăm ra: *Hình học.* Và cả phố đổi hình. Nhà bác tổ trưởng thành khối lập phương. Nhà bà bán chè thành hình nón. Tiệm tạp hóa thành quả cầu, *lăn xuống cuối dốc*. ~BAT-331@3:-4 ~BAT-299@9:-4 !!HÌNH HỌC!
+BBC-191 trung | BONG.hao@-.35 =598@.45,.0*1.1 | Tớ được mười. Mười to đùng. Cả phố hỏi bài tớ. Bố mang vở sang: "Con ơi, góc này là góc gì?" Tớ khoanh tay, tớ đáp: "*Học thì có gì mà khó.*" ~BAT-065@8:-6
+ can | BO.meu.noi | {BO} Ơ... *câu này nghe đau nhỉ*.
+BBC-191 trung | %9.khoc@.35*2.0 N54.nghi.noi@-.4 | Sướng quá, nên hôm sau lại Hình học. Hôm sau nữa vẫn Hình học. Bánh xe hóa hình vuông, đi xóc nảy đom đóm. Gà mái thì *đẻ ra trứng lập phương*. Nó đẻ xong, nó khóc. ~BAT-084@10:-6
+ can | N40.meu.noi | {ONG} Xe vuông thế này... *mông tôi cũng sắp vuông* rồi cháu ơi.
+ can | N105.meu.noi | {CO} Viên trân châu của tôi thành *hình hộp* rồi. Khách hút, nó kẹt ngang ống!
+BBC-191 trung | N117.meu.noi@-.35 =598@.45,.0*1.1 | Bác tổ trưởng đi tìm tiệm tạp hóa. Hôm qua nó hình cầu, đêm nó lăn, giờ nó nằm ở phường bên. Bác hỏi người ta: "Có thấy *cái tiệm nào lăn qua đây* không ạ?" ~BAT-207@11:-9
+BBC-191 trung | N22.meu@-.35 BA.meu.noi@.35 | Bác bán phở phải thái bánh thành hình thoi. Ông nội đeo kính tam giác, nhìn cái gì cũng ra ba. Giường bà nội thì hóa hình trụ. *Đêm nào bà cũng lăn tới tận bếp.* ~BAT-299@11:-6
+ can | TEO.meu.noi | {TEO} Bông ơi, mai đổi môn khác đi. *Đầu tớ sắp có tám đỉnh rồi.*
+ can | BONG.hao.noi | "Tại các cậu chưa quen thôi! *Ngày mai hình trụ, dễ mà!*"
+# buon
+BBC-198 trung | N132.meu@.3 BONG.vui@-.4 | Ngày thứ tư, tớ đi học về, thấy bà cụ ngồi một mình trong nhà, chưa bật đèn. Cặp vẫn ôm trước bụng. Bút chì vẫn gọt hai đầu. *Vẫn chưa mòn tí nào.* ~BAT-207@.3:-8
+ can | N132.meu.noi | {BA} Hôm nay... lại chưa tới môn viết hả cháu?
+ can | BONG.nguong.noi | "Dạ... chưa ạ. Bà thích môn ấy lắm ạ?"
+BBC-198 trung | N132.long@0 | Bà cười. Bà bảo hồi bé nhà bà đông em, bà ở nhà trông em, chưa đi học buổi nào. Bà biết đếm, biết tính tiền rau. *Chỉ có tên mình là bà chưa viết được.* ~BAT-207@.3:-8
+ can | N132.vui.noi | {BA} Đi đâu người ta bảo ký tên, bà toàn *điểm chỉ*. Bà cứ nghĩ: lần này cả phố đi học, thế nào cũng tới lượt bà.
+ can | N132.vui.noi | {BA} Không sao cháu ạ. *Bà đợi quen rồi.*
+BBC-198 trung | BONG:063.khoc@0 | Trong cặp tớ, lúc ấy, có một lá thăm màu vàng. Lá thăm môn Văn. Tớ giấu nó ở đáy cặp, *ngay dưới bài kiểm tra mười điểm*. ~BAT-061@3:-9 ~BAT-207@.3:-8
+ can | BONG:063.khoc.noi | "Bà đợi bảy mươi tám năm. Cháu bắt bà *đợi thêm bốn ngày*."
+== LÁ THĂM THỨ MƯỜI MỘT
+# nguy 47
+BBC-174 trung! | BONG:063.ha@-.4 N199.meu@.4 | Tớ chạy ra quảng trường, tớ đổ cả mười lá thăm thật vào thùng. Quay đi! Nhưng cái thùng kêu lên một tiếng khục. *Nó kẹt rồi.* Nó nhả ra: "Hình học. Hình học. *Hình học.*" ~BAT-244@4:-4 ~BAT-129@8:-5 !!KẸT RỒI!
+ can | N199.meu.noi | {MAY} Tôi... tôi quen miệng mất rồi. *Bốn ngày ăn mỗi một món.*
+ can | BONG:063.ha.noi | "Bác thùng ơi, bác *súc miệng thử xem*!"
+BBC-191 rong! | &216(0>1)@0,-.2 | Mà Hình học thì học mãi cũng tới bài cuối. Khối thu lại thành hình. Hình thu lại thành đường. Đường thu lại thành... một điểm. *Cả phố đang co lại thành một cái chấm!* ~BAT-160@.3:-6
+ can | BO.ha.noi | {BO} Bông! Bố đang *mỏng đi*! Bố nhìn nghiêng là không thấy bố nữa!
+ can | ME.ha.noi | {ME} Anh đứng im! Em *kẹp anh vào quyển vở* cho khỏi bay!
+ can | DUY.ha.noi | {DUY} Cái thùng còn một lá nữa! Lá thứ mười một! *Ở tận đáy ấy!*
+BBC-174 trung | N199.nghi.noi@.4 BONG:063.nghi@-.4 | Lá thứ mười một màu tím. Từ hôm đầu ai cũng biết có nó. Trên đó ghi hai chữ: "*Môn Phép.*" Chưa ai dám bốc. Vì ai mà biết môn ấy *thi thế nào*. ~BAT-207@.3:-8
+# giai 47
+BBC-174 trung | BONG:063.khoc.noi@0 | Tớ quay lại nhìn cả phố, đang mỏng như tờ giấy. Tớ nói to: "Tại cháu ạ! Cháu giấu thăm! *Vì cháu đứng thứ bét!*" Nói xong tớ thò tay vào thùng. Tớ nhắm mắt. ~BAT-222@.3:-9
+ can | BI.ha.noi | {BI} Chị ơi! *Chị trên bác tổ trưởng mà!*
+BBC-174 trung! | BONG:063.ha@-.35 N199.ha@.4 | Lá thăm tím sáng lên trong tay tớ. Chữ "Môn Phép" nhòe ra, rồi nó đổi thành ba chữ khác. Ba chữ mà học sinh nào trên đời cũng thích nhất. "*Giờ ra chơi.*" ~BAT-331@6:-3 ~BAT-065@11:-4 !!RENG RENG!
+BBC-174 rong | N99.vui@.5 N117:133.vui@-.9 | *Reng!* Phố phồng ra như cũ. Mà không môn nào tan học cả. Chúng nó *chạy ra chơi với nhau*. Bác sĩ hát trong lúc chú cảnh sát nhảy dây. Phân số thì chơi trốn tìm với thơ. ~BAT-098@.3:-6 ~BAT-065@4:-7
+BBC-193 trung | N201.vui@-.35 N200.vui.noi@.35 | Không ai chấm điểm ai. Mẹ dạy bác bán phở tính nhẩm. Bác bán phở dạy mẹ hất bánh phở lên trời. Bố thì dạy cả phố vẽ hình tròn. *Bố giỏi hình tròn lắm.* ~BAT-222@.3:-9
+BBC-174 trung | N47.vui@-.35 TEO.vui.noi@.35 | Bà bán cá với Tèo ngồi bệt xuống, chia một cái bánh rán làm hai. Bà bảo: "Đây, một phần hai." Tèo cắn một miếng, Tèo ngẩng lên, mắt sáng rực: "*À! Thế ra phân số là để chia nhau!*" ~BAT-065@13:-6
+ can | BO.hao.noi | {BO} Xoay cổ tay này! *Cái ấm! Đấy! Mà cũng là vợ!*
+BBC-198 trung | BONG:063.vui@-.35 N132.vui@.35 | Còn tớ, tớ chạy tới nhà bà cụ cuối ngõ. Tớ ngồi xuống cạnh bà. Tớ mở vở. Tớ hỏi câu mà bốn ngày trước *tớ quên hỏi*. ~BAT-222@.3:-9
+ can | BONG:063.vui.noi | "Bà ơi. *Bà tên là gì ạ?*"
+ can | N132.long.noi | {BA} Bà tên là *Nụ*.
+BBC-198 trung | N132.nghi.Cầm_bút_viết@0 | Nét đầu run lắm. Chữ N đi xiêu như người mới ốm dậy. Rồi tới chữ U. Rồi bà dừng lại, bà nín thở, bà đặt *cái dấu nặng*, nhẹ như đặt quả trứng. ~BAT-191@.4:-4 ~BAT-191@5:-5
+ can | N132.khoc.noi | {BA} Đây à? *Bà đây à?*
+ can | BONG:063.khoc.noi | "Dạ. *Bà đấy ạ. Bà Nụ đấy ạ.*"
+BBC-198 trung | BONG:063.khoc@-.35 N132.vui@.35 | Bà nhìn hai chữ cái ấy lâu lắm. Rồi bà viết thêm lần nữa. Lần nữa. Bà viết kín một trang. Bút chì mòn hết một đầu. Bà *xoay sang đầu kia*. ~BAT-226@11:-7
+BBC-198 trung | N132.vui.noi@0 | Rồi bà làm một việc tớ không ngờ. Bà lật sang trang mới, bà đẩy vở về phía tớ, bà cười móm mém: "Giờ tới lượt cháu. *Cháu viết tên cháu cho bà tập đọc.*" ~BAT-222@.3:-9
+# ket
+BBC-014 trung | DUY.vui.noi@.35 BONG.vui@-.35 | Duy kể, cụ ông vào lớp một năm tám mươi tư tuổi ấy cũng thế. Người ta bảo, *ngày cụ viết được tên mình*, cụ vui lắm. Tớ thì tớ biết vui thế nào rồi. Tớ có nhìn thấy. ~BAT-222@.3:-9
+BBC-174 rong | N99.vui@.5 N132.vui@-.7 | Thùng thăm bây giờ chỉ quay mỗi chiều thứ Bảy. Ai thích thì tới. Người ta tới đông hơn cả hồi bắt buộc. Lớp trưởng là *bà Nụ*. Bà điểm danh, bà tự ghi tên bà đầu tiên. ~BAT-244@2:-8
+ can | N132.vui.noi | {BA} Có mặt! *Bà gọi bà, bà thưa.*
+BBC-015 trung | ME.vui@-.35 =899@.45,.0*1.0 | Bức tranh của bố thì dán ở cửa tủ lạnh. Khách tới nhà, mẹ chỉ vào từng hình tròn, mẹ giới thiệu: "Đây là cái ấm. *Còn đây là em.*" Mẹ có vẻ tự hào. ~BAT-222@.3:-9
+BBC-057 trung | N105.vui.noi@-.35 N132.vui@.35 | Cái chày với cái cối thì về ở chung một nhà. Hai nhà bảo nhau năm nào cũng giã giò chung. Còn cái giấy mượn chày hai mươi bảy năm trước, bà Nụ *tự tay ký vào*. Ký hẳn hoi. ~BAT-191@10:-5
+BBC-198 trung | BONG.vui@0 | Trước tớ cứ tưởng đi học là để hơn người khác. Bây giờ tớ nghĩ, đi học là để tới một ngày, mình viết ra được *cái mình muốn viết nhất*. Ngày ấy đến lúc nào cũng được. ~BAT-222@.3:-9
+# lat
+BBC-014 trung | BO.nguong@-.35 BONG.nghi.noi@.35 | À, còn chuyện này. Thứ Hai vừa rồi, bố đưa tớ một tờ giấy, mắt nhìn đi chỗ khác. Giấy ghi: "Kính mời *phụ huynh của bố* lên gặp thầy." Lý do: bố nói chuyện riêng trong giờ Nhạc. ~BAT-044@6:-6
+BBC-014 trung! | ONG.gian.noi@-.3 BO.ha.nghieng@.4 | Thế là ông nội mặc áo sơ mi đi họp phụ huynh. Chiều ông về. Ông đứng ở cửa. Ông không nói gì. Ông *cầm sẵn cái chổi*. ~BAT-207@8:-6 !!BỐ ƠI CHẠY ĐI!
+ can | ONG.gian.noi | {ONG} Bốn mươi hai tuổi đầu! *Mày bảo hồi bé mày toàn mười cơ mà!*
+ can | ONG.gian.noi | {ONG} Tao hỏi mày. *Tao không hỏi cả lớp!*
+ can | BO.ha.noi | {BO} Bố ơi con xin lỗi! *Cả lớp đều nói chuyện mà bố!*
+# chao
+BBC-018 trung | BONG.vui.noi@0 | [[ket:XEM TIẾP PHIM NÀY NHA!]] Tối nay bạn thử xin xem học bạ của bố mẹ nhé. Đứng gần cửa mà xin. Bông Đại Tỷ đây. *Học thì... cũng hơi khó thật.* ~BAT-219@.3:-6 +7s
