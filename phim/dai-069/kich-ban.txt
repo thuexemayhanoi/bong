@@ -36,14 +36,14 @@ BBC-023 trung | BI.cuoi@-.4 BONG.nghi@.35 =040@.0,.4*1.6 | Lá phiếu là cái 
 BBC-168 trung | N170.Hốt_hoảng_mà_vẫn_lịch_sự.noi@.4 N169.meu@-.35 | Bác chủ tịch phường gãi đầu: "Hỏng rồi. Cả phường mình *đất đâu mà trồng mía*?" Nhưng luật là luật. Tuần sau, trước cửa trụ sở mọc lên một bụi mía rất tốt. ~BAT-217@.3:-8
 BBC-001 trung | DUY.hao@-.7 COM.hao@-.1 THAY.nghi.noi@.6 | Rồi lớp tớ bầu lớp trưởng. Duy với Cốm tranh nhau. Duy được mười lăm phiếu. Cốm được mười sáu. *Lớp trưởng trúng cử là một con kiến.* ~BAT-072@12:-5
  trung | THAY.nghi.Nghiêng_đầu@0 | Thầy Nghiêm gọi: "Lớp trưởng đâu? Đứng lên cho thầy xem mặt nào!" Cả lớp im phăng phắc. Rồi có tiếng nói bé xíu từ mép bàn. ~BAT-098@.3:-9
- can | %13.vui | {COC} Thưa thầy... *em đứng rồi ạ*.
+ can | %13.vui@0*2.6 | {COC} Thưa thầy... *em đứng rồi ạ*.
 BBC-043 trung | %31.hao@0*1.7 | Đài truyền hình cũng đổi. Kiến phóng viên đọc bản tin thời tiết: hôm nay trời râm, *nguy cơ dép rơi trên diện rộng*. Bà con hạn chế đi giữa sàn nhà. ~BAT-049@.3:-6
  can | %31.vui | {MAY} Chiều tối, khu vực gầm bàn ăn có *mưa cơm rải rác*.
  can | %31.hao | {MAY} Tin vui: hôm qua, có người *làm đổ cả bát chè* ở phố Hàng Cây. Bà con khẩn trương!
 BBC-001 trung | DUY.vui.noi@-.35 BONG.Choáng_váng_mắt_xoáy@.4 | Môn Toán cũng phải học lại. Kiến có sáu chân, nên kiến đếm tới sáu là *sang hàng chục*. Mười hai thì viết là hai mươi. Duy mê lắm. Tớ thì đau đầu. ~BAT-160@4:-9
  can | DUY.hao.noi | {DUY} Theo cách đếm của kiến, năm nay tớ *mười bốn tuổi*!
 BBC-023 trung | BO.nghi@-.3 =614@.5,.1*1.4 | Tiệm giày giờ chỉ bán giày theo bộ sáu chiếc. Bố tớ mua một bộ. Đi vào chân hai chiếc, còn thừa bốn. Bố để dành, *phòng khi mọc thêm*. ~BAT-061@10:-6
-BBC-095 rong | %30.khoc@.3*1.2 BONG.Ngủ_gật@-.7 TEO.Ngủ_gật@-1.2 | Rạp chiếu bóng chiếu phim do kiến bầu chọn. Tên phim: "Hành trình của hạt cơm". Dài bốn tiếng. Hết phim, nửa rạp người thì ngủ. Nửa rạp kiến thì *khóc như mưa*. ~BAT-205@8:-7 ~BAT-267@13:-7
+BBC-095 rong | %30.khoc@.3*1.2 BONG.Ngủ_gật@-.7 TEO.Ngủ_gật@-1.65 | Rạp chiếu bóng chiếu phim do kiến bầu chọn. Tên phim: "Hành trình của hạt cơm". Dài bốn tiếng. Hết phim, nửa rạp người thì ngủ. Nửa rạp kiến thì *khóc như mưa*. ~BAT-205@8:-7 ~BAT-267@13:-7
 BBC-129 trung | BO.Bực_mà_nhịn@-.35 =246@.6,-.3*1.3 %30.vui@.1,.6*.6 | Ngã tư có vạch sang đường cho kiến. Rộng hai li. Đèn xanh cho kiến qua thì... kéo dài *bốn mươi phút*. Bố tớ đọc hết một quyển sách. ~BAT-181@8:-5
 BBC-023 trung | ME.Đi_rón_rén@-.45 BI.Đi_rón_rén@.05 BO.Đi_rón_rén@.55 | Có luật mới: cấm nhảy dây, vì *gây động đất*. Cấm chạy trong nhà. Ai ra đường cũng phải đi bằng đầu ngón chân. ~BAT-061@5:-6
 BBC-055 trung | N22.khoc@-.3 =031@.35,.2*1.7 | Kiến lại thắng một cuộc nữa: *đường cho tất cả*. Vòi nước chảy ra nước đường. Nước mắm ngọt. Phở ngọt. Bác bán phở đứng khuấy nồi, nước mắt rơi vào nồi. Mặn được một tí. ~BAT-078@5:-4
@@ -69,8 +69,9 @@ BBC-222 rong> | %30.vui@.2*1.3 =035@-1,.2*1.8 | Tớ phải công nhận, trong 
 BBC-015 trung | %29.hao@.0*1.4 ME.nghi@-.7 BI.nghi@.7 | Sáng nào khu tự trị cũng hát bài ca riêng. Cả nhà tớ phải đứng nghiêm ba phút. Mà kiến hát nhỏ quá. Nên là đứng nghiêm ba phút... *trong im lặng tuyệt đối*. ~BAT-207@.3:-7 ~BAT-066@11
  trung | %31.nghi@.4*1.3 BI.hao@-.4 | Bi xin nhập tịch làm kiến, vì nghe nói được ăn đường cả ngày. Nó phải thi. Câu một: *em có mấy chân*? ~BAT-049@6:-6
  can | BI.nguong.noi | {BI} Dạ hai. Nhưng em *hứa sẽ cố gắng* ạ.
- trung | %30.vui@-.4*1.1 BI:mua.vui@1.0 | Tủ lạnh thì được gọi là *Nam Cực*. Kiến tổ chức thám hiểm. Đi mười hai con, về mười hai con, ôm theo một hạt đậu đông lạnh làm kỷ niệm. ~BAT-065@11:-5
+ trung | %30.vui@-.4*1.1 BI.vui@1.0 | Tủ lạnh thì được gọi là *Nam Cực*. Kiến tổ chức thám hiểm. Đi mười hai con, về mười hai con, ôm theo một hạt đậu đông lạnh làm kỷ niệm. ~BAT-065@11:-5
  trung | %30.vui@.2*1.3 BONG.nghi@-1.0 | Có cả bản tin trong ngày, dán bằng hạt vừng. Tớ ghé mắt đọc. Trang nhất viết: "*Hôm nay mẹ Bông lau nhà. Ba khu phố ngập lụt.*" ~BAT-044@4:-5
+BBC-015 trung | ME.nghi@-.4 %31.hao@.35*1.4 | Mẹ hỏi thuê lại cái bếp của chính mình thì giá bao nhiêu. Kiến họp suốt buổi chiều. Rồi ra giá: *một muỗng mật ong một tháng*, trả trước ba tháng. ~BAT-049@10:-6
 BBC-222 trung | BO.nguong@-.4 %29.nghi@.4*1.4 | Bố tớ nửa đêm thèm mì gói, rón rén xuống bếp. Bố bị bắt vì *vượt biên*. Kiến phạt bố... kể một câu chuyện cười. Bố kể. Không con nào cười. ~BAT-034@12:-5
  can | %29.nghi | {COC} Thôi anh về đi ạ. *Coi như chưa có chuyện gì.*
 BBC-174 trung | N170.vui.chi@-.4 =668@.55,-.1*2^tinh | Rồi kiến biểu quyết xây *tượng đài*. Phải bằng vàng. Phải cao hơn cột điện. Phường xây mất hai tháng. Khánh thành xong, kiến chủ tịch đi một vòng quanh chân tượng. ~BAT-224@.3:-7
@@ -87,13 +88,16 @@ BBC-014 trung | BONG:145.hao.Phồng_má_tự_đắc@0 | Đại sứ thì phải
 BBC-014 trung | DUY.nghi.noi@-.35 BONG:145.ha@.35 =469@1.1,-.1*1.1 | Duy tính hộ tớ. Mỗi viên đường bốn gam, mua đủ hai mươi triệu tỷ phiếu thì cần *tám mươi tỷ tấn đường*. Trong ví tớ có hai mươi nghìn. ~BAT-064@11:-4
  can | BONG:145.hao.noi | Không sao! Mua *phiếu của kiến trong phường* trước đã. Đại sứ phải biết liệu cơm gắp mắm!
 BBC-023 rong | BONG:145.vui.Gọi_loa_tay@-.6 =669@.4,-.1*2^tinh %30.vui@1.2,.3*.9 | Tớ đặt cả một thùng đường trước cửa nhà. Một viên đường đổi một lá phiếu. Kiến xếp hàng. Phiếu đổ về ào ào. *Dễ ợt!* ~BAT-065@8:-4 ~BAT-266@5:-4
+ trung | BI.nghi.noi@-.3 BONG:145.hao@.35 | Bi đứng bên cạnh, khoanh tay: "Chị ơi. Thế nhỡ mai có ai cho *hai viên* thì sao?" Tớ bảo trẻ con biết gì. ~BAT-061@7:-6
  can | BONG:145.hao.noi | Tớ là Bông Đại Tỷ. Tớ vừa cứu cả loài người, *bằng hai cân đường*.
-BBC-222 trung | %13.vui@0*1.8 | Nhưng mà tớ quên mất một điều. Kiến tìm được cái gì ngon thì *không ăn một mình*. Nó về gọi bạn. Mỗi bạn lại gọi thêm bạn. ~BAT-175@5:-4
+ can | BI.nghi | Bi không nói gì. Nó chỉ lặng lẽ *đi cất hộp bánh quy lên nóc tủ*. ~BAT-207@.3:-9
+BBC-222 trung | %13.vui@0*3 | Nhưng mà tớ quên mất một điều. Kiến tìm được cái gì ngon thì *không ăn một mình*. Nó về gọi bạn. Mỗi bạn lại gọi thêm bạn. ~BAT-175@5:-4
 # nguy
 BBC-023 rong! | BONG:145.ha.lui@-.3 %30.vui@.6*1.4 *117 | Một con gọi mười. Mười con gọi mười nghìn. Tới nửa đêm, *kiến cả quận* có mặt trước cửa nhà tớ. ~BAT-266@.2:2 ~BAT-267@6:-2 !!HẾT ĐƯỜNG RỒI!
 BBC-014 rong | BONG:145.ha.Nhảy@-.5 BI.ha.Nhảy@.0 ME.ha@.55 *117 | Kiến trong tủ. Kiến trong tất. Kiến trong cái điều khiển ti vi, *tự chuyển kênh*. Mẹ tớ mở hộp phấn, hộp phấn đi mất. ~BAT-266@.2:0
 BBC-017@-1.5,0,1.5 trung | BONG:145.ha@-.3 %30.vui@.7,.2*.7 | Kiến bò cả lên vở bài tập của tớ. Chúng nó mỏi chân, đứng nghỉ. Thế là câu văn nào của tớ cũng kết thúc bằng *hai dấu chấm*. Có câu tới bảy. ~BAT-061@11:-6
  trung | %1.ha@0*1.8 | Một chú kiến đi lạc vào mũi mèo Mướp. Mướp hắt hơi. Chú kiến bay tới tận nhà bác Ba. Nó về kể lại, và được phong là *phi hành gia*. ~BAT-062@6:0
+ can | BI.ha.noi | {BI} Chị Bông ơi! Kiến đang xếp hàng *trong ống quần em*!
 BBC-023 trung Đêm_đèn_đường | BO.Trùm_chăn@0 %30.vui@.9,.3*.8 | Bố tớ ngủ say không biết gì. Sáng ra bố mở mắt, thấy trời xanh, mây trắng. Kiến đã khiêng cả cái giường *ra tới đầu ngõ*. ~BAT-205@.3:-5 ~BAT-266@8:-4
  can | BO.nghi.noi | {BO} Mẹ nó ơi... nhà mình *mới thay trần* à?
 BBC-168 trung | N170.gian@.4 BONG:145.nguong@-.35 =669@1.15,-.1*1.3 | Bác chủ tịch phường gọi tớ lên. Bác chỉ vào thùng đường. Bác không mắng. Bác chỉ thở dài, mà *tiếng thở dài ấy nặng hơn mắng*. ~BAT-207@.3:-9
@@ -103,25 +107,27 @@ BBC-023 trung | %29.nghi@.3*1.6 BONG:145.nguong@-.55 | Con kiến chủ tịch l
  can | %29.meu | {COC} Chị mua phiếu của em ạ? Em cứ tưởng... *chị hỏi ý em*.
  can | BONG:145.khoc | Nó đội mũ lên. Nó đi. Nó bé tí, mà *cái lưng nó buồn to đùng*. ~BAT-207@.3:-9
 BBC-168 trung | BONG:145.khoc@-.3 N170.long@.4 | Tớ tháo dải băng, đem trả bác chủ tịch phường. Bác không cầm. Bác hỏi tớ đúng một câu: "Thế cháu *đã hỏi chúng nó cần gì chưa*?" ~BAT-207@.3:-9
+ can | BONG:145.nguong.noi | "Cháu... cháu hỏi chúng nó *muốn mấy viên* rồi ạ."
  can | BONG:145.suy | Tớ định nói "rồi". Mà tớ nghĩ lại. Chưa. *Chưa ai hỏi bao giờ.*
+BBC-023 trung | BONG:145.meu.di@0 | Tớ đi bộ về nhà. Đường có mấy trăm mét mà tớ đi mất nửa tiếng. Vì lần đầu tiên, tớ *nhìn xem chân mình đặt vào đâu*. ~BAT-207@.3:-9
 == CÚI XUỐNG
 # nghi 41
 BBC-014 trung Đêm_đèn_đường | BONG:145.nghi.Bò_trườn@-.3 =213@.6,.2*1.8^tinh | Tối ấy tớ nằm bò ra sàn nhà. Tớ mượn cái kính lúp của ông. Tớ nhìn sát xuống đất, *lần đầu tiên trong đời*. ~BAT-207@.3:-9
  can | BONG:145.nghi | Sàn nhà tớ hóa ra rộng lắm bạn ạ. Có sa mạc bụi. Có rừng lông mèo. Và có một con đường nhỏ, *thẳng tắp*, mà tớ đã giẫm lên mỗi ngày. ~BAT-222@2:-10
 BBC-222 rong< | %30.nghi@.2*1.2 BONG:145.long@-1.1 | Từ dưới này nhìn lên, cái ghế cao bằng ngọn núi. Cái dép của bố thì to như... *một trận bão*. ~BAT-294@5:-5
-BBC-222 trung | %13.meu@.2*1.7 BONG:145.nghi@-.7 | Giữa hàng dài, có một con kiến bé tí đứng lẻ ra ngoài. Nó giơ một lá phiếu khác hẳn. Giơ mỏi cả chân. *Chẳng ai đếm phiếu của nó.* ~BAT-207@.3:-9
+BBC-222 trung | %13.meu@.3*2.4 BONG:145.nghi@-.7 | Giữa hàng dài, có một con kiến bé tí đứng lẻ ra ngoài. Nó giơ một lá phiếu khác hẳn. Giơ mỏi cả chân. *Chẳng ai đếm phiếu của nó.* ~BAT-207@.3:-9
  can | BONG:145.noi.nghieng | "Em ơi. Em bầu cái gì thế?"
- can | %13.nguong | {NHI} Dạ... em bầu *muối* ạ. Em không thích ngọt.
- can | %13.long | {NHI} Chị là người đầu tiên *hỏi em* đấy.
+ can | %13.nguong@0*3 | {NHI} Dạ... em bầu *muối* ạ. Em không thích ngọt.
+ can | %13.long@0*3 | {NHI} Chị là người đầu tiên *hỏi em* đấy.
  can | BONG:145.long.noi | "Sao em không nói với các bạn kia?"
- can | %13.nguong | {NHI} Em có nói. Nhưng mà các bạn ấy đông. *Em nói bé quá, chìm mất.*
+ can | %13.nguong@0*3 | {NHI} Em có nói. Nhưng mà các bạn ấy đông. *Em nói bé quá, chìm mất.*
 BBC-223 rong | %30.nghi@.3*1.3 BONG:145.long.ngoi@-.9 | Con kiến ấy dẫn tớ vào tổ. Tớ ngồi giữa hội trường, giữa mấy nghìn cặp râu. Tớ không phát đường. Tớ cũng không phát biểu. Tớ hỏi: "Các em *cần gì*?" ~BAT-266@.3:-9
  trung | %29.nghi@.3*1.6 BONG:145.long@-.6 | Im lặng một lúc lâu. Chắc chúng nó chưa quen được hỏi. Rồi kiến chủ tịch ngập ngừng giơ râu lên. ~BAT-207@.3:-9
  can | %29.long | {COC} Dạ... xin đừng *đổ nước sôi* vào cửa nhà em ạ.
  can | %31.long | {MAY} Hạt cơm nào rơi rồi... *thì để đấy cho em*.
- trung | %13.meu.noi@-.35*1.4 %29.nghi@.45*1.3 | Một cụ kiến già chống cái tăm đi ra. Cụ kể về *trận Dép Tổ Ong* năm xưa. Cả hội trường cúi đầu. Tớ nhìn xuống chân mình. Tớ đang đi... dép tổ ong. ~BAT-207@.3:-8 ~BAT-066@14
+ trung | %13.meu.noi@-.45*2.2 %29.nghi@.45*1.3 | Một cụ kiến già chống cái tăm đi ra. Cụ kể về *trận Dép Tổ Ong* năm xưa. Cả hội trường cúi đầu. Tớ nhìn xuống chân mình. Tớ đang đi... dép tổ ong. ~BAT-207@.3:-8 ~BAT-066@14
  can | BONG:145.nguong.noi | "Em... *chị xin lỗi*. Hôm ấy chắc chị đang vội."
- can | %13.long | {NHI} Với lại, lúc đi chị... *nhìn xuống chân một tí*.
+ can | %13.long@0*3 | {NHI} Với lại, lúc đi chị... *nhìn xuống chân một tí*.
  can | BONG:145.ha.noi | "Chỉ thế thôi á? Thế còn tượng đài? Còn khu tự trị? Còn đổi tên Trái Đất?"
  can | %29.nguong | {COC} Tại chúng em bé quá. *Phải to thì chị mới nhìn thấy.*
  can | BONG:145.khoc | Tớ không nói được gì. Hai mươi triệu tỷ. Đông đến thế, mà vẫn *chẳng ai nghe*. ~BAT-331@5:-6
@@ -138,7 +144,7 @@ BBC-174 trung | N169.nghi.noi@-.35 BONG:145.ha@.35 | Nhưng cô văn thư giơ t
 BBC-224 rong | %29.nghi@0*1.4 %30.nghi@.9,-.4*1.2 %30.nghi@-1.1,-.4*1.2 | Mọi con mắt đổ dồn về phía kiến chủ tịch. Nó trèo lên bục. Nó nhìn xuống một biển râu. Nó không hô khẩu hiệu. ~BAT-207@.3:-8
  can | %29.long | {COC} Hôm qua có người *ngồi xuống sàn* nghe chúng mình nói. Ai thấy thế là đủ... thì giơ râu.
  can | BONG:145.so | Một giây. Hai giây. *Không con nào nhúc nhích.* ~BAT-160@.3:-5 +.6s
-BBC-224 trung | %13.hao@0*1.8 | Rồi có một cặp râu giơ lên. Bé tí. Là *con kiến thích muối*. ~BAT-175@3:-2
+BBC-224 trung | %13.hao@0*2.8 | Rồi có một cặp râu giơ lên. Bé tí. Là *con kiến thích muối*. ~BAT-175@3:-2
 BBC-224 rong! | %30.vui@-.5*1.4 %30.vui@.8,-.3*1.4 *005 | Rồi hai. Rồi hai nghìn. Rồi cả quảng trường, xa tít tắp, *râu mọc lên như lúa*. ~BAT-267@4:2 ~BAT-266@7:-3
  can | N169.khoc.noi | {CO} Đủ phiếu rồi! *Khỏi đếm!* Tôi xin phép... khỏi đếm!
 BBC-174 trung | N170.khoc.Vỗ_tay@.4 N169.cuoi.Vỗ_tay@-.35 | Bác chủ tịch phường vỗ tay. Cô văn thư vỗ tay. Rồi cô khóc. Vì từ nay cô *chỉ phải đếm tới ba*. ~BAT-072@.4:-4
@@ -146,13 +152,16 @@ BBC-174 trung | N170.khoc.Vỗ_tay@.4 N169.cuoi.Vỗ_tay@-.35 | Bác chủ tịc
 BBC-168 trung | N169.vui@-.35 %33.nghi@.5*1.2 | Các tổ kéo tới đăng ký. Tổ ong. Tổ chim. Tổ mối thì bị cô văn thư ngó hơi lâu, vì *nó đang gặm cái bàn*. ~BAT-217@.3:-8
 BBC-015 rong< | BO.vui.gio@-.8 ME.vui.gio@-.3 BI.vui.gio@.2 %29.vui@.8*.8 %1.vui@1.3*1.0 | Tối thứ Bảy, nhà tớ biểu quyết lại. Tổ người bầu phở. Tổ mèo bầu cá. Tổ kiến bầu... vụn. Thế là cả nhà ăn *phở cá, để lại vụn*. Ai cũng thắng. ~BAT-065@13:-4
 BBC-015 trung | ME.cuoi@-.35 %31.vui@.4*1.3 | Mẹ tớ vào bếp không cần giấy nữa. Nấu xong, mẹ chừa một góc bàn không lau vội. Nửa tiếng sau quay lại, *nó sạch hơn mẹ lau*. ~BAT-266@8:-7
+ can | ME.cuoi.noi | {ME} Này, hay là... mẹ bầu *cho kiến rửa bát* luôn nhỉ?
 BBC-055 trung | N22.cuoi@-.35 =031@.1,.4*1.5 %29.vui@.75*1.0 | Phở mặn trở lại. Bác bán phở mừng quá, đãi cả ngõ. Kiến chủ tịch cũng tới, ngồi lên thành bát, gọi *một tô đặc biệt, nhiều vụn*. ~BAT-012@.3:-7
 BBC-129 trung | BO.cuoi@-.4 BI.cuoi@.2 =667@.9,-.1*1.3^tinh | Đèn xanh bốn mươi phút thì bỏ. Thay vào đó, cả phố gom que kem lại, ghép thành *cây cầu vượt cho kiến*. Bi buồn nhất. Hết cớ để ăn kem rồi. ~BAT-065@8:-5
-BBC-023 trung | N170.vui@-.4 =097@.6,-.2*1.7 %6.vui@.2,.3*1.4 | Cây ở đầu ngõ cũng chốt xong. Tổ chim bầu cây bàng, để làm nhà. Tổ kiến bầu cây bàng, để leo. Tổ dân phố bầu cây bàng, để hóng mát. *Ba trên ba.* ~BAT-083@4:-5
-BBC-001 trung | %13.vui@.35*1.4 DUY.cuoi.Cúi_chào@-.35 | Lớp trưởng kiến xin từ chức, nhường cho Cốm. Nó nhận chức lớp phó phụ trách... *vụn bánh mì*. Nó làm tốt lắm. ~BAT-073@8:-5
+BBC-023 trung | N170.vui@-.4 =332@.6,-.2*1.7^tinh %6.vui@.2,.3*1.4 | Cây ở đầu ngõ cũng chốt xong. Tổ chim bầu cây bàng, để làm nhà. Tổ kiến bầu cây bàng, để leo. Tổ dân phố bầu cây bàng, để hóng mát. *Ba trên ba.* ~BAT-083@4:-5
+ can | N170.cuoi.noi | {CT} Còn bụi mía trước cửa trụ sở thì... cứ để đấy. *Tôi trót thích rồi.*
+BBC-001 trung | %13.vui@.4*2 DUY.cuoi.Cúi_chào@-.35 | Lớp trưởng kiến xin từ chức, nhường cho Cốm. Nó nhận chức lớp phó phụ trách... *vụn bánh mì*. Nó làm tốt lắm. ~BAT-073@8:-5
  can | THAY.long.noi | {CT} Lớp phó đâu rồi? À. Thầy thấy rồi. *Thầy đeo kính rồi.*
+ can | DUY.nguong.noi | {DUY} Tớ thì vẫn *mười bốn tuổi* nhé. Theo lịch kiến. Cái này tớ xin giữ lại.
 BBC-023 trung | BONG:145.long@-.45 =668@.35,.2*.5^tinh | Cái tượng đài thì xây lại, nhỏ thôi, đặt ở chân tường. Nhỏ bằng đốt ngón tay. Bên dưới khắc ba chữ: "*Nhìn xuống nhé*." ~BAT-331@8:-6
-BBC-222 trung | %13.cuoi@0*1.8 | Còn con kiến thích muối, giờ nó có hẳn một góc riêng cạnh lọ muối. Nó tưởng nó là đứa duy nhất. Hóa ra có *bốn nghìn con cũng thích*. Mà ngại nói. ~BAT-267@12:-6
+BBC-222 trung | %13.cuoi@0*3 | Còn con kiến thích muối, giờ nó có hẳn một góc riêng cạnh lọ muối. Nó tưởng nó là đứa duy nhất. Hóa ra có *bốn nghìn con cũng thích*. Mà ngại nói. ~BAT-267@12:-6
 BBC-014 can | BONG:145.long.noi | Tớ học được một điều. Đông không đáng sợ. Đông mà *chẳng ai chịu nghe ai*, mới đáng sợ. Muốn nghe thì dễ thôi, đôi khi chỉ cần cúi xuống. ~BAT-331@10:-6
 # lat
 BBC-168 trung | N169.cuoi@-.4 N170.cuoi@.1 BONG:145.cuoi@.6 | Chiều hôm ấy cả phường thở phào. Hòm phiếu nhẹ tênh. Luật mới gọn gàng. Cô văn thư vừa định khóa cửa thì... *có tiếng gõ*. ~BAT-226@2:-6 ~BAT-032@12:-3
