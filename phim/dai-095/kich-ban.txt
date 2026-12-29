@@ -1,0 +1,155 @@
+tap: 1095
+khung: ngang
+phim: 95
+ten: Nếu cả phố cảm thấy Trái Đất quay
+nhom: Nếu thì
+do: BONG=191
+bia: 1.675/KM MỘT GIỜ
+bia_kieu: vat
+bia_lech: -.19
+bia_gan: 1.02,.6,.6
+bia_canh: 67
+bia_luc: .3
+tieude: Nếu Cả Phố Cảm Thấy Trái Đất Quay | Phim Hoạt Hình 3D Bông Đại Tỷ
+mota: Trái Đất quay từ xưa tới nay, chỉ là mình không thấy. Sáng nay cả phố tự dưng cảm thấy. Cốc trà trượt khỏi bàn, tóc thổi hết về một phía, ai cũng say Trái Đất như say tàu. Bông chạy ngược chiều để đứng yên, rồi nhận ra mọi người đang ngồi chung một toa. Số liệu: ở xích đạo mặt đất quay khoảng 1.675 km mỗi giờ, càng gần hai cực càng chậm (NASA Space Place).
+tukhoa: Trái Đất quay, 1675 km/h, xích đạo, say tàu xe, nếu thì, thiên văn, hài hước, phim hoạt hình 3D
+ghim: Nếu Trái Đất là chuyến tàu thì bạn muốn ngồi cạnh ai? Gắn tên người ấy vào đây 🌍
+# mo
+BBC-301 rong nghieng=6 | BONG.Lảo_đảo_say_xe@-.35 TEO.Bám_víu_trên_dốc@.45 | *Vù vù vù.* Xin chào quý khách. Quý khách đang đi trên Trái Đất. Tốc độ hiện tại: một nghìn sáu trăm bảy mươi lăm cây số một giờ. *Đề nghị quý khách bám vào cái gì đó ạ.* ~BAT-319@.2:-4
+ can | TEO.ha.noi | {TEO} Tớ đang bám *cái dốc* đây! Mà sáng nay phố mình *làm gì có dốc*!
+BBC-301 trung! nghieng=6 | N22.ha@.35 =034@-.4,.0*1.7 | Một bát phở trượt qua mặt tớ. Rồi tới cái bàn. Rồi tới *bác bán phở*. Bác vẫy tay chào rất lịch sự, vì bác không dừng lại được. ~BAT-320@.3:-3 ~BAT-320@6:-5 !!VÙ!
+ can | N22.vui.noi | {BO} Cháu ăn thì *đặt trước nhé*! Lát bác quay lại! Chắc là quay lại!
+==! NẾU CẢ PHỐ CẢM THẤY TRÁI ĐẤT QUAY
+# vd
+BBC-018 trung | BONG.vui.noi@-.4 =366@.45,.0*1.0^tinh | [[tuong:Nếu một sáng ngủ dậy ai cũng cảm thấy Trái Đất quay]] Trái Đất quay từ xưa tới giờ, ngày đêm không nghỉ. Mà bạn có thấy gì đâu. *Bạn đang ngồi yên, đúng không?* Không đâu nhé. ~BAT-087@.4:-7
+BBC-016 trung | DUY.vui.noi@.35 | [[so:Khoảng 1.675 km mỗi giờ/Tốc độ quay của mặt đất ở xích đạo/Nguồn: NASA Space Place]] Ở xích đạo, mặt đất chạy *một nghìn sáu trăm bảy mươi lăm cây số một giờ*. Việt Nam mình thì chậm hơn một chút. Tới hai cực thì gần như đứng tại chỗ mà xoay. ~BAT-087@.4:-7
+ can | TEO.hao.noi | {TEO} Thế mà mẹ tớ bảo tớ *cả ngày chẳng nhúc nhích gì*!
+ can | DUY.nghi.noi | {DUY} Theo tính toán thì hôm qua cậu nằm ghế, cậu đi được *gần bốn mươi nghìn cây số*.
+ can | TEO.nghi.noi | {TEO} Bốn mươi nghìn cây. Bảo sao sáng dậy tớ *đói thế*.
+BBC-018 trung | =364@.35,.0*1.0^tinh BONG.vui@-.5 | [[luat:Trái Đất quay rất đều nên bình thường ta không thấy/Hôm nay ai cũng cảm thấy/Bám cái gì thì bám, đừng bám nhau mà giằng]] Bình thường nó quay rất đều, nên mình không biết. Như ngồi tàu êm, *nhắm mắt lại thì tưởng tàu đứng yên*. ~BAT-087@.4:-7
+== CỐC TRÀ ĐI TRƯỚC
+# rac 36
+BBC-019 trung | ONG.vui@.35 BA.vui@-.35 =809@.0,.4*.8^tinh | Người đầu tiên biết là ông nội. Sáu giờ sáng, ông rót trà. Ông đặt cốc xuống bàn. Cốc trà nghiêng nghiêng, nó suy nghĩ một lúc, *rồi nó đi*. ~BAT-222@.3:-9 ~BAT-320@11:-5
+ can | ONG.nghi.noi | {ONG} Bà ơi. Cốc trà của tôi *vừa ra ngõ*.
+ can | BA.vui.noi | {BA} Thì ông theo nó đi. Ông có bao giờ *chịu tập thể dục* đâu.
+BBC-057 trung nghieng=4 | =809@.35,.0*1.0^tinh ONG.nghi@-.4 | Ông đi theo cốc trà thật. Cốc trà qua nhà bà Tư, cốc trà rẽ ở cột điện. Nó đi không nhanh, thỉnh thoảng nó còn dừng lại đợi ông. *Mười năm nay ông mới đi hết con phố.* ~BAT-320@5:-6
+BBC-301 rong nghieng=4 | ONG.nghi@.35 N117.Lảo_đảo_say_xe@-.4 | Ông ra tới ngõ thì cả ngõ đang nghiêng. Tóc ai cũng thổi về một phía. Quần áo trên dây phơi nằm ngang như cờ. Bác tổ trưởng đi thẳng, *mà bác vẫn sang bên kia đường*. ~BAT-319@.3:-5
+ can | N117.ha.noi | {TT} Đề nghị bà con *đi chéo cho thẳng*!
+ can | N105.Lảo_đảo_say_xe.noi@0 | {CO} Tóc tôi! *Tóc tôi đi trước tôi* rồi! Ai giữ hộ tôi cái nơ!
+BBC-015 trung nghieng=5 | ME.gian@0 | Mẹ tớ rán trứng. Trứng nhảy khỏi chảo, trứng bay sang nhà hàng xóm. Một phút sau, từ bên nhà hàng xóm bay lại một quả cà. Mẹ thở dài, mẹ đổi thực đơn. *Trưa ấy cả ngõ ăn món của nhau.* ~BAT-320@5:-5 ~BAT-222@.3:-9
+BBC-014 trung nghieng=4 | BO.Lảo_đảo_say_xe@-.35 ME.gian@.4 | Bố tớ thì say. Bố nằm dài ra sàn, bố ôm lấy cái chân bàn: "Em ơi, dừng Trái Đất lại cho anh xuống một tí." Mẹ bảo *xuống đâu mà xuống*. ~BAT-222@.3:-9
+ can | BO.meu.noi | {BO} Thế... thế có *cái túi ni lông* nào không em?
+ can | ME.nghi.noi | {ME} Anh say thì *nhìn ra xa* đi. Nhìn cái đống bát chưa rửa kia kìa.
+BBC-015 trung! nghieng=5 | =732@.0,.1*1.3^tinh | Chỉ có Bi là mê. Bi ngồi vào cái chậu, Bi buông tay. Chậu chạy từ bếp ra phòng khách, ra sân, ra cổng. Hai phút sau có người gọi điện: "*Em Bi nhà mình đang ở huyện bên.*" ~BAT-320@.3:-4 ~BAT-023@11:-7
+ can | BI.ha.noi | {BI} Chị ơi! Em đi *không mất tiền xăng* luôn!
+BBC-018 trung nghieng=5 | %1.gian@-.3*1.5 | Con mèo Mướp thì không chịu nổi. Nó bám mười cái móng vào cái thảm. Cái thảm đi, nó cũng đi. Qua cổng, nó nhìn tớ một cái rất lâu. *Cái nhìn ấy đổ lỗi cho tớ.* ~BAT-080@7:-6
+ can | BONG.ha.noi | "Không phải tớ làm! *Lần này không phải tớ thật mà!*"
+BBC-001 rong nghieng=5 | THAY.nghi@-.5 N175.Lảo_đảo_say_xe@.4 | Ở lớp, thầy Nghiêm viết lên bảng. Dòng chữ chạy dần, chạy dần, rồi chữ cuối cùng *nằm ở lớp bên cạnh*. Lớp bên cạnh chép luôn, lại còn được khen là chăm. ~BAT-191@4:-6
+ can | THAY.nghi.noi | {CT} Em nào bị văng ra ngoài thì *xin phép thầy trước*!
+ can | MIT.gian.noi | {MIT} Thưa thầy, bút em sang tỉnh khác rồi ạ. *Em học bằng gì ạ?*
+ can | COM.vui.noi | {COM} Tớ mượn được cục tẩy vừa trôi qua đây. *Không biết của ai, mà tên ghi là Mít.*
+BBC-008 trung nghieng=5 | TEO.Lảo_đảo_say_xe@-.4 DUY.Lảo_đảo_say_xe@.4 | Giờ thể dục, bọn tớ đá bóng. Tèo sút. Bóng bay thẳng, sân thì đi ngang. Quả bóng vào đúng gôn của trường khác, ở quận khác. *Bên ấy ăn mừng rất to.* Trận ấy tính cho ai thì tới giờ vẫn cãi nhau. ~BAT-065@.3:-7
+BBC-057 trung | N171.Lảo_đảo_say_xe.noi@0 | Chị phóng viên ôm cột đèn: "Kính thưa quý vị, tin mới nhất: Trái Đất quay. Tin này có từ mấy tỷ năm trước, *hôm nay mới có người say*." ~BAT-219@.3:-9
+== TRƯỜNG DẠY ĐỨNG
+# rac 38
+ can | N171.ha.noi | {CO} Quay phim ơi! Quay tôi chứ *đừng quay theo Trái Đất*!
+BBC-057 rong | =810@.4,.0*1.0^tinh N320.vui@-.45 | Sang ngày thứ hai, phố xá mọc đầy tay vịn. Tay vịn ở vỉa hè. Tay vịn ở quán phở. Có nhà còn lắp tay vịn *cho con chó*. Người ta đi đâu cũng như đang đi trong toa tàu. ~BAT-222@.3:-9
+ can | N320.hao.noi | {TT} Dây an toàn đây! Dây cho người, dây cho chó, dây cho nồi cơm! *Ai chưa thắt là chưa sống trên Trái Đất!*
+ can | TEO.vui.noi | {TEO} Chú ơi, có dây nào buộc được *đùi gà vào bát cơm* không ạ?
+ can | N320.vui.noi | {TT} Có! Loại ấy gọi là *ăn nhanh lên*.
+BBC-174 trung | =813@.35,.0*1.1^tinh N42.nghi@-.45 | Chú bán dây an toàn bán chạy nhất phố. Dây loại thường thì buộc vào cột. Dây loại xịn thì buộc vào người khác. *Người khác ấy cũng đang buộc vào bạn.* Mà chẳng ai buộc vào cái gì cả. ~BAT-065@9:-6
+ can | N42.ha.noi | {CO} Chú ơi! Cả dãy tôi hai mươi người đang *trôi cùng nhau* này!
+BBC-026 trung nghieng=4 | N22.Lảo_đảo_say_xe@.35 N43.nghi@-.4 | Quán phở thì đổi luật: bát nào dừng trước mặt ai thì người ấy ăn. Có người gọi một bát mà ăn được sáu bát. Có người ngồi từ sáng, *chỉ toàn được cái lọ tương ớt*. ~BAT-320@.3:-4 ~BAT-320@9:-6
+BBC-057 trung nghieng=4 | N30.Lảo_đảo_say_xe@0 =800@.7,-.2*.7 | Khổ nhất là chú giao hàng. Chú đi tới nhà khách, nhà khách đi tới chỗ khác. Chú đuổi. Thùng hàng thì đuổi chú. Tới chiều, *thùng hàng giao chú tới nhà khách*. ~BAT-320@8:-4
+BBC-008 rong | N320.vui.noi@-.5 N43.Lảo_đảo_say_xe@.1 N105.Lảo_đảo_say_xe@.6 | Rồi có người mở trường dạy đứng. Bài một: đứng. Bài hai: đứng mà không ôm thầy. Tới buổi thi tốt nghiệp thì cả lớp đỗ, vì *người chấm thi trôi mất rồi*. ~BAT-222@.3:-9
+ can | N43.hao.noi | {DUY} Tôi có *bằng đứng loại giỏi* đấy nhé. Ấy, ấy, ấy ấy ấy!
+ can | N320.nghi.noi | {TT} Bằng này *có dây đeo cổ*, thêm hai mươi nghìn nữa ạ.
+BBC-070 trung nghieng=5 | N72.Lảo_đảo_say_xe@.35 BO.meu@-.4 | Cơ quan bố thì ghế có bánh xe. Chín giờ sáng, cả phòng dồn về góc phía Tây. Mười hai người, mười hai cái ghế, một góc. Sếp bảo: "Tốt. *Đây gọi là làm việc gần gũi.*" ~BAT-320@.3:-4
+ can | BO.Lảo_đảo_say_xe.noi@0 | {BO} Thưa sếp, tôi xin *nghỉ phép ở một cái cây*.
+BBC-016 trung nghieng=4 | BONG.meu@0 | Đêm đến mới khổ. Tớ nằm xuống, cái giường trôi ra cửa sổ. Tớ buộc giường vào tủ. Tủ trôi theo giường. Tớ buộc tủ vào cửa. Sáng ra, *cả cái phòng của tớ nằm sát phòng Bi, ấm phết*. ~BAT-320@4:-5 ~BAT-320@9:-5
+BBC-303 rong | N319.vui@.0 | Trong khi ấy, ở vùng cực, có một bác đang câu cá. Yên ả. Bác xem tin, bác không hiểu gì hết. Ở chỗ bác, Trái Đất chỉ xoay từ từ tại chỗ. Một ngày *đúng một vòng*. ~BAT-222@.3:-8
+ can | N319.vui.noi | {ONG} Say á? Ở đây có *con chim cánh cụt* nó say cá thôi.
+BBC-303 rong! | N319.ha@-.45 N117.ha@.15 N43.ha@.6 | Thế là cả thành phố đòi chuyển lên vùng cực. Vé máy bay hết sạch. Bác vùng cực ngủ dậy, mở cửa lều: ba nghìn người đứng ngoài, *ai cũng run cầm cập, ai cũng cười rất tươi*. ~BAT-222@.3:-9 !!CHẬT RỒI!
+ can | N117.vui.noi | {TT} Ở đây đứng yên thật! À không. Là tôi *đóng băng* rồi.
+ can | N319.nghi.noi | {ONG} Bà con ơi. Tôi có mỗi *một cái lều*. Với lại bà con đang đứng lên cái lỗ câu của tôi.
+BBC-304 rong | N42.nghi@.0 | Có người còn đòi lên tận Mặt Trăng. Trên ấy quay chậm hơn nhiều, gần một tháng mới hết một vòng. Yên ả lắm. *Yên tới mức không có cả không khí.* ~BAT-207@.3:-9
+# vd
+ can | N42.vui.noi | {CO} Phong cảnh đẹp! Chỉ có điều... chỗ này *gọi trà đá ở đâu* ạ?
+BBC-008 trung | DUY.vui.noi@.35 TEO.nghi@-.35 | Duy giải thích: bình thường mình không ngã, vì mọi thứ quay cùng một tốc độ. Đất, nhà, cây, không khí, cả bát phở. *Tất cả đi cùng nhau, nên không ai thấy ai đi.* ~BAT-087@.4:-9
+ can | TEO.nghi.noi | {TEO} Giống như cả lớp cùng quên làm bài thì *không ai thấy mình quên* hả?
+ can | DUY.nghi.noi | {DUY} Ừ... ừ thì... *ví dụ này đúng một cách đáng sợ*.
+== BÔNG CHẠY NGƯỢC
+# rac 41
+ can | BONG.nghi.noi | "Thế có khi nào... *mình không cần đi cùng* không?"
+ can | DUY.nghi.noi | {DUY} Cậu đang nhìn tớ bằng cái mặt mà lần nào *tớ cũng phải gọi mẹ cậu*.
+BBC-301 trung nghieng=5 | BONG.hao@0 =846@.6,.2*.8 | Tới lượt tớ có ý tưởng. Trái Đất quay về phía Đông, thế thì tớ cứ chạy về phía Tây cho thật nhanh. Đủ nhanh là *tớ đứng yên một chỗ*. Nơ tớ lóe lên, nó cũng thấy hợp lý. ~BAT-331@12:-5
+ can | DUY.ha.noi | {DUY} Khoan! Cậu phải chạy *nhanh hơn cả máy bay chở khách* đấy!
+ can | BONG.hao.noi | "Thì tớ *đi giày mới* mà!"
+ can | MIT.nghi.noi | {MIT} Giày mới hay giày cũ thì cũng là *đi bộ ngược thang cuốn* thôi.
+BBC-057 trung | BONG.hao@-.35 =812@.4,.0*1.0^tinh | Tớ mượn được cái đồng hồ đo tốc độ. Tớ đặt nó giữa đường. Kim chỉ con số to đùng, một nghìn sáu trăm bảy mươi lăm. Tớ gật đầu với nó: "*Cứ chờ đấy.*" Nó không chờ. Nó có bao giờ chờ ai. ~BAT-023@.3:-7
+BBC-301 trung! | BONG.Chạy@0 | Tớ chạy. Phố lùi lại sau lưng. Ai cũng nghiêng về bên phải, có mình tớ nghiêng về bên trái. Chạy được một trăm mét thì tớ đứng lại, tớ thở. Trái Đất nó không thở. *Nó đi tiếp.* ~BAT-319@.3:-4 ~BAT-065@4:-7
+ can | N43.nghi.noi | {TT} Ơ kìa! Cháu gái ơi! *Cháu đi ngược chiều đấy!*
+ can | BONG.ha.noi | "Cháu... cháu biết ạ... *Cháu cố tình ạ!*"
+BBC-018 rong | =843@.3,.0*1.1^tinh BONG.nghi@-.45 | Thế thì phải có xe. Tớ mở sách phép, tớ gọi cái chiếu cói biết bay. Cái chiếu trải ra. Tớ ngồi lên. Tớ ra lệnh rõ to: "*Bay về phía Tây! Nhanh bằng Trái Đất!*" ~BAT-332@11:-5
+ can | MIT.nghi.noi | {MIT} Cậu có hỏi nó *có phanh không* chưa?
+ can | BONG.hao.noi | "Phanh á? *Đứng yên rồi thì phanh làm gì!*"
+BBC-290 rong! | BONG.ha@0 | *Vútttt!* Và tớ đứng yên thật. Mặt trời đứng yên trên đầu tớ. Mây đứng yên. Chỉ có Trái Đất chạy ở bên dưới. Nhà tớ chạy qua. Rồi *nhà tớ chạy mất*. ~BAT-319@.2:-2 !!ĐỨNG YÊN!
+ can | BONG.hao.noi | "Ha ha! Tớ là người duy nhất *không bị quay*!"
+BBC-290 trung | BONG.ha@-.3 %3.nghi@.4*1.3 | Có một đàn vịt trời bay ngang, bay rất đều, bay về phía Đông. Con đầu đàn nhìn tớ. Nó hỏi: "*Cạp?*" Tớ hiểu câu ấy. Câu ấy nghĩa là: đi đâu mà *đi một mình thế?* ~BAT-082@9:-5
+ can | BONG.gian.noi | "Tớ thích đi một mình đấy! *Một mình thì không ai giẫm vào chân!*"
+BBC-290 trung | BONG.nguong@0 | Một tiếng. Hai tiếng. Bên dưới là biển. Rồi núi. Rồi một cái biển khác. Tớ thấy người ta ăn trưa, tớ thấy người ta ngủ. Không ai ngẩng lên. *Đứng yên thì chẳng gặp được ai cả.* ~BAT-207@.3:-8
+# buon
+BBC-304 rong toi=.2 | BONG:063.nguong@-.2 | Cái chiếu cũng chóng mặt. Nó bay loạng choạng, nó thả tớ xuống Mặt Trăng, rồi nó nằm lăn ra ngủ. Tớ ngồi trên một cái hố. Ở đây êm. Êm lắm. *Tớ nghe rõ cả tiếng mình nuốt nước bọt.* ~BAT-332@9:-7
+ can | BONG:063.nguong.noi | "Có ai ở đây không ạ? ... *Không ạ.* Tớ trả lời hộ rồi đấy."
+BBC-304 trung toi=.2 | BONG:063.nghi@-.35 =843@.4,.0*.9^tinh | Cái chiếu ngáy khe khẽ. Tớ lấy ngón tay vẽ lên bụi Mặt Trăng: đây là nhà tớ, đây là cái giàn phơi, đây là chỗ Bi hay ngồi. Vẽ xong thì không có gió, nên *nó cứ nằm đấy, không ai xóa, cũng không ai xem*. ~BAT-191@7:-7
+BBC-304 trung toi=.2 | BONG:063.meu.Ngồi_bệt_ôm_gối@0 | Trên kia, Trái Đất tròn xoe, xanh ngắt. Nó quay chầm chậm. Bao nhiêu người ở trên đấy, đang la, đang ngã, đang túm lấy áo nhau. Từ đây nhìn thì *không thấy ai ngã cả. Chỉ thấy họ ở cùng nhau.* ~BAT-103@.3:-9
+ can | BONG:063.khoc.noi | "Tớ hết bị quay rồi. *Mà tớ cũng hết có ai để bám rồi.*"
+BBC-304 trung toi=.2 | BONG:063.meu@0 | Tớ đứng dậy, tớ thử đi vài bước. Không nghiêng. Không xóc. Đi thẳng tắp. Đi thẳng được rồi thì tớ mới thấy, *đi thẳng mà không biết đi về đâu thì cũng như đi lạc*. ~BAT-207@.3:-8
+BBC-014 trung nghieng=4 | ME.meu@.35 BI.meu@-.35 | Ở nhà, tới bữa cơm, mẹ bày sáu cái bát. Năm cái bát trượt sang một bên bàn. Cái bát của tớ thì không có ai giữ, *nó trượt ra tới cửa, nó nằm đấy, nó đợi*. ~BAT-320@6:-7
+== CHUNG MỘT TOA TÀU
+# nguy 47
+ can | BA.nghi.noi | {BA} Để cái bát ấy cho bà. *Bà giữ.* Tới lúc nào nó về thì thôi.
+BBC-057 trung toi=.2 | %1.meu@.35*1.4 BI.nghi@-.35 | Bi cầm đèn pin ra cổng, Bi rọi lên trời. Bi rọi từng ông sao một. Con Mướp ngồi cạnh. Hai đứa không nói gì, *hai đứa đang tìm một cái nơ*. ~BAT-207@.3:-8
+BBC-301 rong! nghieng=9 | N117.ha@-.45 N22.ha@.1 N40.ha@.6 | *Rầm rầm!* Dưới Trái Đất, cả phố hoảng. Người thì kéo tay vịn về bên này, người kéo về bên kia. Ai cũng đòi dừng. Ai cũng giằng dây của nhau. *Càng giằng thì càng ngã.* ~BAT-129@.2:-2 ~BAT-320@5:-4 !!ĐỪNG GIẰNG!
+ can | N40.ha.noi | {TT} Bà con ơi! Phía tôi *mới là phía đúng*!
+ can | N105.ha.noi | {CO} Phía chú là *cái ao*!
+ can | N320.ha.noi | {TT} Bán hết dây rồi! Ai còn dây *cho tôi buộc nhờ với*!
+BBC-304 trung! | BONG:063.ha@0 | Tớ nhìn thấy hết. Tớ gào lên: "Đừng kéo nữa! Đứng cùng nhau đi!" Mà ở đây làm gì có không khí. Tiếng tớ rơi xuống đất, *nó lăn mấy vòng, nó nằm im*. ~BAT-207@8:-6
+# giai 47
+BBC-304 trung | BONG:063.nghi@0 | Rồi tớ nhìn kỹ lại quả cầu xanh. Những chỗ người ta giằng nhau thì rối tung lên. Còn ở một góc bé tí, có hai ông bà già đứng cạnh nhau, một người đỡ khuỷu tay người kia. *Chỗ ấy chẳng xóc tí nào.* ~BAT-207@.3:-8
+ can | BONG:063.ha.noi | "Ông bà nội! *Ông bà biết cách từ đầu rồi!*"
+BBC-304 trung | BONG.nghi@-.35 =843@.4,.0*1.0^tinh | Tớ lay cái chiếu. Tớ thì thầm: "Lần này không bay ngược nữa. *Bay cùng chiều nhé.*" Cái chiếu mở một mắt. Nó thở phào, nó trải phẳng ra. ~BAT-331@8:-4
+ can | BONG.vui.noi | "Đi nào. *Về bữa cơm.*"
+BBC-290 rong! | BONG.vui@0 *134@.6,-.4 | Bay cùng chiều thì lạ lắm. Lúc đầu gió ào ào. Rồi gió nhỏ dần. Rồi tớ thấy nhà tớ, nó không chạy nữa. Tớ với nhà tớ đi *bằng nhau*. Tự dưng mọi thứ đứng yên. ~BAT-319@.2:-3 ~BAT-062@11:-5
+ can | BONG.ha.noi | "Hóa ra muốn đứng yên thì *phải đi cùng*!"
+BBC-290 trung | BONG.vui@-.3 %3.vui@.4*1.3 | Đàn vịt trời lại bay qua. Lần này bay ngang hàng với tớ. Con đầu đàn nhìn tớ, nó dịch sang một tí, *nó chừa cho tớ một chỗ trong hàng*. ~BAT-082@5:-5 ~BAT-082@8:-6
+BBC-302 rong | BONG.vui.noi@0 | Tớ đáp xuống giữa phố. Tớ đội mũ, tớ giơ lá cờ, tớ hô: "Kính chào quý khách! Đây là toa tàu Trái Đất! Tàu này không có trạm dừng! Đề nghị quý khách *buông cột ra, nắm tay người bên cạnh*!" ~BAT-181@2:-4
+ can | N117.nghi.noi | {TT} Buông á? Buông thì ngã *thì ai đền*?
+ can | ONG.vui.noi | {ONG} Đây, *nắm tay tôi này*. Tay tôi hơi run, nhưng mà run đều.
+ can | THAY.nghi.noi | {CT} Cả lớp nắm tay nhau! *Tèo, nắm tay chứ không phải nắm cái bánh!*
+ can | N319.vui.noi | {ONG} Cho tôi nắm với! Tôi vừa ở vùng cực xuống. *Trên ấy đứng yên thật, mà lạnh tay lắm.*
+BBC-302 rong | &290(0>1)@0,-.2 | Người thứ nhất nắm tay người thứ hai. Người thứ hai thôi kéo. Hàng dài ra tới cuối phố. Không ai giằng nữa. Cả phố nghiêng cùng một nhịp, sang trái, sang phải, *rồi thôi, rồi êm ru*. ~BAT-062@8:-5
+ can | N22.vui.noi | {BO} Ơ. Bát phở *đứng lại rồi*. Nó đứng lại thật rồi!
+ can | BO.vui.noi | {BO} Anh hết say rồi em. *Anh đứng được rồi!* Ơ, em đừng buông tay nhé.
+ can | N42.vui.noi | {CO} Hai mươi người chúng tôi *vẫn đang buộc vào nhau* ạ. Có ai cởi hộ không?
+BBC-302 trung | BI.hao@-.35 BONG.vui@.35 | Bi cũng về tới nơi. Bi đi một vòng cả nước bằng cái chậu, Bi mang về ba quả vải với một con gà. Bi giơ tay: "Soát vé ạ! *Em đi vé trẻ em!*" ~BAT-084@8:-7
+# ket
+ can | ME.gian.noi | {ME} Con đi đâu *từ hôm kia tới giờ*?!
+ can | BI.vui.noi | {BI} Con có đi đâu đâu. *Trái Đất nó đi đấy chứ.*
+BBC-018 trung | DUY.vui.noi@.35 BONG.vui@-.35 | Từ hôm ấy không ai say nữa. Trái Đất vẫn quay y như cũ, một phân cũng không chậm. Duy bảo: "Nó có bao giờ xóc đâu. *Là mình giằng nhau nên mới xóc.*" ~BAT-087@.4:-9
+BBC-057 trung | N30.vui@-.35 N22.vui@.4 | Quán phở về chỗ cũ. Chú giao hàng cũng về chỗ cũ. Bác bán phở bưng ra đúng cái bát hôm nọ: "Của cháu Bông đây. *Bác đã bảo là bác quay lại mà.*" Phở nguội rồi, mà tớ ăn sạch. ~BAT-222@.3:-9
+ can | TEO.vui.noi | {TEO} Hôm qua cô bảo lớp mình đoàn kết. Hóa ra là *cho đỡ say xe*.
+BBC-057 trung | =810@.4,.0*1.0^tinh N320.vui@-.45 | Tay vịn thì người ta để lại, cho các cụ. Chú bán dây an toàn đổi nghề, chú bán dây nhảy. Trường dạy đứng thì đổi tên thành trường dạy khiêu vũ. *Học phí vẫn thế, ngã vẫn thế.* ~BAT-222@.3:-9
+BBC-303 trung | N319.vui@-.3 =030@.4,.0*1.0^tinh | Bác vùng cực thì được trả lại sự yên tĩnh. Bác ngồi câu, được mười phút thì bác thấy trống trải. Bác viết thư: "*Hè này bà con lại lên nhé. Lên từ từ thôi, ba người một lượt.*" ~BAT-191@9:-7
+BBC-019 trung | ONG.vui@.35 BA.vui@-.35 =809@.0,.4*.8^tinh | Sáu giờ sáng, ông nội rót trà. Ông đặt cốc xuống bàn. Ông nhìn nó. Nó đứng yên. Ông gật đầu với cái cốc, như gật đầu với *người bạn cùng toa*. ~BAT-222@.3:-9
+ can | BA.vui.noi | {BA} Hôm nay ông *không đi theo nó* à?
+ can | ONG.vui.noi | {ONG} Hôm nay tôi đi *với bà*.
+BBC-018 trung | =364@.3,.0*1.0^tinh BONG.vui@-.5 | Có hôm tớ hỏi nhỏ Trái Đất: quay suốt mấy tỷ năm, bạn không chóng mặt à? Nó không trả lời. Nhưng gió thổi qua, giàn phơi đung đưa một cái. *Tớ đoán là nó cũng vịn vào ai đấy.* ~BAT-319@9:-10
+BBC-018 trung | BONG.vui@0 | Thế đấy. Lúc này, trong lúc bạn đang ngồi xem, bạn vẫn đang bay vèo vèo quanh một vòng tròn khổng lồ. Bạn không thấy, vì *cả nhà bạn đang bay cùng bạn*. ~BAT-222@.3:-9
+# lat
+BBC-008 trung | TEO.hao@0 | À, còn Tèo. Tèo nghe Duy bảo nằm một chỗ cũng đi được gần bốn mươi nghìn cây. Cuối tuần, thầy thể dục hỏi ai chưa nộp bài chạy bộ. ~BAT-222@.3:-9
+ can | TEO.hao.noi | {TEO} Thưa thầy, em *chạy một vòng Trái Đất* rồi ạ. Hôm qua. Lúc em ngủ.
+ can | THAY.vui.noi | {CT} Một vòng Trái Đất cơ à? *Ấn tượng đấy.*
+BBC-008 trung! | THAY.nghi@.35 TEO.nguong@-.35 | Thầy gật gù. Thầy bấm đồng hồ. Thầy bảo: "Tốt. Thế bây giờ em chạy *vòng thứ hai*. Vòng này thầy muốn *nhìn thấy*." ~BAT-065@8:-3 !!CHẠY!
+# chao
+BBC-018 trung | BONG.vui.noi@0 | [[ket:XEM TIẾP PHIM NÀY NHA!]] Chuyến tàu Trái Đất xin tạm biệt quý khách ở video này. Mà thật ra tàu không dừng đâu. *Mình vẫn đang đi cùng nhau đấy.* Bông Đại Tỷ đây. ~BAT-181@9:-6 +7s
