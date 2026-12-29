@@ -1,0 +1,162 @@
+tap: 1052
+khung: ngang
+phim: 52
+ten: Lời dặn của mẹ thành định luật
+nhom: Nhà Bông
+do: BONG=005
+bia: MẸ VỪA NÓI/ĐỪNG...
+bia_kieu: vat
+bia_lech: -.1
+bia_gan: 1.2,.62,.62
+bia_canh: 3
+bia_luc: .5
+tieude: Lời Dặn Của Mẹ Thành Định Luật | Phim Hoạt Hình 3D Bông Đại Tỷ
+mota: Mẹ nói "Đừng chạy!", cả phố khựng lại. Từ hôm ấy, mẹ dặn đừng làm gì là không ai làm được việc ấy. Chợ câm vì mẹ bảo đừng nói thách, Mặt Trăng tắt sớm vì mẹ bảo đừng thức khuya, thành phố mời mẹ làm luật. Rồi Bông xui mẹ nói hai chữ "đừng lo", và cả thành phố quên khóa cửa.
+tukhoa: lời dặn của mẹ, mẹ và con, gia đình, tình mẹ, phim gia đình hài, phim hoạt hình 3D, chuyện nhà, bài học yêu thương
+ghim: Câu nào mẹ bạn dặn nhiều nhất? Viết ra đây xem nhà ai giống nhà ai nhé 💛
+# mo
+BBC-023 trung | BI.cuoi.chay@.35 ME.ha.gio@-.5 | Bảy giờ sáng, em tớ phóng ra ngõ nhanh như tên lửa. Mẹ tớ đứng ở cửa, hai tay còn dính bột, gọi với theo đúng hai chữ: ~BAT-010@.2:-9
+ can! | ME.ha.noi | {ME} *Đừng chạy!* ~BAT-331@.6:-2
+ rong! | N180.hao@-.75,.05*1.25 BI.Đơ_cứng@.12,.1 N30.Đơ_cứng@.75,-.2 =245@1.45,-.6*1 *094@-.5,-.6 | Và cả phố... khựng lại. *Không ai chạy được nữa.* Con chó đang đuổi con mèo, hai đứa chuyển sang đi bộ, trông rất lịch sự. ~BAT-231@.1 !!KHỰNG!
+==! LỜI DẶN CỦA MẸ THÀNH ĐỊNH LUẬT
+# vd
+BBC-015 trung | ME.vui.noi@-.35 BONG.chan@.4 =072@.05,.4*1 | Mẹ tớ hay dặn. Hay dặn lắm. Có hôm tớ rảnh, tớ ngồi đếm thử: từ sáng tới tối, mẹ dặn cả nhà *hai trăm mười bốn câu*. ~BAT-007@.2:-9
+ trung | ME.nghi.chi.noi@-.35 BI.nguong@.4 | {ME} Đừng để tất dưới gầm giường. Đừng ngồi sát tivi. Đừng vừa ăn vừa đọc truyện. *Đừng nuốt hạt.*
+ can | BONG.nghi.noi | Có câu mẹ dặn từ hồi tớ học mẫu giáo: đừng trả lời khi người lạ hỏi đường... *trong mơ*. Tức là mẹ dặn cả giấc mơ của tớ.
+BBC-014 trung | BONG.chan.Khoanh_tay_hờn_dỗi@-.4 ME.long@.4 | Tối hôm trước, mẹ vừa dặn tới câu thứ hai trăm mười bốn thì tớ buột miệng: "Mẹ dặn nhiều thế, *có ai nghe đâu*." ~BAT-100@.2:-9
+ can | ME.Rưng_rưng_cố_nén | Mẹ không mắng. Mẹ chỉ "ừ" một tiếng, bé tí. Rồi mẹ đi vào bếp. ~BAT-066@4
+BBC-015 toi=.3 trung | ME.meu@0 =072@.45,.3*1 | Tớ nghe mẹ nói một mình với cái nồi: "Giá mà có ai nghe mình... *một câu* thôi cũng được." ~BAT-103@.2:-9
+ trung | ME.ha@-.2 =072@.4,.3*1 *164@.4 | Trong nồi canh sáng lên một vòng hoa văn, tròn như mặt trống đồng. Nó ngân một tiếng thật khẽ. *Hình như có ai vừa nghe.* ~BAT-331@.5
+# vd 33
+BBC-023 trung | BI.Đơ_cứng@-.4 ME.ha@.35 N180.hao@1.05,-.4*1.4 | Thế là sáng nay thành ra thế này. Cạnh mẹ tớ có một chữ đứng chống nạnh. To đùng. Có mắt, có miệng, rất tự tin. ~BAT-042@4
+ can | N180.hao.noi | {CT} Chào bà con! Tôi là chữ *ĐỪNG*. Tôi đứng ở đâu, ở đó... hết chuyện!
+BBC-014 trung | ME.nghi.chi@-.4 BO.Đơ_cứng@.4 | [[luat:Mẹ nói đừng làm gì/Thì không ai làm được việc ấy/Mẹ ngủ dậy mới hết hiệu lực]] Cả nhà thử ngay. Mẹ bảo bố: "Đừng cau mày." *Trán bố phẳng lì* như mới là. ~BAT-065@4
+ trung | ME.vui.chi@-.4 BI.ha@.4 =025@.1,.4*1.3^nhay =025@.85,.35*1.3^nhay | Mẹ nói: "Đừng để tất dưới gầm giường." Thế là từ gầm giường Bi, *mười một chiếc tất* bò ra, tự xếp hàng, tự đi vào chậu. ~BAT-023@5 ~BAT-024@6
+ trung | BI.ha.lui@.3 ME.vui@-.5 | "Đừng ngồi sát tivi!" Vèo. Cái ghế của Bi trượt lùi ra tận *sân phơi*. Nó ngồi ngoài ấy xem hoạt hình bằng ống nhòm. ~BAT-059@3 ~BAT-029@3.4
+ can | BONG.Đắc_ý_nhếch_mép.noi | Tớ thì nghĩ khác. Tớ nghĩ: mẹ tớ vừa có *siêu năng lực*. Mà mẹ có siêu năng lực thì con gái mẹ... cũng được nhờ chứ!
+== CHỢ CÂM
+# rac 34
+BBC-025 trung | ME.vui.dua@-.4 N21.vui.noi@.4 =091@-.95,.1*1 | Đầu tiên là ở chợ. Cô bán rau bảo: "Mớ này *năm mươi nghìn* em ơi!" Mẹ tớ cười rất hiền: "Chị ơi, đừng nói thách mà." ~BAT-011@.2:-7
+BBC-180 rong! | N21.ha.noi@-.7 N39.ha.noi@-.15,-.3 N47.ha.noi@.4 N180.hao@1.15,-.5*1.3 *094 | Cả cái chợ im bặt. Người ta há miệng ra, *không có tiếng nào*. Bốn trăm cái miệng mấp máy, như bể cá vàng. ~BAT-231@.1:-3 ~BAT-232@1.5:-2
+ can | BONG.ha.noi | Tớ hiểu ra và tớ choáng. Tức là nếu bỏ hết những câu nói thách đi, thì ở chợ... *không còn câu nào*!
+BBC-180 trung | N21.nghi.gio@-.4 N47.nghi.lac@.4 | Người ta phải mua bán bằng tay. Cô bán rau giơ ba ngón. Bà đi chợ hiểu là ba nghìn. Cô bán cá đứng bên hiểu là *ba con cá*. ~BAT-232@.2:-7
+ trung | N39.cuoi.mua@-.35 BONG.ha@.45 =043@.95,.2*1.4 | Có cô phải *múa* để tả con cá còn tươi. Múa đẹp quá, khách vỗ tay, rồi quên mua cá. ~BAT-072@6:-5
+BBC-068 rong | ME.vui.dua@-.75 TEO.Tham_ăn_thèm_thuồng@-.2,-.2 COM.vui@.35 DUY.vui@.85,-.2 | Trưa, mẹ mang hộp cơm tớ để quên tới trường. Cả căng tin đang nhai. Mẹ xoa đầu Tèo: "Các con *đừng nhai to* nhé." ~BAT-005@.2:-6
+ trung! | TEO.ha@-.35 COM.ha@.35 =343@0,.45*1.2 *094 | Phụt. Trường tớ mất luôn *tiếng nhai*. Bim bim cắn vào êm như bông. Kẹo lạc không kêu cốp. Ăn nem rán mà cứ ngỡ đang ăn cái gối. ~BAT-048@.2 ~BAT-066@1
+ trung | THAY.ha.nghieng@0 | Thầy Nghiêm cắn một miếng bánh đa thật to. Không nghe thấy gì. Thầy tái mặt, chạy ra soi gương xem *răng mình còn không*. ~BAT-034@7
+ can | TEO.khoc.noi | {TEO} Ăn bim bim mà không kêu thì... *thì tớ sống để làm gì*!
+BBC-014 toi=.2 trung | ME.nghi.hong@-.4 BONG.hao.dt@.4 | Đỉnh điểm là chín giờ tối. Tớ còn đang lướt điện thoại. Mẹ ngó vào: "Bông ơi, *đừng thức khuya*!" ~BAT-100@.2:-9
+BBC-327 rong! | N161.ha@.3,-1/1.4*1.3^lo | Mặt Trăng đang treo giữa trời thì nghe thấy. Nó nhìn quanh. Nó hỏi: "Tớ... *tớ cũng phải ngủ ạ?*" ~BAT-331@.3:-2
+ trung toi=0>.8 | N161.Ngái_ngủ@.3,-1/1.2*1.3^lo | Rồi nó kéo đám mây lên tận cằm. *Phụt.* Tắt đèn. Cả thành phố tối thui, ngủ lăn ra đúng chỗ đang đứng. ~BAT-048@4:2 ~BAT-261@6:-4
+BBC-026 toi=.5 trung | N22.Ngủ_gật@-.35 N50.Ngủ_gật.ngoi@.4 =031@.05,.5*1.2 | Bác bán phở ngủ, tay vẫn cầm muôi. Khách ngủ, sợi phở *còn nửa trong nửa ngoài*. Cú mèo ngủ. Dế ngủ. Cái đồng hồ cũng gục đầu, chỉ sáu giờ rưỡi. ~BAT-261@.2:-5
+BBC-016 trung | BONG.Ngái_ngủ@0 | Lần đầu tiên trong đời, tớ ngủ đủ chín tiếng. Tớ soi gương. *Da đẹp hẳn.* Nhưng mà tớ quyết không khen. ~BAT-180@.2:-8
+== MẸ LÀM LUẬT
+# rac 37
+BBC-014 trung | N181.hao.cui@-.35 ME.ha.Chỉ_vào_mình@.4 | Sáng hôm sau có người gõ cửa. Ông chủ tọa hội đồng thành phố. Ông cúi chào mẹ tớ, thấp tới mức *cà vạt chạm đất*. ~BAT-032@.4:-4
+ can | N181.Vò_đầu_bứt_tóc.noi | {CT} Thành phố tôi có *bốn nghìn điều luật*. Không ai thuộc cả. Tôi cũng không. Chị thì nói có hai chữ mà cả phố đứng im!
+BBC-179 rong | ME:126.nguong@0 N181.vui.vo@-.7 N170.vui.vo@.75 =562@.35,.45*1.2 | Thế là mẹ tớ thành người làm luật. Người ta khoác cho mẹ cái áo choàng, đưa cho mẹ cái búa. Mẹ cầm búa, hỏi: "Cái này *để đập cua* hả anh?" ~BAT-072@.3:-5
+BBC-174 trung | ME:126.hao.Phát_biểu_trên_bục.noi@0 *164@0,-.6 | {ME} Các cô các chú *đừng xả rác*. Đừng chen hàng. Đừng bấm còi inh ỏi, có em bé đang ngủ.
+BBC-174 trung | N43.ha.lac@-.35 N42.ha@.4 =165@.05,.4*1.6 | Vỏ chuối, vỏ kẹo dính chặt vào tay, *không buông xuống đất được*. Người ta phải đi bộ hai cây số để tìm một cái thùng rác. Tìm thấy thì ôm chầm lấy nó. ~BAT-035@.3
+BBC-129 rong< | N24.vui@-.6 N40.vui@.1 N43.ha.Ngước_trời_chỉ_trỏ@.75 =509@1.3,-.9*1.4 | Mẹ dặn "đừng vừa đi vừa nhìn điện thoại". Cả ngã tư ngẩng lên. Và cả ngã tư ồ một tiếng: hóa ra ở đây có *cây gạo*, nở đỏ rực từ tuần trước. ~BAT-225@7:-4
+BBC-062 trung | N75.ha.noi@-.35 N47.ha.noi@.35 =089@0,.35*1.3 | "Đừng cãi nhau" thì khó hơn. Hai bác hàng xóm đang cãi dở về cái chậu cây, giờ không cãi được nữa, đành phải... *hát đối*. Hát tới tận trưa, hòa nhau. ~BAT-284@8:-5
+BBC-229 trung | N238.cuoi@0 | Tivi đưa tin: "Thành phố ta vừa sạch, vừa êm, vừa đúng giờ. Các nhà khoa học kết luận: thứ duy nhất chạy nhanh hơn ánh sáng, là *lời mẹ dặn*." ~BAT-049@.3:-4
+BBC-023 trung | =563@-.6,-.1*1.4 =563@.2,-.4*1.2 =563@.85,0*1.5 BONG.ha@-.1,.35 | Có điều, mỗi câu dặn lại *mọc lên một cái biển*. Đừng. Đừng. Đừng. Phố tớ biển nhiều hơn cây. Con chim sẻ muốn đậu phải đọc nội quy trước. ~BAT-025@.5 ~BAT-023@2
+BBC-169 trung | =561@.35,-.1*1.6 ME:126.Vò_đầu_bứt_tóc@-.4 | Người ta vẽ hẳn một tấm *bản đồ lời dặn*. Phường này đừng gì, phường kia đừng gì. Mẹ tớ nhìn mà hoa cả mắt.
+# rac 14
+BBC-174 rong< | ME:121.nguong@-.1 N42.long.gio@-.8 N22.long.gio@.5 N47.long.gio@1,-.2 | Rồi người ta xếp hàng *xin mẹ dặn hộ*. Hàng dài từ cửa nhà tớ ra tới bến xe. ~BAT-219@.2:-6
+ trung | N42.meu.noi@.35 ME:121.nguong@-.4 | "Chị ơi, chị bảo chồng em *đừng ngáy* với!" "Cô ơi, bảo con cháu đừng rụt rè!" "Bác ơi, bảo cái nồi nhà em đừng cháy!"
+ trung | N43.long.noi@.35 ME:121.nghi@-.4 | Anh sinh viên xin một câu: "Cô bảo *đừng ai thi trượt* đi ạ!" Mẹ thương quá, mẹ nói. Hôm ấy các thầy cầm bút đỏ, viết con số bốn, bút cứ tự cong lên thành *số chín*. ~BAT-239@11:-3
+BBC-188 trung | THAY.Vò_đầu_bứt_tóc@0 =094@.6,.3*1.4 | Có bài để giấy trắng cũng được chín điểm. Thầy Nghiêm nhìn tờ giấy trắng rất lâu, rồi lẩm bẩm: "Chữ thì... *sạch đấy*." ~BAT-034@8
+BBC-015 trung | ME.Choáng_váng_mắt_xoáy@-.2 =565@.4,.35*1.3 | Tới ngày thứ năm, mẹ tớ khản đặc. Mẹ ngậm *cả hũ kẹo*. Mà lời dặn nào cũng phải cân nhắc, vì lỡ một chữ là cả thành phố lãnh đủ. ~BAT-164@.3:-14
+ trung | ME.nghi@-.4 BO.Đơ_cứng.noi@.4 | Mẹ lỡ miệng bảo bố: "Anh *đừng đứng đấy* nữa." Thế là cả thành phố không ai đứng nổi vào chỗ ấy. Cứ bước vào là bị hất ra, như giẫm phải lò xo. ~BAT-027@8
+# buon
+BBC-017@-1.5,0,1.5 toi=.25 trung | ME.long@-.35 BI.Ngủ_gật.ngoi@.35 | Rồi tới buổi tối hôm ấy. Mẹ ngồi vá cái quần cho Bi. Quần mới mua hồi Tết, giờ đã cộc lên một gang. Mẹ xoa đầu nó, mẹ nói rất khẽ: ~BAT-103@.2:-9
+ can | ME.Rưng_rưng_cố_nén.noi | {ME} Bi ơi, *đừng lớn nhanh quá*, con nhé. ~BAT-331@1.5:-4
+BBC-014 trung | BI.meu@-.2 =384@.4,-.1*1.4 | Sáng ra, trẻ con cả thành phố *ngừng lớn*. Không cao thêm một li. Răng sữa đang lung lay thì đứng im. Chậu giá đỗ của Bi cũng thôi mọc. ~BAT-041@4
+ trung | BI.khoc@.35 ME.ha.che@-.4 =384@1,-.2*1.4 | Bi đứng cạnh cái thước, kiễng chân, mếu máo: "Mẹ ơi, hôm nay con *phải cao bằng cái tủ lạnh* rồi chứ?"
+ can | ME.meu.che | Mẹ lấy hai tay bịt miệng mình lại. Từ lúc ấy, mẹ tớ... *không dám nói câu nào nữa*. ~BAT-066@6
+== NHÀ KHÔNG CÓ LỜI DẶN
+# nghi 41
+BBC-015 trung | ME.meu.viet@-.4 BONG.vui@.4 | Mẹ viết ra giấy: "Cơm trên bàn." Hết. Không có "ăn nóng thôi con", không có "đừng quên rau". Chỉ có ba chữ, và *một dấu chấm*. ~BAT-191@.4:-5
+BBC-093 trung | BONG.cuoi.nhao@0 | Lúc đầu tớ sướng lắm chứ! Tớ gội đầu lúc mười một giờ đêm. Tớ ăn kem *trước bữa cơm*. Tớ đi chân đất, tớ ngồi xếp bằng trên bàn. ~BAT-065@.5
+BBC-023 trung | BONG.nghi.di@-.1 | Rồi sáng ấy tớ ra khỏi nhà. Đi được mười bước, tớ *đứng lại*. Tớ thấy thiếu cái gì. Cặp có. Mũ có. Vở có. ~BAT-180@.2:-9
+ can | BONG.meu.Ngoái_lại_nhìn | À. Thiếu câu "*đi đường cẩn thận nhé con*". Hôm nào tớ cũng nghe câu ấy bằng lưng. Hôm nay lưng tớ... lạnh lạnh.
+BBC-015 trung | ME.meu.Ngồi_bệt_ôm_gối@-.3 BONG.suy@.4 | Tối về, tớ thấy mẹ ngồi một mình. Mắt mẹ thâm quầng. Mẹ lo. Mẹ lo mà không nói được, nên cái lo nó *ở lại trong người mẹ* hết. ~BAT-103@.2:-9
+ can | BONG.hao.noi | Thế là tớ nghĩ ra một kế. Kế này thông minh lắm. Mẹ khổ vì mẹ *lo quá nhiều*, đúng không? Vậy thì chỉ cần... ~BAT-087@6:-6
+ trung | BONG.hao.thi@.3 ME.nghi@-.35 | "Mẹ ơi! Mẹ nói đúng hai chữ thôi. Nói xong là *mẹ khỏe liền*. Con hứa... à không, con cam đoan!"
+ can | ME.long.noi | {ME} Ừ thì... *đừng lo*. ~BAT-331@1.2:2
+# giai 47
+BBC-023 rong | ME.cuoi@-.7 BONG.cuoi.nhao@-.15 BO.cuoi@.4 N75.cuoi@.95,-.2 *094 *164@0,-.6 | Vòng sáng lan ra, to nhất từ trước tới giờ. Mặt mẹ giãn ra. Mẹ cười. Cả phố cười theo. Trời xanh hơn một tí. *Tớ đã cứu mẹ tớ!* ~BAT-331@.1:2 ~BAT-226@2:-3
+BBC-030 trung | BO:122.cuoi.Đắc_ý_nhếch_mép@-.35 N72.cuoi@.4 | Bố không lo muộn giờ làm. Bố đi câu cá. Ra tới hồ thì gặp sếp của bố, *cũng đang câu cá*. ~BAT-018@.2:-7
+BBC-001 trung | THAY:084.cuoi.mua@0 TEO.ha@-.85,-.2 COM.cuoi@.8,-.2 | Thầy Nghiêm không lo bọn tớ thi trượt nữa. Đề kiểm tra hôm ấy có đúng một câu: "*Hôm nay các em thích gì?*" Rồi thầy hát. ~BAT-158@8:-6
+BBC-023 trung | N117.Ngủ_gật.ngoi@0 | Bác tổ trưởng mất ngủ mười hai năm. Hôm ấy bác ngủ luôn trên cái ghế nhựa giữa ngõ, từ sáng tới trưa, miệng *cười tủm tỉm*. ~BAT-205@.4:-6
+ can | BONG.Phồng_má_tự_đắc.noi | Tớ đi giữa phố, hai tay đút túi. Tớ thấy mình xứng đáng có một *bức tượng*. Nho nhỏ thôi. Cao độ mười hai mét. ~BAT-065@7
+== ĐỪNG LO
+# nguy
+BBC-023 rong< | =564@-.2,-.3*1.8 N44.vui@.85 BONG.nghi@-.95 | Tới chiều thì tớ bắt đầu thấy lạ. Cả dãy phố, *nhà nào cũng mở toang cửa*. Không ai khóa. Vì có ai lo mất gì đâu. ~BAT-047@.4:-6 ~BAT-102@.2:-10
+BBC-014 trung | %39@-.35*1.5^tinh N76.cuoi@.5 | Trong phòng khách nhà bác Tư có một con bò. Nó đi lạc vào. Nó ngồi xem tivi. Bác Tư ngồi cạnh, *đưa cho nó cái điều khiển*. ~BAT-289@3:-5
+BBC-078 trung | =121@-.45,.1*1.3 =372@.45,.2*1.4 BONG.ha@0,-.35 | Nghe nói có hai chú trộm vào nhà số tám. Mà hai chú ấy cũng không lo. Nên các chú nấu cơm ăn, rửa bát, rồi *ngủ quên tới sáng*. ~BAT-205@8:-8
+BBC-015 trung | =207@-.3,.2*1.5 BA.cuoi@.4 *062@-.3,.2 | Nhưng rồi nồi cá của bà cháy đen. Bà nhìn khói, bà bảo: "*Khói đẹp nhỉ.*" Vòi nước chảy tràn ra ngõ, không ai ra khóa. ~BAT-077@.3 ~BAT-196@7:-8
+BBC-129 rong | N24.cuoi@-.3 =247@.6,-.6*1.2 N42.cuoi@-.95 | Bác tài xe buýt lái một mạch ra tận biển. Khách trên xe không ai lo xuống nhầm bến. Có cô đi mua hành, *mua được một con sứa*. ~BAT-019@.2:-7
+BBC-004 trung | N66.cuoi@0 | Chiều ấy ở cổng trường mầm non, bảy phụ huynh tới đón con, dắt nhầm *bảy đứa khác*. Đứa nào cũng được ăn cơm no. Nhưng mà vẫn là nhầm.
+BBC-083 trung | N52.vui@-.35 N132.vui@.4 | Cô y tế phường ngồi giũa móng tay. Bà cụ cuối ngõ quên chưa ăn gì từ hôm qua. *Không ai sang hỏi.* Bà cũng chẳng thấy lạ. ~BAT-107@.2:-10
+ can | BONG.so | Tớ bắt đầu nổi da gà. Nhưng mà tớ... cũng không lo được. Tớ chỉ thấy *lạnh lạnh ở sau gáy*, như quên một chuyện quan trọng.
+BBC-023 trung Mưa_rào | BONG.so.chay@0 | Lúc ấy trời đổ mưa. Mẹ thấy mây đen từ trưa. Mẹ có thấy. Mẹ chỉ *không thấy cần nói*. Tớ không mang áo mưa. Tớ chạy về, ướt như con chuột. ~BAT-116@.1:-4
+BBC-016 toi=.35 trung | BONG:003.Choáng_váng_mắt_xoáy.Run_cầm_cập@0 | Đêm ấy tớ sốt. Người nóng ran, răng đánh lập cập. Tớ gọi: "Mẹ ơi..." ~BAT-116@.1:-10
+ trung | ME.vui@-.35 BONG:003.meu.ngoi@.35 | Mẹ vào. Mẹ nhìn tớ. Mẹ mỉm cười, *rất dịu dàng*: "Con nóng nhỉ." Rồi mẹ đi ra xem nốt bộ phim.
+# buon
+ can | BONG:003.khoc | Không có bàn tay đặt lên trán. Không có cái khăn ấm. Mẹ không mắng tớ vì sao không mang áo mưa. Giờ tớ mới biết, cái làm tớ sợ nhất trên đời là... *mẹ không lo cho tớ nữa*. ~BAT-259@.3:-14
+ trung | BONG:003.khoc.Ngồi_bệt_ôm_gối@0 | Hóa ra tớ nhầm. Tớ tưởng "lo" là một thứ bệnh. Tớ đem *nhổ nó đi*. Ai ngờ nhổ lên thì thấy rễ của nó... là chữ "thương". ~BAT-207@.3:-6
+ can | BONG:003.nghi.noi | Mà luật chỉ hết khi mẹ ngủ dậy. Nhưng người không lo sáng mai dậy muộn thì việc gì phải ngủ? Mẹ tớ *thức ba đêm rồi*. ~BAT-034@8
+# nghi
+BBC-016 toi=.3 trung | BI.suy.dua@-.35 BONG:003.ha.ngoi@.35 =023@0,.5*1.4 | Cửa phòng hé ra. Bi đi vào, bưng một cái khăn, nước nhỏ tong tỏng từ bếp vào tới giường. Nó đắp *cả cái khăn sũng* lên mặt tớ. ~BAT-061@4 ~BAT-061@5
+ can | BONG:003.nguong | Tớ thều thào: "Em... em vẫn biết lo à?" ~BAT-066@2
+ can | BI.thuong.noi | {BI} Em có lo đâu. Em chỉ *nhớ* là mẹ hay làm thế.
+ trung | BI.suy.Đếm_ngón_tay@-.35 BONG:003.long.ngoi@.35 | Rồi nó xòe ngón tay, đọc vanh vách như đọc thơ: "Đừng đá chăn. Đừng nằm quạt thẳng vào mặt. *Đừng uống nước đá.* Dậy phải nói mẹ một câu."
+ can | BONG:003.ha | Tớ ngồi bật dậy. Mẹ nói "đừng lo" thì không ai lo được. Nhưng mẹ đâu có nói... *đừng nhớ*! ~BAT-065@4 ~BAT-057@4.2
+== HAI TRĂM MƯỜI BỐN CÂU
+# giai
+BBC-023 trung Đêm_đèn_đường | BONG.hao.chay@-.35 BI.hao.chay@.35 | Hai chị em tớ chạy ra ngõ. Mà lạ lắm nhé. Trong bụng tớ có ai để sẵn *cả một quyển sổ*. Tớ cứ mở miệng là nó tuôn ra. ~BAT-070@.2:-5
+ trung | BONG.hao.Gõ_cửa@-.35 N76.ha@.4 | "Bác Tư ơi, ra khỏi nhà *đừng quên khóa cửa*! Mẹ cháu dặn thế!" Bác Tư ngẩn ra: "Ờ... mẹ bác ngày xưa cũng dặn thế. Y hệt." ~BAT-032@.3:-4
+ trung | N76.Ngẩn_ngơ_thương_nhớ.noi@0 =701@.5,.4*1.1 | {TT} Đừng quên khóa cửa. *Đừng ngồi đầu gió.* Đừng... Ơ, sao tôi nhớ hết thế này?
+BBC-083 trung | N52.ha.giat@-.35 BONG.hao.noi@.35 | "Cô y tá ơi, *đừng để người già nhịn đói*!" Cô buông cái giũa, đứng bật dậy: "Ấy chết! Mẹ tôi dặn câu này từ hôm tôi đi làm ngày đầu!" ~BAT-026@5
+BBC-198 trung | N132.long@.35 N52.vui.dua@-.4 =139@0,.4*1.1 | Bà cụ cuối ngõ ăn hết bát cháo, quệt miệng: "Cháo hơi nhạt. Nhưng mà... *đừng về vội*. Ngồi đây nói chuyện với bà đã."
+BBC-026 trung | N22.ha.nhao@-.35 BI.hao.noi@.4 | {BI} Bác ơi, *đừng để lửa cháy không*! Mẹ cháu bảo bếp nó không có mắt!
+BBC-129 trung | N24.ha@.1 =247@-.5,-.6*1.2 COM.hao.Gọi_loa_tay@.85 | Cốm chạy dọc đường xe buýt: "Bác tài ơi, *đừng quên bến*!" Bác tài nhìn ra biển: "Thảo nào hôm nay đường nhiều sóng thế." ~BAT-181@.3:-6
+BBC-023 rong< Đêm_đèn_đường | TEO.hao.noi@-.8 DUY.hao.noi@-.25,-.2 N43.vui.noi@.3 N47.vui.noi@.85,-.2 *091 | Rồi người này nhắc người kia. Người kia nhớ ra, lại nhắc người nữa. Cửa khóa lại, *từng nhà, từng nhà*. Đèn bật lên theo. ~BAT-219@.3:-7
+ trung | N47.nguong.noi@.35 N43.long@-.35 | "Cháu ơi, *đừng ăn mì tôm mãi*." "Dạ. Bác cũng đừng xách nặng thế ạ." Họ có quen nhau đâu. Chỉ là ai cũng đang giữ sẵn một câu.
+ can | BONG.nghi.noi | Tớ đi giữa ngõ và tớ nhận ra: *không ai lo cả*. Người ta chỉ nhớ. Vậy mà nhớ thôi, cũng đủ để làm cho nhau bao nhiêu việc. ~BAT-331@7:-6
+== ĐỪNG VÀ NHÉ
+# nghi 42
+BBC-015 toi=.25 trung | ME.vui.ngoi@-.3 BONG.meu@.45 | Tớ về nhà. Mẹ vẫn ngồi đấy. Mẹ cười, hai mắt trũng sâu. Bát cơm của mẹ *còn nguyên từ hôm kia*. ~BAT-103@.2:-9
+ can | BONG.Rưng_rưng_cố_nén.noi | Tớ hít một hơi. Lần đầu tiên trong đời, tớ... *dặn mẹ*.
+ trung | BONG.long.dua@.35 ME.nghieng@-.35 | "Mẹ ơi, mẹ đừng nhịn cơm. Mẹ đừng rửa bát bằng nước lạnh. Mẹ *đừng thức chờ con* rồi bảo là không buồn ngủ."
+ can | BONG.khoc.noi | "Mẹ đừng dặn một mình *cho cả thành phố*. Mẹ dặn con thôi. Con nghe. Thật ra... hôm nào con cũng nghe." ~BAT-259@.3:-15
+ can | ME.ha | Mẹ chớp mắt. Một cái. Hai cái. Có cái gì đang cố nhúc nhích trên mặt mẹ, như *mầm cây đội đất*. ~BAT-066@4
+ trung | ME.khoc.dua@-.3 BONG.long@.3 | Tay mẹ giơ lên. Chậm lắm. Rồi đặt lên trán tớ. Mẹ không lo được đâu. *Cái tay nó tự nhớ đường.* ~BAT-331@8:-4
+ can | ME.khoc.noi | {ME} Bông. Con đang sốt. Mẹ... mẹ muốn nói thêm *một câu nữa*. Câu này mẹ nghĩ kỹ rồi.
+BBC-023 rong | ME.long.noi@0 BONG.long@-.6 BI.long@.6 *094 *164@0,-.5 | {ME} Mọi người... *đừng quên dặn nhau, nhé*. ~BAT-331@.2:3 ~BAT-331@2.2:3
+# giai
+PX-2 rong | *164@0,-.6 N47.long@-.65 N43.long@.65 | Lần này vòng sáng không khựng ai lại cả. Nó đi qua từng mái nhà, rất nhẹ, như có người đi *đắp lại chăn* cho cả thành phố. ~BAT-223@.2:-8 ~BAT-331@4:-2
+BBC-015 trung | ME.khoc.Ôm_nhau@0 BONG.khoc@.2 | Và chuyện đầu tiên mẹ tớ làm khi biết lo trở lại, là *mắng tớ một trận* vì không mặc áo mưa. Trời ơi. Chưa bao giờ tớ nghe mắng mà sướng thế. ~BAT-226@.3:-6
+ can | BONG.cuoi.noi | Mẹ mắng đủ mười hai phút. Tớ đếm. Tớ còn xin mẹ *mắng lại đoạn đầu*. ~BAT-073@5:-6
+BBC-023 trung | N180.meu.ngoi@0*.8 BONG.nghieng@-.6 | Chữ Đừng ngồi thu lu ở đầu ngõ. Nó hết việc rồi. Đứng một mình, nó chỉ là *cái biển cấm*. Ai nhìn thấy cũng đi vòng.
+ trung | N180.ha@-.25*.8 "NHÉ"@.45,.1*1 BONG.vui@-1 | Tớ dắt tới cho nó một người bạn. Bé tí. Tên là *Nhé*. Đừng đứng cạnh Nhé, tự dưng mặt nó... hiền hẳn. ~BAT-023@4 ~BAT-331@7:-6
+ can | N180.cuoi.noi | {CT} Đừng thức khuya... *nhé*. Ô! Nghe khác hẳn! Để tôi thử lại! Đừng ăn mặn, nhé! ~BAT-065@4
+BBC-179 trung | N181.vui.viet@.35 ME:121.vui.noi@-.4 | Thành phố trả lại mẹ tớ cái búa. Mẹ dặn ông chủ tọa đúng một câu trước khi về: "Bốn nghìn điều thì bớt đi anh ạ. *Con cái nó nghe được ba câu* là giỏi rồi." ~BAT-073@10:-6
+BBC-025 trung | N21.cuoi.noi@-.35 N47.cuoi.noi@.4 | Chợ lại ồn như cũ. "Năm mươi!" "Ba mươi!" "*Đừng trả thế chị ơi*, tội em!" Cô bán rau nói thách mà mặt tươi như hoa. ~BAT-104@.2:-4
+BBC-068 trung | TEO.khoc.Ăn_bằng_đũa@0 COM.cuoi.vo@.8,-.2 | Bim bim lại kêu *rộp* một cái. Tèo ôm gói bim bim, khóc như gặp lại người thân. ~BAT-026@2:-3 ~BAT-072@5:-7
+BBC-014 trung | BI.cuoi.nhao@-.2 =384@.4,-.1*1.4 ME.long@1,-.2 | Bi cao thêm được *nửa phân*. Mẹ đánh dấu lên tường. Mẹ nhìn vạch ấy một lúc lâu rồi bảo: "Ừ. Lớn đi con." ~BAT-331@9:-5
+BBC-327 trung | N161.cuoi@.3,-1/1.2*1.2^lo BONG.vui.vay@-.6 | Còn Mặt Trăng thì đêm nào cũng thức tới sáng như cũ. Tớ có dặn nó: "Đừng cố quá nhé." Nó *nháy mắt*. ~BAT-212@.2:-6
+# ket
+BBC-015 trung | ME.vui.noi@-.35 BONG.cuoi.viet@.4 | Mẹ tớ bây giờ vẫn dặn. Hôm qua tớ đếm lại: hai trăm *mười lăm* câu. Thêm một câu mới: "Đừng thức đếm nữa, đi ngủ đi." ~BAT-073@9:-5
+BBC-023 trung | BONG.vui.di@-.3 ME.vui.vay@.5 | Sáng nào ra khỏi cửa, tớ cũng đi chậm lại ở bước thứ mười. "Đi đường cẩn thận nhé con!" Tớ ngoái lại: "*Mẹ cũng thế nhé!*" ~BAT-180@.2:-8
+ can | BONG.long.noi | Tớ nghĩ, lời dặn hay nhất không phải lời làm cả phố đứng im. Mà là lời *tự nói lên trong đầu mình*, khi mẹ không ở đấy. ~BAT-331@9:-6
+# lat
+BBC-015 trung | BO.Tham_ăn_thèm_thuồng@-.4 BI.Tham_ăn_thèm_thuồng@.35 =072@0,.4*1.1 %1@.9,.1*1.3 | Tối nay mẹ kho thịt. Mẹ ra ngoài, dặn với vào: "*Đừng có ăn vụng đấy!*" Bố cười khì: "Luật hết hiệu lực lâu rồi con ạ."
+ can | BO.hao.noi | {BO} Giờ mẹ nói thì cũng chỉ là *lời nói bình thường* thôi. Nào, đưa bố cái thìa.
+ trung! | BO.Đơ_cứng@-.4 BI.Đơ_cứng@.35 =072@0,.4*1.1 ME.gian.hong@1,-.4 | Mẹ đứng ở cửa. Mẹ không nói gì. Mẹ chỉ *nhìn*. ~BAT-231@.2 !!KHỰNG!
+ can | BONG.cuoi.che | Đấy. Có những định luật... *không cần phép thuật*. ~BAT-073@2:-3
+# chao
+BBC-023 can | BONG.cuoi.nghieng | Còn bạn, câu nào người lớn dặn nhiều tới mức bạn thuộc lòng? Hôm nay thử *dặn lại* họ câu ấy xem. Nhớ thêm chữ "nhé" vào cuối.
+ trung | BONG.cuoi.vay@-.3 N180.cuoi@.5,-.3*.8 | [[ket:XEM TIẾP PHIM NÀY NHA!]] Đừng quên đăng ký kênh... *nhé*! Bông chào bạn! +7s
