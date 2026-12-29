@@ -222,7 +222,7 @@ Mỗi thư mục `dai-xxx/` cũng có kịch bản, phụ đề, ảnh bìa, SEO
 | [55](dai-055/) | Bóng Mười Ba Tuổi Của Cả Nhà · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:11 | ✓ |
 | [56](dai-056/) | Thầy Giáo Bị 3 Điểm: Đề Kiểm Tra Chấm Người Ra Đề · Hoạt Hình 3D Bông Đại Tỷ | 10:08 | ✓ |
 | [57](dai-057/) | Nếu Cả Ngày Chỉ Được Nói Câu Hỏi? · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:04 | ✓ |
-| [58](dai-058/) | Nếu Cả Phố Phải Đi Học Lại? · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
+| [58](dai-058/) | Nếu Cả Phố Phải Đi Học Lại? · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:14 | ✓ |
 | [59](dai-059/) | Học Sinh Ngoan Nhất Trường Bị Phạt · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:23 | ✓ |
 | [60](dai-060/) | Phiếu Bé Ngoan Bỗng Thành Tiền · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:34 | ✓ |
 | [61](dai-061/) | Cả Ngõ Đổi Nhà Lúc Chín Giờ Tối · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:06 | ✓ |
