@@ -1,0 +1,52 @@
+tap: 1108
+khung: ngang
+phim: 108
+ten: Biến được mà không biết biến lại
+nhom: Phép thuật ngõ nhỏ
+do: BONG=196
+bia: THẦY LÀ/CON ẾCH
+bia_kieu: vat
+bia_lech: -.19
+bia_gan: 1.02,.6,.6
+bia_canh: 1
+bia_luc: .5
+tieude: Biến Được Mà Không Biết Biến Lại | Phim Hoạt Hình 3D Bông Đại Tỷ
+mota: Bông hô một câu, thầy Nghiêm biến thành con ếch, đứng trên bục giảng vẫn đeo kính. Sách giải phép thì mất trang cuối. Muốn biến lại phải hỏi chính người bị biến, mà thầy thì chỉ nói được tiếng ếch. Lớp thành ao sen, Tèo thành chậu cây, rồi Bông tự biến mình thành ếch để hỏi. Chuyện thật: tới tháng 4 năm 2026, thế giới đã ghi nhận 7.961 loài ếch nhái (AmphibiaWeb).
+tukhoa: thầy giáo biến thành ếch, phép thuật Việt Nam, xin lỗi, thấu hiểu, lớp học, ao sen, ếch, hài hước, phim hoạt hình 3D
+ghim: Nếu được làm con vật một ngày để hiểu người khác, bạn chọn con gì? 🐸
+# mo
+BBC-001 rong | N354.nghi@.35 BONG.ha@-.45 | Đây là lớp tớ. Đây là bục giảng. Còn đây là thầy Nghiêm. Thầy đeo kính, thầy thắt cà vạt, thầy cầm cây thước. *Thầy là một con ếch.* ~BAT-346@8:-3 !!THẦY ƠI???
+BBC-001 trung | N354.nghi.noi@.0 | {CT} Ộp. *Ộp ộp.* Ộp!
+ can | TEO.nghi.noi | {TEO} Thầy bảo *mở trang mấy* thế?
+ can | BONG.nguong.noi | "Tớ... tớ hô nhầm có *mỗi một chữ* thôi mà."
+==! BIẾN ĐƯỢC MÀ KHÔNG BIẾT BIẾN LẠI
+# vd
+BBC-323 trung | N340.nghi@.35*1.1 BONG.nguong@-.4 =885@-1.05,-.3*.7 | [[tuong:Nếu biến được người ta mà không biết cách biến lại]] Chuyện là hôm qua tớ học bài phép biến hình. Bước một, hít sâu. Bước hai, ộp một tiếng. Bước ba thì... *trang ấy rách mất rồi*. ~BAT-332@9:-6
+ can | N340.nghi.noi | {COC} Cháu học tới *trang mấy* thì cháu làm thử?
+ can | BONG.nguong.noi | "Dạ... *trang bìa* ạ."
+ can | N340.nghi.noi | {COC} Muốn biến lại thì phải hỏi chính người bị biến. *Chỉ người ấy mới biết mình đang chờ cái gì.*
+BBC-016 trung | DUY.vui.noi@.35 | [[so:7.961 loài ếch nhái/Đã ghi nhận trên thế giới tới tháng 4 năm 2026/Nguồn: AmphibiaWeb]] Duy tra ngay. Trên thế giới đã ghi nhận bảy nghìn chín trăm sáu mươi mốt loài ếch nhái. Duy so ảnh từng loài một với thầy. *Không loài nào thắt cà vạt.* ~BAT-087@.4:-7
+ can | TEO.vui.noi | {TEO} Thế thầy là loài thứ *bảy nghìn chín trăm sáu mươi hai*!
+ can | COM.nghi.noi | {COM} Thầy mà nghe thấy là thầy *trừ điểm* đấy.
+BBC-018 trung | BONG.nghi@-.4 =888@.5,.0*1.0^tinh | [[luat:Ai bị biến thì người ấy mới biết cách giải/Người ấy chỉ nói được tiếng của loài mình/Nghe được nhau thì phép tự giải]] Đây là từ điển tiếng ếch, tớ mượn của Cụ Cóc. Tớ tra chữ "ộp". *Có bốn trăm nghĩa, từ "chào em" cho tới "em đứng góc lớp cho tôi".* ~BAT-087@.4:-7
+== LỚP DO ẾCH DẠY
+# rac 36
+BBC-001 rong | N354.nghi@.0 =886@.7,.1*.9^tinh | Thầy là ếch, nhưng thầy không nghỉ. Đúng bảy giờ, thầy nhảy lên bục. Thầy gõ thước, thầy điểm danh. "Ộp." Có mặt. "Ộp." Có mặt. *Có một tiếng ộp hơi dài, cả lớp cùng nhìn tớ.* ~BAT-346@4:-5 ~BAT-346@8:-5
+ can | BONG.nguong.noi | "Dạ, *em có mặt* ạ. Chắc thế ạ."
+BBC-001 trung | N354.gian@.4 TEO.nguong@-.35 | Tèo thử nói chuyện riêng. Tèo nghĩ ếch thì tai ở đâu mà nghe. *Phập!* Một cái lưỡi dài ba mét thò ra, lấy đi cái kẹo trong tay Tèo, rồi rút về. *Thầy nhai, thầy ghi tên Tèo vào sổ.* ~BAT-347@7:-3 !!PHẬP!
+ can | TEO.ha.noi | {TEO} Từ nay *ngồi bàn cuối cũng không thoát*!
+BBC-001 trung | DUY.nghi@-.35 =887@.4,.1*1.0^tinh | Kiểm tra miệng thì lạ lắm. Thầy hỏi: "Ộp ộp?" Duy đứng lên, Duy nghĩ rất kỹ. Duy trả lời: "Ộp." Thầy gật đầu, thầy cho chín điểm. *Duy ngồi xuống, Duy cũng không biết mình vừa nói gì.* ~BAT-346@4:-6
+ can | DUY.nghi.noi | {DUY} Tớ đọc theo *nhịp* thôi. Chắc là bảng cửu chương.
+BBC-001 trung | N354.vui@.35 COM.vui@-.35 | Mà thầy ếch cũng có cái hay. Hôm nào nóng thầy phun nước cho cả lớp mát. Ruồi thì không con nào dám vào. Giờ thể dục, thầy làm mẫu nhảy xa. *Thầy nhảy một cái, cả lớp đi tìm thầy hết giờ ra chơi.* ~BAT-347@10:-7
+BBC-001 rong | N354.nghi@.35 ME.nguong@-.7 BO.nguong@-.25 | Đúng tuần ấy họp phụ huynh. Thầy lên bục, thầy ộp ba mươi phút. Các bố các mẹ ngồi im phăng phắc, ghi chép kín cả trang. Không ai dám hỏi. *Hết buổi, bố tớ gật gù: "Thầy nói thấm thật."* ~BAT-346@6:-7
+ can | ME.nghi.noi | {ME} Anh ghi được gì cho em xem? *Toàn chữ ộp* à?
+ can | BO.nguong.noi | {BO} Thầy nhắc... *nhắc đi nhắc lại* mà em.
+== THỬ ĐẠI MỘT PHÁT
+# rac 38
+BBC-323 trung | BONG.hao@-.4 =842@.45,.1*1.0^tinh | Tớ phải biến thầy lại chứ. Tớ mở sách phép, tớ thử bừa. Câu thứ nhất: "Úm ba la, ếch hóa người!" Tớ hô rõ to, tớ chỉ vào thầy. *Phép đi chệch một tí, nó trúng cái sàn.* ~BAT-331@6:-5 ~BAT-347@12:-4
+BBC-343 rong! | N354.vui@.35 TEO.ha@-.65 BONG.ha@-.2 | *Bụp!* Lớp tớ thành cái ao sen. Bàn thành lá sen. Ghế thành ụ bùn. Ba mươi đứa mỗi đứa ngồi trên một cái lá, vở ướt nhẹp. *Thầy thì sướng lắm. Thầy bơi ngửa.* ~BAT-347@.2:-2 !!AO SEN!!!
+ can | COM.meu.noi | {COM} Váy của tớ... *có con cá* chui vào này!
+ can | DUY.nghi.noi | {DUY} Bài hôm nay là "thủy sinh". *Trực quan thật.*
+BBC-343 trung | TEO.ha@.0 BONG.hao@-.6 | Không sao. Tớ thử câu thứ hai. Tớ hô chậm hơn, tớ chỉ kỹ hơn. Đúng lúc ấy thì Tèo giơ tay xin ra ngoài. *Phép tưởng Tèo xung phong.* ~BAT-331@8:-5 ~BAT-347@11:-3
+BBC-018 trung! | N356.nguong@.0 | *Bụp!* Tèo thành một cái chậu cây. Đầu Tèo mọc ra hai cái lá non và một bông hoa nhỏ. Tèo nhìn xuống. Tèo không có chân. *Tèo có đất.* ~BAT-347@.2:-3 !!TÈO CÂY!
+BBC-018 trung | N356.meu.noi@.0 | {TEO} Bông ơi... *tớ khát*. Mà uống nước thì đổ vào đâu?

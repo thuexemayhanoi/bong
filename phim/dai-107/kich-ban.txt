@@ -1,0 +1,156 @@
+tap: 1107
+khung: ngang
+phim: 107
+ten: Bùa chăm học dán nhầm Mướp
+nhom: Phép thuật ngõ nhỏ
+do: BONG=195
+bia: MÈO ĐƯỢC/10 ĐIỂM
+bia_kieu: vat
+bia_lech: -.19
+bia_gan: 1.02,.6,.6
+bia_canh: 1
+bia_luc: .5
+tieude: Bùa Chăm Học Dán Nhầm Mướp | Phim Hoạt Hình 3D Bông Đại Tỷ
+mota: Bông vẽ một lá bùa chăm học, gió thổi, bùa dính phạch vào lưng con Mướp. Sáng ra Mướp đeo kính, giải toán trên bảng, được mười điểm. Mèo mở lớp học thêm, hội phụ huynh mèo ra đời, còn Bông thì quên dần từng chữ. Chuyện thật: mèo ngủ trung bình khoảng 12 đến 18 tiếng mỗi ngày (Sleep Foundation).
+tukhoa: bùa chăm học, mèo học giỏi, phép thuật Việt Nam, học hộ, tự học, mèo Mướp, lớp học thêm, hài hước, phim hoạt hình 3D
+ghim: Môn nào mà bạn chỉ muốn dán bùa cho nó tự học? Kể tớ nghe, tớ với Mướp học cùng 🐱
+# mo
+BBC-001 rong | N351.vui@.35 BONG.ha@-.45 | Trên bảng là một bài toán ba dòng. Cả lớp cắn bút. Thầy Nghiêm hỏi: "Em nào lên giải?" Có một bạn lên. Bạn ấy đeo kính, bạn ấy cầm phấn, bạn ấy viết kín cả bảng. *Bạn ấy là con mèo nhà tớ.* ~BAT-344@13:-4 ~BAT-191@8:-7
+BBC-001 trung! | N351.vui.noi@.0 | {NHI} Meo. Vậy *x bằng ba*. Có bạn nào chưa hiểu không ạ? !!MƯỚP???
+ can | THAY.ha.noi | {CT} Mười điểm. *Em... em về chỗ.* Chỗ của em là... cái cửa sổ.
+ can | BONG.ha.noi | "Bài ấy *tớ còn chưa chép xong đề*!"
+==! BÙA CHĂM HỌC DÁN NHẦM MƯỚP
+# vd
+BBC-016 rong toi=.4 | BONG.hao@-.4 =881@.4,.0*1.1^tinh | [[tuong:Nếu có lá bùa dán vào ai thì người đó học thay]] Chuyện là thế này. Tối hôm trước tớ vẽ một lá bùa chăm học. Tớ định dán lên trán tớ, sáng dậy là giỏi. Tớ vừa vẽ xong thì gió thổi vào. *Phạch!* ~BAT-345@14:-3
+ can | BONG.ha.noi | "Ơ! Bùa ơi! *Quay lại đây! Trán ở bên này mà!*"
+BBC-018 trung | MIT.nghi@.35 BONG.nguong@-.35 | Mít bảo thổi quạt lúc vẽ bùa là dại. Tớ bảo tại nóng. Mít hỏi: "Sao không học luôn cho rồi? Vẽ cái bùa này mất ba tiếng." Tớ tính lại. *Bài ấy học mất có hai mươi phút.* ~BAT-222@.3:-9
+BBC-014 trung toi=.4 | %1.chan@.1*1.5 =881@.75,.1*.6^tinh | Lá bùa bay qua cửa, bay qua ghế, rồi đáp xuống lưng con Mướp. Mướp đang ngủ. Mướp mở một mắt. *Rồi nó làm một việc mà cả đời nó chưa làm: nó dậy sớm.* ~BAT-345@7:-4 ~BAT-215@13:-7
+BBC-323 trung | N340.nghi@.35*1.1 BONG.nguong@-.4 | Tớ chạy đi hỏi Cụ Cóc. Cụ xem lá bùa. Cụ bảo bùa viết đúng, chữ đẹp, chỉ có điều cháu đọc thiếu dòng chữ nhỏ ở dưới. *"Dán vào ai, người ấy học thay người viết."* ~BAT-332@7:-6
+ can | BONG.vui.noi | "Học thay ạ? Tức là *cháu khỏi phải học*?"
+ can | N340.nghi.noi | {COC} Ừ. *Khỏi học.* Mà cũng khỏi biết.
+ can | BONG.nghi.noi | "Biết để làm gì ạ? *Có mèo biết rồi mà.*"
+ can | N340.vui.noi | {COC} Ừ. Thế lúc nào cần thì *cháu đi hỏi con mèo* nhé.
+BBC-016 trung | DUY.vui.noi@.35 | [[so:12 đến 18 tiếng/Mèo ngủ trung bình mỗi ngày/Nguồn: Sleep Foundation]] Duy bảo lạ lắm. Mèo mỗi ngày ngủ trung bình từ mười hai tới mười tám tiếng. Thế mà Mướp thức từ năm giờ sáng để ôn bài. *Duy ngủ tám tiếng, Duy thấy bị xúc phạm.* ~BAT-087@.4:-7
+ can | TEO.nghi.noi | {TEO} Tớ ngủ được *mười tám tiếng* đấy. Sao tớ không giỏi như mèo?
+BBC-018 trung | BONG.vui@-.4 =882@.5,.0*1.0^tinh | [[luat:Bùa dán vào ai, người ấy học thay/Học hộ một chữ thì người viết quên một chữ/Tự học tới đâu, bùa rụng tới đó]] Đây là ba dòng dưới lá bùa. Tớ đọc to dòng một. *Dòng hai với dòng ba thì chữ bé quá, tớ bảo để mai đọc.* ~BAT-087@.4:-7
+== CON MÈO ĐIỂM MƯỜI
+# rac 36
+ can | DUY.nghi.noi | {DUY} Tớ đọc hộ cậu dòng hai *ngay bây giờ* được không?
+ can | BONG.vui.noi | "Thôi, chữ bé thì *chắc là chuyện bé* mà!"
+BBC-015 trung | N351.vui@.35 ME.ha@-.35 | Sáng ra, mẹ xuống bếp thì thấy Mướp ngồi ở bàn. Mướp đang gạch chân ý chính. Bát cá của nó còn nguyên, nó để dành thưởng cho mình sau chương ba. *Mẹ đứng nhìn, tay mẹ vẫn cầm cái muôi.* ~BAT-344@.3:-8
+ can | ME.ha.noi | {ME} Bông ơi! *Con mèo nó học bài hộ con à?*
+ can | BONG.vui.noi | "Dạ, tại *nó ham học* ấy ạ!"
+ can | ME.nghi.noi | {ME} Bông! *Cái chén của con mèo* sao con lại uống?
+ can | BONG.nguong.noi | "Dạ... tại nó *vừa tầm lưỡi* ạ."
+BBC-015 trung | BI.vui@-.35 N351.vui@.35 | Bi thích lắm. Tối tối Bi mang vở tô màu ra ngồi cạnh Mướp. Bi tô con mèo màu xanh. Mướp gõ móng xuống trang giấy, Mướp chê: "Sai thực tế." *Bi nhìn Mướp, Bi tô luôn Mướp thành màu xanh.* ~BAT-344@9:-8
+BBC-057 trung | N351.vui@.35 BONG.vui@-.4 | Mướp đi học cùng tớ. Tớ đi tay không, Mướp đeo cặp. Tới cổng trường, bác bảo vệ hỏi thẻ học sinh. *Mướp chìa ra cái vòng cổ. Bác xem xong, bác cho Mướp vào, bác giữ tớ lại hỏi.* ~BAT-222@.3:-9
+BBC-001 trung | THAY.nghi@-.35 =883@.4,.1*1.1^tinh | Bài kiểm tra trả về. Bài của tớ, chữ là dấu chân mèo. Hai cộng hai bằng bốn, chỗ kết quả có bốn cái móng rất ngay ngắn. Thầy Nghiêm soi bài lên cửa sổ. *Thầy cho mười điểm, thầy trừ nửa điểm vì dính lông.* ~BAT-191@10:-6
+ can | THAY.nghi.noi | {CT} Lời giải *gọn hơn cả thầy*.
+ can | TEO.nghi.noi | {TEO} Thầy ơi, thế em dán *lông mèo vào bài* thì có được cộng không ạ?
+BBC-014 rong | N351.hao@.35 BONG.vui@-.4 =884@-1.0,-.2*.9^tinh | Mướp được bằng khen, được cúp cỡ mèo. Nó đặt cái cúp lên nóc ti vi, chỗ ngày xưa nó hay nằm. Tớ thì sướng lắm. *Tối đến Mướp học, tớ nằm lên cái gối của Mướp.* ~BAT-215@10:-8
+ can | BONG.vui.noi | "Êm thật! Hóa ra *làm mèo thích thế này*!"
+ can | BO.nghi.noi | {BO} Trước khi tắm cho bố hỏi... *thế là mấy*?
+BBC-015 trung | N351.vui.noi@.0 | {NHI} Dạ mười hai ạ. *Bố tắm sạch nhé.*
+BBC-016 trung | BONG.vui@0 | Một tuần của tớ là thế này. Thứ hai, ngủ. Thứ ba, phơi nắng. Thứ tư, đuổi theo cái bóng của mình. Thứ năm, tớ ngồi ở bậu cửa nhìn chim. *Tới thứ sáu thì tớ nhận ra tớ đang liếm mu bàn tay.* ~BAT-207@.3:-7
+BBC-015 trung | BO.nghi@.35 N351.nghi@-.35 | Bố đi làm về, bố xoa đầu Mướp như mọi hôm. Mướp né ra. Mướp bảo bố đang chắn đèn. Rồi Mướp hỏi bố: "Căn bậc hai của một trăm bốn mươi tư là mấy ạ?" *Bố bảo bố đi tắm.* ~BAT-222@.3:-9
+ can | BO.nguong.noi | {BO} Em ơi, nhà mình *từ nay ai cho ai ăn* đấy?
+BBC-019 trung | N351.vui@.35 ONG.vui@-.35 | Mướp học tới đâu dùng tới đấy. Nó học môn Sử, nó kể chuyện cho ông nghe. Nó học môn Địa, nó tìm ra chỗ ông giấu lọ kẹo lạc. *Học môn Hóa xong thì nó không uống nước trong lọ hoa nữa.* ~BAT-344@8:-8
+== LỚP HỌC THÊM CỦA MƯỚP
+# rac 38
+ can | ONG.nghi.noi | {ONG} Con mèo này nó biết *cả năm sinh của ông*. Ông còn quên rồi đấy.
+BBC-070 trung | BO.nguong@-.4 N72.vui@.35 | Bố mang chuyện Mướp lên cơ quan kể. Sếp hỏi mượn Mướp một buổi, để xem lại sổ sách. Mướp xem mười phút, Mướp tìm ra ba chỗ cộng sai. *Sếp trả Mướp về ngay, còn dặn bố đừng kể cho ai.* ~BAT-191@8:-8
+ can | N72.nguong.noi | {CT} Mèo nhà anh... *hơi giỏi quá mức cần thiết*.
+BBC-001 trung | TEO.vui@-.35 COM.vui@.35 | Chuyện bùa đồn khắp lớp. Ai cũng xin tớ một lá. Tèo dán cho con cá vàng. Cốm dán cho con gấu bông. Có bạn dán luôn lên cái bàn. *Sáng hôm sau cả lớp nghỉ, chỉ có một con cá, một con gấu và một cái bàn đi học.* ~BAT-345@4:-6 ~BAT-345@7:-6
+ can | THAY.nghi.noi | {CT} Cái bàn này... *phát biểu tốt* đấy.
+BBC-001 trung | COM.nguong@.35 BONG.vui@-.35 | Con gấu bông của Cốm được chín điểm. Cốm khoe cả ngày. Nhưng tối đến gấu bận làm bài, gấu không cho Cốm ôm. *Cốm nằm ôm cái điểm chín, mà nó mỏng lắm.* ~BAT-103@.3:-9
+BBC-341 rong | N351.hao@.0 | Thấy đông quá, Mướp mở lớp học thêm. Học trò toàn mèo. Mèo mun, mèo vàng, mèo tam thể. Trên bảng có ghi: meo cộng meo bằng hai meo. *Học phí mỗi buổi một con cá khô, nộp muộn thì tính thêm cái đuôi.* ~BAT-344@.3:-6
+BBC-341 trung | N351.nghi.noi@.0 | {NHI} Các em mở trang mười. *Bạn mèo mun, cất cuộn len đi.*
+ can | N351.nghi.noi | {NHI} Em ngồi cuối, *đừng đuổi theo con trỏ*.
+BBC-341 rong | N353.nghi@.3 BONG.ha@-.65 | Có lớp học thêm thì có hội phụ huynh. Hội phụ huynh mèo họp trên mái bếp nhà tớ. Bác mèo xám đeo cà vạt phát biểu ba tiếng. *Chủ đề: con nhà người ta bắt được mấy con chuột.* ~BAT-344@7:-7
+ can | BONG.nguong.noi | "Dạ... cháu là *chị của thầy Mướp* ạ. Cháu đi họp thay."
+BBC-341 trung | N353.nghi@.0 | Bác mèo xám bảo: "Con tôi học ngày học đêm, nó quên cả kêu meo." Cô mèo trắng bảo: "Con tôi giờ nó gọi tôi là *quý phụ huynh*." Cả hội cùng thở dài, *thở dài cũng phe phẩy đuôi đều tăm tắp*. ~BAT-344@8:-9
+BBC-174 trung | N171.vui.noi@0 | {CO} Kính thưa quý vị, điểm chuẩn năm nay tăng vọt vì có thí sinh bốn chân. *Phụ huynh hỏi luyện thi ở đâu.* Xin thưa: trên nóc tủ lạnh.
+BBC-057 trung | N117.meu@-.35 N22.meu@.35 | Cả phố gặp chuyện khác. Mèo đi học hết rồi thì ai bắt chuột? Chuột ra phố đi dạo, chào hỏi đàng hoàng. Bác bán phở ngồi canh nồi nước dùng, tay cầm cái chổi. *Bác kêu meo một tiếng thử. Chuột vỗ tay.* ~BAT-222@.3:-9
+ can | N22.meu.noi | {BO} Meo... meo. *Có ai trông hộ tôi nồi phở không?*
+BBC-018 trung | %3.nghi@.35 BI.nghi@-.4 | Bi ra vườn. Con vịt nhà tớ cũng ôm sách. Bi hỏi nó ăn thóc không. Vịt bảo để ăn sau, đang dở câu ba. *Bi chạy vào mách mẹ: "Mẹ ơi, cả vườn đang ôn thi!"* ~BAT-222@.3:-9
+ can | N117.meu.noi | {TT} Có con chuột nó vừa *hỏi đường tôi* đấy ông ạ.
+BBC-001 trung | THAY.nghi@-.35 BONG.nguong@.35 | Còn tớ thì có chuyện lạ. Thầy gọi tớ đọc bài. Tớ mở sách ra. Có một chữ tớ nhìn mãi không ra. Nó cong cong, nó có cái đuôi. *Hôm qua tớ còn biết nó mà.* ~BAT-207@.3:-7
+ can | THAY.nghi.noi | {CT} Đấy là chữ *g*, Bông ạ.
+ can | BONG.nguong.noi | "Dạ em biết! *Em... em thử thầy thôi ạ.*"
+# vd
+BBC-001 trung | BONG.nghi@-.35 TEO.nghi@.35 | Giờ ra chơi, Tèo đố tớ đánh vần chữ "bà". Tớ nghĩ. Tớ nghĩ ra mùi trầu của bà, nghĩ ra cái quạt mo của bà, nghĩ ra cả tiếng dép của bà. *Mỗi cái chữ là tớ không nghĩ ra.* ~BAT-103@.3:-9
+ can | TEO.nghi.noi | {TEO} Ơ, *tớ cũng quên rồi*. Thế ai đố ai đấy?
+BBC-342 rong | BONG.ha@-.75 | Đêm ấy tớ mơ thấy trong đầu tớ. Có mấy cái tủ, đề Toán, Văn, Sử, Địa. Tớ mở ngăn Toán ra. *Trống trơn. Chỉ còn một sợi lông mèo.* ~BAT-345@8:-7
+BBC-342 trung | BONG.ha.noi@-.5 | "Bài hát tớ thuộc đâu rồi? Bảng cửu chương đâu? *Ai dọn mất nhà của tớ rồi?*"
+BBC-014 trung | DUY.nghi@.35 BONG.nghi@-.35 =881@.0,.4*.7^tinh | Sáng ra Duy đọc hộ tớ dòng thứ hai dưới lá bùa. "Học hộ một chữ thì người viết quên một chữ." Mướp học được bao nhiêu, *thì tớ rơi ra bấy nhiêu*. ~BAT-087@.4:-7
+ can | BONG.nghi.noi | "Thì... tớ vẫn biết *nhiều chữ khác* mà."
+ can | DUY.nghi.noi | {DUY} Mướp vừa học xong *vần ê*.
+== NHỜ DUY MỘT TÍ
+# rac 41
+BBC-057 trung | BONG.nguong@-.35 N42.nghi@.35 | Ra đường tớ mới thấy khổ. Biển hiệu nào cũng như tranh trừu tượng. Tớ vào hàng tạp hóa mua kẹo, tớ chỉ bừa. *Tớ về nhà ăn thử. Hóa ra là viên nén rửa bát.* May mà tớ mới ngửi thôi. ~BAT-207@.3:-7
+BBC-016 trung | BONG.hao@0 =881@.55,.0*.9^tinh | Mai thi học kỳ. Mướp thì không được vào phòng thi, vì nhà trường cấm mang thú cưng. Tớ có một ý. Tớ dán bùa vào người nào vốn đã giỏi sẵn. *Nơ tớ lóe lên, lóe xong nó tự lắc đầu.* ~BAT-331@14:-6
+ can | MIT.nghi.noi | {MIT} Giỏi sẵn là... *Duy* á?
+ can | BONG.hao.noi | "Duy học một phần cũng là học! *Thêm phần tớ nữa có đáng gì!*"
+BBC-001 trung! | DUY.nghi@.35 BONG.vui@-.35 | Tớ vỗ vai Duy một cái. *Phạch!* Duy đứng thẳng người. Duy rút bút ra. Tay phải Duy làm bài Duy, tay trái Duy làm bài tớ. Làm xong Duy còn soát lỗi cho cả hai. *Tớ ngồi gọt bút chì cho vui.* ~BAT-345@1:-3 !!PHẠCH!
+ can | DUY.nghi.noi | {DUY} Câu bảy của cậu *khó hơn câu bảy của tớ*. Lạ nhỉ.
+ can | BONG.vui.noi | "Cậu giỏi mà! *Cứ từ từ*, tớ chờ được."
+BBC-016 trung | COM.nghi@.35 BONG.nguong@-.35 | Cốm viết cho tớ một mẩu giấy trong lớp. Tớ cầm ngược. Cốm hỏi tớ thấy sao. *Tớ bảo: "Chữ cậu đẹp lắm." Cốm bảo Cốm vẽ con thỏ.* ~BAT-222@.3:-9
+ can | COM.nghi.noi | {COM} Trong ấy tớ rủ cậu *đi ăn kem* cơ.
+BBC-057 trung | BONG.vui@-.35 BO.vui@.35 | Tớ được mười điểm môn nào cũng mười. Bố dán hết lên tủ lạnh, tủ lạnh thành bức tường vàng. Bố chỉ một bài, bố hỏi: "Bài này con làm thế nào hay thế?" *Tớ bảo: "Dạ... con cũng đang tò mò ạ."* ~BAT-222@.3:-9
+BBC-016 trung | DUY.nghi@.35 BONG.vui@-.35 | Tối ấy Duy gọi điện cho tớ. Duy hỏi: "Phần của cậu, cậu muốn *hiểu* bài hay chỉ muốn *có* bài?" Tớ bảo có là được. Đầu dây bên kia im một lúc. *Duy bảo: "Hiểu thì tớ không gửi qua điện thoại được."* ~BAT-207@.3:-7
+BBC-001 trung | N175.vui@.75 TEO.hao@-.7 | Mà cái gì hay thì khó giấu. Hôm sau Tèo cũng vỗ vai Duy. Cốm cũng vỗ. Rồi cả lớp xếp hàng, ai cũng khen Duy một câu, *ai cũng vỗ một cái*. ~BAT-345@4:-6 ~BAT-345@6:-6 ~BAT-345@8:-5 ~BAT-345@9:-5
+ can | TEO.vui.noi | {TEO} Duy ơi cậu tốt quá! *Phạch!*
+ can | COM.vui.noi | {COM} Tớ khen thật đấy nhé! *Mà... phạch.*
+BBC-001 rong toi=.2 | DUY.nghi@.0 =881@-.5,.1*.8^tinh =881@.5,.1*.8^tinh | Lưng Duy dán ba mươi lá bùa, xòe ra như con công. Duy học ba mươi phần. Duy học trong giờ ăn, học trong giờ chơi. *Duy học cả phần ngủ, vì có bạn dán bùa vào giờ ngủ trưa.* ~BAT-344@9:-10
+ can | DUY.chan.noi | {DUY} Tớ... tớ đang *thuộc bài của ba mươi người*... mà tớ quên mất tớ ngồi bàn nào.
+BBC-057 trung toi=.3 | DUY.chan@-.35 BONG.vui@.35 | Chiều tan học, tớ rủ Duy đi bắt chuồn chuồn, trò Duy thích nhất. Duy mở sổ ra tra. Duy bảo: "Từ giờ tới tháng sau tớ kín lịch." *Con chuồn chuồn đậu lên sổ, Duy ghi luôn nó vào môn Sinh.* ~BAT-222@.3:-9
+BBC-001 trung | THAY.vui@-.35 N175.vui@.4 | Lớp tớ thành lớp giỏi nhất trường. Ba mươi điểm mười. Thầy Nghiêm xúc động quá, thầy hỏi một câu thật dễ để cả lớp trả lời đồng thanh. "Các em, hai nhân ba bằng mấy?" *Ba mươi đứa cùng quay lại nhìn Duy.* ~BAT-207@.3:-6
+# buon
+ can | THAY.nghi.noi | {CT} Thế... *một nhân một*? Có em nào không ạ?
+BBC-015 trung toi=.35 | BONG:063.nghi@0 | Chiều về, trên tủ lạnh có một mẩu giấy. Chữ của mẹ. Tớ nhìn. Tớ nhìn thật kỹ. Nó là những cái nét, xanh xanh, ngay ngắn. *Tớ không đọc được chữ nào cả.* ~BAT-103@.3:-9
+ can | BONG:063.nguong.noi | "Xanh xanh này là *chữ gì*... hay là hình con giun nhỉ?"
+BBC-015 trung toi=.35 | BI.nghi@.35 BONG:063.nguong@-.35 | Tớ phải nhờ Bi. Bi mới học đánh vần. Bi chỉ từng chữ một, đọc rất chậm. *"Mẹ... về... muộn. Bông... đọc... truyện... cho em... nghe... nhé."* ~BAT-207@.3:-7
+ can | BI.vui.noi | {BI} Chị đọc đi! *Con lấy truyện rồi đây!*
+ can | BONG:063.khoc.noi | "Bi ơi... *chị quên cách đọc rồi*."
+== MƯỚP DẠY LẠI TỪ ĐẦU
+# nguy 47
+BBC-001 rong! toi=.25 | DUY.chan@.0 TEO.ha@-.6 COM.ha@.6 | *Rầm!* Chồng sách trên bàn Duy đổ xuống. Duy ngủ rồi. Duy ngủ mà tay vẫn viết, viết ra ngoài vở, viết lên mặt bàn. Bọn tớ lay. Duy không dậy. *Ba mươi lá bùa trên lưng nhấp nháy, đòi học tiếp.* ~BAT-200@.2:-3 ~BAT-345@5:-5 !!DUY ƠI!!!
+ can | TEO.ha.noi | {TEO} Gỡ ra! Gỡ ra đi! *Ơ, nó dính như keo ấy!*
+ can | COM.khoc.noi | {COM} Duy vừa nói mơ. Duy bảo... *"đợi tớ một tí, còn mười bốn bạn nữa."*
+BBC-001 trung toi=.25 | BONG:063.ha@-.35 =881@.4,.1*1.0^tinh | Cách gỡ thì ghi ở dòng thứ ba, dưới lá bùa. Mà tớ thì không đọc được nữa. Tèo cũng không. Cả lớp không ai đọc được. *Ba mươi đứa đứng quanh một dòng chữ bé tí.* ~BAT-207@.3:-6
+ can | BONG:063.ha.noi | "Còn một người biết chữ. *Mướp ơi!!!*"
+# giai 47
+BBC-057 trung toi=.3 | BONG:063.ha@-.4^di=.4 | Tớ chạy một mạch về nhà. Tớ chạy qua hàng biển hiệu, chẳng biển nào nói gì với tớ cả. Lần đầu tiên tớ thấy thèm một chữ, *chữ gì cũng được, bé tí cũng được*. ~BAT-207@.3:-6
+BBC-341 trung | N351.nghi@.35 BONG:063.nguong@-.45 | Mướp ngừng bút. Mướp đẩy kính lên. Tớ ngồi xuống cái ghế bé nhất lớp, đầu gối chạm cằm, giữa hai bạn mèo con. Tớ khoanh tay. *"Thầy Mướp ơi, thầy dạy lại em với ạ."* ~BAT-344@8:-8
+BBC-341 trung | N351.vui.noi@.0 | {NHI} Được. *Bắt đầu từ chữ a.* Há miệng ra. Meo... à không. *A.*
+ can | BONG:063.nguong.noi | "A... *A cái gì đấy* ạ?"
+BBC-341 trung | N351.nghi.noi@.0 | {NHI} A trong chữ *cá*. Nhớ thế cho nhanh.
+ can | N353.vui.noi | {TT} Chị bạn này *học chậm nhưng ngồi ngoan* nhỉ.
+BBC-341 rong | &314(0>1)@0,-.2 | Tớ học chữ a. Tớ viết mười lần. Tự dưng ở lưng Mướp có tiếng *tách*, một góc lá bùa bong ra. Tớ học chữ b. Lại *tách* một cái nữa. *Tớ học tới đâu, bùa rụng tới đó.* ~BAT-331@9:-4 ~BAT-331@13:-4
+BBC-341 trung | BONG.vui@-.45 N353.vui@.35 | Các bạn mèo con quay lại nhìn tớ, rồi các bạn cũng bẻ móng tay đếm theo. Tới chữ m, cả lớp cùng đọc to: "Mờ!" *Chữ ấy thì lớp này ai cũng thuộc từ trong bụng mẹ.* ~BAT-344@9:-6
+BBC-341 trung | N352.vui@.35 BONG.vui@-.45 | Lá bùa rụng xuống bàn, nó phủi bụi, nó đứng dậy chào tớ. Nó bảo nó làm bùa ba trăm năm, *đây là lần đầu tiên có người làm cho nó thất nghiệp mà nó vui*. ~BAT-331@10:-5
+ can | N352.vui.noi | {DUY} Dán thì *một giây*. Học thì lâu. Mà lâu mới dính được, cô ạ.
+BBC-016 trung toi=.3 | BONG.nghi@-.35 N351.vui@.4 | Bọn tớ học suốt đêm. Chữ g vẫn khó. Tớ viết hỏng, Mướp gạch, tớ viết lại. Tới lần thứ hai mươi thì cái đuôi nó cong đúng chỗ. *Mướp vỗ vai tớ. Vỗ thật, không có bùa.* ~BAT-344@9:-9
+ can | BONG.vui.noi | "Chữ g! *Tớ nhận ra cậu rồi!* Cái đuôi này không lẫn được!"
+BBC-001 rong! | BONG.vui@-.6 TEO.vui@-.15 COM.vui@.3 N175.vui@.9 | Sáng ra tớ đọc được dòng thứ ba. Tớ đọc to: "Tự học tới đâu, bùa rụng tới đó!" Cả lớp nhìn nhau. Rồi ba mươi đứa cùng mở vở. *Tách. Tách. Tách. Bùa rụng như lá mùa thu.* ~BAT-331@6:-3 ~BAT-331@10:-4 ~BAT-331@12:-4 !!RỤNG RỒI!
+ can | TEO.vui.noi | {TEO} Tớ tự làm được *một bài*! Sai, mà là *sai của tớ*!
+ can | COM.vui.noi | {COM} Tớ cũng xong một câu! *Mỏi tay thật!* Hóa ra mười điểm nó nặng thế.
+BBC-001 trung | DUY.Ngái_ngủ@.35 BONG.vui@-.35 | Lá cuối cùng rơi xuống. Duy mở mắt. Duy nhìn quanh, Duy hỏi: "Tớ là ai đấy nhỉ... à, Duy." Tớ đưa Duy cái gối của Mướp. *Tớ bảo: "Cậu ngủ đi. Phần của tớ tớ học rồi."* ~BAT-207@.3:-7
+# ket
+ can | DUY.Ngái_ngủ.noi | {DUY} Cậu nhớ... câu bảy thì *đổi dấu*...
+ can | BONG.vui.noi | "Nhớ rồi! *Mai tớ mời cậu đi bắt chuồn chuồn!*"
+BBC-017 trung | BI.vui@-.5 BONG.vui@.0 | Tối ấy tớ đọc truyện cho Bi. Tớ đọc chậm. Có chữ tớ phải dừng lại đánh vần. Bi không giục. Bi dựa vào vai tớ. *Có mỗi quyển truyện mười trang, mà hai chị em đọc tới lúc trăng lên.* ~BAT-103@.3:-9
+ can | BI.vui.noi | {BI} Chị đọc *hay hơn con mèo*! Mèo đọc toàn hỏi con nghĩa của từ.
+BBC-018 trung | %3.vui@.35 %1.chan@-.3*1.4 | Sáng hôm sau cả vườn nghỉ hè. Con vịt bỏ sách xuống, nó nhảy ùm vào chậu. Con gấu bông về lại trong chăn của Cốm. *Cái bàn thì được bầu làm lớp trưởng, vì nó ngồi yên nhất lớp.* ~BAT-222@.3:-9
+BBC-001 trung | THAY.vui@-.35 BONG.vui@.35 | Bài thi lại, tớ được sáu điểm. Thầy Nghiêm nhìn bài tớ rất lâu. Có chỗ tẩy, có chỗ gạch, có chỗ thủng cả giấy. *Thầy bảo: "Bài này thì thầy biết chắc là của em."* ~BAT-191@10:-7
+ can | BONG.vui.noi | "Sáu điểm! Sáu điểm *của tớ* hết đấy ạ! Không có sợi lông nào!"
+BBC-018 trung | BONG.vui@0 | Học hộ thì chữ nó ở lại nhà người khác. Muốn nó về ở nhà mình *thì mình phải tự đi đón*. Đi hơi chậm một tí cũng được, tớ có Mướp đi cùng. ~BAT-222@.3:-9
+# lat
+BBC-016 trung | DUY.vui@.35 TEO.vui@-.35 | Còn lá bùa cũ, tớ dán lên góc bàn học. Nó không dính vào ai nữa. Dưới ba dòng chữ bé tí, tớ viết thêm dòng thứ tư, chữ của tớ, hơi xiêu. *"Muốn nhờ thì nhờ giảng, đừng nhờ làm."* ~BAT-191@9:-7
+ can | TEO.vui.noi | {TEO} Duy ơi giảng tớ bài này. *Giảng chậm thôi nhé, tớ nghe thật đấy.*
+BBC-014 trung | %1.chan@.1*1.5 BONG.vui@-.5 | Mướp hết bùa, Mướp quên sạch chữ. Nó về lại nóc ti vi, nó ngủ bù mười chín tiếng. Cả nhà thở phào. *Bố thở phào to nhất.* ~BAT-215@8:-8
+ can | BO.vui.noi | {BO} May quá. *Hôm qua nó hỏi bố tới căn bậc ba rồi.*
+BBC-018 trung | TEO.ha@-.4 %5.vui@.45*1.3 | Chỉ quên mất một chuyện. Con cá vàng nhà Tèo vẫn còn dán bùa. Không ai nhớ gỡ. Sáng nay nhà Tèo có thư. *Nó đỗ đại học.* ~BAT-191@10:-5 !!ĐỖ RỒI!
+ can | TEO.ha.noi | {TEO} Ngành *Thủy lợi*! Mà nó đòi *ở ký túc xá*!
+# chao
+BBC-018 trung | BONG.vui.noi@0 | [[ket:XEM TIẾP PHIM NÀY NHA!]] Bài thì bạn tự học, còn phim thì xem cùng tớ được. *Xem xong nhớ gỡ bùa cho mèo nhé.* Bông Đại Tỷ đây. ~BAT-331@12:-6 +7s
