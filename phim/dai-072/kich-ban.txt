@@ -1,0 +1,158 @@
+tap: 1072
+khung: ngang
+phim: 72
+ten: Ông nội nhận bản cập nhật
+nhom: Công nghệ dở khóc dở cười
+do: BONG=150 ONG=123
+bia: ÔNG BẢN/78.1
+bia_kieu: vat
+bia_lech: -.16
+bia_gan: 1.2,.6,.6
+bia_canh: 2
+bia_luc: .5
+tieude: Ông Nội Nhận Bản Cập Nhật | Phim Hoạt Hình 3D Bông Đại Tỷ
+mota: Hai giờ sáng, ông nội ngồi bật dậy và thông báo: đã cài đặt phiên bản 78.1. Từ đêm ấy, ông có chế độ tối, có trợ lý giọng nói, có quảng cáo năm giây, và mỗi tính năng mới lại kèm một lỗi mới. Rồi ông hết bộ nhớ, ông xóa nhầm kỷ niệm. Bông bấm nút khôi phục cài đặt gốc, và ông quên cả nhà.
+tukhoa: ông nội, bản cập nhật, công nghệ, gia đình, kỷ niệm, hài hước, cảm động, phim hoạt hình 3D
+ghim: Ông bà bạn hay kể đi kể lại câu chuyện nào nhất? Viết vào đây, coi như một bản sao lưu nhé! 📒
+# mo
+BBC-233 trung | ONG.Ngủ_gật@-.1 | Hai giờ sáng. Cả nhà ngủ say. Ông nội ngủ gật trên ghế, cái đài vẫn rè rè hát chèo. Rồi có một tiếng "tinh". ~BAT-205@.3:-8 ~BAT-049@9:-2
+ trung! | N239.vui@-.1 =686@.75,-.1*1.3^tinh | {ONG} Đã cài đặt xong. Ông Nội, phiên bản *bảy mươi tám chấm một*. Cảm ơn quý khách đã kiên nhẫn. ~BAT-272@.2:-2 !!TINH!
+ rong! | N239.vui@-.3 BONG:063.ha.giat@.5 BI.ha@1.0 | Tớ với Bi lao ra. Ông ngồi thẳng tắp, mắt sáng rực. Trên đầu ông có một cái thanh màu xanh, *đang chạy phần trăm*. ~BAT-066@.3:-5
+ can | N239.vui | {ONG} Có gì mới trong bản này? Đi lại mượt hơn. Ngáy nhỏ hơn. Và sửa *một số lỗi lặt vặt*.
+ can | BI.ha.noi | {BI} Chị ơi... *ông nội mình là cái điện thoại à*?
+==! ÔNG NỘI NHẬN BẢN CẬP NHẬT
+# vd
+BBC-014 trung | BONG.vui.noi@-.3 ONG.vui@.4 | [[tuong:Nếu ông nội cũng được cập nhật như điện thoại]] Ông nội tớ bảy mươi tám tuổi. Ông không có nút nguồn, không có cổng sạc. *Tớ đã kiểm tra rồi.* ~BAT-087@.4:-7
+BBC-233 trung | &243(0>1)@0,-.2 | [[luat:Hai giờ sáng ông cập nhật/Mỗi tính năng mới kèm một lỗi mới/Không có nút Để sau]] Thế mà đêm nào cũng vậy, đúng hai giờ sáng, "tinh" một cái. Ông có tính năng mới. Và có luôn *một lỗi mới*. ~BAT-087@.4:-7
+BBC-014 can | BONG.hao | Cả nhà cần có người hiểu máy móc. Tớ từng sửa được cái điều khiển ti vi bằng cách đập ba phát. Thế là tớ nhận chức: *kỹ thuật viên của ông*. ~BAT-065@11:-5
+== TÍNH NĂNG MỚI, LỖI MỚI
+# rac 35
+BBC-018 trung | N239.vui.Tạo_dáng_catwalk@-.1 BI.ha@.8 | Bản bảy tám chấm một, đi lại mượt hơn. Mượt thật! Ông lướt từ bếp ra sân không một tiếng động. Lỗi là ông *không phanh được*. ~BAT-028@.3:-6
+ can | N239.nguong | {ONG} Cho ông mượn cái tường một tí nhé. *Bịch!* Cảm ơn cháu.
+ can | BONG.Cầm_bút_viết.nghi | Tớ ghi vào sổ: lỗi số một, phanh. Cách xử lý tạm thời: *buộc cho ông hai cái gối*, một cái trước bụng, một cái sau lưng. ~BAT-191@.3:-8
+BBC-015 trung | N239.vui@-.35 BA.nghi@.4 | Bản chấm hai có trợ lý giọng nói. Bà gọi: "Ông nó ơi!" Ông quay lại, giọng ngọt lịm: "Xin chào! *Tôi có thể giúp gì cho bạn?*" ~BAT-049@8:-4
+ can | BA.gian.noi | {BA} Đi đổ rác!
+ can | N239.nghi | {ONG} Xin lỗi, tôi chưa hiểu câu hỏi. Có phải bạn muốn tìm: "*Đi ngủ trưa*"?
+BBC-015 trung | N239.vui.Uống_nước@-.3 =686@.6,-.1*1.2^tinh | Ông còn đọc điều khoản sử dụng trước khi uống trà. Dài bốn mươi trang. Đọc xong ông bấm "đồng ý", *trà thì đã nguội từ trang hai*. ~BAT-073@13:-7
+BBC-021 trung | BONG.vui.noi@-.4 N239.vui.Chỉ_tay@.35 | Tớ hỏi: "Ông ơi, hôm nay thời tiết thế nào ạ?" Ông không tra gì hết. Ông thò tay ra ngoài ban công, để một lúc, rồi trả lời chính xác tuyệt đối: "*Ướt*." ~BAT-061@12:-5
+BBC-057 trung | N239.hao.Chỉ_tay@-.35 N50.nghi@.4 | Bản chấm ba có chỉ đường. Có chú khách du lịch hỏi đường ra hồ. Ông đọc vanh vách: "Đi thẳng, tới cây đa thì rẽ trái." Cây đa ấy *bị chặt từ năm bảy mươi hai*. ~BAT-102@.3:-9
+ can | N50.Choáng_váng_mắt_xoáy.noi | {MIT} Dạ... cháu đi ba tiếng rồi. *Cháu tới năm bảy mươi hai chưa ạ?*
+BBC-018 trung | N239.vui.noi@-.35 %1.hao@.4*1.5 | Ông có cả tính năng phiên dịch. Mướp kêu "meo", ông dịch: "Con mèo nói: bát cơm hôm nay nhìn *thiếu tôn trọng*." Mướp gật đầu. Bà phải thêm cá. ~BAT-080@4:-4
+ can | %1.hao | {ONG} Con mèo nói thêm: *lần sau nhớ gỡ xương*.
+BBC-014 trung | N240.hao@-.2 BI.so@.6 | Bản chấm bốn là chế độ tối. Ông kéo hết rèm. Ông đeo kính đen, mặc áo đen, ngồi trong góc, nói thì thầm. Bà bật đèn lên thì ông *rít một tiếng*. ~BAT-173@.3:-8 ~BAT-080@13:-4
+ can | N240.hao | {ONG} Đừng bật đèn. Ông đang... *tiết kiệm pin*.
+BBC-018 trung | N240.nghi.Ngủ_gật@-.1 %1.nghi@.6*1.4 | Cái chế độ tiết kiệm pin ấy cũng lạ. Ông đang tưới cây thì đứng im, tắt màn hình, tay vẫn cầm vòi. Mướp nhìn ông mười lăm phút. *Cái chậu cây thì sắp biết bơi.* ~BAT-101@.3:-8
+BBC-015 trung | N239.vui.Giơ_tay_phát_biểu@-.3 ME.nghi@.4 | Rồi tới bản có quảng cáo. Cứ hỏi ông câu gì, ông cũng phải nói năm giây quảng cáo trước. Mẹ hỏi: "Ông ăn cơm chưa ạ?" ~BAT-049@12:-5
+ can | N239.vui | {ONG} Nội dung này do *dầu gió Con Cua Say* tài trợ. Bôi đâu, cay đấy! ... Ông chưa ăn.
+BBC-014 trung | BO.nghi.Bắt_tay@-.35 N239.nghi@.35 | Có hôm bố muốn vào phòng ông mượn cái kìm. Ông chặn ở cửa: "Vui lòng nhập mật khẩu." Bố thử ngày sinh. Bố thử số nhà. Sai ba lần, *bố bị khóa ba mươi phút*. ~BAT-064@13:-4
+ can | BO.meu.noi | {BO} Bố ơi. Con là con bố. *Đây là nhà con mà bố.*
+ can | N239.nghi | {ONG} Câu hỏi bảo mật: hồi lớp ba, *anh được mấy điểm môn Toán*?
+ can | BO.nguong.Mắt_đảo_tìm_cớ | Bố nhìn sang tớ. Bố nhìn sang Bi. Bố hắng giọng. Rồi bố bảo thôi, *bố không cần cái kìm nữa*. ~BAT-207@.3:-9
+BBC-014 trung | BA.gian.chi@-.35 N239.nguong@.4 | Bà thì gõ một phát được ngay. Câu gợi ý là: "Món bà nấu mặn nhất." Bà không thấy vui. Từ hôm ấy, *món nào bà cũng nấu mặn*. ~BAT-046@4:-5
+ can | N239.nguong | {ONG} Mật khẩu mạnh. *Rất mạnh. Cho xin cốc nước.*
+BBC-233 trung | N241.vui@.5*1.4 ONG.Ngủ_gật@-.4 | Nhưng mệt nhất là cái con bọ này. Nó tên là Lỗi Nói Ngược. Nó chui vào theo bản cập nhật thứ bảy. Nó cười khúc khích, rồi *bò vào tai ông*. ~BAT-176@.3:-6
+BBC-015 trung | N239.gian@-.3 BI.cuoi@.45 | Sáng ra, ông nghiêm mặt bảo Bi: "Bi! Cấm cháu ăn rau! Cấm đánh răng! Ăn kẹo ngay lập tức cho ông!" Bi *đứng nghiêm chào ông*, chưa bao giờ nó ngoan thế. ~BAT-065@12:-5
+ can | BI.cuoi.noi | {BI} Dạ! *Cháu xin nghe lời ông ạ!*
+ can | ME.gian.noi | {ME} Bố nói ngược đấy! *Nhả cái kẹo ra!*
+BBC-055 trung | N239.vui@-.35 N22.meu@.4 =031@.0,.6*1.3 | Ông ra ăn phở. Ăn sạch bát, húp cạn nước, ông gật gù khen bác bán phở: "Dở quá. *Lần đầu tiên tôi ăn bát phở dở thế này.*" Bác bán phở ngồi thụp xuống. ~BAT-064@12:-5
+ can | N22.khoc.noi | {TT} Ba mươi năm bác khen tôi... *hóa ra bác nhịn ạ?*
+BBC-018 rong! | BONG.hao.Chạy@-.5 N241.ha@.4*1.4 BI.hao.Chạy@-1.2 | Tớ với Bi đuổi con bọ ấy ba vòng quanh sân. Bắt được rồi, tớ hỏi: "Mày có chịu ra không?" Nó nói: "*Có*." Tức là không. Phải hỏi ngược lại nó mới chịu ra. ~BAT-034@.3:-7
+BBC-014 trung | BONG.hao.Đọc_thư_run_tay@-.2 =686@.7,-.1*1.2^tinh | Tớ phải lập cả một cuốn sổ tay hướng dẫn sử dụng ông. Trang một: ông nói "không đói" là đói. Trang hai: ông nói "không mệt" là mệt. À mà khoan. Hai trang ấy... *từ trước tới giờ vẫn đúng*. ~BAT-191@.3:-7
+== CẢ PHỐ LÊN ĐỜI
+# rac 41
+BBC-170 rong | N242.vui@-.2 BONG.ha@-1.4 | Rồi các cụ trong phố nghe tiếng. Cụ nào cũng muốn được "tinh" một cái. Hai giờ sáng hôm sau, cả phố đồng loạt sáng đèn. *Tinh. Tinh. Tinh. Tinh.* ~BAT-049@8:-3 ~BAT-049@9:-3 ~BAT-049@10:-3 ~BAT-049@11:-3
+BBC-028 trung | N75.hao@-.4 N76.nghi@.4 =266@.0,.4*1.0 | Bác Ba cài bản dùng thử ba mươi ngày. Bác Tư cài bản miễn phí, nên cứ đánh được ba nước cờ, bác lại đứng dậy hỏi: "*Bạn có muốn mua gói cao cấp không?*" ~BAT-049@12:-5
+ can | N75.gian.noi | {TT} Tôi muốn chiếu tướng! *Bác bỏ cái gói ra!*
+BBC-057 trung | N174.vui@-.1 N51.Vò_đầu_bứt_tóc@1.2 | Chú thợ điện được mời đi sửa từng cụ một. Chú cầm cái tua vít, đi một vòng, nhìn các cụ, rồi cất tua vít vào túi. Chú xin nghỉ phép *không lương*. ~BAT-219@.3:-7
+BBC-030 rong< | N242.Choáng_váng_mắt_xoáy@-.2 N41.nghi@1.3 | Câu lạc bộ dưỡng sinh thì đồng bộ hóa. Mười hai cụ, giơ tay cùng một lúc, đều tăm tắp. Đẹp vô cùng. Cho tới khi mạng yếu. Mười hai cụ *đứng một chân, chờ tải*. ~BAT-160@9:-6
+ can | N41.nguong.noi | {ONG} Các cháu đi qua... *cho bác xin tí sóng*.
+BBC-001 trung | THAY.nghi@-.35 TEO.hao@.4 | Ở lớp, thầy ra đề văn: "Tả ông em." Tèo viết ba trang, có cả dung lượng, thời lượng pin. Câu kết: "Em rất yêu ông em, *nhất là từ bản bảy tám chấm hai*." ~BAT-191@4:-7
+BBC-216 trung | N47.nghi@-.4 N132.vui@.4 | Ngoài chợ, bà bán cá có tính năng tự động sửa lỗi chính tả. Khách hỏi mua cá rô. Bà sửa thành "cá mập". Khách hỏi một lạng. Bà sửa thành *một con*. ~BAT-219@.3:-7
+BBC-015 trung | BA.hao.Khoanh_tay_hờn_dỗi@-.2 =686@.65,-.1*1.2^tinh | Cả phố chỉ còn một người không chịu cập nhật. Bà nội tớ. Thông báo hiện lên trước mặt, bà lấy cái khăn lau bếp, *lau luôn nó đi*. ~BAT-101@8:-6
+ can | BA.hao.noi | {BA} Tôi chạy *bản gốc*. Bảy mươi lăm năm, chưa treo bao giờ.
+ can | ONG.nguong.noi | {ONG} Bà ấy không treo đâu. Bà ấy chỉ *treo tôi thôi*.
+BBC-014 trung | ONG.nghi.Gãi_đầu@-.2 =689@.6,-.1*1.3^tinh | Rồi một buổi chiều, ông đang kể chuyện thì đứng hình. Miệng há, tay giơ. Trên đầu ông hiện ra cái cột đỏ chót: *đầy chín mươi chín phần trăm*. ~BAT-273@8:-2
+ can | N239.nghi | {ONG} Bộ nhớ sắp đầy. Vui lòng xóa bớt *những thứ không cần thiết*.
+BBC-232 trung | ONG.nghi@-.4 BONG.nghi@.2 =687@.9,-.1*1.2^tinh | Tớ theo ông vào trong bộ nhớ. Ôi, rộng mênh mông! Bảy mươi tám năm, treo kín như ảnh phơi trên dây. Ở giữa có một cái thùng rác. *To lắm.* ~BAT-176@.3:-7
+ can | BONG.ha.noi | "Ông ơi, ông cất cả *mùi mưa năm chín mươi* ạ?" Ông bảo ừ, năm ấy mưa thơm lắm, vứt đi thì tiếc. ~BAT-207@.3:-9
+BBC-232 trung | ONG.vui@-.35 =687@.4,-.1*1.3^tinh | Ông dọn dẹp rất hăng. Số điện thoại của cái xưởng đã đóng cửa: xóa. Giá gạo năm bảy mươi lăm: xóa. Mười bốn cách buộc dép: xóa, *chỉ giữ lại hai cách*. ~BAT-044@6:-5 ~BAT-044@11:-5
+ can | ONG.vui.noi | {ONG} Nhẹ hẳn! *Đầu óc cứ như ruộng vừa gặt.*
+ can | BONG.vui.noi | "Ông giỏi quá! Còn chín mươi phần trăm rồi! *Vứt nữa đi ông!*" Tớ còn đứng cổ vũ. Tớ có biết gì đâu. ~BAT-065@5:-7
+BBC-232 trung | ONG.nghi.Gãi_đầu@-.3 BONG.vui@.45 | Dọn nhanh quá, ông không kịp nhìn kỹ nữa. Cái gì hơi mờ thì vứt. Cái gì hơi cũ thì vứt. Mà ở tuổi ông thì... *cái gì quý cũng cũ cả*. ~BAT-207@.3:-9
+BBC-014 trung | ONG.vui@-.35 BI.vui@.4 | Tối ấy, Bi trèo vào lòng ông: "Ông ơi, ông kể chuyện con chó Vện đi!" Chuyện ấy ông kể tám trăm lần rồi. Ông mở miệng ra. Ông nghĩ. *Ông ngậm miệng lại.* ~BAT-160@12:-8
+ can | ONG.nghi.noi | {ONG} Con chó Vện... *nào nhỉ?*
+ can | BI.nghi.noi | {BI} Con chó mà ông *cõng qua suối* ấy. Con chó mà ông khóc ba ngày ấy.
+ can | ONG.nguong | Ông xoa đầu Bi, cười trừ. Ông bảo để mai ông nhớ ra rồi ông kể. Đêm ấy Bi không ngủ. *Nó nằm chờ mai.* ~BAT-207@.3:-9
+BBC-018 trung | ONG.nghi@-.3 BO.nghi@.4 | Hôm sau bố đem con diều hỏng ra nhờ ông vá. Con diều này ông làm cho bố từ hồi bố sáu tuổi. Ông lật đi lật lại, khen đẹp, rồi hỏi: "*Anh mua ở đâu thế?*" ~BAT-207@.3:-9
+ can | BO.Rưng_rưng_cố_nén.noi | {BO} Dạ... *con được tặng ạ*.
+== CÀI ĐẶT GỐC
+# giai
+BBC-014 trung | BONG.nghi@-.3 =685@.55,-.05*1.4^tinh | Tớ là kỹ thuật viên cơ mà. Tớ phải sửa. Tớ lục cái hộp dụng cụ, lục mãi, thì thấy một cái nút đỏ, to như cái bánh bao. Trên nút ghi: "*Khôi phục cài đặt gốc*." ~BAT-331@11:-5
+ can | BONG.hao | Cài đặt gốc! Nghe là biết tốt rồi. Gốc nghĩa là hồi đầu. Hồi đầu thì ông chưa quên gì hết. Đúng không? *Đúng quá còn gì!* ~BAT-065@10:-5
+ can | BI.so.noi | {BI} Chị ơi, bên dưới có dòng *chữ bé bé* kìa.
+ can | BONG.hao.noi | "Chữ bé thì *không quan trọng*!" Tớ nói thế đấy. Tớ nói đúng nguyên văn như thế. ~BAT-207@.3:-9
+BBC-014 trung! | ONG.Đơ_cứng@.1 BONG.vui@-.6 *121 | Tớ bấm. Ông đứng yên. Mắt ông tắt đi như cái ti vi cũ, còn một chấm trắng nhỏ ở giữa. Rồi mất. Rồi, chậm rãi, *ông sáng lên trở lại*. ~BAT-048@.6:-2 ~BAT-273@4:-6
+ can | ONG.vui.Cúi_chào | {ONG} Chào cháu. *Cháu con nhà ai thế?*
+# buon
+ can | BONG.cuoi.noi | "Ông! Ông đùa cháu à? Cháu là Bông! *Bông Đại Tỷ* đây ông!" ~BAT-207@.3:-9
+ can | ONG.nguong.noi | {ONG} Bông à. Tên đẹp quá. Nhà cháu ở gần đây không? *Kẻo bố mẹ cháu mong.*
+ can | BONG.khoc | Tớ quay sang tìm mẹ. Mẹ đang lấy tay che miệng. Tớ bấm cái nút lần nữa. Bấm lần nữa. Cái nút đỏ *không kêu gì cả*. ~BAT-048@7:-6 ~BAT-048@9:-6
+BBC-014 trung | ONG.nghi@.0 BI.khoc@.7 ME.ha@-.7 | Ông đi quanh phòng khách, ngắm từng cái ảnh trên tường. Ông khen: "Nhà mình đông vui nhỉ." Ông chỉ vào ảnh cưới của chính ông: "*Anh này trông hiền*." ~BAT-207@.3:-9
+BBC-014 can | BONG.khoc | Lúc ấy tớ mới cúi xuống đọc dòng chữ bé. "Lưu ý: khôi phục cài đặt gốc *sẽ xóa toàn bộ dữ liệu người dùng*." ~BAT-207@.3:-9
+BBC-014 trung | BA.long@-.35 ONG.vui@.4 | Cả nhà không ai nói được câu nào. Chỉ có bà nội. Bà đi pha một ấm trà. Bà đặt cái chén xuống trước mặt ông, đúng chỗ ông hay ngồi. Rồi bà ngồi xuống bên cạnh, *hơi ngập ngừng*. ~BAT-073@8:-8
+ can | BA.long.noi | {BA} Chào ông. Tôi tên là Nga. *Tôi ngồi đây được không?*
+ can | ONG.nguong.noi | {ONG} Dạ... bà cứ tự nhiên. Trà này... *sao hợp khẩu vị tôi thế nhỉ*.
+ can | BA.long.noi | {BA} Thì tôi pha *năm mươi ba năm* rồi mà.
+# nghi 41
+BBC-021 trung Đêm_đèn_đường | BONG.khoc.Ngồi_bệt_ôm_gối@-.1 | Đêm ấy tớ trốn ra ban công. Tớ là kỹ thuật viên dở nhất trên đời. Tớ sửa ông, như sửa cái điều khiển. Đập một phát, *mất ông luôn*. ~BAT-207@.3:-9
+BBC-021 trung Đêm_đèn_đường | BONG.khoc.ngoi@-.35 ONG.nghi@.35 | Có tiếng dép lẹp xẹp. Ông ra. Ông đứng nhìn tớ một lúc, chắc đang nghĩ xem *con bé này là con nhà ai*. ~BAT-061@.3:-9
+ can | BONG.khoc.noi | "Ông vào ngủ đi ạ. Sương xuống rồi. *Ông hay ho.*" ~BAT-207@.3:-9
+ can | ONG.long.noi | {ONG} Cháu khóc à? Đừng khóc. Đợi ông tí. Ông nhớ... ông nhớ là *ông có cái này*.
+BBC-021 trung Đêm_đèn_đường | ONG.long@.35 BONG.khoc@-.35 | Tay ông thò vào túi áo gi-lê bên trái. Không cần nhìn. Ông lấy ra một cái kẹo gừng. Đúng cái túi ấy. Đúng cái kẹo ấy. *Mười năm nay, lần nào tớ khóc, ông cũng làm thế.* ~BAT-331@16:-6
+ can | ONG.nghi.noi | {ONG} Lạ nhỉ. *Cái tay ông nó tự biết*.
+ can | BONG.khoc | Tớ ngậm cái kẹo. Cay xè. Ông quên tên tớ. Ông quên cả tên ông. Mà cái tay ông *vẫn nhớ là phải thương tớ*. Thế thì ông đâu có mất! ~BAT-331@11:-5
+== BẢN SAO LƯU
+# giai 47
+BBC-017@-1.5,0,1.5 trung | BONG.hao.Cầm_bút_viết@-.2 =842@.8,-.2*1.3^tinh | Máy mất dữ liệu thì phải nạp lại từ bản sao lưu. Mà bản sao lưu của ông ở đâu? Tớ nghĩ ra rồi! *Ở trong đầu mọi người chứ đâu!* ~BAT-331@11:-4
+BBC-017@-1.5,0,1.5 trung | =688@.3,.1*1.6^tinh BONG.hao@-.45 | Tớ xin quyển sách phép ít giấy dó, đóng thành một cuốn sổ. Bìa ghi: "Sao lưu đời ông. Bảy mươi tám năm." Rồi tớ đi *gõ cửa từng nhà*. ~BAT-044@5:-5 ~BAT-032@12:-6
+ can | BONG.hao.noi | "Các bác ơi! Cháu xin một ít ông nội! *Ai còn giữ mẩu nào thì cho cháu chép lại với ạ!*" ~BAT-032@.6:-6
+BBC-028 trung | N75.vui.noi@-.4 N76.vui@.4 | Bác Ba kể: hồi hai mươi tuổi, ông bơi qua sông để xem chiếu bóng, tới nơi thì hết phim. Bác Tư cãi: không phải hết phim, mà là *ông xem nhầm mặt sau cái màn*. ~BAT-072@13:-6
+ can | N76.cuoi.noi | {TT} Ghi vào! Ghi cả đoạn ông ấy *thua tôi ba ván cờ*!
+ can | N75.gian.noi | {TT} Hai thôi! *Ghi đúng vào cháu ơi!*
+BBC-055 trung | N22.long@-.35 BONG.long@.35 | Bác bán phở kể: hồi quán mới mở, ế lắm. Ông ngày nào cũng tới ăn, còn đứng ở cửa hô to "ngon quá". Có hôm ông ăn ba bát. *Về nhà ông đau bụng.* ~BAT-207@.3:-9
+BBC-057 trung | N40.long.noi@-.35 BONG.long@.35 | Bác xe ôm kể: năm ấy bác mất cái xe. Sáng hôm sau, trước cửa có một cái xe đạp cũ, buộc mẩu giấy: "Dùng tạm." Không ký tên. *Chữ ông viết chữ T như cái cuốc, giấu sao được.* ~BAT-331@16:-7
+ can | N40.cuoi.noi | {TT} Cái xe ấy *tôi vẫn để ở nhà*. Có đi nữa đâu. Mà không nỡ bán.
+BBC-030 trung | N41.vui.noi@-.35 BONG.vui@.35 | Bác tập dưỡng sinh kể ông từng nhảy múa rất dở. Dở tới mức cả đội phải đứng cách ông ba mét. Mà hội nào ông cũng xung phong, vì *thiếu một người thì vòng tròn bị hở*. ~BAT-091@.3:-8
+BBC-198 trung | N132.long.noi@-.35 BONG.long@.35 | Bà cụ cuối ngõ kể: năm lụt, có người lội tới ngang ngực, cõng bà ra. Bà hỏi tên. Người ấy bảo: "*Cháu tiện đường thôi ạ.*" Nước ngang ngực mà tiện đường. ~BAT-207@.3:-9
+BBC-018 trung | BO.long@-.3 BONG.long@.4 | Tới lượt bố. Bố cầm con diều, kể lại cái chiều ông thức vá diều cho bố bằng tờ báo và cơm nguội. Bố kể mà *giọng bố bé lại như hồi sáu tuổi*. ~BAT-207@.3:-9
+ can | BONG.khoc.Cầm_bút_viết | Tớ viết tới mỏi tay. Tớ cứ tưởng ông nội tớ là người *ngồi xem ti vi và hay hỏi "ăn cơm chưa"*. Hóa ra có nhiều ông nội thế. ~BAT-191@.3:-8
+BBC-014 rong | ONG.nghi@-.1 BONG.vui@-.8 BI.vui@.6 BO.vui@1.2 ME.vui@-1.4 | Tối, cả nhà ngồi quanh ông. Tớ mở sổ, đọc từ trang đầu: "Năm bốn mươi tám, có một thằng bé khóc to nhất làng." Ông nghiêng đầu, nghe như *nghe chuyện của ai*. ~BAT-044@5:-6
+BBC-014 trung | &244(0>1)@0,-.2 | Đọc hết một trang thì trên đầu ông bật ra một khung hình nhỏ. Có cái sân, có con chó Vện. Rồi thêm một khung nữa. Rồi một khung nữa. *Năm phần trăm. Mười phần trăm.* ~BAT-331@4:-5 ~BAT-046@9:-7
+BBC-249 rong | ONG.vui@0 *122 | Đọc tới con diều, ông bật cười. Đọc tới chuyện bơi qua sông, ông cãi luôn: "Không phải hết phim! Là *ông chọn chỗ ấy cho thoáng*!" ~BAT-072@13:-6
+ can | BI.vui.noi | {BI} Ông cãi rồi! *Ông cãi là ông sắp khỏi rồi!*
+BBC-232 trung | ONG.vui@-.3 BONG.vui@.4 | Trong bộ nhớ của ông, đèn sáng lên từng dãy. Ảnh nào cũng về đúng móc cũ. Có cái ảnh còn được treo tới ba bản, mỗi người kể *một kiểu khác nhau*. ~BAT-331@.6:-5
+ can | ONG.cuoi.noi | {ONG} Bản của thằng Tư kể sai bét. Nhưng mà *vui, để lại*.
+BBC-014 trung | N239.nghi@0 =684@.9,-.2*1.1^tinh | Chín mươi phần trăm. Chín mươi lăm. Chín mươi chín. Rồi nó đứng lại. Hết sổ rồi. Cả phố kể hết rồi. Vẫn còn thiếu *đúng một phần trăm*. ~BAT-160@6:-6
+ can | BONG.so.noi | "Thiếu cái gì nhỉ? Còn ai chưa kể?" Cả nhà quay sang nhìn. Trong góc, bà nội *đang đỏ mặt*. ~BAT-207@.3:-9
+BBC-014 trung | BA.nguong@-.3 ONG.nghi@.3 | Có một tệp chỉ mình bà giữ. Bà bảo cả nhà quay mặt đi. Bà ghé vào tai ông, nói rất nhỏ. Tớ chỉ nghe được mấy chữ: "...*mưa*... *cái áo tơi*... *ông run quá, tôi phải gật hộ*..." ~BAT-207@.3:-9
+BBC-014 trung | ONG.long@.2 BA.long@-.35 | "Tinh." *Một trăm phần trăm.* ~BAT-272@.4:-3 +.8s
+ can | ONG.long.noi | {ONG} Nga. *Áo hôm ấy tôi mượn của thằng Ba đấy.* Tôi chưa kịp trả nó.
+# ket
+BBC-014 rong! | ONG.vui@0 BONG.khoc.Chạy@-.5 BI.cuoi.Chạy@.6 BO.cuoi@1.3 ME.long@-1.3 | Rồi ông ngẩng lên, nhìn tớ. Nhìn cái áo kỹ thuật viên của tớ. Mắt ông nheo lại, y như trước. ~BAT-331@.6:-4
+ can | ONG.cuoi.noi | {ONG} Bông Đại Tỷ! Nửa đêm nửa hôm, mặc cái gì thế kia? *Ăn cơm chưa?*
+ can | BONG.khoc.noi | "Cháu ăn rồi! Cháu chưa ăn! Cháu... *cháu ăn lại ạ*!" Tớ ôm ông chặt tới mức cái thanh trên đầu ông *kêu tít tít*. ~BAT-073@12:-8
+ can | ONG.cuoi.noi | {ONG} Nào, nới tay ra. *Ông có mất đi đâu đâu.*
+BBC-018 trung | ONG.vui@-.3 BO.long@.4 | Sáng hôm sau, ông cầm con diều cũ, vá lại chỗ rách. Bằng tờ báo, bằng cơm nguội. Bố ngồi xem, y như ngày xưa. Ông hỏi: "Con diều này, *ông làm cho con năm con sáu tuổi, nhỉ*?" ~BAT-222@.3:-8
+BBC-233 trung | ONG.nghi@-.2 =686@.6,-.1*1.3^tinh | Hai giờ sáng. "Tinh." Lại có bản mới. Bảy tám chấm chín. Nhanh hơn, nhẹ hơn, trẻ ra ba tuổi. Ông đeo kính vào, đọc kỹ. *Đọc cả dòng chữ bé.* ~BAT-049@2:-4
+ can | ONG.vui.noi | {ONG} Thôi. Bản này *chưa có tên các cháu*. Để ông chạy bản cũ.
+ can | ONG.cuoi | Ông bấm vào cái nút "Để sau". Hóa ra trước giờ cái nút ấy vẫn có. Nó nằm ở góc. *Bằng chữ bé.* ~BAT-048@3:-4
+BBC-014 rong> | ONG.vui.noi@0 BI.vui.ngoi@-.7 BONG:063.vui.ngoi@.6 BO.vui@1.3 | Từ đấy, tối nào nhà tớ cũng sao lưu. Ông kể chuyện con chó Vện, lần thứ tám trăm linh một. Ngày xưa nghe tới lần thứ mười là tớ *ngáp*. ~BAT-222@.3:-8
+ can | BONG:063.long | Giờ thì tớ thuộc rồi, mà tớ vẫn xin ông kể nữa. Mỗi lần ông kể lại một câu chuyện, là ông *chép thêm một bản, gửi sang cho mình giữ*. ~BAT-331@14:-6
+BBC-018 can | BONG:063.long.noi | Tớ học được một điều. Người mình thương thì không cần bản mới nhất. Phiên bản tốt nhất là *phiên bản có nhau*. ~BAT-331@11:-6
+# lat
+BBC-233 trung | BA.Ngủ_gật@0 | Hai giờ sáng hôm sau nữa. Cả nhà ngủ say. Ông ngáy khò khò, bản cũ. Rồi trong phòng có một tiếng "tinh". *Không phải từ phía ông.* ~BAT-205@.3:-7 ~BAT-049@10:-2
+ trung! | BA.hao@-.3 ONG.ha@.5 | {BA} Đã cài đặt xong. Bà Nội, phiên bản hai chấm không. Tính năng mới: *nhớ hết*.
+ can | BA.hao.noi | {BA} Ông nó dậy đi. Ngày mười hai tháng ba năm bảy mươi mốt, ông vay tôi *một cái kẹo kéo*.
+# chao
+BBC-014 can | BONG:063.cuoi.nghieng | Nếu ông bà bạn có bản cập nhật đêm nay, bạn muốn *thêm tính năng gì*? Hay là... giữ nguyên? Kể tớ nghe với!
+ trung | BONG:063.cuoi.vay@-.3 | [[ket:XEM TIẾP PHIM NÀY NHA!]] Đăng ký cho Bông nhé, rồi chạy sang *hỏi chuyện ông bà* đi. Bông chào bạn! +7s
