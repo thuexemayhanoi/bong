@@ -274,4 +274,4 @@ Mỗi thư mục `dai-xxx/` cũng có kịch bản, phụ đề, ảnh bìa, SEO
 | [107](dai-107/) | Bùa Chăm Học Dán Nhầm Mướp · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
 | [108](dai-108/) | Biến Được Mà Không Biết Biến Lại · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
 | [109](dai-109/) | Phù Thủy Ác Thi Trượt Môn Ác · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
-| [110](dai-110/) | Giấy Báo Học Phép Gửi Nhầm Cho Bố · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
+| [110](dai-110/) | Giấy Báo Học Phép Gửi Nhầm Cho Bố · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:06 | ✓ |
