@@ -215,11 +215,14 @@ Mỗi thư mục `dai-xxx/` cũng có kịch bản, phụ đề, ảnh bìa, SEO
 
 | Phim | Tiêu đề | Dài | Dựng xong |
 |---|---|---|---|
+| [51](dai-051/) | Nếu Đồ Đạc Trong Nhà Đòi Tiền Thuê? · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
 | [52](dai-052/) | Lời Dặn Của Mẹ Thành Định Luật · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:07 | ✓ |
 | [53](dai-053/) | Bi Chưa Duyệt Thì Trứng Không Chín · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:43 | ✓ |
 | [54](dai-054/) | Gác Xép Chứa 3.000 Ngày Chủ Nhật Chưa Dùng · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:06 | ✓ |
 | [55](dai-055/) | Bóng Mười Ba Tuổi Của Cả Nhà · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:11 | ✓ |
 | [56](dai-056/) | Thầy Giáo Bị 3 Điểm: Đề Kiểm Tra Chấm Người Ra Đề · Hoạt Hình 3D Bông Đại Tỷ | 10:08 | ✓ |
+| [57](dai-057/) | Nếu Cả Ngày Chỉ Được Nói Câu Hỏi? · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
+| [58](dai-058/) | Nếu Cả Phố Phải Đi Học Lại? · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
 | [59](dai-059/) | Học Sinh Ngoan Nhất Trường Bị Phạt · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:23 | ✓ |
 | [60](dai-060/) | Phiếu Bé Ngoan Bỗng Thành Tiền · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:34 | ✓ |
 | [61](dai-061/) | Cả Ngõ Đổi Nhà Lúc Chín Giờ Tối · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:06 | ✓ |
@@ -244,4 +247,10 @@ Mỗi thư mục `dai-xxx/` cũng có kịch bản, phụ đề, ảnh bìa, SEO
 | [87](dai-087/) | Nếu Tiếng Nói Đi Chậm Như Người Đi Bộ? · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:32 | ✓ |
 | [88](dai-088/) | Nếu Mỗi Lời Hứa Hão Đẩy Mặt Trăng Lùi Xa · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:16 | ✓ |
 | [89](dai-089/) | Nếu Sao Thổ Thả Được Vào Bồn Tắm? · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:29 | ✓ |
+| [90](dai-090/) | Nếu Một Thìa Đường Nặng Một Tỷ Tấn? · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:45 | ✓ |
+| [91](dai-091/) | Nếu Cả Nhà Sống Theo Giờ Sao Hỏa? · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
+| [92](dai-092/) | Nếu Giọt Nước Chỉ Ở Trên Trời Chín Ngày? · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
+| [96](dai-096/) | Nếu Khách Sao Xa Xuống Ăn Cỗ Làng? · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
 | [97](dai-097/) | Thư Hỏi Ý Kiến Từ Chính Mình Năm 2046 · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:15 | ✓ |
+| [98](dai-098/) | Nếu Phố Nhà Mình Thành Hiện Vật Bảo Tàng? · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
+| [100](dai-100/) | Nếu Kể Gì Thì Xảy Ra Nấy? · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
