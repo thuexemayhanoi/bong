@@ -1,0 +1,160 @@
+tap: 1104
+khung: ngang
+phim: 104
+ten: Kẹo phép bay từ túi Bi
+nhom: Phép thuật ngõ nhỏ
+do: BONG=192
+bia: KẸO/CỦA AI?
+bia_kieu: vat
+bia_lech: -.19
+bia_gan: 1.02,.6,.6
+bia_canh: 1
+bia_luc: .4
+tieude: Kẹo Phép Bay Từ Túi Bi | Phim Hoạt Hình 3D Bông Đại Tỷ
+mota: Bông hô "Ra kẹo!", kẹo ra thật, còn túi áo Bi thì xẹp lép. Hóa ra phép không tạo ra cái gì cả, nó chỉ dời từ người khác tới. Cái ô của bác tổ trưởng, điểm mười của Duy, nắng của phố bên, rồi tới cả giấc ngủ của bố. Tới khi Bông ước một ngày thật vui, cả phố bỗng hết vui. Chuyện thật: năm 1789, nhà hóa học Lavoisier viết rằng trong các phản ứng, không có gì tự sinh ra, lượng vật chất trước và sau bằng nhau.
+tukhoa: kẹo phép, phép thuật Việt Nam, cho và nhận, chia sẻ, chị em, Lavoisier, bảo toàn khối lượng, hài hước, phim hoạt hình 3D
+ghim: Có món nào bạn được cho mà nhớ mãi không? Hôm nay bạn cho lại ai cái gì nào? 🍬
+# mo
+BBC-016 rong | BONG.hao@-.35 =864@.45,.0*1.3^tinh *164@.45,-.5 | Tớ mới học được phép triệu hồi. Tớ xòe tay, tớ hô: "Ra kẹo!" *Bụp!* Một nắm kẹo rơi đúng vào tay tớ. Dâu có, cam có, bạc hà cũng có. *Tớ ăn liền ba viên, chưa kịp nghĩ gì.* ~BAT-331@6:-4 ~BAT-338@7:-5
+BBC-017 trung! | BI.ha@-.2 N347.meu@-.85,.2*.9 | Cùng lúc ấy, ở phòng bên, túi áo của Bi kêu *xẹp* một cái. Bi thò tay vào túi. Tay Bi thò ra ở đầu bên kia. Bi đứng im một lúc. Rồi Bi hét lên. ~BAT-339@3:-2 !!XẸP LÉP!
+ can | BI.khoc.noi | {BI} Mẹ ơi! *Kẹo của con nó đi đâu rồi!*
+BBC-017 trung | ME.nghi@.0 BI.meu@-.5 N347.meu@-.95,.2*.7 | Mẹ chạy vào. Mẹ lật cái túi áo ra xem. Cái túi áo cũng ngơ ngác. Nó tên là Túi, nó làm túi bốn năm nay, nó giữ của rất kỹ. *Nó thề là nó không hề há miệng.* ~BAT-222@.3:-9
+BBC-016 trung | BONG.nghi@0 | Tớ nhìn nắm kẹo. Tớ nghe tiếng Bi khóc. Tớ nhìn nắm kẹo lần nữa. *Tớ nhai chậm lại.* ~BAT-207@.3:-7
+==! KẸO PHÉP BAY TỪ TÚI BI
+# vd
+BBC-323 trung | N340.nghi@.35*1.1 BONG.nguong@-.4 | [[tuong:Nếu phép không tạo ra gì, chỉ dời từ người khác tới]] Tớ chạy đi hỏi Cụ Cóc: "Cụ ơi, sao cháu hô ra kẹo mà em cháu mất kẹo ạ?" Cụ gỡ kính ra lau. Cụ bảo: "Thế cháu tưởng *kẹo nó mọc ở trong không khí* à?" ~BAT-332@11:-6
+ can | N340.nghi.noi | {COC} Phép không đẻ ra cái gì cả. *Nó chỉ đi lấy hộ.*
+ can | BONG.ha.noi | "Lấy hộ... *lấy của ai* ạ?"
+ can | N340.nghi.noi | {COC} Câu ấy đáng ra phải hỏi *trước khi hô*.
+ can | BONG.nguong.noi | "Dạ... cháu *hỏi hơi muộn* ạ."
+BBC-016 trung | DUY.vui.noi@.35 | [[so:Năm 1789/Lavoisier viết: không có gì tự sinh ra/Nguồn: Traité élémentaire de chimie]] Duy bảo chuyện này nhà khoa học biết lâu rồi. Năm một nghìn bảy trăm tám mươi chín, ông Lavoisier viết trong sách: không có gì tự sinh ra cả. *Đốt cái gì, trộn cái gì, cân lại vẫn từng ấy.* ~BAT-087@.4:-7
+ can | TEO.nghi.noi | {TEO} Thế tớ ăn xong mà tớ nặng lên, *thì cái gì nhẹ đi*?
+ can | DUY.nghi.noi | {DUY} *Nồi cơm nhà cậu.*
+ can | BONG.vui.noi | "Thế bé như *cái ô* thì chắc không sao đâu nhỉ?"
+BBC-018 trung | BONG.nghi@-.4 =865@.5,.0*1.0^tinh | [[luat:Phép không tạo ra, chỉ dời đi/Thêm ở đây thì bớt ở kia/Cho đi trước thì phép chạy ngược]] Đây là cái cân cho và nhận. Bên này lên thì bên kia xuống. Tớ học thuộc. *Rồi tớ bảo: thôi, tớ chỉ lấy những thứ bé tí ti thôi mà.* ~BAT-087@.4:-7
+== ĐỒ NÀY CỦA AI
+# rac 36
+BBC-057 rong toi=.25 | BONG.vui@-.35 =49@-.05,-.1*1.0^tinh *078@0,-.5 | Chiều hôm ấy trời mưa. Tớ đứng ở hiên, tớ hô: "Ra ô!" *Bụp!* Một cái ô đỏ hiện ra, còn đang bật sẵn. Tay cầm vẫn ấm. *Lại còn thơm mùi dầu gió.* ~BAT-338@4:-4
+ can | BONG.vui.noi | "Ô có sẵn dầu gió luôn! *Phép chu đáo ghê!*"
+BBC-057 trung! toi=.25 | N117.ha@.0 *078@0,-.5 | Cách đó hai phố, bác tổ trưởng đang đi dưới mưa. Tay bác giơ lên trời, nắm chặt. Trong tay không có gì cả. *Bác đi thêm mười bước mới ngước lên nhìn.* ~BAT-207@.3:-7
+ can | N117.nghi.noi | {TT} Ơ hay. *Ô ơi?*
+ can | BONG.nghi.noi | "Lạ nhỉ, ô này có khắc chữ. *Của tổ trưởng, cấm mượn.*"
+BBC-057 trung toi=.25 | N117.meu@-.35 N30.nghi@.35 *078@0,-.5 | Chú giao hàng đi ngang, chú hỏi: "Bác tắm mưa ạ?" Bác tổ trưởng vẫn giơ tay. Bác bảo: "Tôi đang cầm ô." Chú giao hàng nhìn lên. *Chú gật đầu, chú đứng nép vào dưới cái ô không có.* ~BAT-222@.3:-9
+BBC-027 trung | N23.vui@.0 | Tớ hô: "Ra bánh!" Bánh ra, nóng hôi hổi. Ở tiệm bánh, chú làm bánh mở lò. Mẻ hai mươi cái, còn mười chín. Chú đóng lò. Chú mở ra lại. Mười tám. *Chú đóng lại, chú không dám mở nữa.* ~BAT-338@.4:-5 ~BAT-338@7:-6
+ can | N23.ha.noi | {BO} Cái lò này nó *ăn vụng*!
+BBC-017 trung | BI.nghi@-.2 N347.nghi@-.85,.2*.9 | Bi thì ngồi canh túi. Bi cài kim băng, Bi dán băng dính, Bi buộc thêm hai cái dây giày. Bi áp tai vào túi nghe. *Túi thì thầm: "Có người vừa đi qua, mà em không thấy tay."* ~BAT-207@.3:-7
+BBC-016 trung | TEO.hao@.35 BONG.vui@-.35 | Tèo tới, Tèo đòi học hô. Tèo hô: "Ra trứng rán!" Trứng ra, lòng đào, có cả hành. Tèo ăn ngon lành. Tối về nhà, mẹ Tèo dọn cơm. *Mẹ Tèo bảo: "Lạ thật, mẹ vừa rán quả trứng cho con mà."* ~BAT-338@5:-5
+ can | TEO.nguong.noi | {TEO} Tức là tớ *ăn trộm của tớ* à?
+BBC-001 trung | BONG.vui@-.35 DUY.ha@.35 | Hôm sau trả bài kiểm tra. Tớ lẩm nhẩm: "Ra điểm mười." Con số bốn trên bài tớ nhòe đi, rồi thành số mười, đỏ chót. Tớ quay sang. *Trên bài của Duy, chỗ con số mười, giờ chỉ còn một vệt mực ướt.* ~BAT-338@5:-5
+ can | DUY.ha.noi | {DUY} Thầy ơi, em được... *em được cái chỗ trống* ạ?
+ can | THAY.nghi.noi | {CT} Lạ nhỉ. Thầy nhớ là *thầy có cho*.
+ can | BONG.vui.noi | "Thấy chưa! Tớ học tốt lên *trong đúng một giây*!"
+BBC-019 trung | ONG.vui@.35 BA.nghi@-.35 | Ông nội biết chuyện, ông cũng thử. Ông hô: "Ra kính!" *Bụp*, một cái kính trên tay ông. Bà nội ở bên cạnh bỗng nheo mắt. Bà hô: "Ra kính!" *Hai ông bà hô qua hô lại tới tối, vẫn chỉ có một cái kính.* ~BAT-338@4:-5 ~BAT-338@8:-6 ~BAT-338@11:-7
+ can | BA.vui.noi | {BA} Ông đọc báo đi, *tôi khâu xong thì tôi hô*.
+BBC-014 trung | %1.hao@.35*1.4 BI.nghi@-.4 | Con Mướp không biết nói, nó chỉ meo một tiếng thật dài. *Bụp*, một con cá khô. Hàng xóm có con mèo vàng, con mèo vàng nhìn cái đĩa trống. *Nó cũng meo một tiếng.* Từ đấy con cá khô bay qua bay lại hàng rào. ~BAT-215@3:-6 ~BAT-338@5:-6
+ can | BI.vui.noi | {BI} Hai con *đang chơi bóng chuyền* kìa chị!
+BBC-015 trung | BO.hao@.35 ME.nghi@-.35 | Bố thì hô: "Ra tiền lẻ!" Một xấp tiền lẻ hiện ra thật. Bố cười. Mẹ mở ví. *Mẹ không cười.* ~BAT-338@.4:-5 ~BAT-339@6:-4
+ can | ME.nghi.noi | {ME} Anh ơi. Tiền đi chợ *vừa đi đâu* ấy nhỉ?
+ can | BO.nguong.noi | {BO} Nó... *nó ra đây hóng gió* em ạ.
+== CẢ PHỐ CÙNG HÔ
+# rac 38
+BBC-018 trung | COM.vui@.35 BONG.vui@-.35 | Cốm bảo tớ cho Cốm hô thử một lần thôi. Cốm nhắm mắt: "Ra một bộ váy công chúa!" Váy ra lấp lánh. Ở rạp hát đầu phố, vở kịch đang diễn. *Công chúa bỗng dưng mặc đồ ngủ, mà vẫn phải hát tiếp.* ~BAT-338@5:-5
+ can | COM.nguong.noi | {COM} Cả rạp vỗ tay *to hơn mọi hôm* cơ mà.
+BBC-057 rong | N22.vui@-.4 N105.vui@.35 | Tớ định giữ kín. Mà chuyện kẹo thì làm sao mà kín được. Hai ngày sau cả phố đều biết hô. Bác bán phở hô ra hành. Bà bán chè hô ra đá. *Hành ấy là của bà bán chè, còn đá là của bác bán phở.* ~BAT-338@3:-5 ~BAT-338@6:-5
+ can | N22.nghi.noi | {BO} Chè nhà bà sao *có mùi hành* thế?
+ can | N105.nghi.noi | {CO} Phở nhà ông sao *lạnh ngắt* thế?
+ can | BONG.nguong.noi | "Hay là hai bác... *đổi bát cho nhanh* ạ?"
+BBC-057 trung | N40.ha@-.35 N43.vui@.35 | Buồn cười nhất là cái ghế nhựa đỏ. Sáng nó ở quán trà đá. Chú xe ôm hô, nó sang nhà chú. Anh thanh niên hô, nó sang nhà anh. Một ngày nó đi qua mười một nhà. *Tối đến, cái ghế ngồi xuống nghỉ.* ~BAT-338@4:-6 ~BAT-338@7:-6 ~BAT-338@9:-6
+ can | N40.gian.noi | {TT} Tôi vừa ngồi xuống! *Tôi còn chưa chạm vào nó!*
+BBC-174 trung | N171.vui.noi@0 | {CO} Kính thưa quý vị, phố ta hôm nay giàu lên gấp đôi. Ai cũng có thêm đồ mới. Ai cũng mất đồ cũ. *Chúng tôi vẫn đang tính xem ai lãi.* Ơ, micro của tôi đâu?
+BBC-001 trung | THAY.nghi@-.35 N175.vui@.4 | Lớp tớ còn khổ hơn. Một đứa hô ra bút chì, thì một đứa mất bút chì. Đứa mất lại hô, đứa bên cạnh lại mất. Cây bút chì ấy đi hết ba mươi bạn trong một tiết toán. *Cuối giờ, nó ngắn còn hai đốt tay.* ~BAT-338@4:-7 ~BAT-338@7:-7
+ can | THAY.nghi.noi | {CT} Các em hô *bé thôi*. Phấn của thầy vừa bay mất rồi.
+BBC-070 trung | N72.hao@.35 BO.nghi@-.4 | Ở cơ quan, sếp hô ra ý tưởng. Ý tưởng hay lắm. Sếp đọc to cho cả phòng nghe. Bố ngồi dưới, bố nghe quen quen. *Bố nhìn vào sổ, trang ấy trắng tinh.* ~BAT-338@.4:-6
+ can | N72.hao.noi | {CT} Tôi nghĩ mãi *đêm qua mới ra* đấy!
+ can | BO.nghi.noi | {BO} Dạ. *Em cũng nghĩ thế ạ.*
+BBC-057 trung | N51.nghi@-.35 N117.nghi@.35 | Bác thợ điện được gọi tới sửa phố. Bác hỏi hỏng cái gì. Bác tổ trưởng bảo: "Hỏng chữ của." Bác thợ điện mở hộp đồ nghề. *Trong hộp có một con vịt nhựa và ba cái thìa. Bác đóng hộp lại.* ~BAT-222@.3:-9
+ can | N51.nghi.noi | {TT} Cái này thì *chắc phải thay cả phố*.
+BBC-019 trung | BA.nghi@-.35 ONG.vui@.35 | Bà nội thì hô ra hai mươi tuổi. Bà hô thử cho vui thôi. Phép nghĩ mãi, phép đi hỏi khắp phố. *Không ai chịu nhường.* Phép quay về, phép đưa bà một tờ giấy hẹn. ~BAT-191@9:-7
+ can | ONG.vui.noi | {ONG} Thôi khỏi. *Tôi thấy bà vẫn hai mươi đấy chứ.* À, tôi chưa đeo kính.
+BBC-332 rong | BONG.vui@-.3 =867@.25,.4*1.0^tinh | Trời vẫn âm u. Tớ muốn phơi áo. Tớ hô: "Ra nắng!" Nắng ra vàng rực, đúng một mảng, đúng phố tớ. *Ở phố bên, trời đang trưa bỗng tối sầm như ai tắt đèn.* ~BAT-338@5:-4 ~BAT-333@9:-8
+ can | BONG.vui.noi | "Khô nhanh thật! *Áo tớ còn thơm mùi nắng luôn!*"
+BBC-332 trung | N348.nghi@.2 BONG.ha@-.65 | Người phố bên kéo sang, đứng thành một hàng, mây đen đậu trên đầu. Tay cầm quần áo ướt. Họ không mắng. Họ chỉ đứng ở vạch nắng, *rồi thò mỗi một ngón chân sang cho ấm*. ~BAT-207@.3:-7
+ can | BONG.nguong.noi | "Dạ... mấy cô chú *đứng vào đây một tí* cho ấm ạ?"
+ can | N348.nghi.noi | {CO} Cảm ơn cháu. Bên cô đang phơi thóc. *Thóc nó tưởng tối rồi, nó đi ngủ.*
+BBC-014 rong toi=.5 | BO.ha@-.1 =868@.6,.1*1.0^tinh | Đêm ấy tớ khó ngủ. Tớ hô nho nhỏ: "Ra buồn ngủ." Mắt tớ díp lại ngay. Ngoài phòng khách, bố đang ngáy bỗng *im bặt. Bố ngồi bật dậy, mắt mở to như hai cái đĩa.* ~BAT-338@7:-6 !!TỈNH NHƯ SÁO!
+ can | BO.ha.noi | {BO} Ba giờ sáng rồi mà bố *tỉnh như con sáo* thế này?
+ can | ME.Ngái_ngủ.noi | {ME} Tỉnh thì anh... *anh dậy lau cái tủ lạnh đi*.
+# vd
+BBC-014 trung | BO.nghi@.0 | Sáng ra, bố đã lau xong tủ lạnh, xếp xong giá sách, sửa xong vòi nước, gọi điện xong cho ba người bạn. Bốn giờ sáng. *Ba người bạn không còn là bạn nữa.* ~BAT-222@.3:-9
+BBC-016 trung | DUY.nghi.noi@.35 =866@-.3,.2*.9^tinh | Duy lập một quyển sổ, tên là Sổ Tìm Chủ Cũ. Món nào cũng phải có hai dòng: ai đang cầm, và ai vừa mất. Duy ghi được ba trăm món. *Dòng "ai đang cầm" thì tên tớ đứng đầu.* ~BAT-087@.4:-7
+ can | DUY.nghi.noi | {DUY} Kể cả *điểm mười của tớ*, dòng thứ tư.
+ can | BONG.nguong.noi | "Tớ... tớ *định trả* mà."
+== MỘT NGÀY THẬT VUI
+# rac 41
+ can | COM.nghi.noi | {COM} Dòng thứ chín. *Cái nơ hồng của tớ.* Cậu hô nó hôm thứ tư.
+ can | BONG.ha.noi | "Ơ, thế mà tớ tưởng *tủ nhà tớ tự có*!"
+BBC-016 trung | BONG.nghi@0 | Tớ không hô ra đồ nữa. Hô ra đồ thì có người mất. Tớ nghĩ ra rồi. Tớ sẽ xin một thứ mà không ai cầm trên tay cả. *Một ngày thật vui, cho riêng tớ.* Nơ tớ lóe lên, mà lóe hơi run. ~BAT-331@14:-5
+ can | MIT.nghi.noi | {MIT} Thế vui thì *cậu dời ở đâu ra*?
+ can | BONG.hao.noi | "Vui thì của chung! *Chắc nó nhiều lắm!*"
+BBC-057 rong! | BONG.vui.Nhảy@0 *134@0,-.6 | *Bụp!* Sáng ra tớ vui kinh khủng. Tớ cười từ trong chăn cười ra. Tớ nhìn cái dép, tớ cười. Tớ nhìn cái cột điện, tớ cười lăn. *Tớ chưa bao giờ vui thế, vui đau cả bụng.* ~BAT-338@.2:-3 !!VUI QUÁ!
+ can | BONG.vui.noi | "Để tớ kể cho cả phố nghe! *Cả phố chắc cười lăn!*"
+BBC-015 trung | BONG.vui@-.35 =864@.4,.1*.9^tinh | Tớ ăn sáng, cái bánh bao cũng buồn cười. Tớ đánh răng, bọt cũng buồn cười. Tớ vấp vào cái ghế, đau điếng, *mà tớ vẫn cười, cười chảy cả nước mắt*. ~BAT-222@.3:-9
+ can | BONG.vui.noi | "Ha ha! Cái cột điện! *Nó đứng thẳng kìa!*"
+BBC-333 rong xam=.35 | BONG.vui@0 | Mà ra tới phố thì lạ lắm. Phố xám ngắt. Người ta đi qua nhau, mặt phẳng lì. Bác bán phở không rao. Bà bán chè không mời. *Bọn trẻ con đứng giữa sân, cầm quả bóng, không nhớ để làm gì.* ~BAT-207@.3:-5
+BBC-333 trung xam=.35 | N40.nghi@-.35 N43.nghi@.35 | Chú xe ôm chở khách tới nơi, khách trả tiền, chú nhận. Hai người nhìn nhau. Bình thường chỗ ấy có một câu đùa. *Hai người cùng đứng đợi câu đùa, mà nó không tới.* ~BAT-207@.3:-6
+ can | N40.nghi.noi | {TT} Hôm nay... *hôm nay là thứ mấy ấy nhỉ*.
+BBC-333 trung xam=.35 | TEO.nghi@.35 BONG.vui@-.35 | Tớ chạy lại Tèo. Tớ kể chuyện con vịt đi dép, chuyện Tèo thích nhất. Tớ cười ngặt nghẽo. Tèo nhìn tớ. *Tèo gật đầu một cái, rất lịch sự.* ~BAT-222@.3:-9
+ can | TEO.nghi.noi | {TEO} Ừ. Con vịt. *Hợp lý.*
+ can | BONG.ha.noi | "Tèo ơi! *Cậu không buồn cười à?*"
+BBC-333 trung xam=.35 | COM.nghi@-.35 DUY.nghi@.35 | Cốm soi gương, Cốm không khen mình xinh. Duy được trả lại điểm mười, Duy bảo: "Cảm ơn." Con Mướp nhìn thấy cá, nó ngồi yên. *Thầy Nghiêm thì vẫn thế, nên không ai biết thầy có mất gì không.* ~BAT-207@.3:-7
+BBC-019 trung xam=.35 | ONG.nghi@.35 BA.nghi@-.35 | Ông bà nội ngồi hai đầu bàn. Mọi hôm giờ này là ông trêu bà, bà mắng ông, rồi hai ông bà cùng cười. Hôm nay ông bảo: "Bà già rồi." *Bà bảo: "Ừ, đúng."* ~BAT-103@.3:-8
+BBC-014 trung xam=.35 | BI.nghi@.35 BONG.vui@-.35 | Tớ chạy về nhà. Tớ bế Bi lên quay vòng vòng, trò này Bi cười to nhất nhà. Tớ quay ba vòng. *Bi hỏi: "Chị xong chưa ạ?"* ~BAT-207@.3:-6
+# buon
+ can | BI.nghi.noi | {BI} Chị vui thì chị cứ vui đi ạ. *Con đứng đây.*
+BBC-016 trung toi=.3 xam=.35 | BONG:063.vui@0 | Tớ vẫn vui. Phép mà, nó không tắt được. Miệng tớ cứ cười. Nhưng mà cười một mình lâu thì nó lạ lắm. *Giống như cả nhà đi vắng, mà ti vi vẫn bật.* ~BAT-103@.3:-9
+ can | BONG:063.vui.noi | "Tớ đang vui. Tớ vui mà. *Có ai ở đấy không?*"
+BBC-016 trung toi=.3 xam=.35 | BONG:063.nguong@-.3 =864@.45,.1*1.1^tinh | Trong túi tớ còn đúng một viên kẹo hôm nọ. Dưới giấy gói có dán một mẩu giấy bé tí, chữ của Bi nắn nót. *"Để dành cho chị Bông."* ~BAT-207@.3:-6
+ can | BONG:063.khoc.noi | "Tức là... tớ hô làm gì. *Nó vốn là của tớ rồi.*"
+== CHO TRƯỚC ĐI
+# nguy 47
+BBC-333 rong! xam=.4 | N117.nghi@-.45 N22.nghi@.1 N105.nghi@.6 | *Cạch. Cạch. Cạch.* Chiều hôm ấy các hàng quán đóng cửa dần. Không phải vì ế. Vì không ai thấy có gì đáng để mở. Bác tổ trưởng cất cái loa vào hộp. *Mà bác thì chưa bao giờ cất loa.* ~BAT-337@.2:-4
+ can | N117.nghi.noi | {TT} Thôi. *Có gì mà nhắc.*
+BBC-323 trung! toi=.2 | N340.nghi@.35*1.1 BONG:063.meu@-.4 | Tớ chạy tới Cụ Cóc. Tớ vừa cười vừa khóc, nhìn kỳ lắm. "Cụ ơi, cháu trả lại! Cháu không cần vui nữa!" Cụ lắc đầu. "Trả thì cháu hết vui. *Mà phố thì có tự vui lại đâu.*" ~BAT-332@11:-5
+ can | N340.nghi.noi | {COC} Dòng thứ ba ấy. *Cho đi trước.* Đừng đợi có thừa mới cho.
+ can | BONG:063.nghi.noi | "Nhưng mà cháu có *mỗi một viên kẹo*."
+# giai 47
+ can | N340.vui.noi | {COC} Một viên. *Ai chỉ có một viên mà cho, thì viên ấy nặng nhất cái cân.*
+BBC-333 trung xam=.4 | BONG:063.nghi@0 | Tớ đi về qua cả dãy phố xám. Tớ nắm chặt viên kẹo. Miệng tớ vẫn đang cười vì phép, mà nước mắt tớ cứ rơi. *Tớ chưa biết là hai cái ấy làm cùng một lúc được.* ~BAT-103@.3:-9
+BBC-333 trung xam=.35 | BONG:063.nguong@-.35 BI.nghi@.35 =864@.0,.3*.8^tinh | Tớ về tìm Bi. Tớ đưa viên kẹo cuối cùng cho Bi, bằng hai tay. Tớ bảo: "Chị trả em. Chị xin lỗi." Bi cầm viên kẹo. Bi nhìn nó rất lâu. *Rồi Bi cắn một nửa, Bi đưa tớ một nửa.* ~BAT-207@.3:-7
+ can | BI.vui.noi | {BI} Kẹo này hai người ăn. *Con ghi rồi mà.*
+ can | BONG:063.khoc.noi | "Nhưng chị *lấy của em* mà."
+ can | BI.vui.noi | {BI} Thì chị trả rồi. *Giờ là em cho.* Khác nhau mà.
+BBC-333 trung! | BI.vui@.35 BONG:063.vui@-.35 *134@0,-.5 | *Ting!* Ở chỗ hai đứa ngồi, cục gạch dưới chân bỗng có màu. Màu đỏ. Rồi cái ghế bên cạnh xanh lên. Miệng Bi hé ra một tí. *Rồi Bi cười, dính cả kẹo ở răng.* ~BAT-331@.2:-3 !!CÓ MÀU RỒI!
+ can | BONG:063.vui.noi | "Bi ơi! *Bi vừa cười à?* Cười lại chị xem nào!"
+ can | BI.cuoi.noi | {BI} Tại *răng chị xanh lè* kìa!
+ can | BONG:063.vui.noi | "Khoan! Tớ biết cách rồi! *Bi ơi, chạy với chị!*"
+BBC-334 rong | &308(0>1)@0,-.2 | Tớ kéo Bi chạy khắp phố. Tớ trả ô cho bác tổ trưởng. Bác ngạc nhiên quá, bác cho Tèo quả cam. Tèo cho bà bán chè một bó hoa hái ven đường. Bà múc cho chú làm bánh bát chè. *Đồ chạy vòng quanh, chạy tới đâu phố có màu tới đấy.* ~BAT-338@5:-7 ~BAT-335@10:-5
+ can | N105.vui.noi | {CO} Ơ kìa! Cho xong mà *tôi có thấy thiếu gì đâu*!
+ can | N23.vui.noi | {BO} Mẻ này hai mươi mốt cái! *Thừa một, ai lấy thì lấy!*
+BBC-334 trung | N22.vui@-.35 N117.vui@.35 | Bác bán phở bê ra một bát phở đầy ụ, bác bảo: "Mời bác, không lấy tiền!" Bác tổ trưởng ăn xong, bác bật loa: "Phở hôm nay ngon! Bà con nhớ mặc ấm!" *Loa kêu rè rè mà ai cũng thấy hay.* ~BAT-222@.3:-9
+ can | N40.vui.noi | {TT} Cái ghế đỏ này *tôi mời bác ngồi trước*!
+BBC-332 rong | N348.vui@.35 BONG.vui@-.5 | Tớ trả mảng nắng về phố bên. Trước khi về, người phố bên cắt lại một dải, đúng bằng cái sào phơi. Họ bảo: "Để cháu phơi áo." *Thế là cả hai phố cùng có nắng, mỗi phố một ít.* ~BAT-338@4:-7
+ can | BONG.vui.noi | "Cháu cảm ơn ạ! *Cháu biếu lại đám mây này nhé!* À thôi, để cháu giữ."
+# ket
+BBC-019 trung | ONG.vui@.35 BA.vui@-.35 | Ông nội đưa kính cho bà. Bà đọc báo to lên cho ông nghe. Hóa ra một cái kính thì đủ cho hai người thật. *Chỉ cần một người đọc to, một người chịu khó nghe.* ~BAT-222@.3:-9
+BBC-001 trung | DUY.vui@.35 BONG.vui@-.35 | Bài kiểm tra của tớ trở lại điểm bốn. Tớ đếm lại, bốn thật. Duy kéo ghế sang ngồi cạnh. Duy bảo: "Điểm thì tớ không cho được. *Nhưng mà cách làm thì tớ cho.*" ~BAT-222@.3:-9
+ can | BONG.vui.noi | "Cho cái đó thì cậu *có mất đi không*?"
+ can | DUY.nghi.noi | {DUY} Không. Lạ nhỉ. *Ông Lavoisier chưa viết chỗ này.*
+BBC-055 trung | N22.vui@-.35 N105.vui@.35 | Bác bán phở với bà bán chè thì hỏi nhau trước khi lấy. Cần hành thì sang xin, cần đá thì sang xin. *Xin xong hai người còn đứng nói chuyện tới tận lúc phở nguội, chè tan.* ~BAT-222@.3:-9
+ can | N105.vui.noi | {CO} Ông xin *mỗi cọng hành* mà ông ngồi hai tiếng đấy nhé.
+ can | N22.nguong.noi | {BO} Thì... *mai tôi xin tiếp*.
+BBC-017 trung | BI.vui@-.2 N347.vui@-.85,.2*.9 | Còn cái túi áo của Bi, giờ nó phồng lắm. Tớ bỏ vào hai viên, Tèo bỏ vào một viên, bà bán chè bỏ vào ba viên. Bi đếm. *Rồi Bi lấy ra ba viên, Bi đi tìm người để cho.* ~BAT-335@8:-6
+BBC-018 trung | BONG.vui@0 | Đồ thì cho đi là bớt. Nhưng mà cái vui thì ngược đời, *cho đi xong nó còn nhiều hơn lúc chưa cho*. Có thêm cái gì thì tớ cứ nhìn quanh một cái, xem có ai vừa bớt đi không. ~BAT-222@.3:-9
+# lat
+BBC-323 trung | N340.vui@.35*1.1 BONG.vui@-.4 =865@-1.05,-.2*.8 | Tớ quay lại chỗ cái cân của Cụ Cóc. Tớ đặt một viên kẹo lên bên "cho". Bên ấy trĩu xuống. Tớ tưởng bên kia phải vơi đi. *Mà không, bên kia nó cũng trĩu xuống.* ~BAT-335@10:-6
+ can | N340.vui.noi | {COC} Cân này cân *được cả hai đầu* đấy. Hai mươi năm nay chưa ai thử.
+BBC-014 trung | BO.Ngái_ngủ@.35 BONG.nghi@-.35 | À quên. Tớ trả giấc ngủ cho bố rồi. Nhưng mà cả phố cũng thương bố thức đêm, *mỗi nhà cho bố một giấc*. Tổng cộng ba mươi bảy giấc. ~BAT-207@.3:-7
+BBC-070 rong | BO.Ngái_ngủ@-.4 N72.nghi@.35 | Thế nên bố ngủ. Bố ngủ ở nhà, bố ngủ trên xe, bố ngủ ở cơ quan, bố vừa đi vừa ngủ. Sếp đứng nhìn. Sếp không mắng. *Vì trong ba mươi bảy giấc ấy, có một giấc là của sếp.* ~BAT-207@.3:-8 !!KHÒ KHÒ!
+ can | N72.nghi.noi | {CT} Tôi cho có *nửa tiếng ngủ trưa*... Anh này giữ kỹ thật.
+# chao
+BBC-018 trung | BONG.vui.noi@0 | [[ket:XEM TIẾP PHIM NÀY NHA!]] Tớ cho bạn một phim nữa nè, cho rồi mà tớ vẫn còn nguyên. *Bạn cho lại tớ một cái đăng ký là đồ chạy vòng rồi đó.* Bông Đại Tỷ đây. ~BAT-331@12:-6 +7s
