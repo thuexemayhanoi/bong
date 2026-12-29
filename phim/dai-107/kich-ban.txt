@@ -126,7 +126,7 @@ BBC-341 trung | N351.vui.noi@.0 | {NHI} Được. *Bắt đầu từ chữ a.* H
  can | BONG:063.nguong.noi | "A... *A cái gì đấy* ạ?"
 BBC-341 trung | N351.nghi.noi@.0 | {NHI} A trong chữ *cá*. Nhớ thế cho nhanh.
  can | N353.vui.noi | {TT} Chị bạn này *học chậm nhưng ngồi ngoan* nhỉ.
-BBC-341 rong | &314(0>1)@0,-.2 | Tớ học chữ a. Tớ viết mười lần. Tự dưng ở lưng Mướp có tiếng *tách*, một góc lá bùa bong ra. Tớ học chữ b. Lại *tách* một cái nữa. *Tớ học tới đâu, bùa rụng tới đó.* ~BAT-331@9:-4 ~BAT-331@13:-4
+BBC-341 rong | BONG:063.vui@-.4 =129@-.95,.3*1.1 N351.vui@.45 | Tớ học chữ a. Tớ viết mười lần. Tự dưng ở lưng Mướp có tiếng *tách*, một góc lá bùa bong ra. Tớ học chữ b. Lại *tách* một cái nữa. *Tớ học tới đâu, bùa rụng tới đó.* ~BAT-331@9:-4 ~BAT-331@13:-4
 BBC-341 trung | BONG.vui@-.45 N353.vui@.35 | Các bạn mèo con quay lại nhìn tớ, rồi các bạn cũng bẻ móng tay đếm theo. Tới chữ m, cả lớp cùng đọc to: "Mờ!" *Chữ ấy thì lớp này ai cũng thuộc từ trong bụng mẹ.* ~BAT-344@9:-6
 BBC-341 trung | N352.vui@.35 BONG.vui@-.45 | Lá bùa rụng xuống bàn, nó phủi bụi, nó đứng dậy chào tớ. Nó bảo nó làm bùa ba trăm năm, *đây là lần đầu tiên có người làm cho nó thất nghiệp mà nó vui*. ~BAT-331@10:-5
  can | N352.vui.noi | {DUY} Dán thì *một giây*. Học thì lâu. Mà lâu mới dính được, cô ạ.

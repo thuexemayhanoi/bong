@@ -138,7 +138,7 @@ BBC-354 trung | N355.nguong@.0 | Tớ nhớ ra. Hôm thầy bị biến, tớ h�
 BBC-354 trung | N355.khoc.noi@.0 | {MAY} Thầy ơi... *em xin lỗi thầy ạ*.
 BBC-354 trung | N354.vui@.0 | Thầy im một lúc. Gió thổi, lá sen rung rung. Thầy đặt một ngón tay ếch lên đầu tớ. *"Câu ấy thầy chờ từ hôm thứ hai."* Thầy bảo giọng thầy tớ bắt chước cũng giống lắm, chỉ hơi thiếu tiếng thở dài. ~BAT-103@.3:-9
 BBC-354 trung | N355.vui.noi@.0 | {MAY} "Chỉ cần nói..." À! *Chỉ cần nói lời xin lỗi!* Thế mà em đọc nhầm tới bốn trăm hai mươi câu!
-BBC-354 rong! | &316(0>1)@0,-.2 | Mặt ao sáng lên. Thầy cao dần, cao dần, cà vạt vẫn thắt. Tớ cũng cao dần. Hai thầy trò đứng giữa ao, nước tới đầu gối, đầu đội lá sen. *Thầy nhìn tớ. Thầy bật cười trước.* ~BAT-331@.3:-2 ~BAT-347@5:-3 !!BIẾN LẠI RỒI!
+BBC-354 rong! | THAY.vui@-.4 BONG.vui@.4 | Mặt ao sáng lên. Thầy cao dần, cao dần, cà vạt vẫn thắt. Tớ cũng cao dần. Hai thầy trò đứng giữa ao, nước tới đầu gối, đầu đội lá sen. *Thầy nhìn tớ. Thầy bật cười trước.* ~BAT-331@.3:-2 ~BAT-347@5:-3 !!BIẾN LẠI RỒI!
 # ket
 BBC-001 trung | THAY.vui@-.35 N175.vui@.4 | Hôm sau, đầu giờ, thầy gõ thước. Cả lớp im bặt. Thầy hỏi: "Hôm nay ai có chuyện gì vui, kể thầy nghe trước." *Ba mươi cánh tay giơ lên một lượt.* ~BAT-222@.3:-9
  can | THAY.vui.noi | {CT} Từng em một. *Năm phút thôi.* Rồi kiểm tra miệng.

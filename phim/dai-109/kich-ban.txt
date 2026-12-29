@@ -93,7 +93,7 @@ BBC-346 trung | BONG.hao@-.4 =892@.45,.0*1.1^tinh | Tớ có một ý. Định h
  can | N357.nghi.noi | {MA} Cháu có chắc là *cháu ở phe ta* không đấy?
 BBC-018 trung | BONG.hao@-.4 N357.nghi@.35 | Tớ dạy hắn mỉm cười. Tớ dạy hắn nói "cháu giúp bác nhé". Hắn tập mãi. Nói tới chữ "giúp" là hắn nấc. *Tớ chấm hắn bảy điểm, hắn ghi vào sổ, hắn khoanh đỏ.* ~BAT-191@10:-7
  can | N357.nguong.noi | {MA} Cháu... g... *gi... giúp* bác nhé?
-BBC-057 rong! | &318(0>1)@0,-.2 | Phù thủy Ác bắt đầu cố ý tốt. Hắn dắt bà cụ qua đường. *Bà qua rồi, cái đường cũng đi theo.* Hắn tưới cho cây khế một gáo nước. Cây khế thành cái thác, trôi mất ba đôi dép. ~BAT-348@3:-5 ~BAT-200@9:-5 !!HỎNG THẬT!
+BBC-057 rong! | N357.vui@-.5 N132.vui@.15 N97@1.15,.2 | Phù thủy Ác bắt đầu cố ý tốt. Hắn dắt bà cụ qua đường. *Bà qua rồi, cái đường cũng đi theo.* Hắn tưới cho cây khế một gáo nước. Cây khế thành cái thác, trôi mất ba đôi dép. ~BAT-348@3:-5 ~BAT-200@9:-5 !!HỎNG THẬT!
  can | N357.vui.noi | {MA} Ô? *Ô ô ô!* Ta làm được rồi! Ta ác thật rồi!
 BBC-057 trung | N357.hao@.35 N42.ha@-.35 | Hắn mở cửa hộ chị vest xanh. Cánh cửa mở luôn, *mở mãi, mở tới tận nhà bên cạnh*. Hắn nhặt hộ chị cái khăn. Cái khăn dài ra, dài ra, quấn chị thành cái kén. ~BAT-333@7:-7
  can | N42.ha.noi | {CO} Thôi thôi! *Anh cứ để em tự rơi khăn!*
