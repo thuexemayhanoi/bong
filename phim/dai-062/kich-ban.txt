@@ -70,14 +70,14 @@ BBC-117 trung | N211.meu.Ngồi_bệt_ôm_gối@.25 =847@-.35,.1*1.1 | Tớ đi 
  can | BONG.Rưng_rưng_cố_nén | Có những cái ô trong tờ khai, để trống thì chỉ thấy thiếu. Nhưng ô *người thân* mà để trống... thì thấy *đau*.
 BBC-117 trung | BONG.hao.hong@-.4 N211.long@.4 | Tớ đứng phắt dậy: "Người thân là *tớ*! Địa chỉ là *nhà tớ*!" Nói xong thấy mình oai kinh khủng. Mà mỗi lần tớ thấy mình oai, y như rằng *sắp có chuyện*.
 # nghi
-BBC-016 toi=.3 trung | BONG.Đắc_ý_nhếch_mép.viet@-.3 =625@.4,.2/.0*1.6 | Tối đó tớ lấy một quyển vở bìa đỏ, kẻ ô thật thẳng, ghi thật nắn nót: *SỔ NHÀ BÔNG*. Thành viên mới: Ma Sợ Tối. Rồi lấy củ khoai tây gọt thành con dấu. *Cộp!* ~BAT-191@.4:-4 ~BAT-233@10
+BBC-016 toi=.3 trung | BONG.Đắc_ý_nhếch_mép.viet@-.3 =625@.4,.2/.0*1.6 | Tối đó tớ lấy một quyển vở bìa đỏ, kẻ ô thật thẳng, ghi thật nắn nót: *SỔ NHÀ BÔNG*. Thành viên mới: Ma Sợ Tối. Rồi lấy cục tẩy khắc thành con dấu. *Cộp!* ~BAT-191@.4:-4 ~BAT-233@10
  can | BONG.Mắt_đảo_tìm_cớ | Tớ biết làm giấy giả là sai. Nhưng tớ tự nhủ: "Sai *một tí*, vì việc *tốt to*." Đấy là câu nguy hiểm nhất mà tớ từng tự nói với mình.
-BBC-016 trung! | N211.cuoi.nhao@.35 BONG.cuoi.vo@-.4 *5 | Và nó *hiệu nghiệm*! Ma Sợ Tối hiện rõ! Má hồng, tai vểnh, nhảy tưng tưng trên giường tớ! Tớ thổi phù vào củ khoai tây. *Thiên tài!* ~BAT-331@.2:-3 ~BAT-065@5
+BBC-016 trung! | N211.cuoi.nhao@.35 BONG.cuoi.vo@-.4 *5 | Và nó *hiệu nghiệm*! Ma Sợ Tối hiện rõ! Má hồng, tai vểnh, nhảy tưng tưng trên giường tớ! Tớ hôn chụt vào cục tẩy. *Thiên tài!* ~BAT-331@.2:-3 ~BAT-065@5
 == NHÀ TỚ CÓ 48 NGƯỜI
 # rac 37
 BBC-014 rong> | N217@.35 ME.ha.giat@-.75 BO.Đơ_cứng@-1.15,-.3 | Tin lan nhanh hơn gió. Sáng hôm sau, mẹ mở cửa phòng khách. Bốn mươi ba con ma không nhà đang ngồi ngay ngắn quanh bộ ấm chén. *Con nào cũng cầm một bản sao sổ nhà tớ.* ~BAT-252@.4 ~BAT-225@6:-5
  trung | ME.gian.hong.noi | {ME} Bông! *Ra đây mẹ hỏi!* Tại sao trong nhà mình có bốn mươi ba người gọi mẹ là *"mẹ"* thế này hả?!
- trung | BONG.nguong@.4 N211.nguong@-.4 | Tớ chỉ sang Ma Sợ Tối. Ma Sợ Tối chỉ sang quyển sổ. Quyển sổ mà có tay, chắc nó cũng *chỉ sang củ khoai tây*. ~BAT-073@5:-4
+ trung | BONG.nguong@.4 N211.nguong@-.4 | Tớ chỉ sang Ma Sợ Tối. Ma Sợ Tối chỉ sang quyển sổ. Quyển sổ mà có tay, chắc nó cũng *chỉ sang cục tẩy*. ~BAT-073@5:-4
 BBC-015 trung | ME.chan@-.6 N217@.35 | Bốn mươi ba con ma tốt bụng lắm. Con thì rửa bát, mà bát rơi *xuyên qua tay*. Con thì quét nhà, chổi đi một đường, *người đi một nẻo*. ~BAT-079@2 ~BAT-079@3.5 ~BAT-120@5:-5
 BBC-205 trung | BO.chan.Trùm_chăn@-.4 ME.gian.Khoanh_tay_hờn_dỗi@.45 | Tối đến thì hết chỗ ngủ. Bố nhường giường cho cụ ma chín đời. Mẹ nhường ghế dài cho chị ma có em bé. Cuối cùng, chính bố mẹ tớ *trải chiếu ra hành lang*. ~BAT-103@.3:-8
  can | BO.Ngái_ngủ.noi | {BO} Thôi, coi như đi cắm trại em ạ. Ơ... em ơi? Sao anh nhìn qua tay anh lại thấy... *cái bóng đèn*? ~BAT-034@8
