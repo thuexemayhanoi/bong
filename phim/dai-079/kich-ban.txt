@@ -1,0 +1,153 @@
+tap: 1079
+khung: ngang
+phim: 79
+ten: Nhặt thóc cho cả thành phố
+nhom: Cổ tích bị lỗi
+do: BONG=015 BAN=124
+bia: LẪN HẾT/RỒI!
+bia_kieu: vat
+bia_lech: -.14
+bia_gan: 1.02,.6,.6
+bia_canh: 62
+bia_luc: .5
+tieude: Nhặt Thóc Cho Cả Thành Phố | Phim Hoạt Hình 3D Bông Đại Tỷ
+mota: Bà ngoại kêu thứ gì lẫn thì thứ ấy lẫn thật. Muối lẫn đường, lớp một lẫn lớp bảy, phở lẫn kem, đường phố lẫn với dòng sông, giọng bố lẫn sang Bi. Tới lúc Bông lẫn luôn với em trai thì Bông vác sàng đi phân loại cả thành phố. Phân loại xong, không ai được ngồi cạnh ai nữa. Gợi từ đoạn nhặt thóc trong truyện Tấm Cám. Số liệu: ngân hàng gen lúa quốc tế IRRI giữ hơn 132.000 mẫu giống lúa.
+tukhoa: Tấm Cám, nhặt thóc, bà ngoại, lẫn lộn, cổ tích, ngăn nắp, gia đình, hài hước, phim hoạt hình 3D
+ghim: Bà bạn có hay gọi nhầm tên không? Kể xem bà gọi qua mấy đứa thì tới tên bạn 😂
+# mo
+BBC-250 rong | N24.nghi@-.5 N172.vui@.45 | Tám giờ sáng, xe buýt số bảy tới bến. Cửa mở. Khách nhìn xuống. Dưới chân là nước. Có con cá bơi qua, *nó cũng nhìn lên*. ~BAT-220@.3:-9 ~BAT-109@.3:-10
+ can | N24.nguong.noi | {TT} Bến tiếp theo... *giữa sông*. Mời bà con xuống xe.
+ can | N105.ha.noi | {CO} Bác ơi, *tôi mua vé đi chợ cơ mà*!
+BBC-250 rong! | =722@.35,.0*1.0^tinh N24.ha@-.75 | Bác tài thề là bác không rẽ. Bác đi đúng đường, đường tự lẫn vào sông. Bây giờ mỗi khách được phát một mái chèo. *Vé tháng thì được chèo miễn phí.* ~BAT-291@8:-5 !!LẪN RỒI!
+ can | N43.ha.noi | {TT} Cháu có thẻ sinh viên! *Cháu chèo nửa buổi thôi được không ạ?*
+BBC-057 trung | BAN.nguong@.35 BONG.ha@-.35 | Còn người làm ra chuyện này thì đang đứng ở đầu phố, tay ôm cái túi vải, nhìn quanh. Bà ngoại tớ. Bà kéo tay áo tớ, bà nói nhỏ: "*Hình như bà lỡ mồm.*" ~BAT-207@.3:-9
+==! NHẶT THÓC CHO CẢ THÀNH PHỐ
+# vd
+BBC-018 trung | BONG.vui.noi@-.5 =720@.4,.0*1.0^tinh | [[tuong:Nếu bà kêu thứ gì lẫn thì thứ ấy lẫn thật]] Ngày xưa có cô Tấm bị bắt ngồi nhặt thóc ra thóc, gạo ra gạo. Một thúng thôi mà cô khóc. Cô ơi, *cô chưa phải nhặt cả thành phố*. ~BAT-087@.4:-7
+BBC-018 trung | DUY.vui.noi@.35 | [[so:Hơn 132.000 mẫu/Giống lúa được cất trong một ngân hàng gen/Nguồn: IRRI, Philippines]] Mà lúa thì có phải một loại đâu. Có hẳn một ngân hàng cất giống lúa, hơn *một trăm ba mươi hai nghìn mẫu*, để riêng từng túi, không lẫn túi nào. ~BAT-087@.4:-7
+ can | TEO.ha.noi | {TEO} Thế ai *đi ngang qua mà hắt xì* thì sao?
+ can | DUY.nghi.noi | {DUY} Cậu đừng bao giờ tới đấy nhé. *Tớ xin cậu.*
+BBC-056 trung | &257(0>1)@0,-.2 | [[luat:Bà kêu "lẫn rồi" là lẫn thật/Lẫn thứ gì thì cả phố lẫn thứ ấy/Sàng một vòng thì tách ra]] Còn đây là luật ở phố tớ. Bà ngoại không cố ý. Bà chỉ có cái tật, *cứ buồn mồm là bà kêu*. ~BAT-087@.4:-7
+== MUỐI LẪN ĐƯỜNG
+# rac 36
+BBC-015 trung | BAN.vui@-.35 =720@.45,.0*.9 | Bà ngoại lên chơi một tuần. Bà mang quà quê: một bao thóc cho gà, một bao gạo cho người. Hai bao giống hệt nhau. Bi chạy ra ôm bà. Bi *ôm luôn cả hai bao*. ~BAT-222@.3:-9 ~BAT-208@11:-4
+ can | BI.ha.noi | {BI} Bà ơi, con *có làm gì đâu*, nó tự đổ!
+BBC-015 trung! | BAN.ha.noi@0 | Bà nhìn đống thóc với gạo trộn vào nhau, bà vỗ đùi đánh đét: "Ối giời ơi! *Lẫn hết rồi!*" ~BAT-286@.3:-5 !!LẪN HẾT RỒI!
+ can | BAN.ha.noi | {BAN} Lẫn! Lẫn hết! *Rồi mọi thứ lẫn hết cả thôi!*
+BBC-015 trung | =846@.0,.3*1.1^tinh *131@.6,-.4 | Cái nơ của tớ lóe lên. Một hạt thóc nhảy lên bàn. Nó xoay một vòng, nó cười. Sau này tớ mới biết, *chữ "mọi thứ" là chữ rất nguy hiểm*. ~BAT-331@.3:-5 ~BAT-286@3:-6
+BBC-015 trung | BO.vui@.35 ME.vui@-.35 | Sáng hôm sau, bố pha cà phê. Hai thìa đường. Bố nhấp một ngụm. Mặt bố nhăn lại, từ từ, từ trán xuống cằm. Lọ đường bây giờ là muối. *Lọ muối thì là tiêu.* ~BAT-078@3:-7 ~BAT-044@10:-6
+ can | BO.meu.noi | {BO} Em ơi... cà phê hôm nay có vị *Vịnh Hạ Long*.
+ can | ME.nghi.noi | {ME} Thế anh nếm hộ em nồi thịt kho. *Em nghĩ là em vừa nấu chè.*
+BBC-014 trung | BO.nghi@0 =061@.6,.1*.9 | Điều khiển thì lẫn với điện thoại. Có người gọi tới là ti vi chuyển kênh. Bố bấm số gọi cho sếp, quạt trần chạy. Bố áp cái điều khiển vào tai: "A lô? *Dạ em nghe, sếp nói nhỏ quá ạ.*" ~BAT-054@4:-6 ~BAT-076@8:-8
+BBC-015 trung | ME.ha@-.35 BI.vui@.35 | Mẹ mở máy giặt ra, trong đó có mâm cơm. Mở tủ quần áo ra, trong đó có ba con cá đang ngủ. Mẹ đứng im một lúc. Mẹ hỏi rất nhỏ: "*Thế quần áo của tôi thì ai đang kho?*" ~BAT-047@.3:-6 ~BAT-044@9:-6
+BBC-019 trung | ONG.nghi@.35 BA.nghi@-.35 | Ông nội đi tìm kính. Kính thì đang ở trong hộp kim chỉ. Kim chỉ thì ở trong hộp bánh quy. Còn bánh quy thì... à không, cái này *trước giờ nhà nào nó cũng thế*. ~BAT-222@.3:-9
+BBC-014 trung | BAN.nghi@-.35 BONG.vui@.35 | Còn tên người thì khỏi nói. Bà ngoại tớ xưa nay vẫn thế, gọi một đứa là phải *đi qua cả nhà mới tới*. ~BAT-222@.3:-9
+ can | BAN.nghi.noi | {BAN} Bi! À không, Bố! À không, cái con... Mướp! À, *Bông*! Ra đây bà bảo.
+BBC-014 trung! | BI.vui@-.65 BO.vui@-.1 %1.vui@.4*1.6 BONG.ha@.85 | Ngày trước thì bà gọi nhầm cho vui. Hôm nay bà gọi tới tên ai, người ấy bay vèo tới. *Vèo. Vèo. Vèo. Vèo.* Bốn đứa xếp hàng trước mặt bà. ~BAT-028@8:-4 ~BAT-029@8.8:-4 ~BAT-028@9.6:-4
+ can | BO.nguong.noi | {BO} Dạ. *Mẹ gọi con hay gọi con mèo ạ?*
+BBC-093 trung | BI.nghi@0 | Tất thì mỗi chân một màu. Bàn chải đánh răng lẫn với chổi quét. Bi đánh răng xong, Bi bảo: "Chị ơi, hôm nay *kem đánh răng có lông*." ~BAT-134@3:-7
+ can | ME.nghi.noi | {ME} Bi. *Con đừng cười vội.* Cho mẹ xem răng.
+== CẢ PHỐ LẪN VÀO NHAU
+# rac 38
+BBC-057 trung | BAN.vui@-.35 BONG.vui@.35 | Tớ dắt bà đi dạo cho bà đỡ kêu. Đấy là *sai lầm lớn nhất tuần*. Vì ra phố thì bà càng thấy nhiều thứ. ~BAT-207@.3:-9
+ can | BAN.ha.noi | {BAN} Phố gì mà đông thế này! Trẻ con với người lớn, *lẫn hết cả vào nhau*!
+BBC-001 trung | N55.vui@.0 THAY.ha@-.75 | *Phụt.* Ở trường, lớp Một lẫn với lớp Bảy. Thầy Nghiêm bước vào, định giảng phương trình. Ngồi bàn đầu là năm em bé. Một em giơ tay: "Thầy ơi, *thầy cài hộ em cúc áo*." ~BAT-347@.2:-5 ~BAT-002@.3:-9
+ can | THAY.nguong.noi | {CT} Ờ... x cộng ba... bằng... *Em kia, đừng cho phấn vào mũi.*
+BBC-050 trung | TEO.nguong@-.6 N45.vui@0 DUY.nguong@.6 | Còn Tèo với Duy thì lẫn sang mẫu giáo. Cả buổi sáng hai đứa hát "một con vịt". Trưa thì bị bắt đi ngủ. Tèo về Tèo thú thật: "*Ngày tuyệt nhất đời tớ.*" ~BAT-284@.3:-9
+BBC-029 trung | N26.nguong@.4 N43.ha@-.35 | Ở tiệm cắt tóc thì khách lẫn đầu. Anh sinh viên vào cắt ngắn. Bà hàng xóm vào uốn xoăn. Xong xuôi soi gương, anh sinh viên hét lên. *Bà hàng xóm thì khen thợ mát tay.* ~BAT-147@6:-5
+BBC-025 trung | N47.gian@-.35 ME.nghi@.4 | Ở chợ, tiền lẫn với lá rau. Mẹ đưa ra một mớ rau muống để trả tiền cá. Bà bán cá đếm rất kỹ, rồi bà thối lại cho mẹ *hai cọng hành*. Mẹ xem lại, thấy đủ. ~BAT-104@.3:-9
+BBC-055 trung | N22.nghi@-.4 N29.nghi@.4 | Đầu phố có quán phở, cạnh quán phở là xe kem. Bà ngoại đi qua, bà lắc đầu: "Bên nóng bên lạnh, *lẫn vào nhau là đau bụng đấy*." ~BAT-222@.3:-9
+BBC-055 trung! | N266.vui.noi@0*1.2 | *Phụt.* Trong bát phở có ba viên kem. Dâu, vani, bạc hà. Nó mở mắt, nó chào: "Em là *Phở Kem* ạ." Bác bán phở định đổ đi. Anh sinh viên giơ tay ngăn lại. ~BAT-347@.2:-4 ~BAT-065@7:-6 !!PHỞ KEM!
+ can | N43.ha.noi | {TT} Khoan bác! Miếng đầu cháu khóc. *Miếng thứ hai cháu cười.* Cho cháu bát nữa!
+BBC-057 trung | BO.ha@-.4 BI.ha@.05 =723@.65,.0*.9^tinh | Trưa thì tới giọng nói. Bà chép miệng: "Cả nhà nói một lúc, *nghe lẫn hết cả tiếng*." Thế là xong. Bố mở mồm ra. ~BAT-287@8:-4
+ can | BO.ha.noi | {BI} Bi ơi! Sao giọng bố *như thế này*?
+ can | BI.ha.noi | {ONG} Con không biết. *Giọng con cũng kêu cót két đây này.*
+ can | ONG.ha.noi | {ME} Chết thật! Tôi vừa ho một cái mà *tôi giật cả mình*!
+ can | ME.ha.noi | {BO} Trời ơi. Thế này thì tối nay *ai gọi cả nhà ra ăn cơm*?
+ can | COM.ha.noi | {CT} Bông ơi cứu tớ! Tớ gọi điện về nhà, *mẹ tớ chào thầy ạ*!
+BBC-070 trung | N72.ha.noi@0 | {NHI} Các đồng chí! Quý này doanh số tụt! *Ai cười đấy? Tôi đang nghiêm túc!* ~BAT-073@4:-7
+BBC-057 trung | %38.vui@.35*1.4 %2.nghi@-.4*1.5 | Con vịt thì kêu *meo*. Con mèo thì kêu gâu. Con chó Tương há mồm ra, nó nghe thấy tiếng của chính nó, nó sợ quá, nó *chạy đi tìm con chó khác để hỏi*. ~BAT-080@3:-3 ~BAT-081@5:-3 ~BAT-082@9:-3
+ can | N117.ha.noi | {COM} Tôi là tổ trưởng! Ai lấy giọng tôi thì *trả lại đây ngay*!
+BBC-251 rong | BAN.nghi@-.4 N117.ha@.45 | Trời đang nắng thì bà đưa tay hứng: "Quái, sáng thì rét, trưa thì nóng, *mùa màng lẫn lộn*." Thế là đầu phố hoa đào nở, giữa phố nắng chang chang, cuối phố lá rụng. ~BAT-213@.3:-6
+ can | N105.ha.noi | {CO} Tôi bán chè đá ở đầu này thì ế, *đẩy xe mười mét thì cháy hàng*!
+BBC-171 trung | BAN.nghi@.35 BONG.ha@-.35 | Và cuối buổi chiều, bà cháu tớ đứng ở bờ sông. Bà nhìn sang. Tớ lao ra định bịt miệng bà. Chậm mất nửa giây. "Đường với sông mà cứ *lẫn với nhau* thế kia..." ~BAT-070@7:-5 ~BAT-220@.3:-9
+BBC-250 rong | =722@.0,.0*1.1^tinh | *Tùm.* Đấy. Xe buýt số bảy của buổi sáng là từ đấy mà ra. ~BAT-138@.2:-2 ~BAT-226@3:-7
+# vd
+BBC-250 trung | N117.nghi@-.4 =722@.55,-.2*.8 | Bác tổ trưởng họp khẩn ngay trên nóc xe buýt. Biên bản lẫn với thực đơn quán nước, nên cuối buổi cả phố nhất trí thông qua *hai trà đá, một kẹo lạc*. ~BAT-191@6:-6 ~BAT-220@.3:-10
+BBC-015 trung | BAN.nguong@-.35 BONG.nghi@.35 | Tối ấy bà ngồi nhai trầu, mặt buồn thiu. Bà bảo: "Hay bà về quê. *Bà cứ ở đây thì phố nhà cháu nát mất.*" Tớ bảo bà đừng lo, để cháu nghĩ cách. ~BAT-207@.3:-9
+== BÔNG LẪN VỚI BI
+# rac 41
+BBC-017@-1.5,0,1.5 trung | BI.vui@-.35 BONG.gian@.35 | Tớ chưa kịp nghĩ ra cách thì tớ với Bi cãi nhau. Cái chăn của ai. Kẹo của ai. Bà ngoại nằm ở phòng bên, ngái ngủ, bà nói vọng sang *một câu cuối cùng trong ngày*. ~BAT-205@8:-9
+ can | BI.gian.noi | {BI} Kẹo dâu là của em! *Chị chỉ được ngửi thôi!*
+ can | BONG.gian.noi | "Em *nằm sang nửa của em* đi!"
+ can | BAN.Ngái_ngủ.noi | {BAN} Hai cái đứa này... đồ đạc... *lẫn hết của nhau*...
+BBC-017@-1.5,0,1.5 trung! | N267.ha@0*1.1 | *Phụt.* Sáng ra tớ soi gương. Nửa bên trái là tớ. Nửa bên phải *là Bi*. Tóc bên dài bên ngắn. Một chân đi giày, một chân đi dép. ~BAT-347@.2:-3 ~BAT-207@4:-9 !!ÁAA!
+ can | N267.ha.noi | "Cái mặt này... *của ai một nửa*?!"
+ can | N267.vui.noi | {BI} Của em! Chị ơi! *Em cao lên rồi!*
+BBC-057 trung | N267.Choáng_váng_mắt_xoáy@0*1.1 | Chân trái muốn tới trường. Chân phải muốn ra hồ cho vịt ăn. Thế là cả sáng tớ *đi vòng tròn*. Tới giờ ra chơi, nửa kia của tớ buồn ngủ trưa, nó ngủ. Nửa này phải đỡ. ~BAT-207@.3:-9
+ can | COM.nghi.noi | {COM} Tớ muốn mách cậu chuyện bí mật. Mà tớ *phải nói vào tai bên nào*?
+BBC-001 trung | THAY.nghi@.4 N267.nguong@-.35 | Thầy gọi tớ lên bảng. Nửa này viết phép tính. Nửa kia vẽ con khủng long lên cạnh phép tính. Thầy cho nửa trên *tám điểm*, nửa dưới một bông hoa. Rồi thầy ghi: "Em về bảo ai cầm phấn thì thống nhất trước." ~BAT-191@4:-6
+BBC-018 trung | N267.gian@-.35 =719@.5,.0*1.1^tinh | Thế này thì không chịu được nữa. Tớ, với nửa của tớ, chạy ra kho, lôi cái sàng thóc to nhất của bà. Sàng một vòng thì tách ra. *Luật ghi thế.* ~BAT-286@8:-5
+BBC-018 trung | %37.vui@.0*1.7 | Tớ vừa sàng vừa hát, đúng kiểu cô Tấm. Và chim sẻ tới thật. Năm con, mỗi con đội một cái mũ nồi. Con đội trưởng nhìn tớ, nó hỏi: "*Thóc này tính theo giờ hay theo thúng ạ?*" ~BAT-083@4:-4
+BBC-018 rong! | &258(0>1)@0,-.2 | Sàng một vòng: muối ra muối, đường ra đường. Sàng hai vòng: phở ra phở, kem ra kem. Sàng ba vòng, *phụt*, Bi văng ra khỏi người tớ. ~BAT-286@.3:-3 ~BAT-347@11:-3
+ can | BI.meu.noi | {BI} Ơ. *Em lại lùn rồi.*
+BBC-018 trung | BI.meu@.4 BONG:158.vui@-.35 | Tớ sờ mặt tớ. Đủ hai nửa. Sướng! Chưa bao giờ tớ thấy mọi thứ *rõ ràng* như thế. Tớ nhìn cái sàng. Tớ nhìn ra phố. ~BAT-065@4:-6
+ can | BONG:158.hao.noi | "Còn những gì đang lẫn nữa nhỉ? *Để đấy chị.*"
+BBC-018 trung | %37.nghi@.0*1.7 | Đội chim sẻ thì bắt đầu nhìn nhau. Con đội trưởng ghé tai tớ: "Chị ơi, thóc thì bọn em nhặt được. *Chứ nhặt người thì trong hợp đồng không có ghi.*" ~BAT-083@.3:-5
+BBC-057 trung | BONG:158.hao@-.35 =721@.4,.2*1.1^tinh | Tớ in nhãn. Tớ dán. Cây ra cây. Xe ra xe. Người cao một bên, người thấp một bên. Ai đeo kính đứng đây. Ai hay cười đứng kia. *Tớ sàng suốt ba ngày không nghỉ.* ~BAT-191@3:-6 ~BAT-286@8:-5
+ can | BONG:158.hao.noi | "Chú vừa cao vừa đeo kính ạ? Chú... *chú đứng giữa đường đợi cháu nghĩ*."
+BBC-252 rong | N20.Đơ_cứng@.45 N105.Đơ_cứng@-.35 | Ngày thứ ba, thành phố đẹp như hộp bút màu mới mua. Đường kẻ ô. Mỗi ô một loại. Không lẫn hạt nào. Tớ đứng trên cao nhìn xuống, *tớ sướng nổi da gà*. ~BAT-241@6:-4
+ can | N105.nguong.noi | {CO} Bông ơi. Đá một ô, đậu một ô, nước đường một ô. *Thế chè của cô ở ô nào?*
+BBC-055 trung | N22.meu@-.35 N43.meu@.35 | Phở thì bánh để riêng, nước để riêng, thịt để riêng, hành để tận phố bên. Anh sinh viên ăn từng thứ một, chạy đi chạy lại bốn nơi. Ăn xong anh bảo: "*Cháu no rồi. Mà cháu chưa ăn phở.*" ~BAT-070@8:-7
+BBC-030 trung | COM.meu@-.35 MIT.meu@.35 | Cốm cao, Mít thấp. Hai đứa chơi với nhau từ mẫu giáo, bây giờ mỗi đứa một bên vạch. Chúng nó ném cho nhau một cái máy bay giấy. Máy bay bay tới vạch thì *rơi thẳng xuống, như đâm vào kính*. ~BAT-207@.3:-9 ~BAT-032@12:-6
+BBC-015 trung | ME.nghi@0 | Bột một ô, nước một ô, không cái gì được trộn cái gì. Nên không có bánh. Xà phòng không gặp nước, nên không có bọt. Nốt nhạc xếp theo cao thấp, nên *không bài hát nào hát được nữa*. ~BAT-207@.3:-9
+BBC-030 trung | N171.nghi@0 | Bể bơi thì nước một bên, người một bên. Sân bóng thì đội áo đỏ đá nửa này, đội áo xanh đá nửa kia. Không ai được sang phần sân của ai. Tỷ số *không không, suốt bốn ngày*. ~BAT-188@6:-7
+BBC-034 trung | N64.meu@0 | Hôm ấy có đám cưới. Cô dâu một ô, chú rể một ô. Hai người đứng cách nhau một đường kẻ, vẫy vẫy. *Nhẫn thì để ở ô kim loại.* ~BAT-207@.3:-9
+# buon
+BBC-014 trung | BONG:158.nghi@0 | Tối ấy tớ về nhà. Nhà tớ cũng chia ô. Bố ở ô bố, mẹ ở ô mẹ, Bi ở ô có hàng rào nhựa. Cơm ai người ấy ăn. *Yên tĩnh lắm. Nghe được cả tiếng cái đồng hồ.* ~BAT-160@8:-8 ~BAT-207@.3:-8
+ can | BI.meu.noi | {BI} Chị ơi. *Em không muốn cái kẹo này là của em nữa.* Chị lấy một nửa đi.
+ can | BONG:158.nguong.noi | "Không được. *Lẫn mất.*"
+ can | ME.meu.noi | {ME} Bông ơi. Mẹ muốn gắp cho con miếng cá. *Mà tay mẹ không với qua được vạch.*
+BBC-198 trung | BAN.meu@0 | Tớ đi tìm bà ngoại. Bà ở một ô riêng, cuối phố. Trên ô ghi hai chữ: "*Hay lẫn.*" Chính tay tớ dán cái nhãn ấy. Bà ngồi một mình, tay vẫn ôm cái túi vải. ~BAT-207@.3:-8
+ can | BAN.vui.noi | {BAN} Cháu... Bi... à, Bông! Bông hả? *Đấy, ngồi một mình thì đỡ lẫn thật.*
+ can | BAN.meu.noi | {BAN} Bà biết bà hay lẫn chứ. Bà sợ có hôm bà quên mất đứa nào. Nên bà cứ *gọi hết một lượt cho chắc*.
+ can | BONG:158.khoc.noi | "Bà gọi cả nhà... là để *không sót ai* ạ?"
+ can | BAN.long.noi | {BAN} Ừ. Lẫn giữa các cháu thì bà không sợ. *Bà chỉ sợ không còn ai để mà lẫn.*
+== GIỎ LẪN VUI
+# nguy 47
+BBC-252 rong! | N20.Đơ_cứng@.45 BONG:158.ha@-.3 | *Cạch.* Tiếng gì đấy ở ngoài phố. Mấy đường kẻ bắt đầu dựng lên thành tường. Người trong ô cứng lại, như tượng. Vì chẳng có gì chạm vào gì, nên *chẳng có gì động đậy nữa*. ~BAT-241@.2:-2 ~BAT-241@3:-3 ~BAT-241@6:-3 !!CỨNG RỒI!
+ can | DUY.ha.noi | {DUY} Bông! Tớ ở ô đeo kính, ô học giỏi, với ô hay lo! *Ba ô nó kéo tớ ba phía!*
+ can | TEO.ha.noi | {TEO} Ô của tớ ghi "Khác"! *Trong ô có mỗi tớ!*
+ can | THAY.ha.noi | {CT} Tôi đứng ô "người lớn". Mà trong ô không ai hỏi bài tôi. *Tôi giảng cho cái ghế nghe rồi!*
+BBC-252 trung! | BONG:158.ha@0 =721@.7,.1*.9 | Rồi một cái nhãn bay tới dán lên người tớ. "Trẻ con?" Bong ra. "Người lớn?" Bong ra. Tớ mười ba tuổi. *Không ô nào vừa tớ cả.* Đường kẻ dưới chân tớ khép lại. ~BAT-045@4:-5 ~BAT-129@10:-5
+# giai 47
+BBC-198 trung! | BONG:158.ha.noi@-.35 BAN.ha@.35 | Tớ chạy tới ô của bà, tớ xé cái nhãn. Tớ nắm tay bà. Tớ gào lên cái câu mà cả tuần nay tớ chỉ muốn bịt lại: "Bà ơi! *Bà kêu đi bà! Kêu to vào!*" ~BAT-045@2:-4
+ can | BAN.ha.noi | {BAN} Kêu gì hả cháu?
+ can | BONG:158.khoc.noi | "*Kêu lẫn ấy ạ! Lẫn hết đi bà ơi!*"
+BBC-252 rong! | BAN.ha.noi@0*1.2 *131@.7,-.2 *131@-.7,-.3 | Bà hít một hơi, dài lắm. Bà vỗ đùi. Tiếng bà vang từ đầu phố tới cuối phố. ~BAT-286@4:-4
+ can | BAN.ha.noi | {BAN} *ỐI GIỜI ƠI! LẪN HẾT CẢ RỒI!* +.4s
+BBC-174 rong | N99.vui@.5 N64.vui@-.6 *131@0,-.6 *036@0,-.4 | *Ào!* Thóc bay lên thành một cơn lốc, lẫn cả hạt sáng. Đường kẻ tan ra. Cô dâu chú rể ôm nhau. Bột gặp nước. Xà phòng gặp gió. Người cao, người thấp, người đeo kính, *xô hết vào nhau, cười ầm lên*. ~BAT-331@.3:-3 ~BAT-073@6:-4 ~BAT-226@3:-5 !!LẪN HẾT RỒI!
+BBC-014 trung | BI.vui.nhao@-.35 BONG:158.cuoi@.35 | Bi trèo qua hàng rào nhựa, ôm chầm lấy tớ. Kẹo dính đầy tóc tớ. Tớ mặc kệ. Bi đưa tớ nửa cái kẹo, đã mút dở. *Tớ ăn luôn.* ~BAT-065@2:-6
+ can | BI.vui.noi | {BI} Chị ơi, cái này là *kẹo của mình*. Không của em, không của chị.
+BBC-018 trung | =724@.45,.0*1.2^tinh BONG.vui@-.4 BAN.vui@.05 | Rồi hai bà cháu tớ ngồi xuống, cầm sàng, nhặt lại từ đầu. Nhưng lần này không nhặt cho sạch. Thứ gì lẫn mà nguy hiểm thì để riêng. Thứ gì *lẫn mà vui thì cho vào giỏ*. ~BAT-286@.3:-7 ~BAT-222@.3:-10
+ can | BAN.vui.noi | {BAN} Đường với sông thì tách ra. Muối với đường thì tách ra. *Thuốc với kẹo thì tách ngay cho bà.*
+ can | N43.vui.noi | {TT} Bà ơi, còn *Phở Kem*? Bà để cháu xin!
+ can | BO.nguong.noi | {BO} Còn cái áo ông với cái áo bố thì cứ để lẫn. *Áo ông đẹp hơn.*
+ can | ONG.nghi.noi | {ONG} À, thế ra *thằng này mặc áo tao đi ăn cưới*!
+BBC-055 trung | N266.vui.noi@0*1.1 | Phở Kem được vào giỏ LẪN VUI đầu tiên. Bác bán phở treo thêm một dòng vào thực đơn. Mỗi bát kèm *một cái khăn lau nước mắt*. ~BAT-222@.3:-9
+# ket
+BBC-001 trung | N55.vui@.3 THAY.vui@-.6 | Lớp Một với lớp Bảy thì mỗi tuần lẫn nhau một tiết. Anh chị lớp Bảy đọc truyện, em lớp Một thì ngủ. Thầy Nghiêm được ba cái phiếu bé ngoan. *Thầy dán lên cặp.* ~BAT-222@.3:-9
+BBC-171 trung | N24.vui.noi@-.35 =722@.55,-.3*.8 | Sông về với sông, đường về với đường. Nhưng xe buýt số bảy thì xin giữ lại mái chèo. Chủ nhật hằng tuần có một chuyến đi trên nước. *Khách đi đông nhất là mấy con vịt.* ~BAT-291@6:-6 ~BAT-082@12:-5
+BBC-057 trung | %38.vui@.35*1.4 %2.vui@-.4*1.5 | Con vịt được trả lại tiếng vịt. Nhưng nó học được một chữ *meo*, nó tiếc, nó giữ lại. Bây giờ cứ thấy cá là nó kêu một tiếng. Mèo Mướp nghe thấy, *nó suy nghĩ rất nhiều*. ~BAT-080@7:-3 ~BAT-082@3:-5
+BBC-252 trung | BONG.vui@-.35 =721@.4,.1*1.0 | Tớ gỡ hết nhãn. Gỡ mỏi tay. Gỡ xong tớ mới nhìn ra, mọi người *không giống cái nhãn nào hết*. Chú cao đeo kính kia, hóa ra còn biết hát, biết vá xe, biết ru con. ~BAT-045@2:-6 ~BAT-222@.3:-9
+BBC-030 trung | COM.vui@-.35 MIT.vui@.35 | Cái máy bay giấy của Cốm với Mít thì bay qua được rồi. Trên cánh có ghi một dòng, chữ đứa này *lẫn với chữ đứa kia*. Đọc không ra gì cả. Hai đứa cười suốt buổi. ~BAT-073@11:-7
+BBC-014 trung | BAN.vui@0 BI.vui@-.7 BONG.vui@.7 | Còn bà ngoại thì vẫn gọi nhầm. Mà bây giờ, bà gọi tên đứa nào thì *cả lũ cùng chạy ra*. Bà nhìn một lượt. Đủ cả. Bà quên luôn bà định bảo gì. ~BAT-222@.3:-9
+ can | BAN.vui.noi | {BAN} Thôi, *ra đông thế này là được rồi*.
+BBC-018 trung | BONG.vui@0 | Sắp xếp là để sống cho dễ. Chứ mình đâu có sống để đi sắp xếp. Có những thứ, *lẫn vào nhau thì mới ra được món gì đó*. Ví dụ như phở. Ví dụ như một nhà. ~BAT-222@.3:-9
+# lat
+BBC-086 trung | BAN.vui@.35 BONG.vui@-.35 | Hết tuần, bà ngoại về quê. Cả nhà tớ tiễn bà ra bến xe. Bà xách cái túi vải, lần này nặng hơn lúc bà tới. Bà bảo chắc mẹ tớ gói cho nhiều bánh. ~BAT-109@.3:-10 ~BAT-222@.3:-11
+BBC-123 trung | BAN.nghi@-.3 | Tối, bà gọi điện lên. Bà bảo về tới nhà bà mở túi ra. Có hai cái áo. Có gói bánh. *Và có một thằng Bi.* ~BAT-206@.3:-7 !!BI ƠI?
+ can | BI.vui.noi | {BI} Bà ơi, *con lẫn vào đồ của bà* ạ!
+ can | ME.ha.noi | {ME} Bi?! Mẹ tưởng con *đang đánh răng*!
+# chao
+BBC-018 trung | BONG.vui.noi@0 | [[ket:XEM TIẾP PHIM NÀY NHA!]] Lần tới bà gọi nhầm tên, bạn cứ "dạ" một tiếng thật to nhé. Bà đang điểm danh đấy. Bông Đại Tỷ đây. *Hay là Bi nhỉ?* ~BAT-065@12:-6 +7s
