@@ -1,0 +1,159 @@
+tap: 1082
+khung: ngang
+phim: 82
+ten: Đếm cua trong lỗ
+nhom: Cổ tích bị lỗi
+do: BONG=016 BAN=124
+bia: CHƯA CÓ/ĐÃ ĐẾM
+bia_kieu: vat
+bia_lech: -.19
+bia_gan: 1.02,.6,.6
+bia_canh: 55
+bia_luc: .5
+tieude: Đếm Cua Trong Lỗ | Phim Hoạt Hình 3D Bông Đại Tỷ
+mota: Bông chưa thi đã đếm điểm một trăm, chưa tới sinh nhật đã đếm mười món quà. Thứ gì đếm trước cũng hiện ra, nhưng mờ mờ, và đếm sai là nó bỏ đi. Cả phố đua nhau đếm, có người ở luôn trong khách sạn chưa xây. Gợi từ thành ngữ Đếm cua trong lỗ. Số liệu: xương Ishango khoảng 20.000 năm tuổi có nhiều vạch khắc, có thể là một trong những đồ dùng để đếm rất sớm của con người (Viện Khoa học Tự nhiên Hoàng gia Bỉ).
+tukhoa: đếm cua trong lỗ, thành ngữ, sinh nhật, bắt cua, bún riêu, tính trước, hài hước, phim hoạt hình 3D
+ghim: Bạn từng "đếm cua trong lỗ" vụ gì to nhất? Kể đi, tớ hứa không cười to đâu 🦀
+# mo
+BBC-001 trung | N272.vui@.4 BONG.hao@-.4 | Giới thiệu với các bạn, đây là điểm một trăm môn Toán của tớ. Nó hơi mờ. Thỉnh thoảng gió thổi thì nó bay sang bàn bên cạnh. Nhưng mà *nó là của tớ*. ~BAT-292@.3:-7 ~BAT-207@8:-9
+ can | MIT.nghi.noi | {MIT} Khoan. Mai *mới thi* mà?
+ can | BONG.hao.noi | "Thì đấy! Tớ được một trăm rồi, chỉ còn *thiếu mỗi bài thi* thôi!"
+ can | TEO.vui.noi | {TEO} Thế nó có cho tớ *mượn một nửa* không?
+ can | N272.vui.noi | {NHI} Dạ em chào anh! Em là điểm sắp có! *Anh đừng thổi mạnh ạ!*
+BBC-001 trung! | N272.nghi@.4 BONG.ha@-.4 | Điểm một trăm nhìn tớ. Nó nhìn quyển vở trắng tinh của tớ. Rồi nó cúi xuống, *nó buộc dây giày*. Các bạn có hiểu buộc dây giày là sao không? ~BAT-115@4:-6 !!SẮP CHẠY!
+==! ĐẾM CUA TRONG LỖ
+# vd
+BBC-261 trung | BONG:161.nghi@-.35 %42.nghi@.4*.9 | [[tuong:Nếu đếm trước thứ chưa có thì nó hiện ra, nhưng mờ mờ]] Các cụ có câu: *đếm cua trong lỗ*. Cua còn ở dưới lỗ, chưa thấy cái càng nào, mà người ta đã ngồi trên bờ tính xem nấu được mấy nồi riêu. ~BAT-087@.4:-7
+ can | %42.vui.noi | {RU} Chào chị! Trong lỗ có bao nhiêu con thì *em cũng không biết đâu*!
+BBC-016 trung | DUY.vui.noi@.35 | [[so:Khoảng 20.000 năm/Tuổi của xương Ishango có vạch khắc, có thể để đếm/Nguồn: Viện Khoa học Tự nhiên Hoàng gia Bỉ]] Con người mê đếm từ lâu rồi. Có một khúc xương tên là Ishango, *khoảng hai mươi nghìn năm tuổi*, trên có nhiều vạch khắc, có thể là để đếm. ~BAT-087@.4:-7
+ can | TEO.nghi.noi | {TEO} Hai mươi nghìn năm trước đã có người *đếm xem mai ăn mấy cái xương* rồi à?
+BBC-018 trung | N273.vui@.35 | [[luat:Đếm trước thứ chưa có thì nó hiện ra, mờ mờ/Đếm sai thì nó bỏ đi/Làm xong rồi mới đếm thì nó thật]] Còn đây là luật ở phố tớ. Luật thứ ba thì ai cũng gật gù. Gật xong, *ai cũng quay lại làm luật thứ nhất*. ~BAT-087@.4:-7
+== MƯỜI MÓN QUÀ MỜ
+# rac 36
+BBC-014 trung | BONG.hao@0 =846@.6,.2*.8 | Chuyện bắt đầu từ sinh nhật tớ. Còn đúng một tuần. Tớ mặc sẵn váy, đội sẵn vương miện. Tớ ngồi giữa nhà, tớ giơ ngón tay lên: "Quà của bà, một. Quà của ông, hai." Nơ tớ *lóe một cái*. ~BAT-331@11:-5
+BBC-014 rong! | BONG.ha@-.4 =736@.35,.0*1.1^tinh | *Bụp!* Giữa phòng hiện ra một hộp quà. Trong suốt. Nhìn xuyên qua thấy cả cái ti vi. Tớ đếm tiếp ba, bốn, năm. Bụp, bụp, bụp. Đếm tới mười thì *tớ phải trèo lên ghế mà đứng*. ~BAT-292@.2:-3 ~BAT-292@9:-5 ~BAT-292@10:-5 !!BỤP!
+ can | BI.ha.noi | {BI} Chị ơi, *em thò tay vào được này*! Ơ. Em thò ra được bên kia luôn!
+ can | BONG.hao.noi | "Em đừng sờ! Món thứ sáu là *cái xe đạp*. Chị đếm cả chuông rồi đấy."
+BBC-014 trung | N273.vui.noi@.0*1.0 | Từ sau đống quà có một thằng bé con số nhảy ra. Bụng nó ghi số mười hai. Nó chào: "Em là Con Số! Chị cứ đếm, *em cứ chạy*!" Nó vừa nói xong thì trên đầu nó *nhảy ra một dấu cộng*. ~BAT-061@.3:-5 ~BAT-292@12:-6
+ can | BI.vui.noi | {BI} Thế đếm *ngược* thì em bé lại à anh?
+ can | N273.ha.noi | {MAY} Ơ đừng! Đếm ngược là em *bay lên vũ trụ* đấy!
+BBC-015 trung | ME.nghi@.4 BONG.hao@-.35 =737@.0,.3*.6^tinh | Mẹ hỏi tớ định làm gì cho sinh nhật. Tớ đưa mẹ quyển sổ đếm trước. Mười món quà. Ba mươi bảy người khách. Một cái bánh năm tầng. Mẹ lật trang sau, mẹ tìm mục "việc phải làm". *Trang ấy trắng.* ~BAT-222@.3:-9 ~BAT-191@12:-8
+ can | ME.nghi.noi | {ME} Con ơi. Ba mươi bảy người ấy, *con đã mời ai chưa*?
+ can | BONG.vui.noi | "Mẹ yên tâm! Con *đếm rồi* mà!"
+BBC-014 rong! | N274.vui@.35 BONG.vui@-.5 | *Bụp bụp bụp.* Khách hiện ra. Mờ như khói. Họ đứng thành hàng, họ rất lịch sự, họ không ăn gì, vì cầm miếng bánh nào thì miếng bánh ấy rơi xuống đất. ~BAT-292@.2:-4 ~BAT-292@1:-5 !!KHÁCH TỚI!
+ can | N274.vui.noi | {TT} Chào chủ nhà. Chúng tôi là *khách chưa được mời* đây ạ.
+ can | BO.nghi.noi | {BO} Mời các bác ngồi. Ấy, *đừng ngồi vào em bé*.
+BBC-015 trung | =736@.5,.0*.9^tinh BO.vui@-.4 | Bánh năm tầng hiện ra giữa bếp, cao chạm trần. Bố cầm dao cắt một miếng. Dao đi qua bánh, dao đi qua đĩa, *dao cắm phập xuống cái bàn thật*. Mẹ nhìn cái bàn. Bố nhìn đi chỗ khác. ~BAT-293@10:-2
+BBC-015 trung | ONG.vui@-.4 BA.nghi@.35 | Ông bà nội thấy vui, ông bà đếm thử. Ông đếm: "Mai trúng con cá chép ba cân." Bà đếm: "Mai ông tự rửa bát." Trên bàn hiện ra một con cá mờ. Còn *cái ông đang rửa bát thì mờ tới mức không ai nhìn thấy*. ~BAT-292@6:-6
+ can | ONG.nguong.noi | {ONG} Bà đếm cái gì *vừa sức* thôi chứ.
+== KHÁCH SẠN SẮP CÓ
+# rac 38
+ can | BA.vui.noi | {BA} Tôi đếm có mỗi *một buổi* mà ông đã thấy nặng à?
+BBC-057 trung | N273.ha@.4 N117.vui@-.35 | Chuyện lan ra cả phố. Con Số chạy tới đâu, người ta đếm tới đấy. Bác tổ trưởng đếm trước bằng khen Tổ dân phố văn hóa. Bác đóng đinh lên tường, bác treo cái bằng mờ lên. *Đinh thì thật.* ~BAT-292@7:-6
+ can | N117.hao.noi | {TT} Năm nay chắc chắn được! Tôi *dọn sẵn chỗ treo rồi* còn gì!
+BBC-260 rong | N42.hao@-.4 | Cô chủ đất đầu ngõ thì đếm hẳn một cái khách sạn. Chín tầng. Có thang máy. Biển ghi: "*Khách sạn sắp có.*" Khách kéo va li tới ở luôn. Họ ngủ một đêm, sáng dậy thấy mình nằm giữa bãi cỏ, *trên người đầy sương*. ~BAT-292@4:-4 ~BAT-065@12:-6
+ can | N42.hao.noi | {CO} Chỗ chúng tôi có *hồ bơi*! À, chính là cái chỗ anh đang ướt đấy ạ.
+ can | N30.nghi.noi | {TT} Chị cho tôi hỏi, thang máy này *đi lên kiểu gì*?
+ can | N42.hao.noi | {CO} Dạ, thang máy đi lên bằng *niềm tin*. Đi xuống thì bằng... nói chung là xuống nhanh lắm ạ.
+BBC-260 trung | TEO.hao.noi@-.3 =736@.4,.0*.8 | Tèo thì mở cửa hàng bán đồ sắp có. Xe đạp sắp có. Máy chơi game sắp có. Khách đưa tiền thật, Tèo đưa cho cái hộp mờ. Tèo dặn: "*Về nhà nhớ đừng mở nhé.*" ~BAT-065@8:-6
+ can | N43.nghi.noi | {DUY} Cậu bé ơi, tôi mở ra rồi. *Bên trong là không khí.*
+ can | TEO.hao.noi | {TEO} Dạ, không khí *sắp thành xe đạp* đấy chú. Chú phải nuôi nó chứ!
+BBC-070 trung | N72.hao@-.35 BO.nghi@.4 | Ở cơ quan bố, sếp đếm trước tiền thưởng Tết. Cả phòng nhìn cái phong bì mờ mà cười. Có anh đặt mua luôn cái tủ lạnh. Cái tủ lạnh ấy là tủ thật. *Tiền trả góp cũng thật.* ~BAT-222@.3:-9 ~BAT-065@13:-6
+ can | BO.ha.noi | {BO} Mình ơi, anh lỡ đếm *cái xe mới* rồi. Anh bán cái xe cũ rồi. Mai anh... anh đi bộ.
+BBC-026 trung | N22.vui.noi@.35 N274.nghi@-.3 | Bác bán phở đếm trước một trăm bát. Khách mờ ngồi kín quán. Ngồi từ sáng tới trưa, không ai gọi gì. Khách thật tới thì hết chỗ. Bác phải ra ngoài vỉa hè, *bác đứng nhìn quán mình đông*. ~BAT-222@.3:-8
+ can | N22.meu.noi | {BO} Chưa bao giờ quán tôi *đông mà ế* như hôm nay.
+BBC-133 trung | N105.vui@-.35 N43.hao@.4 | Ở chợ đêm, người ta còn trả tiền bằng tiền sắp có. Bà bán chè cầm tờ giấy bạc mờ, bà soi lên đèn. Bà trả lại tiền thừa, *cũng bằng tiền sắp có*. Hai người cúi đầu chào nhau, không ai lỗ, không ai có chè. ~BAT-065@9:-6
+BBC-001 rong | THAY.nghi.noi@-.55 N175.hao@.4 | Lớp tớ thì ba mươi đứa có ba mươi con điểm mười mờ, đứng xếp hàng cuối lớp. Thầy Nghiêm giao bài tập. Cả lớp chỉ tay ra sau: "Thưa thầy, *bọn em có điểm rồi ạ*!" ~BAT-292@4:-6
+ can | THAY.nghi.noi | {CT} Thế à. Vậy *thầy cũng đếm trước*. Chiều nay, ba mươi em ở lại lớp.
+ can | DUY.ha.noi | {DUY} Thưa thầy! Cái thầy đếm... *nó không mờ ạ*!
+BBC-171 trung | N171.vui.noi@0 | Chị phóng viên đứng bên bờ sông: "Kính thưa quý vị, thành phố ta giàu nhất cả nước. *Tính theo cách đếm trước.*" Sau lưng chị là một cây cầu mờ. Có một bác vừa đi xe lên cầu. ~BAT-219@.3:-9 ~BAT-196@13:-3
+# vd
+ can | N40.ha.noi | {TT} Alo? Tôi đi được *nửa cầu* rồi! Nửa kia hôm nào có ạ?!
+BBC-259 rong | ONG.vui@.3 BONG.hao@-.35 | Chủ nhật, ông nội rủ tớ ra ruộng bắt cua. Tớ mặc nguyên cái váy sinh nhật. Tớ đứng trên bờ, tớ chỉ từng cái lỗ: một con, hai con, mười con, năm mươi con. Cái giỏ của tớ *đầy cua mờ*. ~BAT-222@.3:-8 ~BAT-292@12:-5
+ can | ONG.nghi.noi | {ONG} Cháu thò tay xuống lỗ *lần nào chưa*?
+ can | BONG.hao.noi | "Cháu đếm nhanh hơn ông mà! Ông mới có *hai con*!"
+BBC-261 trung | %42.nghi@.35*.9 | Các bạn có biết dưới lỗ, bọn cua đang làm gì không? Bọn nó ngồi nghe. Nghe tớ đếm tới ba mươi thì một con cua quay sang vợ: "Bà nó ơi, *nhà mình đẻ thêm bao giờ thế?*" ~BAT-207@.3:-9
+BBC-259 trung! | %41.gian@.62*.85 BONG.ha@-.35 | Đếm tới bốn mươi chín thì có một con cua to bằng cái bàn thò mắt lên khỏi bờ. Nó nhìn cái vương miện của tớ. Nó nhìn ngón tay của tớ đang chỉ vào nó. Tớ đếm luôn. *Tớ đếm nó thành hai con.* ~BAT-293@3:-5 ~BAT-292@12:-5
+ can | BONG.hao.noi | "Mắt nó cách xa nhau thế kia, *chắc là hai con đứng cạnh nhau*!"
+ can | %41.gian.noi | {TT} Hai con cái gì. *Một mình tao đây này!*
+BBC-259 trung | ONG.vui.noi@.0 =738@.55,.0*1.0^tinh | Ông không cãi. Ông xắn quần, ông lội tiếp. Ông thò tay vào lỗ thứ ba, ông rút tay ra, có con cua kẹp vào ngón. Ông xuýt xoa: "*Ba.*" ~BAT-196@4:-6 ~BAT-293@10:-3
+ can | ONG.vui.noi | {ONG} Ba con này *biết đau*. Mà ông cũng biết đau. Thế là thật rồi.
+BBC-015 trung | ONG.vui@.4 BONG.nguong@-.35 =739@.0,.5*.6 | Tối ấy nhà tớ ăn riêu cua. Nồi riêu ba con cua của ông thơm lừng cả ngõ. Còn năm mươi con của tớ thì mẹ đổ vào nồi, mẹ đậy vung, mẹ mở vung. *Nước sôi rất trong.* ~BAT-222@.3:-9 ~BAT-196@11:-9
+== BA MƯƠI BẢY NGƯỜI BẠN
+# rac 41
+ can | BO.vui.noi | {BO} Nước này trong, uống *mát*. Vị... vị tương lai con ạ.
+ can | ME.nghi.noi | {ME} Ngày mai con ăn riêu của ông hay *riêu của con*?
+BBC-012 trung | BONG.hao@0 =737@.6,.0*1.0^tinh | Tới gần sinh nhật, tớ đếm tới thứ quan trọng nhất. Tớ mở trang mới, tớ ghi: "*Bạn thân.*" Rồi tớ đếm. Một, hai, ba. Tớ đếm tới ba mươi bảy. ~BAT-191@8:-6 ~BAT-292@13:-5
+BBC-018 trung | TEO.vui@-.65 MIT.vui@-.22 COM.vui@.22 DUY.vui@.65 | Đúng lúc ấy thì Tèo, Mít, Cốm, Duy tới. Bốn đứa ôm bốn thứ giấu sau lưng. Cốm hỏi: "Bông ơi, tụi tớ sang phụ cậu treo bóng nhé?" *Tớ đang bận đếm.* ~BAT-222@.3:-9
+ can | BONG.hao.noi | "Khoan, đừng nói! Tớ đang ở số ba mươi tư. Tèo hả? *Tèo là số ba mươi lăm.*"
+ can | TEO.nghi.noi | {TEO} Ơ. Tớ tưởng tớ là *Tèo*?
+ can | DUY.nghi.noi | {DUY} Theo tớ đếm thì ở đây có bốn người. *Cậu đang mời thêm ba mươi ba ai vậy?*
+ can | BONG.hao.noi | "Thì... những người *sắp thân*!"
+BBC-018 trung | COM.meu@.25 BONG.vui@-.4 | Cốm cầm một cái hộp gói giấy hoa, dán băng dính lệch lệch. Cốm chìa ra. Tớ liếc qua, tớ bảo: "À quà số bảy! Cứ để đấy đi, *tớ đếm rồi*." Tớ không cầm. Tay tớ đang bận cầm bút. ~BAT-207@3:-9
+ can | COM.meu.noi | {COM} Tớ làm cái này *ba tối* đấy.
+ can | BONG.hao.noi | "Ba tối hả? Để tớ ghi: *số ba*."
+BBC-018 trung! | MIT.gian.noi@.0 | Mít buông tay xuống: "Cậu đếm bọn tớ như đếm cua ấy." Mít quay lưng, Mít đi. Rồi Duy. Rồi Tèo. *Cốm đi sau cùng, Cốm mang cả cái hộp về.* ~BAT-181@7:-6 !!ƠỞ...
+ can | MIT.gian.noi | {MIT} Cậu có ba mươi bảy bạn cơ mà. Thiếu bốn đứa *chắc không sao đâu nhỉ*?
+BBC-014 rong! | N274.nghi@.35 =736@-.3,.0*1.0 BONG.ha@-.75 | *Phụt.* Đếm sai rồi. Ba mươi bảy trừ bốn. Hộp quà mờ thứ nhất đứng dậy, nó đi ra cửa. Rồi thứ hai. Rồi khách. Họ xếp hàng về rất trật tự. Người cuối cùng còn *tắt đèn giúp tớ*. ~BAT-115@.2:-3 ~BAT-142@14:-4 !!PHỤT!
+ can | N274.nghi.noi | {TT} Cảm ơn chủ nhà. Tiệc *không có gì* để chê ạ.
+ can | BONG.ha.noi | "Khoan! Quà ơi! *Xe đạp ơi!* Để lại cái chuông cũng được!"
+BBC-001 trung | N272.nghi@.35 BONG.nguong@-.4 | Hôm sau là ngày thi. Tờ đề ra trước mặt, tớ không làm được câu một. Tớ quay sang điểm một trăm của tớ. Nó buộc xong dây giày rồi. Nó vẫy tay. *Nó chạy ra cửa sổ.* ~BAT-115@11:-4
+ can | N272.nghi.noi | {NHI} Em xin lỗi chị. Em đi tìm *người có làm bài* ạ.
+# buon
+BBC-014 trung toi=.35 | BONG:063.nguong@0 | Tối sinh nhật tớ. Bố tăng ca, vì bố phải trả tiền cái xe chưa có. Mẹ thì đi chợ, mẹ bảo mẹ về muộn. Trên bàn còn đúng một cây nến. Tớ mở quyển sổ ra. *Trang nào cũng tự gạch hết rồi.* ~BAT-103@.3:-9
+BBC-117 trung toi=.2 | BONG:063.nguong@0 | Tớ chạy ra ngõ xem có ai không. Có tiếng cười ở đâu đó. Tớ nghe như tiếng Tèo. Tớ đứng dưới cửa sổ, tớ định gọi. Nhưng gọi thì gọi làm sao. *Tớ chỉ nhớ mỗi số của nó.* ~BAT-207@.3:-8
+BBC-014 trung toi=.35 | N273.meu@.4*.8 BONG:063.nguong@-.35 | Con Số ngồi bên cạnh tớ. Nó đếm lùi khe khẽ: ba mươi bảy, hai mươi, năm. Rồi nó dừng lại ở số không. Nó thì thầm: "Em đi được chưa ạ? *Em hết người rồi.*" ~BAT-207@.3:-7
+ can | BONG:063.khoc.noi | "Tớ có bốn người thật. *Mà tớ lại đi đếm tới ba mươi bảy.*"
+BBC-018 trung toi=.4 | ONG.nghi@.35 BONG:063.meu@-.35 | Ông nội ra hiên, ông ngồi xuống cạnh tớ. Tay ông còn vết cua kẹp. Ông không nói gì về sinh nhật. Ông chỉ hỏi: "Mai cháu có rảnh không? *Ông thiếu một người xách giỏ.*" ~BAT-103@.3:-9
+== MỘT CON CUA THẬT
+# nguy 47
+BBC-057 rong! | N117.ha@-.4 N42.ha@.35 | *Rầm rầm rầm!* Sáng ra, cả phố loạn. Mọi thứ đếm trước cùng đứng dậy bỏ đi một lúc. Khách sạn chín tầng xách vali. Bằng khen nhảy khỏi đinh. Chiếc cầu mờ rút chân lên khỏi sông, *nó đi thẳng ra bến xe*. ~BAT-129@.2:-2 ~BAT-293@3:-5 !!ĐI HẾT RỒI!
+ can | N42.ha.noi | {CO} Khách sạn của tôi! Đứng lại! *Tôi in danh thiếp rồi!*
+ can | N72.ha.noi | {CT} Giữ cái phong bì lại! *Ai giữ được thì chia đôi!*
+ can | N40.ha.noi | {TT} Ơ kìa, thế tôi đang đứng ở tầng mấy đây?! *Á á á!*
+BBC-070 trung | N72.ha@.35 BO.ha@-.4 | Ở cơ quan bố, cái phong bì mờ đi thang bộ. Cả phòng đuổi theo mười hai tầng. Bố chạy nhanh nhất, *vì bố không còn xe*. Xuống tới sân thì nó đã chui qua khe cửa, nó còn vẫy lại một cái. ~BAT-115@4:-5
+BBC-150 rong | N273.ha@.0*1.2 =736@-.55,-.2*.9 =736@.6,-.2*.8 | Ở bến xe, Con Số đứng soát vé. Quà chưa có, nhà chưa có, điểm chưa có, xếp hàng dài tới tận cầu vượt. Người ta gào gọi. Không cái nào quay đầu. *Chúng nó có là của ai đâu mà quay đầu.* ~BAT-065@.3:-7
+ can | N273.ha.noi | {MAY} Chuyến này đi *Chỗ Chưa Tới*! Ai chưa có gì thì lên trước ạ!
+# giai 47
+BBC-259 trung | BONG:161.nghi@-.35 ONG.vui@.35 | Tớ không chạy theo. Tớ cất váy, tớ mặc bộ đồ nâu của bà, tớ đội nón lá. Tớ xuống ruộng. Nước lạnh ngắt. Bùn chui vào kẽ chân. Tớ nhìn cái lỗ đầu tiên. *Tớ không đếm. Tớ thò tay.* ~BAT-196@6:-5 ~BAT-222@.3:-9
+ can | ONG.vui.noi | {ONG} Sợ không?
+ can | BONG:161.nguong.noi | "Dạ sợ. *Hôm nọ đứng trên bờ thì cháu không sợ.*"
+BBC-261 trung! | %42.gian@.35*1.0 BONG:161.nghi@-.4 | Bên trong tối om. Tớ mò. Có cái gì cứng cứng. Có cái gì có lông. Có cái gì *kẹp tớ một phát*. ~BAT-293@7:-1 !!Á Á Á!
+ can | BONG:161.ha.noi | "Đau quá! Ông ơi! *Nó là thật! Nó thật ông ơi!*"
+ can | %42.gian.noi | {RU} Chị nói cứ như là *hôm qua em giả* ấy!
+BBC-259 trung! | BONG:161.ha@-.2 %42.vui@.4*.8 *134@0,-.5 | Tớ rút tay lên. Một con cua. Đầy bùn. Bé tí. *Mà không nhìn xuyên qua được.* Tớ giơ nó lên trời, tớ hét to nhất đời tớ: "Mộttt!" Cả cánh đồng nghe thấy. ~BAT-331@2:-3 !!MỘT!
+ can | ONG.ha.noi | {ONG} Cháu hét thế thì *cả ruộng biết đường trốn* mất!
+BBC-259 rong | %41.nghi@.55*.9 BONG:161.nghi@-.65 | Trời ơi. Từ cái lỗ to nhất, anh Cua Cả bò lên. To bằng cái bàn. Anh giơ hai cái càng, anh hỏi: "Hôm nọ có đứa đứng trên bờ đếm nhà tao *năm mươi khẩu*. Đứa nào?" ~BAT-293@3:-2
+ can | BONG:161.nguong.noi | "Dạ... em ạ. Em xin lỗi. Em đếm mà em *không gõ cửa*."
+ can | %41.nghi.noi | {TT} Thế thì mày xuống đây dọn cỏ cho nhà tao. *Xong một luống, tao cho đếm một con.*
+BBC-261 trung | %42.vui@.3*.9 BONG:161.vui@-.45 | Bọn cua con bu lại xem tớ nhổ cỏ. Có đứa trèo lên nón tớ, có đứa kẹp hộ tớ một ngọn. Tớ hỏi nhà các em có bao nhiêu người. Chúng nó đồng thanh: "*Đông lắm! Chưa ai đếm được đâu ạ!*" ~BAT-293@5:-7
+BBC-259 trung | BONG:161.nghi@-.2 =740@.5,.0*1.1^tinh | Tớ nhổ cỏ một luống, tớ gạch một dấu. Tớ vác nước cho bà cụ bên cạnh, một dấu nữa. Tớ sửa lại bờ ruộng bị lở, thêm một dấu. Tới trưa thì trên bảng có chín dấu. *Trong giỏ có chín con cua.* ~BAT-191@3:-5 ~BAT-191@7:-5 ~BAT-191@11:-5
+ can | ONG.vui.noi | {ONG} Chín con. Thế là *đủ một nồi* rồi đấy.
+ can | BONG:161.vui.noi | "Ông ơi, sao chín con này *nặng hơn năm mươi con* hôm nọ ạ?"
+ can | ONG.vui.noi | {ONG} Con cua thật thì nó mới *cãi lại* được. Nó cãi, nên nó nặng.
+BBC-057 trung | BONG:161.nguong@-.4 COM.nghi@.35 | Rồi tớ đi bộ sang từng nhà. Tớ không mang sổ. Tớ gõ cửa nhà Cốm, tớ nói một mạch: "Tớ xin lỗi. Cậu không phải số bảy. Cậu là Cốm. *Cho tớ xem cái cậu làm ba tối với.*" ~BAT-181@4:-6
+ can | COM.vui.noi | {COM} Nó là cái *khung ảnh*. Mới có chỗ để ảnh thôi. Tại *chưa chụp mà*.
+ can | TEO.vui.noi | {TEO} Khoan, có ăn bún riêu không? Tớ hỏi cho *chắc chắn* thôi.
+ can | MIT.vui.noi | {MIT} Thế tớ là số mấy?
+ can | BONG:161.vui.noi | "Cậu là *Mít*. Mít hay dỗi. Mít nói đúng."
+ can | DUY.vui.noi | {DUY} Tớ có mang máy tính. Nhưng hôm nay *tớ để ở nhà*.
+BBC-057 trung | N117.nghi@-.35 N22.vui@.35 | Cả phố thấy tớ xách giỏ cua đi qua, người ta cũng nguôi dần. Bác tổ trưởng nhìn cái đinh trên tường. Bác cầm chổi, bác ra quét ngõ. Quét xong một ngõ, *bác bấm một ngón tay*. ~BAT-207@.3:-8
+ can | N42.vui.noi | {CO} Thôi thì... tôi xây *một phòng* trước đã. Một phòng cho thuê thật.
+ can | N117.vui.noi | {TT} Cái đinh này thì tôi treo tạm *cái chổi*.
+# ket
+BBC-018 rong | BONG:161.vui@-.75 TEO.ha@-.4 MIT.vui@-.05 COM.vui@.32 DUY.vui@.7 =739@-1.05,.7*.6 | Sinh nhật tớ trễ một ngày. Không có bánh năm tầng. Có một nồi bún riêu chín con cua, có bốn người bạn, có cả nhà tớ. Tớ nhìn quanh. Tớ đếm. *Lần này đếm xong thì không ai mờ đi cả.* ~BAT-222@.3:-9
+ can | BONG:161.vui.noi | "Mười người. *Đủ.*"
+ can | MIT.vui.noi | {MIT} Cậu đếm sót rồi. *Thêm con Mướp.*
+ can | TEO.hao.noi | {TEO} Tớ ăn ba bát rồi. Ấy, *tớ ăn xong tớ mới đếm* đấy nhé!
+BBC-018 trung | COM.vui@.4 BONG:161.vui@-.35 | Cốm đặt cái khung ảnh lên bàn. Bố bấm máy: "Một, hai, ba!" Đấy là lần duy nhất trong tuần có người đếm trước *mà không sao cả*. ~BAT-292@8:-6
+BBC-001 trung | THAY.vui@.4 BONG.nghi@-.35 | Thầy trả bài thi. Tớ được bốn điểm. Đỏ chót. Rất rõ. Không nhìn xuyên qua được. Tớ xin thầy cho làm lại. Tớ học một tuần, tớ được bảy. *Điểm bảy ấy ở lại với tớ tới giờ.* ~BAT-191@8:-7
+BBC-259 trung | ONG.vui@.35 BONG:161.vui@-.35 | Ông bảo: "Đếm trước thì không có tội. Người ta phải mơ thì mới xuống ruộng chứ. *Chỉ là mơ xong thì nhớ xắn quần.*" ~BAT-222@.3:-8
+ can | ONG.nghi.noi | {ONG} Mà lần sau nhớ *thò tay trái*. Tay phải để còn viết bài.
+BBC-018 trung | BONG:161.vui@0 | Thứ mà mình đếm trước thì bao giờ cũng nhiều, mà nó không ở lại. Thứ mình làm xong rồi mới đếm thì ít hơn, nhưng cầm được, ăn được, *và có khi nó còn kẹp mình nữa*. ~BAT-222@.3:-9
+# lat
+BBC-014 trung | BI.hao@0 =737@.55,.0*1.0^tinh | À, quyển sổ đếm trước, tớ vứt ra góc nhà. Bi nhặt được. Bi ngồi trong góc, Bi đếm rất say sưa: "Em trai, một. Em gái, hai. Em trai nữa, ba." ~BAT-292@6:-5 ~BAT-292@8:-5
+BBC-014 rong! | N274.vui@.35 BI.hao@-.4 ME.ha@-.75 | *Bụp bụp bụp!* Mẹ bước vào. Mẹ nhìn mười hai đứa bé mờ mờ đang ngồi quanh mâm cơm. Mẹ quay sang bố. Bố giơ hai tay lên. ~BAT-292@.2:-2 ~BAT-292@1:-3 !!MƯỜI HAI EM!
+ can | BO.ha.noi | {BO} Không! *Không phải anh đếm!*
+ can | ME.nghi.noi | {ME} Bi. *Xóa.* Xóa ngay cho mẹ.
+# chao
+BBC-018 trung | BONG:161.vui.noi@0 | [[ket:XEM TIẾP PHIM NÀY NHA!]] Tớ định nói là video này được một triệu lượt xem. Nhưng mà thôi. Tớ đếm bạn trước đã. *Một.* Một người thật là vui rồi. Bông Đại Tỷ đây. ~BAT-292@9:-6 +7s
