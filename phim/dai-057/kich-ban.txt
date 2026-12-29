@@ -1,0 +1,171 @@
+tap: 1057
+khung: ngang
+phim: 57
+ten: Nếu cả ngày chỉ được nói câu hỏi
+nhom: Sân trường
+do: BONG=009
+bia: CẤM/TRẢ LỜI
+bia_kieu: vat
+bia_lech: -.14
+bia_gan: 1.02,.6,.6
+bia_canh: 29
+bia_luc: .5
+tieude: Nếu Cả Ngày Chỉ Được Nói Câu Hỏi? | Phim Hoạt Hình 3D Bông Đại Tỷ
+mota: Thầy điểm danh, Tèo đáp "Có!" và đông cứng tại chỗ. Bác Dấu Chấm đình công rồi: ai nói câu có dấu chấm là đứng hình. Cả lớp chỉ được hỏi, căng tin bán phở bằng câu hỏi, trọng tài thổi phạt bằng câu hỏi, phường họp ra biên bản toàn dấu hỏi. Tới lúc xe dưa hấu trôi dốc về phía Bi thì Bông lỡ miệng: "Tớ biết rồi!" Số liệu: trẻ 2 đến 5 tuổi hỏi trung bình 107 câu mỗi giờ khi trò chuyện với người lớn (Chouinard, 2007).
+tukhoa: câu hỏi, dấu chấm, dấu hỏi, điểm danh, học đường, biết lắng nghe, hài hước, phim hoạt hình 3D
+ghim: Bạn thử bình luận bằng đúng một câu hỏi thôi, ai lỡ có dấu chấm là đông cứng nhé? ❓
+# mo
+BBC-001 trung | THAY.vui.noi@-.4 TEO.vui@.4 | Sáng thứ Hai. Thầy mở sổ điểm danh. Thầy gọi: "Tèo có đi học không?" Tèo giơ tay thật cao, đáp thật to, đúng *một chữ*. ~BAT-222@.3:-9
+ can | TEO.vui.noi | {TEO} *CÓ!*
+BBC-001 trung! | =589@.0,.0*1.3 | *Cạch.* Tèo đứng im. Tay vẫn giơ. Mồm vẫn há. Mắt không chớp. Có con ruồi bay vào đậu lên mũi Tèo, Tèo *cũng không đuổi*. ~BAT-241@.2:-3 !!CẠCH!
+ can | MIT.ha.noi | {MIT} Thầy ơi! *Tèo đông cứng rồi ạ!*
+BBC-001 trung! | MIT.Đơ_cứng@-.3 DUY.nghi.noi@.4 | *Cạch.* Mít cũng đứng im. Duy đẩy kính lên, giọng rất bình tĩnh: "À, tớ hiểu rồi. Nguyên nhân là..." ~BAT-241@.2:-3 ~BAT-241@6.5:-3
+BBC-001 trung | BONG.ha@-.4 DUY.Đơ_cứng@.4 | *Cạch.* Còn mình tớ. Tớ lấy hai tay bịt mồm lại. Tớ nhìn quanh. Tớ hỏi, thật khẽ. ~BAT-207@.3:-8
+ can | BONG.ha.noi | "Có... có chuyện gì đang xảy ra *thế*?"
+ can | BONG.nghi | Tớ đợi. Một giây. Hai giây. Tớ *vẫn cử động được*. Bạn có thấy tớ vừa làm gì không?
+ can | THAY.nghi.noi | {CT} Ơ... thế... *thế thầy có nên gọi bạn tiếp theo* không nhỉ?
+==! NẾU CẢ NGÀY CHỈ ĐƯỢC NÓI CÂU HỎI
+# vd
+BBC-001 trung | BONG.vui.noi@-.35 =590@.55,.0*1.1^tinh | [[tuong:Nếu cả ngày chỉ được nói câu hỏi]] Bình thường mình nói một trăm câu thì mấy câu là câu hỏi nhỉ? Tớ thì tớ biết. Tớ toàn *trả lời*. Kể cả khi chẳng ai hỏi. ~BAT-087@.4:-7
+BBC-001 trung | DUY.vui.noi@.35 | [[so:Trung bình 107 câu/Trẻ 2 đến 5 tuổi hỏi người lớn mỗi giờ/Nguồn: Chouinard, 2007]] Ngày xưa mình giỏi hơn. Có nhà khoa học ngồi đếm rồi: trẻ con từ hai đến năm tuổi, mỗi giờ hỏi người lớn trung bình *một trăm lẻ bảy câu*. ~BAT-087@.4:-7
+BBC-014 can | ME.nghi.noi | {ME} Đếm hộ thôi à? *Có ai trả lời hộ không?*
+ can | BO.nghi.noi | {BO} Thế hồi bé Bông hỏi câu gì nhiều nhất ấy nhỉ?
+ can | ME.vui.noi | {ME} "Vì sao". *Xong tới "vì sao lại vì sao".*
+BBC-001 trung | &213(0>1)@0,-.2 | [[luat:Chỉ được nói câu hỏi/Câu nào có dấu chấm thì đứng hình một phút/Lần sau lâu gấp đôi lần trước]] Còn hôm ấy, luật thế này. Một phút. Rồi hai phút. Rồi bốn phút. *Tới lần thứ mười thì hết cả buổi học.* ~BAT-087@.4:-7
+ can | DUY.nghi.noi | {DUY} Tớ tính rồi. Lần thứ mười là *năm trăm mười hai phút*. Hơn tám tiếng đấy.
+== DẤU CHẤM ĐÌNH CÔNG
+# rac 36
+BBC-004 trung | N197.gian@.35 BONG.nguong@-.35 | Thủ phạm đứng ngay ở cổng trường. Tròn xoe, đen thui, đội mũ gác cổng. *Bác Dấu Chấm.* Bác giơ quyển vở văn của tớ lên. Cả bài ba trang của tớ, từ đầu tới cuối, là *một câu*. ~BAT-207@11:-9
+ can | N197.gian.noi | {BH} Ba trang mà *không có nổi một dấu chấm* à? Người ta đọc, người ta thở vào lúc nào?
+ can | N197.gian.noi | {BH} Mười một năm tôi đứng cuối câu, có ai *thèm nhìn tôi* chưa? Thế các cháu có cần tôi không?
+ can | BONG.nguong.noi | "Dạ... bác ơi... cháu *định chấm ở trang bốn* có được không ạ?"
+ can | N197.gian.noi | {BH} Trang bốn *ở đâu*?
+BBC-004 trung | N197.gian@.35 N20.nghi.noi@-.35 | Bác giở tiếp vở của cả lớp ra. Tèo chấm bằng vết mực rơi. Mít chấm hình trái tim. Có bạn viết xong cả bài rồi rắc một nắm dấu chấm ở cuối trang, kèm lời nhắn: "*Thầy rắc hộ em.*" ~BAT-044@2:-6 ~BAT-044@6:-6
+BBC-004 trung | N197.nghi@.35 BONG.ha@-.35 | Rồi bác thu hết dấu chấm của cả thành phố, bỏ vào một cái túi, khoác lên vai. Ai muốn dùng thì phải xin phép. Mà *câu xin phép thì phải là câu hỏi*. ~BAT-129@8:-7
+BBC-001 trung | N198.vui.noi@.35 BONG.vui@-.35 | May mà còn có cô Dấu Hỏi. Cô mang theo cái băng gạc màu cam, đi gỡ cho từng người đông cứng. "Ai đang cứng đấy? Có lạnh không? *Có muốn cô xoa lưng không?*" ~BAT-242@7:-6
+BBC-001 trung | TEO.ha.noi@0 | Tèo cựa quậy được. Tèo thở phào một cái, sung sướng quá, hét lên: ~BAT-226@2:-7
+ can | TEO.vui.noi | {TEO} *Ôi thoát rồi!*
+BBC-001 trung | =589@.35,.0*1.2 BONG.ha@-.45 | *Cạch.* ... Hai phút. Cô Dấu Hỏi nhìn tớ. Tớ nhìn cô. Cô thở dài, *lại mở cuộn băng ra*. ~BAT-241@.2:-3
+ can | N198.nghi.noi | {CO} Cháu này... *có hay thế này* không các cháu?
+BBC-001 trung | BONG.hao@-.35 =846@.4,.4*.8^tinh | Được cái nơ của tớ có phép. Hễ ai sắp lỡ miệng là nó nhấp nháy. Thế là tớ thành người báo động. Ai định nói gì, *nhìn nơ tớ trước đã*. ~BAT-331@4:-6
+BBC-001 rong | BONG.ha@-.9 N175.nghi@.4 | Nhưng nói chuyện mà cứ phải nhìn lên đầu người khác thì cũng mỏi. Cuối giờ, cả lớp tớ *đứa nào cũng ngửa cổ*, trông như một đàn gà con đang uống nước. ~BAT-331@3:-7
+ can | TEO.nghi.noi | {TEO} Nơ có đang nháy không? Giờ có nháy không? *Thế còn giờ?*
+BBC-001 trung | THAY.nghi.noi@-.35 =593@.4,.0*1.1 | Thầy vẫn phải dạy. Thầy phát phiếu bài tập, cả tờ có đúng một câu: "Vì sao?" Cả lớp ngẩng lên. Thầy hỏi: "Các em *có thấy khó không*?" ~BAT-044@3:-6
+ can | COM.nghi.noi | {COM} Thầy ơi, em trả lời bằng *một câu hỏi khác* có được không ạ?
+ can | THAY.vui.noi | {CT} Sao em lại *thông minh thế*?
+BBC-001 trung | MIT.vui.noi@-.35 COM.vui@.35 | Được cái học kiểu này không ai ngủ gật. Muốn nói gì cũng phải nghĩ. Có bạn cả năm chưa phát biểu, hôm ấy hỏi liền bốn câu. Thầy nhìn bạn ấy, thầy hỏi: "*Em ngồi đây từ bao giờ thế?*" ~BAT-222@.3:-9
+BBC-001 trung | DUY.nghi.Cầm_bút_viết@-.3 THAY.vui@.45 | Bài kiểm tra Sử hôm ấy hay lắm. Đề hỏi: "Ai đánh trận này?" Duy viết: "Có phải là người mà em với thầy *cùng đang nghĩ tới* không ạ?" Thầy cho chín điểm rưỡi. ~BAT-191@5:-6
+== PHỞ À? BÚN CHĂNG?
+# rac 38
+BBC-068 trung | N70.vui@-.35 =591@.4,.1*1.1 | Giờ ra chơi. Căng tin treo thực đơn mới. Món chính: "Phở à? Bún chăng? Hay là cơm?" Món phụ: "Nem nhé?" Trang cuối cùng ghi: "*Tính tiền chưa?*" ~BAT-222@.3:-9
+ can | BONG.nghi.noi | "Cô ơi, cô có thấy *mặt cháu giống mặt người đói* không ạ?"
+ can | N70.nghi.noi | {CO} Thế cháu có thấy *cái nồi kia giống nồi phở* không?
+ can | BONG.vui.noi | "Nếu cô múc một bát thì *có ai giận* không ạ?"
+ can | N70.vui.noi | {CO} Có hành không? Có ớt không? *Có mang tiền không?*
+ can | BONG.nghi.noi | "Hai mươi lăm nghìn *có phải là đủ* không ạ?"
+ can | N70.nghi.noi | {CO} Thế *sao cháu còn đứng đấy*?
+BBC-068 trung | MIT.nghi.noi@-.35 N70.vui@.35 | Mua một bát phở hết mười chín câu hỏi. Tới lượt Mít, Mít nhìn bát, Mít nhìn cô, mặt đỏ lên. Mít quên mất là phở *vừa bưng ra*. ~BAT-078@8:-6
+ can | MIT.ha.noi | {MIT} *Nóng!*
+BBC-068 trung! | MIT.Đơ_cứng@0 | *Cạch.* Đông cứng mà lưỡi vẫn còn thè ra. Đấy là người duy nhất hôm ấy vừa nóng vừa lạnh. ~BAT-241@.2:-3 !!CẠCH!
+ can | N70.ha.noi | {CO} Có ai... *có ai đút hộ bạn ấy ngụm nước* không?
+BBC-107 rong | N175.vui@.2 N27.nghi@-.9 | Ra sân thì đá bóng. Cũng toàn câu hỏi. "Sao không chuyền?" "Cậu có chân không?" "Đấy là chân cậu à?" "*Thế chân tớ đâu?*" ~BAT-230@4:-9
+ can | N27.nghi.noi | {TT} Có vào không nhỉ? Có việt vị không nhỉ? *Có ai nhìn thấy gì không?*
+ can | N175.nghi.noi | {NHI} Hay là mình... *đá lại từ hôm qua* có được không?
+BBC-107 trung | TEO.hao@-.35 DUY.ha@.35 | Tèo dẫn bóng qua ba người, vì ba người ấy *đang đông cứng*. Một bạn cứng lúc hô "Chuyền đây!" Một bạn cứng lúc hô "Của tớ!" Thủ môn thì cứng từ lúc hô "Yên tâm!" ~BAT-241@3:-6 ~BAT-241@6:-6
+BBC-107 trung | N27.nghi.noi@-.35 =046@.4,.0*1.2 | Quả bóng nằm lù lù trong lưới. Ai cũng thấy. Mà không ai được nói. Trọng tài giơ bảng tỉ số lên, bảng ghi: "*Mấy, mấy?*" ~BAT-058@.3:-8
+ can | TEO.gian.noi | {TEO} Trọng tài ơi, trọng tài *có đeo kính không*?
+ can | N27.gian.noi | {TT} Cậu có muốn *xem màu cái thẻ này* không?
+# vd
+BBC-014 rong | ME.gian@-.6 BO.nghi@.6 | Tan học, tớ chạy về nhà để cảnh báo bố mẹ. Tới cửa thì tớ nghe tiếng bố mẹ đang cãi nhau. Tớ sợ quá. Chắc hai người *đông cứng hết rồi*. ~BAT-230@6:-8
+ can | ME.gian.noi | {ME} Anh để cái tất ở đâu đấy? Đây có phải là chỗ để tất không?
+ can | BO.nghi.noi | {BO} Thế em có hỏi anh vì sao nó ở đấy chưa?
+ can | ME.gian.noi | {ME} Anh nghĩ em là ai? *Em là cái máy giặt à?*
+ can | BO.nghi.noi | {BO} Thế anh có bao giờ nói thế không? *Em có nghe thấy anh nói thế không?*
+BBC-014 trung | BONG.nghi@0 | Nửa tiếng. *Không ai đông cứng cả.* Hóa ra bố mẹ cãi nhau toàn bằng câu hỏi. Từ trước tới giờ vẫn thế. Bố mẹ tớ chuẩn bị cho ngày này lâu lắm rồi. ~BAT-207@9:-9
+BBC-014 trung | BI.nghi.noi@-.35 BONG.nghi@.35 | Bi ngồi bên cạnh, ăn bim bim, xem như xem phim. Bi hỏi tớ: "Chị ơi, đoạn này là đoạn mẹ hỏi *cái nhà này của một mình tôi à*, đúng không?" Bi thuộc lời thoại rồi. ~BAT-222@.3:-9
+BBC-014 trung | BO.meu.noi@-.35 ME.gian@.35 | Rồi bố nhìn mẹ. Bố đặt cái tất xuống. Bố thở dài. Cái nơ của tớ nhấp nháy điên cuồng. Tớ xua tay. Nhưng *bố đã mở miệng*. ~BAT-331@6:-6
+ can | BO.meu.noi | {BO} *Anh xin lỗi.*
+BBC-014 trung! | BO.Đơ_cứng@-.3 ME.ha@.4 | *Cạch.* Bố đứng im, tay vẫn chìa ra. Mẹ nhìn bố một lúc lâu. Hết giận từ lúc nào. Mẹ lấy cái chăn, *quàng lên vai bố*. ~BAT-241@.2:-3 !!CẠCH!
+ can | ME.long.noi | {ME} Anh... *có lạnh không*?
+ can | BI.nghi.noi | {BI} Mẹ ơi, *con treo áo lên tay bố* được không ạ?
+BBC-014 trung | BA.vui.noi@0 | Còn bà nội thì cả ngày không đông cứng lần nào. "Ăn cơm chưa cháu? Sao dạo này gầy thế? Học hành thế nào? *Có nhớ bà không?*" Bà sinh ra là để sống dưới luật này. ~BAT-222@.3:-9
+BBC-014 trung | ONG.nghi.noi@0 | Ông nội thì chọn cách không nói gì. Ông bảo... không, ông có bảo đâu. Ông *giơ một ngón tay*. Cả nhà đoán hết một tiếng đồng hồ. Hóa ra ông muốn uống trà. ~BAT-222@.3:-9
+== BIÊN BẢN TOÀN DẤU HỎI
+# rac 41
+BBC-169 rong | N117.nghi@-.6 N42.nghi@0 N43.nghi@.5 N22.nghi@1.0 | Tối ấy, phường họp khẩn. Bác tổ trưởng đứng dậy, trịnh trọng khai mạc: "*Họp để làm gì?*" Mọi người nhìn nhau. "Ai triệu tập?" "Có nước uống không?" ~BAT-065@16:-7
+BBC-169 trung | N43.nghi@-.35 N22.nghi@.35 | Có người đề nghị bỏ phiếu. Phiếu ghi: "Đồng ý hay là sao?" Kiểm phiếu xong, kết quả là: "*Sao?*" bốn mươi phiếu. "Hả?" mười hai phiếu. Một phiếu trắng, có vẽ hình con vịt. ~BAT-044@4:-6
+BBC-169 trung | N117.nghi.noi@-.35 N40.nghi@.35 | Bác xe ôm giơ tay: "Hay là mình cử người ra xin lỗi bác Dấu Chấm có được không?" Cả phòng gật gù. Bác tổ trưởng hỏi: "Ai đi?" Thế là *không ai gật nữa*. ~BAT-207@9:-9
+ can | N22.nghi.noi | {TT} Hay là *cử bác Dấu Chấm đi xin lỗi hộ* có được không?
+BBC-169 trung | N117.nghi.noi@-.35 =592@.4,.1*1.1 | Họp ba tiếng. Biên bản dài một trang: "Họp để làm gì? Ai đồng ý? Ai phản đối? *Hết chưa?*" Bác thư ký bảo... à không, hỏi: "Có khác gì các lần trước đâu nhỉ?" ~BAT-191@3:-6
+ can | N42.nghi.noi | {CO} Thế *giơ tay* thì có bị tính là nói không?
+ can | N43.nghi.noi | {TT} Hay là mình... *cứ thế này luôn* có được không?
+BBC-190 rong | BONG.ha@0 | Nhưng tới hôm sau thì hết vui. Ra đường, tớ thấy cả phố *đứng im như ảnh chụp*. Bác xe ôm cứng lúc hô "Rẽ trái!" Cô hàng rong cứng lúc rao "Xôi đây!" ~BAT-207@.3:-8 ~BAT-241@6:-6 ~BAT-241@9:-6
+BBC-190 trung | N20.Đơ_cứng@-.35 BONG.meu@.35 | Cái loa phường mới a lô được một tiếng thì cũng cứng. Tiếng "a" treo lơ lửng trên nóc phố từ sáng. Bác bảo vệ thì cứng *lúc đang ngáp*. Lưỡi bác có con chuồn chuồn đậu. ~BAT-174@.3:-9
+BBC-190 trung | N42.Đơ_cứng@-.35 N43.nghi.noi@.35 | Chị văn phòng cứng ngay cửa thang máy, lúc nói "Chờ tôi với!" Thang máy cứ mở ra, đóng vào, mở ra. Anh sinh viên hỏi chị: "Chị ơi, *chị có đi không ạ*?" Hỏi từ sáng tới trưa. ~BAT-129@5:-8
+BBC-190 trung | BONG.nghi@-.4 COM.meu@.4 | Người ta nhỡ mồm nhiều quá. Mà lần sau lại lâu gấp đôi lần trước. Bác bán phở đã cứng *hai tiếng*. Nồi nước dùng của bác cạn tới đáy. ~BAT-207@.3:-8
+ can | COM.meu.noi | {COM} Bông ơi, mình *phải làm gì bây giờ*?
+BBC-190 trung | BONG.hao@-.35 COM.nghi@.35 | Còn tớ thì chưa cứng lần nào nhé. Tớ giỏi lắm. Tớ tìm ra mẹo. Muốn nói gì, cứ nói, rồi *vểnh cái đuôi lên* cho giống câu hỏi. ~BAT-222@.3:-9
+ can | BONG.hao.noi | "Cậu có biết là *cậu sai rồi* không?"
+ can | BONG.hao.noi | "Cậu có biết là *tớ giỏi nhất lớp* không?"
+ can | BONG.hao.noi | "Cậu có thấy là *cậu đi chậm quá* không?"
+BBC-190 trung | COM.meu.noi@.35 BONG.hao@-.35 | Cốm kéo tay tớ: "Bông ơi, cậu có thấy bác Dấu Chấm... *hình như bác ấy buồn* không?" Tớ đang bận nghĩ. Tớ trả lời luôn, tất nhiên là bằng câu hỏi. ~BAT-207@11:-9
+ can | BONG.gian.noi | "Cậu *không biết nghĩ à*? Bác ấy là cái dấu chấm thì buồn cái gì?"
+# buon
+BBC-190 trung | COM.meu@0 | Cốm không cứng lại. Vì tớ có hỏi mà. Luật có bắt được tớ đâu. Nhưng Cốm đứng im. *Tự Cốm đứng im.* ~BAT-207@.3:-8
+ can | COM.khoc.noi | {COM} Cậu hỏi thế... là *để nghe tớ trả lời* à?
+ can | BONG.nguong | Tớ há miệng ra. Tớ không tìm được câu hỏi nào. Cũng không tìm được câu trả lời nào. *Cốm đi mất rồi.* ~BAT-207@.3:-8
+ can | BONG:063.meu.noi | "Cốm ơi? ... Cốm?"
+ can | BONG:063.meu | Câu ấy thì đúng là câu hỏi. Câu hỏi thật đầu tiên của tớ hôm ấy. Mà *không còn ai đứng đấy để trả lời*. ~BAT-207@.3:-8
+BBC-190 trung | N198.nghi.noi@.35 BONG:063.meu@-.35 | Cô Dấu Hỏi đi ngang qua, băng gạc đã dùng gần hết. Cô nhìn tớ, cô hỏi rất nhẹ: "Cháu này. *Câu cháu vừa nói với bạn, là việc của cô, hay là việc của cái kim?*" ~BAT-207@.3:-8
+BBC-190 trung | BONG:063.meu@0 | Tớ đi một mình giữa phố đông cứng. Tớ đếm lại. Từ sáng tới giờ tớ hỏi hơn hai trăm câu. Mà tớ *không nhớ nổi một câu trả lời* nào cả. ~BAT-061@3:-9
+# nguy 47
+BBC-190 trung | BONG:063.nghi@-.35 =846@.4,.4*.8 | Hai trăm câu, mà câu nào tớ cũng biết trước tớ muốn nghe gì. Thế thì có phải là hỏi không nhỉ? Hay chỉ là *trả lời đội mũ câu hỏi*? Cái nơ của tớ tắt ngóm. ~BAT-207@.3:-8
+BBC-129 rong! | BI.vui@.2 =046@.6,.0*1.0 | Đúng lúc ấy, tớ thấy Bi ở ngã tư. Quả bóng lăn ra giữa đường. Bi chạy theo, chộp được, sung sướng giơ lên: "*Của em!*" *Cạch.* ~BAT-241@9:-2 !!BI ƠI!
+BBC-129 trung! | BI.Đơ_cứng@.0 =046@.4,.4*1.0 | Bi đông cứng. Đứng giữa ngã tư. Tay ôm bóng, miệng cười toe. Mà ở đầu dốc bên kia, có cái xe chở dưa hấu. Bác tài cũng đang đông cứng. *Cái phanh thì tuột ra.* ~BAT-129@8:-5 ~BAT-160@9:-6
+BBC-129 rong! | BONG:063.ha@-.6 COM.ha@.5 | Cái xe trôi. Chậm thôi. Nhưng nó không dừng. Từ đầu phố, Cốm chạy lại, vừa chạy vừa hét: "Bông ơi! *Cậu có thấy bác Dấu Chấm đứng ngay kia không?*" ~BAT-160@.2:-6 !!DƯA HẤU!
+ can | COM.ha.noi | {COM} Bông! *Cậu nghe tớ hỏi đã được không?*
+ can | BONG:063.ha.noi | "*TỚ BIẾT RỒI!*"
+BBC-129 trung! | BONG:063.Đơ_cứng@0 | *Cạch.* ... Bạn ơi. Tớ có biết gì đâu. Tớ nói câu ấy vì tớ quen mồm. Tớ đứng đấy, cách Bi mười bước. *Không nhúc nhích được một ngón chân.* ~BAT-241@.2:-2 ~BAT-207@1:-8 !!CẠCH!
+== MỘT CÂU HỎI THÔI
+# giai 47
+ can | BONG:063.Đơ_cứng | Trong đầu tớ thì tớ hét to lắm. Tớ hét: Cốm ơi, cứu Bi với. Cốm ơi, *câu cậu vừa hỏi tớ là gì ấy nhỉ*? ~BAT-160@.3:-9
+BBC-129 trung | COM.nghi@-.4 N197.meu@.4 | Chỉ còn Cốm. Cốm không gào lên. Cốm chạy tới chỗ bác Dấu Chấm đang ngồi thu lu trên vỉa hè. Cốm có thể hỏi: "Sao bác ác thế?" Cốm *không hỏi thế*. ~BAT-207@.3:-9
+ can | COM.long.noi | {COM} Bác ơi... Đứng cuối câu suốt, *bác có mỏi không ạ*?
+BBC-129 trung | N197.meu@0 | Bác Dấu Chấm ngẩng lên. Mười một năm rồi. Người ta quên bác, người ta quẹt bác cho có, người ta chấm một phát thủng cả giấy. Chưa ai *hỏi bác câu ấy*. ~BAT-207@.3:-8
+ can | N197.khoc.noi | {BH} Có. *Có mỏi chứ.*
+ can | N197.khoc.noi | {BH} Đứng cả ngày. Mà lúc người ta đọc tới bác... thì *người ta thôi không đọc nữa*.
+ can | COM.long.noi | {COM} Tại tới bác là *người ta được thở* mà bác. Bác không biết ạ?
+BBC-129 rong! | &214(0>1)@0,-.2 | Bác vừa trả lời. Bằng một câu có dấu chấm. Và bác *không đông cứng*. Vì có người hỏi thật, nên bác được trả lời thật. Cái luật kêu rắc một tiếng, *quay ngược lại*. ~BAT-331@6:-4 !!RẮC!
+ can | COM.ha.noi | {COM} Bác ơi! *Bác giúp cháu một câu nữa được không ạ?*
+ can | COM.ha.noi | {COM} Ở đằng kia có em bé! Có cái xe! *Bác có dừng nó lại được không ạ?*
+BBC-129 rong! | N197.hao@.2 BI.vui@-.6 | Bác Dấu Chấm nhảy phắt dậy. Bác cuộn tròn, bác lăn. Lăn vèo vèo qua ngã tư. Và bác *đứng chắn trước cái xe dưa hấu*, dang hai tay. ~BAT-321@.3:-4 ~BAT-299@7:-2 !!CHẤM!
+ can | N197.hao.noi | {BH} Dấu chấm sinh ra để làm gì hả các cháu? *Để dừng lại.*
+BBC-129 trung | BI.vui.noi@-.3 N197.vui@.4 | Cái xe dừng. Hết câu. Một quả dưa hấu lăn xuống, lăn tới chân Bi, nằm yên. Bi chớp mắt một cái. ~BAT-226@6:-7
+ can | N128.ha.noi | {TT} Ôi trời đất ơi! *Phanh của tôi!* Cảm ơn bác! Cảm ơn bác tròn tròn!
+ can | BI.vui.noi | {BI} Của em luôn ạ?
+BBC-129 trung | BONG:063.khoc@-.35 COM.vui@.35 | Tớ cử động được rồi. Tớ có thể nói bất cứ câu gì. Tớ có cả một rổ câu trả lời. Nhưng tớ chạy tới chỗ Cốm, và tớ *hỏi*. ~BAT-222@.3:-9
+ can | BONG:063.khoc.noi | "Cốm ơi. Hôm nay... *cậu thế nào*?"
+BBC-129 trung | COM.nghi@.3 BONG:063.long@-.35 | Rồi tớ im. Tớ đợi. Không chen vào. Không vểnh đuôi. Đợi lâu ơi là lâu. *Hóa ra phần khó nhất của câu hỏi nằm ở sau dấu hỏi.* ~BAT-207@.3:-9
+ can | COM.vui.noi | {COM} Hôm nay tớ hơi buồn. *Nhưng mà bây giờ thì đỡ rồi.*
+ can | BONG:063.meu.noi | "Tại câu tớ hỏi cậu lúc nãy à?"
+ can | COM.vui.noi | {COM} Ừ. Câu ấy nó có dấu hỏi, mà *nó nhọn*.
+ can | BONG:063.khoc.noi | "Tớ xin lỗi. *Chấm.*"
+# ket
+BBC-057 rong | N22.vui@-1.0 N40.vui@-.3 N42.vui@.4 N117.vui@1.1 | Cả phố tan ra. Người ta nói như vỡ chợ. "Rẽ trái! Xôi đây! Nóng! Tôi đồng ý!" Bác bán phở nhìn cái nồi cạn, bác bảo: "*Thôi chết.*" Nói xong bác cười, vì nói được. ~BAT-065@12:-5
+BBC-057 trung | N43.vui.noi@-.35 N42.vui@.35 | Anh sinh viên thì nói liền mười phút không nghỉ, toàn câu ngắn. "Tôi đói. Tôi no. Trời đẹp. Cái này màu đỏ." *Cái gì có dấu chấm anh cũng nói.* ~BAT-222@.3:-9
+ can | TEO.vui.noi | {TEO} *CÓ! CÓ! CÓ!* Thầy ơi điểm danh lại đi thầy!
+BBC-014 trung | BO.vui.Ôm_nhau@-.25 ME.vui@.25 | Bố tớ hết cứng lúc nửa đêm. Câu đầu tiên bố nói là: "Anh xin lỗi. Anh xin lỗi. Anh xin lỗi." Ba lần. *Có ba dấu chấm đàng hoàng.* ~BAT-226@9:-7
+ can | ME.vui.noi | {ME} Biết rồi. *Bỏ cái tất vào chậu đi.*
+BBC-001 trung | THAY.vui@-.35 BONG.vui@.35 | Hôm sau tớ nộp lại bài văn. Vẫn ba trang. Câu nào ra câu ấy. Thầy đọc, thầy thở được. Cuối mỗi câu, tớ chấm một cái nhẹ thôi, *cho bác đỡ đau*. ~BAT-191@8:-5
+BBC-018 trung | BI.vui.noi@-.3 =483@.6,.0*.5 | Bi thì mang quả dưa hấu về, đặt tên là Chấm. Tối nào Bi cũng hỏi nó: "Chấm ơi, hôm nay có mỏi không?" Bi để dành, không cho ai bổ. *Tới lúc nó mềm thì hơi muộn.* ~BAT-222@.3:-9
+BBC-004 trung | N197.vui@-.35 N198.vui@.35 | Bác Dấu Chấm về làm việc lại. Cô Dấu Hỏi pha cho bác cốc trà. Hai người đứng cạnh nhau ở cổng trường. Một người mở cửa. *Một người đóng cửa.* ~BAT-222@.3:-9
+ can | N198.vui.noi | {CO} Có đường không anh?
+ can | N197.vui.noi | {BH} Có.
+BBC-107 trung | BONG.vui@-.35 COM.vui@.35 | Còn tớ thì vẫn thích trả lời lắm. Nhưng bây giờ, trước khi nói "tớ biết rồi", tớ thử hỏi một câu trước. *Câu hỏi đúng mở cửa nhanh hơn câu trả lời.* ~BAT-222@.3:-9
+ can | COM.nghi.noi | {COM} Bông ơi, cậu có biết *vì sao trời màu xanh* không?
+ can | BONG.vui.noi | "Tớ biết r... Ơ. *Cậu nghĩ là vì sao?*"
+# lat
+BBC-004 trung | N197.nghi.noi@.0 | À. Sáng nay tớ tới trường, thấy bác Dấu Chấm đứng một mình, mặt hơi lo. Bác ghé tai tớ, nói nhỏ: "Bông này. *Hôm nay chú Dấu Phẩy xin nghỉ phép.*" ~BAT-207@9:-9
+BBC-001 trung! | TEO.ha.noi@-.35 DUY.ha@.35 | Tớ chưa hiểu thì Tèo chạy vào lớp mặt tím ngắt Tèo nói một hơi không nghỉ thầy ơi em xin phép ra ngoài em không thở được *ai cho em mượn dấu phẩy với*. ~BAT-160@.2:-8 !!HẾT PHẨY!
+# chao
+BBC-001 trung | BONG.ha.noi@0 | [[ket:XEM TIẾP PHIM NÀY NHA!]] Bông Đại Tỷ đây bạn nhớ đăng ký kênh nhé bạn thử hỏi người ngồi cạnh một câu rồi ngồi nghe tới hết nhé tớ đi thở đây. ~BAT-219@.3:-6 +7s
