@@ -1,0 +1,161 @@
+tap: 1099
+khung: ngang
+phim: 99
+ten: Tiệm bán ngày mai đóng hộp
+nhom: Vũ trụ xàm xí
+do: BONG=178
+bia: MUA/NGÀY MAI
+bia_kieu: vat
+bia_lech: -.19
+bia_gan: 1.02,.6,.6
+bia_canh: 5
+bia_luc: .4
+tieude: Tiệm Bán Ngày Mai Đóng Hộp | Phim Hoạt Hình 3D Bông Đại Tỷ
+mota: Đầu ngõ nhà Bông mở một tiệm lạ: bán ngày mai theo hộp. Có hộp nắng, hộp mưa, hộp nghỉ học, hộp không phải rửa bát. Ai mua thì giữ ngày mai ấy cho riêng mình. Rồi có người gom hàng, có người đấu giá, và một buổi tối, cả phố không còn ngày mai nào. Số liệu: từ 17 giờ đến 17 giờ 59 phút ở Việt Nam, trên Trái Đất có tới ba ngày khác nhau cùng một lúc (phép tính từ hai múi giờ có người ở, UTC+14 và UTC−11).
+tukhoa: ngày mai, tiệm lạ, đóng hộp, múi giờ, viễn tưởng, chia sẻ, hài hước, phim hoạt hình 3D
+ghim: Nếu mua được một hộp ngày mai thì bạn muốn trong ấy có gì? Kể tớ nghe, rồi tự làm lấy nhé 📦
+# mo
+BBC-316 rong | N335.vui@.35 BONG.ha@-.45 | Đầu ngõ nhà tớ có một cái tiệm mới. Trên kệ toàn hộp giấy. Hộp vàng ghi "Nắng". Hộp xanh ghi "Mưa". Có một cái hộp cứ rung lên bần bật. *Hộp ấy ghi: "Thứ Hai".* ~BAT-327@.3:-6 ~BAT-065@12:-7
+ can | N335.vui.noi | {COC} Mời cô bé. Ngày mai tươi, vừa về *sáng nay*. Cô lấy mấy hộp?
+ can | BONG.nghi.noi | "Thế ông có loại nào *không có tiết kiểm tra miệng* không ạ?"
+ can | N335.vui.noi | {COC} Loại ấy hết từ *hôm kia* rồi. Bán chạy lắm.
+BBC-316 trung! | BONG.ha@-.4 =833@.4,.0*1.0^tinh | Tớ nhìn lên tấm biển. Trên ấy ghi rõ to: "Ngày mai còn ba hộp." Khoan. Còn ba hộp là sao? *Thế hết ba hộp thì tới cái gì?* ~BAT-207@11:-7 !!CÒN 3 HỘP!
+ can | N335.nghi.noi | {COC} Câu ấy hay đấy. *Chưa có khách nào hỏi.*
+==! TIỆM BÁN NGÀY MAI ĐÓNG HỘP
+# vd
+BBC-018 trung | N334.vui@.35 BONG.vui@-.4 | [[tuong:Nếu ngày mai được đóng hộp và đem bán]] Đây là Ngày Mai. Nó ở trong hộp, đầu nó là một ông mặt trời bé. Nó hiền lắm. Ai mở hộp thì nó thành *ngày mai của người ấy*. ~BAT-327@.3:-7
+ can | N334.vui.noi | {NHI} Em chào chị! Em *chưa có gì bên trong* đâu ạ. Người ta bỏ gì vào thì em thành cái ấy!
+ can | BI.ha.noi | {BI} Em bỏ vào *một cục kẹo đang ăn dở* được không?
+BBC-016 trung | DUY.vui.noi@.35 | [[so:Ba ngày cùng một lúc/Từ 17:00 đến 17:59 giờ Việt Nam, tính ở nơi có người/Nguồn: phép tính từ múi giờ UTC+14 và UTC−11]] Duy kể một chuyện có thật: năm giờ chiều ở nhà mình thì có đảo đã sang ngày mai, mà có đảo *vẫn còn là hôm qua*. Trên Trái Đất lúc ấy có ba ngày cùng một lúc. ~BAT-087@.4:-7
+ can | TEO.ha.noi | {TEO} Ở chỗ hôm qua thì *bài tập hôm nay chưa giao* à? Vé tàu bao nhiêu?
+ can | DUY.nghi.noi | {DUY} Đảo ấy cách mình *cả nửa vòng Trái Đất*. Mà tới nơi thì ở đấy cũng sang hôm nay rồi.
+BBC-316 trung | N335.vui@.35 | [[luat:Mua hộp nào thì giữ ngày mai ấy/Chỉ người mua mới được dùng/Hết hộp thì thôi]] Còn đây là luật của tiệm. Ông chủ đọc rất nhanh. Đọc tới dòng cuối thì ông ho một cái. *Người ta hay ho đúng ở dòng cuối.* ~BAT-087@.4:-7
+== HỘP NẮNG CỦA TỚ
+# rac 36
+BBC-316 trung | BONG.hao@-.35 =832@.35,.0*1.1^tinh | Chủ nhật này tớ muốn đi dã ngoại. Tớ dốc hết con lợn đất, tớ mua hộp nắng. Hộp nhẹ bẫng, ấm ấm, áp vào tai thì nghe tiếng ve. Tớ bật nắp. *Bụp!* Trời xanh ngắt. ~BAT-327@11:-3 ~BAT-065@4:-7
+ can | BONG.ha.noi | "Nắng thật! *Nắng của riêng tớ!* Nắng này không phải chia với ai hết!"
+BBC-319 rong! | BONG.vui@-.45 BA.meu@.5 | Nắng rọi xuống đúng cái sân nhà tớ. Tớ trải chiếu, tớ bày bánh. Còn bên kia đường, bà nội đứng nhìn luống rau. Rau của bà *đợi mưa từ hôm thứ Tư*. ~BAT-222@.3:-9 !!NẮNG RỒI!
+ can | BA.meu.noi | {BA} Cháu ơi, trời nhà cháu đẹp nhỉ. Trời nhà bà thì... *bà đang tưới bằng ca*.
+ can | BONG.nguong.noi | "Dạ... cháu mua có một hộp. *Hộp này loại nhỏ ạ.*"
+BBC-319 trung | BONG.hao@-.35 =833@.4,.0*.8^tinh | Tớ ngồi giữa vòng nắng, tớ ăn bánh. Ngồi một mình. Mít đứng bên này mưa phùn, Duy đứng bên kia gió. Tớ gọi: "Các cậu vào đây!" Vừa bước vào thì nắng kêu tít một cái: "*Quá tải.*" ~BAT-023@13:-5
+ can | MIT.gian.noi | {MIT} Dã ngoại gì mà *khách phải đứng ngoài trời xấu*?
+BBC-316 trung | TEO.hao@-.35 =833@.4,.0*.9^tinh | Tèo thì mua hộp "Nghỉ học". Nó giữ khư khư, nó ở nhà một mình cả ngày. Tới trưa thì nó buồn. Cả lớp đi học hết, *không có ai để khoe là mình được nghỉ*. ~BAT-222@.3:-9
+ can | TEO.meu.noi | {TEO} Tớ nói với cái tủ lạnh từ sáng. *Nó chỉ kêu ù ù.*
+ can | THAY.nghi.noi | {CT} Tèo nghỉ à? Hôm nay lớp mình *được phát kem*. Tiếc nhỉ.
+BBC-057 trung | DUY.nghi@-.35 MIT.vui@.35 | Mít thì mua hộp "Ai cũng nghe tớ". Mở ra, cả phố quay lại nhìn Mít, im phăng phắc, đợi Mít nói. Mít há miệng. Mít quên mất mình định nói gì. *Cả phố đợi hết nửa tiếng, rất lễ phép.* ~BAT-207@11:-7
+ can | MIT.nguong.noi | {MIT} Ờ... thì... *mọi người ăn cơm chưa ạ?*
+BBC-014 trung | BO.hao@-.35 ME.nghi@.4 | Bố mua hộp "Không phải rửa bát". Dùng được đúng một ngày. Sang hôm sau, trong bồn có *bát của hai hôm*. Mẹ thì mua hộp "Nhà sạch". Mẹ mở ra, bên trong có một cái chổi. ~BAT-327@.3:-6 ~BAT-222@11:-9
+ can | ME.nghi.noi | {ME} Ông chủ bảo là hàng *tự lắp*.
+BBC-019 trung | ONG.nghi.noi@.35 N335.vui@-.35 | {ONG} Ông ơi, có loại nào mà mai tôi ngủ dậy *lưng không đau* không? Ông chủ lục trong kho, ông thổi bụi, ông đưa ra một cái hộp cũ. Bên trong có một mẩu giấy: "Tập thể dục đi."
+ can | BA.vui.noi | {BA} Tôi nói câu ấy *miễn phí* cả đời nay rồi đấy.
+BBC-057 rong | N117.vui@-.4 N105.hao@.1 N43.vui@.6 | Cả phố kéo tới mua. Bà bán chè mua hộp "Nóng", để bán được chè. Bác bán ô thì mua hộp "Mưa". Hai hộp mở cùng lúc, thế là phố nóng chảy mỡ *trong mưa*. ~BAT-129@13:-6 ~BAT-290@11:-6
+ can | N117.vui.noi | {TT} Tôi mua hộp *"Bà con nghe lời"*! Đắt lắm! Mà mở ra thấy có mỗi cái loa mới.
+BBC-026 trung | N22.nghi@.35 =832@-.4,.0*.8^tinh | Bác bán phở mua hộp "Đông khách". Mở ra, khách tới thật. Hai trăm người. Mà bác quên mua hộp "Đủ thịt". Bác nhìn nồi nước dùng, bác nhìn hai trăm người. *Bác nhìn sang nhà hàng xóm bán xôi.* ~BAT-065@.3:-8
+BBC-316 trung | COM.vui@-.35 N335.vui@.4 | Cốm đứng ngoài cửa mấy hôm rồi. Cốm nhìn cái hộp đỏ, ghi "Ngày thi hát". Mai là hội thi, Cốm tập ba tháng nay. Cốm không mua. Cốm bảo: "*Ngày mai thì mai nó tới, mua làm gì?*" ~BAT-222@.3:-9
+ can | N335.nghi.noi | {COC} Khụ khụ. *Khụ.*
+== ĐẤU GIÁ NGÀY MAI
+# rac 38
+ can | BONG.nghi.noi | "Ông ơi, ông bị *cảm* ạ?"
+ can | N335.nghi.noi | {COC} Không. Đấy là *lương tâm nó ngứa cổ*.
+BBC-316 trung | N334.nghi@.35 BONG.nghi@-.35 | Tớ để ý một chuyện. Hộp nào trên kệ cũng rung rung, mà rung về cùng một phía. Phía ấy là cửa sổ. Tớ hỏi Ngày Mai em đang nhìn gì. Nó bảo: "*Em nhìn mọi người. Từ trong này nhìn ra, ai cũng bé tí.*" ~BAT-207@.3:-8
+BBC-316 rong! | N336.hao@.35 N335.vui@-.35 | Rồi có một anh đeo kính đen bước vào. Anh không chọn. Anh chỉ tay một vòng: "Gói hết cho tôi." Hộp nắng, hộp mưa, hộp thứ Bảy, *hộp ngày thi hát*. ~BAT-065@10:-7 !!GÓI HẾT!
+ can | N336.hao.noi | {MAY} Hôm nay mua một. *Ngày mai bán mười.* À mà ngày mai cũng là của tôi luôn.
+ can | N335.nghi.noi | {COC} Anh mua hết thì *người khác lấy gì mà dậy*?
+ can | N336.hao.noi | {MAY} Người khác thì cứ *ngủ tiếp*. Ngủ tôi không bán. Ngủ miễn phí.
+BBC-018 trung | COM.khoc@0 | Sáng hôm sau, Cốm dậy sớm, buộc tóc, đi giày. Cốm mở cửa. Ngoài cửa vẫn là hôm qua. Cốm đi ngủ, dậy lại, vẫn là hôm qua. *Ngày thi của Cốm nằm trong túi áo người khác rồi.* ~BAT-207@.3:-8
+ can | COM.khoc.noi | {COM} Tớ có mua bán gì đâu. *Tớ chỉ đợi thôi mà.*
+BBC-057 trung | BONG.nghi@-.35 COM.meu@.35 | Tớ sang nhà Cốm. Tớ gõ cửa thì thấy trên cửa có tờ lịch, xé hoài không hết ngày hôm qua. Cốm xé một tờ, dưới vẫn là tờ ấy. Dưới chân Cốm, *giấy lịch cao tới đầu gối*. ~BAT-191@8:-6 ~BAT-191@11:-6
+ can | COM.meu.noi | {COM} Tớ hát được hai trăm lần bài ấy rồi. *Mà vẫn chưa tới giờ hát.*
+BBC-317 rong | N336.hao@.0 | Anh kính đen mở sàn đấu giá. Anh giơ cái hộp thứ Bảy lên: "Thứ Bảy hiếm! Chỉ còn một! Có cả buổi tối!" Cả phố giơ biển. *Búa gõ một cái, có người bán cả xe máy.* ~BAT-328@14:-3 ~BAT-065@.3:-7
+ can | N72.ha.noi | {CT} Tôi trả *một tháng lương*! Không! Hai tháng lương *của nhân viên tôi*!
+ can | BO.ha.noi | {BO} Sếp ơi! *Nhân viên đang ngồi đây ạ!*
+BBC-317 trung | THAY.nghi@-.35 N117.hao@.35 | Thầy Nghiêm cũng tới. Thầy định mua hộp "Cả lớp thuộc bài". Giá lên cao quá. Thầy đếm tiền, thầy cất ví, thầy thở dài: "*Thôi. Để thầy dạy lại vậy. Rẻ hơn.*" ~BAT-328@.3:-7
+BBC-317 trung! | N336.vui.noi@.35 =305@-.35,.0*1.0^tinh | {MAY} Tiếp theo, hàng cực độc: *sáng Chủ nhật được ngủ nướng*! Khởi điểm: một con bò!
+ can | N22.ha.noi | {BO} Tôi có nửa con! Nửa kia *đang trong nồi phở*!
+ can | N42.hao.noi | {CO} Tôi trả *một ngày kia*! Tôi đổi ngày kia lấy ngày mai!
+ can | N336.nghi.noi | {MAY} Ngày kia à? *Ngày kia tôi cũng đang giữ đây.*
+BBC-070 trung | BO.meu@-.35 N72.hao@.35 | Ở cơ quan bố, sếp mua được một hộp "Thứ Hai". Sếp mua nhầm. Thứ Hai ấy chạy đúng luật, chỉ người mua mới được dùng. Thế là sếp đi làm thứ Hai *một mình, từ sáng tới tối, họp với cái cây cảnh*. ~BAT-222@.3:-9
+ can | N72.nghi.noi | {CT} Cây cảnh đồng ý với tôi. *Nó gật đầu. Lúc bật quạt.*
+BBC-057 trung | N43.vui@.35 N30.nghi@-.35 | Người ta đi làm cả ngày để có tiền mua ngày mai. Có người mua được ba ngày mai liền. Mà mua xong thì mệt quá. *Ba ngày mai ấy, người ta để dành ngủ.* ~BAT-222@.3:-9
+ can | N30.meu.noi | {TT} Tôi mua trả góp. Mua một hộp thứ Tư. *Tới thứ Sáu tôi mới trả xong.*
+BBC-174 trung | N171.vui.noi@0 | Chị phóng viên đưa tin: "Kính thưa quý vị, dự báo thời tiết ngày mai: *hai triệu rưỡi một hộp*." ~BAT-219@.3:-9
+# vd
+ can | N171.nghi.noi | {CO} Xin nhắc quý vị, bản tin tối nay *sẽ phát vào hôm qua*. Vì lý do ai cũng biết.
+BBC-317 trung | DUY.nghi.noi@.35 BONG.nghi@-.35 | Duy ghi chép cả buổi. Rồi Duy hỏi một câu làm cả sàn im lặng: "Nếu một người giữ hết ngày mai, *thì ngày mai người ấy chơi với ai*?" Anh kính đen gõ búa. Anh bảo câu hỏi không bán. ~BAT-328@13:-4
+== BÔNG GOM HÀNG
+# rac 41
+ can | N336.nghi.noi | {MAY} Chơi với ai á? Tôi chơi... *tôi chơi với hộp*.
+BBC-016 trung | BONG.hao@0 =846@.6,.2*.8 | Tớ tức lắm. Tớ phải cứu ngày mai của cả phố. Tớ nghĩ ra một cách: tớ mua hết. Mua về tớ cất. Cất trong tủ tớ thì *không ai giành được nữa*. Nơ tớ lóe lên. ~BAT-331@14:-5
+ can | MIT.nghi.noi | {MIT} Khoan. Anh kính đen gom hết thì xấu. *Cậu gom hết thì là gì?*
+ can | BONG.hao.noi | "Thì là *bảo vệ*! Khác nhau ở cái... ở cái tủ!"
+ can | MIT.nghi.noi | {MIT} Cái tủ của cậu còn *không nhốt nổi con Mướp*.
+BBC-317 rong! | BONG.ha@-.4 N336.nghi@.4 | Tớ ra sàn. Tớ đổi lấy ngày mai bằng tất cả những gì tớ có. Bộ sưu tập nơ. Cái xe đạp. Mười năm rửa bát. *Búa gõ liên tục.* Tới tối thì tớ gom được mười một hộp. ~BAT-328@7:-4 ~BAT-328@9:-4 ~BAT-328@11:-4 !!CHỐT!
+ can | BO.ha.noi | {BO} Mười năm rửa bát cơ à? *Khoan, bố mua lại chỗ ấy được không?*
+BBC-057 trung | BONG.hao@-.3 BI.nghi@.4 | Tớ ôm hộp về nhà. Đi qua phố, ai cũng nhìn theo. Có em bé chỉ tay hỏi mẹ: "Mẹ ơi, chị kia có ngày mai kìa. *Mình có không mẹ?*" Tớ đi nhanh hơn. ~BAT-207@.3:-8
+ can | BI.nghi.noi | {BI} Chị ơi, mắt chị nhìn *giống cái anh kính đen* thế.
+ can | BONG.gian.noi | "Tại... tại nắng! *Tại chị nheo mắt vì nắng!*"
+BBC-016 trung | BONG.hao@-.4 =832@.35,.0*1.2^tinh | Tớ xếp hộp vào tủ. Tớ khóa lại. Tớ nằm ngủ mà cầm chìa khóa trong tay. Đêm ấy có tiếng gõ cửa, tiếng bà nội hỏi nhỏ: "*Bông ơi, có hộp mưa nào không cháu?*" ~BAT-142@11:-6
+ can | BONG.nghi.noi | "Có ạ! Nhưng mà cháu đang *bảo vệ* nó ạ! Bà yên tâm!"
+BBC-019 trung toi=.3 | BA.meu@0 | Bà nội đứng ngoài cửa một lúc. Rồi bà bảo: "Ừ, thế bà yên tâm." Bà quay về. Tay bà vẫn cầm cái ca tưới rau. *Cái ca ấy rỗng từ chiều.* ~BAT-103@.3:-9
+BBC-016 trung toi=.3 | BONG.Ngái_ngủ@0 | Tớ có ngủ được đâu. Mười một cái hộp thì thầm với nhau suốt đêm trong tủ. Có hộp hỏi mấy giờ rồi. Có hộp bảo hình như mình muộn. *Tớ kéo chăn trùm kín đầu, tớ bảo ngủ đi các em.* ~BAT-207@.3:-7
+BBC-318 rong! | BONG.ha@-.3 | Sáng hôm sau, tớ mở cửa sổ. Không có sáng. Cuối phố, chỗ đáng lẽ là ngày mai, là một khoảng trắng tinh. Gạch vỉa hè đang rơi vào đấy, *từng viên một, không có tiếng động nào*. ~BAT-207@.3:-7 !!HẾT NGÀY MAI!
+ can | N335.meu.noi | {COC} Tôi ho mấy lần rồi còn gì. *Hết hộp thì thôi.* Thôi hẳn.
+# buon
+ can | DUY.ha.noi | {DUY} Bông! Tớ tra lịch rồi! Sau hôm nay *không có tờ nào nữa*!
+ can | MIT.ha.noi | {MIT} Ai còn giữ ngày mai thì *bỏ ra đi*! Có ai giữ không?!
+BBC-318 trung | N334.meu@.35 BONG:063.nguong@-.4 | Tớ chạy về mở tủ. Mười một hộp nằm im. Tớ mở một hộp ra. Ngày Mai ngồi co ro, ông mặt trời trên đầu nó tắt ngóm. Nó hỏi: "Chị ơi, *sao lâu thế không ai mở em?*" ~BAT-207@.3:-7
+ can | BONG:063.nguong.noi | "Chị giữ em cho mọi người mà. *Chị giữ kỹ lắm.*"
+ can | N334.meu.noi | {NHI} Ngày mai mà giữ kỹ quá thì nó thành *hôm qua* mất chị ạ.
+BBC-016 trung toi=.3 | N334.meu@.35 BONG:063.meu@-.35 | Tớ thổi cho ông mặt trời ấm lại. Tớ ủ nó trong hai tay. Nó chỉ sáng lên được một tí tẹo, bằng con đom đóm. Nó bảo nó không đau. *Nó chỉ buồn ngủ thôi. Ngày mai thì có bao giờ được buồn ngủ đâu.* ~BAT-207@.3:-7
+BBC-018 trung toi=.35 | BONG:063.meu@0 | Tớ ra sân. Luống rau của bà nằm rạp. Ở nhà bên, Cốm vẫn đi giày, vẫn buộc tóc, ngồi ở bậc cửa. Cốm hát rất khẽ. *Cốm hát cho một ngày không tới.* ~BAT-103@.3:-9
+ can | BONG:063.khoc.noi | "Tớ tưởng tớ khác anh kính đen. *Hóa ra tớ chỉ khác mỗi cái kính.*"
+== MỞ HỘP CHUNG
+# nguy 47
+ can | BONG:063.nghi.noi | "Cốm ơi... *cậu cho tớ mượn đôi tay với*. Tớ mở một mình không hết được."
+ can | COM.nghi.noi | {COM} Ừ. *Mà cậu khóc xong chưa?* Khóc xong thì mình đi.
+BBC-318 rong! | N117.ha@-.5 N336.ha@.0 N42.ha@.55 | *Rắc!* Khoảng trắng nuốt tới cửa hàng tạp hóa. Người ta bám vào nhau. Anh kính đen chạy tới, ôm theo va li tiền: "Tôi mua! Tôi mua một ngày mai! *Bao nhiêu cũng mua!*" Mà còn ai bán nữa đâu. ~BAT-129@.2:-3 ~BAT-293@.3:-3 !!RẮC!
+ can | N336.ha.noi | {MAY} Tôi có một trăm triệu! *Đổi lấy một buổi sáng thôi!*
+ can | N335.nghi.noi | {COC} Tiền thì còn. *Sáng thì hết rồi anh ạ.*
+ can | N42.ha.noi | {CO} Hôm kia tôi vừa mua ba ngày mai mà! *Tôi ngủ hết mất rồi!*
+BBC-318 trung! | BONG:063.nghi@-.4 =832@.35,.0*1.1^tinh | Tớ ôm mười một cái hộp chạy ra giữa phố. Mở cái nào bây giờ? Mở hộp nắng thì rau bà chết. Mở hộp mưa thì mọi người ướt. *Mở cho một người thì mười người mất.* ~BAT-207@11:-7
+# giai 47
+BBC-018 trung | BONG:063.nghi@-.35 N334.nghi@.35 | Tớ ngồi thụp xuống hỏi Ngày Mai: "Em ơi, thế phải bỏ gì vào em thì mới đủ cho cả phố?" Nó nghĩ một lúc. Nó bảo: "*Thì chị đổ hết ra, rồi hỏi mọi người.*" ~BAT-207@.3:-8
+ can | N334.vui.noi | {NHI} Hồi chưa có hộp, *em toàn được làm như thế đấy ạ*!
+BBC-034 rong | COM.vui@-.35 TEO.ha@.1 MIT.vui@.55 | Bốn đứa bạn khiêng hộp ra sân làng. Cốm vẫn mang giày biểu diễn. Tèo vừa khiêng vừa ngửi thử từng hộp. Chưa ai hỏi tớ câu nào. *Mà chính vì chưa ai hỏi, nên tai tớ nóng ran.* ~BAT-222@.3:-9
+ can | BONG:063.nguong.noi | "Tớ xin lỗi. *Tớ giữ mười một ngày mai trong tủ quần áo.*"
+ can | MIT.nghi.noi | {MIT} Biết rồi. Tủ cậu sáng cả đêm, *cả phố nhìn thấy*.
+BBC-034 rong! | BONG.vui@0 =832@.45,.0*1.4^tinh | Tớ đặt cả mười một cái hộp ra giữa sân làng. Tớ mở một lúc. *Bụp bụp bụp bụp!* Khói vàng, khói xanh, khói hồng cuộn lên, quấn vào nhau, *không biết khói nào của hộp nào nữa*. ~BAT-327@5:-2 ~BAT-327@6:-3 ~BAT-327@7:-3 !!MỞ HẾT!
+ can | BONG.ha.noi | "Ngày mai đây! Ai muốn bỏ gì vào thì bỏ! *Mỗi người một tí!*"
+BBC-034 trung | BA.vui.noi@-.35 COM.vui@.35 | {BA} Bà xin một trận mưa. Mưa đêm thôi, cho rau. *Sáng thì tạnh cho các cháu đi học.*
+ can | COM.vui.noi | {COM} Tớ xin buổi chiều có hội thi. *Ai cũng được hát, không riêng tớ.*
+ can | TEO.vui.noi | {TEO} Tớ xin... tớ xin nghỉ học. À thôi! *Nghỉ một tiết thôi! Cả lớp cùng nghỉ!*
+ can | BO.vui.noi | {BO} Bố xin... thôi, *bố rửa bát*. Mẹ mày bỏ cái chổi ấy vào đây, anh quét cho.
+ can | THAY.vui.noi | {CT} Tôi góp một bài kiểm tra. *Ấy, đừng la. Bài này dễ.*
+ can | ONG.vui.noi | {ONG} Ông góp một buổi sáng dắt cháu đi bộ. *Ông còn nhiều lắm.*
+ can | BI.vui.noi | {BI} Em bỏ cục kẹo đang ăn dở. *Em ăn gần hết rồi, nhưng mà em bỏ thật lòng.*
+BBC-034 rong | &298(0>1)@0,-.2 | Người bỏ vào một câu hứa. Người bỏ vào một cái bánh. Bác tổ trưởng bỏ vào hai phút im lặng, *quý nhất từ trước tới giờ*. Khói ba màu quện lại, tròn dần, tròn dần, rồi sáng lên. ~BAT-062@4:-5 ~BAT-062@8:-5 ~BAT-331@14:-4
+ can | DUY.ha.noi | {DUY} Thiếu một tí nữa thôi! *Thiếu đúng một miếng!*
+BBC-318 trung! | N336.meu@.35 BONG.vui@-.35 | Còn mỗi anh kính đen đứng ngoài. Anh mở va li ra, trong ấy còn đúng một hộp giấu kỹ: "Sáng Chủ nhật ngủ nướng." Anh nhìn nó rất lâu. *Anh đặt nó vào vòng tròn.* ~BAT-327@13:-4
+ can | N336.meu.noi | {MAY} Tôi có ngủ được bữa nào đâu. *Toàn nằm canh hộp.*
+ can | BONG.vui.noi | "Anh cho hết thì *anh còn gì*?"
+ can | N336.vui.noi | {MAY} Còn... *còn mai xem sao*.
+BBC-057 rong! | %3.vui@.6*1.1 BONG.vui@-.35 *134@.0,-.5 | *Ò ó o!* Nền trời hé ra một đường màu hồng. Khoảng trắng lùi lại, gạch vỉa hè bay ngược về chỗ cũ. Ngày mai tới. *Nó tới cho tất cả, không trừ ai.* ~BAT-084@.2:-3 ~BAT-331@4:-4 !!SÁNG RỒI!
+ can | N117.khoc.noi | {TT} Hôm nay rồi! Bà con ơi! *Hôm nay là hôm nay rồi!*
+# ket
+ can | N336.khoc.noi | {MAY} Sáng Chủ nhật à? Sáng Chủ nhật của *mọi người* à? Ồ. Nó to hơn hẳn.
+BBC-035 trung | COM.vui@0 | Chiều ấy có hội thi hát. Đêm trước có mưa, rau của bà nội dựng dậy hết, bà ngồi hàng đầu. Cốm hát bài tập ba tháng. Tới câu cuối thì Cốm quên lời. *Cả phố hát hộ.* ~BAT-222@.3:-9
+ can | COM.vui.noi | {COM} Tớ được giải ba. Mà *câu cuối tớ thích nhất* lại là câu tớ quên.
+BBC-057 trung | N336.vui@.35 N22.vui@-.35 | Anh kính đen vẫn đeo kính, vì mắt anh thâm quầng, thức canh hàng bao nhiêu đêm. Bây giờ anh phụ bác bán phở. Tay anh vẫn ôm hộp, mà là *hộp đựng hành*. Anh mở cửa hàng lúc năm giờ, anh đứng nhìn trời. *Ngày nào cũng miễn phí, ngày nào anh cũng xem.* ~BAT-222@.3:-9
+BBC-018 trung | N335.vui@-.05 BONG.vui@-.65 =835@.75,-.1*.9^tinh | Ông chủ tiệm dọn hàng. Cái kệ trống trơn, có con nhện con đang chăng tơ. Tớ hỏi ông có buồn không. Ông cười: "Ngày mai mà đóng được hộp thì bé quá. *Ông toàn phải gấp nó lại, nó đau.*" ~BAT-222@.3:-9
+ can | N335.vui.noi | {COC} Ông chuyển sang bán *hộp không*. Muốn có gì bên trong thì tự bỏ vào.
+BBC-014 trung | BO.nghi@.35 BONG.nguong@-.35 | Còn cái món mười năm rửa bát thì tớ vẫn phải trả. Mẹ giữ giấy tờ rất cẩn thận. Tớ rửa được ba hôm rồi. *Còn ba nghìn sáu trăm bốn mươi bảy hôm nữa.* ~BAT-191@8:-7
+ can | BO.vui.noi | {BO} Con cứ rửa đi, *bố lau* cho. Lau thì bố không có trong hợp đồng.
+ can | ME.vui.noi | {ME} Mai còn đấy con ạ. *Bát cũng còn đấy.* Không ai giành đâu.
+BBC-018 trung | BONG.vui@0 | Ngày mai không phải thứ để mua, cũng không phải thứ để cất. Nó giống cái nồi lẩu ấy. Mỗi người bỏ vào một tí *thì mới có cái mà ăn chung*. ~BAT-222@.3:-9
+# lat
+BBC-017 trung | BI.hao@-.35 =832@.35,.0*.9^tinh | À, còn sót một hộp lăn dưới gầm giường Bi. Hộp bé tí, không ghi gì. Bi bỏ vào đấy điều Bi thích nhất, Bi đậy nắp lại, Bi đợi tới sáng. ~BAT-327@10:-6
+ can | BI.hao.noi | {BI} Em là em *không gom* đâu nhé. Em chỉ *nếm trước* một tí.
+BBC-014 trung! | BI.vui@-.4 ME.ha@.1 BO.ha@.6 | Sáng ra, cả nhà ngồi vào bàn. Bữa sáng là kem. Bữa trưa là kem. Đồng hồ báo thức kêu lên một tiếng, *cũng bằng kem*. Mẹ quay sang Bi. ~BAT-023@10:-6 !!KEM!
+ can | BI.vui.noi | {BI} Con có bỏ *mỗi một muỗng* thôi mà mẹ!
+# chao
+BBC-018 trung | BONG.vui.noi@0 | [[ket:XEM TIẾP PHIM NÀY NHA!]] Ngày mai của bạn đang để ngoài cửa ấy, không đóng hộp, không tính tiền. *Nhớ bỏ vào một tí gì hay hay nhé.* Bông Đại Tỷ đây. ~BAT-327@.3:-9 +7s
