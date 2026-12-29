@@ -1,0 +1,156 @@
+tap: 1101
+khung: ngang
+phim: 101
+ten: Lớp phép mở lúc mất điện
+nhom: Phép thuật ngõ nhỏ
+do: BONG=180 BI=181
+bia: CÚP ĐIỆN/LÀ HỌC PHÉP
+bia_kieu: vat
+bia_lech: -.19
+bia_gan: 1.02,.6,.6
+bia_canh: 6
+bia_luc: .4
+tieude: Lớp Phép Mở Lúc Mất Điện | Phim Hoạt Hình 3D Bông Đại Tỷ
+mota: Cứ cả phố mất điện là cổng đình sáng lên, Cụ Cóc mở lớp dạy phép. Bông vừa nâng được bố lên khỏi ghế thì có điện lại, bố kẹt lơ lửng giữa nhà. Muốn đưa bố xuống thì cả phố phải tối. Số liệu: Giờ Trái Đất đầu tiên, tối 31/3/2007 ở Sydney, hơn 2,2 triệu người cùng tắt đèn một giờ (earthhour.org). Chuyện điện đóm thì để người lớn và thợ điện lo, các bạn nhỏ không tự động vào ổ điện, cầu dao.
+tukhoa: lớp học phép, mất điện, Cụ Cóc, đình làng, giờ trái đất, tắt đèn, phép thuật Việt Nam, hài hước, phim hoạt hình 3D
+ghim: Hôm nào phố bạn mất điện thì cả nhà làm gì? Kể tớ nghe chuyện vui nhất nhé 🕯️
+# mo
+BBC-057 rong toi=.75 | BONG.ha@-.35 TEO.ha@.4 | *Phụt!* Cả phố mất điện. Ti vi tắt. Quạt tắt. Bác tổ trưởng đang nói dở trên loa thì cũng tắt luôn. Cả phố ồ lên một tiếng. Rồi ở cuối ngõ, *có cái gì sáng lên*. ~BAT-333@.2:-3 ~BAT-331@14:-4 !!PHỤT!
+ can | TEO.ha.noi | {TEO} Ơ... chỗ kia hôm qua là *bức tường* mà?
+BBC-325 rong | BONG.nghi@-.3 *164@.5,-.7 | Một cái cổng đình. Trên cổng có hai chữ sáng xanh: Xin Phép. Cổng mở ra kèn kẹt. Bên trong có ai đó hắng giọng, giọng ồm ồm như tiếng cóc: "*Lớp phép vào học. Em nào chưa cắt móng tay thì về.*" ~BAT-332@8:-3 ~BAT-331@3:-4
+ can | TEO.ha.noi | {TEO} Bông ơi. *Tớ chưa cắt.*
+==! LỚP PHÉP MỞ LÚC MẤT ĐIỆN
+# vd
+BBC-323 trung | N340.vui.noi@.35*1.1 BONG.vui@-.4 | {COC} Ta là Cụ Cóc. Ta gọi mưa sáu trăm năm. Mấy chục năm nay *trời có dự báo rồi, ta rảnh, ta đi dạy*. ~BAT-332@.3:-6
+ can | BONG.nghi.noi | "Cụ ơi, học phép có *phải đóng tiền* không ạ?"
+ can | N340.nghi.noi | {COC} Có. Mỗi đứa một củ khoai. *Khoai mật. Ta không lấy khoai sượng.*
+BBC-323 trung | BONG.vui@-.4 =849@.45,.0*1.0^tinh | [[tuong:Nếu phép chỉ chạy khi cả phố tắt điện]] Cụ Cóc giải thích: phép nó nhát lắm. Ti vi ồn, đèn chói, điện thoại kêu, thì nó trốn. Cả phố tối và yên thì *nó mới dám bò ra*. ~BAT-087@.4:-7
+BBC-016 trung | DUY.vui.noi@.35 | [[so:Hơn 2,2 triệu người/Cùng tắt đèn một giờ ở Sydney, tháng 3 năm 2007/Nguồn: Giờ Trái Đất, earthhour.org]] Chuyện cả thành phố cùng tắt đèn thì có thật. Giờ Trái Đất đầu tiên là ở Sydney, *hơn hai triệu hai trăm nghìn người* tắt đèn đúng một giờ. ~BAT-087@.4:-7
+ can | TEO.nghi.noi | {TEO} Thế một giờ ấy *có ai biến được thành con gì không*?
+ can | DUY.nghi.noi | {DUY} Có. Nhiều người biến thành *người ngồi nói chuyện với nhau*.
+ can | TEO.vui.noi | {TEO} Thế thì nhà tớ *có phép từ lâu*. Bà tớ ngày nào chả thế.
+BBC-324 trung | &301(0>1)@0,-.2 | [[luat:Cả phố tối thì phép chạy/Có điện lại thì phép đứng giữa chừng/Điện đóm là việc của người lớn và thợ điện]] Còn đây là nội quy lớp phép. Dòng thứ ba cụ bắt đọc ba lần. *Đọc sai một chữ là chép phạt.* ~BAT-087@.4:-7
+== BỐ BAY GIỮA NHÀ
+# rac 36
+ can | BONG.nghi.noi | "Thế nếu ở nhà cháu *lúc nào cũng có người bận* thì sao ạ?"
+ can | N340.nghi.noi | {COC} Thì nhà cháu có điện, có quạt, có ti vi, *mà không có phép*. Khối nhà thế.
+BBC-323 rong | N341.vui@.35 N340.nghi@-.55*1.1 | Lớp có hơn chục đứa, áo the khăn xếp, ngồi chiếu. Đom đóm bật đèn cho mà học. Cụ Cóc điểm danh: "Bông!" Có ạ. "Tèo!" Có ạ. "Mướp!" Không ai trả lời. *Mướp đang ngủ trên bàn giáo viên.* ~BAT-332@.3:-6 ~BAT-080@14:-7
+ can | N340.nghi.noi | {COC} Ghi: Mướp *có mặt, nhưng không có tinh thần*.
+ can | BI.hao.noi | {BI} Cụ ơi, em đi học được không ạ? *Em cắt móng tay cả chân luôn rồi.*
+ can | N340.vui.noi | {COC} Được. Ngồi bàn đầu. *Không được ăn phấn.*
+BBC-323 trung | N340.vui@.4*1.1 BONG.Vẽ_phép_trong_không_trung@-.35 *165@0,-.4 | Bài đầu tiên: nhấc đồ. Tay vẽ một vòng tròn, miệng đọc: "Mời lên." Cái chiếu nhúc nhích. Hòn sỏi nhảy một cái. Đôi dép của Tèo thì bay thật, bay lên tận xà nhà, *vì nó cũng muốn trốn Tèo*. ~BAT-331@7:-4 ~BAT-331@12:-5
+ can | TEO.meu.noi | {TEO} Dép ơi! Xuống đi! *Anh rửa chân rồi mà!*
+BBC-323 trung | MIT.gian@-.35 COM.vui@.35 *165@0,-.6 | Mít vẽ vòng tròn rất chuẩn, tròn như cái mâm, mà không có gì bay. Cụ bảo: "Cháu ra lệnh. Phép không nghe lệnh. *Phép nghe mời.*" Cốm mời một cái, cả chồng vở bay lên, xếp ngay ngắn. ~BAT-331@14:-5
+ can | MIT.nguong.noi | {MIT} Mời... mời em bút chì. *Lên thì lên, không lên thì thôi.*
+BBC-014 rong toi=.6>.5 | BONG.hao@-.5 BO.ha@.35/.3^nang | Tớ học xong thì chạy về nhà khoe. Nhà vẫn tối. Bố ngồi trên ghế, đợi điện để xem nốt trận bóng. Tớ vẽ một vòng tròn. Tớ đọc rõ to: "*Mời bố lên!*" ~BAT-331@11:-4
+ can | BO.ha.noi | {BO} Ơ. Ơ kìa. Em ơi! *Anh nhẹ người quá!* Em cho anh ăn cái gì đấy?!
+BBC-014 rong! | BO.ha@.2/.5^lo =851@.7,.2*.9 BONG.ha@-.65 | *Tách!* Đúng lúc ấy thì có điện lại. Đèn sáng choang. Ti vi hát ầm ầm. Phép giật mình, phép đứng khựng lại. Còn bố thì kẹt cứng giữa nhà, *cách mặt đất đúng một mét rưỡi*. ~BAT-331@.2:-2 ~BAT-023@1:-6 !!CÓ ĐIỆN RỒI!
+ can | BO.nguong.noi | {BO} Bông ơi. *Cho bố xuống.*
+ can | BONG.nguong.noi | "Dạ... bài hôm nay mới học *mời lên* thôi ạ. Mời xuống thì *tuần sau*."
+ can | BI.hao.noi | {BI} Bố ơi, bố *cao nhất nhà* rồi! Cao hơn cả ông luôn!
+BBC-014 rong | &302(0>1)@0,-.2 | Mẹ đi chợ về. Mẹ nhìn bố. Mẹ đặt túi rau xuống. Mẹ không hét. Mẹ lấy cái phất trần, mẹ đưa cho bố: "Sẵn tiện, *anh lau hộ em cái quạt trần*." ~BAT-222@.3:-9
+ can | BO.vui.noi | {BO} Ở đây nhìn rõ phết. Nóc tủ nhà mình *có cái bánh từ Trung thu*.
+BBC-014 trung | ONG.nghi@.35 BA.vui@-.35 | Ông nội đi ra, ông ngẩng lên. Ông nhìn một lúc. Ông bảo: "Hồi bé mày trèo cây ổi, tao gọi mãi không xuống. *Ba mươi năm rồi vẫn thế.*" Rồi ông đi pha trà. ~BAT-222@.3:-9
+ can | BA.vui.noi | {BA} Đứng trên ấy thì *đội cái mũ vào*. Gió quạt trần nó lạnh đầu đấy.
+ can | ME.vui.noi | {ME} Mà anh đừng có *nhảy mũi* nhé. Hôm qua anh nhảy mũi, anh bay vào tận bếp.
+BBC-016 trung toi=.5 | BONG.nghi@0 | Đêm ấy bố ngủ trên trần. Bố bảo cũng êm, chỉ có mỗi cái trở mình là phải trở cả người lẫn chăn. Bố ngáy. Tiếng ngáy từ trên cao vọng xuống, *cả nhà tưởng tầng trên có người dọn tới*. ~BAT-207@.3:-8
+BBC-015 rong | ONG.vui@-.7 BI.vui@-.2 BO.vui@.55/.55^lo | Từ hôm ấy, bố ăn cơm trên cao. Cơm phải chuyền lên bằng cái cán chổi. Bố đi làm thì buộc dây vào cổ tay, *mẹ dắt ra bến xe như dắt quả bóng bay*. Cơ quan bố khen bố có tầm nhìn. ~BAT-222@.3:-9
+ can | BI.ha.noi | {BI} Bố ơi! Bố lấy hộ con *quả cầu trên mái nhà* với! Lấy luôn ba quả nhé!
+== CẢ PHỐ MONG MẤT ĐIỆN
+# rac 38
+ can | N72.vui.noi | {CT} Anh ấy là nhân viên duy nhất *nhìn thấy hết đầu tôi*. Mà anh ấy không nói gì. Tốt!
+BBC-016 trung | BONG.nghi@-.35 =853@.4,.0*1.0^tinh | Tớ đợi mất điện. Tớ đợi một ngày, hai ngày, một tuần. Trước kia thì cứ sắp tới đoạn hay là phụt. Bây giờ cần thì *điện sáng như chưa bao giờ được sáng*. ~BAT-222@.3:-9
+ can | DUY.nghi.noi | {DUY} Tớ xem lịch sửa điện rồi. Tháng này *không cắt hôm nào*. Chúc mừng cả phố.
+ can | BONG.meu.noi | "Đừng có chúc mừng!"
+ can | BO.vui.noi | {BO} Không vội đâu con. *Trên này không ai bắt bố lau nhà.* À, có mẹ mày bắt.
+BBC-324 rong | N341.meu@.0 | Cả lớp phép đều mong. Có đứa lỡ biến cái cặp thành con ngỗng, ngỗng đẻ trứng vào vở. Có đứa tàng hình được một nửa, *chỉ còn hai cái chân đi học*. Tối nào cả lớp cũng ra sân đình, ngước nhìn cột đèn. ~BAT-222@.3:-9
+ can | N341.nghi.noi | {MAY} Cô giáo cho chân tớ *điểm chuyên cần*. Còn miệng tớ thì không được phát biểu.
+ can | N340.nghi.noi | {COC} Đứa nào biến dở dang thì *đợi buổi sau*. Trong lúc đợi, không được tự chữa. Tự chữa là thành con ngỗng luôn đấy.
+BBC-057 trung | BONG.vui@-.35 N43.nghi@.35 | Thế thì tớ đi xin. Tớ gõ cửa từng nhà: "Cô ơi, chú ơi, cho cháu xin nhà mình tắt đèn năm phút ạ." Nhà đầu tiên bảo đang dở nồi cơm. Nhà thứ hai đang dở phim. Nhà thứ ba bảo: "*Tắt thì ai thấy nhà tôi mới sơn?*" ~BAT-142@4:-6 ~BAT-142@9:-6
+ can | N42.nghi.noi | {CO} Năm phút á? Năm phút là *ba cái thông báo* của tôi đấy em ạ.
+BBC-057 trung | BONG.meu@-.35 N22.nghi@.35 | Nhà thứ bảy đồng ý tắt. Nhưng họ đợi nhà thứ tám tắt trước. Nhà thứ tám thì nhìn nhà thứ chín. Nhà thứ chín bảo: "*Cả phố tắt thì tôi tắt.*" Cả phố thì gồm toàn những nhà nói câu ấy. ~BAT-222@.3:-9
+BBC-057 rong | N51.ha@.0 BONG.nghi@-.6 | Rồi có người mách: muốn điện đóm gì thì gọi thợ. Thế là cả lớp phép cùng gọi bác thợ điện. Hai mươi cuộc một tối. Bác vác thang chạy khắp ngõ. Tới nơi nào *cũng thấy đèn sáng trưng*. ~BAT-065@.3:-7
+ can | N51.nghi.noi | {TT} Nhà cháu hỏng gì?
+ can | BONG.nguong.noi | "Dạ, nhà cháu hỏng ở chỗ... *nó không hỏng* ạ."
+ can | N51.meu.noi | {TT} Bác làm nghề ba mươi năm. Lần đầu có người chê bác *làm tốt quá*.
+ can | BONG.nghi.noi | "Bác ơi, thế có hôm nào *bác được nghỉ* không ạ?"
+ can | N51.vui.noi | {TT} Có chứ. *Hôm nào cả phố không sao.* Mà cả phố không sao thì bác lại đi kiểm tra xem sao lại không sao.
+BBC-057 trung | N51.meu@.0 | Bác thợ điện ngồi nghỉ ở bậc thềm, ăn cái bánh mì nguội. Bác bảo tối nào nhà bác cũng ăn cơm trước, để phần bác. *Nhà bác sáng đèn, mà ghế của bác thì trống.* Lúc ấy tớ chỉ gật đầu. ~BAT-207@.3:-8
+BBC-014 trung | N342.gian@.35*1.1 BONG.nghi@-.4 | Tớ thử nói chuyện thẳng với cái bóng đèn nhà tớ. Bóng Điện khoanh tay, phồng má. Nó dỗi: "Ngày nào cũng có tôi thì không ai nhìn. *Giờ lại còn mong tôi tắt.*" ~BAT-334@.3:-5
+ can | N342.gian.noi | {RU} Tôi soi cho cả nhà ăn cơm mười năm. *Có ai mời tôi ăn bao giờ!*
+ can | BO.vui.noi | {BO} Bác Bóng ơi, tôi với bác bây giờ *ở cùng tầng* này. Bác nói tôi nghe.
+# vd
+ can | N342.meu.noi | {RU} Hồi xưa có mỗi mình tôi, cả nhà ngồi quanh. *Bây giờ mỗi người một cái màn hình.* Tôi soi cho ai?
+BBC-325 trung toi=.2 | N340.nghi@.35*1.1 BONG.nghi@-.4 | Tớ ra cuối ngõ đập vào bức tường. Có tiếng cụ vọng ra, xa xa: "Phép không chạy bằng bóng tối. *Phép chạy bằng cái lúc mọi người thôi bận.*" Tớ nghe được có mỗi nửa đầu. Nửa sau thì có xe máy chạy qua. ~BAT-332@4:-5 ~BAT-065@14:-6
+== TỐI LUÔN CHO TIỆN
+# rac 41
+ can | BONG.vui.noi | "Bóng tối! *Cụ bảo cần bóng tối!* Tớ hiểu rồi cụ ơi!"
+BBC-016 trung | BONG.hao@0 =842@.55,.0*1.0^tinh =846@-.6,.3*.6 | Tớ mở sách phép ra tìm. Trang cuối có một bài rất to, viết mực đỏ: "Mời tối." Bên cạnh có dòng chữ nhỏ, tớ không đọc, vì *đọc chữ nhỏ thì mỏi mắt*. Nơ tớ lóe lên. ~BAT-331@13:-4
+ can | MIT.nghi.noi | {MIT} Chữ nhỏ ghi gì?
+ can | BONG.hao.noi | "Chắc là ghi *chúc may mắn*!"
+BBC-057 rong! toi=.1>.8 | BONG.Vẽ_phép_trong_không_trung@0 *165@0,-.4 | Tớ vẽ một vòng tròn to hết cỡ, trùm lên cả phố. Tớ đọc: "Mời tối!" Đèn đường nhắm mắt. Biển hiệu nhắm mắt. Từng cửa sổ một, *phụt, phụt, phụt*, như người ta thổi nến. ~BAT-331@6:-3 ~BAT-333@10:-4 !!MỜI TỐI!
+ can | N342.ha.noi | {RU} Ơ... ơ tôi... tôi *buồn ngủ quá*...
+ can | BI.ha.noi | {BI} Chị ơi. *Ông trăng có tắt theo không?*
+BBC-014 rong toi=.6 | BO.vui@.15/.5^roi BONG.vui@-.6 | Bố hạ xuống sàn. Từ từ, êm ru, như cái lá. Cặp thôi làm ngỗng. Bạn tàng hình có lại cái miệng, nói một mạch hai tiếng. Cả lớp phép reo ầm lên. *Tớ tưởng thế là xong.* ~BAT-331@.3:-4 ~BAT-222@8:-9
+ can | BO.ha.noi | {BO} Đất đây rồi! Ôi đất ơi! *Đất cứng quá! Thích quá!*
+BBC-057 trung toi=.5 | TEO.ha@-.35 COM.vui@.35 | Đêm đầu tiên vui như hội. Bọn tớ chơi trốn tìm, trốn ở đâu cũng không ai tìm được. Tèo đứng ngay giữa đường, Tèo hô: "*Tớ trốn xong rồi!*" Nửa tiếng sau vẫn chưa ai thấy Tèo. ~BAT-222@.3:-9
+ can | TEO.nghi.noi | {TEO} Hay là... *không ai đi tìm tớ* nhỉ?
+BBC-326 rong toi=.45 | N117.ha@-.4 N22.meu@.35 | Nhưng mà sáng hôm sau không có đèn. Tối hôm sau cũng không. Quán phở không nấu được. Tủ lạnh khóc ra nước. Bác tổ trưởng phải đi từng nhà nói bằng mồm, *người ta mới biết giọng thật của bác bé tí*. ~BAT-222@.3:-9
+ can | N117.meu.noi | {TT} A lô... a lô... ủa, tôi đang cầm *củ khoai* à?
+BBC-015 trung toi=.45 | ME.meu@-.35 | Nhà tớ ăn cơm bằng đèn dầu. Ngày đầu thì vui, như đi cắm trại. Ngày thứ hai, mẹ kho cá bằng đường. Ngày thứ ba, Bi đánh răng bằng *kem dưỡng da của mẹ*. Răng nó mịn lắm. ~BAT-222@.3:-9
+BBC-001 rong toi=.45 | THAY.nghi@-.4 N175.meu@.4 | Ở lớp, thầy Nghiêm viết bảng, viết xong mới biết mình viết lên cái tủ. Cả lớp chép bài của nhau, mà không ai biết đang chép của ai. *Tèo chép nguyên cái thực đơn căng tin.* ~BAT-191@3:-6
+ can | TEO.vui.noi | {TEO} Bài hôm nay dễ hiểu ghê. *Có cả món tráng miệng.*
+# buon
+BBC-117 trung toi=.6 | N132.meu@.0 | Cuối ngõ có một bà cụ sống một mình. Tối nào bà cũng đi bộ ra đầu phố mua cái bánh mì, rồi đứng nói chuyện với cô bán bánh một lúc. Mấy hôm nay ngõ tối quá. *Bà đứng ở cửa, bà thò một chân ra, rồi bà rút lại.* ~BAT-207@.3:-7
+ can | N132.meu.noi | {BA} Thôi. *Mai sáng thì đi vậy.*
+BBC-057 trung toi=.55 | N51.nghi@.0 | Bác thợ điện thì ba đêm chưa về nhà. Bác trèo cột nào cũng thấy điện vẫn chạy, dây vẫn tốt. Bác ngồi ôm cái thang, bác hỏi cái cột: "*Mày giận gì tao, mày nói đi.*" ~BAT-207@.3:-8
+BBC-117 trung toi=.6 | BONG:063.nguong@-.35 | Tớ đứng ngay bên kia ngõ. Tớ nhìn thấy hết. Tớ cũng mới biết một chuyện: bà không mua bánh vì đói. *Bà mua bánh để có người hỏi hôm nay bà khỏe không.* ~BAT-207@.3:-7
+ can | BONG:063.nguong.noi | "Bà ơi, *cháu...*" Tớ gọi. Mà bà đóng cửa mất rồi.
+BBC-016 trung toi=.55 | BONG:063.meu@-.35 =842@.4,.0*1.0^tinh | Tớ chạy về mở sách phép, soi đom đóm đọc dòng chữ nhỏ. Dòng ấy ghi: "Tối mà người ta không muốn, *thì chỉ là tối thôi, không phải phép*." ~BAT-207@.3:-7
+ can | BONG:063.khoc.noi | "Tớ có hỏi ai câu nào đâu. *Tớ tắt đèn của cả bà cụ rồi.*"
+== MỘT GIỜ NGỒI CHUNG
+# nguy 47
+BBC-323 trung toi=.5 | %45.meu@.0*1.1 | {NHI} Chị ơi, chị ơi. Bọn đom đóm chúng em *soi mỏi mông lắm rồi* ạ.
+BBC-323 rong! toi=.5 | N340.gian@.35*1.1 BONG:063.ha@-.4 | *Kèn kẹt!* Cụ Cóc nghiến răng, sấm nổ ngoài sân đình. "Ai mời tối mà không hỏi?! Phép của lớp ta sắp tắt hết rồi! *Tới nửa đêm mà không sáng thì cổng đình thành bức tường luôn!*" ~BAT-332@.2:-1 ~BAT-129@2:-3 !!KÈN KẸT!
+ can | N341.khoc.noi | {NHI} Cụ ơi! Bạn ấy lại *mất cái miệng rồi*! Bạn ấy đang kêu mà không ai nghe!
+ can | N340.nghi.noi | {COC} Sáng thì phép ngủ. Tối mà sợ thì phép chết. *Bông, cháu tính sao?*
+# giai 47
+ can | BONG:063.nghi.noi | "Cháu trả điện ạ. *Rồi cháu đi hỏi.*"
+ can | N340.nghi.noi | {COC} Hỏi thì *người ta có quyền nói không* đấy nhé.
+BBC-057 trung toi=.55 | BONG:063.nghi@-.35 =847@.35,.0*.9^tinh | Tớ xách cái đèn bão, tớ đi từng nhà. Lần này tớ không xin tắt đèn. Tớ xin lỗi trước. "Cháu là đứa làm phố tối ạ. Cháu trả điện lại ngay bây giờ. *Cô chú có mắng thì mắng cháu.*" ~BAT-142@5:-6 ~BAT-142@12:-7
+ can | N22.nghi.noi | {BO} Bác mất *hai nồi phở* đấy nhé.
+ can | BONG:063.nguong.noi | "Dạ. Cháu rửa bát cho bác *hai tuần* ạ."
+BBC-057 trung toi=.55 | THAY.nghi@.35 BONG:063.nguong@-.35 =847@.0,.4*.7^tinh | Tới nhà thầy Nghiêm, thầy mở cửa, tay cầm cây nến, tay cầm chồng bài kiểm tra chấm dở. Thầy nghe tớ xin lỗi xong, thầy im một lúc. Thầy bảo: "*Ừ. Biết đi xin lỗi trong bóng tối thì gan đấy.*" ~BAT-142@2:-7
+BBC-057 rong! toi=.6>0 | N117.ha@-.4 N51.vui@.4 | Tớ đọc ngược lại bài phép. "Mời sáng ạ. Cháu xin lỗi ạ." *Bừng!* Đèn mở mắt. Phố reo lên. Bà cụ cuối ngõ bước ra, đi một mạch tới hàng bánh mì. *Bố tớ ở nhà lại bay lên trần.* ~BAT-331@6:-3 ~BAT-333@7:-4 !!SÁNG RỒI!
+ can | BO.nguong.noi | {BO} Không sao đâu con. *Bố quen rồi.* Tiện bố lấy nốt cái bánh Trung thu.
+ can | N51.khoc.noi | {TT} Sáng rồi! Sáng hết rồi! *Bác về ăn cơm đây!* Ai gọi nữa bác cũng... bác cũng nghe máy.
+BBC-018 trung | N132.vui@.35 BONG:063.nguong@-.35 | Bà cụ gặp tớ ở đầu phố. Bà bẻ cho tớ nửa cái bánh. Bà bảo: "Tối thì bà không sợ đâu cháu. *Bà chỉ sợ tối một mình thôi.*" Tớ cầm nửa cái bánh, tớ đứng im. Rồi tớ nghĩ ra. ~BAT-222@.3:-8
+ can | BONG:063.nghi.noi | "Bà ơi, nếu tối mà *có nhiều người ngồi cùng*, thì bà có ra không ạ?"
+ can | N132.vui.noi | {BA} Thế thì bà ra đầu tiên. *Bà mang cả ghế.*
+BBC-326 rong | =852@-.5,.0*1.1^tinh BONG.vui@.2 | Tớ dựng một cái biển ở đầu ngõ: "Xin tắt đèn một giờ. Ai muốn thì tắt. *Tắt rồi thì ra đây ngồi, có khoai nướng.*" Tớ trải một cái chiếu. Tớ ngồi đợi. Bảy giờ. Chưa có ai. ~BAT-222@.3:-9
+ can | BI.nghi.noi | {BI} Chị ơi, *em tính là ai* không?
+ can | BONG.vui.noi | "Có chứ. *Em là đứa đầu tiên.* Ngồi xuống đây, chia cho em nửa củ."
+BBC-326 rong toi=.0>.45 | N132.vui@-.45 N51.vui@.15 N105.vui@.6 | Người đầu tiên là bà cụ. Bà tự tắt đèn nhà bà, bà mang ra cái ghế con. Rồi bác thợ điện, bác bảo hôm nay bác được nghỉ thật. Rồi từng cửa sổ một, người ta tắt đèn, *không ai phải nhờ*. ~BAT-222@.3:-9 ~BAT-331@14:-6
+ can | N117.vui.noi | {TT} Đề nghị bà con... à thôi. *Khoai chín chưa cháu?*
+BBC-326 rong toi=.45 | N42.vui@-.45 N43.vui@.1 N22.vui@.6 | Cô ba cái thông báo ngồi cạnh chú sơn nhà. Bác bán phở mang ra một nồi nước dùng. Có người ở đối diện nhau mười năm, hôm nay mới hỏi tên nhau. *Hóa ra hai người trùng tên.* ~BAT-222@.3:-9
+ can | N42.vui.noi | {CO} Điện thoại em để ở nhà rồi. *Tay em không biết để đâu ấy.* Cho em bóc khoai với.
+BBC-327 rong | BONG.ha@-.35 COM.long@.35 | Phố tối. Mà lần này nghe thấy tiếng cười. Rồi ai đó chỉ lên trời. Sao. Nhiều ơi là nhiều. Hóa ra tối nào nó cũng ở đấy, *mà đèn nhà mình sáng quá nên mình không thấy*. ~BAT-331@6:-5
+BBC-014 rong! toi=.4 | BO.vui@-.15/.4^roi ME.vui@.45 *134@0,-.5 | Ở nhà, bố hạ xuống. Lần này hạ xuống đúng cạnh mẹ. Mẹ đang ngồi bên cửa sổ, mẹ cũng tắt đèn. Mẹ dịch sang một bên cho bố ngồi. *Cái ghế này lâu rồi mới có hai người.* ~BAT-331@.3:-3 !!XUỐNG RỒI!
+ can | ME.vui.noi | {ME} Anh xuống rồi à? *Thế trên ấy có gì vui không?*
+ can | BO.vui.noi | {BO} Có. Trên ấy nhìn thấy *đỉnh đầu em có ba sợi tóc bạc*. Anh thấy đẹp.
+# ket
+BBC-324 trung | N341.vui@.0 | Ở sân đình, con ngỗng biến lại thành cái cặp, trong cặp có ba quả trứng. Bạn tàng hình có lại đủ mồm, đủ mũi. Bạn ấy đứng sờ mặt mình rất lâu. *Bạn ấy bảo: nhớ quá.* ~BAT-331@.3:-5 ~BAT-331@10:-6
+BBC-324 rong | N340.vui@.3*1.1 N341.vui@-.3 | Cụ Cóc chấm bài, cụ cho cả phố điểm mười. Từ hôm ấy, tối thứ Bảy nào phố tớ cũng xin nhau tắt đèn một giờ. Ai bận thì thôi, cứ sáng. *Ai rảnh thì ra, mang theo cái ghế.* ~BAT-332@6:-6
+ can | N340.vui.noi | {COC} Một giờ của trăm người, *chạy được phép cả tuần*.
+BBC-014 trung | N342.vui@.35*1.1 BI.vui@-.35 | Bóng Điện nhà tớ hết dỗi rồi. Bữa cơm nào Bi cũng xới cho nó một bát bé tí, đặt dưới chân đèn. Nó không ăn được. *Mà tối nào nó cũng sáng hơn hôm trước một tí.* ~BAT-222@.3:-9
+ can | N342.vui.noi | {RU} Hôm nay có *canh chua* à? Thơm nhỉ. Tôi soi kỹ cho nhé.
+ can | N132.vui.noi | {BA} Thứ Bảy này bà làm *chè đỗ đen* nhé. Ăn trong tối thì chẳng ai thấy bà cho nhiều đường.
+BBC-326 trung toi=.3 | BONG.vui@0 =854@.55,.0*.9^tinh | Tắt đèn đi thì tối. Nhưng nếu *cùng nhau tắt, rồi cùng nhau ngồi lại*, thì sẽ thấy nhau rõ hơn lúc bật đèn. Cái này thì không cần học phép cũng làm được. ~BAT-222@.3:-9
+# lat
+ can | TEO.vui.noi | {TEO} Từ nay tớ thích mất điện. *Mất điện thì ai cũng rảnh.*
+BBC-323 trung | N340.nghi@.35*1.1 =850@-.35,.0*1.0^tinh | Buổi học sau, Cụ Cóc điểm danh. "Bông!" Có ạ. "Tèo!" Có ạ. "Mướp!" Không ai trả lời. Cụ nhìn quanh. Trên trần có tiếng ngáy. ~BAT-332@.3:-6 ~BAT-080@13:-7
+ can | TEO.nguong.noi | {TEO} Dạ... em chỉ *mời nó dậy* thôi mà cụ.
+BBC-323 rong! | TEO.nguong@-.65 BO.vui@.65 %1.chan@.05/.7*1.4^lo | Mướp đang ngủ trên không, cách sàn hai mét. Tèo giấu tay sau lưng. Bên cạnh có người vỗ vai Mướp rất thông cảm. *Người ấy là bố tớ.* ~BAT-331@.3:-5 !!LẠI BAY!
+ can | BO.vui.noi | {BO} Cứ bình tĩnh cháu ạ. *Nhìn xuống nóc tủ trước.* Hay có bánh lắm.
+# chao
+BBC-324 trung | BONG.vui.noi@0 | [[ket:XEM TIẾP PHIM NÀY NHA!]] Tối nay, rủ cả nhà tắt đèn một lúc rồi ra cửa ngồi nhé. Nếu tự dưng thấy cuối ngõ sáng xanh, *thì nhớ cắt móng tay trước*. Bông Đại Tỷ đây. ~BAT-331@.3:-9 +7s
