@@ -1,0 +1,178 @@
+tap: 1084
+khung: ngang
+phim: 84
+ten: Nói có sách, sách mọc ra thật
+nhom: Cổ tích bị lỗi
+do: BONG=010
+bia: NÓI PHẢI/CÓ SÁCH!
+bia_kieu: vat
+bia_lech: -.2
+bia_gan: 1.2,.6,.6
+bia_canh: 90
+bia_luc: .5
+tieude: Nói Có Sách, Sách Mọc Ra Thật | Phim Hoạt Hình 3D Bông Đại Tỷ
+mota: Ở phố Bông, câu nói nào có căn cứ thì có một quyển sách rơi xuống làm chứng. Câu nào không có sách thì tan biến. Bố nói về thời tiết bị sách khí tượng rơi trúng đầu. Tin đồn ở chợ bốc hơi. Rồi Bông bịa ra một quyển sách, và căn phòng sập. Dựa trên thành ngữ Nói có sách, mách có chứng. Chuyện cá mập nghỉ ngơi: theo Save Our Seas Foundation (saveourseas.com).
+tukhoa: nói có sách mách có chứng, tin đồn, kiểm chứng thông tin, trung thực, thành ngữ, hài hước, phim hoạt hình 3D, thư viện
+ghim: Kể một điều bạn tin là đúng, rồi ghi thêm nguồn hoặc ghi "tớ đoán" nhé 📚
+# mo
+BBC-014 trung | BO.hao.noi@-.3 =089@.5,.2*1.2 BI.vui@1.1 | Bữa tối. Bố gắp miếng rau, nhìn ra cửa sổ, nói như một chuyên gia. ~BAT-073@.3:-9
+ can | BO.hao.noi | {BO} Theo bố, mai trời *nắng*.
+BBC-014 rong! | BO.ha@-.5 N278.gian@.2*1.1 BONG.ha@.9 BI.ha@1.5 | *Bộp!* Một quyển sách dày cộp, từ trên trần rơi xuống, trúng đầu bố. Quyển sách đứng dậy, phủi bụi, *mặt rất khó chịu*. ~BAT-296@.2:0 !!BỘP!
+ can | N278.gian.noi | {CT} Sách Khí Tượng, trang bốn mươi hai. Mai *mưa*. Ai nói nắng?
+ can | BO.nguong.Mắt_đảo_tìm_cớ.noi | {BO} Dạ... *ai nhỉ*?
+==! NÓI CÓ SÁCH, SÁCH MỌC RA THẬT
+# vd
+BBC-174 trung | BONG.vui.noi@0 | [[tuong:Nếu câu nói nào cũng phải có sách làm chứng]] Các cụ dạy: "Nói có sách, mách có chứng." Các cụ dặn thế để mình cẩn thận. Chứ các cụ *có dặn đội mũ bảo hiểm đâu*! ~BAT-087@.4:-7
+ can | BONG.vui | Đấy là tớ nói cho nhẹ. Chứ nhà tớ mỗi người đã *sưng một cục*. Riêng bố ba cục, vì bố hay phân tích. ~BAT-032@6:-5
+BBC-014 trung | BI.vui.noi@-.3 ME.nghi@.4 | Mẹ dặn cả nhà nói ít thôi. Mẹ vừa dặn xong: "Đấy, *đầu người là phần quan trọng nhất cơ thể*." Bộp! Mẹ là người thứ tư. ~BAT-296@11:-2
+BBC-015 trung | ME.hao.noi@-.3 BI.nghi@.4 | Nhưng rồi mẹ biết tận dụng. Bi lười đánh răng, mẹ chỉ cần nói: "Không đánh răng thì sâu răng." Bộp! Sách nha khoa, bìa cứng. *Bi đánh răng một ngày bốn lần.* ~BAT-296@13:-2
+BBC-014 trung | &267(0>1)@0,-.2 | [[luat:Câu nói đúng thì có sách rơi xuống/Câu không có chứng thì tan mất/Sách càng dày rơi càng đau]] Câu nào có căn cứ, sách rơi xuống làm chứng. Câu nào không có thì... *tan như bọt xà phòng*. ~BAT-297@9:-3
+== TRỜI MƯA SÁCH
+# rac 36
+BBC-015 trung | ME.vui.noi@-.35 BONG.nghi@.4 =747@1.1,-.2*1.2^tinh | Sáng ra, mẹ bảo: "Ăn sáng rất quan trọng." *Bộp, bộp, bộp.* Ba quyển sách dinh dưỡng rơi vào nồi cháo. Cháo hôm ấy *nhiều chất xơ*. ~BAT-296@5:-2 ~BAT-296@6:-2 ~BAT-296@7:-2
+ can | BI.meu.noi | {BI} Mẹ ơi, con ăn phải *mục lục* rồi.
+ can | BO.vui.noi | {BO} Con nhai kỹ vào. *Lời nói đầu* thì nuốt luôn cũng được.
+BBC-014 trung | ONG.vui.noi@-.3 =748@.5,.0*1.5^tinh | Ông nội kể: "Ngày xưa ở ngã tư này có cái máy nước công cộng." Bộp! Một quyển sổ tay cũ rơi vào lòng ông. Là *chữ của chính ông*, ghi từ năm sáu mươi chín. ~BAT-296@8:-4
+ can | ONG.nguong.noi | {ONG} Ơ. Quyển này ông tìm *ba mươi năm nay*.
+BBC-021 trung | BA.vui.noi@-.3 ONG.nghi@.4 | Bà nội thì nói bằng ca dao. Bà bảo: "Chuồn chuồn bay thấp thì mưa." Không có quyển nào rơi. Chỉ có *một con chuồn chuồn bay ngang, bay rất thấp*. ~BAT-222@.3:-8
+ can | BA.cuoi.noi | {BA} Thấy chưa. *Nhân chứng sống nhé.*
+BBC-014 trung | ONG.long@-.3 BONG.vui@.4 =748@1.2,-.1*1.3^tinh | Thế là ông ngồi nói liền hai tiếng, nói toàn chuyện cũ, để nhặt lại sổ. Bộp, bộp. Quyển thứ bảy rơi xuống thì ông khóc. Trong ấy có *ảnh hồi bà mười tám*. ~BAT-296@6:-4 ~BAT-296@7:-4
+BBC-057 trung | N280:163.vui@-.4 N117.hao@.4 | Ra đường ai cũng phải đội mũ. Mũ chống sách rơi. Riêng bác tổ trưởng không đội vừa, vì đầu bác *đã sưng sẵn ba cục*. ~BAT-032@8:-5
+ can | N117.hao.noi | {TT} Kính thưa bà con! Theo quy định... *Bộp!* Theo khoản hai... *Bộp!* Thôi, giải tán!
+ can | N169.nghi.noi | {CO} Thưa bác, khoản hai *in khổ to* đấy ạ.
+BBC-001 trung | THAY.hao.noi@-.35 =747@.6,-.1*1.4^tinh | Người sướng nhất là thầy Nghiêm. Cả đời thầy nói có sách. Thầy giảng bài một tiết, sách rơi xuống *đủ mở một cái thư viện*. ~BAT-296@6:-3 ~BAT-296@8:-3 ~BAT-296@9.5:-3
+ can | TEO.nguong.noi | {TEO} Thưa thầy, em không làm bài tập vì... con chó nhà em... *Ơ. Câu của em đâu rồi?*
+ can | THAY.nghi.noi | {CT} Tèo nói lại xem nào? Con chó nhà em làm sao?
+ can | TEO.meu.noi | {TEO} Dạ... con chó nhà em... *không làm gì cả* ạ. Bộp! Ái!
+BBC-001 trung | DUY.vui.noi@-.35 COM.nghi@.35 | Duy thì nói rất ít. Trước khi nói, Duy tính xem quyển nào sẽ rơi, nặng bao nhiêu, rồi Duy *bước sang trái nửa bước*. ~BAT-296@9:-3
+ can | DUY.hao.noi | {DUY} Trái Đất quay quanh Mặt Trời. *Né!* ... Đấy. Chuẩn.
+BBC-055 trung | N22.hao.noi@-.35 =031@.4,.2*1.7 | Bác bán phở nói: "Phở tôi ngon nhất phố." Câu ấy lơ lửng trên không, run run, không biết nên tan hay nên ở. Rồi có một quyển vở mỏng rơi xuống: *sổ nợ của khách quen, dày hai mươi năm*. ~BAT-296@14:-6
+ can | N22.vui.noi | {TT} Đấy! *Không ngon ai người ta nợ!*
+ can | N43.nguong.noi | {DUY} Bác ơi, trang mười bảy là em. *Cuối tháng em trả ạ.*
+BBC-129 trung | N124.vui.noi@-.2 =246@.9,-.2*1.0 | Cột đèn giao thông thì thích lắm. Nó hô "đỏ là dừng", bộp, quyển luật rơi trúng nóc cái ô tô định vượt. Từ hôm có sách rơi, *ngã tư ấy không ai vượt đèn nữa*. ~BAT-296@7:-3
+BBC-018 trung | BI.hao.noi@-.3 =750@.45,.0*1.4^tinh | Bi cũng có sách. Nó tuyên bố: "Mưa là do thần mưa đánh nhau với thần nắng!" Một quyển truyện tranh rơi xuống. Sách Khí Tượng nhìn quyển truyện, *mặt tái đi*. ~BAT-296@10:-4
+ can | N278.gian.noi | {CT} Đây là truyện tranh! *Đây không phải tài liệu tham khảo!*
+ can | BI.hao.noi | {BI} Có hình minh họa mà bác. *Sách bác có hình đâu.*
+ can | N278.gian.noi | {CT} Hình! Lúc nào cũng *hình*! Thời bác, cả quyển chỉ có một cái mũi tên!
+ can | N278.nguong | Sách Khí Tượng cúi xuống nhìn mình. Rồi nó lật lật. Rồi nó khép lại, hơi đỏ. *Đúng là có mỗi một cái bảng.* ~BAT-044@6:-6
+== TIN ĐỒN BỐC HƠI
+# rac 41
+BBC-216 trung | N47.vui.noi@-.4 N39.nghi@.3 N279.vui@1.1*1.1 | Nhưng buồn cười nhất là ngoài chợ. Bà bán cá ghé tai cô hàng rong: "Này, nghe nói chị kia sắp..." *Phụt.* Câu nói tan luôn giữa đường. ~BAT-297@9:-2 ~BAT-219@.3:-9
+ can | N39.nghi.noi | {CO} Chị kia sắp làm sao hả bác?
+ can | N47.meu.noi | {BH} Chị ấy sắp... *Phụt.* Thì chị ấy... *Phụt.* Khổ quá, tôi *không nói được*!
+ can | N39.cuoi.noi | {CO} Thôi bác ạ. Hay là bác... *cân cá cho cháu*?
+BBC-216 trung | N279.khoc@0*1.4 | Đây là Tin Đồn. Trước kia nó béo tốt lắm, sáng nào cũng đi ba vòng chợ. Giờ nó mờ dần, gầy rộc đi. Nó ngồi ở góc hàng cá, *thở dài*. ~BAT-207@.3:-8
+ can | N279.meu.noi | {RU} Tôi nghe nói là... *tôi sắp hết việc*. Phụt. Đấy, đến câu này cũng mất!
+ can | BONG.vui.noi | "Bác đừng buồn. Bác thử nói một câu *có thật* xem sao?"
+ can | N279.nghi.noi | {RU} Có thật á? Nghề của tôi... *nghề của tôi đâu có dùng thứ ấy*.
+ can | BONG.vui.noi | "Bác thử đi! Ví dụ: hôm nay *chợ có bán cá*!"
+ can | N279.vui.noi | {RU} Hôm nay... chợ có bán cá. *Bộp!* Ối! Ôi, sách của tôi! Lần đầu tiên trong đời *tôi có sách*!
+BBC-057 trung | N42.nghi@-.35 N43.vui@.35 | Chợ im hẳn đi. Không có tin đồn, các bà các cô không biết đứng lại nói gì với nhau. Có người đành phải hỏi: "*Chị dạo này có khỏe không?*" ~BAT-207@.3:-8
+ can | N42.nguong.noi | {CO} Tôi khỏe. Mà... *mười năm cùng ngõ*, giờ mới có người hỏi đấy.
+BBC-206 rong | N26.meu@-.8 =747@.3,-.3*1.4^tinh N40.nghi@1.2 | Rồi tới biển quảng cáo. "Uống vào cao thêm mười phân": phụt. "Rẻ nhất quả đất": phụt. Cả dãy phố còn lại đúng một cái biển không tan: *"Có bán ghế nhựa."* ~BAT-297@4:-3 ~BAT-297@8:-3
+ can | N26.meu.noi | {TT} Tôi ghi "cắt đẹp như diễn viên". Phụt. Tôi ghi "cắt đẹp". Phụt. Giờ còn mỗi chữ "*cắt*".
+BBC-229 trung | N171.vui.noi@-.35 N279.meu@.6 | Bản tin tối cũng ngắn lại. Cô phóng viên đọc: "Theo một nguồn tin giấu tên..." Phụt. Cô lật trang. "Nhiều người cho rằng..." Phụt. *Bản tin còn mỗi "kính chào quý vị".* ~BAT-297@7:-3 ~BAT-297@11:-3
+BBC-265 rong | N280.hao@-.4 =747@.6,-.2*1.5^tinh N278.vui@1.4 | Sách rơi khắp nơi thì phải có chỗ để. Người ta chở hết về thư viện thành phố. Thư viện đầy tới nóc, rồi *tràn ra đường*. ~BAT-044@.3:-6 ~BAT-032@8:-6
+ can | N280.vui.noi | {CO} Mười năm nay không ai mượn quyển nào! Giờ thì... *đừng! Đừng nói gì nữa! Tôi hết chỗ rồi!*
+ can | N117.vui.noi | {TT} Cô yên tâm! Tôi sẽ *cử người tới khiêng*... Bộp! Ấy, xin lỗi cô, tôi lỡ nói đúng.
+ can | N280.meu.noi | {CO} Bác nói đúng nữa là tôi *phải ngủ ngoài đường* đấy ạ.
+BBC-265 trung | N280.nghi.noi@-.3 N117.vui@.5 | Cô thủ thư treo biển: "Xin giữ im lặng." Lần đầu tiên trong đời cô, cái biển ấy *không phải để giữ yên tĩnh, mà để giữ tính mạng*. ~BAT-207@.3:-8
+ can | BO.Đi_rón_rén.nghi | Bố tớ đi qua thư viện mà phải bịt mồm bằng hai tay. Vì bố vừa nhìn thấy một đám mây. *Bố nhịn được. Suýt nữa thì không.* ~BAT-061@.3:-7
+BBC-028 trung | N75.hao.noi@-.4 N76.gian@.4 | Bác Ba chém: "Hồi trẻ tôi bơi qua sông không cần thở!" Phụt. Bác nói lại: "Tôi bơi qua sông, thở ba lần." Phụt. "Tôi... *tôi có nhìn thấy sông*." Bộp! ~BAT-297@6:-3 ~BAT-297@11:-3 ~BAT-296@16:-3
+ can | N76.cuoi.noi | {TT} Ha ha! Quyển ấy tên gì đấy? "*Đứng Trên Bờ*, tập một" à?
+BBC-014 trung | BA.nghi.noi@-.3 ONG.nguong@.35 | Trong nhà cũng thế. Bà hỏi: "Ông đổ rác chưa?" Ông bảo: "Tôi đổ rồi." Hai người ngước lên trần, đợi. Đợi mãi. *Không có quyển nào rơi xuống.* ~BAT-160@8:-7
+ can | ONG.nguong.noi | {ONG} Để tôi... *để tôi đi tìm nguồn*.
+== QUYỂN SÁCH TRẮNG
+# giai
+BBC-001 trung | THAY.noi@-.4 BONG.hao@.3 | Thứ Sáu, thầy hỏi: "Em nào biết cá mập có ngủ không?" Cả lớp im. Nói sai thì câu tan, quê lắm. Nói đúng thì sách rơi, đau lắm. *Không đứa nào mở mồm.* ~BAT-207@.3:-9
+ can | THAY.nghi.noi | {CT} Không em nào biết à? *Đoán thử cũng không à?*
+ can | BONG.hao | Nhưng tớ là Bông Đại Tỷ. Cả lớp đang nhìn tớ. Bông Đại Tỷ mà lại *không biết à*? ~BAT-160@.3:-8
+ can | COM.nghi.noi | {COM} Bông ơi, cậu biết không? *Cậu cái gì chả biết.*
+ can | BONG.hao.noi | "Thưa thầy! Cá mập ngủ mỗi ngày bảy tiếng! Đắp chăn! *Có gối ôm!*"
+BBC-001 trung | BONG.nguong@-.2 THAY.nghi@.5 | Câu nói bay lên. Nó bắt đầu mờ. Nó sắp phụt. Không được! Tớ thò tay ra sau lưng, tớ nắm chặt lấy mấy tờ giấy trắng, tớ *kẹp vào hai tấm bìa*. ~BAT-044@10:-4
+BBC-001 trung! | BONG.hao.noi@-.35 =749@.45,.0*1.6^tinh | "Có sách đây ạ!" Quyển sách to đùng, bìa tím, chữ vàng: "Bách khoa Cá Mập." Tớ giơ cao. Tớ lật thật nhanh, *để không ai kịp thấy nó trắng tinh*. ~BAT-296@.3:-3
+ can | COM.vui.noi | {COM} Ôi! Có sách thật kìa! *Bông giỏi quá!*
+ can | BONG.hao | Và câu nói của tớ... đứng yên. Không tan. Hóa ra dễ thế! Chỉ cần có cái bìa. *Người ta có đọc ruột đâu.* ~BAT-331@6:-6
+ can | THAY.nghi.noi | {CT} Hừm. Thầy dạy hai mươi năm, *chưa nghe quyển này bao giờ*. Để thầy mượn.
+ can | BONG.so.noi | "Dạ không được ạ! Sách... *sách đang ướt* ạ! Vì là sách cá mập ạ!" ~BAT-061@7:-4
+# nguy
+BBC-018 trung | BONG.hao.noi@-.3 =749@.4,.0*1.5^tinh COM.vui@1.2 | Từ hôm ấy, tớ có sách cho mọi thứ. Voi biết trèo cây. Có sách! Ăn kem chữa cận thị. Có sách! Tớ được miễn rửa bát tới năm ba mươi tuổi. *Có sách đây mẹ ơi!* ~BAT-296@6:-4 ~BAT-296@9:-4 ~BAT-296@13:-4
+ can | ME.nghi.noi | {ME} Tác giả là... "*Giáo sư Bông Tử Tế*"? Ông này ở đâu?
+ can | BONG.nguong.Mắt_đảo_tìm_cớ.noi | "Dạ ông ấy... ông ấy *hay ở phòng con* ạ."
+ can | ME.nghi.noi | {ME} Thế nhờ con chuyển lời: *giáo sư ra rửa bát cho mẹ*.
+BBC-004 trung | COM.vui.noi@-.35 TEO.vui.noi@.35 | Cả trường tin tớ. Cốm chép lại, đem kể cho lớp bên. Lớp bên chép lại, đem kể cho trường bên. Người ta bảo nhau: "Thật đấy. *Bông có sách mà.*" ~BAT-219@.3:-7
+BBC-018 trung | BI.nguong@-.35 %1.gian@.4*1.4 | Bi nghe "voi biết trèo cây". Nó suy ra: voi trèo được thì Mướp *phải bơi được*. Nó đem Mướp ra chậu. Mướp không đồng ý với kết luận ấy. ~BAT-080@10:-3
+ can | BI.meu.noi | {BI} Chị ơi, sách chị viết sai rồi. *Mướp nó cào em bảy vết.*
+BBC-055 trung | N22.meu@-.35 N43.khoc@.35 | Rồi anh sinh viên bỏ kính, ăn kem ba ngày liền. Anh đi học, chào nhầm cái cột điện. Anh ngồi xuống, *gọi một bát phở ở tiệm sửa xe*. ~BAT-064@9:-5
+ can | N43.khoc.noi | {DUY} Anh ăn mười hai que rồi em ạ. Sao anh... *sao anh vẫn thấy hai em?*
+ can | BONG.nguong | Tớ thấy bụng mình lạnh ngắt. Lạnh như người ăn mười hai que kem ấy là tớ. Nhưng tớ vẫn chưa nói. *Tớ chưa dám nói.* ~BAT-207@.3:-9
+ can | N278.nghi.noi | {CT} Này cô bé. Quyển tím ấy... *cho bác xem gáy sách*.
+ can | BONG.so.noi | "Dạ, gáy nó đang... *nó đang ngủ* ạ!"
+BBC-017@-1.5,0,1.5 trung | BONG.so@-.3 =749@.35,.0*1.5^tinh =749@.9,-.4*1.7^tinh =749@1.4,-.1*1.4^tinh | Sách bịa có một điều lạ. Để một mình thì nó không đứng được. Muốn quyển này đứng, tớ phải bịa quyển nữa chống vào. Rồi quyển nữa *chống cho quyển ấy*. ~BAT-129@4:-5
+BBC-266 rong! | BONG.ha@-.3 N278.ha@.8 | Phòng tớ đầy sách tím tới trần. Quyển nọ dựa quyển kia. Tớ rút đúng một quyển ở dưới cùng ra. *Rắc. Rắc rắc. ẦM!* ~BAT-129@7:-1 ~BAT-032@9:1 ~BAT-246@10:0 !!ẦM!
+# buon
+BBC-266 trung | BONG.khoc@0 | Tớ chui ra khỏi đống đổ nát. Quanh tớ, sách mở tung ra hết. Trang nào cũng trắng. Trắng tinh. Cả lớp đứng ở cửa. *Cả lớp nhìn thấy.* ~BAT-207@.3:-9
+ can | DUY.nghi.noi | {DUY} Trang một: trắng. Trang hai: trắng. *Trang ba trăm: có vẽ một con cá, đang ngủ.*
+ can | COM.khoc.noi | {COM} Con cá ấy... *có gối ôm thật này*.
+ can | COM.khoc.noi | {COM} Bông ơi. Tớ... *tớ đem kể cho em tớ rồi*.
+ can | TEO.nghi.noi | {TEO} Thế... cá mập có gối ôm không? *Không à?* Tớ buồn đấy.
+ can | BONG.khoc | Tớ muốn nói "tớ xin lỗi". Mà cái câu ấy ra khỏi mồm tớ, nó cũng run run. Nó cũng mờ đi. Tớ nói dối nhiều tới mức *câu thật cũng không ai làm chứng cho nữa*. ~BAT-297@14:-6
+ can | N278.long.noi | {CT} Lại đây. Sách mà không có chữ thì *bác không đè được đâu*, dậy đi cháu.
+ can | BONG.khoc | Sách Khí Tượng giơ một góc bìa cho tớ vịn. Quyển sách khó tính nhất đời ấy, hôm nay *không mắng tớ câu nào*. ~BAT-207@.3:-9
+== THÀNH PHỐ IM LẶNG
+# rac
+BBC-267 rong | N43.nghi@-.6 N42.nghi@.3 | Sau hôm ấy, thành phố sợ. Ai cũng sợ mình nói nhầm. Thế là *không ai nói nữa*. Câu nào định nói ra cũng bị gạch đi từ trong đầu. ~BAT-207@.3:-10
+BBC-267 trung | N40.meu@-.3 N50.nghi@.4 | Chú khách du lịch hỏi đường. Bác xe ôm há mồm. Bác nghĩ. Nhỡ mình nhớ nhầm một ngã rẽ? Bác *ngậm mồm lại*, chắp tay xin lỗi. ~BAT-207@.3:-10
+ can | N50.meu.noi | {MIT} Không sao ạ. Cháu... *cháu đứng đây ngắm phố vậy*.
+BBC-267 trung | N132.nghi@-.35 N47.nghi@.35 | Bà cụ cuối ngõ gặp bà bán cá. Bà định bảo: "Trông chị gầy đi." Nhưng nhỡ đâu chị ấy không gầy? Bà thôi. Hai người *đi qua nhau*. ~BAT-207@.3:-10
+BBC-014 trung | BO.nghi@-.4 ME.nghi@.1 BI.nghi@.6 | Bữa cơm nhà tớ chỉ có tiếng đũa. Bố nhìn ra cửa sổ. Bố định nói gì đó về trời. Rồi *bố thôi*. ~BAT-073@.3:-9 ~BAT-207@.6:-10
+ can | BI.nghi.noi | {BI} Bố ơi, mai trời thế nào ạ?
+ can | BO.nghi.Lắc_đầu | Bố lắc đầu. Nhà tớ yên tới mức nghe được *tiếng cái tủ lạnh nghĩ*. Chưa bao giờ tớ nhớ mấy câu nhạt của bố thế. ~BAT-207@.3:-10
+BBC-216 rong | N279.khoc@0*1.2 N39.nghi@-1.0 N47.nghi@1.2 | Chợ vẫn họp. Người ta chỉ tay, giơ ngón. Hai ngón là hai cân. Lắc đầu là đắt. Cả cái chợ to như thế, mà nghe rõ *tiếng con cá quẫy đuôi*. ~BAT-061@10:-7
+# nghi 41
+BBC-265 trung Đêm_đèn_đường | BONG.khoc@-.35 N280.long@.4 | Tối, tớ ôm đống sách trắng tới thư viện, định trả giấy lại cho người ta. Cô thủ thư đang quét cầu thang. Cô xem từng quyển. *Cô không mắng.* ~BAT-101@.3:-9 ~BAT-044@8:-7
+ can | N280.long.noi | {CO} Bìa làm khéo đấy. Thế cháu có *thật sự muốn biết* cá mập ngủ thế nào không?
+ can | BONG.nghi.noi | "Dạ có ạ. Mà cháu không biết. Cháu sợ người ta *biết là cháu không biết*." ~BAT-207@.3:-9
+ can | N280.cuoi.noi | {CO} Thế thì cháu *giống cô hồi đi làm ngày đầu tiên* đấy.
+ can | N280.cuoi.noi | {CO} Có ông cụ hỏi cô quyển sách nuôi ong. Cô không biết ở đâu. Cô chỉ bừa. *Ông cụ đi lạc trong kho hai tiếng.*
+BBC-265 trung Đêm_đèn_đường | N280.vui@-.35 =842@.4,.0*1.5^tinh BONG.nghi@1.1 | Cô lấy từ ngăn kéo ra một quyển sách giấy dó, rất cũ. Cô mở trang đầu. Trang ấy chỉ có một dòng: "*Điều tôi chưa biết.*" Rồi để trống tám trang. ~BAT-331@11:-5
+ can | N280.vui.noi | {CO} Quyển nào hay cũng bắt đầu từ trang này. Người viết sách, *ai cũng từng đoán* cả. Chỉ khác là họ ghi rõ: chỗ này tôi đoán.
+ can | BONG.ha | Ghi rõ là... tớ đoán? Chỉ thế thôi á? ~BAT-331@.6:-4
+ can | BONG.nghi.noi | "Nhưng nói 'tớ đoán' thì... *trông không oai* cô ạ."
+ can | N280.vui.noi | {CO} Ừ, không oai. Nhưng mà *đứng được một mình*, không cần quyển nào chống.
+ can | BONG.long | Tớ lật tám trang trống. Tớ nghĩ tới bao nhiêu thứ tớ không biết. Nhiều ơi là nhiều. Mà lần đầu tiên, *tớ thấy thích chứ không thấy sợ*. ~BAT-331@11:-5
+== TỚ ĐOÁN
+# giai 47
+BBC-001 trung | BONG.nguong.noi@-.3 =751@.4,.0*1.4^tinh THAY.nghi@1.2 | Sáng thứ Hai, tớ đứng lên trước lớp. Tim tớ đập thình thịch. "Thưa thầy. Chuyện cá mập, em bịa ạ. Em không biết. *Em đoán* là nó có ngủ, vì ai mà chả phải ngủ." ~BAT-207@.3:-9
+BBC-001 trung | &268(0>1)@0,-.2 | Tớ nhắm mắt, đợi câu nói tan mất. Nhưng nó không tan. Nó mềm đi một tí, có viền chấm chấm, rồi *đứng yên, ngay bên cạnh tớ*. ~BAT-331@9:-4
+ can | N278.nghi.noi | {CT} Hừm. "Tớ đoán." *Có ghi nguồn: tự đoán.* Hợp lệ!
+ can | TEO.vui.noi | {TEO} Em cũng đoán ạ! Em đoán là *sắp trống rồi* ạ! ... Tùng tùng tùng! Ôi em giỏi quá!
+BBC-001 trung | THAY.vui.noi@-.35 DUY.hao@.4 | Thầy Nghiêm gật đầu. Thầy bảo: "Thầy cũng không chắc. Thế thì *cả lớp mình đi tìm*." Cả đời tớ chưa bao giờ nghe thầy nói câu ấy. Thầy *không chắc*! ~BAT-331@14:-6
+ can | TEO.ha.noi | {TEO} Thầy cũng có chỗ không biết ạ? *Thế thì em với thầy giống nhau rồi!*
+BBC-265 trung | BONG.vui@-.6 DUY.vui@0 COM.vui@.6 =747@1.4,-.3*1.2^tinh | Cả lớp kéo ra thư viện. Tìm mất hai ngày. Hóa ra nhiều loài cá mập vẫn phải bơi trong lúc nghỉ, để nước chảy qua mang. Có loài thì nằm im dưới đáy. *Không có gối ôm.* ~BAT-044@.3:-7
+ can | TEO.nghi.noi | {TEO} Tớ đoán là nó *muốn có*.
+ can | BONG.vui | Tớ chép hết vào sổ, ghi cả tên sách, cả số trang. Quyển sổ mỏng dính, có hai tờ. Mà lạ lắm, *cầm nặng tay hơn cái quyển tím kia*. ~BAT-191@.3:-8
+BBC-057 rong | BO.vui.noi@-.8 N75.vui.noi@0 N47.vui.noi@.8 =751@1.5,-.2*1.2^tinh | Cái thẻ "tớ đoán" lan ra cả phố. Người ta lại nói. Mà nói vui hơn trước. Vì đoán thì *được sai, được cười, được cãi nhau tiếp*. ~BAT-219@.3:-6
+ can | N75.vui.noi | {TT} Tôi đoán hồi trẻ tôi *bơi được nửa con sông*!
+ can | N76.cuoi.noi | {TT} Tôi đoán nửa ấy là *nửa có cầu*!
+BBC-057 trung | N40.vui.noi@-.3 N50.vui@.4 | Bác xe ôm bảo chú khách du lịch: "Tôi đoán là rẽ trái. Mà nếu sai thì chú *quay lại đây, tôi chở chú đi*." Chú khách cười tít mắt. ~BAT-331@.6:-6
+ can | N50.vui.noi | {MIT} Cháu đoán là cháu sẽ quay lại ạ. *Bác vui tính quá.*
+BBC-216 trung | N279.nguong.noi@-.2*1.2 N47.vui@.6 | Đến Tin Đồn cũng tìm được việc. Nó đi trước, hỏi. Nó không kể nữa, nó hỏi: "Chuyện này *có thật không ạ? Ai thấy ạ? Thấy lúc nào ạ?*" Nó béo trở lại. ~BAT-331@.6:-6
+ can | N279.vui.noi | {RU} Tôi đổi tên rồi. Tôi là *Tin Đang Hỏi*.
+ can | N47.vui.noi | {BH} Nó hỏi kỹ quá, tôi kể một chuyện mà nó bắt tôi *đi xem lại ba lần*. Hóa ra chị kia sắp... sắp *khai trương quán chè*!
+BBC-055 trung | N43.vui@-.35 BONG.nguong.noi@.35 | Tớ đi xin lỗi từng người. Anh sinh viên đeo kính lại rồi. Anh bảo: kem thì không chữa được cận, nhưng *mười hai que ấy ngon thật*. Bộp! Có hẳn một cái hóa đơn rơi xuống. ~BAT-296@16:-4
+ can | N43.cuoi.noi | {DUY} Nhưng lần sau em nói "tớ đoán" nhé. *Để anh ăn ba que thôi.*
+# ket
+BBC-018 trung | ONG.vui.noi@-.3 BI.vui@.35 =748@1.1,-.1*1.3^tinh | Ông nội mở quyển sổ cũ, viết tiếp. Chuyện nào ông nhớ rõ thì viết mực xanh. Chuyện nào ông không chắc, *ông viết bằng bút chì*. ~BAT-191@.3:-8
+ can | BI.nghi.noi | {BI} Ông ơi, sao đoạn *ông cứu cả làng* lại viết bút chì ạ?
+ can | ONG.nguong.noi | {ONG} Ờ... thì hôm ấy *ông tẩy cho tiện*.
+BBC-014 trung | BO.nghi.noi@-.35 N278.vui@.5*1.0 | Bữa tối. Bố nhìn ra cửa sổ. Bố hắng giọng. Sách Khí Tượng thò đầu xuống từ trần nhà, lườm. Bố nói: "Bố đoán... mai *có thể* nắng." ~BAT-073@.3:-9
+ can | N278.long.noi | {CT} Sai rồi. Nhưng mà... *nói thế thì được*.
+BBC-018 can | BONG.long.noi | Tớ học được một điều. Không biết thì không xấu hổ. Biết là mình đang đoán, và *nói ra là mình đoán*, thì cũng là trung thực rồi. ~BAT-331@11:-6
+# lat
+BBC-014 trung | BA.gian.noi@-.3 ONG.hao@.35 | Bà nội chống nạnh: "Ông đổ rác chưa?" Ông nội nhìn lên trần. Ông rút trong túi áo ra một cái thẻ, *giơ lên trước mặt bà*. ~BAT-207@.3:-8
+ trung! | ONG.hao.noi@-.35 =751@.45,.0*1.5^tinh | {ONG} Tôi đoán... *là tôi đổ rồi*!
+ rong! | ONG.ha@-.3 =747@.3,-.1*1.8^tinh BA.gian@1.3 | *Bộp! Bộp! Bộp! Bộp!* Tám quyển sách cùng rơi một lúc. Cả tám quyển đều có hình *cái thùng rác vẫn còn đầy*. ~BAT-296@.2:0 ~BAT-296@.9:0 ~BAT-296@1.6:0 ~BAT-296@2.3:0
+# chao
+BBC-265 can | BONG.cuoi.nghieng | Còn bạn, có điều gì bạn hay nói chắc như đinh, mà *thật ra là bạn đoán* không? Kể tớ nghe với!
+ trung | BONG.cuoi.vay@-.3 | [[ket:XEM TIẾP PHIM NÀY NHA!]] Đăng ký cho Bông nhé. Tớ đoán là *bạn sẽ bấm*. Bông chào bạn! +7s
