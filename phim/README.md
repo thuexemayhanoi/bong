@@ -266,7 +266,7 @@ Mỗi thư mục `dai-xxx/` cũng có kịch bản, phụ đề, ảnh bìa, SEO
 | [99](dai-099/) | Tiệm Bán Ngày Mai Đóng Hộp · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:23 | ✓ |
 | [100](dai-100/) | Nếu Kể Gì Thì Xảy Ra Nấy? · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:13 | ✓ |
 | [101](dai-101/) | Lớp Phép Mở Lúc Mất Điện · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:22 | ✓ |
-| [102](dai-102/) | Phép Chỉ Chạy Khi Xin Phép · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
+| [102](dai-102/) | Phép Chỉ Chạy Khi Xin Phép · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:14 | ✓ |
 | [103](dai-103/) | Phù Thủy Xin Nghỉ Phép · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
 | [104](dai-104/) | Kẹo Phép Bay Từ Túi Bi · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
 | [105](dai-105/) | Rồng Thuê Gác Xép Nhà Tớ · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
