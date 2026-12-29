@@ -1,0 +1,149 @@
+tap: 1073
+khung: ngang
+phim: 73
+ten: Wi-Fi chỉ mạnh khi ngồi gần nhau
+nhom: Công nghệ dở khóc dở cười
+do: BONG=001
+bia: NGỒI XA/MẤT MẠNG
+bia_kieu: vat
+bia_lech: -.19
+bia_gan: 1.02,.6,.6
+bia_canh: 23
+bia_luc: .5
+tieude: Wi-Fi Chỉ Mạnh Khi Ngồi Gần Nhau | Phim Hoạt Hình 3D Bông Đại Tỷ
+mota: Bố mua về cục phát sóng "Sóng Thân": cả nhà ngồi càng xa nhau thì mạng càng yếu. Bốn người chui chung một cái áo để xem phim, cả lớp học chung một bàn, sếp ngồi chung ghế với bố, cả thành phố co cụm lại. Chỉ có một căn gác vẫn mất mạng, vì ở đó chỉ có một người. Số liệu: tổng hợp 148 nghiên cứu cho thấy người có quan hệ gắn bó có khả năng sống sót cao hơn 50% (PLOS Medicine, 2010).
+tukhoa: wifi, mất mạng, ngồi gần nhau, gia đình, hàng xóm, sống một mình, công nghệ, hài hước, phim hoạt hình 3D
+ghim: Nhà bạn ai hay ngồi gần cục Wi-Fi nhất? Gắn tên người ấy vào đây 📶
+# mo
+BBC-014 trung | BO.nghi.Lăn_ghế@-.55 =692@-.55,-.15*.9 BI.vui.ngoi@.5 | Tối thứ Bảy. Bố tớ đang làm một việc rất kỳ. Bố ngồi trên ghế có bánh xe, hai chân đạp xuống sàn, lăn từng tí một. Lăn *về phía Bi*. ~BAT-275@6:-7
+ can | BO.nghi.noi | {BO} Bi. Con ngồi yên. *Đừng động đậy.* Bố đang có một vạch.
+ can | BI.nghi.noi | {BI} Bố ơi, bố đang *đè lên dép con*.
+BBC-014 trung | BO.vui@-.3 BI.vui@.15 N243.vui@.95*.8 | Bố nhích thêm một phân. *Ting!* Hai vạch. Bố áp má vào má Bi. *Ting!* Ba vạch. Bố reo lên. Bi hít một hơi. Bi định hắt xì. ~BAT-274@3:-5 ~BAT-274@8:-4 !!BA VẠCH!
+ can | BO.ha.noi | {BO} Đừng! *Đừng hắt xì! Bố đang tải dở!*
+BBC-014 trung! | BI.ha@.3 BO.meu@-.55 | *Hắt xì!* Bi văng ra nửa mét. Phim đứng hình. Cầu thủ đang giơ chân. Mẹ, ông nội, bà nội, cả tớ nữa, năm người cùng hét một câu: "*Bi! Ngồi lại đây!*" ~BAT-052@1:-4 !!MẤT MẠNG!
+==! WI-FI CHỈ MẠNH KHI NGỒI GẦN NHAU
+# vd
+BBC-014 trung | BONG.vui.noi@-.4 =690@.5,.0*.9^tinh | [[tuong:Nếu mạng chỉ mạnh khi người trong nhà ngồi gần nhau]] Bình thường, muốn sóng khỏe thì mình ngồi gần cục phát. Ở nhà tớ thì cục phát để đâu cũng được. *Nó tính khoảng cách giữa người với người.* ~BAT-087@.4:-7
+BBC-018 trung | DUY.vui.noi@.35 | [[so:Cao hơn 50%/Khả năng sống sót ở người có quan hệ gắn bó/Nguồn: PLOS Medicine, 2010]] Mà ở gần nhau có lợi thật chứ không đùa. Người ta gom một trăm bốn mươi tám nghiên cứu lại. Ai có người thân, bạn bè gắn bó thì *sống khỏe, sống lâu hơn hẳn*. ~BAT-087@.4:-7
+ can | TEO.ha.noi | {TEO} Thế tớ ngồi sát cậu cả đời thì tớ *thành cụ* à?
+ can | DUY.nghi.noi | {DUY} Cậu thì thành cụ. *Còn tớ thì tớ mất giấy nháp.*
+BBC-014 trung | &245(0>1)@0,-.2 | [[luat:Ngồi xa nhau thì mất vạch/Ngồi sát nhau thì sóng đầy/Mỗi nhà phải có từ hai người trở lên]] Còn đây là luật của cục phát nhà tớ. In ở mặt sau hộp, chữ bé tí. Dòng cuối cùng tớ có đọc. *Tớ đọc xong tớ quên luôn.* ~BAT-087@.4:-7
+== BỐN NGƯỜI MỘT CÁI ÁO
+# rac 36
+BBC-014 trung | BO.hao.noi@-.35 ME.nghi@.4 | Chuyện là cục phát cũ nhà tớ cháy. Bố ra chợ, bố mua một cục mới, rẻ bằng nửa. Bố đặt lên bàn, bố tự hào lắm: "Hàng xịn nhé. *Hiệu Sóng Thần.*" ~BAT-222@.3:-9
+ can | ME.nghi.noi | {ME} Anh đọc lại đi. *Sóng Thân.* Không có dấu huyền.
+ can | BO.nguong.noi | {BO} À... thì... *mất có mỗi cái dấu*.
+BBC-014 trung | N243.vui.noi@0 | Vừa cắm điện, ba anh em nhảy ra. Anh cả cao nhất, anh hai cao vừa, thằng út thì lùn tịt. Ba Vạch Sóng. Cả ba cùng giơ tay chào: "*Cho hỏi, nhà mình có thân nhau không ạ?*" ~BAT-274@.3:-4
+ can | ME.nghi.noi | {ME} Hỏi gì mà *như hàng xóm hỏi* thế?
+ can | N243.vui.noi | {MAY} Tại chúng em *chỉ sống được ở chỗ thân* thôi ạ.
+BBC-014 trung | BONG.nghi@-.8 BO.nghi@-.25 ME.nghi@.3 N243.meu@.95*.8 | Ban đầu chẳng ai tin. Bố ngồi ghế bố, mẹ ngồi trong bếp, tớ ở phòng tớ. Điện thoại quay vòng vòng. Rồi bố đứng dậy đi lấy tăm, bố đi ngang mẹ. *Ting!* Bố đi qua. *Tút.* ~BAT-274@9:-5 ~BAT-052@12:-6
+BBC-014 trung | BO.hao@-.25 ME.vui@.3 N243.vui@.95*.8 | Bố lùi lại. *Ting.* Bố tiến lên. *Tút.* Bố đứng lùi, đứng tiến trước mặt mẹ sáu lần liền. Mẹ hỏi: "*Anh đang tán em đấy à?*" ~BAT-274@1:-5 ~BAT-052@3:-6
+ can | BO.vui.noi | {BO} Anh đang *tải bản cập nhật*.
+BBC-014 trung | BONG:151.vui@0 | Hôm sau, mẹ tìm ra cách. Mẹ lấy bốn cái áo cũ, khâu thành một. Bốn người, bốn cái đầu, chung một cái áo. Sóng căng đét. Nhà tớ xem phim nét tới mức *nhìn thấy cả lỗ chân lông của diễn viên*. ~BAT-274@6:-4 ~BAT-222@.3:-9
+ can | BI.meu.noi | {BI} Chị ơi, em ngứa mũi. *Mà em không biết tay nào là tay em.*
+BBC-015 trung | BONG:151.meu@0 | Có điều, mẹ đi nấu cơm thì cả áo phải đi theo. Bố đi uống nước, cả áo đi uống nước. Bố đi vệ sinh thì ba mẹ con đứng ngoài cửa, *hát cho bố khỏi mất sóng*. ~BAT-284@9:-7
+BBC-014 trung | =694@.35,.0*1.15^tinh BONG.vui@-.7 | Bố tìm được cách nữa: ghế xô pha ba tầng. Ông bà tầng một, bố mẹ tầng hai, tớ với Bi tầng ba. Ai muốn đi ngủ thì phải *xuống theo thứ tự*, như xuống máy bay. ~BAT-032@3:-7
+ can | ONG.gian.noi | {ONG} Đứa nào ở tầng trên *vừa thả tất xuống đầu ông*?
+BBC-014 trung | %1.vui@.0*2.0^tinh BO.vui@-.75 ME.vui@.75 | Con mèo Mướp thì phát hiện ra bí mật. Nó mà nằm vào giữa bố với mẹ, sóng lên thêm một vạch. Từ hôm ấy nó biết giá của nó. *Muốn nó nằm thì phải có cá khô trước.* ~BAT-080@11:-5
+ can | ME.nghi.noi | {ME} Tháng này tiền mạng thì rẻ. *Tiền cá khô thì gấp đôi.*
+BBC-019 trung | BA.nghi@-.3 ONG.nguong@.35 | Còn ông nội với bà nội thì lâu lắm rồi không ngồi cạnh nhau. Bà ngồi đầu này, ông ngồi đầu kia, ở giữa là cái ấm chè. Tối ấy ông bê cái ấm đi. Ông *nhích vào*. ~BAT-207@.3:-9
+ can | BA.nghi.noi | {BA} Ông cần gì?
+ can | ONG.nguong.noi | {ONG} Tôi cần... *một vạch*.
+ can | BA.nguong.noi | {BA} Thì ngồi thẳng lên. *Vai tôi có phải cái gối đâu.*
+BBC-019 trung | BA.vui@-.2 ONG.vui@.2 N243.vui@.95*.8 | Bà nói thế thôi, chứ bà không đẩy ông ra. Sóng nhà ông bà hôm ấy lên thẳng ba vạch. *Mà ông thì có biết dùng mạng đâu.* ~BAT-274@4:-5 ~BAT-222@.3:-9
+== CẢ LỚP CHUNG MỘT BÀN
+# rac 38
+BBC-057 rong | N75.gian@-.5 N76.gian@.5 | Nhà ai cũng mua Sóng Thân, vì rẻ. Mà ở phố tớ có bác Ba với bác Tư, hai nhà liền tường, giận nhau từ hồi *tranh chỗ để xe*. Mười một năm. Gặp nhau là nhìn lên trời. ~BAT-207@.3:-9
+BBC-057 trung | N75.nghi@-.4 N76.nghi@.4 | Tối ấy có trận chung kết. Bác Ba ở có hai vợ chồng, được đúng hai vạch. Hình cứ đứng. Bác Tư cũng hai vạch. Hai bác cùng thò đầu ra cửa. *Cùng nhìn xuống khoảng tường ở giữa.* ~BAT-044@11:-7
+ can | N75.nguong.noi | {TT} Này... bên ông *được mấy vạch*?
+ can | N76.nguong.noi | {ONG} Hai. *Mà ông hỏi tôi hay hỏi cái cột điện đấy?*
+BBC-057 trung! | N75.vui@-.35 N76.vui@.35 | Phút tám mươi chín, hai bác ngồi chung một cái ghế nhựa. Ghế kêu răng rắc. Đội nhà ghi bàn, hai bác nhảy lên ôm nhau, xong thì sực nhớ ra. Hai bác *ho một tiếng*, rồi ôm tiếp. ~BAT-188@6:-3 !!VÀOOO!
+BBC-050 rong | N175.vui@.35 =693@-.6,.4*.7^tinh | Ở trường thì khó hơn. Bài kiểm tra làm trên máy. Muốn có mạng, bốn mươi đứa ngồi chung *một cái bàn dài*. Thầy Nghiêm đi đi lại lại, thầy gặp một câu hỏi khó nhất đời thầy. ~BAT-222@.3:-9
+ can | THAY.nghi.noi | {CT} Ngồi xa thì mất mạng. *Ngồi gần thì các em chép bài.*
+ can | TEO.vui.noi | {TEO} Thầy ơi, em không chép ạ. *Em chỉ đang giữ sóng cho bạn Duy thôi!*
+BBC-050 trung | THAY.meu.noi@0 | Cuối cùng thầy cho làm bài bằng giấy. Cả lớp thở dài. Thầy cũng thở dài. Vì thầy ngồi một mình ở bàn giáo viên, *cả buổi thầy không mở được cái ảnh con mèo của thầy*. ~BAT-207@.3:-9
+BBC-018 trung | COM.gian@-.4 MIT.gian@.4 | Cốm với Mít hôm ấy đang giận nhau. Mà bài tập nhóm phải gửi qua mạng, hạn là tám giờ tối. Bảy giờ năm mươi, hai đứa ngồi tựa lưng vào nhau. Mặt quay hai hướng. *Lưng thì vẫn ấm.* ~BAT-207@.3:-9
+ can | MIT.gian.noi | {MIT} Tớ vẫn giận cậu đấy nhé. *Cậu ngồi sát vào.*
+BBC-070 trung | N72.nguong@-.25 BO.nguong@.25 | Cơ quan bố thì sếp có phòng riêng. Phòng rộng nhất, đẹp nhất, và *không có một vạch nào*. Sáng thứ Hai, sếp ôm máy tính ra, sếp ngồi ghé vào ghế của bố. Mỗi người nửa mông. ~BAT-075@8:-6
+ can | N72.nguong.noi | {CT} Anh cứ làm việc tự nhiên. *Coi như không có tôi.*
+ can | BO.meu.noi | {BO} Dạ... mà sếp ơi, *tay trái của em đâu* rồi ạ?
+BBC-057 trung | N30.nguong@-.3 N105.nghi@.35 | Chú giao hàng muốn xem bản đồ thì phải đứng sát khách. Nên tới nhà nào, chú cũng xin một câu rất lễ phép: "Chị ơi, *chị cho em khoác vai mười giây*, em tìm nhà tiếp theo." ~BAT-222@.3:-9
+ can | N105.vui.noi | {CO} Khoác đi chú! *Tiện thể mở hộ chị cái mẫu áo khoác!*
+BBC-234 rong | =690@.0,1.5*1.6^tinh | Rồi cả thành phố bắt đầu xích lại. Nhà xích vào nhà. Phố xích vào phố. Đúng nghĩa đen luôn. Nhìn từ trên xuống, thành phố co lại thành *một cụm tròn quanh cột sóng*, như đàn gà con quanh đống rơm. ~BAT-250@4:-5
+BBC-047 trung | N172.vui@0 | Xe buýt càng chật thì mạng càng khỏe. Bác tài thông báo: "Mời quý khách *đứng sát vào nhau, sát nữa*, phía sau đang xem dở tập cuối!" Lần đầu tiên không ai cằn nhằn. ~BAT-222@.3:-9
+BBC-030 trung | N42.nguong@-.4 N43.nguong@.4 | Ghế đá công viên hôm trước còn chia hai đầu, mỗi đầu một người, giữa để cái túi. Bây giờ cái túi bị *cho xuống đất*. Hai người lạ ngồi sát nhau, xin mật khẩu xong thì xin luôn tên. ~BAT-222@.3:-9
+BBC-025 trung | N43.hao@-.35 =691@.7,-.2*.7 N42.vui@.25 | Có người còn cho thuê. Anh sinh viên treo biển ở chợ: "*Ngồi cạnh thuê. Năm nghìn một vạch.* Nói chuyện tính thêm tiền." Khách đông lắm. Hóa ra ai cũng trả thêm tiền. ~BAT-065@10:-6
+ can | N43.nguong.noi | {TT} Có bác thuê cháu ba tiếng. *Xong bác quên mở máy.*
+# vd
+BBC-174 trung | N171.vui.noi@0 | Thành phố lên cả bản tin. Chị phóng viên phải đứng dính vào anh quay phim mới phát sóng được: "Kính thưa quý vị, *chưa bao giờ chúng ta gần nhau đến thế!*" ~BAT-219@.3:-8
+BBC-018 trung | =695@.4,.0*1.3^tinh BONG.vui@-.45 | Người ta vẽ hẳn một tấm bản đồ sóng. Chỗ nào người ngồi gần nhau thì có vòng tròn. Vòng to, vòng nhỏ, chen nhau. Tớ nhìn, tớ thấy có mỗi một chấm không có vòng nào. *Tớ tưởng là vết bẩn. Tớ lấy tay chùi.* ~BAT-207@11:-9
+== ĂNG-TEN ẢNH GIA ĐÌNH
+# rac 41
+BBC-016 trung | BONG.gian@-.35 BI.vui@.35 | Ba tuần. Ba tuần tớ không được ngồi một mình lấy một phút. Tớ đọc truyện thì Bi đọc cùng. Tớ nhắn tin cho Cốm thì cả nhà góp ý. Tớ thở dài thì *bố hỏi ai thở đấy*. ~BAT-222@.3:-9
+ can | BI.vui.noi | {BI} Chị ơi, sao chị viết "hi hi" mà *mặt chị không cười*?
+BBC-016 trung | =691@.4,.0*1.2^tinh BONG.hao@-.4 | Thế là tớ nghĩ ra một thứ. Tớ lấy ảnh cả nhà, kẹp hết lên một cái cột: ảnh bố, ảnh mẹ, ảnh Bi, ảnh ông bà. Năm người, cách nhau *một phân*. Tớ gọi nó là ăng-ten gia đình. ~BAT-191@7:-7
+ can | BONG.hao.noi | "Ngồi gần nhau chứ gì? *Đây! Sát rạt luôn nhé!*"
+BBC-016 trung | N243.vui@-.1*.9 =691@.75,-.1*1.0 BONG.hao@-.75 | Ba anh em Vạch Sóng chạy tới. Anh cả đếm: "Bố đây, mẹ đây, đủ cả nhà. Gần quá trời!" *Ting, ting, ting!* Đầy sóng. Tớ đóng cửa phòng. Tớ nằm dang cả hai tay hai chân. *Sướng.* ~BAT-274@6:-3 ~BAT-065@10:-6
+BBC-016 trung | BONG.hao.Phồng_má_tự_đắc@0 | Mười phút ấy tớ làm được bao nhiêu việc. Tớ thở dài ba lần, không ai hỏi. Tớ ăn hết gói bim bim, không ai xin. Tớ cười một mình, *cười xong quay sang định kể, thì không có ai*. ~BAT-222@.3:-9
+BBC-016 trung | N243.nghi.noi@.2*1.0 BONG.nguong@-.5 | Được đúng mười phút. Thằng út nó ngồi nhìn cái ảnh bố, nó nghiêng đầu. Nó hỏi: "Chú ơi, chú thích ăn gì ạ?" Ảnh không trả lời. Nó hỏi lần nữa. *Rồi nó đưa tay sờ thử.* ~BAT-207@.3:-8
+ can | N243.meu.noi | {MAY} Anh ơi... chú này *phẳng*.
+ can | N243.gian.noi | {MAY} Chị lừa bọn em! *Đây là giấy! Đây không phải thân!*
+BBC-014 rong! | BONG.ha@0 *124 | *Rắc!* Màn hình vỡ thành từng ô vuông. Ba anh em nắm tay nhau, quay lưng, đi thẳng ra cửa. Đi một nhà là tắt một nhà. Đèn Wi-Fi cả phố *tắt lần lượt, từ đầu này sang đầu kia*. ~BAT-052@.3:-3 ~BAT-176@4:-5 ~BAT-337@8:-4 !!MẤT SẠCH!
+BBC-047 trung toi=.3 | N172.ha@0 | Cả thành phố mất mạng. Bốn mươi người trên xe buýt cùng ngẩng đầu lên. Họ nhìn nhau. Họ nhận ra họ đang đứng rất sát. *Và họ xích ra.* ~BAT-231@2:-4 ~BAT-207@8:-9
+ can | N20.gian.noi | {TT} Ai? Ai làm hỏng mạng *phút tám mươi tám* thế này?
+ can | BONG.nguong.noi | "Dạ... cháu nghe nói là... *do thời tiết ạ*."
+BBC-057 trung toi=.3 | N43.nguong@-.35 N42.nguong@.4 | Trên phố, người lớn đi ra đi vào. Họ cầm điện thoại, giơ lên trời, giơ xuống đất. Có người còn lắc lắc. Bác tổ trưởng thì *cho điện thoại vào thùng gạo*. Bác nghe nói làm thế thì nó khỏe. ~BAT-222@.3:-9
+BBC-014 trung toi=.3 | BO.chan@-.6 ME.chan@0 BI.meu@.6 | Buồn nhất là nhà tớ. Hết sóng rồi, nên chẳng ai cần ngồi sát ai nữa. Mẹ cởi cái áo bốn đầu, mẹ gấp lại, cất vào tủ. Bố về ghế của bố. *Cái ghế bốn bánh lăn ra tận góc nhà.* ~BAT-275@10:-8 ~BAT-207@.3:-8
+ can | BI.meu.noi | {BI} Chị ơi. *Sao tự nhiên nhà mình rộng thế?*
+# buon
+BBC-117 trung | BONG.nguong@-.35 =695@.45,.0*1.1^tinh | Tớ cầm tấm bản đồ sóng đi tìm ba anh em. Trời tối. Tớ soi đèn từng vòng tròn một. Vòng nào cũng tắt. Chỉ còn cái chấm mà hôm nọ tớ chùi mãi không sạch. *Nó không phải vết bẩn.* ~BAT-207@.3:-8
+BBC-119 trung | BONG.nghi@0 | Nó là một căn gác. Ngay trên nóc nhà bác bán phở. Đèn vẫn sáng. Ngày nào tớ đi học cũng thấy cái đèn ấy. *Cả phố ai cũng thấy. Mà không ai hỏi ai ở đấy.* ~BAT-207@.3:-8
+BBC-235 trung | N244.nguong@.35 BONG.nguong@-.35 | Mở cửa là một anh đeo kính, áo nỉ xám. Anh tên là Khoa. Anh làm việc ở nhà. Anh giật mình lùi lại, anh xin lỗi tớ. *Xin lỗi vì lâu rồi anh chưa nói chuyện, giọng hơi khàn.* ~BAT-222@.3:-10
+ can | BONG.nghi.noi | "Nhà anh *cũng vừa mất mạng ạ*?"
+ can | N244.nguong.noi | {DUY} À không. Nhà anh mất *từ hôm đầu tiên* cơ.
+BBC-235 trung | N244.chan@0 | Ba tuần. Vì luật ghi: mỗi nhà từ hai người trở lên. Mà nhà anh thì có mỗi anh. Anh đã thử đặt cái gối bên cạnh. Anh đã thử *ngồi sát vào gương*. ~BAT-207@.3:-8
+BBC-235 trung | N244.nguong@.4 =287@-.45,.35*1.5^tinh | Trên bàn anh có một xấp giấy, chữ viết tay. Tớ tưởng là việc cơ quan. Tớ đọc tờ trên cùng: "Mẹ ơi, con ăn cơm rồi." Tờ dưới: "Mẹ ơi, con ăn cơm rồi." *Hai mươi mốt tờ. Cùng một câu.* ~BAT-044@3:-7 ~BAT-207@.3:-8
+ can | N244.vui.noi | {DUY} Tối nào anh cũng nhắn cho mẹ ở quê. Dạo này không gửi được, *anh viết sẵn ra đây*. Bao giờ có mạng anh gửi một thể.
+ can | BONG:063.khoc.noi | "Mẹ anh... *hai mươi mốt ngày không biết anh ăn cơm chưa* ạ?"
+ can | N244.meu.noi | {DUY} Ừ. Mà nói thật với em. *Có hôm anh cũng chưa ăn.*
+BBC-235 trung | BONG:063.khoc@0 | Tớ nghĩ tới cái áo bốn đầu. Nghĩ tới mười phút ở một mình mà tớ thấy sướng quá. Anh ấy ở một mình *hai mươi mốt ngày*. Mà cái công tắc thì ở ngay dưới chân tớ: chỉ cần gõ cửa. ~BAT-207@.3:-8
+ can | BONG:063.meu.noi | "Anh đợi em tí nhé. *Em đi gọi vạch sóng cho anh.*"
+== THÊM MỘT NGƯỜI
+# nguy 47
+BBC-174 trung toi=.45 | N243.chan@.35 BONG.ha@-.5 | Giữa quảng trường tối om, ba anh em Vạch Sóng ngồi co ro. Thằng út mờ gần hết, nhìn xuyên qua được. Anh cả bảo: "Bọn em *sắp tắt hẳn rồi*. Thành phố này gần nhau có mỗi cái vai." ~BAT-182@.3:-6 !!SẮP TẮT!
+ can | N243.meu.noi | {MAY} Ba tuần, cả phố ngồi sát nhau. *Mà không ai nhìn lên cái đèn kia một lần.*
+BBC-057 rong! toi=.4 | BONG.ha.noi@0 | Tớ chạy khắp phố, đập cửa từng nhà. Tớ hét. "Mọi người ơi! Lên gác nhà bác bán phở! *Có một người ngồi một mình!* Lên ngay ạ!" ~BAT-163@.3:-4 ~BAT-070@2:-6
+ can | N75.nghi.noi | {TT} Lên thì có *mạng* không cháu?
+ can | BONG.khoc.noi | "Cháu không biết! *Nhưng lên thì có anh Khoa!*"
+BBC-235 trung! toi=.2 | N244.ha@.0 N75.nguong@-.6 N76.nguong@.6 | Cầu thang gác rất hẹp. Căn phòng thì bé. Thế mà người ta cứ lên. Hai bác hàng xóm. Bà bán chè mang theo nồi. Bác bán phở nhìn quanh căn phòng *ngay trên đầu mình mười năm nay*, mà mặt đỏ dần. ~BAT-227@.3:-6
+ can | BI.vui.noi | {BI} Anh ơi, em tính là *nửa người* hay một người ạ? Để em ngồi cho đủ.
+ can | N244.nguong.noi | {DUY} Em thì... *em tính là ba người* cũng được.
+ can | N22.meu.noi | {BO} Cháu ở đây à? *Mùi phở bay lên đây hằng ngày*, mà bác chưa mời cháu bát nào.
+# giai 47
+BBC-235 trung | BO.vui.noi@-.45 N244.nguong@.25 BONG:063.vui@.85 | Đông quá, hết chỗ. Mọi người đứng nép vào nhau, không ai biết nói gì. Rồi bố tớ vỗ vỗ xuống sàn, cạnh chỗ bố. Bố nói câu mà ba tuần nay cả nhà tớ nghe tới phát ngán. ~BAT-222@.3:-9
+ can | BO.vui.noi | {BO} Khoa. *Ngồi dịch vào đây cháu.*
+BBC-234 rong | &246(0>1)@0,-.2 *164@0,-.6 | Anh Khoa ngồi xuống. Và một cái vòng sáng hiện ra quanh anh. Nó lan xuống cầu thang. Lan ra phố. Hoa văn quay như mặt trống đồng, *trùm lên cả thành phố, không sót một mái nhà nào*. ~BAT-331@3:-3 ~BAT-274@7:-3 !!ĐẦY SÓNG!
+BBC-174 trung | N243.vui.noi@0 *123@0,-.3 | Ba anh em bật dậy, sáng rực. Thằng út nhảy cao hơn cả anh cả: "Có thêm một người! *Vòng tròn hết bị hở rồi!*" ~BAT-274@.3:-3 ~BAT-065@4:-5
+BBC-235 trung! | N244.ha@0 =061@.6,.1*.9 | *Ting!* Điện thoại anh Khoa rung lên. *Ting ting ting ting!* Hai mươi mốt tin nhắn cùng bay đi một lúc. "Mẹ ơi con ăn cơm rồi. *Mẹ ơi con ăn cơm rồi. Mẹ ơi con ăn cơm rồi.*" ~BAT-276@.3:-4 ~BAT-276@4:-4
+BBC-235 trung | N244.long@0 =061@.55,.0*.9 | Cả phòng im phăng phắc. Rồi điện thoại đổ chuông. Mẹ anh gọi. Anh bấm nghe. Đầu dây bên kia, một giọng già, ở rất xa, vừa mừng vừa mắng. ~BAT-206@2:-7 ~BAT-207@.3:-9
+ can | N244.long | {BAN} Khoa đấy à con? Ăn cơm gì mà *ăn hai mươi mốt lần* thế?
+ can | N244.khoc.noi | {DUY} Mẹ ơi... con đang ăn đây. *Với bốn mươi người mẹ ạ.*
+ can | N244.khoc | {BAN} Bốn mươi người à? Thế thì... *thế thì mẹ yên tâm rồi*.
+ can | THAY.long.noi | {CT} Anh Khoa này. Anh ngồi một mình ba tuần. *Tôi ngồi bàn giáo viên một mình ba mươi năm.* Tôi hiểu.
+ can | TEO.vui.noi | {TEO} Thầy ơi! Thế mai *em lên ngồi với thầy* nhé!
+BBC-235 trung | N105.vui@-.35 N22.vui.noi@.35 | Bà bán chè múc chè. Bác bán phở chạy xuống bưng phở lên. Căn gác ngày trước chỉ có một cái bát. Tối ấy *mượn mười hai nhà mới đủ bát*. ~BAT-079@5:-7 ~BAT-219@.3:-10
+# ket
+BBC-018 trung | BONG.vui@-.4 N243.vui@.35 | Từ hôm ấy, ba anh em Vạch Sóng bỏ luôn cái luật. Ngồi xa hay gần, mạng vẫn khỏe. Anh cả bảo: "Bọn em *đo xong rồi*. Phố này thân nhau thật." ~BAT-274@8:-6
+BBC-057 trung | N75.vui.noi@-.4 N76.vui.noi@.4 | Mạng có rồi, bác Ba với bác Tư vẫn xem bóng đá chung một cái ghế. Ghế nhựa cũ gãy chân. Hai bác mua ghế mới. Bàn đi bàn lại cả buổi, cuối cùng hai bác mua *đúng một cái, loại dài*. ~BAT-222@.3:-9
+BBC-235 trung | N244.vui@.35 N22.vui@-.35 | Còn anh Khoa thì ngày nào cũng xuống nhà bác bán phở ngồi làm việc. Bác không lấy tiền chỗ ngồi. Bác chỉ bắt anh mỗi ngày nhắn cho mẹ *một câu khác nhau*. ~BAT-222@.3:-9
+BBC-057 trung | N117.vui.noi@0 | Bác tổ trưởng thì làm thêm một việc. Tối nào đi tuần, bác cũng nhìn lên các cửa sổ. Bác đếm đèn. Nhà nào chỉ có một bóng người, bác gõ cửa, bác hỏi: "*Có cần mượn tí muối không?*" ~BAT-163@10:-5
+ can | N244.vui.noi | {DUY} Mẹ ơi, hôm nay con được *thêm một quả trứng*!
+BBC-019 trung | BA.vui@-.2 ONG.vui@.2 | Cái ấm chè của ông bà thì tớ để ý mãi. Nó không quay lại chỗ cũ nữa. Bây giờ nó để *ở bên cạnh, chứ không để ở giữa*. ~BAT-207@.3:-9
+BBC-018 trung | BONG.vui@0 | Tớ từng nghĩ mạng yếu là do máy. Hóa ra có những chỗ mất sóng, không phải vì cột ở xa. Mà vì *lâu rồi chưa ai hỏi thăm*. Cái ấy thì chẳng cần mật khẩu. ~BAT-222@.3:-9
+# lat
+BBC-014 trung | BO.nghi.Lăn_ghế@-.55 =692@-.55,-.15*.9 BI.vui.ngoi@.5 | À, mà tối qua, bố tớ lại ngồi trên cái ghế có bánh xe. Bố lại đạp chân, lăn từng tí một, về phía Bi. Bi ngẩng lên. ~BAT-275@6:-7
+ can | BI.nghi.noi | {BI} Bố ơi, giờ ngồi xa *vẫn có mạng mà*?
+ can | BO.vui.noi | {BO} Ừ. *Bố biết.*
+BBC-014 trung! | BI.vui@.35 BO.vui@-.3 ME.gian.noi@.95 | Bi cười, Bi dựa đầu vào vai bố. Cảnh ấy đẹp lắm, cho tới lúc mẹ tớ đứng chống nạnh ở cửa: "Anh xích ra! *Anh đang ngồi lên cái điều khiển! Tôi đang xem dở!*" ~BAT-222@.3:-9 !!XÍCH RA!
+# chao
+BBC-014 trung | BONG.vui.noi@0 | [[ket:XEM TIẾP PHIM NÀY NHA!]] Xem xong phim này, bạn thử ngồi dịch vào người bên cạnh một phân xem. Nếu ở một mình thì gọi cho ai đó nhé. Bông Đại Tỷ đây. *Ting!* ~BAT-274@11:-4 +7s
