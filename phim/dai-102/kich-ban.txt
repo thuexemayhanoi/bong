@@ -141,6 +141,7 @@ BBC-328 rong | &303(0>1)@0,-.2 | Rồi tớ chạy ra ngã tư. Tớ chỉ hỏi
  can | N40.vui.noi | {TT} Ừ đi đi! Trời ơi, *nói thật có một câu mà mất ba ngày*!
 # ket
 BBC-328 trung | THAY.vui@-.35 TEO.vui@.35 | Thầy Nghiêm trèo từ nóc xe buýt xuống. Thầy hỏi Tèo: "Bánh mì ấy, em có muốn ăn thật không?" Tèo bảo: "Có ạ." Thầy bẻ đôi. *Cái bánh nguội từ hôm qua mà hai thầy trò ăn ngon như bánh mới.* ~BAT-222@.3:-9
+ can | N117.vui.noi | {TT} Thông rồi! *Bà con cảm ơn cháu Bông!* À quên, bà con có muốn cảm ơn không đã?
 BBC-057 rong | N117.vui@-.45 N22.vui@.1 N105.vui@.6 | Đường thông trong đúng năm phút. Bác bán phở hỏi khách: "Bác ăn cay không?" Khách bảo không. Bác không cho ớt. Thế là xong. *Hóa ra hỏi thật thì nhanh hơn mời giả nhiều.* ~BAT-222@.3:-9
  can | N105.vui.noi | {CO} Chè đây! *Ai ăn thì nói ăn, ai không thì nói không!*
 BBC-018 trung | COM.vui@.35 BONG.vui@-.35 | Ba hôm sau, Cốm gõ cửa. Cốm ôm quyển sổ bìa hồng. Cốm bảo: "Hôm nay thì có." Hai đứa ngồi ngoài hiên, Cốm đọc cho tớ nghe từ trang một. *Nghe Cốm đọc hay hơn tớ đọc trộm nhiều.* ~BAT-222@.3:-9
