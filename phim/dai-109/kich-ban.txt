@@ -1,0 +1,157 @@
+tap: 1109
+khung: ngang
+phim: 109
+ten: Phù thủy Ác thi trượt môn Ác
+nhom: Phép thuật ngõ nhỏ
+do: BONG=197
+bia: TRƯỢT/MÔN ÁC
+bia_kieu: vat
+bia_lech: -.19
+bia_gan: 1.02,.6,.6
+bia_canh: 62
+bia_luc: .5
+tieude: Phù Thủy Ác Thi Trượt Môn Ác | Phim Hoạt Hình 3D Bông Đại Tỷ
+mota: Phù thủy Ác phá ổ khóa để đi làm việc xấu, ai ngờ cứu được con mèo bị nhốt. Hắn gọi mưa phá hội, lại cứu ruộng khô. Hắn trộm chuông, cả phố ngủ ngon. Chín lần thi, chín lần trượt môn Ác, vì cứ định hại ai là lỡ giúp người đó. Chuyện thật: năm 1928, Alexander Fleming tìm ra penicillin một cách tình cờ, từ một đĩa nuôi vi khuẩn bị mốc (Science History Institute).
+tukhoa: phù thủy ác, thi trượt, phép thuật Việt Nam, giúp nhầm, tử tế, Fleming, penicillin, hài hước, phim hoạt hình 3D
+ghim: Có lần nào bạn lỡ tay mà lại thành chuyện hay không? Kể tớ nghe với, tớ chấm điểm cho 😈
+# mo
+BBC-018 rong toi=.35 | N357.gian@.35 BONG.ha@-.5 | Nửa đêm. Có tiếng cười rợn người sau vườn. "Hà hà hà... hà... khụ khụ." Phù thủy Ác xuất hiện. Hắn chỉ tay vào ổ khóa nhà kho. *Hắn phá tan ổ khóa.* ~BAT-348@4:-3 ~BAT-200@15:-6
+ can | N357.gian.noi | {MA} Từ nay nhà này *không khóa được cửa nữa*! Hà hà!
+ can | BONG.ha.noi | "Ổ khóa ấy *bố tớ làm mất chìa* từ hôm kia mà!"
+BBC-018 trung toi=.35 | %1.khoc@.3*1.5 N357.ha@-.4 | Cửa kho mở ra. Con Mướp lao ra ngoài. Nó bị kẹt trong ấy từ chiều. Nó ôm lấy chân hắn, nó dụi, nó kêu gừ gừ. *Phù thủy Ác đứng hình.* ~BAT-215@4:-3 !!CẢM ƠN MEO!
+ can | N357.ha.noi | {MA} Không! Buông ra! *Ta làm việc ác cơ mà!*
+==! PHÙ THỦY ÁC THI TRƯỢT MÔN ÁC
+# vd
+BBC-018 trung toi=.35 | BONG.nghi@-.35 N357.gian@.35 | Tớ đi ra. Tớ hỏi: "Chú ơi, chú là người tốt à?" Hắn giận tím mặt. Hắn hất áo choàng, hắn quay đi cho thật đáng sợ. *Áo choàng của hắn vá bằng vải hoa, hoa cúc.* ~BAT-342@11:-8
+ can | N357.gian.noi | {MA} Đừng nhìn miếng vá! *Đấy là hoa cúc ác!*
+BBC-323 trung | N340.vui@.35*1.1 BONG.nghi@-.4 =890@-1.0,-.2*.8 | [[tuong:Nếu định hại ai thì lại lỡ giúp người đó]] Sáng ra tớ hỏi Cụ Cóc. Cụ lắc đầu, cụ cười. Cụ bảo thằng ấy là học trò cũ. Nó học khoa Ác, học chín năm chưa ra trường. *Vì nó trượt đúng một môn: môn Ác.* ~BAT-332@9:-6
+ can | N340.vui.noi | {COC} Nó định hại ai là *người ấy gặp may*. Trời sinh thế.
+ can | BONG.nghi.noi | "Thế nếu cháu nhờ chú ấy *phá bài tập* của cháu thì sao ạ?"
+ can | N340.nghi.noi | {COC} Thì nó lỡ tay *giao thêm cho cháu*.
+BBC-016 trung | DUY.vui.noi@.35 | [[so:Năm 1928/Fleming tình cờ tìm ra penicillin từ đĩa nuôi bị mốc/Nguồn: Science History Institute]] Duy bảo ngoài đời cũng có chuyện lỡ tay mà hay. Năm một nghìn chín trăm hai mươi tám, ông Fleming thấy một đĩa thí nghiệm bị mốc. *Nhờ cái mốc ấy mà có thuốc penicillin, cứu bao nhiêu người.* ~BAT-087@.4:-7
+ can | TEO.vui.noi | {TEO} Hộp cơm của tớ cũng mốc! *Tớ sắp cứu nhân loại rồi!*
+ can | DUY.nghi.noi | {DUY} Cậu *đổ đi* là cứu nhân loại rồi.
+ can | COM.nghi.noi | {COM} Áo chú ấy vá *đường kim đẹp lắm*. Chắc tự vá.
+BBC-018 trung | BONG.nghi@-.4 =892@.5,.0*1.0^tinh | [[luat:Định hại thì hóa ra giúp/Cố ý giúp để lấy điểm thì hóa hỏng/Giúp thật thì không ai chấm trượt]] Tớ nhặt được bảng kế hoạch ác của hắn, có ba dòng ghi chú ở dưới. *Hai dòng cuối hắn đánh dấu hỏi to đùng.* ~BAT-087@.4:-7
+== CÀNG ÁC CÀNG ĐƯỢC KHEN
+# rac 36
+BBC-346 rong | N357.gian@.2 | Hang của Phù thủy Ác ở sau quả đồi. Hang tối om, có rèm hoa. Rèm hoa là vì hắn định mua màu đen mà người ta hết hàng. Hắn khuấy cái vạc, hắn đọc thần chú nấu thuốc độc. *Nếm thử một thìa. Ra canh chua.* ~BAT-348@6:-6 ~BAT-331@14:-5
+ can | N357.meu.noi | {MA} Lại chua! *Mà lại còn vừa miệng!*
+BBC-057 rong | &317(0>1)@0,-.2 | Hắn ra phố, hắn chọn nạn nhân đầu tiên. Hắn hô biến cho tóc bà nội tớ xù tung lên. Bà soi gương. Bà lặng người. *Rồi bà hỏi hắn: "Cháu làm ở tiệm nào, bao nhiêu tiền để bà gửi?"* ~BAT-331@4:-5
+ can | BA.vui.noi | {BA} Bốn mươi năm nay *tóc bà mới phồng được thế này*!
+BBC-057 trung | N357.gian@-.35 =893@.4,.0*1.0^tinh | Không sao. Hắn lên kế hoạch mới. Hôm ấy phố có hội thả diều. Hắn đứng trên đồi, hắn gọi mưa cho hỏng hội. Mưa đổ ào ào. *Mưa trúng cánh đồng nứt nẻ đợi nước đã hai tháng.* ~BAT-348@7:-5 ~BAT-341@11:-4
+ can | N117.vui.noi | {TT} Mưa rồi bà con ơi! *Lúa sống rồi!* Ai gọi mưa đấy, tôi mời cơm!
+BBC-346 trung | N357.nghi@.0 =892@.65,.0*.9^tinh | Hắn về hang tra sổ. Phá khóa: thất bại. Gọi mưa: thất bại. Làm bà cụ xấu đi: thất bại nặng. *Hắn gạch hết, hắn viết xuống dưới: "Ngày mai phải ác gấp đôi."* ~BAT-191@8:-7
+ can | N357.gian.noi | {MA} Sáng ác! Trưa ác! Chiều ác! *Tối nghỉ, ta sợ tối.*
+BBC-070 trung | N72.vui@.35 N357.gian@-.4 | Hắn đột nhập cơ quan của bố, hắn xóa sạch lịch họp cả tháng. Cả phòng làm việc xong trước bốn giờ. *Sếp bố đi khắp nơi tìm hắn, để mời làm cố vấn.* ~BAT-222@.3:-9
+ can | N72.vui.noi | {CT} Hiệu suất tăng *ba lần*! Anh có nhận lương tháng không?
+BBC-057 trung | N357.gian@.35 TEO.vui@-.4 | Hắn gặp Tèo. Hắn giật luôn gói kẹo trên tay Tèo, hắn ném xuống cống. Hôm sau Tèo đi khám răng. *Bác sĩ bảo: "Cháu mà ăn thêm gói nữa là nhổ ba cái."* ~BAT-348@4:-6
+ can | TEO.vui.noi | {TEO} Chú ấy *cứu ba cái răng* của tớ đấy!
+BBC-057 trung toi=.3 | N357.hao@.0 | Đêm sau hắn trộm cái chuông đồng hồ đầu phố. Cái chuông ấy đêm nào cũng boong boong mỗi tiếng một lần. Hắn vác về hang, hắn cười khà khà. *Đêm ấy cả phố ngủ một mạch tới sáng, lần đầu tiên sau mười năm.* ~BAT-348@12:-6
+ can | N22.vui.noi | {BO} Ai lấy cái chuông *cho tôi gửi biếu bát phở*!
+BBC-019 trung | ONG.vui@-.35 N357.gian@.35 | Hắn vào nhà tớ, hắn giấu cặp kính của ông nội lên nóc tủ thật cao, cho ông tìm hộc hơi. Ông trèo lên tìm. Ông không thấy kính. *Ông thấy quyển nhật ký ông mất từ năm hai mươi tuổi.* ~BAT-103@10:-10
+ can | ONG.vui.noi | {ONG} Trong này có *cả bài thơ tặng bà mày*! Đọc dở lắm!
+BBC-174 trung | N357.nguong@.35 N170.vui@-.35 =891@.0,.4*.9^tinh | Thế là phường tổ chức trao bằng khen. "Bằng khen tử tế." Hắn giãy nảy lên. Hắn bảo có nhầm lẫn. Càng giãy thì bà con càng bảo hắn khiêm tốn. *Có bà cụ còn véo má hắn.* ~BAT-222@.3:-8
+ can | N132.vui.noi | {BA} Thằng bé này *mặt thì dữ mà má thì mềm*.
+ can | N357.meu.noi | {MA} Các người phải *sợ* ta chứ! Bà ơi, đừng véo nữa ạ.
+BBC-174 trung | N171.vui.noi@0 | {CO} Kính thưa quý vị, đây là người tốt việc tốt tháng này. Xin mời anh phát biểu cảm tưởng. *Anh ấy đang nghiến răng vì xúc động.*
+== PHỐ XẾP HÀNG NHỜ LÀM ÁC
+# rac 38
+BBC-346 trung | N357.meu@.0 | Tối về, hắn dán bằng khen úp mặt vào tường. Hắn luyện cười ác trước gương. "Hà hà hà." Chưa được. "Hé hé hé." Giống người bị nghẹn. *Hắn cười lại lần nữa, con dơi trong hang cười theo, cười vui.* ~BAT-348@6:-4 ~BAT-348@9:-5
+ can | N357.gian.noi | {MA} Cười lại cho ta! *Cười ác vào! Nhăn cái mũi lên!*
+ can | N357.meu.noi | {MA} Đến con dơi trong hang cũng *không nể ta* nữa rồi, trời ơi là trời.
+BBC-345 rong | N358.nghi@.6 N357.nguong@-1.0 | Tới ngày thi lại, lần thứ chín. Ba vị giám khảo ngồi trong phòng thi tối om. Đề thi: "Hãy làm một việc ác trong mười lăm phút." Phù thủy Ác giơ tay, hắn bắn phép vào bóng đèn cho nổ. *Bóng đèn hỏng ba năm nay bỗng sáng trưng.* ~BAT-331@14:-4 ~BAT-335@17:-6
+BBC-345 trung | N358.nghi.noi@.0 | {CT} *Không điểm.* Mà cảm ơn anh. Chỗ này tối quá chúng tôi vấp suốt.
+ can | N357.khoc.noi | {MA} Lần thứ chín rồi! *Mẹ tôi hỏi bao giờ tôi tốt nghiệp ác!*
+BBC-345 trung | N357.gian@.0 | Hắn xin thi thêm câu phụ. Hắn đạp vào chân bàn giám khảo. Cái bàn ấy cập kênh bốn năm nay. *Từ hôm ấy nó đứng vững như núi.* Ba vị giám khảo rót nước mời hắn. ~BAT-200@6:-5
+ can | N357.khoc.noi | {MA} Đừng mời nữa mà! *Trừ điểm tôi đi!*
+BBC-347 rong | N357.ha@.35 BONG.vui@-.5 | Tin đồn ra ngoài. Sáng hôm sau, trước cửa hang có một hàng người dài. Ai cũng cầm số thứ tự. Trên biển ghi: "Nhờ làm ác." *Người ta tới xin được hại.* ~BAT-222@.3:-7
+ can | BONG.vui.noi | "Số tám mươi tư! *Mời bác số tám mươi tư vào chịu ác!*"
+BBC-347 trung | N22.vui@-.35 N357.nghi@.35 | Bác bán phở nhờ hắn đập cái bếp ga kẹt. Hắn đập một phát, bếp cháy đều tăm tắp. Chú xe ôm nhờ hắn chọc thủng lốp. Lốp bẹp từ hôm qua, *hắn chọc một cái thì nó căng phồng lên*. ~BAT-200@6:-6 ~BAT-335@13:-7
+ can | N40.vui.noi | {TT} Cảm ơn chú Ác nhé! *Mai chú phá hộ cái phanh!*
+BBC-347 trung | THAY.nghi@-.35 N357.gian@.35 | Thầy Nghiêm cũng tới. Thầy nhờ hắn xé hộ tập bài kiểm tra, vì thầy chấm nhầm đáp án. Hắn xé ngon lành. *Cả lớp tớ gửi cho hắn một bó hoa, có thắt nơ.* ~BAT-191@8:-5
+ can | THAY.nghi.noi | {CT} Anh có thể ác thêm *vào thứ sáu tuần sau* không?
+BBC-014 trung | BO.vui@-.4 N357.gian@.35 | Bố tớ cũng xếp hàng. Bố nhờ hắn làm hỏng cái ti vi. Ti vi nhà tớ có sọc xanh từ Tết. Hắn đấm một cú. *Hết sọc. Lại còn bắt thêm được bốn kênh.* ~BAT-200@7:-5
+ can | BO.vui.noi | {BO} Anh ơi, *còn cái mái dột* nữa!
+BBC-347 trung | N43.vui@-.35 N51.vui@.35 | Hàng dài quá, phải có người bán nước. Anh thanh niên nhờ hắn chặn xe buýt, vì anh đang muốn trễ một buổi hẹn. Bác thợ điện nhờ hắn cắt dây điện. *Cắt đúng cái dây chập mà bác tìm cả tuần không ra.* ~BAT-335@12:-7
+ can | N51.vui.noi | {TT} Ba tháng tôi mò không ra! *Chú cắt bừa mà trúng!*
+BBC-018 trung | COM.vui@-.35 N357.gian@.35 | Cốm nhờ hắn bẻ gãy cây bút chì. Cây ấy bẻ ra thì hóa hai cây, Cốm cho Bi một cây. Duy nhờ hắn nói xấu Duy một câu. Hắn bảo: "Cậu học nhiều quá!" *Mẹ Duy nghe thấy, mẹ cho Duy nghỉ học thêm một tuần.* ~BAT-222@.3:-9
+BBC-017 trung toi=.3 | N357.gian@.35 BI.vui@-.4 | Mẹ nhờ hắn dọa ma cho Bi chịu đi ngủ. Hắn nhe răng, hắn gầm lên một tiếng. Bi vỗ tay. Bi bảo: "Hay quá, chú kể tiếp đi!" *Hắn kể tới chương bốn thì hắn ngủ gật. Bi đắp chăn cho hắn.* ~BAT-348@6:-5
+ can | BI.vui.noi | {BI} Chú ngủ ngon nhé. *Con không sợ đâu.*
+# vd
+BBC-346 trung | N357.nguong@.0 =891@-.9,-.2*.8 | Hắn định bụng ác lần cuối cho ra ác. Hắn ăn trộm cả nồi chè của bà bán chè. Về tới hang hắn mới biết chè hôm ấy bị thiu. Bà bán chè tìm tới, bà ôm lấy hắn. *Bà bảo hắn vừa cứu bốn mươi cái bụng.* ~BAT-222@.3:-9
+BBC-346 rong | N357.khoc@.45 BONG.ha@-.5 =890@-.02,.3*.9^tinh | Tớ tới hang thì thấy hắn ngồi khóc bên nồi canh chua. Quanh hắn là chín tờ phiếu điểm không. Hắn bảo: "Ông nội ta ác. Bố ta ác. *Đến đời ta thì ta được tặng cam.*" ~BAT-103@.3:-9
+ can | N357.khoc.noi | {MA} Cam còn *ngọt* nữa chứ!
+ can | BONG.nghi.noi | "Chú ơi, thế nếu trượt nữa thì sao ạ?"
+ can | N357.meu.noi | {MA} Thì ta phải về quê *nối nghiệp bán hoa của bà ngoại*.
+== MẸO CỦA ĐẠI TỶ
+# rac 41
+BBC-346 trung | BONG.hao@-.4 =892@.45,.0*1.1^tinh | Tớ có một ý. Định hại thì hóa ra giúp. Vậy muốn hại được người ta, *chỉ cần định giúp*. Hắn há hốc mồm. Tớ thấy tớ thông minh quá. Nơ tớ lóe lên một cái, mà lóe màu tím. ~BAT-331@14:-6
+ can | MIT.nghi.noi | {MIT} Cậu đang giúp người ta *làm việc ác* đấy à?
+ can | BONG.hao.noi | "Tớ giúp chú ấy *đi thi*! Khác nhau chứ!"
+ can | N357.ha.noi | {MA} Định giúp thì hóa hại... *Trời ơi! Sao thầy ta không dạy câu ấy!*
+ can | N357.nghi.noi | {MA} Cháu có chắc là *cháu ở phe ta* không đấy?
+BBC-018 trung | BONG.hao@-.4 N357.nghi@.35 | Tớ dạy hắn mỉm cười. Tớ dạy hắn nói "cháu giúp bác nhé". Hắn tập mãi. Nói tới chữ "giúp" là hắn nấc. *Tớ chấm hắn bảy điểm, hắn ghi vào sổ, hắn khoanh đỏ.* ~BAT-191@10:-7
+ can | N357.nguong.noi | {MA} Cháu... g... *gi... giúp* bác nhé?
+BBC-057 rong! | &318(0>1)@0,-.2 | Phù thủy Ác bắt đầu cố ý tốt. Hắn dắt bà cụ qua đường. *Bà qua rồi, cái đường cũng đi theo.* Hắn tưới cho cây khế một gáo nước. Cây khế thành cái thác, trôi mất ba đôi dép. ~BAT-348@3:-5 ~BAT-200@9:-5 !!HỎNG THẬT!
+ can | N357.vui.noi | {MA} Ô? *Ô ô ô!* Ta làm được rồi! Ta ác thật rồi!
+BBC-057 trung | N357.hao@.35 N42.ha@-.35 | Hắn mở cửa hộ chị vest xanh. Cánh cửa mở luôn, *mở mãi, mở tới tận nhà bên cạnh*. Hắn nhặt hộ chị cái khăn. Cái khăn dài ra, dài ra, quấn chị thành cái kén. ~BAT-333@7:-7
+ can | N42.ha.noi | {CO} Thôi thôi! *Anh cứ để em tự rơi khăn!*
+BBC-057 trung | N105.ha@-.4 N43.ha@.35 | Hắn khen bà bán chè tươi trẻ. Nồi chè của bà trẻ lại, trẻ lại nữa, thành đậu, thành hạt, *rồi nảy mầm*. Hắn chúc anh thanh niên thượng lộ bình an. Thế là anh đi vòng quanh cột điện suốt ba tiếng, rất bình an. ~BAT-333@8:-8
+ can | N43.ha.noi | {DUY} Có ai *chúc tôi tới nơi* được không ạ?!
+ can | N105.ha.noi | {CO} Chè tôi mọc *cao bằng cái cột điện* rồi!
+BBC-014 rong toi=.2 | BO.ha@-.4 ME.ha@.35 | Buổi tối hắn đi từng nhà, hắn chúc ngủ ngon. Hắn chúc rất chân thành, để lấy điểm. *Cả phố thức trắng.* Bố tớ đếm cừu. Tới con thứ chín trăm thì cừu bảo bố thôi đi, cừu mệt. ~BAT-207@.3:-7
+ can | BO.ha.noi | {BO} Cừu nó bảo... *mai nó còn đi làm*.
+BBC-346 trung | BONG.nguong@-.4 N357.vui@.35 | Tớ ngáp suốt từ hôm bị chúc. Tớ hỏi hắn: "Hay là chú chúc ít thôi?" Hắn bảo không được, sắp thi rồi, phải ôn cho chắc. *Hắn chúc tớ khỏe mạnh. Tớ hắt xì mười bảy cái.* ~BAT-222@.3:-9
+ can | BONG.meu.noi | "Hắt... xì! Chú ơi! *Chú rút lại lời chúc được không ạ?*"
+BBC-345 trung | N358.nghi@.6 N357.hao@-1.0 | Lần thi thứ mười. Đề vẫn thế. Phù thủy Ác bước vào, hắn cúi chào lễ phép, hắn chúc ba vị giám khảo mạnh khỏe. Ba vị cùng nấc cụt. Bàn gãy. Trần sập một góc. *Ba tấm biển giơ lên: mười, mười, mười.* ~BAT-200@12:-4 ~BAT-191@16:-4
+ can | N357.vui.noi | {MA} Mẹ ơi! *Con đỗ môn Ác rồi!!!*
+# buon
+ can | BONG.vui.noi | "Thấy chưa! *Mẹo của tớ mà!* Chú đỗ rồi!"
+BBC-346 trung | N357.hao@.35 BONG.hao@-.4 | Hắn treo tấm bằng lên chỗ cao nhất trong hang. Hắn đứng ngắm từ bên trái, hắn đứng ngắm từ bên phải. Hắn nấu một nồi thuốc độc ăn mừng. *Lần này không ra canh chua nữa. Lần này ra thuốc độc thật.* ~BAT-331@12:-6
+ can | N357.nghi.noi | {MA} Ơ. Thế tối nay... *ta ăn cái gì*?
+BBC-057 rong toi=.35 | N357.vui@.1 | Hắn cầm tấm bằng, hắn chạy ra phố khoe. Phố đóng cửa hết. Không ai xếp hàng. Không ai gửi phở. Hắn giơ tấm bằng lên cho cái cột điện xem. *Cột điện tắt đèn.* ~BAT-337@13:-6
+ can | N357.nguong.noi | {MA} Bác phở ơi? *Bác không gửi phở nữa à?*
+BBC-057 trung toi=.35 | TEO.ha@.35 N357.vui@-.35 | Tèo đi học về, Tèo thấy hắn. Tèo giấu ngay hai tay ra sau lưng. Hắn bảo hắn có làm gì đâu. *Tèo bảo: "Cháu biết. Cháu sợ chú chúc cháu học giỏi."* ~BAT-207@.3:-7
+BBC-055 trung toi=.35 | N22.nghi@.0 | Bác bán phở đứng sau cánh cửa hé. Bác nói rất khẽ: "Chú Ác ơi, tôi quý chú. Nhưng mà chú *đừng chúc tôi đắt hàng nữa nhé*." Rồi bác khép cửa lại. ~BAT-207@.3:-6
+BBC-018 trung toi=.35 | N357.nguong@.3 %1.ha@-.5*1.4 | Hắn gặp con Mướp. Hắn ngồi xuống, hắn chìa tay ra. Mọi hôm Mướp chạy tới dụi liền. *Hôm nay Mướp lùi lại một bước.* ~BAT-103@.3:-9
+ can | N357.khoc.noi | {MA} Ta đỗ rồi. *Sao ta thấy chua hơn cả nồi canh?*
+BBC-018 trung toi=.35 | BONG:063.khoc@0 | Tớ đứng sau gốc cây. Tớ nhìn thấy hết. Mẹo ấy là của tớ. *Chú ấy trượt chín lần mà chưa làm ai khóc. Tớ giúp có một lần thôi.* ~BAT-207@.3:-7
+== MÔN GIÚP NHẦM
+# nguy 47
+BBC-346 trung toi=.3 | BONG:063.nguong@-.4 N357.khoc@.35 | Tớ chạy tới hang. Tớ bảo tớ xin lỗi, mẹo của tớ là mẹo hỏng. Hắn bảo không, mẹo đúng quá, đúng tới mức hắn ước gì nó sai. *Đúng lúc ấy thì cái hang rung lên.* ~BAT-333@13:-4
+BBC-057 rong! toi=.2 | N117.ha@-.45 N22.ha@.1 N105.ha@.6 | *Rung rung rung!* Bao nhiêu việc tốt cố ý dồn lại, phép phình to như quả bóng. Nhà nghiêng sang phải. Cây đi dạo. Cái biển hiệu to nhất phố lắc lư trên đầu mọi người. *Nó sắp rơi.* ~BAT-333@.2:-3 ~BAT-200@5:-5 !!CHẠY ĐI!!!
+ can | N117.ha.noi | {TT} Chú Ác ơi! Chú *đừng giúp nữa*! Tôi van chú!
+BBC-057 trung! toi=.2 | BI.vui@-.0 | Mà Bi thì đang đứng ngay dưới biển hiệu. Bi không biết gì. Bi đang chìa ra một quả cam. Bi gọi: *"Chú ơi! Con để dành cho chú!"* ~BAT-207@.3:-5
+# giai 47
+ can | BONG:063.ha.noi | "BI ƠI!!! *TRÁNH RA!!!*"
+BBC-057 rong! toi=.1 | N357.ha@.25^di=-.3 BI.ha@-.35 | *Rắc!* Cái biển rơi. Phù thủy Ác không kịp nghĩ tới điểm. Hắn không kịp đọc thần chú. Hắn không nhớ mình ác hay tốt. *Hắn chỉ lao tới.* ~BAT-200@.2:-1 ~BAT-342@11:-2 !!RẮC!!!
+ can | N357.ha.noi | {MA} BI!!!
+BBC-057 trung | N357.nguong@.35 BI.vui@-.35 | Bụi tan ra. Hắn đang giơ hai tay đỡ cái biển, chân run như lá. Bi đứng dưới, không sao cả. Bi giơ quả cam lên. *Không có gì hỏng. Không có gì hóa ngược.* ~BAT-331@10:-4
+ can | N357.ha.noi | {MA} Ơ... ta vừa giúp. *Sao không hỏng?*
+ can | BONG:063.vui.noi | "Tại chú *quên mất là đang giúp*!"
+ can | BI.vui.noi | {BI} Chú ăn cam đi ạ. *Con bóc sẵn rồi.*
+ can | N357.khoc.noi | {MA} Ta... ta xin. *Chua thế này mà ngon.*
+BBC-057 rong | N357.vui@.3 BI.vui@-.2 BONG:063.vui@-.75 *134@0,-.5 | Bằng môn Ác trong túi hắn tự gấp làm tư, rồi tự bay đi. Nhà thẳng lại. Cái đường quay về chỗ cũ. Nồi chè chín lại, *ngọt hơn hồi sáng*. ~BAT-331@.3:-3 ~BAT-335@9:-5 !!YÊN RỒI!
+BBC-057 trung | BONG:063.khoc@-.35 BI.nghi@.35 | Tớ chạy tới, tớ ôm Bi chặt cứng. Bi bảo chị ôm bẹp quả cam bây giờ. Tớ nhìn lên Phù thủy Ác. Tớ muốn nói cảm ơn. *Hắn bịt tai lại, theo thói quen. Rồi hắn từ từ bỏ tay xuống.* ~BAT-103@.3:-8
+ can | BONG:063.vui.noi | "Cháu cảm ơn chú. *Cảm ơn thật ạ.*"
+BBC-057 trung | N117.vui@-.35 N357.nguong@.35 | Bác tổ trưởng từ từ bước lại. Bác sờ thử cái biển hiệu. Bác sờ thử tay hắn. Tay hắn xước một đường. Bác rút khăn ra, bác buộc cho hắn. *Khăn của bác có in chữ "Tổ dân phố văn hóa".* ~BAT-222@.3:-9
+ can | N117.vui.noi | {TT} Chú mà còn cãi là chú ác, *tôi trao bằng khen nữa đấy*.
+BBC-345 trung | N358.vui@.6 BONG.vui@-.95 | Tớ dắt hắn quay lại phòng thi. Tớ xin lỗi ba vị giám khảo cái trần. Rồi tớ hỏi: "Các bác ơi, khoa mình *có môn nào chấm người lỡ tay giúp không ạ*?" Ba vị nhìn nhau. Ba vị lật sổ. ~BAT-191@13:-7
+BBC-345 trung | N358.vui.noi@.0 | {CT} Có một môn chưa ai đăng ký bao giờ. *Môn Giúp Nhầm.* Mà anh học trước chương trình chín năm rồi.
+# ket
+ can | N357.ha.noi | {MA} Chín năm! Thế mà *không ai bảo tôi đổi môn*!
+BBC-345 trung | N358.vui.noi@.0 | {CT} Thì anh có hỏi đâu. *Anh toàn cười hà hà rồi bỏ đi.*
+ can | BONG.vui.noi | "Chú nghe thấy chưa! *Chú không trượt! Chú thi nhầm phòng thôi!*"
+BBC-174 rong | N357.vui@.1 N117.vui@-.5 N22.vui@.7 | Phù thủy Ác tốt nghiệp thủ khoa, vì cả khoa có mỗi mình hắn. Cả phố tới dự. Cái chuông được treo lại, nhưng *chỉ boong mỗi sáng một cái, thật khẽ*. ~BAT-222@.3:-8
+BBC-346 trung | BI.vui@-.4 N357.vui@.35 =893@.0,.5*.7^tinh | Hang của hắn giờ là quán canh chua. Rèm hoa để nguyên. Biển ghi: "Quán Ác". Dưới có dòng nhỏ: *"Vào ăn đi, cho biết mặt."* Bi là khách ruột, Bi trả bằng cam. ~BAT-222@.3:-9
+ can | N357.vui.noi | {MA} Hết rồi! *Quán ác mà, muốn ăn thêm thì mai tới!*
+BBC-018 trung | BONG.vui@-.35 N357.vui@.35 | Có hôm hắn hỏi tớ: "Thế giờ ta có còn là phù thủy Ác không?" Tớ nghĩ. Tớ bảo chú cứ giữ cái tên, cho nó quen. *Hắn gật đầu, hắn hất áo choàng. Miếng vá mới là hoa hướng dương.* ~BAT-342@13:-8
+BBC-346 trung | N22.vui@-.35 N105.vui@.35 | Bác bán phở với bà bán chè là hai người tới ăn đầu tiên. Bác ăn hết hai bát, bác xin thêm. Phù thủy Ác bảo hết rồi, thật ra còn, *hắn để phần cho con Mướp*. Mướp dụi chân hắn, dụi rụng cả lông lên áo choàng. ~BAT-215@11:-5
+BBC-018 trung | BONG.vui@0 | Có người vụng tới mức làm kẻ xấu cũng không xong, vì trong bụng họ vốn tử tế mất rồi. *Còn việc tốt thì đừng đếm điểm.* Đếm là nó rơi. ~BAT-222@.3:-9
+# lat
+BBC-346 trung | N357.vui@.35 BONG.vui@-.4 | Hôm khai trương quán, mẹ của Phù thủy Ác ở quê lên. Hắn run lắm. Hắn bảo mẹ hắn mới là ác thật, *ác nhất họ, ác có bằng tiến sĩ*. ~BAT-348@11:-7
+BBC-346 trung! | N132.vui@.0 | Cửa mở. Một bà cụ nhỏ xíu bước vào, tay xách con gà. Cả quán nín thở. Bà nhìn con trai từ đầu tới chân. *Bà mở miệng.* ~BAT-207@.3:-5 !!ÁC THẬT!
+ can | N132.nghi.noi | {BA} Thế *bao giờ thì lấy vợ*?
+# chao
+BBC-018 trung | BONG.vui.noi@0 | [[ket:XEM TIẾP PHIM NÀY NHA!]] Tớ định phá buổi tối của bạn bằng một phim nữa đây. *Lỡ mà hay thì đừng trách tớ.* Bông Đại Tỷ đây. ~BAT-348@9:-8 +7s
