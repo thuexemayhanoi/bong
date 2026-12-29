@@ -1,0 +1,181 @@
+tap: 1090
+khung: ngang
+phim: 90
+ten: Nếu một thìa đường nặng một tỷ tấn
+nhom: Vũ trụ xàm xí
+do: BONG=169
+bia: THÌA/1 TỶ TẤN
+bia_kieu: vat
+bia_lech: -.2
+bia_gan: 1.2,.6,.6
+bia_canh: 18
+bia_luc: .5
+tieude: Nếu Một Thìa Đường Nặng Một Tỷ Tấn? | Phim Hoạt Hình 3D Bông Đại Tỷ
+mota: Trong hũ đường nhà Bông lẫn một thìa vật chất của sao neutron. Bông vừa múc lên, cái thìa rơi thủng ba tầng nhà. Cả phố xúm vào nhấc, không ai nhấc nổi, và phố bắt đầu lún. Chỉ có Bi là nói đúng từ đầu, nhưng chẳng ai cúi xuống nghe. Đây là thí nghiệm tưởng tượng. Số liệu: một viên đường làm bằng vật chất sao neutron nặng khoảng 1 tỷ tấn trên Trái Đất (NASA Goddard, Imagine the Universe). Ngoài đời, vật chất ấy tách khỏi ngôi sao thì không nằm yên trong thìa như trong phim.
+tukhoa: sao neutron, một thìa sao neutron nặng bao nhiêu, vũ trụ, nếu thì, khoa học vui, hài hước, phim hoạt hình 3D, anh chị em
+ghim: Có lần nào bạn nói đúng mà không ai nghe không? Kể ở đây, Bông cúi xuống nghe 🥄
+# mo
+BBC-015 trung | BI.nghi.noi@-.35 =780@.4,.1*1.3^tinh | Bảy giờ sáng. Bi đứng nhìn hũ đường rất lâu. Rồi nó giật áo mẹ. "Mẹ ơi, trong hũ đường có *một hạt lạ lắm*." ~BAT-222@.3:-8
+ can | ME.vui.noi | {ME} Ừ, ngoan. *Ăn sáng đi con.*
+ can | BI.nghi.noi | {BI} Bố ơi! Hạt này nó *nhìn con*!
+ can | BO.Uống_nước | {BO} Ừ, giỏi. *Lát bố xem.*
+ can | BI.meu | Bạn biết "lát" là bao lâu không? Ở nhà tớ, "lát" là *từ giờ tới lúc quên*. ~BAT-160@.3:-7
+BBC-015 trung | BONG.hao.noi@-.35 BI.meu@.45 | Nó quay sang tớ. Tớ thì đang bận pha nước chanh, trên tầng ba, rất là khoa học. Tớ bảo: "Em bé tí, *biết gì*." Và tớ cầm cái thìa lên. ~BAT-048@15:-6
+BBC-015 trung! | N304.ha@.2 BONG.ha@-.5 | Tớ cầm được đúng nửa giây. ~BAT-309@.3:0 !!RẦM!
+BBC-284 trung! | N304.ha@0 | Thủng tầng ba. Thủng tầng hai. Thủng tầng một. Ba cái lỗ thẳng hàng. Lỗ nào cũng có *hình cái thìa*. ~BAT-309@.2:0
+BBC-014 trung | BA.ha@-.35 ONG.ha@.35 =089@.0,.5*1.1 | Tầng hai, ông bà đang ăn sáng. Ông vừa gắp quả cà. Vèo một cái, quả cà vẫn trên đũa, mà *cái bát ở dưới thì đi mất rồi*. ~BAT-309@8:-3
+ can | ONG.ha.noi | {ONG} Bông ơi! Vừa có cái gì đi *xuyên qua mâm cơm của ông* đấy?
+ can | BONG.nguong.noi | "Dạ... dạ *cái thìa* ạ! Ông ơi, cơm ông còn không ạ?"
+ can | ONG.nghi.noi | {ONG} Cơm thì còn. *Cái bàn thì không.*
+==! NẾU MỘT THÌA ĐƯỜNG NẶNG MỘT TỶ TẤN
+# vd
+BBC-018 trung | BONG.vui.noi@-.3 =325@.6,-.1*1.2^tinh | [[tuong:Nếu lọ đường nhà mình lẫn một thìa của sao neutron]] Trên trời có loại sao tên là sao neutron. Nó chỉ to bằng một thành phố thôi, mà *nặng hơn cả Mặt Trời*. ~BAT-087@.4:-7
+BBC-018 trung | DUY.vui.noi@.35 | [[so:1 tỷ tấn/Một viên đường làm bằng vật chất sao neutron/Nguồn: NASA Goddard]] Duy tra rồi. Một mẩu bé bằng viên đường, đặt lên Trái Đất, nặng khoảng *một tỷ tấn*. Bằng một quả núi. ~BAT-087@.4:-7
+BBC-015 trung | &279(0>1)@0,-.2 | [[luat:Bé bằng cái thìa/Nặng bằng quả núi/Để đâu lún đấy]] Núi thì to, ai cũng thấy, ai cũng tránh. Còn cái này thì bé tí. Mà cái gì bé tí thì người ta hay làm gì? *Người ta không để ý.* ~BAT-087@.4:-7
+== CÁI LỖ HÌNH THÌA
+# rac 36
+BBC-018 trung | N304.meu@.3 BONG.nghi@-.5 | Cái thìa nằm giữa sân, lún xuống một gang. Nó có mặt, có mũi, mặc cái yếm ghi trọng lượng. *Trông nó ngượng lắm.* ~BAT-207@.3:-9
+ can | BONG.ha.noi | "Thìa... *thìa biết nói à*?"
+ can | N304.nguong.noi | {BH} Xin lỗi cả nhà. *Tôi hơi nặng.*
+BBC-018 trung | BO.hao.noi@-.35 N304.nghi@.35 | Bố xắn tay áo. "Có cái thìa mà cũng nhặt không xong." Bố cúi xuống, bố nhấc. Mặt bố đỏ. Mặt bố tím. Mặt bố *chuyển sang xanh lá cây*. ~BAT-129@10:-5
+ can | BO.Choáng_váng_mắt_xoáy.noi | {BO} Nó... nó hơi *dính* thôi. Để bố đi lấy cái thìa khác bẩy nó lên.
+ can | ME.nghi.noi | {ME} Anh định lấy thìa *bẩy một quả núi* đấy à?
+BBC-018 trung | ONG.hao.noi@-.4 =784@.4,.0*1.5 | Ông nội mang ra tấm ván, kê lên hòn gạch. Ông bảo: "Cho ông một điểm tựa, ông nhấc bổng cả Trái Đất." Ông ngồi lên đầu kia. *Tấm ván cong như quả chuối.* ~BAT-129@13:-4
+ can | ONG.nguong.noi | {ONG} Điểm tựa thì có rồi. *Thiếu mỗi ông thôi.* Ông có năm mươi cân.
+ can | BA.vui.noi | {BA} Năm mươi hai. *Hôm qua ông ăn hai bát chè.*
+BBC-018 trung | N340.vui.noi@-.3 | Cụ Cóc nghe tin cũng tới. Cụ gọi được mưa, cụ tự tin lắm. Cụ nhảy lên ngồi cạnh ông. Tấm ván không nhúc nhích. *Cụ nghiến răng, trời đổ mưa một tí rồi thôi.* ~BAT-332@13:-3
+ can | N340.nguong.noi | {COC} Cái này... *không thuộc bộ môn của ta*.
+ can | N304.nguong.noi | {BH} Dạ không sao đâu cụ. Cụ ngồi đấy mà *cho mát ạ*.
+BBC-018 trung | BI.vui.noi@-.35 N304.nghi@.35 | Bi thì mang cho cái thìa một cái gối. Nó bảo nằm dưới đất lạnh. Cái thìa ngả đầu lên. *Cái gối thành tờ giấy.* Nhưng mà cái thìa cảm động lắm. ~BAT-226@14:-7
+BBC-018 trung | N75.hao.noi@-.5 N76.hao@0 N40.hao@.5 | Rồi cả ngõ kéo sang. Bác Ba, bác Tư, chú xe ôm, mười hai người nắm chung sợi dây chão. "Hai, ba, nào!" *Dây đứt.* Mười hai người ngồi bệt xuống. ~BAT-098@10:-4 ~BAT-299@13:-4
+ can | N76.gian.noi | {TT} Tại bác Ba *kéo giả vờ*! Tôi nghe tiếng bác "hự" mà tay bác có động đậy đâu!
+ can | N75.nguong.noi | {TT} Tôi kéo *bằng tinh thần*! Tinh thần tôi nặng lắm!
+BBC-018 trung | %2.vui@-.35*1.4 %1.nghi@.3*1.4 | Con Tương thì ngậm cái cán, kéo giật lùi, hai chân sau đào thành hai cái rãnh. Con Mướp ngồi xem, *liếm chân, cho hai điểm*. ~BAT-081@8:-6 ~BAT-080@15:-6
+BBC-018 trung | DUY.nghi.noi@-.35 =785@.45,.1*1.3 | Duy mang cái cân ra. Cái cân nhìn cái thìa, rồi *kim tự gãy trước cho nhanh*. Duy lấy giấy ra tính. ~BAT-048@7:-4
+ can | DUY.ha.noi | {DUY} Một tỷ tấn, chia cho tám tỷ người. Mỗi người trên Trái Đất vác *một trăm hai mươi lăm cân* là xong.
+ can | TEO.nghi.noi | {TEO} Cả em bé cũng phải vác hả? Hay là... *cho em bé vác phần tay cầm*?
+ can | DUY.nghi.noi | {DUY} Mà gọi đủ tám tỷ người thì *đứng vào đâu* nhỉ? Sân nhà cậu có sáu mét.
+BBC-018 trung | BI.vui.noi@.2 BONG.gian@-.5 | Bi len vào giữa đám đông, giơ tay: "Em biết! Em nói từ sáng rồi! Nó là cái hạt lạ!" Người lớn xoa đầu nó, rồi *nhấc nó sang một bên*. ~BAT-222@.3:-8
+ can | BONG.gian.noi | "Bi! Chỗ người lớn đang làm việc! Em bé tí, *đứng gọn vào*!"
+ can | BI.meu | Bi đứng gọn vào. Nó nhìn cái thìa. Cái thìa nhìn nó. *Hai đứa bé nhất sân nhìn nhau.* ~BAT-207@.3:-9
+# rac 41
+== PHỐ HÌNH CÁI PHỄU
+BBC-057 trung | N304.nguong@.3 N22.ha@-.4 | Tối ấy cái thìa lún xuyên sân. Sáng ra, nó trồi lên ở giữa phố, ngay trước quán phở. *Không ai hiểu nó đi đường nào.* ~BAT-309@.3:-5
+ can | N304.nguong.noi | {BH} Tôi ngủ quên. *Tôi trở mình một cái.*
+ can | N22.nghi.noi | {TT} Trở mình mà đi được *hai trăm mét*? Thế nó mà đi bộ thì còn gì là phố!
+BBC-286 rong | N304.meu@0 | Và phố bắt đầu lún. Đầu tiên là một cái lõm. Rồi một cái hố thoai thoải. Tới trưa thì cả phố tớ *cong vào giữa như cái phễu*. ~BAT-129@.3:-4 ~BAT-309@12:-6
+BBC-286 trung | N22.ha.Bám_víu_trên_dốc@-.4 N39.ha.Bám_víu_trên_dốc@.4 | Quán phở nghiêng. Bát phở nghiêng. Nước dùng chảy hết sang bên phải. Bác bán phở phải kê lại từng cái bát, *bằng quyển sách giáo khoa*. ~BAT-320@.3:-4
+ can | N22.vui.noi | {TT} Ai ăn nhiều nước thì ngồi *bên phải* nhé! Ai ăn khô thì ngồi *bên trái*!
+BBC-286 trung | THAY.ha.Đi_ngược_gió@-.3 COM.ha.Đi_ngược_gió@.4 | Đi học về thì xuống dốc, vui lắm. Đi học thì *leo núi*. Thầy Nghiêm tới trường, mồ hôi như tắm, viết lên bảng: "Hôm nay miễn kiểm tra bài cũ. Thầy chưa thở được." ~BAT-028@.3:-6
+BBC-286 trung | N43.vui@-.3 N42.ha@.4 | Cái gì tròn thì lăn xuống giữa phố hết. Cam lăn. Bóng lăn. Chú sinh viên mất cái mũ bảo hiểm, đi xuống giữa phố, *nhặt được bốn cái*. ~BAT-320@5:-5
+ can | N43.vui.noi | {DUY} Có ai mất mũ không ạ? Có ai mất *quả sầu riêng* không ạ?
+BBC-286 trung | &280(0>1)@0,-.2 | Tệ hơn nữa, cái thìa bắt đầu *hút*. Nồi, chảo, cặp tóc, răng giả của ông hàng xóm. Cứ thứ gì đi ngang là vèo một cái, dính vào nó. ~BAT-338@5:-3 ~BAT-338@8:-3
+ can | N304.khoc.noi | {BH} Tôi không cố ý mà! Tôi có hút ai đâu! Tại tôi nặng, nên *mọi thứ tự trôi về phía tôi*!
+ can | N105.gian.noi | {BA} Trả tôi cái *xoong nấu chè*! Còn đang dở nồi chè đỗ đen!
+ can | N304.khoc.noi | {BH} Cô cứ lấy đi ạ! ... Cô *kéo mạnh lên* ạ! ... Thôi, cô *để tạm* ở đây vậy.
+BBC-057 trung | BO.nghi.noi@-.35 N51.vui@.35 | Người lớn thì bàn. Chú thợ điện bảo dùng nam châm. Bác xe ôm bảo dùng dầu gội cho trơn. Bố tớ bảo cứ để đấy, *mai nó tự hết*. Bố xử lý việc gì cũng thế. ~BAT-219@.3:-7
+BBC-057 trung | =783@.3,.0*1.6 N306.hao.noi@-.6 | Phường gọi cần cẩu tới. Chú lái cần cẩu nhai kẹo, nhìn cái thìa, cười khẩy: "Tưởng gì. Xe này cẩu được *cả cái nhà hai tầng*." ~BAT-034@.3:-5
+BBC-057 trung! | =783@.0,.0*1.8 | Cần cẩu gồng lên. Xích căng. Máy gầm. Rồi cái thìa thì nằm im, còn *cái cần cẩu thì bị nhấc đuôi lên trời*. ~BAT-129@.3:-1 ~BAT-309@11:-4 !!KẸT!
+ can | N306.khoc.noi | {TT} Mẹ ơi... *cho con xuống*...
+ can | =783@0,.0*2.0 | {MAY} Tôi xin nghỉ hưu. *Tôi xin làm cái xích đu.*
+BBC-179 trung | N170.gian.noi@-.3 N169.nghi@.4 | Phường họp khẩn. Bác chủ tịch dựng một tấm biển thật to: "Cẩn thận, *vật rất nhỏ*." Mọi người đọc xong thì cúi xuống tìm. Thế là lại vấp vào nó. ~BAT-219@.3:-7
+ can | N117.khoc.noi | {CT} Vấp vào quả núi *đau lắm* các đồng chí ạ!
+ can | N169.nghi.noi | {CO} Thưa anh, hay mình ghi là *"vật rất nặng"* ạ? Ghi "nhỏ" thì *không ai sợ*.
+BBC-229 trung | N171.vui.noi@-.3 | Ti vi đưa tin: "Một phố ở Hà Nội đang chìm dần vì... *một cái thìa*." Cô phóng viên đọc xong, dừng lại, lật tờ giấy xem có in nhầm không. ~BAT-044@15:-6
+BBC-057 trung | N305.vui.noi@0 | Ngày thứ ba thì cô khoa học tới. Tóc tím, kính tím, đi bộ rất nhẹ. Cô ngồi xổm xuống, soi kính lúp. Cô là người lớn đầu tiên *chịu cúi xuống*. ~BAT-222@.3:-8
+ can | N305.ha.noi | {CO} Ôi trời đất ơi. Đây là *một mẩu sao*. Ai là người phát hiện ra nó đầu tiên?
+ can | N304.nguong.noi | {BH} Chào cô. Cô là người đầu tiên *đoán trúng*.
+ can | BONG.hao.noi | "Dạ, em ạ! Em *làm rơi* nó đầu tiên!" ... Thật ra thì không phải tớ. Tớ có thấy hơi ngứa ở lưỡi. ~BAT-064@8:-7
+ can | N305.vui.noi | {CO} Giỏi quá! Cháu có thấy gì lạ *trước khi* cầm nó lên không?
+ can | BONG.nguong.noi | "Dạ... dạ không ạ. *Không ai nói gì với em cả.*"
+ can | BI.meu | Bi đứng sau lưng tớ. Nó mở miệng. Rồi nó *ngậm lại*. Nó quen rồi. ~BAT-207@.3:-9
+== CỐC TRÀ NẶNG NHƯ NÚI
+# giai
+BBC-014 trung | BI.nghi.noi@.35 BONG.vui@-.35 | Tối ấy Bi kéo áo tớ: "Chị ơi, cô bảo đừng động vào, mà em thấy chị *đang tìm cái cốc*." Tớ bảo nó đi ngủ. Tớ nói đúng ba chữ: "Biết gì đâu." ~BAT-207@.3:-9
+BBC-286 trung | BONG.hao.noi@-.3 N304.nghi@.4 | Cô khoa học bảo để cô về nghĩ, *đừng ai động vào*. Tớ thì nghĩ xong rồi. Nhấc không được thì lăn! Lăn vào một cái cốc, thả xuống sông, trôi đi là hết! ~BAT-065@15:-6
+ can | COM.nghi.noi | {COM} Cô dặn *đừng động vào* mà cậu?
+ can | BONG.gian.noi | "Có cái thìa bé tí! Tớ là *Bông Đại Tỷ*, tớ sợ gì!"
+ can | COM.meu.noi | {COM} Tớ thấy câu này cậu nói *hơi nhiều lần* rồi đó nha.
+BBC-286 trung | =782@.2,.1*1.5 BONG.hao@-.6 | Tớ đặt cốc trà nằm nghiêng. Tớ gãi vào nách cái thìa. Nó buồn cười quá, nó giãy một cái, *lăn tõm vào cốc*. Tớ dựng cốc lên. Tớ giỏi thật! ~BAT-307@12:-5 ~BAT-072@15:-6
+ can | N304.ha.noi | {BH} Em ơi... trong này *trơn lắm*... tôi mà ngồi hẳn xuống là...
+BBC-286 trung! | =782@0,.1*1.7 | Rồi cái cốc *biến mất*. Nó đi xuống. Nó đi thẳng xuống lòng đất, mang theo nửa con phố. ~BAT-309@.4:0 !!ẦM ẦM ẦM!
+BBC-286 rong! | N22.Bám_víu_trên_dốc@-1.1 N42.Bám_víu_trên_dốc@-.3 N40.Bám_víu_trên_dốc@.5 N105.Bám_víu_trên_dốc@1.2 | Cái phễu thành *cái giếng*. Ống nước vỡ. Dây điện đứt. Quán phở treo lơ lửng ở mép hố, bác bán phở ôm nồi nước dùng, không chịu buông. ~BAT-309@.2:-2 ~BAT-320@3:-3 ~BAT-333@8:-5
+ can | N22.khoc.noi | {TT} Cứu nồi phở trước! *Tôi sau cũng được!*
+ can | N306.so.noi | {TT} Ai cứu *cái cần cẩu* của tôi với! Nó đang ôm cột điện khóc kia kìa!
+BBC-126 trung Hoàng_hôn_cam | BONG.khoc@-.3 ME.meu@.4 | Cả phố phải dọn ra đầu đường. Chăn chiếu xếp thành đống. Ai cũng mệt. Không ai mắng tớ cả. *Thà mắng còn hơn.* ~BAT-207@.3:-9
+ can | N105.long.noi | {BA} Này, ăn bát chè đi cháu. *Chè nấu bằng nồi đi mượn.* Không ngon bằng nồi kia đâu.
+ can | BONG.khoc.noi | "Cháu xin lỗi cả phố. Cháu tưởng... cháu tưởng nó *bé tí thôi*."
+# buon
+BBC-126 trung Hoàng_hôn_cam | N305.meu.noi@.35 BONG:063.khoc@-.35 | Cô khoa học bảo: "Đất quanh miệng hố sắp sụt. Ai nặng quá hai mươi cân mà bước vào là *rơi luôn*. Mà phải có người xuống nói chuyện với nó, xem nó cần gì." ~BAT-207@.3:-9
+ can | N305.nghi.noi | {CO} Người lớn thì không được. Trẻ con... *lớp một cũng không được*.
+BBC-126 can Hoàng_hôn_cam | BONG:063.khoc | Cả phố nhìn nhau. Ai cũng to quá. Ai cũng nặng quá. Rồi có một bàn tay *giơ lên*, thấp hơn mọi bàn tay khác. ~BAT-160@.3:-7
+# nghi 41
+BBC-126 trung Hoàng_hôn_cam | BI.nghi.noi@0 | "Con... *con có mười sáu cân*." ~BAT-207@.3:-9
+ can | ME.ha.noi | {ME} Không được! Con *bé quá*!
+ can | N305.long.noi | {CO} Chị ơi. *Đấy chính là lý do ạ.*
+ can | ME.khoc | Mẹ ôm Bi. Mẹ ôm lâu lắm. Mẹ bảo: "Con lạnh thì giật dây. Con sợ thì giật dây. Con *thích quá* thì cũng giật dây nhé." ~BAT-207@.3:-9
+BBC-126 trung Hoàng_hôn_cam | BONG:063.khoc@-.3 BI.vui@.3 | Tớ quỳ xuống. Lần đầu tiên trong ba ngày, mặt tớ ngang với mặt nó. Tớ mới thấy là nó có một vết mực ở má. *Chắc phải mấy hôm rồi.* ~BAT-207@.3:-9
+ can | BONG:063.long.noi | "Bi. Hôm ấy em định nói gì với chị? *Chị nghe đây.*"
+ can | BI.long.noi | {BI} Em bảo là... cái hạt ấy *nó đang khóc*, chị ạ. Từ sáng hôm đầu tiên.
+ can | BONG:063.khoc | Nó nói ba lần. Với mẹ, với bố, với tớ. Ba lần, mà nhà tớ thì có *ba tầng thủng*. ~BAT-207@.3:-9
+== XUỐNG HỎI CÁI THÌA
+# nguy
+BBC-126 trung Hoàng_hôn_cam | N305.nghi.noi@-.3 BI.vui@.35 | Cô khoa học đội cho Bi cái mũ của cô. Mũ rộng, sụp xuống tận mũi. Cô dặn: "Cháu không phải làm gì giỏi cả. Cháu cứ *hỏi như cháu vẫn hỏi*." ~BAT-222@.3:-8
+BBC-286 trung Hoàng_hôn_cam | BI.Đi_rón_rén@0 | Bố buộc dây diều quanh bụng Bi. Cả nhà nắm đầu dây. Bi bước xuống. Một bước. Đất kêu *rắc*. Cả phố nín thở. Đất... không sụt. ~BAT-207@.3:-9 ~BAT-129@8:-3
+ can | BI.vui.noi | {BI} Êm phết ạ! *Đất nó không biết là em đang đi!*
+ can | BO.khoc.noi | {BO} Đi chậm thôi con! *Đi như lúc con ăn vụng ấy!*
+BBC-286 trung Đêm_đèn_đường | N304.khoc@.3 BI.nghi@-.35 | Dưới đáy hố, cái thìa ngồi ôm gối trong cốc trà vỡ. Quanh nó là xoong, nồi, mũ, răng giả. Bi ngồi xuống bên cạnh, *lấy tay áo lau trà cho nó*. ~BAT-207@.3:-9
+ can | BI.nghi.noi | {BI} Anh ơi, anh tên gì? *Anh bị lạc à?*
+ can | N304.khoc.noi | {BH} Mọi người toàn hỏi tôi *nặng bao nhiêu*. Em là người đầu tiên hỏi tôi *tên gì*.
+ can | BI.vui.noi | {BI} Em cũng thế! Ai gặp em cũng hỏi *"cao bao nhiêu rồi"*. Chán ơi là chán.
+ can | N304.khoc.noi | {BH} Mẹ tôi là một ngôi sao. Bé thôi, bằng cái thành phố này. Tôi ngủ quên, tôi văng ra. *Tôi rơi vào hũ đường nhà em.*
+ can | BI.ha.noi | {BI} Anh *trốn trong đường* mấy hôm rồi? Anh có ăn mất nhiều không?
+ can | N304.nguong.noi | {BH} Có... *có một tí*. Đường nhà em ngon.
+ can | BI.long.noi | {BI} Sao mẹ anh không đi tìm anh?
+ can | N304.khoc.noi | {BH} Mẹ khỏe lắm. Mẹ kéo tôi về một cái là xong. Nhưng mà mẹ *không biết tôi ở đâu*. Tôi gọi, mà tôi bé quá. Chẳng ai nghe thấy.
+BBC-286 can Đêm_đèn_đường | BI.long | Bi gật đầu. Bi hiểu lắm. *Bi là chuyên gia về chuyện này.* ~BAT-207@.3:-9
+ can | BI.long.noi | {BI} Thế mẹ anh *biết đọc thư* không?
+BBC-286 trung Đêm_đèn_đường | BI.vui.noi@-.35 N304.nghi@.35 | "Em cũng gọi mẹ suốt ngày mà mẹ có nghe thấy đâu." Bi chia cho cái thìa nửa cái bánh quy. "Hồi em bị lạc ở chợ, em không chạy đi tìm. Em *đứng yên, nhờ người ta gọi loa*." ~BAT-207@.3:-9
+BBC-126 trung Đêm_đèn_đường | BI.vui.noi@0 BONG:063.long@-.6 ME.khoc@.6 | Bi leo lên, thở hổn hển. Lần này, cả phố *ngồi xổm xuống* để nghe nó nói. Hai trăm người ngồi xổm. Chú cần cẩu đau đầu gối, vẫn ngồi. ~BAT-226@.3:-7
+ can | BI.vui.noi | {BI} Mình *không phải nhấc nó lên*! Mẹ nó nhấc! Mình chỉ phải báo cho mẹ nó thôi!
+ can | N170.ha.noi | {CT} Thế... thế là *không cần* mua cái cần cẩu thứ hai à?
+BBC-126 trung Đêm_đèn_đường | N305.ha.noi@.35 DUY.ha@-.35 | Cô khoa học đánh rơi cả kính. Cô tính suốt ba đêm xem phải làm cái tên lửa to cỡ nào để chở một tỷ tấn. "Thế mà chỉ cần... *một lá thư*?" ~BAT-065@14:-5
+ can | N305.cuoi.noi | {CO} Mang quả núi lên trời thì khó. Mà mang *tin nhắn* lên trời thì... tuần nào cô chả làm!
+# giai 47
+BBC-017@-1.5,0,1.5 trung Đêm_đèn_đường | BI.vui.Cầm_bút_viết@0 | Bi viết. Nó mới biết có mười mấy chữ. Nó viết: "Cô ơi, bạn thìa ở nhà cháu." Nó vẽ thêm cái nhà, và một mũi tên. *Lá thư nặng năm gam.* ~BAT-191@.3:-6
+ can | BONG:063.long.noi | "Để chị dán tem cho. ... Dán ở đâu? *Em bảo đi, chị dán.*"
+BBC-285 rong Sáng_sớm_tinh_mơ | N305.hao@-.9 N306.hao@-.2 BI.vui@.5 =781@1.3,.0*1.5 | Tên lửa bé tí, làm bằng ống nước, chú cần cẩu hàn. Nó không chở được cái thìa. Nó chỉ chở được *đúng một lá thư*. Thế là đủ. ~BAT-222@.3:-8
+ can | BI.hao.noi | {BI} Năm! Bốn! Hai! ... *Em quên số ba rồi!* Phóng luôn đi ạ!
+ can | N305.cuoi.noi | {CO} Phóng! *Khoa học cho phép!*
+ can | N306.khoc.noi | {TT} Tên lửa của tôi! *Hàn bằng cả trái tim đấy!* Và một ít ống nước nhà bác Tư.
+BBC-285 trung! Sáng_sớm_tinh_mơ | =781@0,.0*1.9^tinh | Vút! ~BAT-310@.2:0 +1.6s !!VÚT!
+BBC-057 trung | N43.vui@-.35 N42.vui@.35 | Ban ngày thì cả phố thay nhau canh hố. Mọi người đi rón rén, nói thì thầm. Chú sinh viên bảo: phố mình *chưa bao giờ yên tĩnh thế này*. ~BAT-207@.3:-9
+BBC-286 trung Đêm_đèn_đường | BI.vui@-.35 N304.vui@.35 | Trong lúc đợi, Bi dạy cái thìa chơi ô ăn quan. Cái thìa chơi giỏi lắm, chỉ mỗi tội *đi quân nào là quân ấy lún luôn*. ~BAT-309@14:-9
+BBC-286 trung Đêm_đèn_đường | BONG:063.nghi@-.5 BI.nghi@0 N304.nghi@.5 | Đêm thứ nhất, không có gì. Đêm thứ hai, không có gì. Đêm thứ ba, ba đứa ngồi ngửa cổ nhìn trời, cổ mỏi nhừ. *Rồi có một ngôi sao nháy mắt.* ~BAT-160@.3:-7 ~BAT-331@17:-4
+ can | N304.ha.noi | {BH} Mẹ! *Mẹ tôi đấy! Mẹ tôi nháy như thế đấy!*
+ can | N305.khoc.noi | {CO} Sao neutron quay nhanh, nên nhìn từ xa *nó nhấp nháy*. Cô đọc trong sách mười năm rồi. Hôm nay cô mới *được nó nháy cho*.
+BBC-286 trung! Đêm_đèn_đường | N304.vui@0 | Cái thìa *nhẹ bẫng*. Nó nhấc chân lên khỏi mặt đất. Nó lơ lửng. Một tỷ tấn, bay lên như cái bóng bay. ~BAT-331@.3:-2 !!NỔI RỒI!
+BBC-286 rong Đêm_đèn_đường | N22.vui@-1.1 N105.vui@-.4 N40.vui@.4 ME.vui@1.1 | Và phố tớ thì *bật lên*. Cái hố phẳng lại. Quán phở về đúng chỗ. Xoong nồi rơi lộp bộp, ai về nhà nấy. Riêng bộ răng giả thì rơi trúng bát phở. ~BAT-309@.4:-5 ~BAT-320@6:-4 ~BAT-072@12:-5
+ can | N22.cuoi.noi | {TT} Bát này có *thêm topping*! Không tính tiền!
+BBC-286 trung Đêm_đèn_đường | N304.vui@.3/.6 BI.vui@-.3 | Trước khi bay đi, cái thìa cúi xuống. Nó là vật nặng nhất phố. Nó cúi thấp lắm, thấp *bằng đúng cái tai của Bi*. ~BAT-331@.3:-6
+ can | N304.long.noi | {BH} Cảm ơn em. *Em nghe tôi từ hôm đầu tiên.* Tôi biết mà.
+ can | BI.khoc.noi | {BI} Anh về nhớ *ngủ đắp chăn* nhé. Kẻo lại văng ra.
+ can | N304.cuoi.noi | {BH} Còn cô bé cài nơ... *lần sau nhớ đọc biển nhé*.
+ can | BONG:063.nguong.noi | "Dạ. Em nhớ rồi ạ. *Em nhớ cả đời ạ.*"
+# ket
+BBC-286 trung Đêm_đèn_đường | BONG:063.long@-.35 BI.nghi@.35 | Cái thìa đi rồi, trên trời lại có một ngôi sao nháy hai cái. Bi nháy lại hai cái. *Nó không biết nháy một mắt*, nên nó nháy cả hai, trông như bị bụi bay vào. ~BAT-331@4:-5
+BBC-057 trung | N306.cuoi@-.4 =786@.3,.0*1.4 | Giữa phố tớ giờ vẫn còn một cái lỗ hình thìa, sâu một gang. Phường không lấp. Người ta trồng vào đó một khóm hoa. Biển đề: "*Chỗ này từng có một quả núi.*" ~BAT-222@.3:-8
+BBC-015 trung | ME.vui@-.35 N305.vui@.35 | Còn ba cái lỗ ở nhà tớ thì bố định trám. Cả nhà không cho. Ông thả quả cà từ tầng ba, bà ở tầng một cầm bát hứng. *Tiện hơn cầu thang nhiều.* ~BAT-309@12:-9
+BBC-014 trung | BI.vui.noi@0 ME.cuoi@-.6 BO.cuoi@.6 | Nhà tớ cũng có luật mới. Khi Bi nói, ai đang đứng thì *ngồi xuống*. Bố ngồi. Mẹ ngồi. Ông nội đau lưng, ông nằm luôn ra sàn cho tiện. ~BAT-226@14:-7
+ can | ONG.vui.noi | {ONG} Nói đi cháu. *Ông nghe rõ nhất nhà đây.*
+ can | BI.vui.noi | {BI} Con muốn nói là... *hôm nay con không có gì để nói ạ*!
+BBC-018 can | BONG:063.long.noi | Tớ học được một điều. Cái gì to thì ai cũng tránh, ai cũng nhìn. Còn cái gì bé thì phải *cúi xuống mới thấy nó nặng bao nhiêu*. ~BAT-331@13:-6
+# lat
+BBC-015 trung | BI.nghi@-.2 =072@.6,.0*1.5 | Một tuần sau. Bảy giờ sáng. Bi đứng trong bếp, nhìn *hũ muối* rất lâu. ~BAT-207@.3:-9
+ can | BI.nghi.noi | {BI} Mẹ ơi. Trong hũ muối cũng có *một hạt lạ lắm*.
+BBC-015 trung! | ME.ha.ngoi@-.6 BO.ha.ngoi@0 ONG.ha.ngoi@.6 | *Rầm!* Cả nhà ngồi thụp xuống sàn, nhanh như tập báo cháy. ~BAT-299@.2:-1 !!NGỒI XUỐNG!
+ can | BO.so.noi | {BO} Nói đi con! Bố nghe! *Nó nặng bao nhiêu?!*
+ can | BI.vui.noi | {BI} Dạ không ạ. *Nó là hạt đường.* Chắc nó đi lạc sang. Con thấy buồn cười thôi.
+# chao
+BBC-018 can | BONG.cuoi.nghieng | Trong nhà bạn, *ai là người nói bé nhất*? Hôm nay thử cúi xuống nghe xem người ấy nói gì, rồi kể cho tớ nhé!
+ trung | BONG.cuoi.vay@-.3 | [[ket:XEM TIẾP PHIM NÀY NHA!]] Đăng ký cho Bông nhé, và nhớ *soi kỹ hũ đường*. Bông chào bạn! +7s
