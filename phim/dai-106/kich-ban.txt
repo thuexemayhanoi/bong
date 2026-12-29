@@ -1,0 +1,165 @@
+tap: 1106
+khung: ngang
+phim: 106
+ten: Thi bằng lái chiếu bay
+nhom: Phép thuật ngõ nhỏ
+do: BONG=194 BI=185
+bia: ĐỦ MÂM/MỚI BAY
+bia_kieu: vat
+bia_lech: -.19
+bia_gan: 1.02,.6,.6
+bia_canh: 43
+bia_luc: .5
+tieude: Thi Bằng Lái Chiếu Bay | Phim Hoạt Hình 3D Bông Đại Tỷ
+mota: Bông đi thi bằng lái chiếu bay. Hô "Cất cánh!" ba lần mà chiếu nằm ì, còn ngáp. Hóa ra chiếu chỉ bay khi quanh mâm cơm có đủ người. Rủ cả nhà, tắc đường trên trời, qua trạm thu phí bằng nem rán, họ hàng lên hết thì quá tải. Rồi Bông lén độn búp bê cho đủ mâm. Chuyện thật: ngỗng đầu sọc từng được ghi nhận bay tới độ cao 7.290 mét khi vượt dãy Himalaya (Proceedings of the Royal Society B, 2013).
+tukhoa: chiếu bay, bằng lái, bữa cơm gia đình, phép thuật Việt Nam, mâm cơm, bà cụ một mình, ngỗng đầu sọc, hài hước, phim hoạt hình 3D
+ghim: Mâm cơm nhà bạn tối nay có mấy người? Còn trống chỗ nào thì bạn rủ ai vào ngồi? 🍚
+# mo
+BBC-338 rong | N349.nghi@.35 BONG.hao@-.45 | Tớ đi thi bằng lái chiếu bay. Tớ đội mũ bảo hiểm, tớ cài đai giữ, tớ thuộc hết biển báo. Tớ hô rõ to: "Cất cánh!" Cái chiếu nằm im. Tớ hô lần nữa. *Cái chiếu ngáp.* ~BAT-207@10:-4
+ can | N349.nghi.noi | {COC} Cháu đi *một mình* à?
+BBC-338 trung | %48.nghi@.35*1.0 BONG.nguong@-.4 | Giám khảo Cò Trắng đứng một chân bên cạnh. Bác đổi sang chân kia. Bác nhìn đồng hồ. Bác ghi vào sổ. *Bác ghi có một chữ, mà bác ghi rất lâu.* ~BAT-191@8:-6 !!CHƯA BAY!
+ can | BONG.ha.noi | "Tại nó hỏng ạ! *Cháu hô đúng bài mà!*"
+ can | N349.nghi.noi | {COC} Ta không hỏng. *Ta chờ người.*
+==! THI BẰNG LÁI CHIẾU BAY
+# vd
+ can | N349.nghi.noi | {COC} Cháu cứ hô nữa đi. *Ta nghe cho đỡ buồn ngủ.*
+BBC-338 trung | BONG.hao@-.4 =880@.4,.0*1.0^tinh | Trước đó tớ học lái ba tuần, trên cái chiếu tập có bốn bánh phụ. Chiếu tập thì dễ lắm, ngồi một mình cũng chạy. *Nó chạy được sáu mét rồi nó đâm vào đống rơm, lần nào cũng đúng đống ấy.* ~BAT-200@10:-7
+BBC-338 trung | N349.vui@.35 BONG.nghi@-.4 =876@-1.05,-.2*.6 | [[tuong:Nếu chiếu chỉ bay khi quanh mâm cơm đủ người]] Cụ Chiếu Cói năm nay sáu mươi tuổi. Cụ bảo đời cụ làm chiếu là để trải ra cho cả nhà ngồi. *Trải ra mà có mỗi một người ngồi, thì cụ cuộn lại cho đỡ lạnh.* ~BAT-342@9:-8
+ can | N349.vui.noi | {COC} Đủ mâm thì ta bay. *Thiếu một người, ta cũng nằm.*
+ can | BONG.nghi.noi | "Thế nhà cháu *bốn người với ông bà*, thì phải đủ sáu ạ?"
+ can | N349.nghi.noi | {COC} Mèo thì *tính nửa*.
+BBC-338 trung | %1.hao@.35*1.4 BONG.nghi@-.4 | Con Mướp nghe thấy hai chữ "tính nửa", nó giận lắm. Nó ngồi xuống chiếu, nó phình bụng ra cho to. Cụ Chiếu ngắm nghía. *Cụ nâng lên thành sáu phần mười.* ~BAT-215@.3:-7
+BBC-016 trung | DUY.vui.noi@.35 | [[so:Tới 7.290 mét/Ngỗng đầu sọc bay vượt dãy Himalaya/Nguồn: Proceedings of the Royal Society B, 2013]] Duy bảo ngoài đời, chim cũng ít bay một mình. Ngỗng đầu sọc bay vượt dãy Himalaya, có con được ghi nhận ở độ cao *bảy nghìn hai trăm chín mươi mét*. ~BAT-087@.4:-7
+ can | TEO.ha.noi | {TEO} Cao thế thì *nó ăn cơm ở đâu*?
+ can | DUY.nghi.noi | {DUY} Tớ chưa thấy ai *đo chỗ ấy*.
+ can | TEO.vui.noi | {TEO} Thế thì tớ đăng ký *bay cùng mâm nhà cậu*! Tớ ăn khỏe lắm!
+BBC-338 trung | BONG.nghi@-.4 =875@.45,.0*1.1^tinh | [[luat:Đủ mâm mới bay/Ai cũng phải cài đai, kể cả nồi canh/Không vượt diều]] Đây là luật bay. Ba dòng. Dòng hai bác Cò gạch chân hai lần, *vì năm ngoái có một nồi canh chua đi lạc*. ~BAT-087@.4:-7
+== RỦ CHO ĐỦ MÂM
+# rac 36
+BBC-015 rong | ME.vui@-.45 BI.vui@.0 ONG.vui@.35 BA.vui@.8 | Tớ về rủ cả nhà. Mẹ nấu cơm. Ông bà mặc áo bông, vì ông bảo trên ấy gió. Bi đội nón lá phi công, đeo kính bảo hộ. *Bi mang theo con vịt nhựa, phòng khi hạ cánh xuống ao.* ~BAT-222@.3:-9
+ can | ME.nghi.noi | {ME} Bay thì bay, *ăn xong phải rửa bát* đấy nhé.
+ can | BI.vui.noi | {BI} Con ngồi ghế *cạnh cửa sổ* nhé!
+ can | BONG.vui.noi | "Bi ơi, chiếu thì *chỗ nào cũng là cửa sổ*."
+BBC-015 trung | ONG.vui@.35 BONG.vui@-.35 | Ông nội kể hồi trước nhà ông mười một anh em, một cái chiếu, một nồi cơm. Tớ hỏi: "Thế chiếu nhà ông bay cao không ạ?" Ông cười. *Ông bảo: "Cao lắm. Mà hồi ấy không ai để ý là đang bay."* ~BAT-103@.3:-9
+BBC-338 rong | =843@.0,.0/-1.4*2.6^tinh =876@.0,.35/.1*.7^tinh ME.vui@-.8/.25 ONG.vui@-.35/.25 BONG.hao@.1/.25 BI.vui@.5/.25 BA.vui@.9/.25 | Tớ bưng mâm lên chiếu, tớ cài đai cho cái mâm. Tách, tách, tách. Năm người ngồi vào. Tớ hô: "Cất cánh!" Chiếu nhấc lên được một gang tay. *Rồi nó đếm. Rồi nó hạ xuống.* ~BAT-342@9:-5 ~BAT-343@13:-6
+ can | N349.nghi.noi | {COC} Còn thiếu *một cái bát* chưa có người cầm.
+ can | BI.meu.noi | {BI} Bố con *đang họp* ạ.
+ can | ONG.nghi.noi | {ONG} Thôi, *ăn trước đi*, để phần cho bố nó.
+ can | N349.nghi.noi | {COC} Để phần là *cái đĩa*. Ta đợi *cái người*.
+BBC-070 trung | BO.nguong@-.4 N72.nghi@.35 | Mẹ gọi điện cho bố. Bố đang họp. Cuộc họp bàn xem mai họp cái gì. Mẹ bảo: "Anh ơi, cả nhà đang chờ anh để bay." Sếp nghe thấy. *Sếp hỏi bay đi đâu. Bố bảo: "Bay về ăn cơm ạ."* ~BAT-222@.3:-9
+ can | N72.vui.noi | {CT} Thế thì *về đi*. Cơm nguội là chiếu nó hạ đấy.
+ can | BO.vui.noi | {BO} Dạ! Em xin phép! *Mai em họp bù hai cuộc ạ!*
+BBC-057 trung | BO.ha@-.5^di=.6 | Bố chạy ra đường. Bố chạy qua hàng phở, bố chạy qua hàng chè, ai mời bố cũng xua tay: "Dạ thôi, nhà cháu đang chờ cháu để bay!" *Cả phố tưởng bố mua vé máy bay.* ~BAT-222@.3:-8
+BBC-339 rong! | =843@.0,.0/-1.4*2.6^tinh =876@.0,.35/.1*.7^tinh BO.vui@-.7/.25 ME.vui@-.25/.25 BONG.vui@.25/.25 BI.vui@.65/.25 | Bố chạy một mạch về, cà vạt vắt ngang tai. Bố ngồi xuống, bố cầm đũa. *Vụt!* Chiếu nhấc bổng lên, êm như thìa múc cơm. Mái nhà nhỏ dần. *Bát canh không sánh ra một giọt.* ~BAT-342@4:-2 !!BAY RỒI!!!
+ can | BO.vui.noi | {BO} Ối! Lần đầu tiên anh đi làm về mà *anh lên hẳn trên trời*!
+ can | ME.vui.noi | {ME} Anh cài đai vào. *Rồi gắp rau.*
+BBC-339 trung | =843@.0,.0/-1.4*2.6^tinh =876@.0,.35/.1*.7^tinh ONG.vui@-.35/.25 BA.vui@.35/.25 | Bà nội nhìn xuống, bà nhận ra từng nhà. Nhà kia phơi chăn hoa. Nhà kia quên tắt bếp. Bà gọi với xuống: "Cô Tư ơi, cơm khê!" *Cả khu phố cùng chạy vào bếp nhà mình.* ~BAT-222@.3:-9
+ can | ONG.vui.noi | {ONG} Trên này *bà nhắc được xa thật*.
+BBC-339 rong | &311(0>1)@0,-.2 | Bọn tớ ăn cơm giữa hoàng hôn. Mây trôi ngang mâm, ông tưởng hơi canh, ông thổi. Bà gắp cho mỗi người một miếng. Bi thả một hạt cơm cho chim. *Mười phút sau có bốn mươi con chim xếp hàng.* ~BAT-342@.3:-7
+ can | BONG.vui.noi | "Bác Cò ơi! *Cháu qua chưa ạ?*"
+BBC-338 trung | %48.nghi.noi@.0*.9 | {CT} Đấy mới là *cất cánh*. Còn hai bài nữa. Bài hai: đi trong thành phố.
+== TẮC ĐƯỜNG TRÊN TRỜI
+# rac 38
+BBC-339 rong | =843@.0,.0/-1.4*2.6^tinh =876@.0,.35/.1*.7^tinh BONG.hao@-.35/.25 BI.vui@.35/.25 | Bài thi thứ hai là đi đường. Đúng giờ tan tầm. Trời đông nghịt chiếu. Chiếu nhà này nồi lẩu, chiếu nhà kia cá kho. *Đứng im trên trời mà ngửi được thực đơn của cả phố.* ~BAT-343@.3:-5
+ can | BI.vui.noi | {BI} Chị ơi, chiếu kia *có gà rán*!
+ can | BONG.nghi.noi | "Đừng nhìn, Bi. *Nhìn là chiếu nó lạng sang đấy.*"
+BBC-339 trung | =843@.0,.0/-1.4*2.6^tinh =876@.0,.35/.1*.7^tinh N117.vui@-.35/.25 N22.vui@.35/.25 | Bác tổ trưởng bay kè kè bên cạnh, tay cầm loa: "Bà con đi đúng làn! Làn cá kho bên trái, làn lẩu bên phải!" *Chiếu bán phở thì đi giữa, vì phở hợp với cả hai.* ~BAT-343@9:-7
+BBC-339 trung | =877@.4,-.2*1.2^tinh BONG.nghi@-.35 | Biển báo trên trời cũng lạ. Biển "Cấm vượt diều". Biển "Đi chậm, có người đang chan canh". Biển "Hết đoạn đường được ợ". *Tớ học thuộc hết, chỉ quên mất phanh ở đâu.* ~BAT-087@.4:-8
+ can | BO.ha.noi | {BO} Con lái mà *con không biết phanh* á?
+ can | BONG.vui.noi | "Biết chứ ạ! *Phanh là đặt đũa xuống!*"
+BBC-339 trung | =843@.0,.0/-1.4*2.6^tinh =876@.0,.35/.1*.7^tinh N40.nghi@-.35/.25 N43.nghi@.35/.25 | Chú xe ôm giờ thành chú chiếu ôm. Khách ngồi sau ôm chú, chú ôm nồi cơm, cho đủ mâm. Có đèn đỏ. *Đèn đỏ là ông mặt trời, bao giờ lặn hẳn thì mới được đi.* ~BAT-343@8:-7
+ can | N40.nghi.noi | {TT} Còn một tí nữa thôi! *Lặn đi bác ơi, khách tôi muộn giờ rồi!*
+BBC-339 trung | =843@.0,.0/-1.4*2.6^tinh =876@.0,.35/.1*.7^tinh N42.nghi@-.35/.25 N105.vui@.35/.25 | Chị vest xanh đang giảm cân, chị ngồi mâm mà chị không ăn. Chiếu chị cứ chòng chành. Bà bán chè bay ngang, bà múc sang một bát. *Chị ăn một thìa, chiếu êm ngay.* ~BAT-342@9:-6
+ can | N42.nguong.noi | {CO} Em ăn... *vì an toàn hàng không* thôi đấy nhé.
+BBC-339 rong | =879@.55,-.2*1.3^tinh BONG.nghi@-.35 | Rồi tới trạm thu phí. Trạm ở trên một đám mây. Không thu tiền, chỉ thu món ăn. Chiếu nhỏ thì một miếng đậu. Chiếu to thì một cái nem. *Bác soát vé năm nay lên mười hai cân.* ~BAT-335@10:-7
+ can | ONG.nghi.noi | {ONG} Ngày xưa trạm này thu *mỗi quả cà*. Giờ lên giá quá.
+ can | BO.nghi.noi | {BO} Cho anh hỏi, *rau luộc có được trừ* không?
+ can | BI.vui.noi | {BI} Con trả bằng *hành phi*! Con không ăn hành!
+BBC-339 rong | =843@.0,.0/-1.4*2.6^tinh =876@.0,.35/.1*.7^tinh THAY.nghi@-.4/.25 N175.vui@.3/.25 | Chiếu bên cạnh là lớp tớ. Thầy Nghiêm ngồi giữa, ba mươi đứa ngồi quanh, một mâm to bằng cái sân. Thầy vừa ăn vừa chấm bài. *Bài nào bay mất thì thầy cho điểm theo hướng gió.* ~BAT-222@.3:-9
+ can | THAY.nghi.noi | {CT} Em Bông! Em lái thì *nhìn đường*, đừng nhìn bài của thầy!
+BBC-174 trung | N171.vui.noi@0 | {CO} Kính thưa quý vị, giao thông tầng mây một ùn ứ. Nguyên nhân: một chiếu dừng lại *hỏi xem ai có nước mắm*. Tầng mây hai thông thoáng, nhưng không có gì ăn.
+BBC-339 trung | =843@.0,.0/-1.4*2.6^tinh =876@.0,.35/.1*.7^tinh TEO.vui@-.35/.25 DUY.nghi@.35/.25 | Chiếu nhà Tèo chỉ có hai mẹ con, mà mẹ Tèo đi làm ca. Nên Tèo ghép mâm với nhà Duy. Nhà Duy ăn cơm có sơ đồ. *Tèo ngồi ô số bốn, gắp theo chiều kim đồng hồ.* ~BAT-222@.3:-9
+ can | TEO.nghi.noi | {TEO} Duy ơi, *bao giờ thì tới lượt cái đùi gà*?
+ can | DUY.nghi.noi | {DUY} Theo tính toán thì... *hai vòng nữa*.
+BBC-340 rong | N350.vui@.0 | Đang bay thì chiếu ghé bến Chợ. Họ hàng tớ đứng chờ sẵn. Cô, chú, bác, cậu, dì, và một người không ai nhớ là ai. *Tám người, mười hai cái túi, một con gà. Ai cũng bảo: "Cho đi nhờ một đoạn thôi."* ~BAT-222@.3:-8
+ can | BO.nguong.noi | {BO} Dạ mời... mời các bác... *mời cả con gà* ạ.
+ can | ONG.vui.noi | {ONG} Càng đông càng vui! *Ai chưa có bát?* Ơ... hết bát rồi.
+BBC-340 trung | ME.nguong@-.35 BONG.nghi@.35 | Mẹ thì thầm hỏi tớ người đứng ngoài cùng là họ hàng bên nào. Tớ hỏi bố. Bố hỏi ông. Ông hỏi luôn người ấy. *Người ấy bảo: "Dạ, tôi đứng chờ xe buýt."* ~BAT-207@.3:-7
+BBC-338 rong | N349.meu@.4 BONG.ha@-.4 | Mười lăm người ngồi lên. Chiếu bay thấp dần. Thấp hơn cột điện. Thấp hơn bụi chuối. Rồi nó chạy lạch bạch trên mặt cỏ. *Cụ Chiếu thở như cái bễ lò rèn.* Bác Cò giơ biển: quá tải, cho nghỉ. ~BAT-342@.3:-7 ~BAT-207@8:-6
+ can | N349.meu.noi | {COC} Ta thích đông vui... *nhưng ta sáu mươi rồi*...
+# vd
+BBC-338 trung | N349.nghi@.35 DUY.nghi@-.4 | Duy hỏi cụ Chiếu: thế nào là đủ ạ? Một người thì cụ không bay, mười lăm người cụ cũng không bay. Cụ nghĩ rất lâu. *"Đủ là khi có người để ý xem ai chưa có bát."* ~BAT-342@9:-9
+== ĐỘN CHO ĐỦ
+# rac 41
+ can | DUY.nghi.noi | {DUY} Cái này *khó viết công thức* nhỉ.
+BBC-338 trung | %48.nghi@.35*1.0 BONG.hao@-.4 | Bác Cò dặn bài thi cuối: bay đêm, từ sân tập tới ngọn đèn hải đăng rồi quay về. Bác nhìn tớ, bác dặn thêm một câu: "*Nhớ là đủ mâm nhé.*" Tớ gật. Tớ gật nhanh quá, mũ sụp xuống mũi. ~BAT-191@8:-8
+ can | N349.vui.noi | {COC} Đêm thì mát. *Ta thích bay đêm.* Nhớ mang canh nóng.
+BBC-015 trung | BONG.nghi@-.35 ME.nghi@.35 | Tối thứ bảy là buổi thi cuối cùng. Mà nhà tớ bận hết. Bố trực. Mẹ đưa bà đi khám răng. Ông với Bi đi xem đá bóng. *Tớ có mỗi tớ, một mâm cơm, và một giỏ búp bê.* ~BAT-103@.3:-9
+ can | ME.nghi.noi | {ME} Hay con xin bác Cò *thi hôm khác*?
+ can | BONG.hao.noi | "Không cần đâu ạ. *Con có cách rồi.*"
+BBC-057 trung | BONG.nguong@-.35 COM.vui@.35 | Tớ có đi rủ Cốm. Cốm bận tập múa. Tớ rủ Duy, Duy bận học. Tèo thì không nghe máy. Tớ rủ được mỗi con vịt nhựa của Bi. *Tớ hỏi có ba nhà, mà tớ bảo mình: "Đấy, có ai đâu."* ~BAT-103@.3:-9
+BBC-015 trung | BONG.nghi@0 | Bốn giờ chiều, tớ tự nấu cơm. Tớ rán trứng, tớ luộc rau. Tớ dọn sáu cái bát, sáu đôi đũa. Dọn xong tớ đứng nhìn. *Mâm cơm đủ hết cả, chỉ thiếu mỗi tiếng người.* ~BAT-207@.3:-7
+BBC-018 trung | BONG.hao@-.45 =878@.3,.0*1.3^tinh | Tớ mặc áo cho búp bê. Con này là bố, tớ vẽ cho cái kính. Con này là mẹ, tớ búi cho cái tóc. Con bé nhất tớ dán thêm cái đuôi, *vì Mướp được tính nửa mâm*. Nơ tớ lóe lên một cái, rồi nó nhìn đi chỗ khác. ~BAT-331@14:-6
+ can | MIT.nghi.noi | {MIT} Chúng nó có *ăn cơm* không?
+ can | BONG.hao.noi | "Thì ngồi cho đủ thôi! *Bác Cò đếm đầu chứ có đếm miệng đâu!*"
+BBC-338 trung toi=.2 | %48.nghi@.4*1.0 BONG.nguong@-.35 | Bác Cò đi một vòng quanh chiếu, bác đếm: "Một, hai, ba, bốn, năm, sáu." Bác nhìn con búp bê bố rất lâu. *Bác bảo: "Nhà cháu hôm nay ít nói nhỉ."* ~BAT-207@.3:-7
+ can | BONG.nguong.noi | "Dạ, nhà cháu... *đang giữ giọng* ạ."
+BBC-339 rong | =843@.0,.0/-1.4*2.6^tinh =876@.0,.35/.1*.7^tinh BONG.hao@-.3/.25 =878@.5,-.1/.15*.9^tinh | Trời nhá nhem. Tớ cài đai cho cả lũ búp bê. Tớ hô: "Cất cánh!" Chiếu nghe đủ sáu cái bát lạch cạch. Chiếu bay. *Tớ sướng quá, tớ tự vỗ tay cho tớ.* ~BAT-342@6:-3
+ can | BONG.vui.noi | "Thấy chưa! *Một mình tớ cũng bay được!*"
+BBC-339 trung toi=.2 | =843@.0,.0/-1.4*2.6^tinh =876@.0,.35/.1*.7^tinh BONG.nghi@-.3/.25 =878@.5,-.1/.15*.9^tinh | Bay được một đoạn, chiếu hỏi: "Sao hôm nay *không ai xin thêm cơm* thế?" Tớ giả giọng bố: "Cho anh bát nữa." Chiếu bay tiếp. Chiếu lại hỏi: "Sao không ai chê canh mặn?" ~BAT-207@.3:-7
+ can | BONG.nguong.noi | "Ừm... *canh hơi mặn em ơi.*" Đấy! Có chê rồi đấy!
+BBC-339 trung toi=.25 | =843@.0,.0/-1.4*2.6^tinh =876@.0,.35/.1*.7^tinh BONG.nghi@-.3/.25 =878@.5,-.1/.15*.9^tinh | Chiếu im một lúc. Rồi chiếu hỏi câu cuối: "Hôm nay ở lớp *có chuyện gì vui không con*?" Câu ấy tối nào mẹ cũng hỏi. Tớ há miệng ra. Tớ không giả giọng được nữa. ~BAT-103@.3:-8
+BBC-340 rong! toi=.3 | N349.gian@.4 BONG.ha@-.4 | Chiếu khựng lại. Nó từ từ hạ xuống nóc chợ, nhẹ như lá. Nó trải phẳng ra. *Rồi nó không nói gì nữa.* Lũ búp bê ngồi thẳng tắp, cơm trong bát còn nguyên. ~BAT-343@.3:-5 !!NẰM Ì!
+ can | N349.gian.noi | {COC} Sáu cái bát. *Có mỗi một đứa nuốt.*
+# buon
+ can | BONG.nghi.noi | "Cụ ơi, *cụ đếm thiếu* rồi! Có sáu mà!"
+ can | N349.nghi.noi | {COC} Ta đâu có *đếm bát*.
+BBC-340 trung toi=.4 | BONG:063.nguong@-.3 =878@.45,.0*1.0^tinh | Tớ ngồi trên nóc chợ. Đai vẫn cài. Gió thổi qua mâm. Tớ gắp cho búp bê bố một miếng trứng. Miếng trứng nằm im trên bát. *Tớ gắp lại, tớ ăn. Nó nguội rồi.* ~BAT-103@.3:-9
+ can | BONG:063.nghi.noi | "Mọi hôm Bi cứ tranh trứng của tớ. *Hôm nay tớ nhường mà không ai lấy.*"
+BBC-340 trung toi=.4 | BONG:063.meu@0 | Dưới kia có một ô cửa sổ sáng đèn. Bà cụ bán tăm đang ăn cơm. Bà ăn một mình. Mà trên bàn có hai cái bát. *Bà xới cơm vào cả hai, rồi bà đẩy một bát sang bên kia bàn. Bên kia không có ai.* ~BAT-207@.3:-7
+ can | BONG:063.khoc.noi | "Bà ấy... *cũng độn cho đủ mâm*, giống tớ."
+== RỦ THÊM MỘT NGƯỜI
+# nguy 47
+BBC-340 rong! toi=.45 | BONG:063.ha@-.4 %48.nghi@.4*1.0 | *Vù!* Gió nổi lên. Đèn chợ tắt từng dãy. Bác Cò đứng ở mép nóc, bác lấy cái biển ra. "Còn mười phút nữa là hết giờ thi. *Không có người đón thì tối nay cháu phải chờ xe thang.*" ~BAT-333@.3:-4 ~BAT-191@8:-7 !!MƯỜI PHÚT!
+ can | BONG:063.ha.noi | "Cụ Chiếu ơi! *Mình về đi cụ!* Cháu lạnh rồi!"
+ can | N349.nghi.noi | {COC} Ta cũng lạnh. *Có mỗi một chỗ ấm.*
+BBC-340 trung toi=.3 | N349.nghi@.35 BONG:063.nguong@-.35 | Tớ cất búp bê vào túi. Từng con một. Tớ ngồi xuống cạnh cụ Chiếu. Tớ nói nhỏ: "Cháu xin lỗi cụ. *Cháu cứ tưởng đủ là đủ số.*" Cụ hé một mắt. ~BAT-207@.3:-7
+ can | N349.nghi.noi | {COC} Thế giờ cháu *định rủ ai*?
+# giai 47
+ can | BONG:063.nghi.noi | "Cụ ơi... cụ có hạ xuống được tới *cái cửa sổ sáng đèn kia* không ạ?"
+ can | N349.vui.noi | {COC} Đường ấy thì *ta thuộc*.
+BBC-057 trung toi=.35 | BONG.nguong@-.35 N132.nghi@.35 | Cụ Chiếu hạ tớ xuống ngay trước cửa nhà bà cụ. Tớ bưng cả mâm. Tớ gõ cửa. "Bà ơi, nhà cháu đi vắng hết. *Cháu ăn cơm một mình buồn lắm. Bà cho cháu ăn cùng được không ạ?*" ~BAT-181@1:-7
+ can | N132.vui.noi | {BA} Ơ kìa... *bà vừa xới thừa một bát* đấy.
+ can | BONG.nghi.noi | "Bà ơi, sao bà *xới hai bát* ạ?"
+ can | N132.vui.noi | {BA} Ông nhà bà ngày trước hay về muộn. Bà xới sẵn, *quen tay*. Mười năm rồi, tay nó chưa chịu quên.
+ can | BONG.nguong.noi | "Bà ơi, cháu còn có *cái chiếu* nữa. Nó bay được, mà nó kén người lắm."
+ can | N132.nghi.noi | {BA} Nó kén thế nào?
+ can | BONG.vui.noi | "Nó chỉ ưng *mâm nào có người gắp cho nhau*."
+BBC-057 trung toi=.3 | N132.vui@.35 BONG.vui@-.35 | Bà bưng ra đĩa cá kho, bà bảo kho từ sáng. Bà xoa hai tay vào tạp dề. Bà hỏi: "Thế bà ngồi *chỗ nào* thì tiện cho cháu?" Tớ bảo bà ngồi chỗ nào cũng là chỗ của bà. ~BAT-222@.3:-9
+BBC-057 rong toi=.25 | N132.vui@-.6 N51.nghi@-.1 TEO.vui@.4 N30.vui@.85 | Bà bảo còn nhiều chỗ. Tớ chạy đi gọi. Bác thợ điện đang nhai mì gói. Chú giao hàng đang ăn bánh mì trên yên xe. Tèo ở nhà một mình, *đang nói chuyện với cái nồi cơm điện*. ~BAT-222@.3:-9
+ can | TEO.vui.noi | {TEO} Cái nồi nó *toàn nói mỗi câu "tách"* thôi!
+ can | N51.nguong.noi | {TT} Cho bác góp *gói mì* nhé? Bác có mỗi thế.
+ can | N30.nguong.noi | {TT} Nhưng tôi còn *ba cái bánh pizza phải giao*...
+ can | BONG.vui.noi | "Chú lên luôn đi! *Đường trên này không đèn đỏ!*"
+BBC-339 rong! toi=.15 | =843@.0,.0/-1.4*2.6^tinh =876@.0,.35/.1*.7^tinh N132.vui@-.7/.25 TEO.vui@-.25/.25 BONG.vui@.2/.25 N51.vui@.7/.25 | Mọi người ngồi vào, cài đai tách tách. Bà cụ gắp cho từng người, bà hỏi: "Ai chưa có bát?" Cụ Chiếu cười khà. *Vụt! Chiếu bay lên, cao hơn mọi lần, mà êm hơn mọi lần.* ~BAT-342@13:-1 !!ĐỦ MÂM!!!
+ can | N132.vui.noi | {BA} Trời ơi, *phố nhà mình đẹp thế này* cơ à?
+ can | BONG.vui.noi | "Dạ! *Kia là nhà bà kìa!* Bà để đèn sáng nên nhìn thấy ngay!"
+BBC-339 trung toi=.15 | =843@.0,.0/-1.4*2.6^tinh =876@.0,.35/.1*.7^tinh TEO.vui@-.35/.25 N51.vui@.35/.25 | Bác thợ điện kể chuyện, nước mì bắn cả lên mây. Tèo cười sặc cơm. Chú giao hàng chê canh mặn. Có người xin thêm bát nữa. *Cụ Chiếu nghe từng tiếng một, cụ bay lượn hẳn hai vòng.* ~BAT-342@.3:-6
+ can | N349.vui.noi | {COC} Đấy! *Đấy mới là mâm cơm!*
+BBC-339 trung toi=.15 | =843@.0,.0/-1.4*2.6^tinh =876@.0,.35/.1*.7^tinh N132.vui@-.35/.25 BONG.vui@.35/.25 | Đi ngang ông trăng, bà cụ đặt cái bát thứ hai xuống mâm. Bát ấy của ông nhà bà. Tớ xới cơm vào đấy. *Tớ bảo: "Ông ngồi chỗ đẹp nhất nhé ạ."* Bà cười, mắt bà long lanh. ~BAT-103@.3:-8
+# ket
+BBC-339 rong toi=.1 | =843@.0,.0/-1.4*2.6^tinh =876@.0,.35/.1*.7^tinh N132.vui@-.7/.25 TEO.vui@-.25/.25 BONG.vui@.2/.25 N51.vui@.7/.25 | Bọn tớ bay vòng qua ngọn hải đăng. Bác gác đèn vẫy tay. Bà cụ vẫy lại, bà bảo xuống ăn cùng cho vui. *Bác gác đèn nhìn mâm, bác nhìn cái đèn. Bác xách luôn cái đèn đi theo.* ~BAT-222@.3:-9
+BBC-339 trung toi=.1 | =843@.0,.0/-1.4*2.6^tinh =876@.0,.35/.1*.7^tinh N132.vui@-.35/.25 N30.vui@.35/.25 | Lúc về, chú giao hàng ghé từng ban công trả bánh. Khách mở cửa sổ ra, thấy cái chiếu, thấy mâm cơm. Khách không cầm bánh. *Khách hỏi còn chỗ không.* ~BAT-222@.3:-9
+BBC-338 trung | %48.vui@.35*1.0 BONG.vui@-.4 =875@-1.0,-.1*.9^tinh | Bác Cò đưa cho tớ tấm bằng. Bác giơ biển: mười điểm. Bác ghi vào chỗ nhận xét. Lần này bác ghi rất nhanh. *"Lái tạm được. Rủ người ăn cơm: giỏi."* ~BAT-191@6:-6 ~BAT-335@11:-6
+ can | BONG.nghi.noi | "Bác ơi, thế hôm nọ *bác biết là búp bê* không ạ?"
+BBC-338 trung | %48.vui.noi@.0*.9 | {CT} Bác biết ngay. *Búp bê bố đeo kính vẽ bằng bút bi.* Bác chờ xem cháu tự biết lúc nào.
+ can | BONG.vui.noi | "Bác xem, *ảnh bằng lái* tớ còn dính hạt cơm này!"
+BBC-015 rong | N132.vui@-.7 BONG.vui@-.2 BI.vui@.2 ME.vui@.7 | Từ đấy, tối thứ bảy nào nhà tớ cũng dọn thêm một cái bát. Hôm thì bà cụ sang. Hôm thì bác thợ điện. Hôm không ai sang thì *tớ bưng bát đi tìm*. ~BAT-222@.3:-9
+BBC-018 trung | BONG.vui@-.45 =878@.3,.0*1.1^tinh | Còn lũ búp bê, tớ không cất đi. Tớ xếp chúng nó ngồi quanh cái mâm đồ hàng. Bi hỏi chúng nó bay được không. *Tớ bảo được, miễn là Bi ngồi vào.* ~BAT-222@.3:-9
+BBC-018 trung | BONG.vui@0 | Đủ mâm không phải là đủ số bát. Đủ là không ai phải ngồi ăn với cái ti vi. *Mà muốn đủ thì dễ lắm, nhích ra một tí là có chỗ.* ~BAT-222@.3:-9
+# lat
+BBC-339 rong | =843@.0,.0/-1.4*2.6^tinh =876@.0,.35/.1*.7^tinh %48.vui@.3/.25*.9 BONG.nghi@-.35/.25 | Thi xong rồi mà tối nào bác Cò cũng tới. Bác cầm sổ, bác bảo phải chấm thêm. Bác chấm món cá kho. Bác chấm món canh cua. *Bác chấm tới bát thứ tư thì bác quên mang bút.* ~BAT-207@.3:-7
+ can | BI.nghi.noi | {BI} Bác ơi, bằng của chị con *có rồi mà*?
+BBC-338 trung! | %48.vui.noi@.0*.9 | {CT} Ừ thì... *mai thi bằng lái nồi cơm*. !!THI TIẾP!
+# chao
+BBC-018 trung | BONG.vui.noi@0 | [[ket:XEM TIẾP PHIM NÀY NHA!]] Nhà tớ còn chỗ, bạn ngồi xuống đây, xem tiếp phim nữa. *Nhớ cài đai cho bát cơm nhé.* Bông Đại Tỷ đây. ~BAT-331@12:-6 +7s
