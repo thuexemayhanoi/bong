@@ -1,0 +1,166 @@
+tap: 1100
+khung: ngang
+phim: 100
+ten: Nếu kể gì thì xảy ra nấy
+nhom: Vũ trụ xàm xí
+do: BONG=179
+bia: AI ĐANG/KỂ?
+bia_kieu: vat
+bia_lech: -.14
+bia_gan: 1.02,.6,.6
+bia_canh: 5
+bia_luc: .5
+tieude: Nếu Kể Gì Thì Xảy Ra Nấy? | Phim Hoạt Hình 3D Bông Đại Tỷ
+mota: Bông nhặt được chiếc micro vàng: kể câu nào, câu ấy thành thật. Bông kể trời mưa kẹo, kẹo rơi thật. Kể Tèo vắt chân lên cổ mà chạy, Tèo làm thật. Rồi Bông kể cho mình luôn thắng, bạn bè thành vai phụ, và một giọng kể lạ bắt đầu kể về... Bông. Số liệu: bức tranh kể chuyện cổ nhất từng biết đã ít nhất 51.200 năm tuổi, vẽ ba hình người cùng một con lợn (tạp chí Nature, 2024).
+tukhoa: người kể chuyện, micro vàng, vai phụ, giọng kể lạ, thành ngữ vui, tình bạn, hài hước, phim hoạt hình 3D
+ghim: Nếu được kể đúng một câu cho phố nhà mình, bạn sẽ kể câu gì? Viết ở đây, biết đâu xảy ra thật 🎙️
+# mo
+BBC-057 trung | BONG.Cầm_micro_kể_chuyện@0 | Bạn có thấy cái micro vàng này không? Nó hơi đặc biệt. Bạn nghe nhé. E hèm. "Và rồi... trời bỗng *đổ mưa kẹo*." ~BAT-329@7:-5
+BBC-057 rong! | =838@0,.3*1.7^noi | *Lộp bộp! Lộp bộp!* Kẹo rơi thật. Kẹo dâu, kẹo dừa, kẹo cam. Rơi trên mái hiên, rơi vào nồi phở, rơi trúng đầu bác xe ôm. ~BAT-299@.3:-5 ~BAT-299@1.2:-6 !!MƯA KẸO!
+ can | N22.ha.noi | {BO} Ơ kìa! Phở tôi *ngọt* thế này bán cho ai!
+ can | N43.vui.noi | {TT} Bác ơi, cho cháu bát *phở dâu dừa*!
+BBC-057 trung | BONG.ha@-.3 N337.nghi@.55*1.25^noi | Tớ cười khoái chí. Đúng lúc ấy, sát bên tai tớ, có một giọng nói rất khẽ. Không phải giọng tớ. ~BAT-330@7:-6
+ can | N337.nghi.noi | {NHI} Rồi Bông... *nuốt nước bọt*.
+ can | BONG.ha.noi | *Ực.* "Khoan. Ai... *ai vừa kể đấy*?"
+==! NẾU KỂ GÌ THÌ XẢY RA NẤY
+# vd
+BBC-170 trung | BONG.vui.noi@-.35 =836@.45,.0*1.2^tinh | [[tuong:Nếu có cái micro kể câu nào thì câu ấy thành thật]] Người kể chuyện là người oai nhất. Chẳng phải đánh nhau, chẳng phải chạy. Chỉ cần nói: "Và rồi". *Thế là có và rồi.* ~BAT-087@.4:-7
+BBC-001 trung | DUY.vui.noi@.35 | [[so:Ít nhất 51.200 năm/Bức tranh kể chuyện cổ nhất từng biết/Nguồn: tạp chí Nature 2024]] Con người mê kể chuyện từ lâu lắm rồi. Trong một cái hang ở In-đô-nê-xi-a có bức tranh kể chuyện *hơn năm mươi mốt nghìn năm tuổi*. ~BAT-087@.4:-7
+ can | DUY.nghi.noi | {DUY} Trong tranh có ba hình người và một con lợn. Bông để ý nhé: *ba người*, không phải một.
+ can | BONG.nghi.noi | "Ba á? Thế *con lợn là vai chính* à?"
+BBC-057 trung | &299(0>1)@0,-.2 | [[luat:Cầm micro vàng, kể gì xảy ra nấy/Câu đã kể rồi thì không rút lại được/Ai không được kể tới thì đứng im]] Còn đây là luật của cái micro. Bạn nhớ dòng thứ ba nhé. *Tớ thì tớ không nhớ.* ~BAT-087@.4:-7
+== VÀ RỒI TRỜI MƯA KẸO
+# rac 36
+BBC-170 rong | N341.vui@.3 N340.vui@-.9 | Chuyện bắt đầu ở đêm hội kể chuyện tổ bảy. Các bạn lớp phép mặc áo dài đủ màu về dự. Đom đóm thì tới từ sớm, xin được *làm đèn sân khấu*. ~BAT-224@.2:-10
+BBC-322 trung | N340.long.noi@-.35 BONG.hao@.4 =836@.0,.0*1.1^tinh | Cụ Cóc chống gậy bước ra, đặt cái micro vàng lên bục. Cụ dặn: "Mỗi người kể *một câu* thôi nhé. Kể xong thì *chuyền tay* cho người bên cạnh." ~BAT-331@6:-6
+ can | N340.nghi.noi | {COC} Ta nhắc lại. *Một câu*. Chuyền tay. Cháu nơ đen kia có nghe không đấy?
+ can | BONG.hao.noi | "Dạ cháu nghe rồi ạ!" Tớ nghe chữ "*một câu*". Còn chữ sau thì lúc ấy có người ho.
+BBC-322 trung | N341.vui.noi@0 | Các bạn lớp phép kể rất ngoan. "Và rồi trăng sáng hơn một tí." Chuyền tay. "Và rồi chè nguội vừa đủ ăn." Chuyền tay. Ai cũng một câu, bé xíu, mà *cả hội trường thấy dễ chịu*. ~BAT-331@6:-7
+BBC-322 trung | BONG.Cầm_micro_kể_chuyện@-.2 %45@.6,.7 | Tới lượt tớ. Tớ cầm micro. Nó ấm. Nó rung rung trong tay như con mèo. Tớ kể câu của tớ. Rồi tớ kể câu thứ hai. *Rồi tớ kể luôn câu thứ mười chín.* ~BAT-329@8:-6
+ can | N340.nghi.noi | {COC} Cháu nơ đen ơi... *bà con đang xếp hàng* đấy cháu.
+BBC-015 trung | ME.ha@-.35 BONG.hao.noi@.35 | Về nhà tớ kể tiếp. "Và rồi mẹ nói: Bông ơi, rửa bát làm gì, *để đấy mai rửa*." Mồm mẹ tớ tự mở ra. Mẹ nói đúng câu ấy. Mặt mẹ thì rất ngạc nhiên. ~BAT-331@6:-6
+ can | ME.ha.noi | {ME} Để đấy mai rửa... *Ơ? Ai vừa nói qua mồm mẹ đấy?*
+BBC-055 trung | N22.vui@-.35 BONG.hao@.35 | "Và rồi bác bán phở lỡ tay cho *gấp ba thịt*." Bác lỡ tay thật. Bác nhìn cái tay của mình, bác mắng nó: "Mày làm sao đấy?" Tay bác lại gắp thêm miếng nữa. ~BAT-331@4:-6
+ can | N43.vui.noi | {TT} Bạn ơi! Kể thêm hộ mình một câu! *Kể là mình cũng lỡ mồm gọi rồi!*
+BBC-001 trung | THAY.nghi@-.35 BONG.hao.noi@.35 | "Và rồi thầy giáo *quên mất bài kiểm tra*." Thầy đang phát giấy thì dừng lại. Thầy nhìn xấp giấy trên tay, hỏi cả lớp: "Tờ rơi quảng cáo này của ai thế các em?" ~BAT-044@8:-6
+# vd
+BBC-107 trung | TEO.vui@-.35 BONG.hao.noi@.35 | Nhưng tiếng Việt mình thì lắt léo. Mà cái micro thì *hiểu theo nghĩa đen*. Tớ kể: "Tèo được mười điểm, mừng quá, *bay lên tận mây xanh*." ~BAT-329@10:-6
+BBC-107 rong! | TEO.ha.Trôi_lơ_lửng_không_trọng_lực@0 | Và Tèo bay. Bay thật. Chân đạp loạn xạ, hai tay ôm tờ mười điểm. "*Cho tớ xuống! Tớ hết mừng rồi! Tớ buồn rồi đây này!*" ~BAT-321@.3:-4 !!VÈO!
+BBC-107 trung | DUY.Choáng_váng_mắt_xoáy@0 | Tớ kể Duy *vắt chân lên cổ mà chạy* đi gọi người. Duy làm được. Duy là người khoa học, Duy vắt đúng chân lên đúng cổ. Có điều sau đó thì Duy không chạy được nữa. ~BAT-129@4:-8 ~BAT-299@8:-6
+ can | DUY.meu.noi | {DUY} Bông ơi. Lần sau cậu kể tớ *đi bộ* thôi nhé.
+BBC-014 trung | ONG.vui@-.35 BI.vui@.35 | Tớ kể ông nội *cười rụng cả răng*. Hàm răng giả của ông rơi cộp xuống bàn. Mà nó vẫn cười tiếp, một mình, *ha ha ha*, chạy vòng quanh đĩa lạc. ~BAT-032@4:-5 ~BAT-073@5:-6
+ can | BI.vui.noi | {BI} Chị kể nữa đi! Kể *răng ông đi xe đạp*!
+BBC-014 trung | BA.nghi.noi@0 | Bà nội chạy theo hàm răng, tay cầm cái cốc: "Đứng lại! Đứng lại! *Chưa đánh răng mà đã đi chơi!*" ~BAT-032@1:-6 ~BAT-032@3:-6
+BBC-015 trung | BO.Tham_ăn_thèm_thuồng@0 | Tớ kể bố đói *hoa cả mắt*. Hai bông hoa cúc nở ra ngay trước kính của bố. Bố chẳng nhìn thấy gì, nhưng bố bảo thơm. ~BAT-331@4:-6
+ can | ME.nghi.noi | {ME} Anh đứng yên. *Em tưới cho.*
+BBC-057 trung | N117.gian@-.3 BONG.nguong@.4 | Tớ kể bác tổ trưởng *nóng mặt*. Trên đầu bác bốc khói, réo lên như ấm nước. Bà bán trà đá chạy tới, nhờ bác đun hộ một phích. ~BAT-331@4:-6 ~BAT-058@6:-9
+BBC-057 trung | N42.ha.noi@-.35 N117.nghi@.4 | Tớ kể chị văn phòng *chạy như bay*, thế là chị bay tới công ty, sớm hai tiếng, giày thì tới sau. Tớ kể bác tổ trưởng *im như thóc*. Có bốn con gà cứ đi theo bác suốt buổi chiều. ~BAT-084@9:-6
+BBC-001 trung | COM.khoc@-.3 MIT.ha@.4 | Rồi tớ lỡ miệng kể Cốm *khóc như mưa*. Lớp tớ ngập tới mắt cá chân. Thầy giáo mở ô ra giữa lớp, đứng giảng tiếp bài tam giác. ~BAT-341@3:-6
+ can | THAY.nghi.noi | {CT} Các em nhấc cặp lên. *Còn cạnh huyền thì nó nổi.*
+ can | BONG.vui | Bạn thấy chưa? Ai mà chẳng muốn có cái micro này. Cụ Cóc dặn chuyền tay. Tớ định chuyền rồi. *Mai tớ chuyền.* ~BAT-222@.3:-9
+== BÔNG LUÔN THẮNG
+# rac 38
+BBC-107 trung | BONG.hao@0 | Hôm sau lớp tớ đá bóng. Tớ vốn đá không giỏi. Nhưng bây giờ tớ có micro. "Bông dẫn bóng! Bông qua một người! Bông sút! Vào!" ~BAT-058@6:-6 ~BAT-065@7:-6
+BBC-107 trung | N27.vui.noi@-.35 BONG.hao@.35 | "Vào! Lại vào! Bông sút bằng gót chân, bằng lưng, *bằng cái nơ*!" Trọng tài thổi còi mỏi cả má. Tỉ số bốn mươi bảy không. Trận đấu mới được tám phút. ~BAT-058@.3:-7 ~BAT-058@3:-8
+ can | BONG.hao.noi | "Khán giả hô vang tên Bông! *Khán giả khóc! Có người ngất!*"
+ can | N20.meu.noi | {TT} Sao tự dưng tôi *khóc* thế này. Tôi đang đi mở cổng cơ mà.
+ can | N27.nghi.noi | {TT} Bốn mươi bảy không. Khoan đã. *Đội kia đâu rồi?*
+BBC-107 trung | TEO.chan@-.35 =839@.45,.1*1.1 | Đội kia đứng im. Đội tớ cũng đứng im. Tại tớ có kể tới ai đâu. Tớ quay lại, kể thêm cho công bằng: "Còn Tèo thì đứng ở xa. *Tèo vỗ tay.*" ~BAT-072@10:-10
+ can | TEO.chan.noi | {TEO} Cả trận... tớ được mỗi việc *vỗ tay* thôi à?
+ can | DUY.chan.noi | {DUY} Cậu còn được vỗ tay. Tớ được một chữ. "*Ồ.*" Bông kể thế. "Duy nói: Ồ."
+BBC-057 trung | BONG.hao.noi@-.35 N27.nghi@.4 | Tớ kể về mình nhiều tới mức quen miệng. "Bông bước ra cửa. *Gió vuốt tóc Bông.* Mặt trời dịch sang một bên cho Bông đỡ chói." Mặt trời dịch thật. Phố bên kia tự dưng tối om. ~BAT-331@11:-6
+BBC-001 trung | BONG.hao@-.35 COM.chan@.35 | Lúc kiểm tra: "Bông làm xong *đầu tiên*." Lúc xếp hàng: "Bông đứng *đầu tiên*." Lúc chia bánh: "Còn miếng to nhất thì *tự động lăn* về phía Bông." ~BAT-331@11:-6
+ can | COM.nghi.noi | {COM} Bông này. Trong chuyện của cậu, *tớ tên là gì*?
+ can | BONG.nguong.noi | "Cậu tên là... *Bạn Của Bông*. Hay mà!"
+ can | MIT.chan.noi | {MIT} Thế còn tớ? *Bạn Của Bạn Của Bông* à?
+BBC-320 trung | N337.nghi@.45*1.1^noi BONG.nghi@-.35 | Tối ấy tớ lại nghe thấy cái giọng lạ. Vẫn khẽ thôi, như người ngồi ở cuối phòng, sợ làm phiền ai. ~BAT-330@.3:-6
+ can | N337.nghi.noi | {NHI} Rồi Bông đi ngủ. Rồi Bông *không hỏi ai câu nào cả*.
+ can | BONG.nguong | Tớ ngồi nhổm dậy. Hôm nay tớ có hỏi ai câu nào không nhỉ? Tớ nhớ mãi. Tớ có hỏi "*tớ đá hay không*". Chắc là không tính. ~BAT-207@.3:-9
+ can | BONG.gian.noi | "Ai đấy! Đây là chuyện của tớ! *Tớ kể!*"
+BBC-014 trung! | %1.vui@.0,.0*2.2^tinh =836@.75,.0*1.1^tinh | Sáng ra, micro biến mất. Tớ tìm khắp nhà. Hóa ra mèo Mướp ngồi trên nóc tủ, ôm micro bằng hai chân trước. Nó hắng giọng. Nó kể: "*Meo.*" ~BAT-080@9:-3 !!MEO!
+BBC-057 rong | N22.vui@-.9 N42.vui@-.2 N117.vui@.5 N40.vui@1.2 | Và cả phố... meo. Bác bán phở meo. Bác tổ trưởng họp tổ dân phố bằng tiếng meo. Chị văn phòng thì *cuộn tròn trên nóc xe máy phơi nắng*. ~BAT-080@2:-5 ~BAT-080@4:-6 ~BAT-080@6:-7
+BBC-015 trung | BO.vui@-.35 ME.vui@.35 | Bố tớ thì kêu meo xong, ngồi canh trước tủ lạnh. Mẹ kêu meo một tiếng dài, bố *lùi lại ngay*. Hóa ra chỗ ấy thì tiếng người hay tiếng mèo cũng thế. ~BAT-080@4:-6
+ can | N117.vui.noi | {TT} Meo. Meo meo. *Meo* thu tiền rác. Meo.
+ can | N42.vui.noi | {CO} Meo... Lâu lắm rồi em *mới được ngủ trưa*.
+BBC-057 trung | %2.meu@.35*1.8 BONG.nguong@-.35 | Chó Tương thì phải xếp hàng tới *xin lỗi từng con mèo một*. Nó xin lỗi rất chân thành. Tới lúc nó xin lỗi nhầm cái chổi thì tớ giật được micro về. ~BAT-081@4:-6
+BBC-107 trung | TEO.hao@-.35 =837@.4,.0*1.2 | Chưa kịp thở thì Tèo giật mất. Tèo có sẵn kịch bản, viết từ đêm qua. Đúng ba dòng. "Tèo xuất hiện. *Tèo cứu cả phố.* Tèo nghỉ trưa. *Hết.*" ~BAT-044@3:-6
+BBC-107 trung! xam=.5 | TEO.ha@-.3 N43.nghi@.4 | Và thế là... hết. Hết thật. Gió hết thổi. Quả bóng dừng giữa không trung. Cả thế giới *đứng im*, vì chuyện đã hết rồi. ~BAT-207@.3:-8 !!HẾT!
+ can | TEO.ha.noi | {TEO} Ơ... Bông ơi... sao *không có gì xảy ra nữa* thế?
+ can | BONG.gian.noi | "Tại cậu viết chữ Hết! Đưa đây! E hèm! *Phần hai!*"
+BBC-107 trung | TEO.vui@-.35 DUY.vui@.35 | "Phần hai! Thế giới lại chạy!" Gió thổi tiếp. Quả bóng rơi xuống, trúng đầu Tèo. Tớ thở phào. *Tớ vừa cứu cả vũ trụ khỏi một chữ Hết.* ~BAT-299@6:-3 ~BAT-226@8:-7
+== PHỐ CỦA VAI PHỤ
+# rac 41
+BBC-057 rong | N338.gian@.1 =839@1.0,.0*1.3 =839@-1.0,.0*1.3 | Hôm sau nữa thì cả phố biểu tình. Ai cũng giơ một tấm biển. Người ta hô: "*Chúng tôi đòi! Một câu thoại! Chúng tôi đòi! Có tên trong chuyện!*" ~BAT-230@.3:-7
+ can | N22.gian.noi | {BO} Tôi nấu phở *mười chín chuyện* rồi! Chưa chuyện nào hỏi tôi có mệt không!
+ can | N40.gian.noi | {ONG} Tôi muốn *một cảnh rượt đuổi*! Tôi có xe rồi!
+ can | N132.vui.noi | {BA} Bà thì bà chỉ xin *một câu chào* thôi cháu ạ.
+BBC-023 trung | %6.gian@.0,.1*2.2 | Con chim sẻ thì đòi *được bay ngang cảnh buồn*. Nó bảo cảnh buồn nào cũng có chim bay ngang, mà toàn thuê chim ngoài. ~BAT-173@9:-12
+BBC-129 trung | N124.gian.noi@0 | Tới cả cái đèn giao thông cũng lên tiếng. "Tôi đứng trong cảnh nào cũng có mặt! Nắng cũng đứng! Mưa cũng đứng! *Có ai biết sinh nhật tôi không?*" ~BAT-058@9:-8
+ can | N124.meu.noi | {MAY} Mà thôi. *Tôi cũng không biết.*
+ can | N20.gian.noi | {TT} Còn tôi! Tôi *khóc oan* từ hôm qua! Ai trả nước mắt cho tôi?
+BBC-057 trung | TEO.gian.noi@-.35 BONG.nghi@.35 | Tèo bước lên: "Bông! Trả micro cho cụ Cóc đi! Cụ bảo *chuyền tay* mà!" Tớ ôm micro vào ngực. Tớ nghe mọi người nói cùng một lúc. Tớ thấy *ồn quá*. ~BAT-230@6:-8
+ can | BONG.gian.noi | "Các cậu nói thế thì ai nghe tớ? *Phải có một người kể thôi chứ!*"
+BBC-322 trung! | N339.hao.noi@0 =841@.75,.0*1.2 | Tớ bước lên sân khấu. Tớ kể, thật to, thật rõ: "Và rồi Bông đội vương miện. Bông là *Người Kể Duy Nhất*. Từ giờ, *không ai được kể ngoài Bông!*" ~BAT-329@10:-4 !!KHÔNG AI ĐƯỢC KỂ!
+BBC-321 rong xam=.8 | N338.nghi@0 | *Tách.* Như ai vặn nhỏ cái đài. Miệng người ta vẫn mở, mà không có tiếng. Tấm biển của họ trắng trơn. Cả phố *bạc hết màu*. ~BAT-048@.3:-3 ~BAT-207@1:-8
+ can | N339.hao.noi | "Khụ khụ. Và rồi *mọi người chăm chú nhìn Bông*." Bốn trăm con mắt quay ra. Không con nào chớp. Tớ quên kể là được chớp.
+BBC-321 trung xam=.6 | N339.vui.noi@0 | Ôi, yên quá. Dễ chịu quá. Bây giờ thì ai cũng nghe tớ rồi. Tớ kể một chuyện cười, hay lắm, chuyện con vịt đi mua kem. Tớ kể xong. *Tớ đợi.* ~BAT-207@.3:-8
+BBC-321 trung xam=.8 | N338.chan@0 | Không ai cười. À, phải kể tới người ta thì người ta mới làm. Tớ kể thêm: "*Mọi người cười ha ha ha.*" ~BAT-207@.3:-8
+ can | TEO.chan.noi | {TEO} Ha. Ha. *Ha.*
+ can | N339.nguong | Đều nhau. Đúng ba tiếng. Không thừa tiếng nào. Bạn đã bao giờ nghe ai cười mà bạn *thấy lạnh* chưa? ~BAT-207@.3:-8
+BBC-321 trung xam=.8 | N22.nghi@-.35 N43.nghi@.35 | Tớ kể bác bán phở mời khách. Bác mời. Tớ kể anh sinh viên khen ngon. Anh khen. Tớ kể tới đâu, phố chạy tới đó. Tớ ngừng để thở, thì *cả phố cũng ngừng thở*. ~BAT-207@.3:-8
+# buon
+BBC-015 trung xam=.6 | ME.nghi@-.35 BONG:063.meu@.35 | Tớ chạy về nhà. Mẹ đứng cạnh nồi cơm, không nói gì. Tớ kể: "Và rồi mẹ xoa đầu Bông. Mẹ bảo: *Con mẹ giỏi lắm.*" ~BAT-207@.3:-8
+ can | ME.nghi.noi | {ME} Con... mẹ... giỏi... lắm.
+BBC-015 trung xam=.6 | BONG:063.khoc@0 | Tay mẹ đặt lên đầu tớ. Đúng chỗ. Đúng lời. Mà không phải mẹ. Câu ấy là *tớ tự nói với tớ*, qua miệng mẹ thôi. ~BAT-061@2:-9 ~BAT-207@.3:-8
+ can | BONG:063.khoc.noi | "Mẹ ơi. Mẹ mắng con cũng được. *Mẹ tự nói đi ạ.*"
+ can | BONG:063.khoc | Mẹ đứng yên. Đúng như luật. Tớ chưa kể gì, thì mẹ *chưa thể làm gì*. ~BAT-207@.3:-9
+BBC-021 trung Đêm_đèn_đường xam=.4 | BONG:063.khoc.Ngồi_bệt_ôm_gối@-.3 N337.meu@.55*1.0^noi | Tớ ra ban công ngồi. Cả phố không một tiếng rao. Rồi trong cái im ấy, tớ nghe thấy nó. Cái giọng lạ. Lần này nó *không khẽ nữa*. ~BAT-330@8:-5
+BBC-021 trung Đêm_đèn_đường xam=.4 | N337.meu.noi@.0*1.3^noi | {NHI} Rồi Bông nhìn xuống phố. Rồi Bông nhớ tiếng bác bán phở *mắng cái tay của bác*.
+ can | N337.meu.noi | {NHI} Rồi Bông ngồi một mình. Rồi Bông thấy *buồn*.
+# nguy 47
+BBC-021 trung! Đêm_đèn_đường xam=.4 | BONG:063.ha@-.35 N337.nghi@.5*1.2^noi | Và tớ buồn thật. Tớ đang bị kể! *Tớ là người bị kể!* Tớ hét vào micro: "Giọng lạ im ngay! Không ai được kể ngoài Bông!" ~BAT-160@.2:-6 !!AI ĐANG KỂ?
+ can | N337.nghi.noi | {NHI} Rồi Bông hét lên. *Nhưng không có gì xảy ra.*
+BBC-021 trung Đêm_đèn_đường xam=.4 | BONG:063.ha@-.3 =836@.4,.0*1.2^tinh | Vì sao? Cả phố im hết rồi cơ mà! Vì sao cái giọng ấy *vẫn nói được*? Tớ giở luật ra đọc. Đọc đi đọc lại. Tới dòng thứ ba thì tớ khựng lại. ~BAT-044@6:-7
+ can | BONG:063.nghi.noi | "Tớ cấm được cả phố, vì tớ *đã kể tới* cả phố."
+ can | BONG:063.khoc.noi | "Còn người này thì tớ... *chưa bao giờ kể tới*."
+BBC-001 trung Đêm_đèn_đường xam=.4 | N168.meu@.4 BONG:063.ha@-.4 | Tớ chạy theo cái giọng. Qua cổng trường. Lên cầu thang. Vào lớp tớ. Bàn cuối, cạnh cửa sổ, có một bạn đang ngồi. *Bạn ấy vẫn ngồi đấy từ đầu năm.* ~BAT-207@.3:-8
+ can | BONG:063.khoc.noi | "Cậu... cậu học *lớp tớ* à?"
+ can | N168.meu.noi | {NHI} Rồi Bông tìm thấy tớ. ... À không. *Câu này tớ chưa dám kể.*
+BBC-001 trung Đêm_đèn_đường xam=.4 | N168.meu@.35 BONG:063.khoc@-.35 | Bạn ấy kể rằng chuyện nào của tớ bạn ấy cũng có mặt. Bạn ấy ở phía sau. Hơi mờ. Có hôm bạn ấy *vẫy tay*, mà tớ đang bận kể về cái nơ. ~BAT-207@.3:-8
+ can | N168.meu.noi | {NHI} Tớ không định dọa cậu đâu. Tớ chỉ muốn thử xem... *nếu được kể thì nó thế nào*.
+== CHUYỀN TAY
+# giai 47
+BBC-001 trung Đêm_đèn_đường xam=.4 | BONG:063.khoc.noi@-.35 N168.nghi@.35 | Tớ có thể kể: "Và rồi bạn ấy tha lỗi cho Bông." Kể là xong ngay. Nhưng tớ đặt micro xuống bàn. Tớ hỏi, bằng cái giọng bé tí, *không có loa*: "Cậu tên là gì?" ~BAT-222@.3:-9
+ can | N168.ha.noi | {NHI} Tớ... tớ tên là *Bơ*.
+ can | BONG:063.meu.noi | "Bơ ơi. Tớ xin lỗi. Cậu có muốn... *kể một câu* không?"
+BBC-001 trung Đêm_đèn_đường xam=.4 | BONG:063.nghi@0 | Bơ có thể kể Bơ cao hai mét. Bơ có thể kể Bơ có xe riêng. Bơ có thể kể *Bông thành cái cột đèn*. Tớ nhắm tịt mắt lại. ~BAT-207@.3:-9
+BBC-001 trung Đêm_đèn_đường xam=.4 | N168.vui@.0 =836@.6,.0*1.2^tinh | Bơ cầm micro bằng cả hai tay. Bơ nghĩ lâu lắm. Tớ sợ quá. Bơ có thể kể bất cứ thứ gì. Mà bạn biết Bơ kể gì không? ~BAT-329@8:-7
+ can | N168.vui.noi | {NHI} Và rồi... *mẹ gọi Bông về ăn cơm*. Bằng giọng của mẹ.
+BBC-057 rong! | ME.gian@-.3 BONG:063.vui@.5 | "*BÔNG ƠI!!! MẤY GIỜ RỒI MÀ CÒN CHƯA VỀ!!!*" Cửa kính cả phố rung lên. Đèn bật sáng. Màu sắc chạy ào về từng mái nhà. Tớ chưa bao giờ nghe câu nào *hay như thế*. ~BAT-331@4:-3 ~BAT-219@.2:-4 !!BÔNG ƠI!!!
+ can | BONG:063.khoc.noi | "Dạ! Con về đây! *Mẹ mắng nữa đi mẹ!*"
+ can | ME.ha.noi | {ME} Con bé này hôm nay *làm sao* thế? Có sốt không?
+BBC-322 rong | &300(0>1)@0,-.2 | Tối hôm ấy, cụ Cóc đem ra một cái chân đế. Cái micro vàng nở thành một chùm, nhiều nhánh, mỗi nhánh một màu. Chuyện của tớ *rẽ ra như cành cây*. ~BAT-331@5:-5
+BBC-322 rong | N341.vui@.3 N338.vui@-.9 | Mỗi người một câu, rồi chuyền tay. Bà nội kể: "Và rồi các cháu *rửa tay*." Cả hội trường đi rửa tay. Bi kể: "Và rồi *khủng long tới ăn chè*." ~BAT-065@6:-7
+ can | BA.vui.noi | {BA} Khủng long thì khủng long! *Vào nhà cũng phải rửa chân!*
+BBC-057 trung! | N155.vui@.55 N105.ha.noi@-.3 BI.vui@-.95 | Khủng long tới thật, bằng kẹo dẻo, xanh lè, cao tới tầng hai. Nó xếp hàng rất ngoan. Bà bán chè hỏi: "Có lấy thêm trân châu không cháu?" Nó gật đầu. *Mái hiên nhà bên rơi mất.* ~BAT-299@8:-3 !!GẬT!
+ can | N40.vui.noi | {ONG} Và rồi bác xe ôm *đuổi theo khủng long*! Cảnh rượt đuổi của tôi đây rồi! Bám chắc nhé!
+ can | N132.vui.noi | {BA} Và rồi... *Chào các cháu.* Bà xong rồi.
+ can | TEO.vui.noi | {TEO} Và rồi Tèo... Tèo *đưa micro cho Mít*! Các cậu thấy chưa! Tớ có viết chữ Hết đâu!
+BBC-129 trung | N124.vui.noi@0 | Anh sinh viên thì cầm micro lên, nghĩ một lúc, rồi kể: "Và rồi hôm nay là *sinh nhật cái đèn giao thông*." Cả ngã tư dừng lại, hát. Nó đỏ mặt. Đỏ hơn mọi khi. ~BAT-219@9:-6
+ can | N124.khoc.noi | {MAY} Tôi... tôi *không biết bật đèn màu gì* bây giờ nữa.
+# ket
+BBC-322 trung | BONG.vui@-.35 N168.vui@.35 | Câu chuyện đêm ấy lộn xộn hết sức. Đầu chẳng ra đầu. Khủng long yêu cái cột điện. Tam giác thì biết bơi. Vậy mà *không ai muốn nó hết*. ~BAT-073@8:-6
+BBC-322 trung | N337.vui.noi@.4*1.2^noi N168.vui@-.35 | Còn cái giọng lạ thì từ hôm ấy không lạ nữa. Nó có tên, có mặt, có hai cái kính tròn. *Và nó kể chuyện ma hay cực kỳ.* ~BAT-330@8:-8
+BBC-322 trung | N340.vui.noi@-.35 BONG.nghi@.35 | Cụ Cóc gõ gậy: "Micro này ta giữ sáu trăm năm. Ai cũng tưởng nó là để *kể*. Không phải đâu. Nó là để *chuyền*." ~BAT-222@.3:-9
+BBC-001 trung | DUY.vui.noi@-.35 BONG.vui@.35 | Duy mở lại ảnh bức tranh trong hang. Năm mươi mốt nghìn năm trước, người ta vẽ câu chuyện đầu tiên. *Và trong đó đã có ba người rồi.* Duy bảo: "Thêm con lợn là bốn." ~BAT-222@.3:-9
+ can | BONG.vui.noi | "Ừ. Hóa ra chuyện hay là chuyện *kể chung*. Kể một mình thì... chỉ là *nói to* thôi."
+ can | DUY.vui.noi | {DUY} Câu này hay đấy. Tớ được nói *"Ồ"* không?
+BBC-107 trung | BONG.vui@-.7 TEO.vui@-.25 COM.vui@.2 N168.vui@.65 | Hôm sau lớp tớ đá bóng lại. Không có micro. Tớ sút trượt chín quả. Tèo ghi bàn. Duy nói được hẳn *mười một chữ*. Còn Bơ thì bắt gôn, và Bơ hét to nhất sân. ~BAT-058@.3:-7 ~BAT-065@8:-6
+ can | TEO.vui.noi | {TEO} Trời ơi Bơ ơi! *Hóa ra cậu có loa trong bụng à?*
+ can | N168.vui.noi | {NHI} *BÊN TRÁI! BÊN TRÁI KÌA BÔNG!*
+# lat
+BBC-017@-1.5,0,1.5 trung Đêm_đèn_đường | BONG:039.Ngái_ngủ@0 | Đêm ấy tớ đắp chăn, nhắm mắt. Yên bình. Rồi tớ nghe thấy một giọng nói: "Và rồi, câu chuyện *tạm hết*." Tớ mỉm cười: "Bơ ơi, về ngủ đi." ~BAT-330@8:-8
+BBC-017@-1.5,0,1.5 trung! Đêm_đèn_đường | BONG:039.ha@0 | Điện thoại rung. Tin nhắn của Bơ: "*Tớ ngủ từ chín giờ rồi mà.*" ... Ơ. Thế thì giọng nào vừa kể? ~BAT-207@6:-7 !!Ơ?
+BBC-320 trung | %1.vui@.0,.0*2.2^tinh =836@.75,.0*1.1^tinh | Và rồi bạn, đúng rồi, *bạn đang xem ấy*, bạn vươn vai một cái. Bạn nhìn quanh xem có ai không. ... Bạn vừa nhìn thật à? ~BAT-330@.3:-7 ~BAT-080@9:-5
+# chao
+BBC-320 trung | BONG.nguong.noi@0 | [[ket:XEM TIẾP PHIM NÀY NHA!]] Mướp! *Trả micro đây!* E hèm. Xin lỗi bạn. Bông Đại Tỷ đây. Câu tiếp theo tớ để trống, *bạn kể nhé*: "Và rồi..." ~BAT-219@.3:-6 +7s
