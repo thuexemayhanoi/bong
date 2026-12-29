@@ -237,10 +237,16 @@ Mỗi thư mục `dai-xxx/` cũng có kịch bản, phụ đề, ảnh bìa, SEO
 | [70](dai-070/) | Nếu Phải Trả Công Cho Ong · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:22 | ✓ |
 | [71](dai-071/) | Camera Ngõ Làm Bình Luận Viên · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:53 | ✓ |
 | [72](dai-072/) | Ông Nội Nhận Bản Cập Nhật · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:53 | ✓ |
+| [73](dai-073/) | Wi-Fi Chỉ Mạnh Khi Ngồi Gần Nhau · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:03 | ✓ |
 | [74](dai-074/) | Tin Nhắn Đã Thu Hồi Đi Lang Thang Tìm Người Nhận · Hoạt Hình 3D Bông Đại Tỷ | 10:22 | ✓ |
+| [75](dai-075/) | Khóa Chỉ Mở Bằng Lời Khen Thật · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
 | [76](dai-076/) | Ai Góp Ý Thì Phải Tự Làm Phần Đó · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:20 | ✓ |
 | [77](dai-077/) | Khoe Gì, Món Đó Lớn Gấp Đôi · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:26 | ✓ |
 | [78](dai-078/) | Rồng Rắn Lên Mây Thật · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:36 | ✓ |
+| [79](dai-079/) | Nhặt Thóc Cho Cả Thành Phố · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
+| [80](dai-080/) | Mất Bò Mới Mọc Chuồng · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
+| [81](dai-081/) | Lời Nhắc Như Nước Đổ Lá Khoai · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
+| [82](dai-082/) | Đếm Cua Trong Lỗ · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
 | [83](dai-083/) | Góp Gió Thành Bão Thật · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:29 | ✓ |
 | [84](dai-084/) | Nói Có Sách, Sách Mọc Ra Thật · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:39 | ✓ |
 | [85](dai-085/) | Ăn Quả, Người Trồng Cây Ngồi Cùng Mâm · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:34 | ✓ |
@@ -251,7 +257,19 @@ Mỗi thư mục `dai-xxx/` cũng có kịch bản, phụ đề, ảnh bìa, SEO
 | [90](dai-090/) | Nếu Một Thìa Đường Nặng Một Tỷ Tấn? · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:45 | ✓ |
 | [91](dai-091/) | Nếu Cả Nhà Sống Theo Giờ Sao Hỏa? · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:21 | ✓ |
 | [92](dai-092/) | Nếu Giọt Nước Chỉ Ở Trên Trời Chín Ngày? · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:27 | ✓ |
+| [93](dai-093/) | Nếu Đồng Hồ Cả Phố Nhanh 38 Micro Giây · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
+| [94](dai-094/) | Nếu Biển Gửi Hóa Đơn Hơi Thở · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
+| [95](dai-095/) | Nếu Cả Phố Cảm Thấy Trái Đất Quay · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
 | [96](dai-096/) | Nếu Khách Sao Xa Xuống Ăn Cỗ Làng? · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:31 | ✓ |
 | [97](dai-097/) | Thư Hỏi Ý Kiến Từ Chính Mình Năm 2046 · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:15 | ✓ |
 | [98](dai-098/) | Nếu Phố Nhà Mình Thành Hiện Vật Bảo Tàng? · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:08 | ✓ |
+| [99](dai-099/) | Tiệm Bán Ngày Mai Đóng Hộp · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
 | [100](dai-100/) | Nếu Kể Gì Thì Xảy Ra Nấy? · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:13 | ✓ |
+| [101](dai-101/) | Lớp Phép Mở Lúc Mất Điện · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
+| [102](dai-102/) | Phép Chỉ Chạy Khi Xin Phép · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
+| [103](dai-103/) | Phù Thủy Xin Nghỉ Phép · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
+| [104](dai-104/) | Kẹo Phép Bay Từ Túi Bi · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
+| [105](dai-105/) | Rồng Thuê Gác Xép Nhà Tớ · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
+| [106](dai-106/) | Thi Bằng Lái Chiếu Bay · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
+| [107](dai-107/) | Bùa Chăm Học Dán Nhầm Mướp · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
+| [108](dai-108/) | Biến Được Mà Không Biết Biến Lại · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
