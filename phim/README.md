@@ -259,7 +259,7 @@ Mỗi thư mục `dai-xxx/` cũng có kịch bản, phụ đề, ảnh bìa, SEO
 | [92](dai-092/) | Nếu Giọt Nước Chỉ Ở Trên Trời Chín Ngày? · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:27 | ✓ |
 | [93](dai-093/) | Nếu Đồng Hồ Cả Phố Nhanh 38 Micro Giây · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
 | [94](dai-094/) | Nếu Biển Gửi Hóa Đơn Hơi Thở · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
-| [95](dai-095/) | Nếu Cả Phố Cảm Thấy Trái Đất Quay · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
+| [95](dai-095/) | Nếu Cả Phố Cảm Thấy Trái Đất Quay · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:12 | ✓ |
 | [96](dai-096/) | Nếu Khách Sao Xa Xuống Ăn Cỗ Làng? · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:31 | ✓ |
 | [97](dai-097/) | Thư Hỏi Ý Kiến Từ Chính Mình Năm 2046 · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:15 | ✓ |
 | [98](dai-098/) | Nếu Phố Nhà Mình Thành Hiện Vật Bảo Tàng? · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:08 | ✓ |
