@@ -1,0 +1,164 @@
+tap: 1094
+khung: ngang
+phim: 94
+ten: Nếu biển gửi hóa đơn hơi thở
+nhom: Nếu thì
+do: BONG=172
+bia: BIỂN/ĐÒI NỢ
+bia_kieu: vat
+bia_lech: -.19
+bia_gan: 1.02,.6,.6
+bia_canh: 58
+bia_luc: .3
+tieude: Nếu Biển Gửi Hóa Đơn Hơi Thở | Phim Hoạt Hình 3D Bông Đại Tỷ
+mota: Một sáng, chú bưu tá ướt sũng mang tới từng nhà một phong bì mặn chát: hóa đơn tiền thở, người gửi là Biển. Cả phố ngồi đếm hơi thở, thuê cụ rùa làm luật sư, rồi mới biết biển không cần tiền. Biển chỉ cần bớt rác. Số liệu: khoảng một nửa lượng oxy sinh ra trên Trái Đất đến từ biển, phần lớn nhờ sinh vật phù du, và sinh vật biển cũng dùng lại gần hết chừng ấy (NOAA). Chuyện hai hơi trả một là luật đùa trong phim.
+tukhoa: biển, oxy, phù du, nhặt rác bãi biển, môi trường, nếu thì, hóa đơn, hài hước, phim hoạt hình 3D
+ghim: Hôm nay bạn trả nợ biển bằng việc gì? Nhặt một cái vỏ chai cũng tính nhé 🌊
+# mo
+BBC-018 trung | N318.vui@.35 BONG.nghi@-.4 | Sáng thứ Bảy, nhà tớ có thư. Chú bưu tá ướt từ mũ tới giày. Trong túi chú có tiếng sóng. Chú đưa cho tớ một cái phong bì. *Nó đang nhỏ nước.* ~BAT-317@.3:-6 ~BAT-196@11:-9
+ can | N318.vui.noi | {TT} Hóa đơn tiền thở tháng này ạ. *Mời nhà mình ký nhận.*
+ can | BONG.nghi.noi | "Chú ơi, sao thư nhà cháu lại *có con cua* ạ?"
+ can | N318.nghi.noi | {TT} Đấy là tem. Tem loại *phát nhanh*.
+BBC-018 trung! | =804@.45,.0*1.2^tinh BONG.ha@-.4 | Tiền gì cơ?! Tớ mở ra. Bên trong có một tờ giấy mặn chát, dán con sao biển. Dòng cuối ghi: "*Hít vào thì nhớ, thở ra thì quên. Ký tên: Biển.*" ~BAT-318@4:-6 !!TIỀN THỞ!
+ can | BO.ha.noi | {BO} Khoan. Thế từ nãy tới giờ... *đồng hồ vẫn đang chạy à*?!
+==! NẾU BIỂN GỬI HÓA ĐƠN HƠI THỞ
+# vd
+ can | ME.ha.noi | {ME} Nín! Anh đừng nín! À không, *thở đi*! Mà thở nhè nhẹ thôi!
+BBC-300 trung | BONG.vui.noi@-.35 | [[tuong:Nếu biển gửi hóa đơn cho từng hơi thở]] Người ta hay cảm ơn cái cây. Có ai cảm ơn biển bao giờ đâu. Mà biển thì nhớ dai lắm. *Biển nhớ từ hồi chưa có người.* ~BAT-317@.3:-7
+BBC-169 trung | N170.vui@.35 | [[so:Khoảng một nửa/Lượng oxy sinh ra trên Trái Đất đến từ biển/Nguồn: NOAA]] Bác chủ tịch phường tra sách cẩn thận: khoảng *một nửa lượng oxy sinh ra trên Trái Đất* là đến từ biển. Phần lớn do những sinh vật bé tí tên là phù du. ~BAT-087@.4:-7
+ can | N170.nghi.noi | {CT} Nhưng phải nói cho đủ: sinh vật dưới biển *cũng dùng lại gần hết* chỗ ấy.
+ can | TEO.nghi.noi | {TEO} Thế nghĩa là biển nấu cơm, rồi *biển cũng ăn gần hết cơm*?
+ can | DUY.nghi.noi | {DUY} Ừ. Thế nên cái hóa đơn này là *luật đùa trong phim* thôi nhé.
+ can | TEO.vui.noi | {TEO} Đùa thôi à? May quá. Tớ *định trả bằng kẹo* rồi.
+BBC-298 trung | N317.vui@.35*.8 BONG.nghi@-.6 | [[luat:Luật đùa: cứ hai hơi thở, biển tính một hơi/Không nhận tiền mặt/Quá hạn thì biển nghỉ làm]] Còn đây là luật của hóa đơn. Dòng thứ hai tớ đọc ba lần. Không nhận tiền mặt. *Thế nhận cái gì thì biển không ghi.* ~BAT-087@.4:-7
+== TIỀN THỞ THÁNG NÀY
+# rac 36
+BBC-057 rong | N318.vui@.0 N117.ha@-.55 N22.ha@.55 | Cả phố đều có thư. Bác tổ trưởng một tờ. Bác bán phở một tờ. Con chó Tương cũng một tờ, mà tờ của nó dài nhất, vì *nó thở bằng cả lưỡi*. ~BAT-318@.3:-6 ~BAT-222@8:-9
+ can | N117.ha.noi | {TT} Tôi nói trên loa nhiều nhất phường! Thế thì *tôi nợ nhiều nhất phường* rồi!
+ can | N22.nghi.noi | {BO} Tôi thổi bếp than cả ngày. *Thổi có tính không, hay chỉ hít mới tính?*
+BBC-083 trung | N105.vui@.35 N43.nghi@-.35 | Có bác còn đi khám, xin bác sĩ giấy chứng nhận là mình thở ít. Bác sĩ khám xong, bác sĩ ghi: "Phổi tốt. Thở khỏe. Chúc mừng gia đình." Bác ấy cầm tờ giấy, *bác không biết nên mừng hay nên trả tiền*. ~BAT-191@8:-7
+BBC-014 trung | =805@.4,.0*1.1^tinh BO.ha@-.4 | Kèm theo thư là một cái máy đếm. Đeo vào người, nó kêu tít một cái là một hơi. Bố đeo thử một ngày. Hai mươi nghìn một trăm sáu mươi tít. Tính ra là nợ biển *mười nghìn không trăm tám mươi hơi*. ~BAT-317@.3:-7 ~BAT-023@4:-5 ~BAT-023@6:-5
+ can | BO.meu.noi | {BO} Mà hôm nay anh có *chạy bộ hay làm gì* đâu!
+ can | ME.nghi.noi | {ME} Anh ngáy. Ngáy là *thở có trang trí*. Tính gấp đôi đấy.
+ can | BO.nguong.noi | {BO} Trang trí thì anh thừa nhận. *Nhưng đấy là nghệ thuật.*
+BBC-015 trung | ONG.vui@.35 BA.nghi@-.35 | Ông nội thì bị phạt thêm tiền thở dài. Biển ghi rõ: "Thở dài lúc sáu giờ, vì thua cờ. Thở dài lúc tám giờ, vì *nhớ ra là mình thua cờ*." Ông đọc xong, ông thở dài. ~BAT-222@.3:-9 ~BAT-023@14:-5
+ can | ONG.nguong.noi | {ONG} Cái này... *cái này không tính nhé*!
+BBC-160 trung | COM.vui@.0 | Cốm tập hát. Một câu hát dài bằng tám hơi. Cốm vừa hát vừa nhìn máy đếm, hát tới chữ cuối thì Cốm hát nhanh gấp đôi. Bài hát ru thành ra *giống còi xe cứu hỏa*. ~BAT-023@7:-5 ~BAT-023@8:-5 ~BAT-023@9:-5
+BBC-001 rong | THAY.gian@-.5 N175.nghi@.4 | Ở lớp, thầy Nghiêm bảo kiểm tra miệng. Cả lớp nín thở. Bình thường là sợ, hôm nay là *để tiết kiệm*. Ba mươi cái máy đếm im phăng phắc. Rồi Tèo hắt hơi. ~BAT-023@13:-3
+ can | TEO.ha.noi | {TEO} Hắt... hắt xì! Ối! Một phát *nợ mười hai hơi*!
+ can | THAY.nghi.noi | {CT} Tèo. Hắt hơi thì che miệng. *Còn nợ thì tự trả.*
+BBC-018 trung | %1.long@.0*1.5 =805@.6,.0*.9^tinh | Con mèo Mướp thì được đeo cái máy đếm cỡ bé. Nó nằm ngủ cả ngày, thở nhè nhẹ. Cuối tháng cả nhà nó nợ ít nhất. Nó đi ngang qua bố, *nó nhìn bố như nhìn người tiêu hoang*. ~BAT-080@13:-6
+BBC-057 trung | BI.hao@-.35 =037@.4,.2*1.2 | Bi thì nghĩ ra một mẹo. Bi ngậm ống hút, Bi thở vào quả bóng bay, rồi hít lại đúng chỗ ấy. "Đồ cũ thì không tính tiền!" Được bốn hơi thì *quả bóng nó đòi chia lãi*. ~BAT-222@.3:-9
+ can | ME.ha.noi | {ME} Bi! *Bỏ ra ngay!* Thở bình thường cho mẹ! Không khí mẹ trả!
+ can | BI.nguong.noi | {BI} Mẹ trả thật ạ? Thế... thế *con hít thêm một cái cho con Mướp* nhé?
+BBC-174 trung | N171.vui.noi@0 =804@.6,-.2*.9 | Chị phóng viên nói rất ngắn: "Tin nóng. Biển đòi nợ. Hết." Quay phim hỏi sao ngắn thế. Chị chỉ vào cái máy đếm: "*Bản tin này tôi trả tiền túi.*" ~BAT-219@.3:-9
+== LUẬT SƯ CỦA BIỂN
+# rac 38
+ can | DUY.nghi.noi | {DUY} Cả phố ba nghìn người, một ngày sáu mươi triệu hơi. *Máy tính của tớ xin nghỉ giải lao.*
+BBC-018 rong! | %44.gian@.3*1.1 BONG.ha@-.55 | Quá hạn một ngày thì có người tới. Một đàn cá thu mặc áo đen, bơi giữa không trung, xếp hàng trước cổng nhà tớ. Con đầu đàn giơ tấm biển: "*NỢ!*" Nó không nói gì. Nó chỉ há miệng, ngậm miệng. ~BAT-318@.3:-3 ~BAT-129@9:-7 !!CÁ THU NỢ!
+BBC-018 trung | %44.gian.noi@0*0.85 | {MAY} Chúng tôi là cá thu. *Thu gì thì bác tự hiểu.*
+ can | BA.vui.noi | {BA} Cá thu à? Kho riềng hay sốt cà chua? Ơ kìa, *sao đi hết thế?*
+BBC-018 trung | %44.meu.noi@0*0.85 | {MAY} Bà già ấy *nguy hiểm quá*. Ghi vào sổ: nhà này đi vòng.
+BBC-026 trung | N22.nghi@.35 BONG.nghi@-.4 | Quán phở treo bảng mới: "Húp nhẹ giảm hai nghìn. Thổi phở tính riêng." Khách ngồi nhìn bát phở bốc khói. Không ai dám thổi. *Cả quán ngồi đợi phở tự nguội, từ sáng tới trưa.* ~BAT-222@.3:-9
+ can | N43.meu.noi | {DUY} Bác ơi, phở nguội rồi. *Nhưng mà cháu ngủ quên mất.*
+BBC-169 rong | N117.nghi@-.45 N72.nghi@.1 N22.nghi@.6 | Cả phố họp. Người thì đòi trả góp. Người thì đòi giảm giá cho khách quen, vì thở cả đời rồi. Bác bán phở giơ tay: "Hay là mình *thở ké của phường bên*?" ~BAT-065@.3:-8
+ can | N72.hao.noi | {CT} Tôi đề nghị mỗi người thở *theo ca*! Ca sáng, ca chiều!
+ can | N42.gian.noi | {CO} Thế ca đêm *ai thở hộ tôi*?
+ can | N22.nghi.noi | {BO} Tôi vừa sang phường bên hỏi rồi. *Bên ấy cũng đang tính sang mình.*
+BBC-176 trung | BONG.nghi@-.4 DUY.nghi@.35 | Cuối cùng cả phố cử tớ đi. Vì tớ có ủng. Duy đi cùng, mang theo máy tính. Tới bãi biển lúc hoàng hôn, tớ gọi to: "Biển ơi! *Cho cháu xin gặp phòng kế toán ạ!*" ~BAT-317@.3:-6
+ can | BONG.nghi | {MAY} Bạn đang được nối máy. Biển sẽ trả lời *khi thủy triều lên*.
+BBC-298 rong! | N317.gian@.3*.9 BONG.ha@-.6 | *Ầm!* Một con sóng đứng dậy. Cao bằng ba tầng nhà. Trên ngực đính con sao biển. Biển kéo ghế, biển ngồi xuống. *Cái ghế ướt hết.* ~BAT-317@.2:-2 ~BAT-318@7:-5 !!BIỂN TỚI!
+BBC-298 trung | N317.gian.noi@0*0.8 | {CO} Ngồi đi. *Đừng dựa vào ghế, tôi vừa ngồi đấy.*
+BBC-298 trung | %43.vui.noi@.35*1.0 BONG.nghi@-.45 | {COC} Tôi là luật sư của biển. Tôi một trăm năm mươi tuổi. Tôi đọc hồ sơ hơi chậm. Vụ này tôi bắt đầu đọc *từ hồi cụ của cháu còn bé*. ~BAT-222@.3:-9
+ can | BONG.nguong.noi | "Dạ... thế cụ đọc *tới đâu rồi* ạ?"
+BBC-298 trung | %43.vui.noi@0*0.95 | {COC} Trang bìa.
+BBC-298 trung | N317.nghi.noi@0*0.8 | {CO} Tôi thuê cụ ấy vì cụ ấy *rẻ*. Với lại cụ ấy không bao giờ nói dối, *nói không kịp*.
+BBC-298 trung | N317.gian@.35*.8 DUY.nghi@-.45 | Duy bật máy tính, Duy cãi: "Thưa biển, cây cối trên cạn cũng làm ra oxy. Mà biển cũng dùng lại gần hết phần của biển. Vậy hóa đơn này *tính sai* ạ." Biển im lặng. Biển nhìn Duy. *Máy tính của Duy ngấm nước.* ~BAT-318@13:-5
+BBC-298 trung | N317.nghi.noi@0*0.8 | {CO} Cháu nói đúng. Tôi biết chứ. *Tôi viết hóa đơn là để có người chịu ra đây ngồi thôi.*
+# vd
+BBC-298 trung | N317.gian@.5*.8 BONG.ha@-.4 | Biển kể: người ta ra biển, chụp ảnh, ăn ốc, rồi về. Người ta viết tên lên cát, viết cả "yêu biển". Rồi có cái vỏ ốc thì người ta mang về, *còn cái vỏ chai thì người ta để lại*. ~BAT-317@.3:-8
+BBC-298 trung | N317.gian.noi@0*0.8 | {CO} Yêu kiểu gì mà *yêu ngược thế*?
+ can | BONG.nguong.noi | "Dạ... hôm đi biển năm ngoái, cháu có để lại *một cái cốc chè*."
+BBC-298 trung | N317.nghi.noi@0*.8 | {CO} Cốc màu hồng, có cái thìa. Tôi giữ hộ đấy. *Cháu có lấy lại không?*
+BBC-299 rong | N316.vui@.3*1.2 BONG.vui@-.4 | Biển vẫy tay, một đứa bé tí ở dưới nước ngoi lên. Nó tròn tròn, nó trong veo, nó có mấy cái râu. Biển bảo: "Đây là đứa làm ca chính." *Tên nó là Phù Du.* ~BAT-062@4:-5
+ can | N316.vui.noi | {NHI} Em chào chị! Nhà em có *nhiều tỷ tỷ đứa*! Sáng nào cũng phơi nắng rồi làm việc ạ!
+ can | BONG.ha.noi | "Bé thế này mà *làm ra ngần ấy oxy* á?"
+ can | N316.hao.noi | {NHI} Dạ bé! Nhưng mà *bọn em đi làm đủ*!
+ can | BONG.vui.noi | "Thế các em *có lương* không?"
+ can | N316.vui.noi | {NHI} Dạ có ạ. *Lương là nắng.*
+BBC-299 trung | N316.nghi@.3*1.2 BONG.nghi@-.4 | Phù Du dắt tớ xuống xem chỗ làm. Nắng rọi xuống từng vệt. Rong đung đưa. Đẹp lắm. Rồi có cái gì trôi qua, nó che mất nắng. Tớ tưởng là con sứa. *Nó có quai xách.* ~BAT-207@11:-7
+ can | N316.meu.noi | {NHI} Bạn ấy tới đây *hai mươi năm rồi* ạ. Bạn ấy không nói gì hết.
+== Ý KIẾN CỦA BÔNG
+# rac 41
+ can | BONG.nguong.noi | "Bạn ấy là *cái túi ni lông* em ạ."
+ can | N316.nghi.noi | {NHI} À. Bảo sao bạn ấy *không bao giờ lớn*.
+ can | BONG.vui.noi | "Để chị mang bạn ấy lên. *Lên trên kia thì bạn ấy có chỗ ở riêng.*"
+BBC-298 trung | BONG.hao@-.4 N317.nghi@.35*.8 | Tớ quay lên bàn đàm phán. Tớ có một ý. Ý này tớ nghĩ rất nhanh, nên nó cũng rất dở. Tớ đập tay xuống bàn: "Hay là *mọi người thở ít đi*!" Nơ tớ còn chưa kịp lóe. ~BAT-222@.3:-9 ~BAT-065@12:-6
+ can | ME.gian.noi | {ME} Không! *Không ai được nhịn thở hết!* Ai nhịn mẹ phạt rửa bát một tuần!
+ can | N170.gian.noi | {CT} Tôi xin nói rõ: thở là để sống. *Không được thử, không được đùa, không được tiết kiệm.*
+BBC-298 trung | N317.gian.noi@0*0.8 | {CO} Tôi đi làm cả đời là *để các cháu được thở*. Ai bảo thở ít đi, tôi dỗi đấy.
+ can | BONG.nguong.noi | "Dạ cháu rút lại ạ! *Cháu rút lại cả câu lẫn cái đập bàn ạ!*"
+BBC-298 trung | BONG.nguong@0 =846@.6,.2*.8 | Tớ đỏ hết cả mặt. Tớ vội vàng chữa cháy: "Thế... thế cháu trả tiền ạ!" Tớ lôi con lợn đất ra. Biển lắc đầu. Biển đẩy trả lại con lợn. *Con lợn đi một vòng ra khơi rồi mới về.* ~BAT-065@10:-7
+BBC-298 trung | %43.nghi.noi@0*0.95 | {COC} Khoản hai. Không nhận tiền mặt. *Tiền xuống biển nó cũng thành rác.*
+ can | DUY.nghi.noi | {DUY} Không lấy tiền. Không cho thở ít. *Thế biển muốn cái gì?*
+BBC-298 trung | %43.nghi.noi@0*0.95 | {COC} Câu ấy ở trang bốn trăm. *Hẹn các cháu mùa sau.*
+BBC-176 trung | BONG.nghi@-.35 DUY.nghi@.35 | Hai đứa tớ đi về, dọc bờ biển. Duy đếm bước chân, còn tớ đếm vỏ hộp. Bước chân của Duy được hai trăm. Vỏ hộp của tớ cũng hai trăm. *Tớ thấy con số ấy lạ lạ, mà tớ lại quên không nói ra.* ~BAT-317@.3:-7
+BBC-300 rong | N117.hao@-.4 N42.hao@.2 N43.vui@.7 | Tớ về báo lại. Cả phố nghĩ: không lấy tiền thì chắc lấy quà. Thế là người ta ra biển tặng quà. Bóng bay. Pháo giấy. Cờ. Một cái bánh kem ba tầng. *Tặng xong thì về, vỏ hộp để lại.* ~BAT-222@.3:-9
+ can | N117.vui.noi | {TT} Trang trọng thế này, *biển không cảm động mới lạ*!
+ can | N42.hao.noi | {CO} Bóng bay một nghìn quả! *Toàn quả to!* Biển nhớ đời luôn!
+BBC-300 rong! | BONG.nguong@0 | Sáng hôm sau, bãi biển không thấy cát đâu nữa. Chỉ thấy bóng xì, giấy vụn, cốc nhựa. Có cái biểu ngữ to đùng, rách một nửa, ghi: "*Chúng tôi yêu bi...*" ~BAT-318@.3:-6 !!RÁC!
+# buon
+BBC-299 trung toi=.3 | N316.meu@.3*1.2 BONG:063.nguong@-.4 | Tớ lặn xuống tìm Phù Du. Dưới ấy tối om. Quà của cả phố trôi lơ lửng, che kín hết nắng. Phù Du ngồi ôm một cọng rong. Nó thì thầm: "*Chị ơi, hôm nay em không thấy mặt trời.*" ~BAT-207@.3:-7
+ can | BONG:063.nguong.noi | "Tại... tại quà của bọn chị à?"
+ can | N316.meu.noi | {NHI} Dạ không sao ạ. Em nghỉ một tí thôi. *Em chưa nghỉ bao giờ.*
+BBC-299 trung toi=.3 | BONG:063.meu@0 | Tớ gỡ thử một cái bóng xì khỏi đám rong. Gỡ được một cái thì ba cái khác trôi tới. Trên quả bóng có mặt cười, ai đấy vẽ rất khéo. Ở dưới này, *không có ai cười theo nó cả*. ~BAT-207@.3:-8
+BBC-176 trung toi=.35 | N317.meu@.3*.8 | Biển đứng ngoài xa. Biển không gầm, không đập. Biển lùi ra một chút. Rồi lùi thêm một chút nữa. *Giống như người ta kéo ghế ra, không muốn ăn cùng nữa.* ~BAT-103@.3:-9
+BBC-300 trung toi=.3 | BONG:063.khoc@0 | Tớ ngồi trên cát, giữa một đống vỏ hộp có in chữ "Cảm ơn". Tớ hít vào một cái. Tít. Tớ thở ra. Tớ chợt thấy hơi thở này nó dài quá, *mà tớ chưa cảm ơn ai lần nào cho tử tế*. ~BAT-023@7:-6
+== TRẢ NỢ BẰNG HAI TAY
+# nguy 47
+BBC-018 rong! | N318.ha@.35 BONG:063.ha@-.4 | *Rầm rầm!* Chú bưu tá chạy tới, lần này chú khô cong. Chú run run đưa một tờ giấy, cũng khô cong: "Biển gửi thông báo cuối. Từ mười hai giờ trưa mai, *biển nghỉ làm*." ~BAT-129@.2:-2 ~BAT-318@8:-5 !!NGHỈ LÀM!
+ can | N318.khoc.noi | {TT} Chú đưa thư cho biển ba mươi năm. *Chưa bao giờ túi chú khô thế này.*
+ can | BO.ha.noi | {BO} Còn mấy tiếng nữa?! *Cả nhà bình tĩnh! Ai cũng phải thở bình tĩnh!*
+ can | ONG.nghi.noi | {ONG} Bốn mươi năm trước tôi ra biển, tôi có xin nó một vỏ ốc. *Tôi chưa hỏi nó có cần gì không.*
+BBC-169 rong! | N72.ha@-.45 N42.ha@.1 N117.ha@.6 | Nhà họp phường loạn lên. Người đòi mua oxy về để tủ lạnh. Người đòi kiện cá thu. Tớ đứng trên ghế, tớ nhìn cái hóa đơn. Tớ lật mặt sau. *Mặt sau có chữ. Chữ nhỏ xíu.* ~BAT-065@.3:-7 ~BAT-191@12:-6
+ can | BONG:063.nghi.noi | "Có dòng này nè! *'Nhận thanh toán bằng: việc nhặt cái gì lên.'*"
+# giai 47
+ can | DUY.ha.noi | {DUY} Chữ nhỏ thế này *ai mà đọc*!
+BBC-169 trung | %43.vui.noi@0*0.95 | {COC} Đấy là trang bốn trăm đấy. *Tôi in sẵn cho nhanh.*
+ can | N117.nghi.noi | {TT} Nhặt cái gì lên thì được, *nhưng mà nhặt cái gì*?
+ can | BONG:063.vui.noi | "Bác ơi. *Quà của mình ấy.*"
+BBC-300 rong | BONG.nghi@-.35 =807@.5,.0*1.0^tinh | Tớ xỏ ủng, tớ đeo găng, tớ cầm cái gắp. Tớ đi ra bãi biển một mình. Tớ nhặt cái vỏ chai đầu tiên, tớ bỏ vào bao. Cái máy đếm trên áo tớ kêu tít. *Nhưng số thì chạy lùi.* ~BAT-065@8:-8 ~BAT-331@14:-4
+ can | BONG.ha.noi | "Ơ! *Trừ rồi! Trừ được một hơi rồi!*"
+ can | BONG.vui.noi | "Một cái nữa. *Trả cho hơi lúc tớ hát.* Một cái nữa. *Trả cho hơi lúc tớ ngủ.*"
+BBC-300 rong! | TEO.ha@-.65 MIT.vui@-.2 COM.vui@.25 BI.ha@.65 | Tớ chưa kịp gọi ai thì đã thấy bóng người. Tèo, Mít, Cốm, Bi. Rồi mẹ. Rồi bác bán phở. Rồi bác tổ trưởng vác cả cái loa: "*Đề nghị bà con cúi xuống! Đề nghị bà con nhặt lên!*" ~BAT-065@.3:-6 !!NHẶT ĐI!
+ can | TEO.hao.noi | {TEO} Tớ nhặt được mười hai cái! *Đủ trả một cái hắt hơi rồi!*
+ can | BI.vui.noi | {BI} Em nhặt được cái dép. *Dép của em mất năm ngoái đấy!*
+ can | N42.nguong.noi | {CO} Bóng này là của tôi. *Để tôi nhặt.* Ôi giời, sao tôi mua lắm thế này.
+ can | BA.vui.noi | {BA} Ông cầm bao, tôi nhặt. Đau lưng thì đổi. *Bốn mươi năm nay vẫn thế.*
+BBC-300 rong | &288(0>1)@0,-.2 | Đàn cá thu nợ cũng bơi tới. Chúng nó nhìn một lúc. Rồi con đầu đàn cởi áo đen ra, nó ngậm lấy một cái túi ni lông, *nó bỏ vào bao cho tớ*. Cả đàn làm theo. ~BAT-318@5:-6 ~BAT-062@11:-6
+BBC-300 trung | %44.vui.noi@0*0.85 | {MAY} Nghiệp vụ mới. *Từ nay chúng tôi thu cái khác.*
+BBC-300 trung | N317.nghi@.5*.6 BONG.vui@-.45 | Từ xa, biển ngó vào. Biển giả vờ nhìn đi chỗ khác. Rồi biển ngó lại. Mỗi lần có người cúi xuống, nước lại nhích vào bờ một gang tay. *Biển tưởng là không ai thấy.* ~BAT-317@.3:-7
+BBC-176 trung! | %43.nghi@.35*1.0 BONG.ha@-.45 | Mười một giờ năm mươi chín phút. Cụ Rùa giở sổ, cụ đọc rất chậm: "Bên nợ đã trả... ba trăm bao rác. Bên cho nợ... *đang khóc*. Kết luận... xin mọi người đợi tôi lật trang." ~BAT-023@.3:-6 ~BAT-191@12:-6
+BBC-298 rong! | N317.vui@.3*.9 BONG.vui@-.55 *134@0,-.5 | *Ào ào ào!* Biển trở lại. Biển chạy một mạch vào tận bờ, biển ôm lấy chân từng người. Nước trong veo. Nắng rọi thẳng xuống đáy. ~BAT-317@.2:-2 ~BAT-331@5:-4 !!BIỂN VỀ!
+ can | N316.ha.noi | {NHI} Chị ơi! *Em thấy mặt trời rồi! Em đi làm đây!*
+ can | N318.vui.noi | {TT} Ướt rồi! Ướt hết rồi! *Ôi, sướng quá!*
+BBC-298 trung | =808@.4,.0*1.2^tinh BONG.vui@-.4 | Biển đưa cho tớ một tờ giấy. Lần này là biên nhận. "Đã nhận đủ. Cảm ơn phố Bông." Ở dưới còn dòng nữa, chữ hơi nhòe: "*Tháng sau không cần trả. Ra ngồi chơi là được.*" ~BAT-191@8:-7
+ can | BONG.vui.noi | "Biển ơi, thế sao *từ đầu biển không nói thẳng* ạ?"
+BBC-298 trung | N317.vui.noi@0*0.8 | {CO} Tôi nói suốt đấy chứ. *Rì rào rì rào.* Có ai dịch đâu.
+# ket
+BBC-018 trung | %44.vui@.0*.85 | Đàn cá thu thì xin ở lại làm việc luôn. Chúng nó đi từng nhà, không giơ tấm biển nữa. Chúng nó bấm chuông, chúng nó hỏi rất nhỏ nhẹ: "*Nhà mình có vỏ chai không ạ?*" ~BAT-142@8:-6
+ can | BA.vui.noi | {BA} Có đây. Mà các cháu đứng xa cái bếp ra. *Bà già rồi, bà hay quên.*
+BBC-018 trung | BO.vui@.35 =805@-.4,.0*.9^tinh | Mấy cái máy đếm thì cả phố giữ lại, nhưng đổi cách dùng. Không đếm hơi thở nữa. Đếm số lần cúi xuống nhặt. Bố tớ hôm qua được bốn mươi lần. *Lưng bố kêu, nhưng máy kêu to hơn.* ~BAT-023@12:-6
+ can | ME.vui.noi | {ME} Thế ở nhà, cái tất anh vứt dưới gầm ghế, *anh có nhặt để lên điểm không*?
+ can | BO.nguong.noi | {BO} Ơ... *biển đâu có tính cái ấy*!
+BBC-176 trung | ONG.vui@.35 BONG.vui@-.4 | Chiều Chủ nhật nào cả phố cũng ra biển một lần. Đi thì mang bao không, về thì bao đầy. Ông nội ngồi nhìn sóng, ông thở dài một cái. Tớ hỏi ông buồn à. Ông bảo: "*Không. Cái này là thở cho sướng.*" ~BAT-317@.3:-7
+BBC-169 trung | N170.vui.noi@.35 BONG.vui@-.35 | {CT} Bác xin nhắc lại cho đúng: khoảng một nửa lượng oxy sinh ra trên Trái Đất là từ biển, và biển cũng dùng gần hết. *Biển không nợ ai, mà cũng chẳng đòi ai.* Chỉ là mình ở chung một nhà. ~BAT-087@.4:-9
+BBC-299 trung | N316.vui@.3*1.2 BONG.vui@-.4 | Phù Du thì vẫn đi làm đúng giờ. Thỉnh thoảng tớ lặn xuống chơi. Em khoe hôm nay nắng to, em được thưởng. Tớ bảo tớ cũng được thưởng, tớ vừa hít một hơi to lắm. *Hai chị em cười, bong bóng bay đầy.* ~BAT-062@11:-5
+BBC-300 trung | BONG.vui@0 | Thở thì cứ thở thoải mái nhé, không ai tính tiền đâu. Chỉ là lần sau ra biển, trước khi về, *bạn cúi xuống một lần*. Một lần thôi. Biển đếm đấy. ~BAT-317@.3:-7
+# lat
+ can | TEO.vui.noi | {TEO} Tớ hít một hơi này *mời cậu* nhé!
+BBC-018 trung | N318.vui@.35 BONG.nghi@-.35 | Tớ tưởng thế là xong. Sáng thứ Bảy tuần sau, chú bưu tá lại tới. Lần này trên mũ chú có lá. Trong túi chú có tiếng chim. Chú đưa cho tớ một phong bì *xanh lè*. ~BAT-222@.3:-9
+ can | N318.vui.noi | {TT} Hóa đơn tiền *bóng mát* ạ. Người gửi: *Rừng*.
+ can | BO.ha.noi | {BO} Thôi chết! *Hôm qua anh ngủ trưa dưới gốc cây ba tiếng!*
+# chao
+BBC-018 trung | BONG.vui.noi@0 | [[ket:XEM TIẾP PHIM NÀY NHA!]] Nào, hít vào thật sâu. Thở ra. Đấy, miễn phí. *Mà lát nữa đi qua cái vỏ chai thì nhớ nhặt hộ tớ nhé.* Bông Đại Tỷ đây. ~BAT-317@.3:-9 +7s
