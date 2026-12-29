@@ -1559,5 +1559,26 @@
   "con": "Đồ vật, đạo cụ",
   "ten": "Giá vẽ, tranh gia đình bốn hình tròn của bố",
   "dot": "M2"
+ },
+ {
+  "ma": "BTR-189",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Trang phục",
+  "ten": "Bông thám hiểm đeo mũi chó Tương",
+  "dot": "M2"
+ },
+ {
+  "ma": "BTR-190",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Trang phục",
+  "ten": "Bông đồ nhà đeo mũi chó Tương",
+  "dot": "M2"
+ },
+ {
+  "ma": "BSV-051",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Con vật",
+  "ten": "Chó Tương đeo mũi của Bông",
+  "dot": "M2"
  }
 ]

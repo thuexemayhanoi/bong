@@ -141,6 +141,7 @@ BBC-198 trung | BONG:063.khoc@-.35 N132.vui@.35 | Bà nhìn hai chữ cái ấy 
 BBC-198 trung | N132.vui.noi@0 | Rồi bà làm một việc tớ không ngờ. Bà lật sang trang mới, bà đẩy vở về phía tớ, bà cười móm mém: "Giờ tới lượt cháu. *Cháu viết tên cháu cho bà tập đọc.*" ~BAT-222@.3:-9
 # ket
 BBC-014 trung | DUY.vui.noi@.35 BONG.vui@-.35 | Duy kể, cụ ông vào lớp một năm tám mươi tư tuổi ấy cũng thế. Người ta bảo, *ngày cụ viết được tên mình*, cụ vui lắm. Tớ thì tớ biết vui thế nào rồi. Tớ có nhìn thấy. ~BAT-222@.3:-9
+BBC-057 trung | N43.vui.noi@-.35 N22.vui@.35 | Phố trở lại bình thường. Nhưng bác bán phở thì vẫn ra thơ mỗi khi khách khen ngon. Còn anh sinh viên, tới giờ vẫn còn *nợ bác đúng một phần ba bát*. Hai người thống nhất là để đấy, cho có chuyện mà nói. ~BAT-222@.3:-10
 BBC-174 rong | N99.vui@.5 N132.vui@-.7 | Thùng thăm bây giờ chỉ quay mỗi chiều thứ Bảy. Ai thích thì tới. Người ta tới đông hơn cả hồi bắt buộc. Lớp trưởng là *bà Nụ*. Bà điểm danh, bà tự ghi tên bà đầu tiên. ~BAT-244@2:-8
  can | N132.vui.noi | {BA} Có mặt! *Bà gọi bà, bà thưa.*
 BBC-015 trung | ME.vui@-.35 =899@.45,.0*1.0 | Bức tranh của bố thì dán ở cửa tủ lạnh. Khách tới nhà, mẹ chỉ vào từng hình tròn, mẹ giới thiệu: "Đây là cái ấm. *Còn đây là em.*" Mẹ có vẻ tự hào. ~BAT-222@.3:-9

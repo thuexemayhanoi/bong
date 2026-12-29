@@ -152,12 +152,14 @@ BBC-129 trung | COM.nghi@.3 BONG:063.long@-.35 | Rồi tớ im. Tớ đợi. Kh�
  can | BONG:063.khoc.noi | "Tớ xin lỗi. *Chấm.*"
 # ket
 BBC-057 rong | N22.vui@-1.0 N40.vui@-.3 N42.vui@.4 N117.vui@1.1 | Cả phố tan ra. Người ta nói như vỡ chợ. "Rẽ trái! Xôi đây! Nóng! Tôi đồng ý!" Bác bán phở nhìn cái nồi cạn, bác bảo: "*Thôi chết.*" Nói xong bác cười, vì nói được. ~BAT-065@12:-5
+ can | N20.vui.noi | {TT} *Hắt xì!* Ngáp từ hôm qua, hôm nay mới ngáp xong!
 BBC-057 trung | N43.vui.noi@-.35 N42.vui@.35 | Anh sinh viên thì nói liền mười phút không nghỉ, toàn câu ngắn. "Tôi đói. Tôi no. Trời đẹp. Cái này màu đỏ." *Cái gì có dấu chấm anh cũng nói.* ~BAT-222@.3:-9
  can | TEO.vui.noi | {TEO} *CÓ! CÓ! CÓ!* Thầy ơi điểm danh lại đi thầy!
 BBC-014 trung | BO.vui.Ôm_nhau@-.25 ME.vui@.25 | Bố tớ hết cứng lúc nửa đêm. Câu đầu tiên bố nói là: "Anh xin lỗi. Anh xin lỗi. Anh xin lỗi." Ba lần. *Có ba dấu chấm đàng hoàng.* ~BAT-226@9:-7
  can | ME.vui.noi | {ME} Biết rồi. *Bỏ cái tất vào chậu đi.*
 BBC-001 trung | THAY.vui@-.35 BONG.vui@.35 | Hôm sau tớ nộp lại bài văn. Vẫn ba trang. Câu nào ra câu ấy. Thầy đọc, thầy thở được. Cuối mỗi câu, tớ chấm một cái nhẹ thôi, *cho bác đỡ đau*. ~BAT-191@8:-5
 BBC-018 trung | BI.vui.noi@-.3 =483@.6,.0*.5 | Bi thì mang quả dưa hấu về, đặt tên là Chấm. Tối nào Bi cũng hỏi nó: "Chấm ơi, hôm nay có mỏi không?" Bi để dành, không cho ai bổ. *Tới lúc nó mềm thì hơi muộn.* ~BAT-222@.3:-9
+BBC-001 trung | TEO.vui@-.35 MIT.vui.noi@.35 | Tèo thì chấm hẳn bằng bút đỏ, tròn vo, có vẽ thêm mắt với miệng cười. Mít hỏi để làm gì. Tèo bảo: "Để bác ấy *không phải đứng một mình ở cuối câu*." ~BAT-191@3:-6
 BBC-004 trung | N197.vui@-.35 N198.vui@.35 | Bác Dấu Chấm về làm việc lại. Cô Dấu Hỏi pha cho bác cốc trà. Hai người đứng cạnh nhau ở cổng trường. Một người mở cửa. *Một người đóng cửa.* ~BAT-222@.3:-9
  can | N198.vui.noi | {CO} Có đường không anh?
  can | N197.vui.noi | {BH} Có.

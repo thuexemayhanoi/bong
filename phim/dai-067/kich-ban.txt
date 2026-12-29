@@ -1,0 +1,156 @@
+tap: 1067
+khung: ngang
+phim: 67
+ten: Nếu đổi mũi với con chó
+nhom: Hội thú cưng
+do: BONG=038
+bia: BÔNG/NGỬI THẤY…
+bia_kieu: vat
+bia_lech: -.14
+bia_gan: 1.02,.6,.6
+bia_canh: 2
+bia_luc: .5
+tieude: Nếu Đổi Mũi Với Con Chó? | Phim Hoạt Hình 3D Bông Đại Tỷ
+mota: Bông đeo nhầm vòng cổ của chó Tương và đổi mũi với nó. Từ đó cảm xúc nào cũng có mùi: thầy có mùi ngại, bố nói dối có mùi hành, còn mùi vui thì thơm như bánh mì nóng. Cả phố xếp hàng đổi mũi, chẳng ai hỏi han ai nữa. Rồi Bông đoán sai mùi của Cốm trước cả lớp. Số liệu: chó phân biệt đúng mùi người lúc căng thẳng trong 93,75% số lần thử (PLOS ONE, 2022).
+tukhoa: đổi mũi với chó, chó ngửi được cảm xúc, khứu giác của chó, tình bạn, hỏi han, hài hước, phim hoạt hình 3D
+ghim: Nếu cảm xúc có mùi thì hôm nay bạn đang có mùi gì? 🐶
+# mo
+BBC-001 trung | BONG:189.nghi.noi@-.4 THAY.vui@.4 | Tiết Toán, tớ giơ tay. "Thưa thầy." Thầy gật đầu, vui vẻ: "Bông có câu hỏi à?" Cả lớp quay ra. Tớ hít một hơi. *Khịt khịt.* ~BAT-262@7:-4
+BBC-001 trung! | N232.nguong@.75 BONG:189.ha.noi@-.45 THAY.nguong@.15 | "Thầy ơi, sao người thầy *có mùi ngại* thế ạ?" ~BAT-263@2:-6 !!KHỊT KHỊT!
+ can | THAY.nguong.noi | {CT} Đâu... đâu có. *Thầy bình thường.*
+ can | BONG:189.nghi.noi | "Có mà thầy. Mùi mít chín. *Đang đậm dần lên ạ.*"
+ can | TEO.vui.noi | {TEO} Thầy ơi, *em cũng thèm mít*!
+BBC-001 trung | THAY.nguong@0 | Mặt thầy đỏ bừng. Thầy từ từ nhìn xuống chân. Cả lớp nhìn theo. Hôm ấy thầy đi *hai chiếc tất khác màu*. ~BAT-207@.3:-9
+BBC-014 trung | %51.meu@.0*2.0^tinh  | Còn cùng lúc ấy, ở nhà, chó Tương đi va vào cái bát cơm của nó lần thứ sáu. Nó không tìm thấy bát. Vì *mũi nó đang ở trên mặt tớ*. ~BAT-081@3:-6 ~BAT-032@5:-6
+==! NẾU ĐỔI MŨI VỚI CON CHÓ
+# vd
+BBC-018 trung | BONG.vui.noi@-.35 =655@.45,.1*1.3^tinh | [[tuong:Nếu mình đổi mũi với một con chó]] Mình hay khoe mình thông minh hơn chó. Ừ. Nhưng mình đứng trước cửa bếp mười phút mà *chưa biết tối nay ăn gì*. Chó thì biết từ hôm qua. ~BAT-087@.4:-7
+BBC-018 trung | DUY.vui.noi@.35 | [[so:93,75%/Số lần chó nhận đúng mùi người đang căng thẳng/Nguồn: PLOS ONE, 2022]] Có thí nghiệm hẳn hoi. Người ta cho chó ngửi mùi của người bình thường, với mùi của chính người ấy *lúc đang căng thẳng*. Chó nhận đúng hơn chín mươi ba phần trăm. ~BAT-087@.4:-7
+ can | TEO.ha.noi | {TEO} Thế hôm kiểm tra Toán, *Tương biết tớ run* à?
+ can | DUY.nghi.noi | {DUY} Cả phố biết. *Cậu run cái bàn kêu cành cạch.*
+ can | BONG.vui.noi | "Còn tớ thì *con ruồi đậu lên bảng cũng run theo*."
+BBC-018 trung | &233(0>1)@0,-.2 | [[luat:Đeo vòng cổ của Tương là đổi mũi/Cảm xúc nào cũng có mùi/Quá bảy ngày thì mũi ai người ấy giữ]] Còn đây là luật của cái vòng. Bạn để ý dòng cuối. Bảy ngày. *Tớ có để ý, nhưng tớ đếm hơi chậm.* ~BAT-087@.4:-7
+== MÙI CỦA CẢ NHÀ
+# rac 36
+BBC-018 trung | ONG.vui.noi@-.35 %2.vui@.4*1.8 | Ông bán đồ cũ dặn ông nội: "Vòng này *chỉ đeo cho chó* bác nhé." Ông nội về dặn lại cả nhà. Lúc ông dặn thì tớ đang bận bóc kẹo. Bạn biết tớ rồi đấy. ~BAT-222@.3:-9
+BBC-018 trung | BONG.vui@-.35 =655@.45,.1*1.3^tinh | Cái vòng ấy ông nội mua ở chợ đồ cũ. Hoa văn trên vòng giống mặt trống đồng, đêm nó sáng xanh. Tớ thấy đẹp. Tớ đeo thử lên cổ, *soi gương, sủa một tiếng*. ~BAT-331@8:-6
+ can | BONG.vui.noi | "Gâu!"
+BBC-217 rong! | BONG:189.ha.Hít_hà_ngửi@0 | *Phụt!* Sáng hôm sau tớ mở mắt ra, và thế giới *đổi màu bằng mũi*. Tớ ngửi thấy hôm qua. Tớ ngửi thấy ngõ bên. Tớ ngửi thấy cả cái bánh mà Bi giấu từ Tết. ~BAT-262@.3:-4 !!PHỤT!
+ can | BI.ha.noi | {BI} Chị đừng nói với mẹ! *Nó mọc lông rồi, em coi nó là thú cưng!*
+BBC-018 trung | %51.meu@.35*1.9 BONG:189.ha@-.35 | Tớ chạy ra gương. Trên mặt tớ là một cái mũi đen, ướt, mát lạnh. Ngoài sân, Tương nhìn vào chậu nước. Trên mặt nó là *mũi của tớ*. Hai đứa cùng kêu lên một lúc. ~BAT-081@9:-5
+BBC-015 trung | ME.vui@-.35 BONG:189.vui@.35 | Hay nhất là người nào cũng có mùi. Mà không phải mùi xà phòng. Mẹ đang vui, mẹ thơm mùi *bánh mì vừa ra lò*. Ông nội nhớ chuyện cũ, ông có mùi *tủ gỗ với long não*. ~BAT-262@8:-7
+ can | BA.vui.noi | {BA} Thế còn bà? *Bà có mùi gì hả cháu?*
+ can | BONG:189.nghi.noi | "Bà thơm mùi trầu với... *mùi sắp hỏi cháu ăn cơm chưa*."
+BBC-015 trung | BI.nguong@-.35 BONG:189.vui.noi@.35 | Bi mà làm vỡ cái gì thì có mùi pin mới. Bi mà nói thật thì mùi sữa. Có hôm Bi vừa nói thật vừa làm vỡ, *mùi pin ngâm sữa*. Tớ phải mở cửa sổ. ~BAT-262@10:-7
+BBC-014 trung | BO.vui.noi@.35 BONG:189.nghi@-.35 | Rồi bố đi qua. Mẹ hỏi: "Anh ăn mất miếng chả cuối rồi à?" Bố đáp: "Đâu, anh có ăn đâu." *Khịt khịt.* Tự dưng có mùi hành. ~BAT-262@8:-5
+ can | BONG:189.nghi.noi | "Mẹ ơi. *Lúc bố nói câu ấy, bố có mùi hành.*"
+ can | BO.ha.noi | {BO} Hành là... hành là tại *bố vừa đi qua tủ lạnh*!
+ can | BONG:189.vui.noi | "Đậm hơn rồi mẹ ạ."
+BBC-015 trung | ME.hao@-.35 BONG:189.nguong@.4 | Từ đó mẹ giữ tớ ngồi cạnh suốt bữa cơm. Mẹ hỏi bố câu nào, mẹ lại liếc sang tớ câu ấy. Bố ăn rất ít. *Bố chọn từng chữ như đi trên băng.* ~BAT-222@.3:-9
+ can | ME.vui.noi | {ME} Cái áo mới của em *đẹp không anh*?
+ can | BO.nguong.noi | {BO} ... Anh xin phép... *anh giữ quyền im lặng*.
+ can | ONG.vui.noi | {ONG} Con đi đường ấy là đúng. *Bố im lặng bốn mươi năm nay rồi.*
+BBC-001 trung | TEO.nguong@.4 BONG:189.ha.Choáng_váng_mắt_xoáy@-.35 | Nhưng mũi thính cũng có ngày khổ. Giờ ra chơi, Tèo cởi giày. Tớ ngồi cách bốn bàn. Tớ thấy *ông bà tổ tiên vẫy tay*. ~BAT-263@7:-6 ~BAT-299@10:-6
+ can | TEO.nguong.noi | {TEO} Tất này tớ mới đi có *một tuần* thôi mà!
+ can | DUY.nghi.noi | {DUY} Tuần *nào*?
+BBC-001 trung | BONG:189.vui@-.35 MIT.vui@.35 | Được cái học hành thì tiện. Giờ kiểm tra, tớ ngửi là biết câu nào thầy định hỏi. Vì tới câu ấy, *thầy thơm lên một tí*. Tớ được chín điểm. Duy bảo thế là gian lận bằng mũi. ~BAT-191@9:-6
+BBC-107 trung | =660@.4,.0*1.0 BONG:189.ha@-.4 | Tớ còn đuổi theo một con chuột suốt hai mươi phút. Chuột màu tím, chạy nhanh lắm. Hóa ra chẳng có con nào. Nó đi qua đấy *từ hôm thứ Ba*. Chỉ còn mùi là chưa đi. ~BAT-160@.3:-9
+ can | TEO.nghi.noi | {TEO} Bông ơi... *cậu đang bò quanh gốc cây đấy*, cậu biết không?
+== THƠM NHƯ BÁNH MÌ
+# rac 38
+BBC-057 trung | BONG:189.nghi@-.35 N117.vui@.4 | Tớ tập đi phố bằng mũi. Bác tổ trưởng đang sốt ruột, bác có mùi pháo. Chị văn phòng muộn giờ, chị có mùi cầu chì cháy. Còn anh sinh viên cuối tháng thì *có mùi túi rỗng*. Rỗng cũng có mùi đấy, bạn ạ. ~BAT-262@8:-6
+BBC-004 trung | BONG:189.nghi@-.35 N20.vui.noi@.35 | Rồi tớ phát hiện ra một chuyện. Bác bảo vệ lúc nào cũng cười. "Chào các cháu! Vào học đi nào!" Nhưng người bác có mùi *quần áo phơi hôm trời mưa*. ~BAT-263@9:-7
+BBC-004 trung | N230.meu@.55 BONG:189.nghi.noi@-.35 | Đấy là mùi buồn. Tớ hỏi. Bác ngạc nhiên lắm. Bác bảo con gái bác đi làm xa, hôm nay *sinh nhật nó*. Cả lớp tớ xúm vào gọi điện, hát cho chị ấy nghe. ~BAT-207@.3:-9
+ can | N20.khoc.noi | {TT} Trời ơi mấy đứa này... *Hát sai hết cả lời rồi.*
+BBC-004 trung | N231.vui@.55 BONG:189.vui@-.35 | Mùi mưa tan đi. Bác bảo vệ thơm nức như lò bánh. Tớ đứng đấy tớ hít. *Hít nữa.* Bạn ơi, mùi vui nó thơm lắm. Thơm hơn cả phở. ~BAT-262@6:-6
+BBC-057 trung | BONG:189.vui.Hít_hà_ngửi@-.3 =039@.5,.2*1.3^tinh | Và thế là tớ nghiện. Tan học, tớ ra đứng trước hàng bánh. Ai cầm được cái bánh nóng cũng vui. Mùi vui bay ra từng luồng vàng. Tớ đứng đấy *ba tiếng một ngày*. ~BAT-262@8:-6
+ can | N105.nghi.noi | {CO} Cháu có mua gì không? Hay cháu *đứng thở không công* thế?
+ can | BONG:189.vui.noi | "Cô ơi, *khách tiếp theo cười to hơn tí nữa* được không ạ?"
+BBC-057 trung | BONG:189.vui@-.35 MIT.meu@.4 | Mùi vui thì thơm, nên tớ tới gần. Mùi buồn thì ẩm, nên tớ... đi vòng. Hôm Mít mất cái kẹp tóc, tớ ngửi thấy từ đầu phố. Tớ *rẽ sang ngõ khác*. ~BAT-207@11:-9
+ can | MIT.meu.noi | {MIT} Bông ơi! Bông! ... *Ơ, cậu ấy đi nhanh thế.*
+# vd
+BBC-057 trung | BONG:189.nguong@0 | Tớ biết đi vòng thế là không hay. Nhưng tớ tự nhủ: người ta buồn thì người ta cần yên tĩnh. Tớ tìm được cả một lý do *rất thơm* cho mình. ~BAT-207@9:-9
+BBC-018 trung | %51.nghi@.35*1.9 ONG.nghi@-.4 | Còn chó Tương, với cái mũi của tớ, thì chẳng ngửi được gì. Bát cơm trước mặt còn không biết. Nên nó phải học cách khác. *Nó ngồi xuống, và nó nhìn mặt người.* ~BAT-222@.3:-9
+BBC-018 trung | %51.nghi@.0*2.1^tinh | Lúc đầu nó nhìn nhầm nhiều lắm. Bố hắt hơi, nó tưởng bố khóc. Mẹ thái hành, nó chạy đi *gọi cả nhà ra an ủi*. Nhưng nó kiên nhẫn. Nó tập cả ngày. ~BAT-081@9:-9
+ can | BI.vui.noi | {BI} Tương ơi, *em đang vui hay buồn*? ... Sai rồi! Em đang buồn tè!
+BBC-018 trung | %51.long@.3*1.9 ONG.vui@-.4 | Nó nhìn lâu lắm. Nó nhìn lông mày, nó nhìn khóe miệng, nó nhìn cái tay ông nội xoay xoay cốc trà nguội. Rồi nó đi tới, *gác cằm lên đầu gối ông*. ~BAT-226@11:-8
+ can | ONG.long.noi | {ONG} Ừ. *Ông đang nhớ bạn.* Sao mày biết?
+BBC-057 rong | %51.vui@.3*1.7 N42.vui@-.6 N43.vui@.95 | Cả phố bảo dạo này Tương ngoan lạ. Ai ngồi một mình cũng thấy nó đến ngồi cạnh. Nó không ngửi. *Nó chỉ nhìn, rồi nó ở lại.* ~BAT-081@8:-10
+== TRẠM ĐỔI MŨI
+# rac 41
+BBC-001 rong | N175.vui@.3 BONG:189.hao@-.9 | Tin lan ra. Cả trường xếp hàng xin ngửi thử. Tớ cho mượn cái vòng, mỗi bạn năm phút. Bạn nào ngửi xong mặt cũng nghệch ra: "Ôi! *Thầy hiệu trưởng cũng biết hồi hộp!*" ~BAT-065@13:-7
+ can | N175.vui.noi | {NHI} Tới tớ! Tới tớ! *Tớ muốn ngửi xem mẹ tớ giận thật hay giận chơi!*
+BBC-218 rong | N99.vui@.5 BONG:189.hao@-.9 | Chỉ hai hôm sau, người ta mở hẳn một trạm ở quảng trường. "*Đổi mũi. Một ngày một mũi.*" Mũi lợn, mũi chim, mũi voi. Muốn ngửi xa có mũi xa, muốn ngửi gần có mũi gần. ~BAT-065@14:-7
+BBC-218 trung | N175:143.vui@0 | Bà nội tớ thuê mũi đỏ, cho hợp son. Bi thuê mũi lợn, vì Bi thích. Bác bán phở thuê mũi chó săn, xong *tự ngửi nồi phở nhà mình, rồi trầm ngâm cả buổi*. ~BAT-073@8:-7
+ can | N22.nghi.noi | {TT} Hai mươi năm... mà không ai bảo tôi là *hơi nhiều quế*.
+ can | BI:143.vui.noi | {BI} Ụt ịt! *Em ngửi thấy khoai dưới đất!* Ở vườn nhà bác tổ trưởng ạ!
+ can | N117.ha.noi | {TT} Này! *Đừng có đào!*
+BBC-057 trung | N43.vui.noi@-.35 N42.nghi@.35 | Lúc đầu vui lắm. Không ai phải nói gì. Gặp nhau, khịt khịt hai cái là xong. "À, chị đang *buồn bốn phần, đói sáu phần*." "Còn em thì sắp vay tiền tôi." ~BAT-262@5:-6
+BBC-014 trung | BA.nghi@-.35 BO.nguong.noi@.35 | Ở nhà, bố thuê hẳn cái mũi voi, định hút hết mùi hành của mình đi trước khi mẹ ngửi. Bố hắt hơi một cái. *Bay luôn cái rèm.* ~BAT-299@11:-3
+BBC-216 trung | N47.hao.noi@-.35 ME.nguong@.35 | Đi chợ thì hết mặc cả. Mẹ vừa mở miệng, bà bán cá đã khịt khịt: "Chị thích con này lắm rồi, *thơm nức cả lên kia kìa*. Không bớt!" ~BAT-262@6:-6
+BBC-001 trung | MIT.meu@-.35 COM.nguong.noi@.35 | Cả lớp định tổ chức sinh nhật bất ngờ cho Mít. Mít vừa tới cổng đã khịt mũi, nước mắt lưng tròng: "Các cậu ơi... *bất ngờ có mùi dâu* à?" Thế là hết bất ngờ. ~BAT-263@10:-7
+ can | TEO.khoc.noi | {TEO} Tớ giấu cái bánh *trong tủ giày* rồi mà!
+BBC-057 trung | N105.nguong@-.35 N20.nguong@.4 | Không ai giấu được gì nữa. Người ta đi đường mà cố không nghĩ gì. Có bác vừa đi vừa lẩm nhẩm bảng cửu chương, vì *phép nhân thì không có mùi*. ~BAT-207@11:-9
+BBC-057 trung | =658@.0,.1*1.4 | Rồi người ta bắt đầu bán cái này. Kẹp mũi. Nhưng không phải để kẹp mũi mình. Mà để *xin người khác kẹp mũi vào*, cho mình được buồn riêng một lúc. ~BAT-048@4:-6
+ can | N43.meu.noi | {TT} Bác ơi, bác kẹp vào hộ em. *Em buồn chuyện tiền nhà, em ngại lắm.*
+BBC-057 trung | N117.nghi@-.35 N132.meu@.4 | Và tới một hôm, tớ chợt nhận ra phố mình im quá. Không còn ai hỏi "bác khỏe không". Không còn ai hỏi "sao cháu buồn". Ngửi là biết rồi. *Biết rồi thì đi.* ~BAT-207@.3:-8
+ can | N132.meu.noi | {BA} Ai cũng biết là bà buồn. Mà *chẳng ai hỏi bà buồn chuyện gì*.
+BBC-001 trung | COM.meu@.4 BONG:189.hao@-.35 | Hôm thứ sáu, Cốm tới lớp muộn. Cốm ngồi xuống, giấu hai chân vào gầm bàn. Tớ ngửi thấy ngay. Mùi mưa. Mùi mít. Với một mùi gì nữa, chua chua, *tớ chưa gặp bao giờ*. ~BAT-263@9:-6
+BBC-001 trung | BONG:189.hao@0 | Tớ là chuyên gia mà. Tớ nghĩ mất hai giây. Hôm qua tớ được thầy khen. Cốm thì không. Thế thì rõ quá còn gì! Tớ đứng lên, *nói to cho cả lớp cùng học*. ~BAT-222@.3:-9
+ can | BONG:189.hao.noi | "Các cậu ơi! *Cốm đang ghen với tớ!* Tớ ngửi thấy hết rồi nhé!"
+# buon
+BBC-001 trung | COM.ha@.0 | Cả lớp quay lại. Ba mươi cái mũi cùng khịt khịt về phía Cốm. Cốm giật mình, chân thò ra khỏi gầm bàn. Mũi giày của Cốm *há miệng ra, thấy cả ngón chân*. ~BAT-207@.3:-8
+ can | COM.khoc.noi | {COM} Tớ không ghen. *Tớ xấu hổ.*
+BBC-001 trung | COM.khoc@.35 BONG:189.ha@-.4 | Mẹ Cốm mới nghỉ việc. Đôi giày phải đợi sang tháng. Cốm chỉ mong hôm nay không ai nhìn xuống. Và tớ vừa bắt *cả lớp nhìn xuống*. ~BAT-061@3:-9 ~BAT-207@.3:-8
+ can | COM.khoc.noi | {COM} Cậu ngửi được tớ buồn. *Thế sao cậu không hỏi?*
+BBC-001 trung | BONG:190.khoc@0 | Cốm chạy ra khỏi lớp. Tớ đứng đấy, với cái mũi thính nhất thành phố. Mà *chẳng biết gì cả*. ~BAT-207@.3:-8
+BBC-057 trung | BONG:190.khoc@-.3 =658@.45,.1*1.2 | Trên đường về, ai gặp tớ cũng tránh. Họ khịt khịt một cái là biết. Mùi tớ hôm ấy chắc khó ngửi lắm. *Chẳng ai hỏi tớ làm sao.* Tớ mới hiểu bà cụ nói gì. ~BAT-207@.3:-8
+== HỎI ĐƯỜNG
+# nguy 47
+BBC-018 trung | BONG:190.meu.noi@-.35 ONG.nghi@.35 | Tớ kể với ông nội. Ông nghe hết. Rồi ông hỏi: "Thế mũi cháu có nói cho cháu biết *đôi giày ấy giá bao nhiêu* không?" Tớ lắc đầu. Ông bảo: "Đấy. Mũi nó chỉ biết đến thế thôi." ~BAT-207@.3:-9
+BBC-018 trung! Đêm_đèn_đường | BONG:190.ha@-.35 =655@.45,.1*1.3^tinh | Tối về, cái vòng nhấp nháy đỏ. Đêm nay là đêm thứ bảy! Quá mười hai giờ là *không đổi lại được nữa*! Tớ gọi Tương. Không có tiếng trả lời. Bát cơm nguội. Tương đi đâu mất rồi! ~BAT-331@3:-5 ~BAT-160@8:-6 !!TƯƠNG ƠI!
+ can | BI.khoc.noi | {BI} Nó đi từ chiều! Nó nhìn thấy chị Cốm chạy ngang qua... *rồi nó đi theo*!
+ can | BO.ha.noi | {BO} Để bố đi tìm lối kia! Con đi lối này! *Nhớ mang ô!*
+BBC-057 trung! Đêm_đèn_đường | BONG:190.khoc.Hít_hà_ngửi@0 | Tương đang đeo mũi của tớ. *Mũi của tớ thì làm sao mà tìm được đường về?* Nhưng tớ có mũi của nó. Tớ quỳ xuống, tớ dí sát mặt đường. Khịt khịt. Có! Lối này! ~BAT-262@8:-4
+ can | BONG:190.ha.noi | "Tương đi qua cột điện này. Tương *dừng lại nhìn cái xe đạp*. Tương rẽ phải!"
+BBC-057 trung! Mưa_rào | BONG:190.ha@0 | *Rào!* Mưa. Mưa trút xuống. Mưa rửa sạch mặt đường, rửa trôi hết mùi. Cái mũi thính nhất thành phố, giờ chỉ ngửi thấy đúng một thứ: *nước*. ~BAT-314@.2:-3 !!RÀO!
+ can | BONG:190.ha.noi | "Tương ơi! *Tương ơi mày ở đâu!*"
+ can | BONG:190.khoc | Tớ đứng giữa ngã ba. Không còn mùi nào chỉ đường. Tớ chỉ còn mỗi cái miệng. *Lâu lắm rồi tớ chưa dùng nó để hỏi.* ~BAT-207@.3:-9
+BBC-057 trung Mưa_rào | BONG:190.meu.noi@-.35 N22.nghi@.4 | "Bác ơi! Bác có thấy con chó đốm nào, *mặt buồn buồn*, đi qua đây không ạ?" Bác bán phở nghĩ một lúc, bác chỉ sang bên kia đường: "Hỏi chị sửa xe ấy." ~BAT-222@.3:-10
+BBC-057 trung Mưa_rào | BONG:190.meu.noi@-.35 N40.vui@.4 | Chị sửa xe chỉ sang bác xe ôm. Bác xe ôm chỉ sang bà cụ. Tới ai tớ cũng hỏi. Mà hỏi một câu thì người ta *trả lời tới ba câu*. Ai cũng như đợi được hỏi lâu lắm rồi. ~BAT-222@.3:-10
+ can | N105.vui.noi | {CO} Chó đốm hả? Nó vừa ngó vào nồi chè của cô xong, *ngó xong nó thở dài*. Đi lối kia cháu ạ!
+ can | BONG:190.nguong.noi | "Dạ... tại *mũi nó đang là mũi của cháu* ạ."
+ can | N40.vui.noi | {ONG} Có! Nó đi lối kia! Mà cháu này, lâu lắm mới có người *hỏi đường tôi*. Tôi chở cháu đi! Không lấy tiền!
+ can | N132.vui.noi | {BA} Con chó ấy à? Nó ngồi với bà cả buổi chiều. Rồi nó đi về phía *nhà văn hóa*. Cháu... cháu ăn cơm chưa?
+ can | BONG:190.khoc.noi | "Cháu chưa ạ. Bà ơi, sáng nay... *sáng nay bà buồn chuyện gì thế ạ?*"
+BBC-057 trung Mưa_rào | N132.long@.0 | Bà cụ ngẩn ra. Rồi bà cười. Bà bảo: "Để tìm được chó đã. *Mai cháu sang, bà kể. Dài lắm.*" ~BAT-226@9:-8
+# giai 47
+BBC-170 trung Đêm_đèn_đường | %51.long@.45*1.8 COM.khoc@-.2 | Dưới mái hiên nhà văn hóa, Cốm ngồi co ro. Bên cạnh là Tương, ướt sũng, *gác cằm lên đúng đôi giày rách*. Nó không ngửi được Cốm buồn. Nó nhìn thấy. ~BAT-226@9:-8
+ can | COM.khoc.noi | {COM} Nó cứ ngồi đây từ chiều. *Tớ đuổi mấy lần nó không về.*
+BBC-170 trung Đêm_đèn_đường | BONG:190.khoc.noi@-.4 COM.meu@.35 | Tớ thở không ra hơi. Mũi tớ bảo: buồn, năm phần. Lo, ba phần. Tớ mặc kệ cái mũi. "Cốm ơi. Tớ ngửi thấy cậu buồn. *Nhưng tớ không biết vì sao. Cậu kể tớ nghe được không?*" ~BAT-207@.3:-9
+BBC-170 trung Đêm_đèn_đường | &234(0>1)@0,-.2 | Cốm kể. Kể chuyện mẹ. Kể chuyện đôi giày. Kể cả chuyện Cốm sợ tớ không chơi với Cốm nữa. Cứ mỗi câu Cốm kể, *mùi mưa lại nhạt đi một ít*. ~BAT-331@4:-7
+ can | COM.meu.noi | {COM} Tại dạo này... cứ hôm nào tớ buồn là *cậu rẽ sang ngõ khác*.
+ can | BONG:190.khoc | Tớ không ngờ Cốm biết. Hóa ra không cần mũi chó. *Người ta nhìn cái lưng mình là người ta biết.* ~BAT-207@.3:-9
+ can | BONG:190.khoc.noi | "Tớ đoán bừa. Tớ xin lỗi. *Tớ ngửi thấy mà tớ không hiểu gì hết.*"
+ can | COM.vui.noi | {COM} Lạ nhỉ. Nói ra... thì *nó nhẹ đi* thật.
+BBC-170 trung! Đêm_đèn_đường | %2.vui@.4*1.8 BONG:063.vui@-.3 =655@.95,.1*1.2^tinh | Mười một giờ năm mươi chín phút! Tớ tháo vòng, đeo lại vào cổ Tương. *Phụt!* Tớ sờ mũi. Khô. Nhỏ. Dở tệ. Tớ mừng quá, tớ ngửi thử một hơi: *chẳng thấy gì hết!* ~BAT-331@7:-3 !!PHỤT!
+ can | COM.vui.noi | {COM} Mũi cậu về rồi kìa! *Bé tí. Đẹp hơn hẳn.*
+ can | TEO.vui.noi | {TEO} Để tớ thử! *Tất tớ đây!* Thấy gì không?
+ can | BONG:063.vui.noi | "Không! *Tuyệt vời!*"
+# ket
+BBC-218 rong | N99.vui@.5 N132.vui@-.8 | Trạm đổi mũi đóng cửa sau đấy mấy hôm. Người ta mang trả mũi, đứng nói chuyện với nhau ở cửa trạm tới tối. Nói mãi không hết. *Bao nhiêu câu hỏi để dành cả tuần.* ~BAT-065@14:-7
+ can | N43.vui.noi | {TT} Chị ơi, *hôm nay chị thế nào ạ*?
+ can | N42.vui.noi | {CO} Ôi em ngồi xuống đây. *Chuyện là thế này.*
+BBC-057 trung | BONG.vui@-.35 COM.vui@.35 | Sáng Chủ nhật, tớ rủ Cốm đi dán lại đôi giày ở chỗ bác thợ đầu phố. Mất mười nghìn với nửa tiếng ngồi kể chuyện. Bác dán xong, bác bảo: "Đôi này còn *đi được tới lúc chân cháu lớn hơn nó*." ~BAT-222@.3:-9
+BBC-001 rong | COM.vui@-.6 BONG.vui@-.1 TEO.vui@.4 DUY.vui@.85 | Sáng thứ Hai, Tèo đi học bằng dép tổ ong. Duy cũng dép tổ ong. Tớ cũng thế. Cả lớp hai mươi tám đôi dép tổ ong, lẹp xẹp như đàn vịt. *Chẳng ai còn biết giày ai rách.* ~BAT-073@10:-7
+ can | THAY.vui.noi | {CT} Thầy cũng dép tổ ong đây. *Mà hai chiếc khác màu.*
+BBC-018 trung | DUY.vui.noi@-.35 %2.vui@.4*1.8 | Duy bảo: "Chó ngửi thấy mình căng thẳng, *nhưng nó đâu biết vì sao*. Nó chỉ tới ngồi cạnh thôi." Tớ nghĩ, thế là nó đã làm được một nửa rồi. Nửa còn lại là việc của mình. ~BAT-222@.3:-9
+ can | BONG.vui.noi | "Nửa còn lại là *hỏi*. Hiểu ai thì hỏi. Đừng đoán."
+BBC-004 trung | N20.vui@-.35 MIT.vui.noi@.35 | Mít tìm lại được cái kẹp tóc. Tớ đi tìm cùng, tìm bằng mắt, hai tiếng. Nó nằm trong túi áo Mít. Còn bác bảo vệ thì giờ sáng nào cũng có người hỏi: "*Bác ơi, chị ấy gọi về chưa?*" ~BAT-222@.3:-9
+BBC-198 trung | N132.vui.noi@-.35 BONG.vui@.35 | Tớ sang nhà bà cụ thật. Bà kể chuyện của bà. Dài lắm, từ hai giờ tới năm giờ. Tớ không ngửi thấy gì cả. Nhưng lúc về, tớ thề là *cả gian nhà có mùi bánh mì*. ~BAT-226@11:-8
+# lat
+BBC-015 trung | BO.vui.noi@-.4 ME.nghi@.05 %2.nghi@.6*1.7 | Tương lấy lại được mũi, nhưng nó vẫn giữ cái tật nhìn mặt người. Hôm qua mẹ hỏi: "Ai ăn vụng chả đấy?" Bố đáp: "Đâu, anh có ăn đâu." Tương khịt khịt. *Nó nhìn bố. Rồi nó nhìn mẹ.* ~BAT-262@11:-5
+ can | BO.ha.noi | {BO} Tương! Tao cho mày một nửa cơ mà! *Mày đứng về phe nào?*
+BBC-015 trung! | %2.vui@.45*1.8 ME.hao@-.2 | Tương nhìn mặt mẹ thêm một lúc nữa. Lông mày. Khóe miệng. Cái muôi trên tay. Rồi nó đứng dậy, *đi sang ngồi cạnh mẹ*. Tớ bảo rồi. Nó thông minh lắm. ~BAT-081@11:-3 !!GÂU!
+# chao
+BBC-018 trung | BONG.vui.noi@0 | [[ket:XEM TIẾP PHIM NÀY NHA!]] Bây giờ bạn thử quay sang hỏi một người: hôm nay thế nào? Rồi ngồi nghe nhé. Bông Đại Tỷ đây. *Khịt khịt... ơ, ai vừa cởi giày đấy?* ~BAT-219@.3:-6 +7s
