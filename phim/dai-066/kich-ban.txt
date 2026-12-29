@@ -1,0 +1,144 @@
+tap: 1066
+khung: ngang
+phim: 66
+ten: Mướp ứng cử tổ trưởng
+nhom: Hội thú cưng
+do: BONG=034
+bia: MƯỚP/LÀM SẾP
+bia_kieu: vat
+bia_lech: -.1
+bia_canh: 1
+bia_luc: .5
+tieude: Mèo Mướp Trúng Cử Tổ Trưởng Khu Phố | Phim Hoạt Hình 3D Bông Đại Tỷ
+mota: Ai có nhiều chữ ký nhất thì được làm tổ trưởng một tuần. Mèo Mướp giẫm vào hộp mực rồi đi dạo trên tập giấy chữ ký: ba trăm mười hai dấu chân. Khẩu hiệu của nó: Ngủ nhiều, lo ít. Phố bỗng hết cãi nhau, thành phố cử người tới học tập. Cho tới khi trợ lý Bông lỡ hứa mỗi nhà một con cá.
+tukhoa: mèo mướp, mèo làm sếp, bầu cử vui, tổ trưởng dân phố, hoạt hình mèo, phim hài gia đình, phim hoạt hình 3D, ngủ trưa
+ghim: Nếu mèo nhà bạn làm tổ trưởng, luật đầu tiên của nó sẽ là gì? 🐱🗳️
+# mo
+BBC-215 trung | %1@0*1.9^tinh =649@.95,-.1*1.2 =648@-1.05,-.3*1.6 | Đây là tổ trưởng mới của phố tớ. Tổ trưởng cao bốn mươi phân, nặng sáu cân, bốn chân. Sáng nay tổ trưởng họp với tôi... à với tớ, đúng *hai phút*. Rồi tổ trưởng liếm mông. ~BAT-080@1 ~BAT-227@4:-6
+ can | BONG.nguong | Xin nói rõ: mọi chuyện *hoàn toàn đúng quy trình*. Có bầu. Có đếm. Có đóng dấu. Chỉ có điều cái dấu... *hơi có lông*. ~BAT-233@7:-3
+BBC-023 rong | N172.vui.vay@0 BONG.vui@1.15 | Và chuyện lạ là: từ ngày mèo lên làm sếp, phố tớ... *tốt lên thật*. ~BAT-225@4:-5 !!THẬT ĐẤY!
+==! MƯỚP ỨNG CỬ TỔ TRƯỞNG
+# vd
+BBC-170 rong | N117.chan.Gọi_loa_tay@0 N22.vui@-.8,-.3 COM.vui@.7,-.3 | Chuyện bắt đầu hôm thứ Bảy. Bác tổ trưởng phố tớ bị *mất ngủ*. Mười hai năm nay rồi. Đêm nào hai giờ sáng cũng thấy bác xách đèn pin đi lòng vòng. ~BAT-010@.2:-9
+ can | N117.Ngái_ngủ.noi | {TT} Bà con ơi, tôi xin... *nghỉ một tuần*. Đúng một tuần thôi. Ai làm thay tôi thì làm.
+ trung | N117.chan.dua@-.35 =650@.45,.1*1.5^tinh | [[luat:Ai cũng được ứng cử/Nhiều chữ ký nhất thì thắng/Làm tổ trưởng đúng một tuần]] Luật đơn giản lắm. Ai muốn làm thì đi xin chữ ký. Tối Chủ nhật đếm. *Ai nhiều nhất, người ấy lên.*
+BBC-023 trung | TEO.hao.cat@-.4 =650@.4,.1*1.2 | Tèo ra ứng cử đầu tiên. Khẩu hiệu của Tèo: *bỏ hết bài tập về nhà*. Nó xin được bốn mươi chữ ký, toàn của học sinh lớp 7A. Trong đó có ba mươi chữ ký giống hệt nhau. ~BAT-191@8:-5
+BBC-025 trung | N21.hao.noi.gio@0 | {BH} Bầu cho chị đi em! Chị mà làm tổ trưởng, rau muống *cả phố ăn chịu*!
+BBC-019 trung | ONG.hao.Phát_biểu_trên_bục@-.2 BA.Ngủ_gật@.75 | Ông nội cũng ra. Khẩu hiệu của ông mở đầu bằng ba chữ *"Ngày xưa ấy..."* rồi dài thêm bốn trang. Tới lúc bà ký thì tờ giấy hết chỗ. ~BAT-191@5:-5
+BBC-030 trung | MIT.cuoi.gio.noi@0 | {MIT} Em hứa *ngày nào cũng là sinh nhật*! Ai cũng được thổi nến! Kể cả con kiến!
+ trung | MIT.hao@-.35 BONG.vui.Đếm_ngón_tay@.4 | Mít được mười hai chữ ký. Trong đó có mười chữ ký là *hình con thỏ*. Tớ vẫn tính. Thỏ vẽ rất có tâm.
+BBC-014 trung | BO.hao.gio@-.35 ME.nghi.hong@.4 | Bố tớ cũng định ứng cử. Mẹ hỏi: "Anh tính quản cả phố, thế sáng nay ai *quên khóa vòi nước*?" Bố rút lui vì lý do sức khỏe. ~BAT-034@8
+== BA TRĂM MƯỜI HAI CHỮ KÝ
+# vd 13
+BBC-016 trung | BONG.hao.viet@-.3 =650@.45,.2/.0*1.6 =568@1.1,.1*1 | Còn tớ là thư ký. Tớ giữ tập giấy chữ ký và hộp mực dấu. Tối Chủ nhật tớ trải hết giấy ra sàn cho khô mực. Rồi tớ đi *đánh răng*. ~BAT-161@3:-6
+ trung | %1@-.2*1.7^tinh =568@.45,.1*1.3 | Mèo Mướp đi ngang. Nó nhìn hộp mực. Hộp mực nhìn nó. Mèo thì có một nguyên tắc: *thấy cái gì phẳng thì phải bước vào*. ~BAT-034@7
+BBC-016 trung! | %1@0*1.7^tinh *114 | Bẹp. Bốn chân đỏ chót. Rồi nó đi dạo. Đi qua tờ này, vòng lại tờ kia. Nó ngồi xuống liếm chân. Nó đứng dậy *đi thêm vòng nữa cho đều màu*. ~BAT-031@.1 ~BAT-068@2:-5
+BBC-170 trung | N170.Mặt_nghiêm_kiểu_thủ_tục.Đếm_ngón_tay@.35 BONG.so@-.4 =650@0,.4*1 | Tám giờ sáng thứ Hai, bác chủ tịch phường xuống đếm phiếu. Tèo: bốn mươi. Cô bán rau: năm mươi hai. Và một ứng cử viên không tên: *ba trăm mười hai*. ~BAT-225@10:-3
+ can | N170.nghi.noi | {CT} Chữ ký rất rõ. Đều tay. Có *năm nét*. Xin hỏi, ai ký thế này?
+ trung | %1@0*1.9^tinh | Đúng lúc ấy, Mướp đi vào. Nó nhảy lên bàn. Nó đặt chân lên tờ giấy. *Khớp như in.* ~BAT-080@3 ~BAT-066@6
+ can | BONG.Đơ_cứng | Tớ chờ mọi người cười. Không ai cười. Bác chủ tịch lật luật ra đọc. Luật ghi: "*Ai cũng được ứng cử.*" Luật không định nghĩa chữ "ai".
+ trung | N170.Đóng_dấu.Mặt_nghiêm_kiểu_thủ_tục.noi@0 | {CT} Theo đúng quy định, ứng cử viên... *Meo*... trúng vào vòng tranh luận! ~BAT-233@6
+BBC-214 rong | %1@.45*1.6^tinh N117.Ngái_ngủ@-.45 N227.vui.Phát_biểu_trên_bục@0,-.5 N229@1.2,-.2 | Thế là có buổi tranh luận. Bên trái: bác tổ trưởng cũ, mười hai năm kinh nghiệm. Bên phải: mèo Mướp, *sáu cân*. ~BAT-218@.3:-7 ~BAT-072@7:-4
+ trung | N227.hao.Cầm_micro_kể_chuyện@0 | Người dẫn hỏi câu đầu: "Thưa hai ứng cử viên, phố ta hay *cãi nhau vì chỗ để xe*. Hai vị giải quyết thế nào?"
+ can | N117.roi.noi | {TT} Dạ... theo tôi thì phải họp. Họp xong lập ban. Ban họp tiếp. Tôi đã họp vụ này *bốn mươi lần* rồi ạ.
+ trung | %1@0*1.9^tinh =309@.65,.1/.0*1.3 | Tới lượt Mướp. Nó nhìn cái cốc nước trên bàn. Nó đặt một chân lên cốc. Cả hội trường nín thở. Rồi nó *đẩy cái cốc xuống đất*. Choang. ~BAT-120@10
+BBC-214 rong! | N229.cuoi@-.7 N172.cuoi.vo@.5 | Im lặng ba giây. Rồi một cụ già đứng bật dậy, run run: "*Đúng!* Cái gì chắn đường thì *gạt nó đi*! Mười hai năm nay mới có người nói thẳng!" ~BAT-066@.2 ~BAT-072@7 !!SÂU SẮC!
+ trung | DUY.long.noi@.35 BONG.Đơ_cứng@-.4 | {DUY} Tớ tính rồi. Đó là bài phát biểu *ngắn nhất* và *rõ nhất* trong lịch sử phường.
+ trung | N227.nghi.Cầm_micro_kể_chuyện@-.4 %1@.45*1.7^tinh =036@.8,.1*1.1 | Câu thứ hai: "Phố ta hay mất nước. Ngài có kế hoạch gì ạ?" Mướp cúi xuống bát, liếm *đúng ba cái*, rồi để dành phần còn lại. Cả hội trường ghi: *tiết kiệm*. ~BAT-191@10:-5
+ trung | N227.nghi@-.45 %1@.35*1.7^tinh =043@.0,.4/.0*1.6 | Câu cuối cùng, câu khó nhất. Người ta đặt trước mặt hai ứng cử viên một con cá khô: "Nếu có người *biếu quà*, hai vị có nhận không?"
+ trung! | %1@0*1.9^tinh =043@-.6,.4/.0*1.6 | Mướp ngửi con cá. Cả nghìn người nhổm dậy. Mướp... *quay mặt đi*! Các cụ hàng đầu rút khăn tay ra lau nước mắt. ~BAT-066@3 ~BAT-225@6
+ can | BONG.nguong.Thì_thầm | Chỉ có tớ biết. Trước đó mười phút, nó vừa ăn vụng *hai con* ở nhà. ~BAT-062@4:-5
+ trung | BI.hao.gio.noi@-.3 %1@.4*1.6^tinh | {BI} Em phiên dịch cho! Mướp bảo là: *ngủ nhiều, lo ít*! Với cả... *đói rồi*.
+BBC-170 rong! | N172.cuoi.nhao@-.6 %1@.4*1.6^tinh BONG.nguong@1 *36 | Ba trăm mười hai trên tổng số bốn trăm lẻ tám. Mèo Mướp chính thức làm tổ trưởng. Người ta tặng hoa. Nó *ăn hoa*. ~BAT-224@.2:-7 ~BAT-065@1 !!TRÚNG CỬ!
+== NGỦ NHIỀU, LO ÍT
+# vd 33
+BBC-168 trung | N170.hao.dua@.35 %1@-.4*1.6^tinh N171.vui.viet@1,-.3 | Lễ nhậm chức, bác chủ tịch gắn cho Mướp cái huy hiệu sáng choang. Mướp tát một phát, huy hiệu *bay qua cửa sổ*. Báo sáng hôm sau giật tít: "Không màng danh lợi." ~BAT-033@7 ~BAT-029@6.5
+BBC-215 trung | %1@-.35*1.7^tinh BONG.hao.viet@.45 | Tớ được bổ nhiệm làm *trợ lý tổ trưởng*. Việc của tớ là quan sát sếp, rồi viết thành văn bản. Ngày đầu tiên, sếp ngủ mười bốn tiếng. ~BAT-205@8:-8
+ trung | BONG.hao.Gọi_loa_tay@-.3 =653@.45,.1*1.4^tinh | Nên quyết định số một ra đời: *Từ mười hai giờ tới hai giờ chiều, cả phố ngủ trưa. Bắt buộc.* Có chuông hẳn hoi. ~BAT-249@6:-3
+BBC-023 rong | N22.Ngủ_gật@-.9 N21.Ngủ_gật@-.35,-.3 BO.Ngủ_gật@.2 N30.Ngủ_gật@.75,-.3 N117.Ngủ_gật@1.2 | Boong! Bác bán phở gục xuống quầy. Cô bán rau gục xuống rau. Chú giao hàng dựng xe, nằm luôn lên kiện hàng *dễ vỡ*. Cả phố ngáy một nhịp. ~BAT-261@3
+ can | BONG.long | Hai giờ, chuông kêu. Mọi người mở mắt. Và chuyện lạ xảy ra. Bác Ba nhìn sang bác Tư, người đã cãi nhau với bác suốt chín năm, nói: "*Ông ngủ ngon không?*" ~BAT-242@4:-6
+BBC-023 trung | N75.nguong@-.4 N76.nguong.gai@.4 | Bác Tư ngẩn ra: "Ngon. Mà này... mình đang *cãi nhau vụ gì* ấy nhỉ?" Hai bác nghĩ mãi không ra. Đành thôi, ra uống trà. ~BAT-034@7
+BBC-215 trung | %1@.0*1.8^tinh =651@.75,-.1*1.4 | Ngày thứ hai. Nhà tổ trưởng được tặng cái ghế da tám triệu. Tổ trưởng ngửi cái ghế, bỏ đi, rồi chui vào... *cái thùng các-tông đựng ghế*. ~BAT-080@9
+ trung | BONG.hao.viet@-.3 =651@.5,.0*1.4 | Quyết định số hai: *mỗi nhà một hộp các-tông*. Ai buồn, ai mệt, ai vừa bị sếp mắng thì chui vào ngồi năm phút. Không ai được hỏi gì.
+BBC-014 trung | BO.vui.Ngồi_bệt_ôm_gối@0 =467@.8,-.4*1.2 | Bố tớ chui thử. Năm phút sau bố thò đầu ra, mặt bừng sáng: "Em ơi! Trong này *không có điện thoại*!" Rồi bố thụt vào lại. ~BAT-023@3 ~BAT-024@7
+ trung | ME.vui@-.35 =651@.4,.0*1.5 | Mẹ bảo trẻ con. Chín giờ tối, tớ đi ngang bếp. Cái hộp các-tông của mẹ đang *ngáy khe khẽ*. ~BAT-205@4:-7
+BBC-015 trung | ME.gian.chi@.35 %1@-.4*1.6^tinh | Mà nói cho công bằng, ngoài phố nó là sếp, về nhà nó vẫn là mèo. Nó nhảy lên bàn ăn. Mẹ chỉ tay một cái. Tổ trưởng *leo xuống*. Quyền lực nào cũng có giới hạn. ~BAT-080@9
+BBC-030 rong | N117.vui.ngoi@-.9 N41.vui.ngoi@-.35,-.3 N47.vui.ngoi@.2 %1@.75*1.4^tinh | Quyết định số ba: *phơi nắng tập thể*. Chỗ nào có nắng thì cả phố khiêng ghế ra ngồi. Nắng dịch sang trái, cả phố dịch sang trái. Trông như một cái đồng hồ mặt trời, có biết nói chuyện. ~BAT-017@.3:-7
+BBC-001 trung | THAY.Ngủ_gật@.35 TEO.Che_miệng_cười.cuoi@-.4 | Trường tớ cũng ngủ trưa. Thầy Nghiêm ngủ rất nghiêm. Nhưng thầy hay *nói mơ*. Hôm qua thầy nói: "Tèo... mười điểm..." Tèo ghi âm lại, đem đi xin chữ ký phụ huynh. ~BAT-205@2:-6 ~BAT-073@10:-4
+BBC-168 trung | N169.vui.ngoi@-.35 N170.nghi@.4 | Ngày thứ ba, họp giao ban. Mướp nằm lên tập báo cáo dày bốn trăm trang. Nằm đúng giữa, không nhúc nhích. *Không ai đọc được, nên không ai phải đọc.* Họp xong trong bảy phút. ~BAT-219@.3:-9
+ can | N170.long.noi | {CT} Ba mươi năm công tác, hôm nay tôi được *về nhà ăn cơm trưa* với vợ. Vợ tôi còn tưởng tôi bị đuổi việc.
+BBC-117 trung | N115.vui@-.35 %1@.5*1.5^tinh | Tổ trưởng Mướp cũng tiếp dân. Dân thì toàn mèo. Đêm nào hội mèo hẻm cũng tới, ngồi thành vòng tròn, không ai nói gì. *Cuộc họp nào cũng thành công tốt đẹp.* ~BAT-172@.4:-6
+BBC-023 trung | N171.vui.Cầm_micro_kể_chuyện@0 | Ngày thứ tư, báo đăng: phố Bông không có vụ cãi nhau nào trong *bảy mươi hai tiếng*. Kỷ lục cũ là bốn mươi phút. Hồi đó là do mất tiếng loa. ~BAT-073@8:-5
+# rac
+BBC-018 trung | %2@0*1.8^kinh^tinh =654@.95,-.2*1.5 | Nhưng không phải ai cũng vui. Chó Tương nhà tớ, bạn thân kiêm đối thủ của Mướp, lập hẳn *phe đối lập*. Áp phích ghi: *GÂU! THỨC DẬY ĐI!* ~BAT-081@7
+ trung | TEO.hao.chay@-.4 %2@.35*1.6^tinh | Tèo thất cử nên theo phe Tương. Chương trình hành động: sáng dậy lúc năm giờ, chạy bốn vòng phố, *thấy ai lạ thì sủa*. Hôm đầu có hai người theo. Người thứ hai là bác giao báo, bác ấy *bị đuổi*. ~BAT-081@6 ~BAT-070@8
+BBC-018 trung | %2@0*1.8^kinh^tinh^xoay=2.4 | Tương còn trình bày cả *chiến lược dài hạn*. Nó đuổi theo cái đuôi của nó, vòng thứ nhất, vòng thứ hai, tới vòng ba mươi thì ngã lăn ra. Tèo ghi: kế hoạch có tính... *tuần hoàn*. ~BAT-030@1 ~BAT-030@2.2 ~BAT-031@8
+== ĐOÀN HỌC TẬP
+# rac 34
+BBC-168 rong | N228@-.1 N170.hao.gio@.95 %1@-1.15*1.4^tinh | Ngày thứ năm, thành phố cử hẳn một đoàn tới *học tập mô hình*. Bốn cán bộ, bốn quyển sổ, tám cái bút. Họ xin tổ trưởng cho biết bí quyết. ~BAT-217@.3:-8
+ trung | %1@0*1.9^tinh N228@.9,-.6 | Mướp nhìn đoàn cán bộ. Nó ngáp. Một cái ngáp thật to, thật tròn, *thấy cả cái răng khểnh*. Bốn cây bút ghi lia lịa: "Ngáp. Có. Răng." ~BAT-191@8:-4
+BBC-179 rong | N181.Ngủ_gật@0 N170.Ngủ_gật@.6,-.2 N171.Ngủ_gật@-.6,-.2 | Hôm sau, hội đồng thành phố áp dụng luôn. Kỳ họp năm nay chất lượng hẳn. Vì *cả hội đồng cùng ngủ một lúc*, chứ không ngủ rải rác như mọi năm. ~BAT-261@.4:-4
+BBC-071 trung | N228.hao@0 =105@1.2,-.3*1.2 | Bản báo cáo học tập dày tám mươi trang, có biểu đồ hình cá. Trang cuối cùng, mục kết luận, chỉ có ba chữ: *Cần thêm mèo.* ~BAT-179@4:-4
+BBC-023 trung | N30.roi@-.35 =651@.4,.0*1.5 =651@.85,-.3*1.8 | Giá thùng các-tông tăng gấp mười. Có người mua cái tủ lạnh mới, *vứt tủ lạnh đi*, giữ lại cái thùng. ~BAT-034@7
+BBC-215 trung | BONG.Đắc_ý_nhếch_mép.cat@-.3 =648@.6,-.1*1.5 | Người ta bắt đầu bắt tay cả tớ. Người ta gọi tớ là *"chị trợ lý"*. Có người gửi biếu tớ cái bút có đèn. Tớ thích cái bút có đèn. Và tớ thích... *được bắt tay*.
+ can | BONG.meu.nghieng | Mà hai hôm nữa là hết nhiệm kỳ. Hết tuần, Mướp lại là mèo. *Còn tớ lại là đứa rửa bát.*
+# nghi
+BBC-215 trung | BONG.Mắt_đảo_tìm_cớ@-.3 %1@.45*1.6^tinh | Muốn làm tiếp thì phải bầu lại. Muốn chắc thắng thì phải... *hứa*. Tớ hỏi sếp: "Sếp ơi, hứa mỗi nhà một con cá nhé?" Mướp đang ngủ, tai nó giật giật. *Tớ coi như là đồng ý.* ~BAT-057@5
+BBC-023 rong! | BONG.hao.Gọi_loa_tay@0 N172.cuoi.nhao@-.95,-.4 COM.cuoi.nhao@.9 | "Bà con ơi! Bầu cho Mướp thêm một tuần! *Mỗi nhà một con cá!* Cá to! Cá tươi! Miễn phí!" Cả phố reo lên như hội. ~BAT-224@.2:-6 ~BAT-065@7 !!MỖI NHÀ MỘT CÁ!
+ trung | DUY.nghi.noi@.35 BONG.hao@-.4 | {DUY} Cậu tính chưa? Phố mình *bốn trăm hộ*. Bốn trăm con cá. Tiền ở đâu?
+ can | BONG.nguong | Tớ bảo: "Thì... ở trong sổ ấy." Tớ nói rất tự tin. *Vì tớ chưa mở sổ ra bao giờ.*
+ trung | N47.vui.gio@.4 BONG.hao.gat@-.4 | Người ta xúm lại hỏi thêm. Cá to cỡ nào? "Bằng *cánh tay* này ạ!" Nhà ăn chay thì sao? "Thì cá... *bằng đậu phụ* ạ!" Miệng tớ nó cứ tự chạy, tớ chỉ đi theo sau.
+== BỐN TRĂM CON CÁ
+# rac 14
+BBC-216 rong | BONG.hao@-.35 N21.cuoi@.3 =043@1,.0/.4*2 | Sáng sớm tớ ra chợ cá, ký sổ nợ lia lịa. Hết sạp thứ nhất. Hết sạp thứ hai. Tới trưa, cả chợ *không còn một cái vây*. Mèo toàn thành phố đứng nhìn tớ, mắt long lanh. ~BAT-104@.2:-6
+BBC-023 trung | BONG.roi.Gánh_quang_gánh@0 N229@1.1,-.4 | Tớ gánh cá đi phát từng nhà. Sau lưng tớ là *một trăm con mèo*, đi hàng đôi, rất trật tự. Cứ tớ đặt con cá xuống cửa nào thì con cá ở đó... tự đi mất. ~BAT-172@4:-5
+BBC-215 trung! | BONG.ha.giat@-.35 =652@.45,.1*1.6^tinh | Tối về, tớ mở sổ ngân sách của phố. Trang đầu ghi: quỹ còn *không đồng, và một sợi len*. Trang sau ghi: nợ tiền cá, *hai mươi triệu*. Chữ của tớ. ~BAT-058@6 ~BAT-034@9
+ can | BONG.so | Tớ lật tiếp, hy vọng còn trang nào có tiền. Còn đúng một *con bướm ép khô*. ~BAT-179@3
+BBC-012 trung | DUY.suy.noi.Đếm_ngón_tay@.35 BONG.khoc@-.4 | {DUY} Để tớ tính nhé. Một lần rửa bát mẹ cậu trả năm nghìn. Vậy cậu chỉ cần rửa bát *mười một năm*. Không nghỉ Tết.
+ trung | BONG.khoc.keo@-.4 N21.gian.lac@.4 | Tớ chạy ra chợ xin trả lại cá. Cô bán cá hỏi cá đâu. Tớ quay lại nhìn. Sau lưng tớ, một trăm con mèo đang *xỉa răng*. ~BAT-172@6:-5 ~BAT-073@8:-6
+# nguy
+BBC-023 rong Mưa_rào | N21.gian.hong@-.8 N22.nghi@-.2,-.3 N75.gian@.35 N76.gian@.85,-.2 | Đúng đêm đó, trời mưa to. Mà lạ lắm. Đèn đường ngõ ba tắt. Đèn ngõ năm tắt. Rác chất đầy miệng cống. *Nước bắt đầu dâng lên.* ~BAT-116@.2 ~BAT-196@8:-4
+BBC-117 Mưa_rào trung | N76.ha@-.35 =651@.35,.1*1.4 | Bốn trăm cái hộp các-tông để ngoài hiên, ngấm nước, *nhũn ra như bánh đa*. Hộp của Mít trôi mất, bên trong còn nguyên con gấu bông đang ngủ trưa. ~BAT-196@.4:-7
+ trung | COM.so.Lội_nước@-.35 MIT.so.Lội_nước@.35 | Mọi năm mưa còn to hơn, có bao giờ phố ngập đâu. Đèn hỏng thì sáng ra đã thấy lành. Rác đầy thì sáng ra đã thấy sạch. Ai cũng tưởng... *phố nó tự như thế*.
+ can | BONG.Đơ_cứng | Hai giờ sáng. Tớ nhìn ra ngõ. Bình thường giờ này có *một cái đèn pin* đi lòng vòng ngoài kia. Hôm nay không có. ~BAT-066@6
+BBC-170 toi=.3 trung | BONG.so.Mở_cửa_nhìn_trộm@0 | Tớ chạy sang nhà bác tổ trưởng cũ. Cửa khép hờ. Trong nhà, bác đang ngủ. Ngủ thật say. *Lần đầu tiên sau mười hai năm.* ~BAT-205@4:-5
+ trung | BONG.nghi@-.4 =142@.35,.2*1.6 | Trên bàn có quyển sổ tay, mép giấy quăn hết cả. Tớ định không đọc. Rồi tớ đọc. ~BAT-179@4
+# buon
+ trung | BONG.Đọc_thư_run_tay@0 | "Một giờ sáng: thay bóng đèn ngõ ba. Hai giờ: thông cống nhà cô Tư, *đừng để cô biết, cô ngại*. Ba giờ: đỡ con mèo Mướp xuống khỏi cây. *Lần thứ mười chín.*" ~BAT-044@.4:-6
+ can | BONG.Rưng_rưng_cố_nén | Bác đâu có mất ngủ. *Bác thức.* Mười hai năm, đêm nào bác cũng đi một vòng, làm nốt những việc mà ban ngày cả phố cãi nhau xem *ai phải làm*. ~BAT-207@3:-4
+ can | BONG.Hối_lỗi_cụp_mắt | Còn tớ. Tớ đi khắp phố hứa cá. Mà không hỏi lấy một câu: *bóng đèn này, ai thay?*
+BBC-170 toi=.3 trung | BONG.meu@-.35 %1@.4*1.6^tinh | Tớ quay ra. Mướp ngồi ở bậc cửa, ướt như cái giẻ. Lần đầu tiên từ khi nhậm chức, sếp *không ngủ*. Nó nhìn vào nhà bác tổ trưởng. Rồi nó nhìn tớ. ~BAT-080@10:-3
+== AI VUI THÌ GÓP
+# nghi 42
+BBC-023 Mưa_rào trung! | %1@0*1.8^tinh | Rồi Mướp làm một việc chưa từng có trong lịch sử loài mèo. Nó *đi ra ngoài mưa*. Nó ngồi xuống giữa ngõ, ngửa cổ lên, và kêu. ~BAT-116@.2:-5 ~BAT-172@8
+ rong | N22.Ngái_ngủ@-.85 N21.Ngái_ngủ@-.35,-.3 N75.Ngái_ngủ@.2 N76.Ngái_ngủ@.7,-.3 BO.Ngái_ngủ@1.15 | Tiếng meo dài *hai phút rưỡi*. Đèn các nhà bật lên từng cái, từng cái. Cả phố thò đầu ra, tóc tai dựng ngược. Bốn trăm hộ, đủ cả. ~BAT-260@.3 ~BAT-091@6:-6
+ can | BONG.Rưng_rưng_cố_nén | Tớ đứng dưới mưa, và tớ nói hết. Rằng không có tiền mua cá. Rằng tớ hứa bừa. Rằng bác tổ trưởng *không mất ngủ*. Tớ đọc quyển sổ. Đọc từng dòng.
+ trung | N75.Hối_lỗi_cụp_mắt@-.4 N76.Hối_lỗi_cụp_mắt@.4 | Không ai nói gì. Chỉ nghe tiếng mưa. Rồi bác Ba quay sang bác Tư: "Cái cống trước nhà ông... tôi cứ tưởng *ông thông*." Bác Tư nói: "Tôi cứ tưởng *ông*."
+# giai
+BBC-023 Mưa_rào trung! | N22.hao.keo@-.4 N30.hao.day@.4 | Bác bán phở xắn tay áo: "Thôi. Cống này *tôi thích thông*." Chú giao hàng bảo: "Rác để em, em *khỏe chân*." Không ai phân công. Không ai lập ban. ~BAT-077@8:-9
+ trung | N51.vui.Trèo_thang_dựng@-.3 BO.vui.gio@.5 | Chú thợ điện trèo lên thay bóng đèn. Bố tớ soi đèn pin cho chú, soi *đúng vào mắt chú*. Nhưng mà nhiệt tình. ~BAT-048@4 ~BAT-254@6
+BBC-023 Mưa_rào trung | BA.vui.dua@.35 ONG.vui.Quét_nhà@-.4 =111@0,.45*1.2 | Bà nội bắc nồi chè ra đầu ngõ. Ông nội vừa quét vừa kể "ngày xưa ấy". Đêm nay thì ai cũng nghe, vì *ngày xưa ấy cả phố cũng cùng thông cống*. ~BAT-079@5:-5
+ trung | THAY.hao.viet@-.35 DUY.vui.gio@.4 | Thầy Nghiêm nhặt hộ gấu bông cho Mít, rồi ngồi kẻ một cái bảng. Kẻ rất thẳng, giữa trời mưa. Thầy ghi trên đầu bảng: *Ai vui việc gì, ghi tên vào việc ấy.* ~BAT-191@6:-4
+ trung | COM.vui.Quét_nhà@-.4 TEO.vui.Quét_nhà@.35 %2@1.1,-.1*1.3 | Tèo bỏ phe đối lập, quét lá với Cốm. Chó Tương thì chạy bốn vòng phố, thấy chỗ nào nước đọng là *đứng đó sủa*. Hóa ra khẩu hiệu của nó cũng có ích. ~BAT-081@7 ~BAT-081@8.3
+BBC-023 rong Nắng_vàng_sau_mưa | N172.cuoi.vay@-.3 BONG.cuoi@.95 | Bốn giờ sáng, phố sạch bong. Nước rút hết. Cả phố ngồi bệt ngoài ngõ, ướt nhẹp, *cười như trẻ con*. Lâu lắm rồi mới có ngày tất cả cùng thức mà không ai cãi ai. ~BAT-226@1 ~BAT-196@4:-7
+BBC-216 trung | N21.vui.noi@.35 BONG.nguong@-.4 | {BH} Tiền cá hả? Thôi, mỗi nhà *trả lại một nửa con*. Còn nửa kia thì... tối nay nấu nồi lẩu to, cả phố ăn chung!
+BBC-170 rong Hoàng_hôn_cam | N22.vui@-.9 COM.cuoi@-.4,-.3 BONG.cuoi@.1 N75.cuoi@.55,-.3 N229@1.15 =072@.1,.45*1.8 | Nồi lẩu cá to nhất lịch sử phố. Hội mèo ngồi hẳn một mâm riêng, có *khăn trải bàn*. ~BAT-298@.3:-6 ~BAT-079@4:-4
+BBC-170 trung | N117.ha@.35 BONG.vui@-.35 | Bác tổ trưởng ngủ dậy, dụi mắt, ra tới sân thì khựng lại. Đèn sáng. Cống sạch. Trên tường dán một tờ giấy: *lịch trực đêm*. Mỗi đêm một nhà. Đủ bốn trăm cái tên. ~BAT-066@7
+ can | N117.khoc.noi | {TT} Thế... thế còn tôi thì *làm gì*?
+ trung | %1@-.3*1.7^tinh N117.Xúc_động_mím_môi@.4 =651@.0,.5*.9 | Mướp đi tới, kéo cái hộp các-tông ra trước mặt bác. Nó lấy đầu *đẩy bác vào hộp*. ~BAT-059@4 ~BAT-080@7
+# ket
+BBC-214 trung | N170.vui.Bỏ_phiếu_vào_hòm@-.3 %1@.45*1.6^tinh | Chủ nhật, bầu lại. Cả phố bầu cho Mướp. Riêng Mướp bầu cho người khác. Lá phiếu của nó có một dấu chân, in đúng vào ô: *bác tổ trưởng*. ~BAT-243@.4:-6
+ trung | TEO.nguong.noi@-.35 DUY.nghi@.4 | {TEO} Tớ được hẳn *một phiếu* nhé! Có người âm thầm ủng hộ tớ!
+ can | DUY.thuong.noi | {DUY} Nét chữ *của cậu*, Tèo ạ.
+BBC-215 trung | N117.vui.noi@0 =653@.8,-.2*1.2 | {TT} Tôi nhận lời! Nhưng giữ nguyên giờ ngủ trưa! Giữ nguyên cái hộp! Còn họp thì... *không quá một ấm trà*!
+BBC-018 trung | %2@0*1.8^kinh^tinh BI.cuoi.vo@.75 | Còn Tương được phong làm *phó tổ trưởng phụ trách sủa*. Nó làm việc rất có trách nhiệm. Từ hôm nhận chức, nó sủa có giờ giấc, và chỉ sủa *khi thật sự cần*. ~BAT-081@9
+BBC-023 trung | N75.cuoi@-.4 N76.cuoi@.4 | Phố tớ bây giờ có một câu, treo ngay đầu ngõ, dưới bức ảnh Mướp đang ngủ: *Nghỉ đúng lúc cũng là làm việc.* Bên dưới, ai đó viết thêm: "Nhưng nhớ xem bóng đèn trước đã."
+BBC-117 trung | BO.roi.gai@-.4 N117.Ngái_ngủ.chi@.4 | Đêm trực đầu tiên là nhà tớ. Bố xung phong. Bố cầm đèn pin đi một vòng và *lạc luôn* trong chính cái ngõ bố ở mười lăm năm. Bác tổ trưởng phải dậy dắt bố về. ~BAT-103@.3:-8
+BBC-170 toi=.25 rong | N22.vui.Đi_rón_rén@-.7 COM.vui.Đi_rón_rén@-.1,-.3 TEO.vui.Đi_rón_rén@.45 %2@1.05*1.3^tinh | Từ đêm thứ hai, bác ngủ thẳng giấc. Ai đi qua cửa nhà bác cũng *đi nhón chân*. Kể cả chó Tương. Nó nhón bằng cả bốn chân, trông rất khổ sở. ~BAT-068@3:-9
+BBC-016 trung | BONG.vui.Ôm_mèo@0 | Còn tớ, tớ quay lại rửa bát. Tớ có viết tên tớ vào lịch trực. Đêm thứ Năm. Tớ với Mướp, *một cái đèn pin*, đi lòng vòng. ~BAT-103@4:-8
+ can | BONG.cuoi | Cái bút có đèn người ta tặng, tớ buộc vào quyển sổ trực. Để ai mở sổ lúc hai giờ sáng *còn nhìn thấy chữ*.
+# lat
+BBC-215 trung | N228.hao@.3 %1@-.6*1.6^tinh | Sáng thứ Hai, đoàn cán bộ thành phố quay lại, trịnh trọng trao cho Mướp một phong bì có dấu đỏ. Mời *ngài Mướp* ra ứng cử... *thị trưởng*. ~BAT-227@8:-4
+ trung | %1@0*1.9^tinh =012@.6,.2*1.2 | Mướp ngửi phong bì. Nó suy nghĩ rất lâu. Rồi nó *ngồi lên*. ~BAT-080@6 ~BAT-044@7
+# chao
+BBC-016 trung | BONG.cuoi.vay | [[ket:XEM TIẾP PHIM NÀY NHA!]] Phố bạn có ai vẫn lặng lẽ làm hộ mọi người không? Hôm nay thử *hỏi thăm giấc ngủ* của người ấy nhé. Đăng ký kênh để Mướp có thêm một chữ ký. Bông chào bạn! +7s
