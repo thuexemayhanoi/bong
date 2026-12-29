@@ -1,0 +1,183 @@
+tap: 1087
+khung: ngang
+phim: 87
+ten: Nếu tiếng nói đi chậm như người đi bộ
+nhom: Nếu thì
+do: BONG=166
+bia: LỜI NÓI/ĐI BỘ!
+bia_kieu: vat
+bia_lech: -.2
+bia_gan: 1.1,.6,.6
+bia_canh: 2
+bia_luc: .6
+tieude: Nếu Tiếng Nói Đi Chậm Như Người Đi Bộ? | Phim Hoạt Hình 3D Bông Đại Tỷ
+mota: Mẹ gọi "ăn cơm" lúc sáu giờ, sáu giờ mười lăm Bông mới nghe thấy. Trống trường tới muộn, còi cứu thương chạy sau xe, lời chúc Tết tới tháng Ba. Rồi Bông lỡ hét một câu thật nặng với Cốm, và câu ấy đang đi bộ tới nhà bạn. Bông có hai mươi phút để đuổi kịp nó. Số liệu: tốc độ âm thanh trong không khí khoảng 343 m/s ở 20 độ C (HyperPhysics, Georgia State University).
+tukhoa: tốc độ âm thanh, tiếng nói, nếu thì, xin lỗi, tình bạn, khoa học vui, hài hước, phim hoạt hình 3D, viễn tưởng
+ghim: Có câu nào bạn muốn nói sớm hơn với ai đó không? Viết ở đây đi, nó tới nhanh lắm 💬
+# mo
+BBC-030 trung | BONG:063.vui.Thả_diều@-.2 | Sáu giờ mười lăm chiều. Tớ đang chơi ở công viên, cách nhà hơn một cây số. Đang vui thì có *một người lạ* chạy tới. Mặt đỏ gay, thở hồng hộc. ~BAT-222@.3:-8 ~BAT-302@8:-4
+BBC-030 trung! | BONG:063.ha.giat@-.45 N291.vui@.4 | Không phải người. Là một câu. Câu ấy có hai chân, đi đôi giày vàng, chống tay xuống gối. Nó hít một hơi, rồi nó mở miệng. ~BAT-302@.3:-3 !!ĂN CƠM!
+ can | N291.vui.noi | {ME} *BÔNG ƠI! VỀ ĂN CƠM!*
+ can | BONG:063.ha.noi | "Giọng mẹ tớ! ... Ơ, thế mẹ gọi *lúc mấy giờ* đấy?"
+ can | N291.nguong.noi | {ME} Dạ... sáu giờ đúng. Em *đi bộ* tới đây mà chị.
+ can | BONG:063.ha.noi | "Thế mười lăm phút rồi! *Sao cậu không chạy?*"
+ can | N291.meu.noi | {ME} Em là lời nói mà chị. *Em có phải vận động viên đâu.*
+BBC-014 trung | ME.gian.noi@-.3 BONG:063.nguong@.45 | Tớ chạy về tới nhà. Cơm nguội. Canh nguội. Mẹ thì *đang rất nóng*. "Mẹ gọi con từ NỬA TIẾNG trước!" ~BAT-064@8:-6
+ can | BONG:063.nguong.noi | "Dạ con về ngay lúc con nghe thấy mà! *Tại câu của mẹ nó đi bộ!*"
+==! NẾU TIẾNG NÓI ĐI CHẬM NHƯ NGƯỜI ĐI BỘ
+# vd
+BBC-275 trung | BONG.vui.noi@-.3 | [[tuong:Nếu tiếng nói chỉ đi nhanh bằng người đi bộ]] Ngoài đời, tiếng nói chạy nhanh khủng khiếp. Bạn vừa mở mồm, người ta đã nghe xong rồi. [[so:343 mét mỗi giây/Tốc độ tiếng nói thật, ở 20 độ C/Nguồn: HyperPhysics, Georgia State University]] Ba trăm bốn mươi ba mét, *trong một giây*! ~BAT-087@.4:-7
+BBC-275 trung | N291.vui@-.5 N293.vui@.5 | [[luat:Tiếng nói ra là phải đi bộ/Mỗi giây được một mét rưỡi/Đã nói ra thì phải có người nghe]] Còn hôm nay, mỗi câu nói mọc ra hai cái chân. Một giây, được một mét rưỡi. Và *câu nào cũng phải đi tới nơi*. ~BAT-087@.4:-7 ~BAT-302@12:-5
+== NÓI BÂY GIỜ, LÁT NỮA NGHE
+# rac 36
+BBC-014 trung | &273(0>1)@0,-.2 | Bữa cơm hôm ấy lạ lắm. Bàn ăn dài bốn mét rưỡi. Tớ nói: "Bố ơi, đưa con chai nước mắm." Rồi cả nhà ngồi chờ. *Ba giây sau*, bố mới "hả?". ~BAT-302@6:-5
+ can | BO.nghi.noi | {BO} Hả? ... Nước mắm à? ... Mặn lắm đấy con.
+ can | BONG.gian.noi | "Con xin *chai* nước mắm chứ con có *khen* đâu!" ... Thôi. Ba giây nữa bố mới nghe.
+BBC-014 trung | BO.vui.noi@-.35 ME.nghi@.4 | Bố kể chuyện cười. Kể xong, cả nhà im phăng phắc. Bố buồn quá, bỏ ra ngoài sân hóng gió. Bố vừa đi khuất thì *cả nhà cười ầm lên*. ~BAT-073@13:-4
+ can | ME.cuoi.noi | {ME} Ôi trời ơi, con vịt! *Hóa ra là con vịt!* ... Ơ, bố mày đâu?
+BBC-018 trung | BO.khoc.Ngồi_bệt_ôm_gối@-.1 | Bố ngồi ngoài hiên, tưởng mình hết duyên. Một lát sau, tiếng cười mới lò dò ra tới nơi, vỗ vai bố: "*Hay lắm anh ơi.*" ~BAT-302@7:-5
+BBC-001 trung | THAY.vui.noi@-.3 TEO.nghi@.5 | Ở lớp mới khổ. Tèo ngồi bàn cuối, cách bảng tám mét. Thầy hỏi: "Hai cộng hai bằng mấy?" Không thấy trả lời. Thầy hỏi câu khác: "Con gì kêu *cục tác*?" ~BAT-160@8:-7
+ can | TEO.vui.noi | {TEO} Dạ thưa thầy, *bốn* ạ!
+ can | THAY.meu.noi | {CT} Tèo ơi là Tèo! Thế đỉnh núi cao nhất nước ta *tên là gì*?
+ can | TEO.vui.noi | {TEO} Dạ thưa thầy, *con gà mái* ạ!
+ can | THAY.nghi.noi | {CT} Khoan. Em ấy trả lời *đúng hết*. Chỉ là đúng *câu hôm trước*.
+BBC-004 trung | N20.vui@-.35 =189@.45,.0*1.2 | Rồi tới cái trống trường. Tùng tùng tùng! Lớp một ở ngay cạnh trống thì vào học. Lớp năm ở cuối sân thì vẫn đá cầu. *Một phút hai mươi giây nữa tiếng trống mới tới nơi*. ~BAT-098@4:-3 ~BAT-303@14:-4
+BBC-004 trung | DUY.nghi.noi@-.35 COM.vui@.35 | Duy đo sân rồi. Một trăm hai mươi mét. "Vào học thì muộn tám mươi giây." Cốm bảo thế thì ra chơi cũng muộn tám mươi giây. *Cả lớp năm khóc.* ~BAT-064@13:-6
+ can | N20.meu.noi | {TT} Hay là bác *đánh trống từ hôm qua* cho kịp nhỉ?
+BBC-107 trung | N27.gian@-.9 TEO.ha@-.2 BI.vui@.5 =046@1.1,-.1*1.2 | Đá bóng thì loạn. Trọng tài thổi còi việt vị. Tiếng còi đi bộ qua sân mất nửa phút. Trong nửa phút ấy, *Bi đã ghi ba bàn*, ăn mừng, và thay áo. ~BAT-058@4:-4 ~BAT-072@12:-5
+ can | BI.vui.noi | {BI} Tòe... *còi đấy à*? Còi của bàn nào đấy ạ?
+ can | N27.gian.noi | {TT} Của bàn *thứ nhất*! Từ giờ tôi thổi còi *trước khi* các cháu phạm lỗi!
+BBC-023 trung Đêm_đèn_đường | N75.vui.noi@-.2 | Bác Ba hát karaoke tới mười giờ thì tắt loa. Bác văn minh lắm. Nhưng nhà bác Tư ở cách đó chín trăm mét. Mười giờ mười, *nhà bác Tư mới bắt đầu nghe*. ~BAT-230@15:-7
+ can | N76.gian.noi | {TT} Đêm hôm rồi mà còn hát! *Mà hát sai cả nhạc!*
+ can | N75.Ngái_ngủ.noi | {TT} Ơ hay, tôi *ngủ từ nãy* rồi mà bác.
+ can | N76.gian.noi | {TT} Thế tôi cãi nhau với *ai* đây hả?
+BBC-170 trung | DUY.vui.noi@-.35 BONG.nghi@.35 | Bạn hỏi: sao không gọi điện thoại? Duy giải thích rồi. Điện chạy trong dây thì vẫn nhanh. Chỉ có đoạn từ cái loa vào lỗ tai là đi bộ, mà đoạn ấy *có hai xăng ti mét*. ~BAT-049@.4:-6
+ can | BONG.meu.noi | "Nhưng mà trẻ con tụi tớ *làm gì có điện thoại*!"
+BBC-057 trung | N47.vui@-.35 N42.vui@.4 | Kinh nhất là nói xấu. Bà bán cá vừa chê sau lưng chị văn phòng: "Áo gì mà như cái rèm." Rồi bà đi nhanh hơn câu nói, tới nơi, *cười rất tươi*. ~BAT-219@.3:-8
+ can | N47.cuoi.noi | {BA} Ôi em! *Áo em đẹp thế!*
+ can | N42.meu | Đúng lúc ấy, câu kia đi tới, thở phì phò, ghé vào tai chị: "*Áo gì mà như cái rèm!*" Hai người đứng nhìn nhau rất lâu. ~BAT-302@.3:-4 ~BAT-207@7:-9
+ can | N47.nguong.noi | {BA} Rèm... *rèm đẹp* mà em. Rèm nhà vua ấy.
+# rac 41
+== CẢ PHỐ LỆCH GIỜ
+BBC-129 trung | =767@.3,.0*1.5 N40.nghi@-.7 | Xe cứu thương chạy vèo qua. Không có tiếng gì. Mọi người còn chưa kịp tránh. Mười phút sau, tiếng còi mới lạch bạch đi tới: "Ò e! Ò e! *Cho em hỏi xe em đâu ạ?*" ~BAT-034@.3:-6 ~BAT-302@8:-4
+ can | N40.vui.noi | {TT} Nó đi hướng kia! *Chạy nhanh lên cháu!*
+ can | N51.nghi | Từ hôm đó, xe cứu thương thổi còi trước *mười phút*, rồi mới nổ máy. Bà con tránh đường xong, ngồi uống nước, đợi xe. ~BAT-222@.3:-8
+BBC-126 trung | N43.ha@.0 | Hôm ấy trên xe có một cô sắp sinh em bé. Em bé chào đời, khóc oe một tiếng. Bố em đứng đợi ở cuối hành lang, ba mươi mét. *Hai mươi giây sau*, chú ấy mới được làm bố. ~BAT-331@16:-5
+ can | N43.khoc.noi | {DUY} Oe... nó kêu oe kìa! *Con tôi kêu oe kìa!*
+ can | N43.khoc.noi | {DUY} Bố đây con ơi! ... Thôi chết. *Hai mươi giây nữa nó mới biết bố nó là ai.*
+BBC-276 trung | N295.vui@0 | Nhà hát mở hòa nhạc. Chú nhạc trưởng vẫy đũa. Tiếng vĩ cầm tới trước, tiếng kèn tới sau, tiếng trống thì *đi lạc vào nhà vệ sinh*. ~BAT-304@3:-4
+ can | N295.nguong.noi | {TT} Chúng tôi chơi *bản thứ hai* rồi. Bà con đang nghe *bản hôm qua*.
+ can | N50.vui.noi | {MIT} Tuyệt vời! Tôi mua vé hôm nay, *được nghe cả hôm qua*!
+BBC-023 trung | =226@.0,.6*1.3^tinh N117.vui@-.5 | Loa phường báo: "Năm phút nữa mất điện, bà con chuẩn bị nến." Câu ấy đi hết phố mất mười hai phút. Nhà cuối phố ngồi trong bóng tối, rồi *mới được nhắc đi mua nến*. ~BAT-174@.3:-4
+ can | N117.nguong.noi | {CT} Tôi báo tiếp: *đã có điện lại*. Câu này chắc tới lúc... mất điện lần sau.
+BBC-014 trung | ONG.vui@-.35 N294.vui@.4 | Chú tớ làm ở bên Nhật, cách nhà hơn ba nghìn cây số. Mùng một Tết, chú ra bãi biển, hét thật to về phía nhà. *Đầu tháng Ba*, có người gõ cửa. ~BAT-044@14:-4
+ can | N294.vui.noi | {TT} Chúc mừng năm mới! ... Ơ, *hoa đào đâu rồi cả nhà*?
+ can | ONG.cuoi.noi | {ONG} Hoa đào *ra lá rồi* cháu ơi. Vào uống nước đã.
+ can | N294.nguong.noi | {TT} Cháu đi hai mươi tám ngày đấy ạ. *Qua biển cháu phải bơi.*
+BBC-275 rong | BONG.hao@0 N291.vui@-.9 N293.vui@.9 | Lời nói đi đầy đường. "Chào", "ơi", "thế à", "có gì đâu". Tớ được phường phát áo, phát gậy, giao nhiệm vụ: *dẫn chữ qua đường*. Bông Đại Tỷ có việc làm rồi! ~BAT-302@.3:-4 ~BAT-065@14:-6
+ can | BONG.hao.noi | "Câu ngắn đi trước! Câu dài đi sau! Câu nào *nói bậy* thì đứng lại cho tớ hỏi!"
+BBC-275 trung | BONG.nghi@-.4 N291.vui.noi@.4 | Chữ Ăn Cơm thì ngày nào cũng gặp. Chiều nào cũng cắm cổ chạy, đi tìm mấy đứa trẻ con. Nó bảo cả phố này *nó mệt nhất*, mà không bao giờ được ăn. ~BAT-302@.3:-5
+BBC-275 trung | N293.vui.noi@-.0 | Có một câu già lắm. Đeo kính, chống gậy, mốc cả hai vai. Nó cứ hỏi đường mãi. Nó bảo nó đi *lâu tới mức quên mất nhà*. ~BAT-222@.3:-8
+ can | BONG.vui.noi | "Cụ là câu gì ạ? Ai nói ra cụ ạ? *Cụ đi từ bao giờ ạ?*"
+ can | N293.vui.noi | {ONG} Cô bé ơi, nhà cậu Hùng *thi trượt môn Toán* ở đâu nhỉ?
+ can | BONG.nghi.noi | "Ở đây không có ai tên thế ạ. Cụ ngồi nghỉ ở quán trọ đi, *lát cháu tìm cho*."
+== CÂU NÓI CÓ GAI
+BBC-018 trung | COM.vui.noi@-.35 BONG:161.vui@.35 | Hai đứa tập cả tuần ở sân nhà tớ. Đứng sát nhau thì hay lắm. Con Mướp nghe xong *còn không bỏ đi* cơ mà. ~BAT-080@8:-5
+BBC-004 trung | COM.vui.noi@-.35 BONG:161.vui@.35 | Rồi tới buổi văn nghệ. Tiết mục: Hai Chị Em Đi Bắt Cua. Cốm đứng trên bục ở cổng trường. Còn tớ đứng tít cuối sân, để đi vào cho hoành tráng. *Ý của tớ đấy.* ~BAT-222@.3:-8
+ can | COM.nghi.noi | {COM} Đứng xa thế có sao không cậu? *Tớ hơi run.*
+ can | BONG:161.hao.noi | "Không sao! Đã có *Bông Đại Tỷ* lo!"
+BBC-107 trung | BONG:161.ha.noi@0 | Bạn đoán được rồi đấy. Cốm hát câu một. Bốn mươi giây sau tớ mới nghe. Tớ hát câu một thì Cốm đã hát xong. Cả trường cười nghiêng ngả. *Cười hai lần, vì tiếng cười cũng đi bộ.* ~BAT-073@11:-4 ~BAT-073@14:-7
+ can | N105.cuoi.noi | {BA} Hai đứa hát *hai bài* à? Hay! Được khuyến mãi!
+# giai
+BBC-107 trung | BONG:161.gian@0 | Tớ đỏ hết cả mặt. Tớ nhìn lên bục. Cốm đang nhìn tớ, *mồm Cốm nói cái gì đó*. Ở xa quá, tớ không nghe được. Tớ đoán là Cốm mắng tớ. ~BAT-207@.3:-9
+ can | BONG:161.nghi | Tớ cũng có thể đứng đợi, xem câu ấy là câu gì. Đợi bốn mươi giây thôi. *Nhưng mà tớ đang tức.* Đang tức thì bốn mươi giây dài lắm. ~BAT-160@.3:-7
+ can | BONG:161.gian.noi | "Tại cậu hết! Cậu hát nhanh như ma đuổi! *TỚ KHÔNG CHƠI VỚI CẬU NỮA!*" ~BAT-064@.6:-5
+BBC-107 trung | N359.gian@.35 BONG:161.gian@-.5 | Câu ấy nhảy ra khỏi mồm tớ. Nó xám xịt, mọc năm cái gai, tay xách quả tạ. Nó không thèm nhìn tớ. Nó quay lưng, *đi thẳng về phía Cốm*. ~BAT-302@.3:-3 ~BAT-048@5:-4
+ can | N105.so.noi | {BA} Ối giời, câu gì mà *gớm thế kia*? Của nhà ai đấy?
+ can | N359.gian.noi | {MA} *Hết chơi. Hết chơi. Hết chơi.*
+BBC-057 trung | BONG:161.gian.Khoanh_tay_hờn_dỗi@-.2 | Còn tớ thì bỏ về. Tớ đi cho nhanh, để khỏi phải nghe Cốm cãi. Ở phía sau, Cốm cũng cất đàn, *đi bộ về nhà*, cách trường hai cây số. ~BAT-207@.3:-9
+# buon
+BBC-017@-1.5,0,1.5 trung | BONG:063.gian.Ngồi_bệt_ôm_gối@0 | Tớ ngồi trong phòng, hậm hực. Nhất định không xin lỗi trước. *Mười lăm phút* trôi qua. Rồi có tiếng gõ cửa. Tiếng gõ rất nhỏ. ~BAT-160@.3:-8 ~BAT-044@13:-6
+ can | BONG:063.gian.noi | "Ai đấy? Tớ *không có nhà*!"
+BBC-017@-1.5,0,1.5 trung | N292.meu@.35 BONG:063.nghi@-.4 | Ngoài cửa là một câu nói. Người màu xanh, đeo ba lô, hai chân lấm bùn. Nó cúi đầu chào. Nó nói bằng *giọng của Cốm*. ~BAT-302@.3:-5
+ can | N292.meu.noi | {COM} Xin lỗi cậu nha. Tớ run quá nên *hát nhanh mất*. Mai mình tập lại nha?
+ can | BONG:063.ha.noi | "Cậu... *cậu được nói ra lúc nào*?"
+ can | N292.khoc.noi | {COM} Ở trên bục hát ạ. *Trước cả lúc chị hét.* Tại em đi chậm.
+BBC-017@-1.5,0,1.5 can | BONG:063.khoc | Hóa ra lúc ấy, mồm Cốm không phải đang mắng tớ. Mồm Cốm đang nói *hai chữ*. Mà tớ thì không đợi. Tớ có đợi giây nào đâu. ~BAT-207@.3:-9
+# nguy
+BBC-017@-1.5,0,1.5 trung! | BONG:063.ha.noi@-.3 N292.ha@.4 | "Thôi chết! CÂU KIA! *Câu kia vẫn đang đi tới nhà Cốm!*" ~BAT-064@.4:-3 !!THÔI CHẾT!
+BBC-023 trung | DUY.nghi.noi@.4 BONG:063.ha@-.35 | Duy tính cho tớ. Hai cây số, đi bộ hết hai mươi hai phút. Nó đi được mười lăm phút rồi. [[so:2.000 mét/Từ trường tới nhà Cốm/Phép tính: 2.000 chia 1,5 được hơn 22 phút]] Còn *bảy phút*. ~BAT-160@.3:-6
+ can | DUY.ha.noi | {DUY} Lời nói đi bộ. Nhưng cậu thì *chạy được*!
+ can | BONG:063.hao.noi | "Đúng rồi! Lần đầu tiên trong đời, *người ta đuổi kịp được lời mình nói*!" ~BAT-065@.6:-5
+== ĐUỔI THEO MỘT CÂU
+BBC-275 trung | BONG:063.ha.Kéo_tay_nhau_chạy@-.2 N292.ha@.4 | Tớ chạy. Tớ nắm tay chữ Xin Lỗi, chạy như chưa bao giờ được chạy. Đường đông nghịt những "chào", những "ừ", những "*đang bận tí*". ~BAT-302@.3:-3
+ can | BONG:063.ha.noi | "Cho tớ hỏi! Có thấy câu nào *màu xám, có gai*, đi qua đây không?"
+ can | N291.ha.noi | {ME} Có! Nó vừa đi qua! *Nó không chào ai cả!*
+ can | N294.vui.noi | {TT} Tôi chúc nó năm mới. *Nó đá vào gậy của tôi!*
+BBC-277 trung | N292.meu.Ngồi_bệt_ôm_gối@.0 =768@.8,.0*1.3 | Tới quán trọ, chữ Xin Lỗi mỏi quá, ngồi thụp xuống. Trong quán toàn câu tốt đang nghỉ chân. "Cảm ơn" này. "Nhớ bà" này. Tớ hỏi: thế *câu xấu không nghỉ à*? ~BAT-222@.3:-8
+ can | N293.vui.noi | {ONG} Câu xấu thì *chẳng bao giờ biết mỏi* đâu cháu.
+ can | BONG:063.meu | Tớ nhìn bàn tay chữ Xin Lỗi. Nó run run. Nói câu ấy ra khó lắm. Đi được tới nơi *còn khó hơn*. ~BAT-207@.3:-9
+BBC-277 trung | =846@.0,.1*1.5^tinh BONG:063.hao@-1.0 | Tớ tháo cái nơ trên đầu xuống. Nơ phép sáng lên, hiện ra một con đường tắt, *vàng óng*, chạy thẳng về phía nhà Cốm. ~BAT-331@5:-4
+ can | BONG:063.hao.noi | "Đi theo nơ! Cụ ơi, *cụ đi cùng luôn đi cụ*!" ~BAT-065@.6:-5
+ can | N293.vui.noi | {ONG} Ừ, đi. Cụ *đi quen rồi*.
+BBC-256 trung Hoàng_hôn_cam | BONG:063.ha.noi@-.3 N292.ha@.4 | Đường tắt chạy qua cầu, qua kênh, qua cả sân phơi nhà người ta. "Cháu xin lỗi! Cháu đi nhờ! *Cháu đang đuổi theo cháu!*" ~BAT-302@.3:-3
+ can | N76.ha.noi | {TT} Đuổi theo ai cơ? *Cháu đang ở đây mà?*
+BBC-073 trung Hoàng_hôn_cam | BONG:063.meu@-.2 | Còn một phút. Tớ thở không ra hơi. Chân tớ mỏi, bụng tớ đau. Tớ nghĩ: giá mà lúc ấy tớ *ngậm miệng lại có bốn mươi giây thôi*. ~BAT-160@.3:-6
+BBC-073 trung Hoàng_hôn_cam | N359.gian@.3 BONG:063.ha@-.5 | Đầu ngõ nhà Cốm. Kia rồi! Nó cách cổng *ba mét*. Hai giây nữa là tới. Tớ nhào ra, dang hai tay, chắn trước cổng. ~BAT-302@.3:-3 ~BAT-064@11:-5
+ can | BONG:063.ha.noi | "Đứng lại! Tớ là người nói ra cậu! Tớ *rút lại*! Cậu quay về mồm tớ đi!"
+ can | N359.gian.noi | {MA} Không được. *Đã nói ra rồi. Phải có người nghe.*
+BBC-073 trung Hoàng_hôn_cam | BONG:063.khoc@-.3 N359.gian@.4 | Đúng luật rồi. Câu nào nói ra cũng phải tới tai một ai đó. Tớ quay lại, nhìn lên cửa sổ nhà Cốm. *Đèn vẫn sáng.* ~BAT-207@.3:-9
+ can | N292.khoc.noi | {COM} Hay để em chắn cho! Em cũng từ nhà này ra mà! *Em... em bé tí nhưng em chắn được!*
+# nghi 41
+ can | BONG:063.nghi.noi | "Phải có người nghe... Thế thì... *cậu nói cho tớ nghe đi*."
+ can | N359.ha.noi | {MA} Hả? *Nói cho... người nói à?*
+ can | BONG:063.khoc.noi | "Ừ. Luật bảo có người nghe. *Luật đâu có bảo là ai.*"
+ can | BONG:063.khoc | Tớ đứng thẳng. Tớ nhắm mắt lại. Câu ấy bước tới sát tai tớ. Nó hít một hơi, và nó nói, *y như cái cách tớ đã nói*. ~BAT-207@.3:-9
+ can | N359.gian.noi | {MA} *TỚ KHÔNG CHƠI VỚI CẬU NỮA!* ~BAT-048@.4:-3
+BBC-073 can Hoàng_hôn_cam | BONG:063.khoc.noi | "Ui..." Nặng thật. Lúc nói ra thì nhẹ tênh, có một giây thôi. Mà lúc nghe thì *nặng như cả quả tạ*. ~BAT-207@.3:-9
+ can | BONG:063.khoc | Suýt nữa thì Cốm phải nghe câu này. Ở một mình. Lúc vừa hát hỏng. *Mà Cốm thì đã xin lỗi rồi.* ~BAT-207@.3:-9
+BBC-073 trung Hoàng_hôn_cam | N359.meu@.35 BONG:063.long@-.35 | Còn câu kia thì rụng gai. Từng cái một, *cạch, cạch, cạch*. Nó nhỏ dần, nhỏ dần, bằng hạt đậu, rồi bay mất như hạt bụi. ~BAT-048@4:-5 ~BAT-048@5:-5 ~BAT-048@6:-5 ~BAT-226@11:-5
+ can | N359.long.noi | {MA} ... *Cảm ơn chị đã nghe em.* Em cũng có muốn đi đâu.
+== MỘT BƯỚC CHÂN
+# giai 47
+BBC-073 trung Hoàng_hôn_cam | COM.long@.5 BONG:063.nguong@-.5 | Cốm mở cửa. Cốm đứng ở hiên, cách tớ sáu mét. Tớ định hét lên cho Cốm nghe. Rồi tớ nghĩ: hét to tới mấy thì *nó cũng đi bộ thôi*. ~BAT-044@.3:-7
+ can | BONG:063.nghi | Muốn lời nói tới nhanh, không phải là nói to hơn. Là *đứng gần lại*. ~BAT-331@4:-5
+BBC-073 can Hoàng_hôn_cam | BONG:063.long.noi | Tớ bước lên. Một bước, hai bước, bốn bước. Tớ đứng ngay trước mặt Cốm. Tớ nói rất nhỏ: "*Tớ xin lỗi. Tớ có nghe thấy câu của cậu rồi.*" ~BAT-207@.3:-9
+ can | COM.khoc.noi | {COM} Cậu nghe thấy rồi à? Tớ tưởng nó *đi lạc* chứ. Tớ ngồi đợi mãi.
+ can | BONG:063.nguong.noi | "Cậu... có nghe thấy *câu nào khác* không?"
+ can | COM.nghi.noi | {COM} Không. Có câu nào khác à?
+ can | BONG:063.long.noi | "*Có. Nhưng mà nó đi lạc rồi.* Lạc luôn rồi." ~BAT-226@6:-7
+BBC-073 trung Hoàng_hôn_cam | COM.cuoi@-.25 BONG:063.cuoi@.25 N292.cuoi@1.1 | Tụi tớ ôm nhau. Chữ Xin Lỗi đứng bên cạnh, tháo ba lô, ngồi xuống bậc thềm. *Lần đầu tiên từ sáng tới giờ, nó được nghỉ.* ~BAT-331@11:-5
+BBC-170 trung | BONG.hao.noi@-.3 COM.vui@.4 =764@1.1,.0*1.2 | Hôm sau, tớ với Cốm đi dán giấy khắp phố. "Chuyện quan trọng, *mời đứng gần lại*." "Chuyện vui, *mời nói sớm*." ~BAT-044@.3:-7 ~BAT-065@9:-6
+BBC-001 trung | THAY.vui.noi@-.3 TEO.vui@.4 | Thầy không đứng trên bảng nữa. Thầy đi xuống, ngồi cạnh Tèo, hỏi nhỏ. Tèo trả lời đúng *cả ba câu*. Thầy sốc quá, phải ngồi thêm một lúc. ~BAT-072@11:-5
+BBC-030 trung | ME.vui.noi@-.3 BI.vui@.4 | Mẹ thì gọi "ăn cơm" từ *năm giờ bốn mươi lăm*. Sáu giờ đúng, câu gọi tới công viên. Sáu giờ mười lăm, tụi tớ có mặt ở nhà, tay rửa sạch. ~BAT-065@11:-6
+ can | N291.cuoi.noi | {ME} Lần này em *đi thong thả* ạ. Em còn kịp ngắm hoa.
+ can | BONG.vui | Tớ còn để dành cho nó một cái bánh rán. Bao nhiêu năm đi gọi người ta ăn, *lần đầu tiên nó được ăn*. ~BAT-078@5:-6
+BBC-276 trung | N295.cuoi@0 | Dàn nhạc thì kéo ghế ngồi sát vào nhau, vai chạm vai. Chú thổi kèn thổi thẳng vào tai chú đánh trống. *Nhưng mà đều tăm tắp!* ~BAT-224@.3:-4
+BBC-129 trung | N40.vui@-.4 N47.cuoi@.4 | Ngoài phố thì ai muốn nói xấu ai cũng phải nghĩ lại. Vì câu nói xấu nào rồi cũng tới. *Bà bán cá chuyển sang khen.* Khen riết, thành quen. ~BAT-219@.3:-7
+ can | N47.cuoi.noi | {BA} Rèm đẹp! À nhầm. *Áo đẹp! Áo đẹp thật!*
+BBC-014 trung | BO.vui.noi@-.3 ME.cuoi@.35 | Bố kể lại chuyện con vịt. Lần này bố ngồi sát cạnh mẹ. Mẹ cười ngay lập tức. Bố hạnh phúc quá, *kể luôn bốn lần*. ~BAT-073@8:-4
+ can | ME.noi.cuoi | {ME} Lần thứ tư thì *em đi rửa bát* đây.
+BBC-014 trung | &274(0>1)@0,-.2 | Sinh nhật ông, tớ chúc từ hôm trước. Câu chúc đi vòng quanh sân, ngủ một đêm, rồi bước vào *đúng lúc ông thổi nến*. ~BAT-331@10:-5
+# ket
+BBC-014 trung Hoàng_hôn_cam | N293.vui@.4 BO.nghi@-.35 | À, còn cái câu già chống gậy. Hôm ấy nó theo tớ về nhà. Vừa bước vào cửa, nó đứng sững lại, nhìn bố tớ. *Nó bỏ kính ra lau.* ~BAT-302@.3:-5 ~BAT-207@8:-9
+ can | N293.vui.noi | {ONG} Cậu Hùng đây rồi. Cậu Hùng *thi trượt môn Toán* đây rồi!
+ can | BO.ha.noi | {BO} Giọng này... *giọng ông nội tôi mà*?
+BBC-014 can Hoàng_hôn_cam | BO.khoc | Năm bố lên mười, bố thi trượt. Bố xấu hổ, bỏ chạy ra đồng. Cụ đứng ở cổng, gọi với theo một câu. Bố chạy nhanh quá, *bố không nghe thấy*. ~BAT-222@.3:-8
+ can | N293.vui.noi | {ONG} *Cháu giỏi lắm. Trượt thì mai thi lại. Về ăn cơm đi cháu.*
+ can | BO.khoc.noi | {BO} Dạ. ... *Dạ, cháu về rồi đây ông.*
+ can | BONG:063.khoc | Bố tớ to như thế, mà đứng khoanh tay trước một câu nói bé tí. *Khoanh tay y như lớp một.* ~BAT-207@.3:-9
+BBC-014 trung Hoàng_hôn_cam | BO.khoc@-.35 BONG:063.long@.3 | Cụ mất lâu lắm rồi. Thế mà câu ấy vẫn đi. Ba mươi năm, chống gậy, hỏi đường từng nhà. *Lời tốt đi chậm, nhưng mà nó vẫn tới.* ~BAT-331@14:-5
+BBC-275 can | BONG.long.noi | Còn ngoài đời thì ngược lại. Lời nói bay ba trăm bốn mươi ba mét một giây. Nói xong là tới rồi. *Không ai chạy theo kịp đâu.*
+ can | COM.vui.noi | {COM} Mà chạy theo thì cũng *không có đường tắt* đâu nha!
+ can | BONG.vui.noi | Nên là câu nào nặng, thì nghĩ một tí hẵng nói. Còn câu nào tốt, thì *nói luôn đi*. ~BAT-331@8:-6
+# lat
+BBC-001 trung | THAY.gian.noi@-.2 | À, còn một chuyện nữa. Sáng thứ Hai, thầy bước vào lớp, mặt rất nghiêm: "Ai *ăn vụng cái bánh kem* của thầy? Tự giác đứng lên!" ~BAT-064@12:-6
+ can | THAY.gian.noi | {CT} Bánh sinh nhật tôi! *Tôi chưa kịp thổi nến!*
+BBC-001 trung | BONG:063.nguong@-.4 COM.nghi@.3 | Cả lớp im như tờ. Tớ nhìn lên trần nhà. Tớ sắp thoát rồi. Đúng lúc ấy, *cửa lớp mở ra*. ~BAT-207@.3:-9 ~BAT-129@10:-4
+BBC-001 trung! | N360.vui@.1 | Tuần trước về quê, tớ hét vào núi để nghe tiếng vọng. Tớ đợi mãi không thấy. *Bây giờ nó mới tìm được tớ.* ~BAT-302@.3:-3 !!CỘP CỘP!
+ can | N360.vui.noi | {BI} *LÀ TỚ ĐÂY! LÀ TỚ ĐÂY! LÀ TỚ ĐÂY!*
+ can | THAY.cuoi.noi | {CT} À. *Cảm ơn em đã tự giác.*
+# chao
+BBC-275 can | BONG.cuoi.nghieng | Nếu lời nói phải đi bộ, thì câu đầu tiên bạn gửi đi là câu gì, *và gửi cho ai*? Kể tớ nghe với!
+ trung | BONG.cuoi.vay@-.3 | [[ket:XEM TIẾP PHIM NÀY NHA!]] Đăng ký cho Bông nhé, rồi quay sang người bên cạnh, *nói một câu thật hay* đi. Bông chào bạn! +7s

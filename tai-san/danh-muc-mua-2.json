@@ -1524,5 +1524,19 @@
   "con": "Con vật",
   "ten": "Em ong Tám Mươi",
   "dot": "M2"
+ },
+ {
+  "ma": "BNV-359",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Nhân vật",
+  "ten": "Chữ Hết Chơi đi bộ (có gai)",
+  "dot": "M2"
+ },
+ {
+  "ma": "BNV-360",
+  "nhom": "Đạo cụ mùa 2",
+  "con": "Nhân vật",
+  "ten": "Chữ Là Tớ Đây đi bộ (tiếng vọng đi lạc)",
+  "dot": "M2"
  }
 ]
