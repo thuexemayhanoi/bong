@@ -104,7 +104,7 @@ BBC-206 rong | BONG.Choáng_váng_mắt_xoáy@0 N75.gian.chi@-.8 N47.gian.chi@-.
  can | BONG.Bực_mà_nhịn.noi | Chữ nào cũng sinh chuyện! *Chuyện, chuyện, chuyện!* Tớ chỉ muốn được yên một phút thôi!
 BBC-206 trung | BONG.hao.viet@-.3 =632@.7,-.2*1.8 | Thế là tớ trèo lên cái thang cao nhất, treo ngang đầu phố một cái biển thật to. Tớ viết đúng bảy chữ: "*Không có chuyện gì xảy ra*." ~BAT-191@6:-3 ~BAT-331@10
  can | BONG.vui | Tớ chấm một cái. Tớ phủi tay. *Xong.* ~BAT-048@3
-BBC-207 rong | BONG.ha@0 =632@1,-.5*1.5 | ... ~BAT-066@.2 +2.2s
+BBC-207 rong | BONG.ha@0 =632@1,-.5*1.5 | ~BAT-066@.2 +2.2s
  trung | BONG.nghi@0 | Phố hết người. Hết cá. Hết quán. Gió cũng không thổi. Cái lá đang rơi thì... *thôi không rơi nữa*. ~BAT-207@.2:-12
  can | BONG.roi.noi | "Mẹ ơi?" Không ai trả lời. Tiếng tớ cũng không vang lại. Vì vang lại, *cũng là một chuyện*. ~BAT-066@8
 # buon

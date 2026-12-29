@@ -130,6 +130,7 @@ def doc(f):
                 tep = {'B': f'am/tep/{m}.ogg', 'N': f'nhac/tep/{m}.ogg', 'T': f'am/thu/{m if m.count("-") > 1 else m + "-1"}.ogg'}[m[0]]
                 if not (K / tep).exists(): raise Loi(f'không có tiếng {m}')
             g = re.search(r'\+([\d.]+)s', c); q['giu'] = float(g[1]) if g else 0.; c = re.sub(r'\+[\d.]+s', '', c); h = re.search(r'(?:^|(?<=\s))!!(?!!)(.+)$', c); q['nhan'] = h[1].strip() if h and '"' not in b else None; q['loi'] = re.sub(r'\s+', ' ', re.sub(r'(?:^|(?<=\s))!!(?!!).+$', '', c)).strip()
+            if q['loi'] and not re.search(r'\w', q['loi']): raise Loi('lời chỉ có dấu câu thì máy đọc không ra tiếng, bỏ trống và ghi +1.2s')
             if not q['loi'] and not q['giu']: raise Loi('cảnh không có lời thì phải ghi thời gian, ví dụ +1.2s')
             tu = [o for o in q['mon'] if 'x' not in o and o['loai'] == 'nv']; S = CHO.get(len(tu)) or [(-1.1 + 2.2 * i / max(1, len(tu) - 1), -.45 * (i % 2)) for i in range(len(tu))]
             for o, (x, z) in zip(tu, S): o['x'], o['z'] = x, z

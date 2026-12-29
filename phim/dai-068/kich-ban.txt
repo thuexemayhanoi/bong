@@ -36,7 +36,7 @@ BBC-219 trung | %25.gian@.35*1.4 BI.hao.Đọc_thư_run_tay@-.45 | Con hoa mơ c
  can | BI.nguong.noi | {BI} Điều bốn: Xin được... *đổi tên* ạ. Có bạn vừa biết nghĩa của tên mình. Bạn ấy khóc từ hôm qua.
 BBC-219 trung | BAN.gian.Chống_nạnh@-.35 %25.gian@.45*1.4 BI.nguong@1.15 | Bà ngoại chống nạnh. Bà bảo từ thuở cha sinh mẹ đẻ, bà chưa thấy gà nào *biết đòi hỏi*. Đẻ quả trứng thì có gì khó! ~BAT-084@8:-3
  can | BI.nguong.noi | {BI} Bà ơi, nó bảo là... *mời bà đẻ thử một quả* ạ.
- can | BAN.ha | ... ~BAT-066@.2 +1.6s
+ can | BAN.ha | ~BAT-066@.2 +1.6s
 BBC-123 trung | BAN.gian.day@-.3 %25.gian@.6*1.3 | Bà đóng sầm cửa bếp: "Không ký! Để xem nhịn được mấy hôm!" Ngoài sân, con hoa mơ cũng nói gì đó. Bi dịch: nó bảo *câu y hệt*. ~BAT-032@4:1 ~BAT-084@8:-3
 BBC-219 trung | ONGN.vui.noi@-.35 %25.nghi@.5*1.3 | Ông ngoại thử cách nhẹ nhàng. Ông vào chuồng, ngồi hát ru. Ông hát hay đến mức cả mười hai con gà ngủ hết. *Ông cũng ngủ luôn.* ~BAT-205@8:-5
 BBC-219 trung | BO.hao.Phồng_má_tự_đắc@-.35 %9.nghi@.4*1.4 | Bố tớ thì ra cửa chuồng, vỗ cánh, gáy một tràng thật oai. Lũ gà nhìn nhau. Rồi chúng nó *vỗ cánh cho bố đỡ ngượng*. ~BAT-173@4:-4 ~BAT-084@9:-4
