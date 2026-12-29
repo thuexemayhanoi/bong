@@ -1,0 +1,173 @@
+tap: 1096
+khung: ngang
+phim: 96
+ten: Nếu khách Sao Xa xuống ăn cỗ làng
+nhom: Vũ trụ xàm xí
+do: BONG=036, BI=175
+bia: KHÁCH LẠ/ĂN CỖ
+bia_kieu: vat
+bia_lech: -.14
+bia_gan: 1.02,.6,.6
+bia_canh: 5
+bia_luc: .5
+tieude: Nếu Khách Sao Xa Xuống Ăn Cỗ Làng? | Phim Hoạt Hình 3D Bông Đại Tỷ
+mota: Đúng hôm làng mở hội, một chiếc đĩa bay hạ xuống giữa sân đình, và cụ từ chỉ hỏi đúng một câu: "Đi mấy người?" Khách Sao Xa lễ phép tới mức làm sai một lệ làng là phi thuyền tự lùi lại một bậc. Mời ba lần, sáu người một mâm, "nhà chẳng có gì"... họ hiểu theo nghĩa đen hết. Rồi Bông bịa ra một lệ mới để trêu khách. Số liệu: ngôi sao gần Mặt Trời nhất, Proxima Centauri, cách hơn 4 năm ánh sáng (NASA).
+tukhoa: cỗ làng, khách ngoài hành tinh, đĩa bay, lệ làng, hội làng, sao gần Mặt Trời nhất, hài hước, phim hoạt hình 3D
+ghim: Nhà bạn có lệ nào mà bạn chưa bao giờ hỏi vì sao không? Kể tớ nghe với 🍚
+# mo
+BBC-175 trung | N324.nghi.noi@-.4 BONG.vui@.4 | Hội làng nhà bà ngoại tớ. Bà trưởng bếp đếm mâm cỗ. Đếm xuôi, đếm ngược, đếm chéo. Lần nào cũng *thừa đúng một mâm*. ~BAT-224@.2:-9
+ can | N324.gian.noi | {BH} Ai đếm khách đấy? Thừa sáu suất! *Mang về thì phí, để lại thì thiu!*
+BBC-305 rong! | N322.vui@.1 BONG.ha@-1.0 | Thì trên trời có cái gì tròn tròn, sáng sáng, hạ xuống *đúng chỗ trống* ấy. ~BAT-322@.2:-4 !!Ù... Ù...
+ can | N321.vui.noi | {MAY} Xin chào người Trái Đất. Chúng tôi đến từ *Sao Xa*.
+BBC-305 trung | N323.nghi@-.35 N321.vui@.4 | Cả sân đình im phăng phắc. Cụ từ vuốt râu, bước ra, nhìn cái đĩa bay, nhìn đoàn khách, rồi hỏi *đúng một câu*. ~BAT-207@8:-9
+ can | N323.nghi.noi | {ONG} Đi *mấy người*?
+ can | N321.vui.noi | {MAY} Dạ, sáu ạ.
+ can | N323.vui.noi | {ONG} Vừa một mâm! *Ngồi! Ngồi! Nguội hết rồi!*
+==! NẾU KHÁCH SAO XA XUỐNG ĂN CỖ LÀNG
+# vd
+BBC-175 trung | BONG.vui.noi@-.3 =406@.5,.5*1.4^noi | [[tuong:Nếu khách từ một ngôi sao xa tới đúng hôm làng có cỗ]] Người ta hay hỏi: người ngoài hành tinh tới thì mình làm gì? Làng bà ngoại tớ trả lời xong từ lâu rồi. *Lấy thêm bát.* ~BAT-087@.4:-7
+BBC-175 trung | DUY.vui.noi@.35 | [[so:Hơn 4 năm ánh sáng/Tới ngôi sao gần Mặt Trời nhất/Nguồn: NASA]] Ngôi sao gần Mặt Trời nhất cũng cách hơn *bốn năm ánh sáng*. Nghĩa là ánh sáng, thứ chạy nhanh nhất, cũng phải chạy hơn bốn năm mới tới. ~BAT-087@.4:-7
+ can | BONG.nghi.noi | "Đi bốn năm trời... *thế thì đói lắm*."
+BBC-305 trung | &291(0>1)@0,-.2 | [[luat:Khách sai một lệ, phi thuyền lùi một bậc/Lùi đủ chín bậc là khách về luôn/Hiểu gốc của lệ, phi thuyền hạ xuống]] Khách Sao Xa lễ phép kinh khủng. Phi thuyền của họ có luật: làm phật ý chủ nhà là *tự động lùi ra*. ~BAT-087@.4:-7
+ can | BONG.vui.noi | Lùi đủ chín bậc là về hẳn. Về rồi là bốn năm nữa mới quay lại. *Mà cỗ thì có để được bốn năm đâu.*
+== SÁU NGƯỜI MỘT MÂM
+# rac 36
+BBC-175 trung | N324.vui.noi@-.5 =814@.4,.0*1.5 | Mâm cỗ làng tớ có sáu cái bát, sáu đôi đũa, một đĩa gà, một đĩa xôi, một bát nước chấm ở chính giữa. Bà trưởng bếp bảo thiếu cái gì thì thiếu, *không thiếu nước chấm*. ~BAT-224@.2:-10
+BBC-175 trung | N322.nghi@0 | Sáu vị khách ngồi xuống chiếu. Nói đúng hơn là họ ngồi *phía trên* cái chiếu một gang tay. Họ chưa quen với chuyện mông phải chạm đất. ~BAT-222@.3:-9
+ can | N322.vui.noi | {NHI} Mặt đất ở đây *mát mông* quá ạ!
+ can | N323.nghi.noi | {ONG} Ngồi hẳn xuống các bác ơi. *Lơ lửng thế thì gắp trượt.*
+BBC-175 trung | =818@.4,.1*1.5^tinh BONG.ha@-.4 | Tớ đi phát đũa. Tới bác khách thứ tư, bác ấy chìa ra tám cái tay. Tớ đưa một đôi. Bác ấy nhìn tớ, *buồn buồn, bằng bốn con mắt*. ~BAT-207@9:-9
+ can | BONG.nguong.noi | "Dạ... để cháu đi lấy *thêm ba đôi* nữa ạ."
+ can | BI.ha.noi | {BI} Bác ấy gắp một lần được *bốn miếng*! Em cũng muốn mọc tay!
+BBC-175 trung | N321.nghi.noi@-.35 N323.vui@.35 | Trưởng đoàn giơ một ngón tay phát sáng. "Xin hỏi: vì sao lại là *sáu người*? Vì sao không phải năm? Vì sao không phải bảy phẩy hai?" ~BAT-222@.3:-9
+ can | N323.nghi.noi | {ONG} Thì... lệ làng nó thế. *Xưa nay nó thế.*
+BBC-305 trung | &291(0>.35)@0,-.2 | Trưởng đoàn ghi vào sổ: "Nó thế". Nhưng bác khách thứ sáu thì rướn người qua gắp hộ bác thứ nhất, *khuỷu tay thúc trúng bát canh* của cụ từ. ~BAT-321@1.5:-4
+ can | N321.ha.noi | {MAY} Xin lỗi! Xin lỗi! *Lùi một bậc!*
+BBC-305 rong | N322.ha@.1 N99.ha@-1.0 | Cái đĩa bay kêu một tiếng ù, rồi trượt lùi ra sau đúng một đoạn. Cả sáu vị khách cũng *trượt theo*, tay vẫn cầm bát. ~BAT-321@.2:-3
+ can | N324.ha.noi | {BH} Ơ kìa! Đang ăn mà *đi đâu*?
+BBC-175 trung | N54.ha.noi@-.35 N99.nghi@.6 | Cả làng xúm lại đẩy cái đĩa bay về chỗ cũ, như đẩy xe tải chết máy. Bác nông dân hô: "*Một hai ba nào!* Khách mà ngồi xa thế thì gắp kiểu gì!" ~BAT-321@6:-5
+BBC-175 trung | BONG.vui.noi@-.35 COM.vui@.35 | Thế là tớ hiểu ra. Cứ sai một lệ là họ lùi. Mà làng bà tớ thì có *bao nhiêu là lệ*. Lệ vào cổng, lệ ngồi chiếu, lệ rót nước, có cả lệ húp canh. ~BAT-222@.3:-9
+ can | COM.vui.noi | {COM} Phải có người *dạy* họ chứ! Ai thuộc hết lệ làng bây giờ?
+BBC-175 trung | N323.vui.noi@-.35 BONG.hao@.35 =816@.0,.0*1.0 | Cụ từ vào hậu cung, bê ra một quyển sổ dày cộp, bụi bay mù mịt. "Sổ lệ làng đây. Cháu bé, mắt cháu sáng, *cháu giữ sổ*." ~BAT-065@12:-6
+ can | BONG.hao.Phát_biểu_trên_bục.noi | "Dạ! Từ giờ ai muốn biết lệ gì, *hỏi tớ*!" Bạn nhớ câu này nhé. Lát nữa tớ sẽ rất muốn rút lại.
+== NHÀ CHẲNG CÓ GÌ
+# rac 36
+BBC-175 trung | N324.vui.noi@-.4 N322.vui@.5 | Lệ thứ nhất: chủ nhà phải khiêm tốn. Bà trưởng bếp bê ra mười hai món, xếp chật mâm, rồi xua tay: "*Nhà chẳng có gì đâu ạ! Các bác ăn tạm!*" ~BAT-224@.2:-10
+ can | N321.nghi.noi | {MAY} Máy quét báo: *mười hai món*. Bà ấy nói không có gì. Bà ấy có *ốm* không?
+ can | N324.ha.noi | {BH} Ốm đâu mà ốm! *Nói thế thôi!*
+ can | N321.nghi.noi | {MAY} Ghi chép: ở Trái Đất, "không có gì" nghĩa là *mười hai*.
+BBC-175 trung | TEO.vui.noi@-.35 =817@.4,.1*1.5 | Tèo thử luôn. Tèo hỏi: "Trong túi cậu có kẹo không?" Tớ đáp không có gì. Bác khách tám tay lập tức giữ tớ lại, *đếm đủ mười hai cái kẹo*. ~BAT-073@11:-6
+ can | TEO.vui.noi | {TEO} Máy này hay! *Tớ mua một cái được không?*
+BBC-175 trung | ONG.vui.noi@-.35 N321.vui@.35 | Lệ thứ hai: khách phải từ chối. Ông tớ gắp miếng thịt mời. Trưởng đoàn đọc trong sổ, mừng rỡ nói rất to: "Thôi ạ! *Tôi no rồi ạ!*" ~BAT-222@.3:-9
+ can | ONG.vui.noi | {ONG} Bác cứ khách sáo! *Một miếng thôi!*
+ can | N321.vui.noi | {MAY} No rồi! *No rồi ạ!* Tôi nói đúng chưa?
+BBC-175 trung | N322.meu@0 | Cả sáu vị khách cùng nói no rồi. Nói rất đều. Nói xong họ *buông đũa thật*. Bụng họ kêu to tới mức con chó nằm ở cổng đình cũng phải ngẩng lên. ~BAT-081@9:-8
+ can | N322.meu.noi | {NHI} Bụng tôi không đọc sổ. *Bụng tôi nói thật.*
+BBC-175 trung | BONG.nghi.noi@-.35 MIT.vui@.35 | Tớ phải dạy lại. Lệ mời là phải *mời ba lần*. Lần một, khách bảo no. Lần hai, khách bảo thôi. Lần ba, khách mới được bảo: "Thế thì tôi xin một miếng cho bác vui". ~BAT-222@.3:-9
+ can | MIT.nghi.noi | {MIT} Thế lỡ chủ nhà mời có *hai lần* thì sao?
+ can | BONG.nghi.noi | "Thì... *về nhà ăn mì*."
+BBC-175 trung | N321.hao.Mời_nhau_nhiều_lần@-.35 ONG.vui@.4 | Khách học nhanh lắm. Nhưng họ lại học cả chiều ngược lại. Trưởng đoàn đứng lên mời lại ông tớ. Ông tớ từ chối. Trưởng đoàn mời lần hai. Ông tớ mời lại lần ba. *Hai người mời nhau hết nửa tiếng.* ~BAT-224@.2:-10
+ can | BO.meu.noi | {BO} Con ơi... ai ăn hộ miếng thịt ấy đi. *Nó chín thêm lần nữa rồi.*
+# vd
+BBC-175 trung | BA.vui.noi@-.35 BONG.vui@.35 | Lệ thứ ba: trước khi ăn, trẻ con phải mời đủ người lớn. Cháu mời ông, cháu mời bà, cháu mời bố. *Không được sót một ai.* ~BAT-222@.3:-9
+BBC-175 rong | N322.vui@.2 N99.nghi@-1.0 | Bác khách nhỏ tuổi nhất mới có chín trăm tuổi, nên bác ấy phải mời. Bác ấy nhìn quanh sân đình. Bốn trăm người. Bác ấy hít một hơi. "*Mời ông thứ nhất ạ...*" ~BAT-224@.2:-10
+ can | BI.meu.noi | {BI} Bác ấy tới người *một trăm lẻ bảy* rồi. Em ăn được chưa ạ?
+ can | BA.vui.noi | {BA} Cố lên cháu. *Còn mỗi xóm Đông với xóm Đoài.*
+BBC-305 trung | &291(.35>.6)@0,-.2 | Mời tới xóm Đoài thì canh nguội, xôi cứng, mặt trời ngả bóng. Bác ấy lỡ mời nhầm con trâu *trước cả ông trưởng thôn*. Phi thuyền lùi liền hai bậc. ~BAT-321@.2:-3
+ can | N54.vui.noi | {BO} Không sao! Con trâu nhà tôi nó *thích lắm*!
+== KHÁCH MỜI LẠI
+# rac 38
+BBC-306 rong | N322.vui@.4 BONG.ha@-.9 | Ăn của người ta thì phải mời lại. Khách mời cả làng lên phi thuyền. Bên trong sáng trưng, ghế lơ lửng, mâm cũng lơ lửng. Bà trưởng bếp việc đầu tiên là *quệt tay xem có bụi không*. ~BAT-222@.3:-9
+ can | N324.nghi.noi | {BH} Sạch đấy. *Nhưng bếp ở đâu?*
+BBC-306 trung | BO.vui@-.35 ONG.nghi.noi@.35 | Bố tớ thì sờ cái ghế bay, hỏi mua mấy tiền. Ông tớ ngồi lên, cái ghế bồng bềnh, ông nắm chặt tay vịn: "Ghế này *chưa đóng chân* à các bác?" ~BAT-073@7:-6
+BBC-306 trung | =815@.3,.1*1.7^tinh BI.hao@-.5 | Cỗ Sao Xa bày thành *hình xoắn ốc*. Phải ăn từ ngoài vào trong. Mà cái đĩa thì cứ quay từ từ. Bi chạy theo miếng bánh nhìn thích nhất, chạy ba vòng, miếng bánh vẫn ở đằng trước. ~BAT-073@3:-6
+ can | BI.meu.noi | {BI} Bánh ơi *đứng lại*! Em mời bánh ba lần rồi đấy!
+BBC-306 trung | N54.vui.noi@-.35 N321.ha@.35 | Bác nông dân nếm một miếng, vỗ đùi, khen to như loa: "*NGON QUÁ!*" Cả phi thuyền sững lại. Ở Sao Xa, ngon thì phải im. Khen to nghĩa là: *xin đừng nấu nữa*. ~BAT-207@9:-9
+ can | N322.khoc.noi | {NHI} Tôi nấu món ấy... *mười một năm*.
+ can | N54.nguong.noi | {BO} Ơ... thế... thế *dở quá* ạ?
+BBC-175 rong! | N99.ha@0 | Và bạn đoán xem. Luật ấy *có hai chiều*. Làng sai lệ Sao Xa, thì cái đình làng tớ... kêu ken két, rồi *lùi ra sau một bậc*. ~BAT-129@.3:-5 ~BAT-321@.8:-6 !!LÙI RỒI!
+ can | N323.ha.noi | {ONG} Đình của tôi! *Bốn trăm năm nó đứng yên một chỗ!*
+BBC-306 trung | ME.nghi.noi@-.35 BONG.nghi@.35 | Mẹ tớ thì khéo. Mẹ ăn, không nói một lời, chỉ lặng lẽ chùi giọt nước mắt. Bác đầu bếp Sao Xa òa lên: *mười một năm mới có người hiểu bác ấy*. ~BAT-226@6:-7
+ can | ME.nguong.noi | {ME} Mẹ có hiểu gì đâu. Miếng ấy *cay quá* con ạ.
+BBC-307 rong | N321.nghi@-.6 N323.nghi@.6 | Tình hình này thì phải họp. Hội nghị Lệ Hai Thiên Hà. Một bên bàn là làng tớ. Một bên bàn là Sao Xa. Ở giữa là *đĩa lạc luộc*. ~BAT-065@16:-6
+ can | N323.nghi.noi | {ONG} Làng tôi: *mời ba lần*. Không ba lần là coi thường nhau.
+ can | N321.nghi.noi | {MAY} Sao Xa: mời một lần. Mời lần hai nghĩa là: *sao anh còn ngồi đây*.
+ can | N324.nghi.noi | {BH} Làng tôi: khách về, chủ phải *tiễn ra tận ngõ*.
+ can | N322.nghi.noi | {NHI} Sao Xa: chủ nhà *về trước*. Khách ở lại khóa cửa.
+BBC-307 trung | DUY.nghi.Cầm_bút_viết@-.35 N321.nghi@.35 | Duy làm thư ký. Duy tính: nếu theo cả hai bên, thì phải mời một lần rưỡi, tiễn tới nửa ngõ, và *vừa khen vừa im*. Duy thử làm mẫu, trông như bị hóc xương. ~BAT-222@.3:-8
+ can | TEO.vui.noi | {TEO} Tớ có ý này! *Cứ ăn đi đã* rồi họp!
+ can | N323.gian.noi | {ONG} Không được! *Chưa thống nhất ai cầm đũa trước!*
+BBC-307 trung | N324.gian.noi@-.35 N322.nghi@.5 | Bà trưởng bếp ngồi nghe một lúc rồi đứng dậy. Bà bảo các ông cứ họp, chứ nồi canh của bà thì *không biết họp*. Bà đi vặn nhỏ lửa. ~BAT-078@9:-8
+BBC-307 trung | BI.meu@-.3 =817@.4,.1*1.4 | Họp tới tối. Thống nhất được đúng một điều: *lạc luộc thì ai cũng thích*. Tới lúc biểu quyết thì bát lạc đã hết sạch. Bi ngồi cạnh cái bát, mặt rất ngoan. ~BAT-073@16:-6
+ can | BI.vui.noi | {BI} Nhà em *chẳng có gì* đâu ạ.
+ can | N321.nghi.noi | {MAY} Máy quét báo: trong bụng em bé, *một trăm bốn mươi hạt*.
+== LỆ SỐ MỘT TRĂM LẺ MỘT
+# rac 41
+BBC-175 trung | BONG.hao@-.3 =816@.45,.1*1.3 | Suốt hôm ấy, ai cũng chạy tới hỏi tớ. "Bông ơi lệ này sao?" "Bông ơi lệ kia sao?" Tớ ôm sổ, tớ ngồi ghế cao. Tớ thấy mình *quan trọng bằng cái đình*. ~BAT-222@.3:-9
+ can | N99.nghi.noi | {CT} Bông ơi, dâu mới thì rót nước *tay trái hay tay phải*?
+ can | BONG.hao.noi | "Để cháu tra! *Trang tám mươi tư!* Bác trật tự xếp hàng nhé!"
+BBC-175 trung | BONG.Tham_ăn_thèm_thuồng@-.3 =101@.5,.0*1.4^tinh | Rồi tớ thấy trên mâm khách còn một cái *đùi gà*. To. Vàng. Bóng. Tớ mở sổ. Chẳng có lệ nào về đùi gà cả. Tớ cầm bút. *Tớ viết thêm.* ~BAT-191@8:-5
+ can | BONG.hao.noi | "Lệ làng số một trăm lẻ một: *đùi gà để phần cho người giữ sổ*!"
+ can | N321.vui.noi | {MAY} Tuân lệ! Xin mời người giữ sổ! Mời lần một! *Mời lần hai! Mời lần ba!*
+BBC-175 trung | BONG.hao@-.35 TEO.vui.noi@.35 | Dễ quá. Tớ nói gì họ cũng làm. Tèo ghé tai tớ: "Bịa thêm cái nữa đi! *Cái nào buồn cười vào!*" ~BAT-222@.3:-9
+BBC-175 trung | BONG.hao.noi@-.3 =845@.4,.0*1.6 | Góc sân có đôi quang gánh của bà ngoại, loại gánh phép, hễ lên vai là hơi lơ lửng. Khách nhìn mãi. Họ tưởng đó là *phi thuyền hai khoang* của làng. ~BAT-331@.3:-7
+ can | BONG.hao.noi | "Lệ số một trăm lẻ hai! Khách quý phải *gánh quang gánh, đi giật lùi, vừa đi vừa kêu cục tác*!"
+BBC-305 rong | N322.vui.Đi_ngược_gió@.1 BONG.vui@-1.0 | Và họ làm thật. Sáu vị khách từ một ngôi sao khác, gánh, đi lùi quanh sân đình, mặt trang nghiêm hết sức: "Cục tác. Cục tác. *Cục ta cục tác.*" ~BAT-084@6:-3 ~BAT-073@8:-5
+ can | TEO.vui.noi | {TEO} Ha ha ha! Nhìn bác tám tay kìa! *Đập tám cái cánh!*
+BBC-305 trung | COM.nghi.noi@-.35 BONG.vui@.35 | Cả làng cười nghiêng ngả. Tớ cười to nhất. Chỉ có Cốm là không cười. Cốm kéo tay áo tớ: "Bông ơi. *Bác ấy đang cố lắm đấy.*" ~BAT-207@8:-9
+# buon
+BBC-305 trung | N321:174.nghi@0 | Trưởng đoàn đi đủ ba vòng, đặt gánh xuống, sửa lại cái khăn xếp cụ từ vừa tặng, rồi mở sổ ra. Bác ấy hỏi, rất lễ phép: "Lệ này hay lắm. *Xin cho biết gốc của nó?*" ~BAT-207@10:-9
+ can | BONG.nguong.noi | "Dạ gốc... gốc là... *tại xưa nay nó thế ạ*."
+BBC-305 trung | N321:174.nghi@.35 N323.nghi@-.35 =816@.0,.0*.9 | Bác ấy lật quyển sổ. Chữ các cụ thì mực đã ngả nâu. Chữ của tớ thì *còn ướt*, lại còn sai chính tả. Bác ấy nhìn trang giấy rất lâu. ~BAT-207@.3:-8
+ can | N321:174.meu.noi | {MAY} À. Chúng tôi hiểu rồi. Lệ này để *cười chúng tôi*.
+BBC-305 trung | N321:174.meu@.3 BONG.ha@-.4 | Không ai giận. Giá mà họ giận thì còn đỡ. Bác ấy tháo cái khăn xếp ra, gấp lại thật phẳng, để lên mâm, *đúng chỗ của sáu cái bát*. ~BAT-207@.3:-8
+BBC-305 rong | &291(.6>1)@0,-.2 | Rồi phi thuyền lùi. Bậc sáu. Bậc bảy. Bậc tám. Không ai xin lỗi nữa, cũng không ai kêu *"đang ăn mà đi đâu"* nữa. ~BAT-321@.2:-4 ~BAT-321@4:-6
+BBC-175 trung | =814@.3,.0*1.5 BONG:063.khoc@-.45 | Trên chiếu còn lại một mâm cỗ sáu bát. Bát nào cũng sạch, úp xuống ngay ngắn. Cạnh đó có tờ giấy họ viết dở: "Lệ làng Trái Đất. *Trang một: họ mời mình, dù mình lạ.*" ~BAT-061@2:-9
+ can | BONG:063.khoc.noi | "Họ đi *hơn bốn năm* mới tới đây. Mà tớ thì bắt họ kêu cục tác."
+BBC-175 trung | N323.long.noi@.35 BONG:063.khoc@-.35 | Cụ từ ngồi xuống cạnh tớ. Cụ không mắng. Cụ hỏi: "Cháu có biết vì sao làng mình *mời ba lần* không?" Tớ lắc đầu. Tớ giữ sổ cả ngày mà tớ chưa hỏi câu ấy bao giờ. ~BAT-222@.3:-10
+ can | N323.long.noi | {ONG} Các cụ kể, ngày xưa có năm mất mùa. Khách tới chơi, biết nhà chủ nghèo, nên *khách nói dối là no*.
+ can | N323.long.noi | {ONG} Chủ nhà thì biết khách đói. Nên chủ *mời thêm lần nữa*. Rồi thêm lần nữa. Cho khách khỏi ngại.
+ can | BONG:063.khoc.noi | "Thế ra ba lần mời ấy... là *hai người cùng thương nhau* ạ?"
+ can | N323.vui.noi | {ONG} Ừ. Lệ nào còn nhớ được vì sao, thì nó còn ấm. *Quên mất vì sao thì nó chỉ còn là luật.*
+== PHI THUYỀN HAI KHOANG
+# nguy 47
+BBC-305 rong! | &291(.85>1)@0,-.2 | Trên trời, phi thuyền rung lên. Nó sắp lùi bậc thứ chín. Bậc cuối. *Lùi nữa là bốn năm!* ~BAT-160@.2:-4 ~BAT-321@1:-3 !!BẬC THỨ CHÍN!
+ can | BONG:063.ha.noi | "Khoan đã! *Bà ơi cho cháu mượn đôi quang gánh!*"
+BBC-175 trung! | BAN:124.vui.noi@-.4 =845@.4,.1*1.6 | Bà ngoại đặt mâm cỗ vào thúng này. Bà nhấc tớ bỏ vào thúng kia. Bà bảo gánh phải cân thì mới bay: "*Cỗ nặng bằng cháu. Vừa đẹp.*" ~BAT-331@.3:-5
+ can | BI.ha.noi | {BI} Chị Bông bay rồi! *Phi thuyền hai khoang thật kìa!*
+BBC-305 trung | BONG:063.ha.Bám_víu_trên_dốc.noi@0 | Tớ bám chặt quang, gió tạt đầy mặt. Tớ gào lên: "Bác ơi! *Lệ ấy cháu bịa! Nó không có gốc! Cháu bịa vì cháu thèm cái đùi gà!*" ~BAT-028@.2:-6
+ can | N321.nghi.noi | {MAY} Vậy... những lệ kia... *cũng bịa* à?
+ can | BONG:063.ha.noi | "Không ạ! Những lệ kia có gốc! *Để cháu kể!*"
+# giai 47
+BBC-305 trung | &292(0>.3)@0,-.2 | Sáu người một mâm, là vì cái mâm tròn to vừa đúng thế. Sáu người ngồi quanh thì *tay ai cũng với tới bát nước chấm*. Không ai phải nhờ, không ai bị quên. ~BAT-331@.4:-5 ~BAT-065@6:-7
+ can | N322.ha.noi | {NHI} Lùi... à không. *Hạ một bậc!*
+BBC-305 trung | &292(.3>.55)@0,-.2 | "Nhà chẳng có gì", là để khách khỏi thấy mình mang nợ. Bà trưởng bếp dậy từ *ba giờ sáng*. Nhưng bà không muốn khách phải áy náy. ~BAT-331@.4:-5
+ can | N324.nguong.noi | {BH} Ơ con bé này! *Ai cho kể!*
+BBC-305 trung | &292(.55>.8)@0,-.2 | Mời từng người, là để người già lẫn chưa kịp trả lời, em bé chưa biết nói, *cũng được gọi tên trước bữa cơm*. Kể cả con trâu. Con trâu cày cả năm mà. ~BAT-331@.4:-5
+BBC-305 trung | &292(.8>.9)@0,-.2 | Còn tiễn ra tận ngõ, là vì ngày xưa ngõ làng tối lắm. Chủ cầm cái đèn đi trước, *cho khách nhìn thấy đường*. Bây giờ ngõ có đèn điện rồi. Nhưng chân bà trưởng bếp thì vẫn nhớ. ~BAT-331@.4:-5
+ can | N321.meu.noi | {MAY} Bốn năm đường tối. *Chưa ai cầm đèn cho chúng tôi cả.*
+ can | N54.khoc.noi | {BO} Trời ơi. Tôi còn chưa nghĩ ra câu ấy *bao giờ*.
+BBC-305 trung | N321.nghi.noi@.35 BONG:063.nghi@-.35 | Phi thuyền hạ dần, hạ dần. Còn đúng một bậc nữa là chạm sân thì nó khựng lại. Trưởng đoàn giở sổ: "Còn *lệ số một trăm lẻ một* thì sao?" ~BAT-207@9:-9
+ can | BONG:063.meu.noi | "Cháu xin đổi. Lệ số một trăm lẻ một: *ai bịa lệ để cười người khác, thì rửa bát cho cả làng*."
+ can | N321.nghi.noi | {MAY} Xin cho biết *gốc của nó*?
+ can | BONG:063.khoc.noi | "Gốc là... hôm nay ạ. *Gốc là cháu ạ.*"
+BBC-305 rong! | N322.vui@.1 BONG:063.vui@-1.0 N99.vui@1.6 | Cái đĩa bay kêu *bụp* một tiếng, chạm đất. Trống hội nổi lên. Bốn trăm người vỗ tay. Con trâu cũng kêu, chắc là nó mời lại. ~BAT-098@.3:-4 ~BAT-072@1:-5
+ can | N323.vui.noi | {ONG} Ngồi! Ngồi! *Hâm lại canh rồi!*
+# ket
+BBC-175 trung | ONG.vui@-.4 N321:174.vui.noi@.4 | Lần này ông tớ mời. Trưởng đoàn nói: "Thôi ạ, tôi no rồi ạ." Ông tớ mời lần hai. Mời lần ba. Rồi hai người nhìn nhau, *cùng cười, và cùng gắp cho nhau một lúc*. ~BAT-224@.2:-10
+BBC-307 trung | N323.vui@-.4 N321:174.vui@.4 | Hội nghị họp lại, xong trong ba phút. Không phải chọn lệ nào nữa. Mỗi bên chỉ kể *vì sao mình làm thế*. Kể xong thì tự dưng biết phải ngồi thế nào. ~BAT-222@.3:-9
+ can | N322.vui.noi | {NHI} Sao Xa im lặng khi ngon, vì ngày xưa tàu hỏng loa. *Im là để nghe xem còn ai chưa được ăn.*
+ can | N54.long.noi | {BO} ... *Tôi im được rồi.* Ngon lắm.
+BBC-175 trung | BI:175.vui.noi@-.35 =101@.4,.0*1.4^tinh | Cái đùi gà thì vẫn nằm đấy. Tớ mời khách. Khách mời Bi. Bi từ chối đúng hai lần, rất lễ phép. Tới lần thứ ba thì *trong đĩa chỉ còn cái xương*. ~BAT-073@8:-6
+BBC-175 trung | BONG:063.Rửa_bát@-.35 N322.vui@.6 | Còn tớ rửa bát. Sáu mươi bảy mâm. Mỗi mâm sáu bát. Rửa tới mâm thứ hai thì có tám cái tay thò vào chậu. "Lệ nhà tôi," bác ấy bảo. "*Ăn chung thì rửa chung.*" ~BAT-101@.3:-4
+ can | BONG:063.vui.noi | "Gốc của lệ ấy là gì ạ?" "*Là cho nhanh.*"
+BBC-305 trung | BONG.nghi.noi@0 | Tớ cầm sổ lệ làng về trả cụ từ. Trước khi trả, tớ xin viết thêm một cột bên cạnh. Cột ấy tên là: "*Vì sao*". Cột ấy còn trống nhiều lắm. Hè này tớ đi hỏi. ~BAT-191@10:-5
+ can | BONG.vui.noi | "Hóa ra lệ hay là lệ *có lý do*. Còn lệ nào chỉ để cho mình được cái đùi gà, thì đấy không phải lệ. *Đấy là tham ăn.*"
+# lat
+BBC-305 rong | N322.vui@.1 N324.vui.noi@-.9 | Tới lúc khách về, bà trưởng bếp theo lệ tiễn tận ngõ. Bà vẫy tay, bà nói câu mà làng nào cũng nói: "Vâng! *Hôm nào rảnh, mời các bác lại xuống chơi!*" ~BAT-321@8:-5
+BBC-018 trung! Sáng_sớm_tinh_mơ | BONG:039.Ngái_ngủ@-.4 | Năm giờ sáng hôm sau. Có tiếng gõ cổng. Tớ ra mở. Ngoài ngõ đỗ *bốn mươi cái đĩa bay*, xếp hàng ngay ngắn, tắt đèn cho khỏi phiền hàng xóm. ~BAT-032@.3:-3 !!CỐC CỐC CỐC
+ can | N321:174.vui.noi | {MAY} Hôm nay chúng tôi *rảnh* ạ. Cả nhà tôi đều rảnh ạ.
+ can | N324.ha.noi | {BH} Trời đất ơi! *Nhà... nhà chẳng có gì đâu ạ!*
+ can | N321:174.vui.noi | {MAY} Dạ, chúng tôi biết. *Mười hai món.*
+# chao
+BBC-175 trung | BONG.vui.noi@0 | [[ket:XEM TIẾP PHIM NÀY NHA!]] Bữa cơm tối nay, bạn thử hỏi cả nhà một câu: lệ nhà mình có từ bao giờ, và vì sao nhé. Bông Đại Tỷ xin mời. *Mời lần một. Mời lần hai. Mời lần ba!* ~BAT-219@.3:-6 +7s
