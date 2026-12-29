@@ -1,0 +1,177 @@
+tap: 1085
+khung: ngang
+phim: 85
+ten: Ăn quả, người trồng cây ngồi cùng mâm
+nhom: Ăn gì hôm nay
+do: BONG=177
+bia: AI LÀM RA/BỮA CƠM?
+bia_kieu: vat
+bia_lech: -.24
+bia_gan: 1.2,.6,.6
+bia_canh: 14
+bia_luc: .6
+tieude: Ăn Quả, Người Trồng Cây Ngồi Cùng Mâm | Phim Hoạt Hình 3D Bông Đại Tỷ
+mota: Ở nhà Bông, cứ ăn món gì thì người làm ra món đó hiện ra, ngồi ngay bên cạnh, hỏi "ngon không cháu". Một bữa cơm có năm mươi người. Một cái kẹo kéo theo cả nhà máy. Bông đi tìm một món không ai làm ra để được ăn một mình, rồi gặp cô cấy lúa ngồi ở bờ sông. Dựa trên tục ngữ Ăn quả nhớ kẻ trồng cây.
+tukhoa: ăn quả nhớ kẻ trồng cây, bữa cơm gia đình, biết ơn, nông dân, tục ngữ, hài hước, phim hoạt hình 3D, ẩm thực
+ghim: Hôm nay bạn ăn món gì? Đoán thử xem có bao nhiêu người đã làm ra nó nhé 🍚
+# mo
+BBC-018 trung | BONG:063.vui.Tham_ăn_thèm_thuồng@-.3 =755@.5,.1*1.3^tinh | Trưa hè. Tớ có một quả xoài cát chín vàng. Tớ ngó trước ngó sau. Không có Bi. *Tuyệt vời.* Tớ cắn một miếng thật to. ~BAT-222@.3:-8 ~BAT-078@11:-5
+BBC-018 trung! | BONG:063.ha.giat@-.4 N281.vui@.45 | *Bụp!* Bên cạnh tớ có một bác. Đội nón, tay ôm giỏ. Bác ngồi xuống ghế, chống cằm, nhìn miếng xoài đang ở trong mồm tớ. ~BAT-299@.2:-2 !!BỤP!
+ can | N281.vui.noi | {TT} *Ngọt không cháu?*
+ can | BONG:063.ha.noi | "Ưm... ưm... *bác là ai ạ?*"
+ can | N281.cuoi.noi | {TT} Bác trồng cái cây ấy. Bác tưới nó *mười một năm*. Cháu cứ ăn tự nhiên, bác chỉ nhìn thôi.
+ can | BONG:063.nguong | Tớ nhai. Bác nhìn. Tớ nhai chậm lại. Bác vẫn nhìn. Các bạn đã bao giờ ăn xoài mà *có người chấm điểm* chưa? ~BAT-207@.3:-9
+ can | N281.vui.noi | {TT} Năm nay mưa nhiều. Bác lo *nó nhạt*. Cháu nói thật cho bác nghe đi.
+ can | BONG:063.vui.noi | "Dạ ngọt! Ngọt lắm ạ! *Ngọt tới mức cháu nói không ra hơi ạ!*" Bác cười, phủi quần đứng dậy, rồi bác tan đi như khói bếp. ~BAT-331@12:-5
+==! ĂN QUẢ, NGƯỜI TRỒNG CÂY NGỒI CÙNG MÂM
+# vd
+BBC-174 trung | BONG.vui.noi@0 | [[tuong:Nếu ăn món gì thì người làm ra món đó ngồi cùng]] Các cụ dạy: "Ăn quả nhớ kẻ trồng cây." Các cụ bảo *nhớ* thôi. Chứ các cụ đâu có bảo *kê thêm ghế*! ~BAT-087@.4:-7
+BBC-014 trung | &269(0>1)@0,-.2 | [[luat:Ăn món nào, người làm ra ngồi cạnh/Họ chỉ hỏi một câu: ngon không/Ăn xong thì họ về]] Từ hôm ấy, ở phố tớ, cứ nuốt một miếng là *bụp một người*. Người ta không đòi gì cả. Người ta chỉ ngồi nhìn. ~BAT-087@.4:-7
+== MÂM CƠM NĂM MƯƠI NGƯỜI
+# rac 36
+BBC-014 trung | ME.vui@-.5 BO.vui@.1 BI.vui@.6 =089@1.2,.1*1.2 | Bữa tối đầu tiên. Nhà tớ sáu người. Mẹ dọn cơm: cơm trắng, cá kho, trứng rán, rau luộc. Bình thường thôi. Cả nhà *cầm đũa lên*. ~BAT-073@.3:-9
+BBC-014 rong! | N282.vui@-1.4 N283.vui@-.8 N288.vui@-.2 N285.vui@.4 N287.vui@1.0 BO.ha@1.7 | *Bụp, bụp, bụp, bụp, bụp!* Cô cấy lúa. Chú đánh cá. Cô nuôi gà, đem theo cả gà. Chị hái rau. Bác làm muối. Ngồi chật kín, *khoanh tay, nhìn vào bát*. ~BAT-299@.2:-3 ~BAT-299@.9:-3 ~BAT-299@1.6:-3 ~BAT-299@2.3:-3 ~BAT-299@3:-3
+ can | N283.vui.noi | {TT} Anh cứ ăn đi. Con cá này tôi kéo lúc ba giờ sáng đấy. *Đuối thật.*
+ can | BO.nguong.noi | {BO} Dạ... mời... *mời bác xơi cá ạ*. À quên, cá của bác.
+ can | N288.vui.noi | {MIT} Trứng này là của *con Hoa Mơ*. Nó ngồi kia kìa. Em khen nó một câu đi.
+ can | BI.ha.noi | {BI} Dạ... *em cảm ơn chị gà ạ!*
+BBC-014 trung | N287.nghi.noi@-.35 ME.nguong@.4 | Bác làm muối nếm một tí, gật gù: "Hơi nhạt. Tôi mang thêm đây." Bác đổ ra bàn *nguyên một bao*. ~BAT-101@10:-4
+ can | ME.meu.noi | {ME} Dạ bác ơi... nhà cháu *ăn tới đời cháu cố* mới hết ạ.
+BBC-014 trung | BONG.ha@-.35 N39.vui.noi@.4 | Cô bán rau thơm bảo: "Em ơi, chị chỉ trồng có ba cọng húng này thôi. *Mà chị cũng được ngồi à?*" Được chứ chị! Chị ngồi vào giữa! ~BAT-299@.6:-4
+BBC-014 trung | BONG.hao.noi@-.3 =753@.6,-.2*1.0^tinh | Mỗi món lại thêm người. Người trồng hành. Người ép dầu. Người đan cái rổ. Tới lúc bố chấm nước mắm thì *cả một làng chài kéo tới*. Tớ phải cầm cờ, xếp chỗ. ~BAT-298@.3:-5
+ can | BONG.hao.noi | "Đoàn nước mắm đi lối này ạ! Đoàn hạt tiêu ngồi bên trái! *Gà không được lên bàn ạ!*"
+ can | N285.vui.noi | {CO} Em ơi, rau muống ngồi *cạnh tỏi* được không em? Tại quen rồi.
+ can | %9.vui@0*2.2 | {CT} Cục... tác? *Cục tác.* ~BAT-207@4:-9
+ can | BONG.meu.noi | "Dạ, thưa chị gà, chị nói đúng ạ. Nhưng mà *đấy là bát canh, không phải ổ* ạ."
+BBC-014 trung | N54.vui.Ngồi_chiếu_bay_nghiêng_mình@.1 =843@.1,-.1*1.4^tinh | Hết ghế. Hết chiếu. Hết cả bậu cửa. May sao có cái chiếu phép bay vào, *ngồi được thêm tám người*. Người ngồi trên chiếu gắp thức ăn từ trên xuống. ~BAT-331@6:-5
+BBC-014 trung | ONG.vui.noi@-.35 BA.vui@.35 | Ông bà nội thì mê tít. Ông gặp đúng bác trồng chè, hai người ngồi nói chuyện nước sôi *từ chập tối tới khuya*. Bà thì hỏi được cách kho cá không tanh. ~BAT-073@.3:-8
+ can | BA.vui.noi | {BA} Từ mai tôi *nấu mỗi hôm một món mới*, để gặp người ta cho vui.
+ can | ME.so.noi | {ME} Mẹ ơi! *Đừng mẹ ơi!*
+BBC-015 trung | ME.Choáng_váng_mắt_xoáy@-.3 =072@.4,.1*1.6 | Mẹ tớ nấu cho sáu người, thành ra tiếp năm mươi người. Mẹ rửa bát tới một giờ sáng. Mà cái bát cũng có người làm ra. Bác thợ gốm hiện ra, *lau bát hộ mẹ*. ~BAT-101@.3:-7 ~BAT-299@13:-4
+ can | ME.nguong.noi | {ME} Bác ơi, thế ai làm ra cái *giẻ rửa bát*? ... Bụp! Ôi trời ơi.
+BBC-017@-1.5,0,1.5 trung | BI.vui.Đi_rón_rén@-.2 =864@.5,.0*1.3 | Rồi Bi ăn vụng một cái kẹo. Trong phòng ngủ. Trong chăn. Nó nghĩ thế là kín. *Kẹo thì làm ở nhà máy*. Nhà máy có hai trăm người. ~BAT-207@.3:-9
+BBC-017@-1.5,0,1.5 rong! | N46.vui@-1.2 N23.vui@-.4 BI.ha@.3 N46.vui@1.1 | *Bụp bụp bụp bụp!* Cả ca sáng lẫn ca chiều. Mũ vàng, khẩu trang, đứng từ gầm giường tới nóc tủ. Có một bác giám sát *cầm bảng kiểm tra chất lượng*. ~BAT-299@.2:-2 ~BAT-299@.7:-2 ~BAT-299@1.2:-2 ~BAT-298@1.5:-5
+ can | BI.so | Bi ngồi đờ trong chăn. Hai trăm người nhìn nó. Cái kẹo vẫn phồng một bên má. Nó thử *chớp mắt như không có gì*. ~BAT-207@.3:-9
+ can | N46.vui.noi | {TT} Đạt chuẩn chứ cháu? *Có đánh răng sau khi ăn không cháu?*
+ can | BI.meu.noi | {BI} Dạ... dạ có. Dạ... *chị Bông mách à?*
+BBC-057 trung | BO.Ngái_ngủ.Uống_nước@-.35 N54.vui@.4 | Sáng ra, bố uống cà phê. Bác trồng cà phê từ Tây Nguyên hiện ra, *ngồi luôn ghế phụ xe bố đi làm*. Bác kể chuyện nương rẫy. Bố nghe mê quá, đi quá cơ quan ba cây số. ~BAT-299@4:-4 ~BAT-034@7:-6
+ can | BO.nguong.noi | {BO} Dạ em chào sếp. Dạ em đến muộn, vì *cà phê hay quá* ạ.
+BBC-057 trung | BONG.vui@-.35 =032@.0,.5*1.3 N23.Ngủ_gật@.5 | Tớ ăn bánh mì. Chú làm bánh hiện ra, dựa vào tường, *ngủ luôn*. Chú dậy từ hai giờ sáng nào cũng thế. Tớ phải nhai rón rén, cho chú ngủ. ~BAT-299@3:-4 ~BAT-205@7:-7
+ can | N23.Ngủ_gật | {DUY} Khò... *lật bánh*... khò...
+== CẢ THÀNH PHỐ CHẬT NGƯỜI
+# rac 41
+BBC-001 trung | THAY.ha@-.3 N286.vui@.4 COM.vui@1.1 | Tới trường tớ liên hoan. Ba mươi hai suất xôi. Mười thùng nước ngọt. Một cái bánh kem ba tầng. *Bụp.* Sân trường tớ có một nghìn sáu trăm khách. ~BAT-299@10:-2 ~BAT-298@11:-4
+ can | THAY.ha.noi | {CT} Lớp trưởng! *Đếm sĩ số!* ... Thôi, thôi, đừng đếm nữa.
+BBC-004 rong | BONG.hao.noi@-.6 N46.vui@.2 N288.vui@.9 =754@1.5,-.2*1.1^tinh | Tớ phải viết thẻ cho từng người. Bột mì, áo trắng. Đường, áo vàng. Có một chú không thuộc món nào. Hỏi ra thì chú *làm cái ống hút*. ~BAT-191@.3:-6
+BBC-004 trung | DUY.nghi.noi@-.35 COM.vui@.35 | Duy lấy giấy ra tính. Một cái bánh kem: bột mì, trứng, sữa, đường, bơ, dâu, hộp giấy, nến. Duy tính tới con bò thì thôi. *Vì con bò tới thật.* ~BAT-289@13:-3
+ can | COM.ha.noi | {COM} Nó đứng ở *cột cờ* kìa!
+BBC-001 trung | TEO.vui@-.35 N286.vui.noi@.4 | Tèo cắn miếng dưa hấu. Chú lái xe tải hiện ra, dặn: "Từ miền Nam ra đây *hai ngày hai đêm* đấy. Nhả hạt cẩn thận nhé, hạt nó cũng mệt." ~BAT-299@4:-4
+ can | TEO.nguong.noi | {TEO} Dạ. Mời chú... *mời chú ngồi ghế êm này ạ*.
+BBC-055 rong | N22.ha@0 N288.vui@-1.2 N284.vui@-.6 N285.vui@.7 N282.vui@1.4 | Quán phở thì khỏi nói. Mỗi bát phở là mười bốn người. Quán có mười hai bàn. Khách thật *phải đứng ngoài đường, đợi khách của bát trước về*. ~BAT-298@.3:-3
+ can | N22.khoc.noi | {TT} Bác nào là *quẩy* thì ngồi gọn lại cho bác *hành chần* với ạ!
+ can | N43.meu.noi | {DUY} Bác ơi, cho cháu một bát *ít người* thôi ạ.
+ can | N22.nghi.noi | {TT} Ít người nhất là *nước sôi để nguội*. Hai người. Cháu ăn không?
+BBC-129 rong | N40.ha@-.8 N124.meu@0 N281.vui@.7 N46.vui@1.3 | Một thành phố, một triệu bữa cơm. Bạn thử nhân lên xem. Người đứng kín vỉa hè, kín cầu vượt. Có người ăn gói lạc rang, *làm tắc cả một cây cầu*. ~BAT-298@.3:-3 ~BAT-102@4:-5
+BBC-206 trung | N42.meu.noi@-.35 N41.nghi@.4 | Khách sạn kín chỗ. Rạp hát kín chỗ. Chị văn phòng đang ăn kiêng, chỉ ăn đúng một quả táo. *Mà quả táo ấy đi từ nửa vòng trái đất tới*. Mười chín người, nói bốn thứ tiếng. ~BAT-219@.3:-6
+ can | N50.vui.noi | {MIT} Xin chào! Tôi là người... *dán cái tem lên quả táo* ạ!
+BBC-170 trung | N117.gian.noi@-.3 N286.vui@.45 | Bác tổ trưởng phải mở nhà văn hóa cho mọi người nghỉ tạm. Bác thổi còi: "Ai ở *món mặn* sang phải! Ai ở *món ngọt* sang trái! Chè đỗ đen thì... đứng giữa!" ~BAT-058@.6:-5
+BBC-179 trung | N170.meu.noi@-.3 N169.nghi@.4 | Phường họp, đề nghị bà con ăn món gì đơn giản thôi. Bác chủ tịch làm gương: ăn cơm chan nước lọc. *Vẫn ra mười một người*, có cả bác ở nhà máy nước. ~BAT-299@13:-3
+ can | N170.nguong.noi | {CT} Thế... *hít thở không khí* thì có ai ra không đồng chí?
+ can | N169.nghi.noi | {CO} Dạ có ạ. *Mấy cái cây ngoài cổng đang xếp hàng.*
+BBC-014 trung Đêm_đèn_đường | BO.Đi_rón_rén@-.35 N284.vui@.4 | Mười một giờ đêm, bố lén nấu gói mì. Bố không dám bật đèn. Bố vừa húp một miếng thì bác xay bột vỗ vai: "*Ăn khuya hại dạ dày đấy chú.*" ~BAT-078@7:-5 ~BAT-299@9:-3
+ can | BO.nguong.noi | {BO} Dạ em xin bác. Bác đừng nói với *cô ở phòng trong*.
+ can | ME.gian.noi | {ME} Cô ở phòng trong đây. *Còn mì không?*
+ can | BONG:063.vui | Cuối cùng cả nhà dậy ăn mì. Bác xay bột ngồi giữa, *gật gù như người vừa thi đỗ*. ~BAT-078@.4:-7
+BBC-014 trung | N282.long@.35 BI.vui@-.3 =372@.0,.5*1.2 | Người tới nhiều nhất là cô cấy lúa. Vì bữa nào chả có cơm. Cô ngồi ở góc mâm, khép nép, lúc nào cũng hỏi đúng một câu. *Hỏi rất nhỏ.* ~BAT-207@.3:-9
+ can | N282.long.noi | {CO} Cơm có dẻo không cháu?
+ can | BO.nghi | Bố đang đọc báo. Mẹ đang dọn bếp. Ông đang cãi nhau với bác trồng chè. *Không ai nghe thấy cô hỏi.* Cô đợi một lúc, rồi cô cười một mình. ~BAT-207@.3:-9
+ can | BI.vui.noi | {BI} Dạ cũng được ạ! Mà cô ơi, cô *che mất ti vi* rồi ạ.
+BBC-014 trung | N282.nguong@.3 =451@-.3,.3*1.3 | Cô nhích sang một bên. Bi ăn xong, chạy đi chơi. Trong bát còn mấy hạt. Cô nhìn cái bát. Cô nhìn quanh. Rồi cô nhặt từng hạt, *bỏ vào lòng bàn tay*. ~BAT-207@.3:-9
+ can | BONG.nghi | Tớ có nhìn thấy. Tớ thấy hơi lạ. Nhưng lúc ấy đoàn nước mắm đang đòi về, tớ phải cầm cờ. *Tớ bảo mình: để sau.* ~BAT-298@.3:-8
+ can | N282.long | Cô Thảo... à, lúc ấy tớ còn chưa biết tên cô. Tớ chỉ biết cô là "*cô ở món cơm*". ~BAT-207@.3:-9
+== MÓN KHÔNG AI LÀM RA
+# giai
+BBC-018 trung | BONG:063.gian@0 | Được một tuần thì tớ hết chịu nổi. Tớ chỉ muốn ăn một miếng *mà không có ai nhìn*! Ăn vụng mà có chín người vỗ tay thì còn gì là ăn vụng nữa? ~BAT-064@.6:-6
+ can | N46.vui.noi | {TT} Cháu ăn vụng *đúng quy trình* đấy! Cố lên!
+ trung | BONG:063.gian.Vò_đầu_bứt_tóc@-.3 N46.vui.vo@.4 | Có hôm tớ hắt hơi giữa bữa. *Chín người đưa cho tớ chín cái khăn.* Rồi chín người làm khăn hiện ra. ~BAT-299@10:-2
+ can | BONG:063.ha | Tớ nói "cảm ơn". Chín người kia cũng nói "không có gì". Mười tám người, *đứng cảm ơn nhau hết nửa tiếng*. ~BAT-219@.3:-7
+ can | BONG:063.hao.noi | "Tớ sẽ tìm một món *không ai làm ra cả*!" Bông Đại Tỷ đã nói là làm. ~BAT-065@.6:-5
+BBC-107 trung Mưa_rào | BONG:160.vui@-.3 | Đầu tiên: nước mưa! Mưa thì ông trời làm! Tớ hứng một chum, múc một gáo. *Bụp.* Một ông cụ hiện ra. Cụ làm ra cái chum. ~BAT-299@11:-2
+ can | N140.vui.noi | {ONG} Chum lò nhà tôi đấy. *Gõ thử xem, kêu như chuông.*
+ can | BONG:160.gian.noi | "Cháu có ăn cái chum đâu ạ! Cháu *uống nước* cơ mà!" ~BAT-064@.6:-6
+ can | N140.cuoi.noi | {ONG} Thế cháu múc nước *bằng tay* à?
+BBC-030 trung | BONG:161.hao@-.35 %6.vui@.4*1.6 | Thế thì quả sung dại, mọc bờ ao, không ai trồng! Tớ cắn một miếng. *Bụp.* Một con chim sẻ hạ cánh xuống vai tớ. Mười năm trước, *nó đánh rơi cái hạt ở đây*. ~BAT-299@10:-2
+ can | %6.vui@0/.5*2.2 | {NHI} Chíp! *Chua không cháu?*
+ can | BONG:161.nguong.noi | "Dạ... hơi chua ạ. *Mày gieo sớm quá đấy!*"
+ can | %6.vui@0/.5*2.2 | {NHI} Chíp. *Tại hôm ấy tớ buồn đi vệ sinh.*
+BBC-015 trung | BONG:063.hao@-.3 N288.vui@.4 N51.vui@1.1 | Vậy tớ tự nấu! Tớ rán quả trứng. Tớ tự làm thì tính là tớ! *Bụp, bụp, bụp.* Cô nuôi gà. Chú thợ điện. Bác đúc chảo. Bác đúc chảo còn chê tớ *cọ bằng miếng sắt*. ~BAT-299@8:-3 ~BAT-299@8.8:-3 ~BAT-299@9.6:-3
+ can | N51.vui.noi | {TT} Bật bếp có hai phút mà cháu quên tắt đèn *ba phòng* đấy nhé.
+BBC-015 trung | BONG:063.meu@0 | Tớ mở tủ, tớ nhìn khắp nhà. Hạt muối có người. Cục đá lạnh có người. Tới cái tăm xỉa răng cũng có người. *Cả cái nhà này, không có gì tự nhiên mà ở đây.* ~BAT-207@.3:-9
+ can | BONG:063.nghi | Tớ đếm thử. Cái bàn: chín người. Cái đèn: bốn chục người. Cái áo tớ đang mặc... tớ đếm tới *cây bông ngoài ruộng* thì mỏi tay. ~BAT-160@.3:-8
+# buon
+BBC-171 trung Hoàng_hôn_cam | BONG:063.meu.Ngồi_bệt_ôm_gối@-.3 | Chiều muộn, tớ ra bờ sông ngồi. Bụng réo ầm ầm. Tớ thì giận cả thế giới. Giận quả trứng, giận con chim. *Giận cả cái tăm.* ~BAT-207@.3:-9
+ can | BONG:063.meu | Mà đói thì vẫn là đói. Giận tới mấy thì cái bụng *cũng không giận cùng*. Tớ đang định đứng dậy đi về ăn cơm. ~BAT-207@.3:-9
+# nghi 41
+BBC-171 trung Hoàng_hôn_cam | N282.long.ngoi@.35 BONG:063.nghi@-.4 | Rồi tớ thấy có người ngồi trên bậc đá, cách tớ mấy bước. Nón đặt bên cạnh. Tay mở ra. Trong lòng bàn tay có *một nhúm cơm nguội*. ~BAT-207@.3:-9
+ can | BONG:063.nghi.noi | "Ơ... cô cấy lúa ạ? Có ai ăn cơm ở đây đâu mà cô hiện ra?"
+ can | N282.nguong.noi | {CO} À, không. Cô trốn ra đây một tí. Hôm nay cô ngồi *chín trăm mâm* rồi.
+ can | N282.vui.noi | {CO} Mâm nào cũng vui. Có nhà còn hát nữa. *Cô đứng nép ở cửa, nghe ké.*
+ can | BONG:063.ha.noi | "Chín trăm mâm! Thế thì cô *no lắm* nhỉ!"
+ can | N282.long.noi | {CO} Cô đã được ăn miếng nào đâu cháu. *Cô chỉ được gọi tới ngồi thôi.*
+ can | BONG:063.nghi.noi | "Sao cô không ăn ạ? Cơm có ngay trước mặt cô mà!"
+ can | N282.nguong.noi | {CO} Ai lại thế. *Người ta đã mời đâu.*
+ can | BONG:063.khoc | Tớ ngồi im. Tiếng nước vỗ vào bậc đá. Cô bốc mấy hạt cơm nguội, định bỏ vào miệng, rồi cô dừng lại, *chìa bàn tay sang tớ*. ~BAT-207@.3:-9
+ can | N282.vui.noi | {CO} Bụng cháu réo kìa. *Ăn tạm với cô.* Cơm nhà cháu đấy.
+BBC-171 trung Hoàng_hôn_cam | BONG:063.khoc@-.35 N282.long@.35 | Tớ nhớ lại. Năm mươi người ngồi quanh mâm nhà tớ. Khoanh tay. Nhìn vào bát. Tớ tưởng họ nhìn để kiểm tra. Để chê. Hóa ra... *họ đói*. ~BAT-207@.3:-9
+ can | N282.long.noi | {CO} Ở nhà cô cũng có thằng bé bằng tuổi em cháu. Giờ này chắc nó *ngồi đợi cô về ăn cơm*.
+ can | BONG:063.khoc | Ngày nào cô cũng hỏi "cơm có dẻo không". Cả tuần, nhà tớ chưa ai ngẩng lên trả lời cô cho tử tế. Bi còn bảo cô *che mất ti vi*. ~BAT-207@.3:-9
+ can | N282.vui.noi | {CO} Thôi cháu về đi. Cô ngồi tí rồi cô đi. *Mâm thứ chín trăm linh một* sắp gọi cô rồi.
+== MỜI CÔ XƠI CƠM
+# giai 47
+BBC-014 trung | BONG:063.hao.Kéo_tay_nhau_chạy@-.2 N282.ha@.35 | Tớ nắm tay cô, kéo về nhà. Tớ xới một bát cơm đầy, nóng hổi. Tớ đặt vào tay cô, bằng hai tay. Tớ nói một câu mà *cả tuần nay chưa ai trong nhà nói*. ~BAT-061@.3:-6 ~BAT-331@14:-6
+ can | BONG:063.long.noi | "*Cháu mời cô xơi cơm ạ.* Cơm dẻo lắm ạ. Cháu ăn hai bát. Cô ăn với cháu."
+ can | N282.khoc.noi | {CO} Cô... *cô ăn được à*?
+ can | ME.long.noi | {ME} Chị ngồi hẳn vào đây. *Ngồi chỗ quạt cho mát.* Chị ăn cay được không?
+ can | N282.khoc.noi | {CO} Dạ... chị cho em xin *miếng cháy* thôi ạ.
+ can | BA.long.noi | {BA} Cháy phần bà. *Cháu ăn cơm trắng đi.* Của cháu cả mà.
+BBC-268 trung | &270(0>1)@0,-.2 | Cô ăn một miếng. Và cái mâm nhà tớ, đang chật cứng, tự nhiên *nở ra*. Ghế mọc thêm. Chiếu dài thêm. Cứ mời một người, mâm lại rộng thêm một chỗ. ~BAT-331@5:-3
+ can | BONG:063.ha.noi | "Cả nhà ơi! *Phải mời! Phải mời cơ!* Có ai hiện ra để nhìn đâu!" ~BAT-331@.6:-4
+ can | BO.ha.noi | {BO} Thế... thế hôm nọ tôi ăn hết khúc cá *trước mặt bác ấy* à? Trời ơi.
+BBC-014 trung | BO.nguong.noi@-.35 N283.ha@.4 | Bố đứng dậy, rút thêm đôi đũa: "Bác... bác xơi cá với nhà em ạ." Chú đánh cá ngớ ra. Chú bảo ba mươi năm đi biển, *chú toàn ăn mì tôm*. Cá thì để bán. ~BAT-207@.3:-9
+ can | N283.khoc.noi | {TT} Ngon thế. *Hóa ra cá nó có vị thế này.*
+ can | ONG.vui.noi | {ONG} Bác gà! À nhầm. *Cô nuôi gà!* Cô xơi trứng với tôi. Con Hoa Mơ xơi thóc nhé.
+ can | %9.cuoi@0*2.2 | {CT} *Cục tác!* ~BAT-331@.3:-6
+BBC-014 trung | BI.nguong.noi@-.35 N282.cuoi@.35 =372@.0,.5*1.2 | Bi thì đứng gãi chân này sang chân kia. Rồi nó tắt ti vi. Nó bê cái bát của nó lại, *không còn một hạt nào*, giơ cho cô xem. ~BAT-048@7:-6
+ can | BI.nguong.noi | {BI} Cô ơi, dẻo lắm ạ. Hôm nọ cháu *trả lời chưa xong*.
+ can | N282.cuoi.noi | {CO} Ừ. Thế là cô *hết mỏi lưng* rồi đấy.
+ can | BI.vui.noi | {BI} Từ mai cô ngồi ghế của cháu nhé. *Ghế ấy nhìn ti vi rõ nhất ạ.*
+BBC-057 rong | N22.vui@-1.2 N75.vui@-.5 N42.vui@.2 N286.vui@.9 | Chuyện lan ra phố, nhanh hơn mùi phở. Nhà nào cũng mở cửa. "Mời bác!" "Mời chị!" Chỗ nào có tiếng mời thì *vỉa hè lại rộng ra*. ~BAT-219@.3:-6 ~BAT-331@10:-5
+ can | N22.vui.noi | {TT} Mời cả nhà! Bát này tôi *không bán*! Bát này tôi *mời*!
+ can | N54.vui.noi | {TT} Tôi trồng hành ba mươi năm. Giờ mới biết *hành của tôi nằm trên phở nó đẹp thế nào*.
+ can | N42.cuoi.noi | {CO} Bác trồng táo ơi, *mời bác vào đây ạ*! Tôi bỏ ăn kiêng hôm nay!
+BBC-268 rong | N281.vui@-1.3 N285.vui@-.6 N287.vui@.6 N284.vui@1.3 | Rồi mọi người góp món. Bác trồng xoài đem xoài. Chị hái rau vào bếp luộc rau. Bác xay bột nhào bột. Một cái mâm dài, *xuyên qua phố, nối nhà này sang nhà kia*. ~BAT-224@.3:-5
+BBC-268 trung | N23.vui.noi@-.35 N46.vui@.35 | Chú làm bánh lần đầu tiên thức để ăn bánh của mình. Chú nhai, rồi chú bảo: "Hơi khét." Các bác nhà máy kẹo thì ngậm kẹo, *im lặng, rất chuyên nghiệp*. ~BAT-078@6:-5
+ can | N46.cuoi.noi | {TT} Báo cáo: *đạt chuẩn*. Rất đạt chuẩn. Tôi xin cái nữa.
+BBC-268 trung | BONG.vui@-.3 =754@.4,-.1*1.4^tinh | Mỗi người có một cái thẻ nhỏ. Tớ viết. Không viết "cô cấy lúa" nữa. Tớ hỏi tên. Cô tên là Thảo. Chú đánh cá tên Hải. *Bác làm muối tên là Ngọt.* ~BAT-191@.3:-7
+ can | N287.cuoi.noi | {TT} Bố mẹ đặt thế. *Đời nó trêu tôi đấy.*
+ can | BONG.vui.noi | "Cháu tên Bông ạ! Bác ơi, thế ngày nào bác cũng *đi trên ruộng muối từ mấy giờ*?"
+BBC-269 trung | N287.vui.noi@-.2 | Bác Ngọt kể: từ lúc nắng to nhất. Người ta trốn nắng thì bác ra đồng. Nắng càng gắt thì muối càng trắng. Bác bảo: "Cả nhà bác *mong nắng như người ta mong mưa*." ~BAT-222@.3:-8
+BBC-268 trung | N282.cuoi@-.3 =756@.35,.1*1.3^tinh BONG.long@1.0 | Ăn xong, cô Thảo đứng lên. Cô xin một hộp cơm. Tớ xới đầy, thêm hai quả trứng, thêm miếng cá. Hạt cơm trên cùng *sáng lên như cái đèn nhỏ*. ~BAT-331@13:-5
+ can | N282.cuoi.noi | {CO} Thằng Tí nhà cô mà thấy *cá* thì nó nhảy lên mất. Cô về nhé!
+# ket
+BBC-172 trung Hoàng_hôn_cam | N282.vui@-.2 =757@.5,.0*1.2^tinh | Cô về tới nhà lúc trời vừa tối. Ở ngoài ruộng có một thằng bé chạy ra, tay cầm hai cái bát. Tối hôm ấy, *cô ăn cơm ở nhà mình*. ~BAT-222@.3:-7
+ can | N282.long.noi | {CO} Tí ơi. Hôm nay mẹ được người ta mời cơm. *Người ta bảo cơm mẹ dẻo.*
+BBC-014 trung | ME.vui@-.5 BO.vui@.1 BI.vui@.6 BONG:063.vui@1.1 | Giờ thì không ai hiện ra nữa. Mâm cơm nhà tớ lại có sáu người. Nhưng trước khi cầm đũa, *nhà tớ dừng lại một tí*. ~BAT-207@.3:-9
+ can | BO.vui.noi | {BO} Mời bác Ngọt. Mời chú... chú làm cái đũa này, *cháu chưa kịp hỏi tên*.
+ can | BI.vui.noi | {BI} Cháu mời cô Thảo! Cháu mời chú Hải! Cháu mời *bác Ngọt mà mặn* ạ!
+ can | BONG:063.long | Không ai trả lời. Nhưng tớ chắc là ở đâu đó, có một người đang cúi lưng dưới ruộng, tự nhiên *thấy vui mà không hiểu vì sao*. ~BAT-331@11:-6
+BBC-018 can | BONG:063.long.noi | Tớ học được một điều. Chẳng có bữa ăn nào là ăn một mình cả. Mình chỉ *chưa nhìn thấy* người ngồi bên thôi. ~BAT-331@11:-6
+# lat
+BBC-015 trung | BI.Đi_rón_rén.vui@-.3 =072@.4,.1*1.6 | Tưởng phép hết rồi. Chiều hôm sau, mẹ đang gội đầu. Bi lẻn vào bếp, mở vung, *húp trộm một thìa canh*. ~BAT-061@.3:-7 ~BAT-078@9:-4
+BBC-015 trung! | BI.ha@-.5 ME.gian.noi@.3 | *Bụp!* Mẹ hiện ra ngay giữa bếp, khăn quấn cổ, đầu đầy bọt xà phòng, tay còn cầm *cái gáo*. ~BAT-299@.2:0 !!BỤP!
+ can | BI.nguong.noi | {BI} Dạ... *cháu mời cô ạ*. À nhầm! Con mời mẹ ạ!
+ can | ME.gian.noi | {ME} *Ngon không con?*
+# chao
+BBC-268 can | BONG.cuoi.nghieng | Nếu bữa cơm tối nay, những người làm ra nó ngồi cùng bạn, thì *bạn muốn mời ai trước*? Kể tớ nghe với!
+ can | BONG.vui.noi | Tớ thì tớ mời cô Thảo trước. Rồi tới bác Ngọt. Còn con chim sẻ... *nó tự bay vào rồi, khỏi mời*!
+ trung | BONG.cuoi.vay@-.3 | [[ket:XEM TIẾP PHIM NÀY NHA!]] Đăng ký cho Bông nhé, rồi ngẩng lên *mời cả nhà xơi cơm* đi. Bông chào bạn! +7s
