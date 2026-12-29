@@ -1,0 +1,163 @@
+tap: 1070
+khung: ngang
+phim: 70
+ten: Nếu phải trả công cho ong
+nhom: Nếu thì
+do: BONG=146
+bia: NỢ ONG/36 CA!
+bia_kieu: vat
+bia_lech: -.16
+bia_gan: 1.2,.6,.6
+bia_canh: 29
+bia_luc: .4
+tieude: Nếu Phải Trả Công Cho Ong | Phim Hoạt Hình 3D Bông Đại Tỷ
+mota: Cả đời một con ong thợ chỉ làm ra khoảng một phần mười hai thìa cà phê mật (theo National Honey Board, honey.com). Nếu ai ăn mật cũng phải làm bù phần công ấy thì sao? Bông liếm ba thìa mật và bị kéo vào ca làm của tổ ong. Rồi bố, mẹ, bà nội, thầy giáo và cả phố cùng phải đi làm ong. Bông trốn ca, và vườn bà ngoại năm ấy không đậu quả nào.
+tukhoa: nếu thì, con ong, mật ong, làm việc chăm chỉ, trồng hoa, hài hước, phim hoạt hình 3D, thiên nhiên
+ghim: Hôm nay bạn đã ăn món gì ngon? Bạn có biết ai làm ra nó không? 🍯
+# mo
+BBC-015 trung | BONG:063.vui.Đi_rón_rén@-.3 =673@.5,.1*1.3^tinh | Chín giờ tối. Cả nhà đi ngủ hết. Trên bàn có một lọ mật ong. Tớ tự hứa với mình: *một thìa thôi*. ~BAT-207@.3:-9
+ can | BONG:063.cuoi.Tham_ăn_thèm_thuồng | Hai thìa. Ba thìa. Thôi, *ba thìa thôi nhé*. Ngọt gì mà ngọt thế không biết!
+BBC-015 rong! | &239(0>1)@0,-.2 *5@0 | Đúng lúc ấy, cái nơ trên đầu tớ giật giật. Nó xoắn lại, dựng lên, *mọc thành hai cái râu ong*. Rồi có ai kéo tớ một phát. ~BAT-331@3:-3 ~BAT-269@8:-1 !!VÀO CA!
+BBC-225 rong | %33.gian@.2*1.3 BONG.ha.giat@-.7 %34.vui@.95,-.7*1.0 | Tớ mở mắt ra. Xung quanh toàn hình lục giác. Trước mặt tớ là một con ong to đùng, tay cầm sổ, *mắt lườm đồng hồ*. ~BAT-268@.2:-6
+ can | %33.gian@0/-.12*.47 | {CT} Nhân viên mới hả? *Muộn ba phút!*
+==! NẾU PHẢI TRẢ CÔNG CHO ONG
+# vd
+BBC-174 trung | BONG.vui.noi@0 | [[tuong:Nếu ăn mật thì phải làm bù công cho ong]] Chuyện này là tưởng tượng thôi. Chứ bạn cứ yên tâm ăn mật, *chưa có con ong nào tới đòi nợ* đâu. ~BAT-087@.4:-7
+BBC-226 trung | %34.vui@.2*1.6 | [[so:1 phần 12 thìa/Mật một con ong thợ làm ra trong cả đời/Nguồn: honey.com]] Nhưng con số này là thật. Cả đời một con ong thợ chỉ làm ra khoảng *một phần mười hai thìa mật*. ~BAT-268@.3:-7
+ can | BONG.suy.Đếm_ngón_tay | Nghĩa là một thìa cà phê mật, bằng *mười hai cuộc đời* cộng lại. Mà tớ vừa xơi mấy thìa ấy nhỉ? ~BAT-160@2:-8
+BBC-225 trung | %33.nghi@.4*.95 BONG.so@-.45 =675@1.35,-.1*1.3^tinh | [[luat:Ăn mật thì phải làm bù/Một thìa bằng mười hai ca/Bù đủ thì mới được về]] Ong tổ trưởng lật sổ. Ba thìa, nhân mười hai. *Ba mươi sáu ca.* Tớ xin trả góp. Ong bảo ở đây không có trả góp. ~BAT-087@.4:-7
+== BA MƯƠI SÁU CA
+# rac 36
+BBC-225 trung | %33.hao.noi@-.45*.95 %34.vui@.95,-.7*1.0 | Sáu giờ sáng, điểm danh. "Ong một nghìn hai trăm linh bốn!" "Có!" "Ong một nghìn hai trăm linh năm!" "Có!" Tới số *bốn vạn* thì tớ ngủ gật. ~BAT-269@.3:-3 ~BAT-268@2:-7
+ can | %33.gian@0/-.12*.47 | {CT} Bông! *Bông đâu!*
+ can | BONG.Ngái_ngủ.noi | "Dạ! Thưa thầy, em quên vở ở nhà ạ!"
+BBC-225 trung | BONG.meu.Quét_nhà@0 | Ca đầu tiên là quét tổ. Ong con nào mới lớn cũng bắt đầu bằng *quét nhà*. Tớ trốn quét nhà ở nhà được mười năm. Vậy mà không trốn nổi ở đây. ~BAT-268@.3:-9
+BBC-225 trung | BONG.Choáng_váng_mắt_xoáy@-.3 %34.vui@.95,-.7*1.0 | Ca thứ ba: cho em bé ong ăn. Năm trăm em bé, nằm trong năm trăm cái phòng, *há miệng cùng một lúc*. Vừa đút xong em cuối thì em đầu lại đói. ~BAT-267@6:-6
+ can | BONG.khoc.noi | "Mẹ ơi... *con hiểu mẹ rồi*..."
+BBC-225 trung | BONG.hao.Đẽo_gỗ@-.3 %33.nghi@.5*.95 | Ca thứ năm: xây phòng. Phòng ong phải có sáu cạnh, cạnh nào cũng bằng nhau chằn chặn. Tớ xây một phòng hình tròn, có cửa sổ, có *ban công*. ~BAT-032@3:-4
+ can | %33.nghi@0/-.12*.47 | {CT} Đẹp đấy. *Đập đi.*
+BBC-225 trung | BONG.Choáng_váng_mắt_xoáy.Vẫy_tay@0 | Ca thứ tám: làm quạt máy. Mật mới hái còn loãng, ong phải đứng quạt cánh cho nước bay bớt đi. Tớ quạt từ trưa tới tối. *Nước không bay. Tớ thì bay rồi.* ~BAT-028@4:-4
+BBC-225 trung | BONG.nghi@-.35 %34.vui@.95,-.7*1.0 =676@1.2,-.1*1.3^tinh | Tới giờ cơm, tớ mừng rơi nước mắt. Ong dọn ra thực đơn: phấn hoa trộn mật, mật trộn phấn hoa, và món đặc biệt của bếp trưởng: *phấn hoa, để riêng mật*. ~BAT-073@13:-6
+ can | BONG.meu.noi | "Dạ... có *nước mắm* không ạ?"
+ trung | BONG.hao.Khoanh_tay_hờn_dỗi@-.3 %1.nghi@.5*1.5 | Ca thứ mười: gác cổng. Ai vào cũng phải ngửi xem có đúng mùi nhà mình không. Có con ong bầu đi lạc. Có con ruồi *giả giọng ong*. Có cả mèo Mướp. ~BAT-080@13:-4
+ can | %33.gian@0/-.12*.47 | {CT} Con vàng vàng kia! Có sọc! *Số hiệu bao nhiêu?*
+ can | %1.hao | Mướp nhìn quanh. Nó hắng giọng. Nó kêu: "*Vo ve*." ~BAT-080@4:-5
+BBC-225 trung | %33.nghi@.45*.95 %1.vui@-.35*1.5 | Thế mà được nhận! Lại còn được xếp vào ca nhẹ nhất: nằm lên trứng cho ấm. Mướp ngủ tám tiếng. *Lĩnh bằng khen lao động.* ~BAT-065@11:-5
+BBC-226 rong< | BONG.ha@-.4 %34.vui@.95,-.7*1.0 *118 | Rồi tới ca khó nhất: đi tìm hoa. Mỗi chuyến phải ghé năm chục, có khi cả trăm bông hoa. Hút xong bông này, chào một tiếng, *bay sang bông khác*. ~BAT-268@.3:-7
+ can | BONG.Lảo_đảo_say_xe | Tớ bay như xe ba bánh. Rẽ trái thì ra phải. Đỗ lên hoa thì *hoa gãy*. ~BAT-034@3:-4
+BBC-226 trung | %50.vui@.45/.3*1.15 BONG.nghi@-.6 | Có một em ong bay kèm tớ. Bé tí, một bên cánh hơi xơ. Trên lưng em đeo số tám mươi. Em nói nhỏ, mà *nói câu nào cũng kèm một cái cúi chào*. ~BAT-175@.4:-6
+ can | %50.vui@0*1.3 | {NHI} Dạ chị ơi, em là Tám Mươi ạ. Chị mỏi thì *chị vịn vào em* nhé.
+ can | BONG.vui.noi | "Sao em lại tên là Tám Mươi?" Em bảo, tại em nở thứ tám mươi trong ngày hôm ấy. Ngày hôm ấy *đông lắm chị ạ*. ~BAT-268@.3:-8
+BBC-225 trung | &240(0>1)@0,-.2 | Tìm được chỗ có hoa thì phải về báo. Mà ong báo tin bằng cách nhảy. Nhảy thành hình số tám. Nghiêng hướng nào thì *hoa ở hướng ấy*. Cái này là thật nhé! ~BAT-268@.3:-7
+BBC-225 trung | BONG.hao.Nhảy_số_tám_kiểu_ong@-.3 %34.nghi@.95,-.7*1.0 | Tớ xung phong. Tớ từng múa bài "Cháu lên ba" cơ mà! Tớ nhảy hình số tám. Rồi hăng quá tớ làm thêm *một cú xoay, hai cú lắc hông*. ~BAT-091@.4:-6
+ rong! | %34.vui@.0*1.5 *112 | Cả tổ ong nhìn nhau, gật gù, rồi bay vụt đi. Bốn vạn con. Theo đúng hướng tớ chỉ. ~BAT-268@.2:0
+BBC-001 rong! | THAY.ha.Chạy@-.4 %34.vui@.95,-.7*1.0 COM.ha@1.2 TEO.ha@-1.2 | Hóa ra cú lắc hông thứ hai của tớ, theo tiếng ong, nghĩa là: "*Lớp thầy Nghiêm, ngăn bàn thứ ba, có nhiều hoa lắm*." ~BAT-268@.2:-1 ~BAT-225@5:-4
+BBC-001 trung | THAY.ha.Choáng_váng_mắt_xoáy@-.35 %34.vui@.95,-.7*1.0 | Bốn vạn con ong bay vào lớp, *ngồi xuống bàn học*, khoanh tay ngay ngắn, chờ hoa. Thầy Nghiêm điểm danh hết một buổi chiều. ~BAT-268@.3:-3
+ can | THAY.ha.noi | {CT} Ai... ai bảo lớp tôi *có hoa*?
+ can | TEO.nguong.noi | {TEO} Dạ... ngăn bàn em có *gói kẹo mật ong* ạ.
+== CẢ PHỐ ĐI LÀM ONG
+# rac 41
+BBC-014 trung | BONG.khoc@-.4 BO.vui.Uống_nước@.4 | Hết ca, tớ lết được về nhà. Tớ vừa định kể khổ thì thấy bố đang uống trà. Trà gì mà thơm thế nhỉ? *Trà mật ong.* ~BAT-207@.3:-9
+ can | BO.vui.noi | {BO} Đi đâu mà bẩn thế con? Bố đang họp online. Con đợi bố nói nốt câu này... *Bụp!*
+BBC-014 trung! | BONG.ha@-.4 ME.ha@.35 *5@.0 | Bố biến mất. Chỉ còn cái ghế xoay xoay. Mẹ chạy ra, mặt trắng toát. Mẹ đang đắp mặt nạ. Mặt nạ... *mật ong*. Bụp! ~BAT-331@.5:-3 ~BAT-023@2:0 ~BAT-023@11:0
+BBC-225 rong< | BO:148.nguong@-.6 %33.gian@.4*.95 %34.vui@.95,-.7*1.0 | Sáng hôm sau, hàng dài trước cổng tổ ong. Bà nội ngâm chanh với mật. Cô bán bánh quết mật lên bánh. Thầy Nghiêm *ngậm mật cho đỡ khản giọng*. Đi làm hết! ~BAT-269@.3:-4 ~BAT-219@2:-7
+ can | BO:148.hao.noi | {BO} Theo tôi, chúng ta nên họp mười lăm phút đầu giờ, *lập một cái bảng tính*!
+ can | %33.gian@0/-.12*.47 | {CT} Anh ơi. *Anh bay đi cho tôi nhờ.*
+BBC-225 trung | ME.hao.chi@-.35 %34.vui@.95,-.7*1.0 | Riêng mẹ thì tổ ong mê lắm. Mới một buổi, mẹ xếp lại kho mật, dán nhãn từng phòng, năm trăm em bé *nằm im thin thít*. ~BAT-065@8:-5
+ can | ME.hao.noi | {ME} Có năm trăm đứa thôi à? *Ở nhà tôi có hai đứa, mệt hơn.*
+BBC-226 trung | %35.cuoi@.3*1.5 ME.nguong@-.7 | Ong chúa ngó xuống, tấm tắc. Ong chúa đội vương miện, mà cũng chẳng sướng gì. Cả ngày chỉ đẻ trứng, không được bước ra cửa. Ong chúa hỏi nhỏ mẹ tớ: "*Ngoài kia dạo này... có gì vui không chị?*" ~BAT-268@.3:-8
+BBC-225 trung | N117.hao@-.5 %33.hao@.45*.95 | Bác tổ trưởng dân phố thì gặp ong tổ trưởng. Hai tổ trưởng nhìn nhau. Hai tổ trưởng *cùng rút ra một cái còi*. ~BAT-058@6:-4 ~BAT-058@7:-4
+ can | N117.hao.noi | {TT} Tổ của tôi hai mươi ba nhà. Tổ của anh bao nhiêu? ... *Bốn vạn á?* Anh thu tiền vệ sinh kiểu gì?
+ can | %33.meu@0/-.12*.47 | {CT} Thu bằng... *phấn hoa*. Nhà nào cũng nợ.
+BBC-225 trung | THAY.hao.noi@-.4 %34.vui@.95,-.7*1.0 | Thầy Nghiêm được phân công dạy ong con. Thầy viết lên vách: "Bài một. Tả một bông hoa." Ong con nộp bài. *Bài nào cũng dính.* Thầy gỡ mãi không ra khỏi tay. ~BAT-191@4:-6
+ can | THAY.nguong.noi | {CT} Bài này tám điểm. Trừ hai điểm vì... *chấm xong bị kiến bu*.
+BBC-226 trung | N22.hao@-.4 %34.nghi@.95,-.7*1.0 | Bác bán phở đi hút mật thì cứ hút xong lại nêm. Bông này hơi nhạt. Bông kia thiếu hành. Có bông bác khen nức nở, *xin luôn công thức*. ~BAT-073@11:-5
+BBC-226 trung | N40.Lảo_đảo_say_xe@-.3 %34.vui@.95,-.7*1.0 | Bác xe ôm thì bay giỏi nhất. Đường nào bác cũng thuộc. Bác chở hẳn ba con ong sau lưng, vừa bay vừa *kể chuyện đời*. ~BAT-034@.3:-7
+ can | N40.vui.noi | {TT} Cô bám chắc nhé. Đoạn này *hay có chim sẻ* đấy.
+BBC-129 rong | N124.meu@0 | Còn phố xá thì vắng tanh. Tiệm phở đóng cửa. Trường học đóng cửa. Cột đèn giao thông vẫn chăm chỉ xanh, vàng, đỏ, mà *chẳng có ai để nó cho đi*. ~BAT-102@.3:-7
+ can | N124.meu.noi | {MA} Đỏ đấy nhé. Dừng lại nhé... *Có ai không ạ?*
+BBC-023 trung | N42.nghi@-.35 %33.gian@.4*.95 | Có người không ăn mật, mà vẫn bị gọi. Chị văn phòng cãi: "Em chỉ gội đầu thôi mà!" Ong tổ trưởng cầm chai dầu gội lên, đọc to dòng chữ bé tí: *chiết xuất mật ong*. ~BAT-044@8:-5
+BBC-001 trung | TEO.khoc@-.35 DUY.hao.noi@.4 | Tèo thì khai: hồi ba tuổi, có lần liếm vỏ hộp. Duy tính ra: hai ca rưỡi. Cộng lãi chín năm, thành *một con ong rưỡi*. ~BAT-160@7:-8
+ can | TEO.nghi.noi | {TEO} Nửa con ong thì... *làm nửa nào ạ*?
+BBC-226 rong< | %34.meu@.4,-.3*1.2 BONG.nghi@-.8 | Nhưng đông người làm thế mà mật vẫn chẳng thêm. Vì cái khó không phải là thiếu ong. Bay từ sáng tới trưa, năm cây số, *mới gặp một khóm hoa*. ~BAT-222@.3:-8
+ can | BO:148.hao.noi | {BO} Tôi đề nghị... tôi đề nghị *gọi taxi*.
+BBC-226 trung | N43.nghi@-.35 %34.nghi@.95,-.7*1.0 | Anh sinh viên mở điện thoại tra bản đồ: "Tìm hoa gần đây." Máy báo có ba kết quả. Một tiệm *hoa cưới*. Một chị tên Hoa. Một quán chè Hoa Cau. ~BAT-049@8:-5
+BBC-023 trung | %50.meu@.45/.3*1.15 BONG.nghi@-.4 | Tám Mươi dẫn tớ về đúng phố nhà tớ. Em sà xuống một chậu hoa rất đẹp trên ban công. Em cắm vòi vào. Em nghiêng đầu. Rồi em *lịch sự cúi chào bông hoa, bay đi*. ~BAT-061@12:-6
+ can | %50.meu@0*1.3 | {NHI} Dạ... hoa nhựa ạ. Hôm qua em cũng nhầm. *Hôm kia em cũng nhầm.*
+ can | BONG.nguong | Tớ nhìn quanh. Bê tông, xi măng, dây điện, mái tôn. Phố tớ đẹp thế. Mà *không có gì cho ong ăn* cả. ~BAT-207@.3:-9
+BBC-023 trung | BONG.nghi.noi@-.45 %50.nghi@.45/.3*1.15 | Tớ hỏi em: "Hồi trước phố này có hoa không?" Em kể, bà của em nói lại, ngày xưa chỗ quán trà đá là một hàng *cây hoa sữa, hoa bưởi, hoa cau*. ~BAT-222@.3:-9
+ can | %50.long@0*1.3 | {NHI} Dạ. Bà em bảo, hồi ấy sáng đi chợ, trưa đã về. *Còn được ngủ trưa* ạ.
+== CA MƯỜI BẢY
+# giai
+BBC-225 trung | BONG.Choáng_váng_mắt_xoáy@0 =675@.85,-.1*1.5^tinh | Tới ca thứ mười sáu thì tớ hết hơi. Thẻ của tớ còn hai mươi ô trống. Lưng tớ đau. Cánh tớ mỏi. Và ô cuối cùng ghi "ngủ trưa" thì *chưa ai được đánh dấu bao giờ*. ~BAT-268@.3:-9
+ can | BONG.hao.noi | Bông Đại Tỷ là ai nào! Thiếu một mình tớ, *tổ ong có sập đâu*!
+BBC-225 trung | BONG.hao.Đi_rón_rén@-.35 =539@.5,.0*1.3 | Tớ lấy cái gối, buộc hai cái que lên làm râu, vẽ thêm mấy cái sọc. Tớ đặt nó đứng vào chỗ của tớ. *Giống y hệt.* Rồi tớ trốn. ~BAT-024@6:-5
+ can | %33.nghi@0/-.12*.47 | {CT} Bông dạo này ngoan quá. Đứng im thế kia, *chẳng cãi câu nào*.
+BBC-123 rong< | BAN:124.cuoi@.35 BONG:088.cuoi.chay@-.4 | Tớ trốn về quê bà ngoại. Ở quê thì có võng, có gió, có bà. Tớ đánh một giấc *từ trưa tới chiều*, sướng ơi là sướng! ~BAT-222@.3:-7 ~BAT-205@8:-8
+BBC-123 trung | BAN:124.cuoi.noi@-.3 BONG:088.vui@.4 | Bà vừa quạt cho tớ vừa kể chuyện vườn. Mùa này là mùa xoài. Mọi năm, giờ này đã thấy quả bằng *đầu ngón tay* rồi. ~BAT-222@.3:-8
+BBC-228 rong< | BAN:124.nghi@.3 BONG:088.nghi@-.5 | Tỉnh dậy, tớ thấy bà đứng ngoài vườn. Đứng lâu lắm. Cây xoài nở hoa trắng xóa. Cây nhãn nở hoa. Cây chanh nở hoa. Mà *không cành nào có quả*. ~BAT-207@.3:-8
+ can | BAN:124.nghi.noi | {BAN} Lạ nhỉ. Hoa đẹp thế này. Mà mùa này bà chẳng thấy *con ong nào qua cả*.
+# buon
+ can | BAN:124.nghi.noi | {BAN} Chắc năm nay chúng nó bận. *Hay có đứa nào ốm.*
+BBC-228 trung | BONG:088.ha@-.35 =675@.4,.0*1.6^tinh | Tớ thò tay vào túi. Cái thẻ ong vẫn còn ở đó. Tớ lật ra mặt sau. Ca mười bảy, địa điểm: *vườn bà ngoại*. Người phụ trách: Bông. ~BAT-331@11:-5
+ can | BONG:088.khoc | Hóa ra tớ có trốn ai đâu. Tớ trốn... *bà tớ*. ~BAT-207@.3:-9
+BBC-228 trung | BAN:124.nghi.Nghiêng_đầu@-.1 | Bà cầm một nhúm bông gòn, kiễng chân lên, chấm hoa này, rồi chấm sang hoa kia. Bà làm *thay việc của ong*. Cả vườn mấy vạn bông hoa. Lưng bà thì còng. ~BAT-207@.3:-9
+ can | BAN:124.long.noi | {BAN} Được quả nào hay quả ấy. *Để phần chị em nhà Bông.*
+BBC-226 trung Hoàng_hôn_cam | %50.khoc@.45/.3*1.15 BONG:088.ha.chay@-.8 | Rồi tớ nghe một tiếng vo ve rất nhỏ. Ở tít cuối vườn. Tám Mươi. Em bay một mình, giỏ phấn nặng trĩu, *lảo đảo như lá rơi*. Em bay thay ca cho tớ. Từ sáng. ~BAT-175@6:-4
+ can | %50.khoc@0*1.3 | {NHI} Dạ... không sao ạ. Còn có... *chín cây nữa thôi*.
+ can | BONG:088.khoc.noi | "Em ơi! *Dừng lại! Nghỉ đi!* Ca này là của chị mà!"
+# nghi 41
+BBC-228 trung Đêm_đèn_đường | %50.nghi@.45/.3*1.15 BONG:088.long.ngoi@-.45 | Tớ đỡ em xuống lòng bàn tay. Em nhẹ như không. Hai chị em ngồi dưới gốc xoài. Em thở một lúc rồi mới nói được. ~BAT-207@.3:-9
+ can | %50.long@0*1.3 | {NHI} Dạ không sao đâu ạ. Em sắp xong phần của em rồi. *Một phần mười hai thìa.*
+ can | %50.long@0*1.3 | {NHI} Em hay tự hỏi... người ăn cái phần ấy của em, *người ta thấy có ngon không ạ*?
+ can | BONG:088.khoc | Tớ không trả lời được. Tối hôm ấy tớ ăn ba thìa. Vừa ăn vừa lướt điện thoại. Bạn hỏi tớ nó vị gì, *tớ chịu*. ~BAT-207@.3:-10
+ can | BONG:088.khoc.noi | "Chị xin lỗi. Chị ăn hết phần của *ba mươi sáu bạn*. Mà chị... không để ý."
+ can | %50.vui@0*1.3 | {NHI} Thế thì lần sau... chị *ăn chậm chậm thôi* nhé ạ.
+== TRẢ BẰNG HOA
+# giai 47
+BBC-228 rong Sáng_sớm_tinh_mơ | BONG.hao.Chạy@-.3 *118 | Năm giờ sáng, tớ đeo giỏ vào, buộc chặt hai cái râu. Tớ bay. Hoa xoài, hoa nhãn, hoa chanh. Không sót bông nào. Hôm ấy *không ai phải điểm danh tớ*. ~BAT-268@.3:-6
+ can | BONG.Lảo_đảo_say_xe | Tớ vẫn bay dở. Tớ vẫn đâm vào cành. Nhưng tới bông nào, tớ cũng *dừng lại, chào một tiếng*. Hai trăm bông. Ba trăm bông. ~BAT-268@.3:-8
+ can | %50.cuoi@0*1.3 | {NHI} Chị ơi... *chị làm rơi giày* kìa ạ.
+BBC-228 trung | BAN:124.ha@-.3 BONG.cuoi.vay@.5 | Bà ngoại ngẩng lên, thấy một con ong to bằng đứa cháu, thắt nơ, đang *vẫy tay với bà*. Bà dụi mắt. Rồi bà rót chén nước, đặt lên bờ rào. ~BAT-061@10:-6
+BBC-225 trung | %33.nghi@.4*.95 BONG.hao@-.45 =675@1.35,-.1*1.3^tinh | Tớ về tổ, tự nhận lỗi. Tớ làm nốt hai mươi ca. Xong hết! Nhưng ong tổ trưởng vẫn chưa gấp sổ. Bác quay cuốn sổ lại cho tớ xem. ~BAT-044@11:-4
+ can | %33.meu@0/-.12*.47 | {CT} Cháu thì hết nợ. Nhưng *cả phố nhà cháu*... còn mười hai nghìn ca.
+ can | BONG.ha | Mười hai nghìn ca! Làm tới *khi Bi lấy vợ* cũng chưa xong! ~BAT-064@2:-4
+BBC-225 trung | BONG.suy@0 | Tớ ngồi nghĩ. Mình quét tổ thì vụng. Quạt cánh thì yếu. Bay thì gãy cả hoa. Làm ong thì tớ chịu thua. Vậy có việc gì mà *ong không làm được, còn người thì làm được* không? ~BAT-160@.3:-8
+ can | BONG.nghi.Gãi_đầu | Tớ nhìn cái thẻ. Tớ nhìn cái bản đồ hoa. Trên bản đồ, chỗ phố tớ là *một ô trắng tinh*. ~BAT-160@.3:-8
+ can | BONG.ha.noi | Có! *Trồng hoa!* ~BAT-331@.6:-2
+BBC-225 trung | BONG.hao.Phát_biểu_trên_bục@-.35 %34.vui@.95,-.7*1.0 | Tớ trèo lên cái thùng mật, dõng dạc đọc đề án. Đề án có đúng một trang. Ở giữa trang vẽ một bông hoa. Bên dưới ghi: *nhiều hoa vào*. ~BAT-191@3:-6
+BBC-225 trung | BONG.hao.noi@-.45 %33.suy@.4*.95 | "Bác ơi, thế một luống hoa thì đổi được bao nhiêu ca ạ?" Ong tổ trưởng bấm đốt chân. Có hoa ngay đầu ngõ, mỗi con ong đỡ phải bay năm cây số. Nhân với *bốn vạn con*... ~BAT-160@8:-7
+ can | %33.ha@0/-.12*.47 | {CT} Hết nợ. *Hết nợ rồi còn dư!*
+BBC-023 rong< | BO.vui@-.9 ME.vui@-.35 N117.hao@.2 =678@.8,.0*1.4^tinh BI.cuoi.nhay@1.4 | Thế là cả phố được về. Và cả phố xắn tay áo. Hạt giống phát tới từng nhà. *Hoa ngõ*, gói nào cũng ghi thế. ~BAT-224@.3:-7
+ can | N117.vui.noi | {TT} A lô, a lô! Ai chưa có hạt thì ra nhà văn hóa nhận. *Ong đang đợi, bà con ơi!*
+BBC-023 trung | N117.hao.Cấy_lúa,_bới_đất@-.35 BO.vui@.4 | Trồng ở đâu? Ở mọi chỗ! Bác tổ trưởng trồng vào cái loa phường cũ. Bố trồng trong *đôi giày đi làm*. Mẹ bảo thế càng tốt, đỡ mùi. ~BAT-073@11:-5
+BBC-023 trung | TEO.vui.Cấy_lúa,_bới_đất@-.35 BI.hao@.35 | Tèo trồng một cái kẹo mút, tưới nước ba ngày. Không mọc hoa. Mọc *một đàn kiến*. Bi thì đứng canh chậu hoa từ sáng tới tối, bắt nó phải lớn. ~BAT-266@7:-5
+ can | BI.gian.noi | {BI} Lớn đi! *Anh đếm tới ba nhé!*
+BBC-023 trung | N40.vui@-.35 =678@.45,.0*1.6^tinh | Bác xe ôm trồng hoa ngay trên yên sau. Khách đi một cuốc, xuống xe *thơm như đi chùa*. Có hôm bác chở khách, chở luôn cả ong. ~BAT-034@.3:-7
+ can | N40.cuoi.noi | {TT} Khách với ong *cùng đường thì ghép chuyến*. Tiện cả đôi bên.
+BBC-055 trung | N22.vui.noi@-.35 =031@.4,.2*1.7 | Bác bán phở trồng hoa hành. Ong thích lắm. Mùa ấy cả tổ có một mẻ mật *vị phở*. Ong chúa ăn xong, gọi thêm quẩy. ~BAT-073@9:-5
+BBC-001 trung | THAY.long@-.35 COM.cuoi@.35 =113@1.1,-.1*1.3 | Thầy Nghiêm trồng một chậu trên bàn giáo viên. Thầy bảo mấy chục năm nay thầy đứng giữa bụi phấn. Giờ thầy muốn thử... *phấn hoa*. ~BAT-073@11:-5
+BBC-021 trung | BA.cuoi@-.35 N76.cuoi@.4 | Bà nội trồng ở ban công. Bác Tư trồng trong cái mũ bảo hiểm. Bác Ba bỏ hẳn chậu hoa nhựa, *xin lỗi con ong* đang đứng đợi ở đó từ hôm kia. ~BAT-061@11:-6
+ can | N75.nguong.noi | {TT} Chú tưởng cháu là... *cái nam châm tủ lạnh*.
+BBC-168 trung | N170.vui.noi@-.35 N169.cuoi@.4 | Phường thì ra hẳn một quyết định. Mỗi nhà, một chậu hoa. Không nộp phạt. Không kiểm tra. Chỉ có một dòng cuối: "*Trồng để có bạn tới chơi*." ~BAT-046@11:-5
+BBC-129 trung | N124.vui.noi@-.3 =678@.4,-.1*1.4^tinh %50.vui@.95/.4*1.0 | Cả cột đèn giao thông cũng được treo một giỏ hoa. Bác đèn sướng lắm. Từ hôm ấy, đèn xanh kêu "mời đi", đèn đỏ kêu "*mời ngửi*". ~BAT-046@11:-6
+# ket
+BBC-023 trung | BONG:063.nghi.ngoi@-.35 BI.Ngủ_gật@.35 =678@1.0,-.2*1.2^tinh | Gieo xong rồi thì chờ. Một ngày. Hai ngày. Mười ngày. Đất vẫn là đất. Tớ mới biết: có việc *làm nhanh cũng không xong*. Phải đợi. ~BAT-160@.3:-8
+BBC-227 rong> | *118 %50.vui@-.5/.3*1.0 BONG:063.cuoi@.4 | Ba tuần sau, phố nở. Nở suốt từ đầu ngõ tới cuối ngõ. Vàng, tím, đỏ, cam. Buổi sáng mở cửa ra, *cứ như ai bật đèn*. ~BAT-331@.6:-3 ~BAT-268@5:-7
+BBC-226 rong< | %35.vui@.25*1.1 %50.vui@-.75/.3*1.0 | Hôm ấy cổng tổ ong mở ra. Ong chúa thò đầu, nhìn ra cái phố đầy hoa. Ong chúa đứng im rất lâu. Rồi nhờ Tám Mươi *ngắt hộ một cánh hoa*, để đầu giường. ~BAT-331@11:-6
+BBC-227 trung | %33.cuoi@.4*.95 BONG:063.long@-.5 | Ong tổ trưởng tới tận nơi kiểm tra. Bác đi một vòng. Bác gạch một đường thật dài trong sổ. Rồi bác đánh dấu vào cái ô cuối cùng: *ngủ trưa*. ~BAT-046@9:-3
+ can | %33.long@0/-.12*.47 | {CT} Bốn vạn con ong... hôm nay lần đầu tiên *được ngủ trưa*. Khẽ thôi nhé.
+BBC-227 trung | %50.cuoi@.45/.3*1.15 BONG:063.cuoi@-.5 | Tám Mươi giờ không phải bay xa nữa. Em nhận khu ban công nhà tớ. Sáng nào em cũng gõ cửa kính, *cúi chào một cái*, rồi mới vào làm. ~BAT-175@6:-4
+ can | %50.cuoi@0*1.3 | {NHI} Dạ, em chào nhà mình ạ. Hôm nay hoa nhà mình... *hoa thật rồi* ạ.
+BBC-123 trung | BAN:124.cuoi@-.35 =755@.35,.1*1.6 BI:147.cuoi@1.1 | Vườn bà ngoại đậu quả kín cành. Bà gửi lên một sọt xoài. Trong sọt có mẩu giấy, chữ run run: "*Cho Bông. Và cho con ong thắt nơ.*" ~BAT-331@11:-6
+ can | BAN:124.cuoi.noi | {BAN} Con ong ấy *bay dở lắm*. Nhưng mà nó chào bà.
+BBC-015 trung | BONG:063.long@-.3 =674@.4,.2*1.4^tinh =673@.95,-.1*1.2 | Tối ấy, trên bàn lại có một lọ mật. Tớ lấy một thìa. Đúng một thìa. Tớ tắt điện thoại đi. Tớ ăn *thật chậm*. ~BAT-207@.3:-9
+ can | BONG:063.vui.Đếm_ngón_tay | Mười hai bạn ong. Tớ đếm nhẩm từng bạn một. Bạn quét tổ. Bạn quạt mát. Bạn gác cổng. Bạn *đi năm cây số*. ~BAT-207@.3:-9
+ can | BONG:063.long | Có mùi hoa xoài. Có mùi nắng. Có cả mùi *ban công nhà mình*. Tám Mươi ơi. Ngon lắm. ~BAT-331@5:-5
+BBC-014 can | BONG:063.long.noi | Tớ học được một điều. Cái gì ngọt cũng có người làm ra. Mình không làm thay họ được. Nhưng mình có thể *ăn cho đàng hoàng*, và làm cho đường đi của họ ngắn lại. ~BAT-331@11:-6
+# lat
+BBC-015 trung | BI.vui.Uống_nước@.35 BONG:063.nghi@-.4 | Chuyện tới đây tưởng là hết. Bi nghe tớ kể, gật gù, bảo từ nay nó không ăn mật nữa cho lành. Nó chỉ *uống sữa* thôi. Nó tu một hơi hết cốc. ~BAT-078@9:-4
+BBC-015 trung! | BONG:063.ha.giat@-.1 *5@.6 | Bụp. Cái ghế của Bi trống không. Rồi từ rất xa, vọng lại một tiếng kêu. ~BAT-023@.2:2 ~BAT-289@4.5:0 !!Ò Ò Ò!
+# chao
+BBC-227 can | BONG:063.cuoi.nghieng | Nếu mỗi món mình ăn đều gửi mình đi làm bù một ngày, thì *hôm nay bạn sẽ phải làm nghề gì*? Kể tớ nghe với!
+ trung | BONG:063.cuoi.vay@-.3 | [[ket:XEM TIẾP PHIM NÀY NHA!]] Đăng ký cho Bông nhé, *Tám Mươi* cúi chào bạn một cái. Bông chào bạn! +7s
