@@ -1,0 +1,147 @@
+tap: 1076
+khung: ngang
+phim: 76
+ten: Ai góp ý thì phải tự đẽo
+nhom: Cổ tích bị lỗi
+do: BONG=153
+bia: GÓP Ý LÀ/PHẢI LÀM
+bia_kieu: vat
+bia_lech: -.2
+bia_gan: 1.45,.53,.42
+bia_canh: 3
+bia_luc: 0.5
+tieude: Ai Góp Ý Thì Phải Tự Làm Phần Đó | Phim Hoạt Hình 3D Bông Đại Tỷ
+mota: Bông làm một con diều. Ai đi ngang cũng góp ý: đuôi ngắn, giấy mỏng, màu xấu. Bác thợ đẽo cày trong truyện cổ tặng Bông một cuộn dây lạ: ai góp ý phần nào thì sợi dây kéo luôn người ấy vào làm phần đó. Cả phố thành xưởng, con diều to bằng tòa nhà. Rồi không ai dám nói gì nữa, kể cả khi Bi nhìn thấy một chỗ nứt.
+tukhoa: đẽo cày giữa đường, thả diều, góp ý, cổ tích hiện đại, phim hài gia đình, làm việc nhóm, phim hoạt hình 3D, con diều khổng lồ
+ghim: Bạn muốn góp ý gì cho phim này không? Cẩn thận nhé, sợi dây đang ở gần bạn đấy 🪁
+# mo
+BBC-023 trung | N117.nghi.chi@.4 BONG.vui.Cúi_nhặt@-.35 =403@-.95,.0*1.2 | Bác tổ trưởng đi ngang, chắp tay sau lưng, nhìn con diều tớ đang làm. Bác tặc lưỡi. Bác nói đúng sáu chữ: ~BAT-010@.2:-9
+ can | N117.nghi.noi | {TT} *Đuôi gì mà ngắn thế cháu?*
+ trung! | N117.ha.keo^truot=-.2@.7 BONG.vui@-.55 *128 | Vèo! Một sợi dây đỏ phóng ra, quấn quanh bụng bác, kéo bác ngồi phịch xuống đất, dúi vào tay bác một bó giấy. *Đan đi bác ơi!* ~BAT-238@.2 ~BAT-059@1 ~BAT-031@2.5 !!VÈO!
+BBC-242 rong> | N117.roi.Kéo_dây_cả_nhóm@-.6 N75.roi@-.1 =706@.95,-1.2*1.1^tinh BONG.hao.hong@.45,.2 | Và đó là lý do phố tớ có con diều *to bằng tòa nhà*. ~BAT-281@.3:-4 ~BAT-225@2:-3
+==! AI GÓP Ý THÌ PHẢI TỰ ĐẼO
+# vd
+BBC-018 trung | BONG.vui.viet@-.3 BI.long@.4 =403@1.05,-.3*1 | Chủ nhật này thành phố có *hội thả diều*. Đội phố tớ năm nào cũng về bét. Năm ngoái diều của bố tớ bay được bốn giây. Rồi nó bay ngược vào nồi canh nhà bác Tư. ~BAT-008@.3:-9
+BBC-019 trung | ONG.hao.cat@-.3 =403@.4,.1*1.4 | Năm kia là diều của ông nội. Diều đẹp quá, vẽ rồng vẽ phượng. Tới giờ thả thì ông ôm chặt: "*Ông không nỡ.*" Thế là mất lượt.
+BBC-170 trung | N117.hao.Gọi_loa_tay@-.3 =226@.5,.1*1.3 | Năm kìa là diều của bác tổ trưởng, gắn kèm *cái loa phường*. Nó bay lên được, và nó thông báo lịch cắt nước cho ba huyện bên cạnh. ~BAT-174@5:-5
+ can | BONG.hao.gio | Năm nay tớ nhận làm. Ba thanh tre, một tờ giấy, một cái đuôi. Đơn giản. *Không ai phải góp ý gì hết.* ~BAT-065@5
+BBC-023 trung | BONG.vui.Cầm_bút_viết@-.4 N47.nghi.chi@.4 | Tớ đem ra ngõ ngồi làm cho sáng. Năm phút sau, bà đi chợ dừng lại: "*Giấy mỏng thế.* Rách đấy cháu." Tớ thay giấy dày. ~BAT-044@8:-5
+ trung | N75.nghi.chi@.4 BONG.nguong@-.4 | Bác Ba dừng lại: "Giấy dày thế thì *nặng*. Bay sao được?" Tớ thay lại giấy mỏng. ~BAT-044@7:-5
+ trung | N21.nghi.hong@.45 N30.nghi.gai@.95,-.3 BONG.roi@-.4 | Cô bán rau chê màu xanh buồn. Chú giao hàng chê màu đỏ chói. Một chị đi xe máy *không dừng lại*, chỉ hét vọng: "*Méo kìa em ơi!*" ~BAT-181@8:-4
+ can | BONG.Choáng_váng_mắt_xoáy | Tớ nghe hết. Ai nói tớ cũng sửa. Tới bốn giờ chiều, tớ nhìn lại con diều. Nó thành... *một cái quạt*. ~BAT-034@7
+BBC-018 trung | BONG.meu.Ngồi_bệt_ôm_gối@-.2 =314@.45,.1*1.5 | Mẹ bảo thôi cũng được, *trời đang nóng*.
+ trung | BO.vui.gio@.35 BONG.chan@-.4 =314@0,.2/.3*1.1 | Bố cầm lên phe phẩy, gật gù: "Ơ, *mát thật đấy con ạ*." Bố thật lòng khen. Tớ thật lòng muốn khóc. ~BAT-028@4:-8
+== BÁC THỢ ĐẼO CÀY
+# vd 25
+BBC-244 rong | N255.chan.Đẽo_gỗ@-.3 BONG.meu.di@.95^di=.5 | Tớ buồn quá, đi bộ ra đường làng. Bên gốc đa có một bác đang ngồi đẽo gỗ. Quần áo bác cũ lắm. Cũ kiểu *trong sách Tiếng Việt*. ~BAT-280@.4 ~BAT-105@.2:-9
+ trung | N255.Bực_mà_nhịn.noi@.35 BONG.nghieng@-.4 | {ONG} Bác đẽo cái cày. Đẽo được *năm trăm năm* rồi cháu ạ.
+ trung | N255.chan@.35 =707@-.3,.2*1.4 | Người thì bảo to quá, bác đẽo bớt. Người bảo nhỏ quá, mà gỗ thì có mọc lại đâu. Bây giờ cái cày của bác... *vừa đủ xỉa răng*. ~BAT-280@6:-5
+ can | N255.chan.noi | {ONG} Có anh kia góp ý xong thì đi luôn. Bác chờ mãi để hỏi thêm một câu. Năm trăm năm nay... bác *chưa gặp lại anh ấy*.
+ can | BONG.ha | "Bác ơi! Có phải bác là bác *Đẽo Cày Giữa Đường* không ạ? Cháu học bài về bác rồi! Cháu được sáu điểm!"
+ trung | N255.vui.dua@.45 BONG.long@-.5 =710@.0,.4*.55 | Bác cười buồn. Rồi bác lấy sau lưng ra một cuộn dây đỏ, dặn: "Dây này nằm cạnh bác năm trăm năm. Nó nghe góp ý *nhiều quá, nó cáu*. Cháu cầm lấy mà buộc diều." ~BAT-331@10:-4
+# vd 33
+BBC-023 trung | BONG.nghi@-.5 =710@.35,.1*.7 =403@1.05,-.3*1.1 | [[luat:Góp ý phần nào làm phần ấy/Dây kéo, không cãi được/Xong việc mới được về]] Tớ buộc sợi dây vào diều. Tớ chờ. Người đầu tiên đi ngang là bác tổ trưởng. Đoạn sau thì *bạn xem rồi đấy*.
+BBC-023 trung! | N75.ha.keo^truot=.1@1 N117.roi@-.45 *128@.4,.1 | Bác Ba thấy lạ, dừng lại hỏi: "Ơ, dán kiểu gì thế, hồ *loãng* rồi!" Vèo. Bác Ba ngồi quấy hồ. ~BAT-238@6 ~BAT-059@6.8
+ trung | N47.ha@-.4 N75.roi@.3 N117.roi@.95,-.3 | Bà đi chợ kêu: "Phải có *sáo* mới hay chứ!" Vèo. Bà ngồi khoét sáo trúc. Bà khoét rất khéo. Hóa ra ngày bé bà là *vua thả diều* cả xã, mà năm mươi năm nay chưa ai hỏi. ~BAT-238@3 ~BAT-284@8:-6
+ trung | COM.vui.gio@-.4 =021@.3,.1*1 =021@.75,-.1*.8 | Cốm tới chơi, buột miệng: "Sao diều không có *nơ*?" Vèo. Cốm thắt bốn mươi cái nơ. Cốm bảo kéo thì kéo, đằng nào Cốm cũng định thắt. ~BAT-238@4
+ trung | TEO.ha.keo@-.35 MIT.cuoi@.45 *128@-.3,.2 | Tèo thì chê: "Làm gì mà không ai *bán nước* thế?" Vèo. Tèo pha trà đá. Hai nghìn một cốc. Tới chiều nó giàu nhất xưởng. ~BAT-238@4 ~BAT-078@6:-5
+BBC-023 trung | N117.nguong@-.4 N47.vui.chi@.4 =708@0,.3*.9 | Bác tổ trưởng đan mãi không được, bà đi chợ dạy cho cách bện ba sợi. Hai người ở cạnh nhà nhau *hai mươi năm*, hôm nay mới biết tên nhau. ~BAT-331@9:-6
+ can | BONG.cuoi | Một buổi chiều, tớ có mười hai người làm. Mỗi người đúng cái phần *mình vừa chê*. Không ai kêu ca. Vì kêu là thêm việc. ~BAT-073@7:-5
+BBC-014 trung! | ME.nghi.hong@.35 BO.nguong@-.4 =122@.95,-.2*1.3 | Về nhà, sợi dây vẫn còn trong túi tớ. Bố nhìn quanh: "Nhà mình dạo này *hơi bừa* em nhỉ?" ~BAT-066@5
+ trung! | BO.roi.Quét_nhà@-.3 ME.cuoi.vo@.45 *128@-.3,.2 | Vèo! Chổi vào tay trái, giẻ vào tay phải. Mẹ vỗ tay, *lần đầu tiên trong mười lăm năm*. Mẹ xin tớ một đoạn dây. Mẹ bảo để buộc rau. ~BAT-238@.2 ~BAT-072@4
+BBC-025 trung | N21.vui@.55 N42.ha.keo@-.55 =044@.0,.35/.3*1.2 | Mẹ cho cô bán rau mượn một khúc buộc mớ muống. Khách nào chê: "Rau gì héo thế?" là bị kéo ra *tưới cả luống*. Chợ hôm ấy lịch sự hẳn. ~BAT-238@6 ~BAT-104@.2:-8
+== DIỀU TO BẰNG TÒA NHÀ
+# rac 36
+BBC-242 rong< | N257.vui.gio@-.8 N51.vui@-.25,-.3 N22.vui@.3 N30.vui@.85,-.3 =708@1.2,.2*1 | Sang ngày thứ hai, phố tớ thành cái xưởng. Càng đông người, càng nhiều ý kiến. Càng nhiều ý kiến, *càng đông người*. Con diều cứ thế to ra. ~BAT-219@.3:-7 ~BAT-280@3:-6
+ trung | N22.hao.noi@-.4 N51.nghi@.4 | Bác bán phở bảo: diều này nên có *cái cửa sổ*. Chú thợ điện bảo: có cửa sổ thì phải có đèn. Có đèn thì phải có công tắc. Vèo, vèo, vèo. ~BAT-238@7 ~BAT-238@8 ~BAT-238@9
+ trung | BI.long.gio.noi@-.35 BONG.vui@.4 | {BI} Em thấy nên có *mặt cười*! Nhưng mà em đang vẽ sẵn rồi, nên khỏi kéo em nhé!
+ trung | HT.hao.gio@-.35 =711@.45,.0*1.2 | Thầy hiệu trưởng góp ý: diều phải có *tính giáo dục*. Vèo. Thầy ngồi chép bảng cửu chương lên cái đuôi. Tới chỗ bảy nhân tám thầy dừng lại, nhìn quanh. ~BAT-238@4
+ trung | ONG.vui.gio@-.35 %9@.45*1.6^tinh | Ông nội bảo diều thì phải *biết gáy*. Thế là có con gà ngồi buồng lái. Nó là phi công duy nhất trong lịch sử có mào. ~BAT-173@3:-3 ~BAT-238@4.5
+ trung | DUY.hao@-.4 =711@.4,-.1*1.6^tinh | Duy kẻ cái bảng phân việc. Mục một: đuôi. Mục hai: hồ. Tới mục *một trăm linh tám*: gãi lưng cho người dán hồ. ~BAT-191@4:-5
+BBC-071 trung! | N256.hao.dt@-.2 =067@.7,-.2*1 | Có một chú *chuyên gia trên mạng*. Chú ngồi phòng máy lạnh, cách đây ba trăm cây số, gõ bình luận: "Làm sai hết. Khung tre *phải vót nghiêng bốn mươi lăm độ*." ~BAT-127@5:-4
+BBC-242 trung! | N256.ha.roi@.2^roi BONG.ha.lui@-.5 *128@.2,.4 | Bụp! Chú rơi thẳng xuống giữa xưởng, vẫn mặc *quần đùi*, tay còn cầm cốc trà sữa. Sợi dây chui ra từ màn hình điện thoại! ~BAT-187@.2 ~BAT-031@.8 !!CHUYÊN GIA!
+ trung | N256.nguong@-.35 N255.Mặt_nghiêm_kiểu_thủ_tục.dua@.4 =709@0,.4*1.2 | Người ta đưa cho chú con dao vót tre. Chú cầm *đằng lưỡi*. Chú hỏi nhỏ: "Cho em hỏi... cái này bật ở đâu ạ?" ~BAT-034@8
+ trung | N255.nghi.chi@.4 N256.meu.Đẽo_gỗ@-.35 | Chú vót một thanh, đứt tay hai lần. Vót hai thanh, đứt tay một lần. Tới thanh thứ mười thì *không đứt nữa*. Chú nhìn cái thanh tre như nhìn đứa con đầu lòng. ~BAT-280@3:-5
+BBC-014 trung | N256.vui.Ăn_bằng_đũa@-.35 ME.vui.dua@.4 =089@0,.4*1.3 | Tối ấy chú ngủ nhờ nhà tớ. Chú ăn ba bát cơm. Chú bảo đây là bữa cơm đầu tiên trong năm chú ăn mà *không cầm điện thoại*. Vì dầu mỡ dính đầy tay, có cầm được đâu. ~BAT-079@4:-6
+ can | BONG.cuoi.che | Bốn mươi lăm độ thì chú thuộc. Còn thanh tre thì đây là *lần đầu hai bên gặp mặt*.
+BBC-179 trung! | N181.nghi.noi@-.3 N170.ha@.4 | {CT} Hội đồng thành phố có ý kiến! Con diều này cần phải... *cân đối, hài hòa*... Ơ? Ơ kìa?! ~BAT-238@6.5
+BBC-242 trung | N181.Choáng_váng_mắt_xoáy.keo@-.35 N170.roi.keo@.35 | Cả hội đồng bị kéo tới, mỗi bác giữ một góc diều cho nó *cân đối*. Giữ sáu tiếng. Từ hôm ấy hội đồng họp rất ngắn. ~BAT-249@8:-5
+BBC-242 rong+ | =706@.3,-1*1.4^tinh BONG.ha.Ngước_trời_chỉ_trỏ@-.8,.2 COM.ha.Ngước_trời_chỉ_trỏ@-.35,.0 | Chiều thứ Tư, con diều cao bằng *ba tầng nhà*. Có sáo, có đèn, có mặt cười, có cả ban công để phơi quần áo. ~BAT-281@.3:-3
+ trung | DUY.nghi.noi.Đếm_ngón_tay@.35 BONG.hao@-.4 | {DUY} Theo tớ tính, con diều này nặng *tám trăm cân*. Muốn bay phải có bão cấp mười hai. Hoặc... phải có thật nhiều người kéo.
+# rac 38
+BBC-026 trung | N22.vui.dua@.35 N50.Đơ_cứng.Ăn_bằng_đũa@-.4 =031@0,.45*1.2 | Nhưng rồi có chuyện lạ. Dây ấy nó *đẻ nhánh*. Nó bò khắp thành phố. Ông khách ăn phở, thấy hơi nhạt. Ông há miệng... rồi ông *ngậm lại*, cười, húp hết. ~BAT-012@.3:-8
+ can | N50.Cười_gượng_méo_miệng.noi | {BO} Phở... *rất là phở* bác ạ!
+BBC-084 trung | N200.nghi.gio@.4 N75.Cười_gượng_méo_miệng@-.35 | Bệnh viện, bác sĩ hỏi: "Bác đau chỗ nào?" Bác Ba ôm bụng, mặt xanh lè: "Dạ *không, tôi khỏe lắm*!" Kêu đau là phải tự mổ, ai mà dám.
+BBC-001 trung | THAY.nghi.hong@.4 TEO.Đơ_cứng@-.4 COM.Đơ_cứng@-.95,-.3 | Ở lớp, thầy Nghiêm hỏi: "Bài văn của bạn có chỗ nào chưa hay?" Ba mươi lăm đứa nhìn trần nhà. Ai dám nói! Nói là phải *viết lại hộ bạn*. ~BAT-098@.3:-6
+BBC-029 trung | N26.vui@.35 N92.Cười_gượng_méo_miệng@-.4 | Tiệm cắt tóc còn khổ nữa. Anh kia soi gương, thấy tóc mình như *cây chổi bị sét đánh*. Anh gật đầu lia lịa: "Đẹp! Đẹp! Đúng ý em!" Rồi anh ra cửa đứng khóc. ~BAT-147@4 ~BAT-062@11:-6
+BBC-030 trung | %1@-.3*1.7^tinh =043@.55,.2*1.4 | Chỉ có mèo Mướp là vẫn chê. Mẹ cho ăn cá khô, nó quay mặt đi: "Meo." Vèo! Sợi dây lôi nó ra bờ hồ, dúi vào chân nó *cái cần câu*. ~BAT-080@4 ~BAT-238@5.5
+ can | BONG.cuoi.che | Nó ngồi câu cả buổi chiều. Câu được *một chiếc dép*. Từ đó nó ăn cá khô, và ăn rất lễ phép. ~BAT-061@4 ~BAT-080@7:-5
+BBC-116 trung | BO.hao.Cầm_micro_kể_chuyện@-.3 N94.Đơ_cứng.vo@.75 | Quán karaoke, bố tớ hát. Bố hát lệch từ câu đầu tới câu cuối, lệch cả đoạn không có lời. Cả quán đứng dậy *vỗ tay ba phút*. Bố tưởng thật, bố hát thêm bài nữa. ~BAT-143@.3:-5 ~BAT-072@7:-5
+BBC-229 trung | N238.Cười_gượng_méo_miệng@0 | Bản tin tối hôm ấy dài mười một giây: "Kính chào quý vị. Hôm nay mọi thứ *đều rất tốt*. Kính chào quý vị." ~BAT-049@.4:-4
+BBC-023 rong toi=.15 | N172.Đơ_cứng@-.1 N117.Đơ_cứng@1.05 | Tới thứ Năm, cả thành phố *im như tờ*. Không ai chê. Không ai góp. Ai cũng cười, ai cũng gật, và ai cũng... *đi vòng đường khác* để khỏi qua xưởng diều. ~BAT-207@.4:-4
+ can | BONG.vui | Lúc đầu tớ thích lắm. Bạn có biết cảm giác *cả thế giới khen mình* không? Êm như nằm trên mây. Tớ không để ý là chẳng có ai nhìn vào mắt tớ cả.
+== KHÔNG AI NÓI GÌ
+# nghi 41
+BBC-242 trung | BONG.roi.keo@-.2 =711@.95,-.4*1.15 | Xưởng còn mỗi mình tớ. Bảng còn tám mươi bảy việc. Tớ dán tiếp cái cánh. Tớ lùi lại nhìn, rồi lẩm bẩm: "Chỗ này *chưa đẹp lắm*."
+ trung! | BONG.ha.giat@-.1 *128@.4,.1 | Vèo! Sợi dây quấn lấy *chính tớ*! Nó lôi tớ ra dán lại cái cánh! ~BAT-238@.2 ~BAT-059@.9
+ trung | BONG.Choáng_váng_mắt_xoáy.Quét_nhà@0 *128@.3,.2 | Tớ bảo: "Cái đuôi hơi lệch." Vèo. "Cái đèn hơi mờ." Vèo. "Mình làm *chậm quá*." Vèo, vèo! Bạn có biết ai chê tớ nhiều nhất trên đời không? *Là tớ.* ~BAT-238@2.5 ~BAT-238@5 ~BAT-238@8
+BBC-242 toi=.4 trung | BONG.Ngái_ngủ.Đẽo_gỗ@-.2 =709@.5,.1*1.3 | Tớ làm hai đêm liền. Càng mệt tớ càng làm hỏng. Càng hỏng tớ càng chê mình. Càng chê thì sợi dây *càng siết*. ~BAT-280@.4:-5 ~BAT-103@.2:-9
+ trung | BONG.khoc.Ngồi_bệt_ôm_gối@-.3 %1@.45*1.5^tinh | Mèo Mướp tới ngồi cạnh. Tớ hỏi: "Mày thấy tao làm có tệ không?" Mướp không meo. Nó chỉ *nằm đè lên sợi dây*. Sợi dây chịu, không nhúc nhích được. Tớ ngủ được hai mươi phút. ~BAT-205@10:-8
+BBC-242 toi=.4 trung | BI.so.Nấp_sau_đồ_vật@.5 BONG.Ngái_ngủ@-.45 | Đêm thứ hai, Bi đem sữa ra cho tớ. Nó đứng nhìn con diều rất lâu. Nó há miệng. Rồi nó *lấy tay bịt miệng lại*. ~BAT-207@7:-5
+ trung | BONG.Ngái_ngủ.noi@-.4 BI.Mắt_đảo_tìm_cớ@.4 | "Sao thế Bi?" "Dạ... *không có gì ạ*. Diều đẹp lắm chị." Nói xong nó chạy vào nhà. Nó quên cả cái dép. ~BAT-070@7:-5
+ can | BONG.vui.Ngái_ngủ | Tớ cười. Tớ nghĩ: thấy chưa, *đến cả Bi cũng khen*. ~BAT-034@4
+# nguy 118
+BBC-243 rong< Gió_giật_mạnh | N172.vui.vay@-.8,-.3 BONG.hao.gio@.1 =706@1.2,-1.4*1.2^tinh N171.vui.Cầm_micro_kể_chuyện@.65 | Chủ nhật. Hội diều. Cả thành phố ra đồng. Diều các đội bạn bằng cái chiếu. Diều đội tớ thì *che hết nửa cái đồng*. ~BAT-222@.2:-6 ~BAT-224@.4:-9
+ trung | N171.vui.Cầm_micro_kể_chuyện@-.35 N181.vui@.45 | Diều đội bạn cũng đẹp. Có diều hình bạch tuộc, có diều hình bát phở, có cái *hình cái diều*. Ban giám khảo nhìn diều đội tớ, hỏi: "Cái này... *có sổ đỏ chưa*?" ~BAT-073@11:-4
+ trung! | BONG.hao.Thả_diều@-.25 =710@1.15,-.3*1.1 | Tớ thả dây. Gió lên. Diều chao một cái, rồi *nhấc mình lên khỏi mặt đất*. Cả cánh đồng ồ lên! Bay rồi! Đội phố Bông bay rồi! ~BAT-281@2 ~BAT-225@6
+ can | BI.so.Khóc_toon | Chỉ có Bi không reo. Nó nhìn chằm chằm vào chỗ giữa khung. Nó run run. Rồi nó không nhịn được nữa. ~BAT-066@7
+ trung! | BI.khoc.gio.noi@0 | {BI} Chị ơi! Thanh tre ở giữa *bị nứt*! Nứt từ hôm thứ Năm rồi!
+BBC-243 trung! Gió_giật_mạnh | BI.ha^lo^gian=.6@.2/.6 BONG.so.gio@-.6 *128@.2,.1 | Vèo! Sợi dây quấn lấy Bi. Góp ý phần nào thì làm phần ấy. Mà cái chỗ nứt thì đang ở... *trên trời*. ~BAT-238@.2 ~BAT-155@3 !!BI ƠI!!!
+ rong! | BONG.khoc.gio@-.5 ME.khoc.chay@.0,-.3 BO.so.chay@.55 N117.so@1.05,-.2 | Em tớ bay vút lên, cao bằng ngọn tre, rồi cao bằng cột điện. Nó ôm chặt cái thanh tre nứt. Con diều kêu *rắc*. ~BAT-155@.3 ~BAT-037@7
+BBC-102 trung | BI.so@-.35^lo %9@.45/.35*1.3^lo^tinh | Con gà trong buồng lái quay sang nhìn Bi. Nó nhìn chỗ nứt. Nó nhìn xuống đất. Rồi nó *nhảy trước*. Gà thì ai cũng biết, bay được có một đoạn. ~BAT-084@8 ~BAT-155@9:-6
+== BÁC MUỐN LÀM PHẦN NÀO?
+# nghi
+BBC-243 trung Gió_giật_mạnh | BONG.khoc.keo@-.45 =710@1.1,-.35*1.1 | Tớ kéo dây. Không nhúc nhích. Một mình tớ thì kéo sao nổi *một tòa nhà*. Tớ quay lại hét: "Giúp cháu với! Kéo đi! Kéo cái đuôi đi! Sao mọi người đứng im thế?!"
+ trung | N172.so.lui@0 | Không ai dám lại gần. Không phải vì họ ác. Mà vì họ *sợ sợi dây*. Cả tuần nay, cứ mở miệng gần tớ là bị lôi đi. ~BAT-207@.4:-4
+ can | BONG.Đơ_cứng | Tớ nhìn những khuôn mặt ấy. Tớ nhớ ra. Bác tổ trưởng đan đuôi cả ngày, mà tớ *chưa hỏi bác có đau lưng không*. Bà thổi sáo hay thế, tớ chưa khen lấy một câu.
+ can | BONG.Hối_lỗi_cụp_mắt | Tớ toàn nói: "Làm đi." Tớ chưa bao giờ nói: "*Bác thích làm gì?*" ~BAT-057@6
+# giai
+BBC-243 trung Gió_giật_mạnh | BONG.khoc.Khoanh_tay_xin_phép.noi@-.4 N117.ha@.4 | Tớ chạy tới trước mặt bác tổ trưởng, khoanh tay lại: "Bác ơi. Cháu cần người giúp. *Bác muốn làm phần nào ạ?*"
+ trung! | N117.long@.35 BONG.khoc@-.4 *5@.0,.3 | Sợi dây đang căng như dây đàn bỗng *mềm ra*. Nó rời khỏi tay tớ. Nó bò tới nằm trước chân bác, nhẹ như một câu hỏi. ~BAT-331@.3 ~BAT-226@6:-6
+ can | N117.hao.noi | {TT} Bác... bác thích *kéo co*! Hồi trẻ bác vô địch kéo co toàn phường!
+BBC-243 rong! Gió_giật_mạnh | N117.hao.Kéo_dây_cả_nhóm@-.8 N22.hao.Kéo_dây_cả_nhóm@-.25,-.2 N75.hao.Kéo_dây_cả_nhóm@.3 BO.hao.Kéo_dây_cả_nhóm@.85,-.2 BONG.hao.Kéo_dây_cả_nhóm@1.35,.1 | "Tôi khỏe tay!" "Tôi giữ chân cọc!" "Tôi đếm nhịp!" Không ai bị kéo. *Họ tự cầm lấy sợi dây.* Hò dô ta nào! ~BAT-219@.3:-4 ~BAT-224@5:-5 !!HÒ DÔ TA!
+ trung | N47.hao@-.4 =844@.35,.1*1.6 COM.hao@.9,-.2 | Bà đi chợ nhìn ngọn tre, biết ngay gió sắp đổi. Bà hô: "*Thả ba sải! Giờ kéo!* Thả hai sải! Kéo!" Vua thả diều mà. ~BAT-284@7:-6
+ trung | THAY.hao.coi@-.4 HT.hao.Kéo_dây_cả_nhóm@.4 TEO.hao.chay@1,-.2 | Thầy Nghiêm thổi còi giữ nhịp, đều tăm tắp. Thầy hiệu trưởng kéo tới mức *cái sợi tóc dựng đứng*. Tèo chạy đi phát trà đá, lần này không lấy tiền. ~BAT-192@.4:-5
+ trung | COM.hao.Dang_tay_che_chắn@-.35 ONG.hao@.1,-.2 BA.hao@.55 =019@.1,.4*2.2 | Cốm với ông bà nội căng tấm chăn to nhất, đứng ngay bên dưới. Bà nội không biết kéo co. Bà bảo: "Tôi *thích đỡ cháu tôi*." ~BAT-331@7:-6
+ trung | N256.hao.gio@0 | Chú chuyên gia chạy tới, thở hồng hộc: "Em... em không biết vót tre. Nhưng em *nói to lắm*!" Rồi chú bắc loa tay, hét lên trời hướng dẫn cho Bi buộc lại chỗ nứt.
+BBC-102 trung | BI.so@-.2^lo =197@.4,.2/.3*.8 | Ở trên cao, Bi nghe rõ từng chữ. Nó cởi dây giày. Nó quấn quanh chỗ nứt. Một vòng. Hai vòng. *Thắt nơ.* Cái nơ duy nhất nó biết thắt là kiểu tớ dạy. ~BAT-294@.3:-5
+ can | BI.hao.noi | {BI} Xong rồi chị ơi! *Chắc lắm!*
+BBC-243 rong! Nắng_vàng_sau_mưa | BI.cuoi.nhao@0 ME.khoc.Ôm_đồ@-.5 BO.khoc.vo@.5 BONG.khoc@1 *36 | Con diều hạ xuống nhẹ như chiếc lá. Mẹ ôm Bi. Bố ôm mẹ. Tớ ôm cả ba. Bi thì chỉ tiếc *mất một bên giày*. ~BAT-226@1 ~BAT-065@4
+ trung | =710@.6,.1*1.0^tinh BONG.ha@-.45 | Còn sợi dây đỏ thì tự cuộn tròn lại, ngoan như con mèo ngủ. Năm trăm năm nó cáu, vì ai cũng *nói với nó*, mà chưa ai *hỏi nó câu nào*. ~BAT-205@4:-9
+ trung | BONG.khoc.noi.Xoa_đầu@-.2 BI@.2 | "Sao em thấy nứt mà *không nói với chị*?" Bi cúi mặt: "Em sợ bị dây kéo. Với cả... chị mệt. Em sợ chị buồn." ~BAT-066@8
+ can | BONG.Xúc_động_mím_môi | Cả thành phố khen tớ. Có mỗi một chỗ cần nói, thì *không ai dám nói*. Lời khen ấy êm thật. Êm như cái đệm đặt trên miệng hố.
+# giai 27
+BBC-023 trung | BONG.nguong.dua@-.4 N117.vui.ngoi@.4 | Việc đầu tiên hôm sau, tớ đem cao dán sang cho bác tổ trưởng: "Bác ơi, *lưng bác còn đau không ạ*?" Bác bảo đỡ rồi. Bác bảo cái lưng ấy chờ câu này từ hôm thứ Hai. ~BAT-032@1:-8
+ trung | BONG.long.vo@-.35 N47.vui@.4 MIT.vui@.95,-.2 | Rồi tớ sang nhà bà đi chợ, xin bà thổi sáo cho nghe. Bà thổi. Trẻ con cả ngõ kéo tới ngồi kín thềm. Bà mở luôn *lớp dạy làm sáo*. Học phí: một câu chuyện cười. ~BAT-284@3:-4
+BBC-242 rong | N117.cuoi@-.9 N47.cuoi@-.4,-.3 BONG.cuoi.viet@.1 N256.cuoi@.55,-.3 N22.cuoi@1.05 | Bọn tớ làm lại từ đầu. Lần này tớ cầm bảng, đi hỏi từng người: "Bác thích phần nào?" Có người thích dán. Có người thích vót. Có bác chỉ thích *ngồi xem và pha trà*. Cũng tốt! ~BAT-219@.3:-8
+ trung | N181.vui.dua@.4 N170.vui@-.35 =111@0,.4*1.2 | Ông chủ tọa hội đồng thích nhất việc *nấu chè*. Ông bảo bốn mươi năm nay chưa ai cho ông vào bếp. Chè hơi mặn. Có người nói luôn: "Hơi mặn ạ!" Và người ấy... tự đứng dậy lấy đường. ~BAT-079@11:-5
+ trung | THAY.hao.viet@-.4 DUY.vui@.4 | Còn chê thì vẫn chê chứ! Không chê thì diều lại nứt. Chỉ khác là chê xong, người ta hỏi thêm một câu: "*Có cần tớ giúp một tay không?*"
+BBC-026 trung | N50.vui.noi@-.35 N22.vui.gat@.4 =031@0,.45*1.2 | Ông khách ăn phở hôm nọ quay lại. Ông húp một thìa, nói thật to: "Hơi nhạt bác ạ! *Để tôi đi hái chanh cho!*" Bác bán phở cười, suýt khóc vào nồi nước dùng. ~BAT-012@.3:-8
+BBC-029 trung | N26.vui@.4 N92.nguong.noi@-.35 | Anh khách cắt tóc cũng quay lại, chỉ lên đầu: "Anh ơi, chỗ này... *giúp em với*." Hai anh em ngồi sửa tới tối. Vẫn giống cái chổi. Nhưng là chổi mới. ~BAT-148@4:-6
+BBC-243 rong Nắng_vàng_sau_mưa | =706@.6,-1.3/.7*1.2^tinh^lo BONG.cuoi.nhao@-.7 BI.cuoi.nhao@-.2 COM.cuoi.nhao@.25,-.2 | Chiều ấy con diều bay thật. Trên cánh nó có mảnh giấy của cả phố: chỗ thì giấy báo, chỗ thì vở ô ly, chỗ thì *vỏ bánh chưng*. Nó xấu lạ lùng. Và nó bay *cao nhất hội*. ~BAT-281@.3 ~BAT-284@7:-4
+ trung | N171.vui.Cầm_micro_kể_chuyện@.4 N117.hao@-.4 =119@-.9,.1*1 | Bọn tớ được giải Nhất. Trên cúp phải khắc tên đội. Khắc mãi không đủ chỗ, vì có *bốn trăm lẻ hai cái tên*. Người ta khắc luôn: "Cả Phố". ~BAT-065@8:-4
+# ket
+BBC-244 trung | BONG.vui.dua@-.5 N255.ha@.45 =710@0,.4*.55 | Tớ đem cuộn dây ra đường làng, trả bác thợ. Bác vẫn ngồi đó, gỗ mới, đang đẽo từ đầu. Có ba người đi ngang dừng lại, mở miệng định chê.
+ can | N255.nguong.noi | {ONG} À này. Các bác *muốn đẽo phần nào*?
+BBC-244 rong | N255.cuoi@-.1 N54.cuoi.Đẽo_gỗ@-.7 N57.cuoi@.5 N99.cuoi@1.1,-.4 =707@.2,.4*2 | Ba người ngẩn ra. Rồi một người xắn tay áo. Năm trăm năm rồi, *lần đầu tiên bác đẽo xong cái cày*. Mất đúng một buổi chiều. ~BAT-280@4:-4 ~BAT-225@9:-4
+BBC-244 trung Hoàng_hôn_cam | N255.long@-.35 =707@.55,.1*2 | Cái cày hơi vẹo. Bác vuốt nó mãi. Bác bảo: "*Vẹo thế này mới cày được ruộng của mình chứ.*" ~BAT-222@.3:-8
+BBC-071 trung | N256.vui.gio@-.2 =709@.5,.1*1.3 | Còn chú chuyên gia về lại phòng máy lạnh. Chú mở kênh mới. Bài đầu tiên của chú tên là: "Cách cầm dao vót tre: *cầm đằng chuôi*." ~BAT-049@4:-5
+ can | N256.hao.noi | {BO} Xin chào các bạn. Trước đây tôi *nói rất hay*. Bây giờ tôi nói dở hơn, nhưng mà... tay tôi có chai rồi này!
+BBC-016 toi=.2 trung | BONG.vui.nghieng@0 | Tối ấy, trước khi ngủ, tớ nhìn mình trong cửa sổ. Tớ định chê một câu theo thói quen. Rồi tớ thử hỏi: "*Bông ơi, cậu muốn làm phần nào?*" Và tớ thấy nhẹ hẳn. ~BAT-103@.3:-8 ~BAT-331@9:-6
+BBC-018 trung | BONG.vui.nghieng@-.3 BI.vui@.35 =403@1,-.2*1 | Từ đó, trong xưởng của phố tớ có treo một câu. Chữ Bi viết, hơi xiên: *Góp ý hay nhất là góp tay.* ~BAT-331@7:-5
+# lat
+BBC-014 trung | BO.nghi.noi@-.35 ME.vui@.4 | {BO} Em này, canh hôm nay... *hơi*...
+ trung | ME.cuoi.dua@.4 BO.Đơ_cứng@-.4 | Mẹ chưa nói gì. Mẹ chỉ rút từ túi tạp dề ra *một đoạn dây đỏ*. Bố nuốt ực: "...*hơi bị ngon*!" ~BAT-034@7
+# chao
+BBC-242 can | BONG.cuoi.Mắt_đảo_tìm_cớ | À, bạn đang xem phim này phải không? Bạn có thấy chỗ nào chưa hay không? Cứ góp ý ở dưới nhé. *Tớ nói nghiêm túc đấy.* Nhưng mà... nhìn xuống chân đi. ~BAT-238@9.5
+ trung | BONG.cuoi.vay | [[ket:XEM TIẾP PHIM NÀY NHA!]] Có thấy *sợi dây đỏ* nào không? Không có hả? Thế thì nhấn đăng ký kênh, rồi rủ người bên cạnh làm chung một việc nhé. Bông chào bạn! +7s
