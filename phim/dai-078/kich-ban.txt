@@ -1,0 +1,173 @@
+tap: 1078
+khung: ngang
+phim: 78
+ten: Rồng rắn lên mây thật
+nhom: Cổ tích bị lỗi
+do: BONG=052
+bia: RỒNG RẮN/BAY THẬT!
+bia_kieu: vat
+bia_lech: -.2
+bia_gan: 1.0,.6,.6
+bia_canh: 80
+bia_luc: .4
+tieude: Rồng Rắn Lên Mây Thật | Phim Hoạt Hình 3D Bông Đại Tỷ
+mota: Giờ ra chơi, cả lớp Bông nắm áo nhau hát "Rồng rắn lên mây", và chân cả lớp rời khỏi mặt đất. Nắm áo mà hát thì bay, buông tay thì rơi. Người lớn xin nhập hàng để đi làm, con rồng dài qua cả thành phố. Bông đòi làm đầu, kéo thật nhanh, và con rồng đứt làm đôi. Dựa trên trò chơi dân gian Rồng rắn lên mây.
+tukhoa: rồng rắn lên mây, trò chơi dân gian, tình bạn, đi cùng nhau, hài hước, giả tưởng, phim hoạt hình 3D
+ghim: Hồi nhỏ chơi rồng rắn, bạn hay làm đầu, làm khúc giữa hay làm đuôi? 🐉
+# mo
+BBC-004 trung | COM.vui@-.8 BONG.vui.noi@0 TEO.vui@.8 | Giờ ra chơi. Trời đẹp. Cả lớp tớ nắm áo nhau, thành một hàng dài, vừa đi vừa hát: "Rồng rắn lên mây, *có cây lúc lắc*..." ~BAT-284@7:-5
+ can | DUY.nghi.noi | {DUY} Bông ơi. Theo tính toán của tớ thì... *chân bọn mình không chạm đất nữa rồi*.
+BBC-247 rong! | N262.vui@0*1.0 *130 | Tớ nhìn xuống. Cái sân trường bé bằng quyển vở. Cái cặp của tớ bé bằng hạt vừng. Cả lớp tớ đang *bay lên mây*. Thật! ~BAT-284@.3:-4 ~BAT-028@1:-5 !!LÊN MÂY THẬT!
+BBC-004 can | THAY.ha.noi | {CT} Cả lớp! Xuống ngay! *Chưa hết giờ ra chơi mà đã đi đâu thế kia!*
+==! RỒNG RẮN LÊN MÂY THẬT
+# vd
+BBC-174 trung | BONG.vui.noi@0 | [[tuong:Nếu chơi rồng rắn mà bay lên mây thật]] Chuyện này là tưởng tượng thôi nhé. Còn trò chơi thì có thật, *ông bà mình chơi từ xưa lắm rồi*. ~BAT-087@.4:-7
+BBC-247 trung | &255(0>1)@0,-.2 | [[luat:Nắm áo nhau và hát thì bay/Buông tay thì rơi, nhẹ như chiếc lá/Một mình thì không bay được]] Luật chỉ có thế. Nắm áo, hát, bay. *Buông tay ra thì rơi*. Rơi từ từ, như cái lá. Không đau. Chỉ ngượng. ~BAT-087@.4:-7
+BBC-004 trung | TEO.vui.Gãi_đầu@-.2 COM.cuoi@.7 | Người đầu tiên kiểm tra cái luật ấy là Tèo. Tèo ngứa mũi. Tèo gãi. Thế là Tèo *rơi mất mười lăm phút*, mới xuống tới sân. ~BAT-028@4:-8 ~BAT-061@12:-6
+ can | TEO.nguong.noi | {TEO} Các cậu ơi! *Đợi tớ gãi xong đã!*
+ can | COM.vui.noi | {COM} Tèo ơi! Cậu rơi từ từ thôi, *tiện thể nhặt hộ tớ cái nơ*!
+== LỚP HỌC TRÊN MÂY
+# rac 36
+BBC-290 trung | THAY.meu.noi@-.35 TEO.vui@.4 | Thầy Nghiêm phải lên dạy tiếp. Mà thầy đi một mình thì không bay được. Thầy đành nắm áo Tèo, và thầy phải hát. Thầy hát *bằng giọng đọc điểm*. ~BAT-284@11:-7
+ can | THAY.nguong.noi | {CT} Rồng. Rắn. Lên. Mây. *Hết.* Ta vào bài mới.
+ can | TEO.nguong.noi | {TEO} Thầy ơi... thầy nắm *hơi trúng chỗ buồn* ạ. Hí hí!
+BBC-290 trung! | TEO.cuoi@-.3 THAY.ha@.3 | Tèo cười. Tèo cười là không hát được. Cả con rồng tụt xuống ba mét. Từ hôm ấy, nội quy lớp có thêm một dòng: *cấm cù thầy, cấm cù trò*. ~BAT-028@6:-5
+BBC-247 trung | DUY.hao.noi@-.3 TEO.nghi@.4 | Duy tính ra: muốn bay thì ít nhất phải có ba người. Hai người thì chỉ nhảy được cao hơn một tí. Còn một người thì... *đứng hát một mình giữa sân*, trông tội lắm. ~BAT-191@.3:-8
+BBC-247 trung | BONG.vui@-.6 COM.vui@0 DUY.vui@.6 | Học trên mây thích lắm. Môn Địa lý thì cúi xuống nhìn. Môn Toán thì đếm mái nhà. Môn Tập viết thì *viết luôn lên mây*, sai thì thổi một cái là hết. ~BAT-028@13:-6
+ can | BI.vui.noi | {BI} Thầy ơi! Bài của em *bay sang tỉnh bên* rồi ạ!
+ can | THAY.nghi.noi | {CT} Thôi được. Thầy cho bảy điểm. *Tỉnh bên họ vừa gọi điện sang khen.*
+BBC-247 trung | TEO.meu.noi@-.3 DUY.nghi@.4 | Chỉ có một chuyện khó. Tèo giơ tay: "Thưa thầy, em xin đi vệ sinh ạ." Cả lớp thở dài. Vì một người đi, thì... *cả con rồng phải đi theo*. ~BAT-226@8:-4
+ can | COM.nguong.noi | {COM} Ba mươi hai đứa đứng ngoài cửa nhà vệ sinh, *vẫn phải hát*, cậu ạ.
+BBC-107 trung | THAY.nghi@-.4 TEO.nguong@.4 | Hát to thì bay cao. Hát nhỏ thì bay thấp. Hát sai lời thì con rồng ngoẹo đầu sang một bên. Tèo toàn hát sai. Có hôm cả lớp *ngoẹo vào cành cây phượng*. ~BAT-065@11:-7
+ can | TEO.nguong.noi | {TEO} Em tưởng là "*Rồng rán* lên mây" ạ. Em đang đói.
+BBC-247 rong< | N262.vui@0*1.0 | Bay mãi rồi cũng quen. Chim sẻ bay ngang, chào một cái. Có con sẻ mỏi cánh, đậu lên vai Cốm đi nhờ. Nó cũng *há mỏ hát theo, sai nhạc*. ~BAT-223@.3:-7
+BBC-290 trung | BONG.vui@-.4 BI.vui@.3 | Đói thì có mây. Mây trưa có vị như bông gòn. Mây chiều vị cam. Bi ăn no một bụng mây, ợ một cái, *trời đang nắng thành ra râm*. ~BAT-078@9:-5
+ can | THAY.gian.noi | {CT} Em nào *ăn mất cái bảng của thầy* rồi?
+== CẢ THÀNH PHỐ XIN NHẬP HÀNG
+# rac 41
+BBC-129 trung | BO.Bực_mà_nhịn@-.4 =246@.4,-.2*1.2 | Trong khi ấy, ở dưới đất là bảy giờ rưỡi sáng. Bố tớ đang kẹt xe. Bố nhích được hai mét thì đứng mười phút. Bố ngẩng đầu lên, thấy *con gái bay ngang qua*. ~BAT-102@.3:-6
+ can | BO.vui.noi | {BO} Bông ơi! Rẽ qua cơ quan bố một tí! *Bố nắm cái đuôi thôi!*
+ can | BONG.vui.noi | "Bố ơi, bố phải hát cơ! *Không hát là không lên được đâu!*"
+ can | BO.nguong.noi | {BO} Rồng... rắn... lên mây... *Có ai ở cơ quan bố đang nhìn không con?*
+BBC-247 trung | BO.vui.noi@-.5 N42.vui@.1 N43.vui@.7 | Thế là bố nhập hàng. Rồi chị văn phòng nắm áo bố. Anh sinh viên nắm áo chị văn phòng. Ai cũng vừa bay vừa hát, tay kia *cầm bánh mì*. ~BAT-284@.3:-6
+ can | N42.cuoi.noi | {CO} Mười năm đi làm, lần đầu tiên em *không phải dắt xe lên vỉa hè*!
+ can | N43.vui.noi | {DUY} Chị ơi, chị hát hộ em đoạn này. *Em nhai nốt miếng chả.*
+BBC-247 trung | N170.hao.noi@-.35 N169.nghi@.4 | Bác chủ tịch phường cũng đi rồng. Bác tranh thủ họp luôn trên trời. Khúc nào đồng ý thì hát to, khúc nào phản đối thì hát nhỏ. *Chưa bao giờ họp mà vui thế.* ~BAT-284@.3:-8
+BBC-247 rong | N262.vui@0*1.0 N264.nghi@1.6*.8 | Tuần sau, con rồng dài bốn trăm khúc. Tuần sau nữa, ba nghìn khúc. Đầu rồng tới chợ thì *đuôi rồng vẫn còn đang đánh răng*. ~BAT-223@.3:-6 ~BAT-219@4:-9
+BBC-247 trung | N171.vui.noi@-.3 N238.nghi@.45 | Đài phát thanh thêm hẳn một mục: "Bản tin rồng sáng nay." Khúc chín trăm hơi chậm vì có người đánh rơi dép. Khúc một nghìn hai *có mùi xôi lạc*, bà con chú ý giữ bình tĩnh. ~BAT-049@.3:-6
+BBC-248 trung | N117.hao@-.3 =716@.55,-.2*1.3^tinh =715@1.2,-.1*1.2^tinh | Có rồng thì phải có bến. Bác tổ trưởng dựng một cái bến ngay trên nóc nhà văn hóa. Có vé tháng. Có giờ cao điểm. *Có cả người chen ngang giữa hai cái áo.* ~BAT-058@.3:-8
+ can | N174.nguong | {BA} Tôi có chen đâu. Tôi *đứng xếp hàng từ trong mơ* đấy chứ.
+ can | N117.gian.noi | {TT} Xếp hàng! Ai ăn mắm tôm thì *xuống khúc cuối*!
+BBC-057 trung | N40.khoc@0 | Bác xe ôm mất khách. Bác ngồi buồn mất hai hôm. Hôm thứ ba, bác mặc áo dài thêm một mét ở phía sau. Áo của bác *nắm được tám người*. Bác lại đông khách. ~BAT-207@.3:-8
+ can | N40.vui.noi | {TT} Áo ga lăng đây! Vải chắc! *Không tuột, không giãn!*
+BBC-018 trung | N105.vui.noi@-.35 N39.vui@.4 | Bà bán chè thì bán chè theo kiểu chuyền. Bát chè đi từ khúc hai trăm xuống khúc tám trăm. Mỗi người qua tay *nếm hộ một thìa*. Tới nơi thì còn cái bát. ~BAT-073@9:-5
+ can | N105.cuoi.noi | {BAN} Chè hết rồi thì *ăn cái thơm vậy*.
+BBC-247 trung | N75.gian@-.35 N76.gian@.35 | Khó nhất là hai người đang giận nhau mà lại đứng cạnh nhau. Bác Ba với bác Tư không nhìn mặt nhau từ ván cờ hôm qua. Mà bác Ba thì *vẫn phải nắm áo bác Tư*. ~BAT-207@.3:-9
+ can | N75.gian.noi | {TT} Tôi nắm là vì *tôi sợ rơi*. Chứ tôi chưa tha cho bác đâu!
+ can | N76.gian.noi | {TT} Bác nắm thì nắm. Nhưng bác *hát nhỏ thôi*, phả hơi vào gáy tôi rồi!
+BBC-247 trung | BA.vui@-.3 ONG.vui@.4 | Bà nội tranh thủ ngồi khúc mười bảy vá áo cho mọi người. Ai bị kéo rách thì chuyền lên. Bà vá xong thì chuyền xuống. Có cái áo *đi một vòng thành phố mới về tới chủ*. ~BAT-224@.3:-9
+ can | ONG.vui.noi | {ONG} Cái quần này của ai đây? *Có ai đang bay mà thấy lạnh không?*
+BBC-247 trung | N54.vui.Ngồi_chiếu_bay_nghiêng_mình@-.1 =843@.0,-.1*1.4^tinh | Giữa đường có một bác nông dân ngồi trên chiếc chiếu cói bay tới. Bác bay chiếu một mình mười năm rồi. Bác tấp vào, hỏi rất khẽ: "Cho tôi... *cho tôi nắm nhờ với*." ~BAT-331@.6:-5
+ can | N54.nguong.noi | {TT} Chiếu thì êm. Nhưng mà *không có ai để hát cùng*.
+ can | N54.long | Thế là cái chiếu bay thành khúc một nghìn chín. Khúc sang nhất. Ai mỏi chân thì được *lên ngồi nhờ năm phút*. Bác nông dân vui lắm, hát to hơn cả rồng. ~BAT-284@.3:-7
+BBC-249 trung | N265.nghi.noi@0 | Con rồng nào muốn xuống đất thì phải hỏi thầy thuốc. Trong trò chơi có thầy thuốc, nên trên mây cũng có. Thầy ngồi ở bến, râu dài, tay cầm sổ, *hỏi đúng những câu của ngày xưa*. ~BAT-222@.3:-8
+ can | N265.nghi.noi | {ONG} Rồng rắn đi đâu? Xin khúc nào? *Có đặt lịch trước không?*
+ can | BI.vui.noi | {BI} Dạ xin khúc đuôi! *Khúc đuôi có người buồn tè* ạ!
+BBC-248 trung | N265.nghi@.4 BO.vui.noi@-.4 | Bố lễ phép: "Dạ, xin cho cháu xuống cơ quan ạ." Thầy lật sổ: "Cơ quan thì hết chỗ. *Còn mỗi nóc trại lợn*." Hôm ấy bố đi làm, thơm hơn mọi ngày. ~BAT-044@6:-5
+ can | BO.meu.noi | {BO} Dạ em chào sếp. Dạ không ạ. Dạ *không phải nước hoa* đâu ạ.
+BBC-248 trung | N263.gian.noi@-.5*1.2 N264.gian.noi@.5*1.2 | Rồi tới mây cũng cãi nhau. Mây Trắng bảo: "Đường này của tôi!" Mây Xám bảo: "Tôi đậu ở đây từ hôm qua!" Cả ba nghìn người đứng giữa trời, vừa chờ vừa *hát nhỏ cho khỏi rơi*. ~BAT-230@.3:-7
+ can | N264.gian | {MA} Rồng qua chỗ tôi thì *phải mang áo mưa*!
+ can | N263.gian | {MIT} Kệ nó! Qua chỗ em đi! Chỗ em *êm hơn*!
+ can | THAY.nghi.noi | {CT} Hai em mây kia! *Mỗi em đứng vào một góc trời cho thầy!*
+BBC-247 trung | ME.nghi@-.35 BI.vui@.35 | Mẹ thì chỉ lo một việc. Lúc nào mẹ cũng ngoái lại đếm. Một, hai, ba, bốn. Mẹ đứng khúc nào cũng đếm. Mẹ bảo đi đâu thì đi, *về phải đủ người*. ~BAT-207@.3:-9
+ can | BI.vui.noi | {BI} Mẹ ơi con đây! Con là *số bốn*! Lúc nào con cũng là số bốn!
+== ĐẦU RỒNG PHẢI THẬT NHANH
+# giai
+BBC-004 trung | BONG:156.hao@0 | Trong con rồng, ai cũng có một chỗ. Nhưng chỗ oai nhất thì rõ rồi. Là cái đầu! Bông Đại Tỷ mà không làm đầu rồng *thì ai làm*? ~BAT-065@.4:-5
+ can | BONG:156.hao.noi | "Tớ sẽ kéo! Tớ khỏe! Tớ thuộc đường! *Tớ có cái mũ!*" Cả lớp nhìn cái mũ. Cái mũ đẹp thật. Thế là tớ được làm đầu. ~BAT-091@10:-8
+ can | COM.vui.noi | {COM} Bông ơi, làm đầu thì phải ngoái lại nhìn đuôi đấy nhé. *Bà tớ dặn thế.*
+ can | BONG:156.hao | Tớ gật đầu. Tớ gật rất nhanh. Tớ gật nhanh tới mức cái lời dặn ấy *trượt khỏi tai tớ, rơi xuống sân*. ~BAT-061@8:-6
+ can | BI.vui.noi | {BI} Em làm đuôi nhé chị! *Đuôi được quất!* Em thích quất lắm!
+BBC-247 trung | BONG:156.vui@-.5 COM.vui@.1 TEO.vui@.7 | Sáng ấy, bên phố Hàng Diều cũng có một con rồng. Nó lướt qua, quay lại, *lè lưỡi*. Đứa làm đầu bên ấy hét: "Rồng bên này đi nhanh như rùa!" ~BAT-028@.3:-5
+ can | BONG:156.gian | Rùa à? *Rùa à?* Các cậu bám vào! ~BAT-064@.3:-5
+BBC-247 rong! | BONG:156.hao.Chạy@-.8 COM.ha.Chạy@-.2 TEO.ha.Chạy@.4 BI.ha.Chạy@1.0 *130 | Tớ hát nhanh gấp đôi. Rồng rắn lên mây! *Rồngrắnlênmây!* Con rồng vọt lên. Ba nghìn cái áo căng ra. Phố xá bên dưới chạy vùn vụt. ~BAT-028@.3:-1 ~BAT-284@.6:-4
+ can | COM.meu.noi | {COM} Bông ơi! Chậm thôi! Tớ... *tớ không hát kịp*!
+ can | BONG:156.hao.noi | "Sắp vượt rồi! Cố lên! *Đứa nào mệt thì mệt sau!*" ~BAT-028@.3:-3
+ can | THAY.ha.noi | {CT} Bông! *Thầy rơi mất một chiếc giày rồi!*
+BBC-247 trung | BI.so@0 | Tớ không biết là: ở đầu mà đi nhanh một, thì *ở đuôi bị quất nhanh mười*. Mà cái đuôi hôm ấy là Bi. ~BAT-028@.3:-2
+ trung! | N132.so@-.4 N54.so@.3 | Mà ở giữa hàng còn có bà cụ, tay run, nắm bằng ba ngón. Có em bé lớp Một, vừa hát vừa khóc. Có bác nông dân, *cái chiếu đã rách một góc*. ~BAT-028@.3:-1
+ can | DUY.ha.noi | {DUY} Bông ơi! Theo tính toán thì *cái đuôi sắp... sắp...*
+ can | BI.khoc.noi | {BI} Chị ơi! Chị ơi! *Chị nghe em không?*
+BBC-247 rong! | BONG:156.vui.Đấm_ngực_tự_hào@0 | Tớ vượt rồi! Tớ vượt con rồng Hàng Diều rồi! Tớ giơ hai tay lên trời. Nhất! Nhất rồi các cậu ơi! ~BAT-065@.3:-3 ~BAT-285@8:0 !!PHỰT!
+# buon
+BBC-247 trung | BONG:156.nghi.Ngoái_lại_nhìn@0 | Không có ai đáp. Tớ ngoái lại. Sau lưng tớ không có Cốm. Không có Tèo. Không có ba nghìn người. *Chỉ có tà áo rách của tớ, bay phần phật.* ~BAT-207@.3:-9
+ can | BONG:156.khoc | Mà một mình thì không bay được. Tớ hát. Tớ hát to hết sức. Chân tớ vẫn cứ *chìm xuống, từ từ, như chiếc lá*. ~BAT-207@.3:-9
+BBC-173 rong | | Cả bầu trời thành phố hôm ấy đầy người rơi. Nhẹ thôi, lả tả, như lá bàng mùa đông. Rơi xuống mái nhà. Rơi xuống ruộng rau. *Rơi vào giữa đám cưới nhà người ta.* ~BAT-028@.3:-7
+BBC-060 trung | N22.nguong@-.35 N40.nguong@.35 | Bác bán phở với bác xe ôm rơi đúng vào mâm cỗ nhà gái. Nhà gái tưởng khách nhà trai. Nhà trai tưởng khách nhà gái. Hai bác *được mời ở lại ăn tới chiều*. ~BAT-219@.3:-6
+BBC-020 trung | N43.nguong@-.35 N42.meu@.35 | Anh sinh viên rơi trúng luống cà. Chị văn phòng rơi vào chuồng gà. Bác Ba rơi xuống sông. Bác Tư rơi sau, *đúng lên lưng bác Ba*. ~BAT-064@.3:-6
+ can | N75.meu.noi | {TT} Ba nghìn người. *Ba nghìn chỗ để rơi.* Mà bác chọn lưng tôi.
+ can | N76.nguong.noi | {TT} Tôi vẫn nắm áo bác đấy nhé. *Bác thấy chưa.*
+BBC-170 rong | N99.nghi@-.6 ME.so@.6 | Ở sân nhà văn hóa, mẹ chạy từ người này sang người khác. Mẹ đếm. Một. Hai. Ba. Mẹ đếm lại. Một. Hai. Ba. *Thiếu một.* ~BAT-207@.3:-9
+ can | ME.khoc.noi | {ME} Bi đâu? Bông ơi! *Em con đâu?*
+ can | BONG:156.khoc | Tớ đứng giữa sân, mũ rồng đội lệch. Sau lưng, tà áo tớ rách toạc một mảng. Chỗ ấy là chỗ Cốm nắm. *Phải nắm chặt lắm thì mới rách thế.* ~BAT-331@14:-5
+# nghi 41
+BBC-030 trung Hoàng_hôn_cam | BONG:156.khoc.Chạy@0 | Tớ chạy khắp thành phố. Cái mũ đầu rồng vướng vào cành cây, tớ giật ra, vứt luôn. Tớ gọi khản cả cổ. Tớ hét to nhất phố mà *không ai trả lời*. ~BAT-207@.3:-9
+ can | BONG.khoc.Gọi_loa_tay | "Bi ơi! Số bốn ơi! *Số bốn!*" ~BAT-207@.3:-9
+BBC-171 trung Hoàng_hôn_cam | BI.khoc.Ngồi_bệt_ôm_gối@.3 BONG.khoc@-.6 | Mãi tới bờ sông, tớ mới nghe thấy một tiếng hát bé tí. Khàn đặc. Sai lời. Bi ngồi một mình trên đám cỏ, tay vẫn *nắm chặt một mẩu áo của người đằng trước*. ~BAT-207@.3:-9
+ can | BI.khoc.noi | {BI} Em không buông đâu. *Tại cái áo nó buông trước đấy.*
+ can | BI.khoc.noi | {BI} Em hát to lắm. Mà chị... *chị không quay lại*.
+BBC-171 trung Hoàng_hôn_cam | BONG.khoc.Ôm_nhau@-.3 BI.khoc.Ôm_nhau@.2 | Tớ ôm nó. Tớ muốn nói một câu thật hay. Mà tớ chỉ nói được: "Chị xin lỗi. Chị *mải nhìn đằng trước*." ~BAT-207@.3:-9
+ can | BI.long.noi | {BI} Thế chị *được nhất không*?
+ can | BONG.khoc | Tớ lắc đầu. Con rồng bên Hàng Diều về tới bến từ lâu rồi. Về đủ. Tớ thì về trước, mà *về có một mình*. ~BAT-207@.3:-9
+ can | BI.long.noi | {BI} Thôi. Chị *cõng em về* là em hết giận.
+== GIÓ LỚN
+# giai 47
+BBC-248 trung Gió_giật_mạnh | N264.so.noi@.5*1.3 N117.ha@-.4 | Chưa hết. Mây Xám hớt hải chạy tới. Phía biển có gió lớn. Mà trên trời vẫn còn *hai nghìn bảy trăm người*, thành từng khúc lẻ tẻ, không ai biết đường về. ~BAT-028@.3:-2
+ can | N264.so | {MA} Khúc bé thì gió thổi bay! *Phải nối lại! Nối lại hết!*
+ can | N117.so.noi | {TT} Alô alô! Ai dưới đất thì ra bến! *Ai trên trời thì... thì hát to lên cho tôi biết đang ở đâu!*
+BBC-290 trung Gió_giật_mạnh | N42.so@-.35 N171.so@.35 | Trên cao, từng khúc nhỏ co lại vào nhau. Hai người. Ba người. Tiếng hát bị gió thổi, *chỗ được chỗ mất*. ~BAT-028@.3:-1 ~BAT-284@3:-10
+ can | N117.nghi.noi | {TT} Phải có người kéo. *Ai kéo bây giờ?*
+BBC-248 trung | N99.meu@.5 BONG.nghi@-.5 | Mọi người quay sang nhìn tớ. Có người đưa lại cho tớ cái mũ đầu rồng, đã phủi sạch. Tớ cầm cái mũ. Rồi tớ... *không đội*. ~BAT-207@.3:-9
+ can | BONG.hao.noi | "Cháu không làm đầu đâu ạ. *Cháu làm đuôi.*" ~BAT-331@.6:-4
+BBC-248 trung | BONG.noi.hao@-.35 =718@.4,.0*1.5^tinh | Ở đuôi thì nhìn thấy hết. Ai mỏi, ai nắm lỏng, ai hát hụt hơi. Tớ đeo cái trống con vào người. Tùng, là hít vào. Cắc, là hát. *Cả hàng theo nhịp ấy.* ~BAT-098@7:-5 ~BAT-032@9:-5
+ can | DUY.nghi.noi | {DUY} Thế ai làm đầu? Theo tớ phải là *người khỏe nhất*.
+ can | BONG.long.noi | "Không. Phải là *người đi chậm nhất*." ~BAT-207@.3:-9
+BBC-248 trung | N132.nguong@-.35 BI.vui@.3 | Tớ dắt bà cụ cuối ngõ lên đầu hàng. Bà chống gậy, bà ngại: "Bà đi chậm lắm cháu ơi." Tớ bảo: "Dạ. Thì *chậm bằng bà*. Không ai được nhanh hơn bà." ~BAT-207@.3:-9
+ can | THAY.nghi.noi | {CT} Thưa bà... *thầy trò cháu xin theo nhịp của bà* ạ.
+ can | N132.vui.noi | {BAN} Thế thì được. *Bà thuộc cả bài đấy.* Ngày xưa bà hát hay nhất xóm.
+ can | BI.vui.noi | {BI} Bà ơi, cháu nắm áo bà nhé. Cháu là *số bốn* ạ!
+BBC-247 trung | &256(0>1)@0,-.2 | "Rồng rắn lên mây..." Bà cất giọng. Chậm. Rõ từng chữ. Tùng, cắc. Con rồng nhấc lên, không nhanh tí nào, *mà vững như cái cầu*. ~BAT-284@.3:-3 ~BAT-098@9:-7
+ can | BONG.vui | Từ đuôi nhìn lên, tớ thấy ba trăm cái gáy. Gáy bố có vết muỗi đốt. Gáy Tèo dính mây. Trước giờ làm đầu, *tớ có thấy ai đâu*. ~BAT-098@9:-7
+BBC-290 rong Gió_giật_mạnh | N262.hao@0*1.0 N264.vui@-1.7*.8 | Gặp khúc nào lẻ, rồng chìa cái đuôi áo ra. Bắt được khúc của chị văn phòng. Bắt được khúc của bác nông dân trên chiếu. *Con rồng dài ra, dài ra nữa.* ~BAT-028@.3:-4 ~BAT-284@2:-4
+ can | N42.khoc.noi | {CO} Tôi hát nửa tiếng rồi! Tôi tưởng... *tưởng không ai nghe thấy nữa*.
+BBC-290 trung Gió_giật_mạnh | BO.hao@-.4 N54.hao@.3 =843@.3,-.3*1.3^tinh | Gió giật một cái. Cả hàng nghiêng. Tay bố tuột ra khỏi áo người trước. Nhưng người sau đã giữ áo bố rồi. Mà người sau nữa *cũng đang giữ người sau*. ~BAT-028@.3:0
+ can | BONG.gian.noi | Tùng! Cắc! Tùng! Cắc! "Áo bác Tư lỏng! Bác Ba giữ hộ với ạ! Chị áo xanh, *hít vào đi chị*!" ~BAT-098@.3:-5 ~BAT-032@1:-5 ~BAT-098@1.8:-5 ~BAT-032@2.5:-5
+ can | N75.hao.noi | {TT} Giữ rồi! Tôi giữ chặt rồi! *Mai tôi giận tiếp!*
+ can | N76.long.noi | {TT} Ừ. *Mai nhé.* Tôi mang bàn cờ sang.
+BBC-290 trung | N132.hao@-.35 BI.hao@.3 | Ở trên đầu, bà cụ vẫn hát. Gió to thế nào bà cũng hát đúng bằng ấy. Không nhanh hơn, không to hơn. *Như ru cháu ngủ.* ~BAT-284@.3:-4 ~BAT-028@.3:-6
+BBC-290 trung | N263.nguong@-.5*1.2 N264.nguong@.5*1.2 | Tới Mây Trắng với Mây Xám cũng thôi cãi nhau. Một đám đi trước chắn gió. Một đám đi dưới, trải ra, *phòng khi có ai rơi*. ~BAT-331@.6:-6
+ can | N264.nguong | {MA} Tôi chắn thôi đấy nhé. *Chứ tôi vẫn giận nó.*
+BBC-248 rong | N265.vui@.5 N132.vui@-.4 =717@1.3,-.4*1.4^tinh | Bến đây rồi! Thầy thuốc đứng đợi, râu bay ngang. Lần này thầy không giở sổ. Thầy chỉ hỏi đúng một câu của ngày xưa: "*Rồng rắn có đủ khúc không?*" ~BAT-028@.3:-6
+ can | BONG.hao.noi | "Dạ thưa thầy, đủ ạ! *Cháu ở cuối, cháu đếm rồi!*" ~BAT-065@.6:-4
+ can | N265.long.noi | {ONG} Đủ thì... *cho xuống hết*. Khỏi cần đặt lịch.
+# ket
+BBC-170 rong | ME.vui@-.6 BO.vui@0 BI.cuoi@.5 BONG.cuoi@1.0 | Từng người một, đặt chân xuống sân. Mẹ đếm. Một, hai, ba, bốn. Mẹ đếm lại lần nữa cho chắc. Rồi mẹ ngồi thụp xuống, *cười mà nước mắt chảy ra*. ~BAT-224@.3:-7
+ can | BI.cuoi.noi | {BI} Số bốn đây mẹ ơi! *Số bốn đói rồi!*
+ can | BO.vui.noi | {BO} Số một đây! *Số một cũng đói!* Số một chưa ăn từ khúc hai nghìn!
+ can | ME.khoc.noi | {ME} Đủ rồi. Đủ rồi. *Về ăn cơm.*
+BBC-249 trung | N132.cuoi@-.35 N265.vui@.4 | Thầy thuốc cúi chào bà cụ. Thầy bảo mấy trăm năm nay thầy hỏi "xin khúc đầu, xin khúc giữa, xin khúc đuôi", mà *chưa có con rồng nào về đủ như hôm nay*. ~BAT-222@.3:-8
+BBC-129 trung | BO.vui@-.4 =246@.5,-.2*1.2 N124.vui@1.2 | Giờ con rồng thành phố chỉ bay chiều Chủ nhật. Ngày thường thì mọi người đi làm bằng xe. Vẫn tắc đường. Nhưng tắc một lúc, là có người *khe khẽ hát*. ~BAT-284@13:-8
+ can | N124.vui.noi | {MA} Rồng rắn lên mây... Ấy chết. *Đèn đỏ. Đứng lại. Hát tại chỗ.*
+ can | BO.vui.noi | {BO} Hôm nọ cả ngã tư cùng hát. *Cái xe tải nó nhấc lên hai phân đấy con ạ.*
+BBC-028 trung | N75.vui@-.4 N76.vui@.4 =266@.0,.4*1.0 | Bác Ba với bác Tư làm lành rồi giận lại, giận rồi làm lành, tổng cộng mười một lần. Nhưng cứ ra bến là *hai bác tự động đứng cạnh nhau*. ~BAT-207@.3:-8
+BBC-004 trung | BONG.vui@.6 BI.hao@-.3 | Ở lớp, bạn nào cũng được làm đầu một lần. Hôm tới lượt Bi, nó đi chậm rì rì. Cứ ba bước, nó lại quay xuống hỏi: "*Chị ơi, chị còn đấy không?*" ~BAT-207@.3:-9
+ can | BONG.long.noi | "Còn. *Chị đây.*" ~BAT-331@.6:-5
+BBC-018 can | BONG.long.noi | Tớ học được một điều. Đi nhanh thì vui một mình thôi. Đi chậm mà đủ người, thì *tới đâu cũng là về nhà*. ~BAT-331@8:-6
+# lat
+BBC-014 trung Sáng_sớm_tinh_mơ | ME.nghi@-.35 BONG.Ngái_ngủ@.4 | Sáng Chủ nhật. Mẹ dậy sớm, đếm lại lần nữa cho chắc. Một, hai, ba... Mẹ dừng. Mẹ nhìn sang cái giường. *Bố đâu rồi?* ~BAT-173@.3:-8
+BBC-021 rong! | %1.hao@-.9*1.3 %1.vui@-.2*1.1 %1.vui@.4*1.0 BO.Ngủ_gật@1.1 *130 | Ngoài ban công, một con rồng bay ngang. Bốn mươi con mèo, con nọ ngậm đuôi con kia, vừa bay vừa "meo". Đầu rồng là Mướp. Còn cái đuôi là bố tớ, *vẫn đang ngủ*. ~BAT-080@.5:-1 ~BAT-080@4:-3 ~BAT-205@10:-6
+ can | BO.Ngủ_gật | {BO} Khò... rồng rắn... khò... *lên mây*...
+ can | ME.gian.noi | {ME} Mướp! *Trả chồng cho chị!*
+# chao
+BBC-004 can | BONG.cuoi.nghieng | Nếu hôm nay bạn được làm một khúc rồng, bạn *muốn nắm áo ai* nhất? Kể tớ nghe với!
+ trung | BONG.cuoi.vay@-.3 | [[ket:XEM TIẾP PHIM NÀY NHA!]] Đăng ký cho Bông nhé, rồi *nắm chặt vào*, mình đi tiếp. Bông chào bạn! +7s
