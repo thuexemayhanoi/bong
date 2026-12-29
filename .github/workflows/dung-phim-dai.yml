@@ -72,7 +72,7 @@ jobs:
       - name: Quay phim ${{ matrix.phim }} phần ${{ matrix.phan }}
         run: |
           export PLAYWRIGHT=$HOME/pw/node_modules/playwright/index.mjs CHROME=$(ls -d $HOME/.cache/ms-playwright/chromium-*/chrome-linux*/chrome | head -1); I=$(printf %02d ${{ matrix.phan }}); mkdir -p ra
-          node xuong/quay.mjs /tmp/tam --phan ${{ matrix.phan }}/$PHAN || node xuong/quay.mjs /tmp/tam --phan ${{ matrix.phan }}/$PHAN
+          C="node xuong/quay.mjs /tmp/tam --phan ${{ matrix.phan }}/$PHAN"; timeout 1080 $C || timeout 1080 $C || $C  # thỉnh thoảng một máy treo: cắt rồi quay tiếp khung còn thiếu
           [ $I = 01 ] && node xuong/quay.mjs /tmp/tam --bia ra/anh-bia.jpg
           S=$(ls /tmp/tam/khung | head -1 | sed 's/^0*//;s/\.jpg//'); ffmpeg -v error -y -framerate 24 -start_number ${S:-0} -i /tmp/tam/khung/%05d.jpg -c:v libx264 -crf 20 -preset medium -pix_fmt yuv420p ra/phan-$I.mp4
           ls /tmp/tam/khung | wc -l > ra/khung-$I.txt
