@@ -215,7 +215,7 @@ Mỗi thư mục `dai-xxx/` cũng có kịch bản, phụ đề, ảnh bìa, SEO
 
 | Phim | Tiêu đề | Dài | Dựng xong |
 |---|---|---|---|
-| [51](dai-051/) | Nếu Đồ Đạc Trong Nhà Đòi Tiền Thuê? · Phim Hoạt Hình 3D Bông Đại Tỷ |  | đang dựng |
+| [51](dai-051/) | Nếu Đồ Đạc Trong Nhà Đòi Tiền Thuê? · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:06 | ✓ |
 | [52](dai-052/) | Lời Dặn Của Mẹ Thành Định Luật · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:07 | ✓ |
 | [53](dai-053/) | Bi Chưa Duyệt Thì Trứng Không Chín · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:43 | ✓ |
 | [54](dai-054/) | Gác Xép Chứa 3.000 Ngày Chủ Nhật Chưa Dùng · Phim Hoạt Hình 3D Bông Đại Tỷ | 10:06 | ✓ |
