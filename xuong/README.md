@@ -141,7 +141,7 @@ Mẫu thật: `phim/dai-062/`, `phim/dai-086/`. Phim thử các thẻ: `phim/thu
 
 ### Dựng phim dài trên GitHub
 
-Ghi số phim vào `phim/hang-doi-dai.txt` (cách nhau bằng dấu cách), đẩy lên nhánh `dung-phim-dai`. Một máy đọc giọng và trộn tiếng, mười máy cùng quay, một máy ghép. Phim nằm ở artifact `dai-XXX`, giữ 5 ngày. Lấy về, kiểm, chép `phu-de.srt`, `anh-bia.jpg`, `seo.json` vào `phim/dai-XXX/` rồi chạy `python3 cong-cu/bang-tap.py`.
+Ghi số phim vào `phim/hang-doi-dai.txt` (cách nhau bằng dấu cách), đẩy lên nhánh `dung-phim-dai`. Năm máy chia nhau đọc giọng, một máy trộn tiếng, mười máy cùng quay, một máy ghép. Phim nằm ở artifact `dai-XXX`, giữ 5 ngày. Lấy về, kiểm, chép `phu-de.srt`, `anh-bia.jpg`, `seo.json` vào `phim/dai-XXX/` rồi chạy `python3 cong-cu/bang-tap.py`.
 
 ## Độ dài
 
