@@ -1,0 +1,153 @@
+tap: 1075
+khung: ngang
+phim: 75
+ten: Khóa chỉ mở bằng lời khen thật
+nhom: Công nghệ dở khóc dở cười
+do: BONG=008
+bia: KHEN ĐI/RỒI VÀO
+bia_kieu: vat
+bia_lech: -.16
+bia_gan: 1.02,.6,.6
+bia_canh: 82
+bia_luc: .5
+tieude: Khóa Chỉ Mở Bằng Lời Khen Thật | Phim Hoạt Hình 3D Bông Đại Tỷ
+mota: Ổ khóa nhà Bông được khen một câu thì đỏ mặt, từ đó mọi ổ khóa trong thành phố đòi khen mới chịu mở. Khen thật thì mở, khen xạo thì kẹt, khen thật một nửa thì mở một nửa. Thầy phải khen Tèo, két sắt bắt khen đối thủ, kẻ trộm khen chú bảo vệ tới phát khóc. Rồi Bông khen Cốm mà không thèm nhìn, và bị khóa trong phòng mình. Số liệu: chiếc khóa cổ nhất từng tìm thấy có thể đã 4.000 tuổi (Britannica).
+tukhoa: lời khen, ổ khóa, khen thật lòng, tình bạn, chị em, tự tin, hài hước, phim hoạt hình 3D
+ghim: Khen thật một người ở ngay đây đi. Khen xạo là khóa kẹt đấy nhé 🔐
+# mo
+BBC-070 trung | BO.nguong@-.4 N20.nghi@.35 | Tám giờ kém năm. Bố tớ đứng trước cửa cơ quan. Cửa khóa. Sau lưng bố là một hàng dài ba mươi người. Bố nhìn bác bảo vệ, bố nuốt nước bọt, bố bắt đầu *khen*. ~BAT-222@.3:-9
+ can | BO.nguong.noi | {BO} Bác... bác *đẹp trai* quá ạ.
+BBC-070 trung! | N251.gian@.0*1.3 | *Kẹt!* Ổ khóa trên cửa nhăn mặt lại, siết thêm một vòng. Nó lắc đầu. Hàng người phía sau cùng thở dài. ~BAT-279@.2:-2 !!KẸT!
+ can | BO.ha.noi | {BO} Bác... *trẻ hơn tuổi*? Bác... *tóc đen nhánh*?
+ can | N251.gian.noi | {NHI} Xạo! Xạo! *Tóc bác ấy bạc trắng ra kia kìa!*
+BBC-070 trung | BO.nghi@-.4 N20.vui@.35 | Tám giờ kém một. Bố im lặng. Lần đầu tiên bố nhìn bác thật kỹ. Rồi bố nói nhỏ: "Hôm mưa to, bác cầm ô chạy ra đón từng người vào. *Bác ướt hết, mà cháu quên cảm ơn.*" ~BAT-207@.3:-9
+BBC-070 trung | N251.nguong@.35*1.2 N20.long@-.35 | Ổ khóa đỏ mặt. Nó cúi xuống. *Tách.* ~BAT-278@.3:-1 *126@.35,.1 !!TÁCH!
+==! KHÓA CHỈ MỞ BẰNG LỜI KHEN THẬT
+# vd
+BBC-018 trung | BONG.vui.noi@-.45 =701@.45,.0*1.1^tinh | [[tuong:Nếu ổ khóa nào cũng đòi nghe một lời khen thật]] Chìa khóa thì hay mất. Nhà tớ mất chìa một tháng hai lần. Lời khen thì ai cũng có sẵn trong mồm. *Mỗi tội toàn quên lấy ra.* ~BAT-087@.4:-7
+BBC-018 trung | DUY.vui.noi@.35 | [[so:Có thể tới 4.000 tuổi/Chiếc khóa cổ nhất người ta từng tìm thấy/Nguồn: Britannica]] Con người khóa cửa lâu lắm rồi. Chiếc khóa cổ nhất từng tìm thấy làm bằng gỗ, có thể đã *bốn nghìn năm tuổi*. Bốn nghìn năm nó giữ nhà, chưa ai khen nó câu nào. ~BAT-087@.4:-7
+ can | TEO.ha.noi | {TEO} Thế nó *không tủi thân* à?
+ can | DUY.nghi.noi | {DUY} Phim này là để trả lời câu ấy đấy.
+BBC-014 trung | &249(0>1)@0,-.2 | [[luat:Khen thật một người thì khóa mở/Khen xạo thì khóa kẹt/Khen thật một nửa thì mở một nửa]] Luật của khóa là đây. Cái dòng thứ ba nghe thì hiền. Nhưng cả phố tớ, *ai cũng từng đi nghiêng vào nhà* vì nó. ~BAT-087@.4:-7
+== Ổ KHÓA BIẾT NGƯỢNG
+# rac 36
+BBC-018 trung | BONG.vui@-.35 N251.nghi@.4 | Thú thật, chuyện là tại tớ. Chiều hôm ấy tớ đi học về, mệt, tớ ngồi bệt trước cửa. Tớ nhìn cái ổ khóa cũ. Nó tróc hết sơn. Tớ buột miệng nói với nó *một câu*. ~BAT-207@.3:-9
+ can | BONG.vui.noi | "Mày trông nhà cho tao mười ba năm. *Chưa nghỉ hôm nào nhỉ.*"
+BBC-018 trung! | N251.ha@.0*1.2 *126@0,.1 | Ổ khóa mở mắt. Má nó đỏ lên. Rồi nó tự nhiên bật ra đánh *tách*, dù tớ chưa tra chìa. Nó lắp bắp: "Chị... *chị nói lại được không?*" ~BAT-278@4:-2 !!TÁCH!
+ can | N251.nguong.noi | {NHI} Tại em chưa nghe câu ấy bao giờ. *Nó ấm từ trong lõi ấm ra.*
+BBC-057 rong | &249(.3>1)@0,-.2 | Đêm ấy, ổ khóa nhà tớ gọi điện cho ổ khóa nhà bên. Nhà bên gọi nhà bên nữa. Sáng hôm sau, tất cả ổ khóa trong thành phố đều *mở mắt và đợi*. ~BAT-048@.3:-6 ~BAT-048@2:-7 ~BAT-048@3.4:-8
+BBC-057 trung | N43.ha@-.35 N42.nghi@.4 | Người ta cuống lên. Anh sinh viên đứng trước phòng trọ, khen cái tường, khen cái bóng đèn. Khóa bảo: "Khen *người*." Anh chạy ra đường, vớ được chị văn phòng: "Chị... chị đi nhanh thật!" ~BAT-070@9:-6
+ can | N42.nghi.noi | {CO} Tại *cậu đang đuổi theo tôi* đấy!
+BBC-018 trung | ME.gian@-.35 BO.nguong@.4 | Mẹ đi chợ về, hai tay năm cái túi. Cửa khóa. Khóa bảo: "Mời chị khen một người trong nhà." Mẹ nhìn bố. Mẹ nghĩ một lúc *hơi lâu*. ~BAT-207@9:-9
+ can | ME.nghi.noi | {ME} Anh ấy... *rửa bát sạch*.
+BBC-018 trung! | N251.gian@.35*1.1 ME.ha@-.4 | *Kẹt!* Khóa siết hai vòng. Từ trong nhà vọng ra tiếng bố: "Ơ, sao lại kẹt?" Mẹ nói với vào: "*Anh tự hiểu đi!*" ~BAT-279@.2:-2 !!KẸT!
+ can | ME.nghi.noi | {ME} Thôi được. Anh ấy rửa bát *không sạch. Nhưng mà có rửa.*
+BBC-018 trung | N251.nghi@.4*1.1 ME.nghi@-.35 | *Tách...* Cửa mở. Đúng một nửa. Mẹ phải thở hết hơi ra, nghiêng người, *lách vào cùng năm cái túi*. Quả bí thì ở lại ngoài. ~BAT-278@.3:-4 ~BAT-031@9:-6
+BBC-018 trung | BI.vui.noi@-.3 N251.vui@.35 | Bi thì chẳng khó khăn gì. Bi đứng trước khóa, Bi nói một lèo: "Mẹ thơm mùi hành. Con thích hành. Bố ngáy to, con nằm cạnh *con không sợ ma*." ~BAT-222@.3:-10
+ can | N251.long.noi | {NHI} Trời ơi em bé này! *Vào đi! Vào hai lần đi!*
+BBC-016 trung | BI.vui.noi@-.35 BONG.ha@.4 | Rắc rối nhất là Bi khen thật quá, khóa nào cũng mở. Kể cả *khóa quyển nhật ký của tớ*. Tối ấy, giữa bữa cơm, Bi đọc to cho cả nhà nghe trang mười bảy. ~BAT-278@6:-4 ~BAT-044@8:-6
+ can | BI.vui.noi | {BI} "Hôm nay bạn ấy nhìn mình *ba lần*." Chị ơi, bạn nào thế ạ?
+ can | BONG.ha.noi | "*Con mèo! Con mèo nhìn chị!*"
+BBC-015 trung toi=.45 | BO.nguong.Đi_rón_rén@-.35 | Nửa đêm, bố lẻn xuống bếp. Tủ lạnh cũng khóa. Tủ lạnh thì đòi khen người nấu. Bố thì thầm: "Canh hôm nay... rất... *nhiều nước*." *Kẹt.* ~BAT-103@.3:-9 ~BAT-279@11:-4
+ can | BO.meu.noi | {BO} Thôi được rồi. Canh hơi mặn. Nhưng *đi làm về mà có canh nóng* là anh sướng nhất cơ quan.
+BBC-015 trung toi=.45 | ME.vui@.45 BO.ha@-.3 | *Tách.* Tủ mở, hơi lạnh phả ra. Bố quay lại. Mẹ đứng ở cửa bếp từ bao giờ. Mẹ không nói gì. Mẹ lấy *hai cái thìa*. ~BAT-278@.3:-3 ~BAT-207@4:-9
+BBC-019 trung | ONG.nghi@.35 BA.nghi@-.35 | Ông nội thì mắc ở cái hộp kính. Hộp bảo: khen bà đi. Ông gãi đầu. Năm mươi năm ông chưa khen bà câu nào. Ông nói với tớ: "*Khen thế bà ấy tưởng tao ốm.*" ~BAT-222@.3:-9
+ can | ONG.nguong.noi | {ONG} Bà ấy nấu cơm... năm mươi năm... *chưa cháy bữa nào*.
+BBC-019 trung | BA.long.noi@-.3 ONG.nguong@.35 | *Tách.* Bà nội ngẩng lên: "Có. Có một bữa cháy. Hồi mới cưới. Tôi đợi mãi không thấy ông nói gì, hóa ra *ông ăn hết cả miếng cháy*." ~BAT-278@.2:-3 ~BAT-207@2:-9
+== CỔNG TRƯỜNG KHÓ CHIỀU
+# rac 38
+BBC-052 trung | N253.nghi@.0*1.15 | Ở trường mới căng. Cổng trường là loại khóa to, khó tính, giọng khàn. Bảy giờ sáng, năm trăm học sinh đứng xếp hàng. Cổng khoanh tay: "Mỗi em *khen một bạn. Khen cho tử tế.*" ~BAT-219@.3:-8
+BBC-052 trung | TEO.hao@-.4 =703@.4,.1*1.0^tinh | Tèo thấy có mùi tiền. Tèo in luôn một cuốn sổ lời khen mẫu, bán hai nghìn một câu: "Bạn rất ngoan, học giỏi, hòa đồng, *sống tình cảm*." Bán chạy như tôm tươi. ~BAT-191@5:-6
+ can | N253.gian.noi | {COC} "Sống tình cảm"! Câu này sáng nay tôi nghe *bốn mươi lần* rồi! Kẹt! Kẹt! Kẹt!
+BBC-052 trung | N66.ha@.3 TEO.nguong@-.6 | Một trăm khách của Tèo bị kẹt ở cổng tới tiết hai. Cả hàng quay ra nhìn Tèo. Tèo cất sổ, Tèo huýt sáo. *Tèo nhích dần ra phía hàng rào.* ~BAT-279@.3:-5 ~BAT-044@10:-8
+BBC-052 trung | THAY.nghi@-.35 TEO.nguong@.35 | Cuối hàng là thầy Nghiêm. Cổng hỏi: "Thầy khen ai?" Thầy bảo khen bạn Duy. Cổng lắc đầu: "Bạn Duy dễ quá. *Thầy khen bạn Tèo cho tôi.*" ~BAT-225@9:-5
+ can | THAY.nghi.noi | {CT} Em Tèo... em Tèo... *chưa nghỉ buổi học nào*. Dù có hôm tôi hơi mong.
+BBC-052 trung | THAY.nghi@-.35 TEO.meu@.35 | *Tách.* Nửa cánh. Thầy đứng im một lúc nữa. Rồi thầy nói tiếp, chậm thôi: "Mà sáng nào em ấy cũng tới sớm nhất. Em ấy *hạ hết ghế trên bàn xuống cho cả lớp*. Em ấy tưởng tôi không biết." ~BAT-278@.2:-3 ~BAT-207@2:-9
+ can | TEO.khoc.noi | {TEO} Thầy... thầy ơi! *Thầy cho em chép câu ấy vào sổ!*
+BBC-030 trung | N41.ha.Chạy_tại_chỗ@-.35 N48.nghi@.4 | Gấp nhất là khóa nhà vệ sinh công viên. Bác tập dưỡng sinh nhảy tại chỗ trước cửa, mồ hôi đầm đìa, quay sang ông dắt chó đứng sau: "Ông... ông... *ông xếp hàng rất trật tự!*" ~BAT-070@.3:-5
+ can | N48.vui.noi | {ONG} *Tách* rồi đấy! Ông vào đi! *Đừng cảm ơn nữa, vào đi!*
+BBC-057 trung | N64.gian@0 | Nhà bên cạnh, hai cô chú cãi nhau, rồi cả hai cùng bị khóa ở ngoài. Muốn vào thì phải khen nhau. Họ đứng im từ bảy giờ. Tám giờ mới có câu đầu. Mười giờ đêm thì *cả ngõ bê ghế ra nghe*. ~BAT-219@9:-8
+ can | N105.long.noi | {CO} Suỵt! Tới đoạn *hồi mới quen* rồi!
+BBC-239 trung | N252.hao.noi@.3 N22.nghi@-.5 | Khó nhất thành phố là cái két ngân hàng. Két đội vương miện. Két chỉ thích một loại: "Muốn rút tiền thì khen *người mà ông không ưa nhất*. Khen người ông thương thì ai chả làm được." ~BAT-207@.3:-9
+BBC-239 trung | N22.gian@-.35 N252.hao@.4 | Bác bán phở đỏ mặt. Người bác không ưa nhất là bà bán bún riêu, quán đối diện. Hai quán nhìn nhau hai mươi năm. Bác nghiến răng: "Bún của bà ấy... *có bún*." ~BAT-279@11:-5
+ can | N252.nghi.noi | {RU} Mới được *một phần ba* thôi cưng.
+ can | N22.nguong.noi | {BO} Nước dùng của bà ấy... ngon. Ngon thật. Tôi *lén ăn từ năm ngoái*. Đội mũ, đeo khẩu trang.
+BBC-239 trung! | N47.vui.noi@.6 N22.ha@-.1 | *Tách!* Két mở toang. Và đứng ngay sau lưng bác, chờ tới lượt, là bà bán bún riêu: "Tôi biết mà. *Ai đeo khẩu trang mà húp bún được.*" ~BAT-278@.2:-2 ~BAT-225@2:-4 !!TÁCH!
+ can | N47.nguong.noi | {BH} Mà thôi, tới lượt tôi thì tôi cũng nói luôn. Phở ông... *tôi mua mang về tuần hai lần*.
+BBC-057 rong toi=.45 | N336.nghi.Đi_rón_rén@-.35 N20.nghi@.45 | Có đêm, một chú trộm mò tới tiệm vàng. Khóa mở mắt: "Khen đi." Chú trộm ngó quanh, chỉ có bác bảo vệ ngồi co ro dưới hiên. Chú gãi đầu: "Bác ấy ngồi đây *mưa cũng ngồi, Tết cũng ngồi*." ~BAT-103@.3:-9
+BBC-057 trung toi=.45 | N20.khoc@.35 N336.nguong@-.35 | *Tách.* Cửa tiệm vàng mở toang. Mà bác bảo vệ thì khóc. Mười năm nay chưa ai nói với bác câu ấy. Chú trộm đứng nhìn vàng, nhìn bác, rồi *đi mua cho bác cốc trà nóng*. ~BAT-278@.2:-3 ~BAT-207@3:-9
+ can | N336.nguong.noi | {TT} Thôi bác ạ. *Cháu trót khen bác rồi, cháu ngại lấy.*
+# vd
+BBC-174 trung | =704@.45,.0*1.2^tinh N117.nghi@-.4 | Phường dựng hẳn một cái kim đo ở quảng trường. Một bên chữ XẠO, một bên chữ THẬT. Bác tổ trưởng thử đầu tiên. Bác khen hàng xóm "*hát hay*". Kim chạy một vòng, rồi nó xin nghỉ ốm. ~BAT-245@7:-5
+ can | N117.nghi.noi | {TT} Thì... hát *to*. Hát to thì được không? À đấy, kim nhúc nhích rồi!
+BBC-007 trung | N254.nghi@.0*1.15 | Nhưng có một cánh cửa thì cả trường chịu. Nó ở cuối hành lang. Phòng để chổi của cô lao công. Ai khen nó cũng im. Vì muốn khen thật một người, thì phải *biết gì đó về người ta đã*. ~BAT-207@.3:-8
+ can | N254.meu.noi | {BA} Cô ấy quét sân này tám năm. *Có em nào biết tên cô ấy không?*
+BBC-007 trung | N175.nguong@0 | Năm trăm học sinh nhìn xuống giày. Sân trường thì ngày nào cũng sạch. *Chẳng ai hỏi vì sao nó sạch.* Rồi trống đánh, chúng tớ vào lớp. ~BAT-207@.3:-8 ~BAT-159@9:-6
+== KHEN NHƯ CÁI MÁY
+# rac 41
+BBC-174 trung | BONG.hao@0 | Còn tớ thì phất lên như diều. Tớ nói nhanh, tớ khen giỏi, tớ mở được cả những khóa khó. Người ta thuê tớ đứng ở cửa. *Mười hai cái cửa một buổi sáng.* Tớ có cả danh thiếp. ~BAT-065@9:-6
+ can | BONG.hao.noi | "Bà này nấu chè ngọt vừa! Anh này đi học đúng giờ! *Mời người tiếp theo!*"
+ can | N117.vui.noi | {TT} Cháu ơi, khen cho bác mở cái tủ thuốc! *Loại rẻ thôi nhé!*
+ can | BONG.hao.noi | "Loại rẻ hai nghìn, khen chung chung. Loại năm nghìn thì *cháu có gật đầu*."
+BBC-174 trung | BONG.hao@-.4 N105.vui@.4 | Bà bán chè hôm ấy cài một cái nơ mới, đỏ chót. Bà cứ nghiêng đầu bên này, nghiêng đầu bên kia, đợi tớ. Tớ khen: "Chè hôm nay ngon lắm ạ!" Tớ, người có bốn mươi hai cái nơ, mà tớ *không nhìn thấy cái nơ ấy*. ~BAT-207@.3:-9
+BBC-174 trung | BONG.Ngái_ngủ@-.35 N251.vui@.4 | Mở nhiều quá, tớ bắt đầu khen mà không cần nhìn. Tớ vừa nhai bánh mì, vừa khen. Vừa bấm điện thoại, vừa khen. Mà khóa thì cứ mở, vì câu ấy đúng thật. *Đúng, nhưng mà nguội.* ~BAT-248@6:-7
+BBC-001 trung | COM.nguong^non@.0 | Sáng thứ Năm, Cốm tới lớp, đội cái nón lá sùm sụp, ngồi trong lớp cũng không bỏ. Cốm đứng trước bàn tớ, hít một hơi, rồi nhấc nón ra. Cốm *tự cắt tóc mái*. Cắt ở nhà. Bằng kéo cắt giấy. ~BAT-207@.3:-8
+ can | COM.nguong.noi | {COM} Bông ơi. Cậu nhìn hộ tớ. *Trông có được không?*
+ can | BONG.vui.noi | "Ừ đẹp! Hợp lắm! *Xinh cực!*"
+BBC-001 trung! | COM.meu@.35 BONG.ha@-.35 | Tớ nói câu ấy trong lúc *tớ đang cúi buộc dây giày*. ~BAT-207@.3:-7
+BBC-001 trung! | N251.gian@.0*1.4 | *KẸT!* Cái khóa trên cặp tớ kêu. Khóa tủ lớp kêu. Khóa cửa sổ, khóa hộp bút, ba mươi cái khóa trong lớp cùng siết lại một lượt. Cả lớp quay ra. ~BAT-279@.2:-1 ~BAT-279@1.6:-2 ~BAT-279@3:-2 !!KẸT! KẸT! KẸT!
+ can | COM.khoc.noi | {COM} Cậu... *cậu chưa nhìn*.
+ can | DUY.nghi.noi | {DUY} Câu đúng mà nguội thì khóa còn cho qua. Câu không thèm nhìn thì *nó siết gấp ba*.
+# buon
+BBC-016 trung | BONG.khoc@0 | Tớ chạy về nhà. Tớ đóng cửa phòng, tớ chốt trong. Mười phút sau tớ muốn ra. Mà khóa phòng tớ thì cũng có luật: khen thật *một người đang ở trong phòng*. ~BAT-048@4:-4 ~BAT-207@.3:-8
+BBC-240 trung | BONG.nghi@0 | Tớ nhìn quanh. Trong phòng có cái giường. Có cái tủ. Và có mỗi *một người*. ~BAT-207@.3:-7
+ can | BONG.nguong.noi | "Tớ... tớ mở được *mười hai cái cửa một buổi sáng*."
+BBC-240 trung | N251.gian@.35*1.0 BONG.meu@-.35 | *Kẹt.* "Tớ... có nhiều nơ." *Kẹt.* "Tớ... tốt bụng?" Khóa nhìn tớ. Tớ nhìn xuống đất. Hôm qua thì chắc nó còn mở. *Kẹt.* ~BAT-279@.2:-3 ~BAT-279@4:-4 ~BAT-279@12:-4
+ can | BONG.khoc.noi | "Thôi. *Tớ chẳng có gì để khen cả.*"
+BBC-240 trung! | BONG.ha@-.5 N251.meu@.4*1.6 | Nói xong câu ấy, cánh cửa mọc thêm một ổ khóa. Rồi một ổ nữa. Hóa ra *tự chê mình cũng là nói xạo*. Mỗi lần tớ chê tớ một câu, cửa lại dày thêm một lớp. ~BAT-048@2:-3 ~BAT-048@4:-3 ~BAT-279@6:-4
+# nguy 47
+BBC-240 trung toi=.35 | =705@.4,.2*1.2^tinh BONG.Ngồi_bệt_ôm_gối@-.35 | Tới tối, cửa phòng tớ có *ba mươi mốt* cái khóa. Bố gọi thợ. Thợ lắc đầu. Mẹ đẩy cơm qua khe cửa. Trong khay có cái thìa, có quả trứng, trứng vẽ hình mặt cười. ~BAT-207@.3:-8 !!31 CÁI KHÓA!
+== LỜI KHEN QUA LỖ KHÓA
+# nguy 48
+BBC-007 trung | N140.nghi.noi@0 | Bác thợ khóa gõ gõ, nghe nghe, rồi bác cất đồ nghề vào túi: "Tôi mở khóa ba mươi năm. Khóa số, khóa từ, khóa két. Riêng cái này thì tôi chịu. *Cái này nó khóa từ trong người.*" ~BAT-163@.3:-6
+ can | ME.meu.noi | {ME} Bông ơi. *Trứng nguội rồi, mẹ luộc quả khác nhé?*
+ can | BONG.khoc.noi | "Mẹ đừng khen con nữa. *Mỗi lần mẹ khen là con lại nhớ tới Cốm.*"
+BBC-241 rong | N117.nghi@-.5 N105.nghi@.5 | Tin lan ra. Mười hai nhà tớ từng mở cửa hộ kéo tới. Ai cũng muốn khen tớ cho cửa mở. "Bé Bông *ngoan* lắm!" *Kẹt.* "Bé Bông *giỏi* lắm!" *Kẹt.* "Bé Bông... ờ..." ~BAT-279@8:-4 ~BAT-279@11:-4
+ can | N105.nguong.noi | {CO} Con bé khen tôi suốt cả tháng. *Mà tôi lại chẳng biết gì về nó.*
+BBC-007 trung | N105.nghi@-.35 N22.nghi@.35 | Thế là người ta làm một việc lạ. Họ ngồi xuống trước cửa, họ hỏi nhau: "Con bé thích ăn gì?" "Nó hay cười lúc nào?" Bà bán chè chợt nhớ ra: "Nó hay xin *thêm một cái thìa*. Nó ăn chung với thằng em." *Tách.* ~BAT-278@14:-4
+BBC-007 trung | DUY.vui.noi@-.45 TEO.vui.noi@.1 MIT.vui.noi@.6 | Tới lượt bọn bạn tớ. Duy bảo: "Bông giải Toán sai suốt. Mà *lần nào cũng giơ tay*." *Tách.* Tèo bảo: "Bông đá bóng chậm, nhưng hay nhường bóng." *Tách.* ~BAT-278@6:-4 ~BAT-278@12:-4
+ can | MIT.vui.noi | {MIT} Hôm tớ mới chuyển trường, có một bạn *ra ngồi cạnh tớ, không hỏi gì hết*.
+BBC-007 trung | BO.meu@-.35 ME.meu@.35 | Bố mẹ khen thì mở được bốn cái. "Con tôi thương em." *Tách.* "Con tôi sợ sâu mà vẫn bắt sâu cho bà." *Tách.* Còn hai mươi bảy cái nữa. *Bố khản cả tiếng.* ~BAT-278@6:-4 ~BAT-278@10:-4
+# giai 47
+BBC-007 trung | =702@.45,-.1*1.0^tinh BI.nghi@-.4 | Rồi có tiếng dép lẹp xẹp. Bi kéo cái ghế nhựa tới. Bi trèo lên, ghé sát mồm vào lỗ khóa. Bi không khen. *Bi kể.* ~BAT-222@.3:-9
+ can | BI.nghi.noi | {BI} Chị ơi, hôm nào ăn bánh, chị cũng bảo chị thích ăn rìa. *Mà em thấy chị nhìn miếng nhân.*
+BBC-240 trung toi=.25 | N251.nguong@.4*1.2 BONG.ha@-.35 | *Tách. Tách. Tách.* ~BAT-278@.2:-3 ~BAT-278@1:-3 ~BAT-278@1.8:-3 +.6s
+ can | BI.nghi.noi | {BI} Hôm có sấm, chị bảo *chị sợ sấm*, chị sang nằm với em. Mà tay chị có run đâu. Tay em run.
+ can | BI.vui.noi | {BI} Chị mắng em to nhất nhà. Nhưng mà ai mắng em, *chị mắng người ta to hơn*.
+ can | BI.nghi.noi | {BI} Còn chuyện này nữa. Chị bảo chị *không khóc bao giờ*. Mà em toàn nghe thấy. Em không nói với ai đâu. Em chỉ đẩy con gấu sang.
+BBC-240 trung toi=.15 | BONG.khoc@-.3 *126@.4,.1 | Khóa mở lốp bốp như ngô rang. Hai mươi cái. Hai mươi lăm cái. Tớ ngồi trong phòng, nghe từng cái rơi xuống sàn, mà nghe như *có người nhặt từng mảnh của tớ, lắp lại*. ~BAT-278@.3:-3 ~BAT-278@1.2:-3 ~BAT-278@2:-4 ~BAT-032@5:-6
+BBC-240 trung | N251.nghi@.35*1.0 BONG.khoc@-.35 | Còn đúng một cái. Cái cuối cùng. Nó không chịu. Nó nhìn tớ, nó lắc đầu. Rồi ở ngoài kia, có một giọng khác ghé vào lỗ khóa. *Giọng của Cốm.* ~BAT-207@.3:-8
+ can | COM.nghi.noi | {COM} Hôm nay cậu không nhìn tớ. Tớ giận. Tớ giận *thật đấy*.
+ can | COM.meu.noi | {COM} Nhưng hồi lớp hai tớ bị sún, cả lớp cười. Có mỗi cậu *nhìn rất lâu*, rồi cậu bảo: thổi sáo được đấy.
+BBC-240 rong! | BONG.khoc@-.55 BI.vui@.1 COM.nguong^non@.65 *166@.3,-.3 | *TÁCH!* Cửa mở toang. Khói ba màu tràn vào phòng. Đứng sau làn khói là Bi, tay còn cầm cái ghế nhựa. Và Cốm, *đội nón sùm sụp*. ~BAT-278@.2:0 ~BAT-331@1:-4 !!TÁCH!
+BBC-007 trung | BONG.nghi@-.35 COM.nguong@.35 | Tớ không ôm Cốm vội. Tớ nhấc cái nón của Cốm ra. Rồi tớ làm cái việc đáng ra tớ phải làm từ sáng. *Tớ nhìn.* Tớ nhìn rất lâu. ~BAT-207@.3:-8
+ can | BONG.nghi.noi | "Bên trái dài hơn bên phải hai phân. Ở giữa có một cái *bậc thang*."
+ can | COM.meu.noi | {COM} Tớ biết ngay mà...
+ can | BONG.vui.noi | "Nhưng mà cậu *dám tự cắt*. Tớ cầm kéo lên tớ còn run. Cậu liều nhất lớp, Cốm ạ."
+BBC-007 trung | COM.cuoi.nhao@.35 BONG.cuoi@-.35 *126@0,.1 | Cốm phì cười. Cười chảy cả nước mắt. Ở khắp thành phố, từ cửa nhà tới cổng trường, từ két sắt tới hộp bút, *tất cả ổ khóa cùng đỏ mặt một lúc*. ~BAT-073@.3:-4 ~BAT-278@7:-3 !!TÁCH TÁCH TÁCH!
+# ket
+BBC-018 trung | N251.vui.noi@.35 BONG.vui@-.35 | Từ hôm sau, khóa lại dùng chìa như cũ. Tớ hỏi ổ khóa nhà tớ: "Thế không cần khen nữa à?" Nó bẽn lẽn: "Em nghe đủ rồi. *Cứ để dành mà nói với nhau.*" ~BAT-222@.3:-9
+BBC-174 trung | BONG.nghi.noi@-.4 N105.long@.4 | Tớ đi lại mười hai cái cửa hôm trước. Lần này tớ nhìn. Tớ đứng trước bà bán chè, tớ hỏi: "Bà ơi, nơ này *bà tự thắt ạ*? Thắt hai vòng thế này là khó lắm đấy ạ." Bà cười, bà đãi tớ một cốc, hai cái thìa. ~BAT-222@.3:-9
+BBC-057 trung | N22.vui@-.35 N47.vui.noi@.35 | Quán phở với quán bún riêu bây giờ có món chung. Bác bán phở hết khẩu trang. Bà bán bún thì để riêng cho bác một cái ghế, có dán tờ giấy: "*Chỗ của khách quen giấu mặt.*" ~BAT-222@.3:-9
+BBC-070 trung | BO.vui.noi@-.35 N20.vui@.35 | Ở cơ quan bố, sáng nào cũng có một chuyện nhỏ. Bố đi qua cửa thì bố dừng lại nửa phút. Hôm thì hỏi cái chân đau của bác bảo vệ. Hôm nào mưa, bố *cầm ô đứng che cho bác* một lúc. ~BAT-222@.3:-9
+BBC-004 trung | N123.vui@.35 BONG.vui.noi@-.35 | Còn cánh cửa cuối hành lang, chúng tớ không khen nó nữa. Chúng tớ hỏi. Cô tên là *Thơm*. Cô quét lá theo hình xoắn ốc, cho lá khỏi bay. Cô thích nhất hôm gió nhẹ. ~BAT-222@.3:-9
+ can | N254.vui.noi | {BA} Đấy. *Biết rồi thì khen dễ mà.* Mời các em vào.
+BBC-004 trung | N123.long@.35 TEO.vui.noi@-.35 | Tèo lấy cuốn sổ lời khen mẫu ra, xé hết các trang. Tèo viết lại từ đầu. Trang một chỉ có một dòng: "Cô Thơm. Quét sân *đẹp như vẽ*." Không bán. ~BAT-045@4:-6 ~BAT-191@8:-6
+BBC-016 trung | BONG.vui@0 | Tớ vẫn chưa quen tự khen mình đâu. Mỗi khi thử, lưỡi tớ lại líu. Nhưng tớ biết rồi. Có những cái khóa, chìa không nằm ở trong túi mình. *Nó nằm trong mồm người thương mình.* ~BAT-222@.3:-9
+# lat
+BBC-018 trung toi=.45 | BO.nguong@0 | À, mà tối qua bố tớ đi đá bóng, mười một giờ mới về. Khóa cửa bây giờ là khóa thường. Bố tra chìa, chìa quay êm ru. *Mà cửa vẫn không mở.* ~BAT-103@.3:-9 ~BAT-048@6:-5
+ can | ME.gian.noi | {ME} Tôi *cài then trong*. Khen đi.
+ can | BO.ha.noi | {BO} Em... em... hôm nay em giận... trông... *rất đúng*!
+BBC-018 trung toi=.45 | ME.vui@.35 BO.vui@-.35 | *Cạch.* Then mở. Mẹ tớ bảo câu ấy *thật một trăm phần trăm*. Nhưng bố thì vẫn phải ngủ ở ghế. Mẹ bảo khen là để vào nhà thôi, chưa tính vào phòng. ~BAT-048@.2:-4 ~BAT-222@1:-10
+# chao
+BBC-018 trung | BONG.vui.noi@0 | [[ket:XEM TIẾP PHIM NÀY NHA!]] Tối nay trước khi mở cửa vào nhà, bạn thử nói một câu thật xem. Khóa thì không nghe đâu. Nhưng *người trong nhà nghe thấy*. Bông Đại Tỷ đây. ~BAT-278@12:-4 +7s
