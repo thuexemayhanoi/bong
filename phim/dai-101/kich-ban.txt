@@ -48,7 +48,7 @@ BBC-014 rong! | BO.ha@.2/.5^lo =851@.7,.2*.9 BONG.ha@-.65 | *Tách!* Đúng lúc
  can | BO.nguong.noi | {BO} Bông ơi. *Cho bố xuống.*
  can | BONG.nguong.noi | "Dạ... bài hôm nay mới học *mời lên* thôi ạ. Mời xuống thì *tuần sau*."
  can | BI.hao.noi | {BI} Bố ơi, bố *cao nhất nhà* rồi! Cao hơn cả ông luôn!
-BBC-014 rong | &302(0>1)@0,-.2 | Mẹ đi chợ về. Mẹ nhìn bố. Mẹ đặt túi rau xuống. Mẹ không hét. Mẹ lấy cái phất trần, mẹ đưa cho bố: "Sẵn tiện, *anh lau hộ em cái quạt trần*." ~BAT-222@.3:-9
+BBC-014 rong | BO.nguong@.2/.5 =851@.7,.2*.9 ME.nghi@-.6 =091@-1.15,.1*.8 | Mẹ đi chợ về. Mẹ nhìn bố. Mẹ đặt túi rau xuống. Mẹ không hét. Mẹ lấy cái phất trần, mẹ đưa cho bố: "Sẵn tiện, *anh lau hộ em cái quạt trần*." ~BAT-222@.3:-9
  can | BO.vui.noi | {BO} Ở đây nhìn rõ phết. Nóc tủ nhà mình *có cái bánh từ Trung thu*.
 BBC-014 trung | ONG.nghi@.35 BA.vui@-.35 | Ông nội đi ra, ông ngẩng lên. Ông nhìn một lúc. Ông bảo: "Hồi bé mày trèo cây ổi, tao gọi mãi không xuống. *Ba mươi năm rồi vẫn thế.*" Rồi ông đi pha trà. ~BAT-222@.3:-9
  can | BA.vui.noi | {BA} Đứng trên ấy thì *đội cái mũ vào*. Gió quạt trần nó lạnh đầu đấy.
