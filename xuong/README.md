@@ -137,6 +137,7 @@ Mẫu thật: `phim/dai-062/`, `phim/dai-086/`. Phim thử các thẻ: `phim/thu
 - `BBC-017` có xe đạp che trước mặt, `BBC-247` có đám đông sẵn.
 - Đồ to đặt cạnh người dễ che mặt: để z âm hoặc đẩy ra ngoài x ±0,9.
 - Áo dài trắng (BTR-035) đi với cảnh đêm trông như đồ tang.
+- Nhãn `!!CHỮ TO` phải đứng cuối lời và có dấu cách phía trước. Chữ sau nhãn không được đọc.
 - Bối cảnh tối mà mặt người đen thì thêm mã vào `TOI` trong `san.js`.
 
 ### Dựng phim dài trên GitHub
