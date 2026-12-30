@@ -12,7 +12,8 @@ Kênh: https://www.youtube.com/@bongdenday · ID `UCqkelIXhD2iBhVgINIIsn5Q`. Cà
 | Mặc định tải lên | Riêng tư, danh mục Phim và hoạt hình, tiếng Việt, 7 thẻ chung |
 | Thẻ Trang chủ | bật |
 | Khai báo dành cho trẻ em | **Không** (chủ kênh chốt 28/12/2026), đặt ở cấp kênh và từng video |
-| Lịch đăng | 100 tập, mỗi ngày 1 tập lúc 19:30, từ 28/12/2026 đến 06/04/2027: [`lich-dang.csv`](lich-dang.csv) |
+| Lịch Shorts | 99 tập, mỗi ngày 1 tập lúc 19:30, từ 28/12/2026 đến 05/04/2027; tập 100 đã công khai 28/12/2026: [`lich-dang.csv`](lich-dang.csv) |
+| Lịch phim dài | 60 phim, mỗi ngày 1 phim, 30/12/2026–07/02/2027 lúc 19:00, 08/02–27/02/2027 lúc 18:00: [`lich-dang-phim-dai.csv`](lich-dang-phim-dai.csv) |
 
 Tên kênh là "Bống" (dấu sắc), nhân vật là "Bông". Chủ kênh tự đặt tên, không tự đổi.
 
@@ -25,18 +26,21 @@ Mặc áo giống nhau là dính lưng. Ông nội vừa nói là hiện phụ �
 
 🎀 Mỗi tập một luật mới và một cú lật bất ngờ ở cuối
 🏫 Có Bi em trai, Cốm, Tèo, Duy, Mít, Thầy Nghiêm và ông bà bố mẹ
-⏰ Tập mới lúc 19:30 mỗi tối
+⏰ Mỗi ngày một phim dài hơn 10 phút và một tập ngắn lúc 19:30
 
 Bạn muốn ngày mai nhà Bông gặp luật gì? Viết vào bình luận, biết đâu thành phim!
 
 Phim hoạt hình ngắn vui nhộn, hình 3D do kênh tự dựng. Giọng đọc trong phim là giọng AI.
+
+Bống Đến Đây (@bongdenday) — hoạt hình hài Việt Nam, phim hoạt hình 3D, hoạt hình ngắn, truyện cười gia đình, Shorts hài mỗi ngày.
+#BongDenDay #BongDaiTy #HoatHinhHai #HoatHinh3D #PhimHoatHinh #HoatHinhVietNam
 ```
 
 ## Từ khóa kênh
 
-hoạt hình hài, hoạt hình 3D, hoạt hình hài 3D, hoạt hình Việt Nam, hoạt hình vui nhộn, hoạt hình hài hước, phim hoạt hình ngắn, shorts hoạt hình, hoạt hình học đường, chuyện hài hước, luật kỳ lạ, Bông Đại Tỷ, Bống Đến Đây, bongdenday
+hoạt hình hài, hoạt hình 3D, hoạt hình hài 3D, hoạt hình Việt Nam, hoạt hình vui nhộn, hoạt hình hài hước, phim hoạt hình ngắn, shorts hoạt hình, hoạt hình học đường, chuyện hài hước, luật kỳ lạ, Bông Đại Tỷ, Bống Đến Đây, bongdenday, hoạt hình gia đình, phim hoạt hình Việt Nam, shorts hài, video hài 3D, phim hoạt hình 3D, phim hoạt hình hài hước, hoạt hình động vật hài hước, phim hoạt hình dài
 
-Căn cứ: gợi ý trong ô tìm kiếm YouTube ngày 28/12/2026 ("hoạt hình hài 3d", "hoạt hình vui nhộn", "hoạt hình hài hước vui nhộn", "hoạt hình việt nam"). Chưa có số lượng tìm kiếm.
+Căn cứ: gợi ý trong ô tìm kiếm YouTube ngày 28/12/2026 ("hoạt hình hài 3d", "hoạt hình vui nhộn", "hoạt hình hài hước vui nhộn", "hoạt hình việt nam"). Số tìm kiếm ước tính của vidIQ (30/12/2026) ở `seo/YOUTUBE_SEO_MASTER_MATRIX.xlsx`, sheet 02.
 
 ## Danh sách phát (đã tạo, công khai, mỗi danh sách 10 tập)
 
@@ -52,6 +56,9 @@ Căn cứ: gợi ý trong ô tìm kiếm YouTube ngày 28/12/2026 ("hoạt hình
 | Thi Đấu Mà Như Diễn Hài | 8, 18, 28, 38, 48, 58, 68, 78, 88, 98 |
 | Cổ Tích Bị Lỗi | 9, 19, 29, 39, 49, 59, 69, 79, 89, 99 |
 | Vũ Trụ Xàm Xí | 10, 20, 30, 40, 50, 60, 70, 80, 90, 100 |
+| Phim Hoạt Hình 3D Hài Hước 10 Phút | đủ 60 phim dài 51–110 (tạo 30/12/2026) |
+
+Mỗi phim dài nằm trong Nhà Bông, playlist chủ đề của nó và playlist phim 10 phút: xem `lich-dang-phim-dai.csv`.
 
 ## Làm lại hình
 

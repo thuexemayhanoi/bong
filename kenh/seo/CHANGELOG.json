@@ -1,0 +1,2180 @@
+{
+ "kenh": "Bống Đến Đây",
+ "handle": "@bongdenday",
+ "channel_id": "UCqkelIXhD2iBhVgINIIsn5Q",
+ "mui_gio": "GMT+7",
+ "commit_goc": "c6228b4",
+ "so_thay_doi": 241,
+ "doi_lich_dang": 0,
+ "thay_doi": [
+  {
+   "luc": "30/12/2026 11:40–13:00",
+   "doi_tuong": "Phim 62 (5tdldTfu5lw)",
+   "thay_doi": "Mô tả thêm link playlist và link kênh; thêm 3 thẻ từ khóa; chọn playlist đúng chủ đề; gắn màn hình kết thúc 3 thành phần",
+   "truoc": "Mô tả không có link; chỉ ở Nhà Bông; chưa có màn hình kết thúc",
+   "sau": "Playlist Nhà Bông; nút đăng ký + video phù hợp nhất + playlist Nhà Bông",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:37–13:57",
+   "doi_tuong": "Phim 62 (5tdldTfu5lw)",
+   "thay_doi": "Gắn 1 thẻ (Card) ở 75% thời lượng",
+   "truoc": "Chưa có thẻ",
+   "sau": "Playlist Phim Hoạt Hình 3D Hài Hước 10 Phút",
+   "kiem_lai": "Studio báo đúng mốc giờ trước khi lưu",
+   "khoi_phuc": "Mở mục Thẻ, xóa thẻ"
+  },
+  {
+   "luc": "30/12/2026 11:40–13:00",
+   "doi_tuong": "Phim 65 (GJXHD4oyDFk)",
+   "thay_doi": "Mô tả thêm link playlist và link kênh; thêm 3 thẻ từ khóa; chọn playlist đúng chủ đề; gắn màn hình kết thúc 3 thành phần",
+   "truoc": "Mô tả không có link; chỉ ở Nhà Bông; chưa có màn hình kết thúc",
+   "sau": "Playlist Nhà Bông; nút đăng ký + video phù hợp nhất + playlist Nhà Bông",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:37–13:57",
+   "doi_tuong": "Phim 65 (GJXHD4oyDFk)",
+   "thay_doi": "Gắn 1 thẻ (Card) ở 75% thời lượng",
+   "truoc": "Chưa có thẻ",
+   "sau": "Playlist Phim Hoạt Hình 3D Hài Hước 10 Phút",
+   "kiem_lai": "Studio báo đúng mốc giờ trước khi lưu",
+   "khoi_phuc": "Mở mục Thẻ, xóa thẻ"
+  },
+  {
+   "luc": "30/12/2026 11:40–13:00",
+   "doi_tuong": "Phim 66 (-lbuuJ6M_Io)",
+   "thay_doi": "Mô tả thêm link playlist và link kênh; thêm 3 thẻ từ khóa; chọn playlist đúng chủ đề; gắn màn hình kết thúc 3 thành phần",
+   "truoc": "Mô tả không có link; chỉ ở Nhà Bông; chưa có màn hình kết thúc",
+   "sau": "Playlist Hội Thú Cưng; nút đăng ký + video phù hợp nhất + playlist Hội Thú Cưng",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:37–13:57",
+   "doi_tuong": "Phim 66 (-lbuuJ6M_Io)",
+   "thay_doi": "Gắn 1 thẻ (Card) ở 75% thời lượng",
+   "truoc": "Chưa có thẻ",
+   "sau": "Playlist Phim Hoạt Hình 3D Hài Hước 10 Phút",
+   "kiem_lai": "Studio báo đúng mốc giờ trước khi lưu",
+   "khoi_phuc": "Mở mục Thẻ, xóa thẻ"
+  },
+  {
+   "luc": "30/12/2026 11:40–13:00",
+   "doi_tuong": "Phim 53 (rG7wjvXlQrc)",
+   "thay_doi": "Mô tả thêm link playlist và link kênh; thêm 3 thẻ từ khóa; chọn playlist đúng chủ đề; gắn màn hình kết thúc 3 thành phần",
+   "truoc": "Mô tả không có link; chỉ ở Nhà Bông; chưa có màn hình kết thúc",
+   "sau": "Playlist Nhà Bông; nút đăng ký + video phù hợp nhất + playlist Nhà Bông",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:37–13:57",
+   "doi_tuong": "Phim 53 (rG7wjvXlQrc)",
+   "thay_doi": "Gắn 1 thẻ (Card) ở 75% thời lượng",
+   "truoc": "Chưa có thẻ",
+   "sau": "Playlist Phim Hoạt Hình 3D Hài Hước 10 Phút",
+   "kiem_lai": "Studio báo đúng mốc giờ trước khi lưu",
+   "khoi_phuc": "Mở mục Thẻ, xóa thẻ"
+  },
+  {
+   "luc": "30/12/2026 11:40–13:00",
+   "doi_tuong": "Phim 74 (2o3Pywiarak)",
+   "thay_doi": "Mô tả thêm link playlist và link kênh; thêm 3 thẻ từ khóa; chọn playlist đúng chủ đề; gắn màn hình kết thúc 3 thành phần",
+   "truoc": "Mô tả không có link; chỉ ở Nhà Bông; chưa có màn hình kết thúc",
+   "sau": "Playlist Công Nghệ Dở Khóc Dở Cười; nút đăng ký + video phù hợp nhất + playlist Công Nghệ Dở Khóc Dở Cười",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:37–13:57",
+   "doi_tuong": "Phim 74 (2o3Pywiarak)",
+   "thay_doi": "Gắn 1 thẻ (Card) ở 75% thời lượng",
+   "truoc": "Chưa có thẻ",
+   "sau": "Playlist Phim Hoạt Hình 3D Hài Hước 10 Phút",
+   "kiem_lai": "Studio báo đúng mốc giờ trước khi lưu",
+   "khoi_phuc": "Mở mục Thẻ, xóa thẻ"
+  },
+  {
+   "luc": "30/12/2026 11:40–13:00",
+   "doi_tuong": "Phim 76 (T2RERAfHFSg)",
+   "thay_doi": "Mô tả thêm link playlist và link kênh; thêm 3 thẻ từ khóa; chọn playlist đúng chủ đề; gắn màn hình kết thúc 3 thành phần",
+   "truoc": "Mô tả không có link; chỉ ở Nhà Bông; chưa có màn hình kết thúc",
+   "sau": "Playlist Phố Xá Kỳ Quặc; nút đăng ký + video phù hợp nhất + playlist Phố Xá Kỳ Quặc",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:37–13:57",
+   "doi_tuong": "Phim 76 (T2RERAfHFSg)",
+   "thay_doi": "Gắn 1 thẻ (Card) ở 75% thời lượng",
+   "truoc": "Chưa có thẻ",
+   "sau": "Playlist Phim Hoạt Hình 3D Hài Hước 10 Phút",
+   "kiem_lai": "Studio báo đúng mốc giờ trước khi lưu",
+   "khoi_phuc": "Mở mục Thẻ, xóa thẻ"
+  },
+  {
+   "luc": "30/12/2026 11:40–13:00",
+   "doi_tuong": "Phim 86 (M9MM1Jh2FEo)",
+   "thay_doi": "Mô tả thêm link playlist và link kênh; thêm 3 thẻ từ khóa; chọn playlist đúng chủ đề; gắn màn hình kết thúc 3 thành phần",
+   "truoc": "Mô tả không có link; chỉ ở Nhà Bông; chưa có màn hình kết thúc",
+   "sau": "Playlist Vũ Trụ Xàm Xí; nút đăng ký + video phù hợp nhất + playlist Vũ Trụ Xàm Xí",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:37–13:57",
+   "doi_tuong": "Phim 86 (M9MM1Jh2FEo)",
+   "thay_doi": "Gắn 1 thẻ (Card) ở 75% thời lượng",
+   "truoc": "Chưa có thẻ",
+   "sau": "Playlist Phim Hoạt Hình 3D Hài Hước 10 Phút",
+   "kiem_lai": "Studio báo đúng mốc giờ trước khi lưu",
+   "khoi_phuc": "Mở mục Thẻ, xóa thẻ"
+  },
+  {
+   "luc": "30/12/2026 11:40–13:00",
+   "doi_tuong": "Phim 60 (PsLQydjBTd8)",
+   "thay_doi": "Mô tả thêm link playlist và link kênh; thêm 3 thẻ từ khóa; chọn playlist đúng chủ đề; gắn màn hình kết thúc 3 thành phần",
+   "truoc": "Mô tả không có link; chỉ ở Nhà Bông; chưa có màn hình kết thúc",
+   "sau": "Playlist Sân Trường Lá Xanh; nút đăng ký + video phù hợp nhất + playlist Sân Trường Lá Xanh",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:37–13:57",
+   "doi_tuong": "Phim 60 (PsLQydjBTd8)",
+   "thay_doi": "Gắn 1 thẻ (Card) ở 75% thời lượng",
+   "truoc": "Chưa có thẻ",
+   "sau": "Playlist Phim Hoạt Hình 3D Hài Hước 10 Phút",
+   "kiem_lai": "Studio báo đúng mốc giờ trước khi lưu",
+   "khoi_phuc": "Mở mục Thẻ, xóa thẻ"
+  },
+  {
+   "luc": "30/12/2026 11:40–13:00",
+   "doi_tuong": "Phim 88 (EoxXjK2znPI)",
+   "thay_doi": "Mô tả thêm link playlist và link kênh; thêm 3 thẻ từ khóa; chọn playlist đúng chủ đề; gắn màn hình kết thúc 3 thành phần",
+   "truoc": "Mô tả không có link; chỉ ở Nhà Bông; chưa có màn hình kết thúc",
+   "sau": "Playlist Vũ Trụ Xàm Xí; nút đăng ký + video phù hợp nhất + playlist Vũ Trụ Xàm Xí",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:37–13:57",
+   "doi_tuong": "Phim 88 (EoxXjK2znPI)",
+   "thay_doi": "Gắn 1 thẻ (Card) ở 75% thời lượng",
+   "truoc": "Chưa có thẻ",
+   "sau": "Playlist Phim Hoạt Hình 3D Hài Hước 10 Phút",
+   "kiem_lai": "Studio báo đúng mốc giờ trước khi lưu",
+   "khoi_phuc": "Mở mục Thẻ, xóa thẻ"
+  },
+  {
+   "luc": "30/12/2026 11:40–13:00",
+   "doi_tuong": "Phim 97 (Uv14WlIOBOM)",
+   "thay_doi": "Mô tả thêm link playlist và link kênh; thêm 3 thẻ từ khóa; chọn playlist đúng chủ đề; gắn màn hình kết thúc 3 thành phần",
+   "truoc": "Mô tả không có link; chỉ ở Nhà Bông; chưa có màn hình kết thúc",
+   "sau": "Playlist Nhà Bông; nút đăng ký + video phù hợp nhất + playlist Nhà Bông",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:37–13:57",
+   "doi_tuong": "Phim 97 (Uv14WlIOBOM)",
+   "thay_doi": "Gắn 1 thẻ (Card) ở 75% thời lượng",
+   "truoc": "Chưa có thẻ",
+   "sau": "Playlist Phim Hoạt Hình 3D Hài Hước 10 Phút",
+   "kiem_lai": "Studio báo đúng mốc giờ trước khi lưu",
+   "khoi_phuc": "Mở mục Thẻ, xóa thẻ"
+  },
+  {
+   "luc": "30/12/2026 11:40–13:00",
+   "doi_tuong": "Phim 56 (RovT-d7veEE)",
+   "thay_doi": "Mô tả thêm link playlist và link kênh; thêm 3 thẻ từ khóa; chọn playlist đúng chủ đề; gắn màn hình kết thúc 3 thành phần",
+   "truoc": "Mô tả không có link; chỉ ở Nhà Bông; chưa có màn hình kết thúc",
+   "sau": "Playlist Sân Trường Lá Xanh; nút đăng ký + video phù hợp nhất + playlist Sân Trường Lá Xanh",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:37–13:57",
+   "doi_tuong": "Phim 56 (RovT-d7veEE)",
+   "thay_doi": "Gắn 1 thẻ (Card) ở 75% thời lượng",
+   "truoc": "Chưa có thẻ",
+   "sau": "Playlist Phim Hoạt Hình 3D Hài Hước 10 Phút",
+   "kiem_lai": "Studio báo đúng mốc giờ trước khi lưu",
+   "khoi_phuc": "Mở mục Thẻ, xóa thẻ"
+  },
+  {
+   "luc": "30/12/2026 11:40–13:00",
+   "doi_tuong": "Phim 61 (4738_wlrIxg)",
+   "thay_doi": "Mô tả thêm link playlist và link kênh; thêm 3 thẻ từ khóa; chọn playlist đúng chủ đề; gắn màn hình kết thúc 3 thành phần",
+   "truoc": "Mô tả không có link; chỉ ở Nhà Bông; chưa có màn hình kết thúc",
+   "sau": "Playlist Phố Xá Kỳ Quặc; nút đăng ký + video phù hợp nhất + playlist Phố Xá Kỳ Quặc",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:37–13:57",
+   "doi_tuong": "Phim 61 (4738_wlrIxg)",
+   "thay_doi": "Gắn 1 thẻ (Card) ở 75% thời lượng",
+   "truoc": "Chưa có thẻ",
+   "sau": "Playlist Phim Hoạt Hình 3D Hài Hước 10 Phút",
+   "kiem_lai": "Studio báo đúng mốc giờ trước khi lưu",
+   "khoi_phuc": "Mở mục Thẻ, xóa thẻ"
+  },
+  {
+   "luc": "30/12/2026 11:40–13:00",
+   "doi_tuong": "Phim 55 (jkq3n8hSOw4)",
+   "thay_doi": "Mô tả thêm link playlist và link kênh; thêm 3 thẻ từ khóa; chọn playlist đúng chủ đề; gắn màn hình kết thúc 3 thành phần",
+   "truoc": "Mô tả không có link; chỉ ở Nhà Bông; chưa có màn hình kết thúc",
+   "sau": "Playlist Nhà Bông; nút đăng ký + video phù hợp nhất + playlist Nhà Bông",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:37–13:57",
+   "doi_tuong": "Phim 55 (jkq3n8hSOw4)",
+   "thay_doi": "Gắn 1 thẻ (Card) ở 75% thời lượng",
+   "truoc": "Chưa có thẻ",
+   "sau": "Playlist Phim Hoạt Hình 3D Hài Hước 10 Phút",
+   "kiem_lai": "Studio báo đúng mốc giờ trước khi lưu",
+   "khoi_phuc": "Mở mục Thẻ, xóa thẻ"
+  },
+  {
+   "luc": "30/12/2026 11:40–13:00",
+   "doi_tuong": "Phim 59 (en5ywJMT1QY)",
+   "thay_doi": "Mô tả thêm link playlist và link kênh; thêm 3 thẻ từ khóa; chọn playlist đúng chủ đề; gắn màn hình kết thúc 3 thành phần",
+   "truoc": "Mô tả không có link; chỉ ở Nhà Bông; chưa có màn hình kết thúc",
+   "sau": "Playlist Sân Trường Lá Xanh; nút đăng ký + video phù hợp nhất + playlist Sân Trường Lá Xanh",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:37–13:57",
+   "doi_tuong": "Phim 59 (en5ywJMT1QY)",
+   "thay_doi": "Gắn 1 thẻ (Card) ở 75% thời lượng",
+   "truoc": "Chưa có thẻ",
+   "sau": "Playlist Phim Hoạt Hình 3D Hài Hước 10 Phút",
+   "kiem_lai": "Studio báo đúng mốc giờ trước khi lưu",
+   "khoi_phuc": "Mở mục Thẻ, xóa thẻ"
+  },
+  {
+   "luc": "30/12/2026 11:40–13:00",
+   "doi_tuong": "Phim 54 (uthk3zNWKhQ)",
+   "thay_doi": "Mô tả thêm link playlist và link kênh; thêm 3 thẻ từ khóa; chọn playlist đúng chủ đề; gắn màn hình kết thúc 3 thành phần",
+   "truoc": "Mô tả không có link; chỉ ở Nhà Bông; chưa có màn hình kết thúc",
+   "sau": "Playlist Nhà Bông; nút đăng ký + video phù hợp nhất + playlist Nhà Bông",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:37–13:57",
+   "doi_tuong": "Phim 54 (uthk3zNWKhQ)",
+   "thay_doi": "Gắn 1 thẻ (Card) ở 75% thời lượng",
+   "truoc": "Chưa có thẻ",
+   "sau": "Playlist Phim Hoạt Hình 3D Hài Hước 10 Phút",
+   "kiem_lai": "Studio báo đúng mốc giờ trước khi lưu",
+   "khoi_phuc": "Mở mục Thẻ, xóa thẻ"
+  },
+  {
+   "luc": "30/12/2026 11:40–13:00",
+   "doi_tuong": "Phim 52 (EuqHm20G8ls)",
+   "thay_doi": "Mô tả thêm link playlist và link kênh; thêm 3 thẻ từ khóa; chọn playlist đúng chủ đề; gắn màn hình kết thúc 3 thành phần",
+   "truoc": "Mô tả không có link; chỉ ở Nhà Bông; chưa có màn hình kết thúc",
+   "sau": "Playlist Nhà Bông; nút đăng ký + video phù hợp nhất + playlist Nhà Bông",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:37–13:57",
+   "doi_tuong": "Phim 52 (EuqHm20G8ls)",
+   "thay_doi": "Gắn 1 thẻ (Card) ở 75% thời lượng",
+   "truoc": "Chưa có thẻ",
+   "sau": "Playlist Phim Hoạt Hình 3D Hài Hước 10 Phút",
+   "kiem_lai": "Studio báo đúng mốc giờ trước khi lưu",
+   "khoi_phuc": "Mở mục Thẻ, xóa thẻ"
+  },
+  {
+   "luc": "30/12/2026 11:40–13:00",
+   "doi_tuong": "Phim 63 (u6w6k1dWIcs)",
+   "thay_doi": "Mô tả thêm link playlist và link kênh; thêm 3 thẻ từ khóa; chọn playlist đúng chủ đề; gắn màn hình kết thúc 3 thành phần",
+   "truoc": "Mô tả không có link; chỉ ở Nhà Bông; chưa có màn hình kết thúc",
+   "sau": "Playlist Phố Xá Kỳ Quặc; nút đăng ký + video phù hợp nhất + playlist Phố Xá Kỳ Quặc",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:37–13:57",
+   "doi_tuong": "Phim 63 (u6w6k1dWIcs)",
+   "thay_doi": "Gắn 1 thẻ (Card) ở 75% thời lượng",
+   "truoc": "Chưa có thẻ",
+   "sau": "Playlist Phim Hoạt Hình 3D Hài Hước 10 Phút",
+   "kiem_lai": "Studio báo đúng mốc giờ trước khi lưu",
+   "khoi_phuc": "Mở mục Thẻ, xóa thẻ"
+  },
+  {
+   "luc": "30/12/2026 11:40–13:00",
+   "doi_tuong": "Phim 64 (2T4ZeQ6-EIY)",
+   "thay_doi": "Mô tả thêm link playlist và link kênh; thêm 3 thẻ từ khóa; chọn playlist đúng chủ đề; gắn màn hình kết thúc 3 thành phần",
+   "truoc": "Mô tả không có link; chỉ ở Nhà Bông; chưa có màn hình kết thúc",
+   "sau": "Playlist Phố Xá Kỳ Quặc; nút đăng ký + video phù hợp nhất + playlist Phố Xá Kỳ Quặc",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:37–13:57",
+   "doi_tuong": "Phim 64 (2T4ZeQ6-EIY)",
+   "thay_doi": "Gắn 1 thẻ (Card) ở 75% thời lượng",
+   "truoc": "Chưa có thẻ",
+   "sau": "Playlist Phim Hoạt Hình 3D Hài Hước 10 Phút",
+   "kiem_lai": "Studio báo đúng mốc giờ trước khi lưu",
+   "khoi_phuc": "Mở mục Thẻ, xóa thẻ"
+  },
+  {
+   "luc": "30/12/2026 11:40–13:00",
+   "doi_tuong": "Phim 68 (yjGT24F86Bs)",
+   "thay_doi": "Mô tả thêm link playlist và link kênh; thêm 3 thẻ từ khóa; chọn playlist đúng chủ đề; gắn màn hình kết thúc 3 thành phần",
+   "truoc": "Mô tả không có link; chỉ ở Nhà Bông; chưa có màn hình kết thúc",
+   "sau": "Playlist Hội Thú Cưng; nút đăng ký + video phù hợp nhất + playlist Hội Thú Cưng",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:37–13:57",
+   "doi_tuong": "Phim 68 (yjGT24F86Bs)",
+   "thay_doi": "Gắn 1 thẻ (Card) ở 75% thời lượng",
+   "truoc": "Chưa có thẻ",
+   "sau": "Playlist Phim Hoạt Hình 3D Hài Hước 10 Phút",
+   "kiem_lai": "Studio báo đúng mốc giờ trước khi lưu",
+   "khoi_phuc": "Mở mục Thẻ, xóa thẻ"
+  },
+  {
+   "luc": "30/12/2026 11:40–13:00",
+   "doi_tuong": "Phim 69 (oJ25ss8HDcg)",
+   "thay_doi": "Mô tả thêm link playlist và link kênh; thêm 3 thẻ từ khóa; chọn playlist đúng chủ đề; gắn màn hình kết thúc 3 thành phần",
+   "truoc": "Mô tả không có link; chỉ ở Nhà Bông; chưa có màn hình kết thúc",
+   "sau": "Playlist Hội Thú Cưng; nút đăng ký + video phù hợp nhất + playlist Hội Thú Cưng",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:37–13:57",
+   "doi_tuong": "Phim 69 (oJ25ss8HDcg)",
+   "thay_doi": "Gắn 1 thẻ (Card) ở 75% thời lượng",
+   "truoc": "Chưa có thẻ",
+   "sau": "Playlist Phim Hoạt Hình 3D Hài Hước 10 Phút",
+   "kiem_lai": "Studio báo đúng mốc giờ trước khi lưu",
+   "khoi_phuc": "Mở mục Thẻ, xóa thẻ"
+  },
+  {
+   "luc": "30/12/2026 11:40–13:00",
+   "doi_tuong": "Phim 70 (jGRvuddfQ-0)",
+   "thay_doi": "Mô tả thêm link playlist và link kênh; thêm 3 thẻ từ khóa; chọn playlist đúng chủ đề; gắn màn hình kết thúc 3 thành phần",
+   "truoc": "Mô tả không có link; chỉ ở Nhà Bông; chưa có màn hình kết thúc",
+   "sau": "Playlist Hội Thú Cưng; nút đăng ký + video phù hợp nhất + playlist Hội Thú Cưng",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:37–13:57",
+   "doi_tuong": "Phim 70 (jGRvuddfQ-0)",
+   "thay_doi": "Gắn 1 thẻ (Card) ở 75% thời lượng",
+   "truoc": "Chưa có thẻ",
+   "sau": "Playlist Phim Hoạt Hình 3D Hài Hước 10 Phút",
+   "kiem_lai": "Studio báo đúng mốc giờ trước khi lưu",
+   "khoi_phuc": "Mở mục Thẻ, xóa thẻ"
+  },
+  {
+   "luc": "30/12/2026 11:40–13:00",
+   "doi_tuong": "Phim 71 (z7NDEo2aS6o)",
+   "thay_doi": "Mô tả thêm link playlist và link kênh; thêm 3 thẻ từ khóa; chọn playlist đúng chủ đề; gắn màn hình kết thúc 3 thành phần",
+   "truoc": "Mô tả không có link; chỉ ở Nhà Bông; chưa có màn hình kết thúc",
+   "sau": "Playlist Công Nghệ Dở Khóc Dở Cười; nút đăng ký + video phù hợp nhất + playlist Công Nghệ Dở Khóc Dở Cười",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:37–13:57",
+   "doi_tuong": "Phim 71 (z7NDEo2aS6o)",
+   "thay_doi": "Gắn 1 thẻ (Card) ở 75% thời lượng",
+   "truoc": "Chưa có thẻ",
+   "sau": "Playlist Phim Hoạt Hình 3D Hài Hước 10 Phút",
+   "kiem_lai": "Studio báo đúng mốc giờ trước khi lưu",
+   "khoi_phuc": "Mở mục Thẻ, xóa thẻ"
+  },
+  {
+   "luc": "30/12/2026 11:40–13:00",
+   "doi_tuong": "Phim 72 (2peAUFEvPc0)",
+   "thay_doi": "Mô tả thêm link playlist và link kênh; thêm 3 thẻ từ khóa; chọn playlist đúng chủ đề; gắn màn hình kết thúc 3 thành phần",
+   "truoc": "Mô tả không có link; chỉ ở Nhà Bông; chưa có màn hình kết thúc",
+   "sau": "Playlist Công Nghệ Dở Khóc Dở Cười; nút đăng ký + video phù hợp nhất + playlist Công Nghệ Dở Khóc Dở Cười",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:37–13:57",
+   "doi_tuong": "Phim 72 (2peAUFEvPc0)",
+   "thay_doi": "Gắn 1 thẻ (Card) ở 75% thời lượng",
+   "truoc": "Chưa có thẻ",
+   "sau": "Playlist Phim Hoạt Hình 3D Hài Hước 10 Phút",
+   "kiem_lai": "Studio báo đúng mốc giờ trước khi lưu",
+   "khoi_phuc": "Mở mục Thẻ, xóa thẻ"
+  },
+  {
+   "luc": "30/12/2026 11:40–13:00",
+   "doi_tuong": "Phim 77 (AUxv0xSeYi0)",
+   "thay_doi": "Mô tả thêm link playlist và link kênh; thêm 3 thẻ từ khóa; chọn playlist đúng chủ đề; gắn màn hình kết thúc 3 thành phần",
+   "truoc": "Mô tả không có link; chỉ ở Nhà Bông; chưa có màn hình kết thúc",
+   "sau": "Playlist Phố Xá Kỳ Quặc; nút đăng ký + video phù hợp nhất + playlist Phố Xá Kỳ Quặc",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:37–13:57",
+   "doi_tuong": "Phim 77 (AUxv0xSeYi0)",
+   "thay_doi": "Gắn 1 thẻ (Card) ở 75% thời lượng",
+   "truoc": "Chưa có thẻ",
+   "sau": "Playlist Phim Hoạt Hình 3D Hài Hước 10 Phút",
+   "kiem_lai": "Studio báo đúng mốc giờ trước khi lưu",
+   "khoi_phuc": "Mở mục Thẻ, xóa thẻ"
+  },
+  {
+   "luc": "30/12/2026 11:40–13:00",
+   "doi_tuong": "Phim 83 (iv65DUtBVEM)",
+   "thay_doi": "Mô tả thêm link playlist và link kênh; thêm 3 thẻ từ khóa; chọn playlist đúng chủ đề; gắn màn hình kết thúc 3 thành phần",
+   "truoc": "Mô tả không có link; chỉ ở Nhà Bông; chưa có màn hình kết thúc",
+   "sau": "Playlist Phố Xá Kỳ Quặc; nút đăng ký + video phù hợp nhất + playlist Phố Xá Kỳ Quặc",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:37–13:57",
+   "doi_tuong": "Phim 83 (iv65DUtBVEM)",
+   "thay_doi": "Gắn 1 thẻ (Card) ở 75% thời lượng",
+   "truoc": "Chưa có thẻ",
+   "sau": "Playlist Phim Hoạt Hình 3D Hài Hước 10 Phút",
+   "kiem_lai": "Studio báo đúng mốc giờ trước khi lưu",
+   "khoi_phuc": "Mở mục Thẻ, xóa thẻ"
+  },
+  {
+   "luc": "30/12/2026 11:40–13:00",
+   "doi_tuong": "Phim 78 (6ji4S6KaQ80)",
+   "thay_doi": "Mô tả thêm link playlist và link kênh; thêm 3 thẻ từ khóa; chọn playlist đúng chủ đề; gắn màn hình kết thúc 3 thành phần",
+   "truoc": "Mô tả không có link; chỉ ở Nhà Bông; chưa có màn hình kết thúc",
+   "sau": "Playlist Cổ Tích Bị Lỗi; nút đăng ký + video phù hợp nhất + playlist Cổ Tích Bị Lỗi",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:37–13:57",
+   "doi_tuong": "Phim 78 (6ji4S6KaQ80)",
+   "thay_doi": "Gắn 1 thẻ (Card) ở 75% thời lượng",
+   "truoc": "Chưa có thẻ",
+   "sau": "Playlist Phim Hoạt Hình 3D Hài Hước 10 Phút",
+   "kiem_lai": "Studio báo đúng mốc giờ trước khi lưu",
+   "khoi_phuc": "Mở mục Thẻ, xóa thẻ"
+  },
+  {
+   "luc": "30/12/2026 11:40–13:00",
+   "doi_tuong": "Phim 85 (JJ8_UD2NnFY)",
+   "thay_doi": "Mô tả thêm link playlist và link kênh; thêm 3 thẻ từ khóa; chọn playlist đúng chủ đề; gắn màn hình kết thúc 3 thành phần",
+   "truoc": "Mô tả không có link; chỉ ở Nhà Bông; chưa có màn hình kết thúc",
+   "sau": "Playlist Ăn Gì Hôm Nay?; nút đăng ký + video phù hợp nhất + playlist Ăn Gì Hôm Nay?",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:37–13:57",
+   "doi_tuong": "Phim 85 (JJ8_UD2NnFY)",
+   "thay_doi": "Gắn 1 thẻ (Card) ở 75% thời lượng",
+   "truoc": "Chưa có thẻ",
+   "sau": "Playlist Phim Hoạt Hình 3D Hài Hước 10 Phút",
+   "kiem_lai": "Studio báo đúng mốc giờ trước khi lưu",
+   "khoi_phuc": "Mở mục Thẻ, xóa thẻ"
+  },
+  {
+   "luc": "30/12/2026 11:40–13:00",
+   "doi_tuong": "Phim 84 (hgzpYNNIhvs)",
+   "thay_doi": "Mô tả thêm link playlist và link kênh; thêm 3 thẻ từ khóa; chọn playlist đúng chủ đề; gắn màn hình kết thúc 3 thành phần",
+   "truoc": "Mô tả không có link; chỉ ở Nhà Bông; chưa có màn hình kết thúc",
+   "sau": "Playlist Sân Trường Lá Xanh; nút đăng ký + video phù hợp nhất + playlist Sân Trường Lá Xanh",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:37–13:57",
+   "doi_tuong": "Phim 84 (hgzpYNNIhvs)",
+   "thay_doi": "Gắn 1 thẻ (Card) ở 75% thời lượng",
+   "truoc": "Chưa có thẻ",
+   "sau": "Playlist Phim Hoạt Hình 3D Hài Hước 10 Phút",
+   "kiem_lai": "Studio báo đúng mốc giờ trước khi lưu",
+   "khoi_phuc": "Mở mục Thẻ, xóa thẻ"
+  },
+  {
+   "luc": "30/12/2026 11:40–13:00",
+   "doi_tuong": "Phim 87 (woB1uAhpoLA)",
+   "thay_doi": "Mô tả thêm link playlist và link kênh; thêm 3 thẻ từ khóa; chọn playlist đúng chủ đề; gắn màn hình kết thúc 3 thành phần",
+   "truoc": "Mô tả không có link; chỉ ở Nhà Bông; chưa có màn hình kết thúc",
+   "sau": "Playlist Phố Xá Kỳ Quặc; nút đăng ký + video phù hợp nhất + playlist Phố Xá Kỳ Quặc",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:37–13:57",
+   "doi_tuong": "Phim 87 (woB1uAhpoLA)",
+   "thay_doi": "Gắn 1 thẻ (Card) ở 75% thời lượng",
+   "truoc": "Chưa có thẻ",
+   "sau": "Playlist Phim Hoạt Hình 3D Hài Hước 10 Phút",
+   "kiem_lai": "Studio báo đúng mốc giờ trước khi lưu",
+   "khoi_phuc": "Mở mục Thẻ, xóa thẻ"
+  },
+  {
+   "luc": "30/12/2026 11:40–13:00",
+   "doi_tuong": "Phim 89 (l0A-d3rXry4)",
+   "thay_doi": "Mô tả thêm link playlist và link kênh; thêm 3 thẻ từ khóa; chọn playlist đúng chủ đề; gắn màn hình kết thúc 3 thành phần",
+   "truoc": "Mô tả không có link; chỉ ở Nhà Bông; chưa có màn hình kết thúc",
+   "sau": "Playlist Vũ Trụ Xàm Xí; nút đăng ký + video phù hợp nhất + playlist Vũ Trụ Xàm Xí",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:37–13:57",
+   "doi_tuong": "Phim 89 (l0A-d3rXry4)",
+   "thay_doi": "Gắn 1 thẻ (Card) ở 75% thời lượng",
+   "truoc": "Chưa có thẻ",
+   "sau": "Playlist Phim Hoạt Hình 3D Hài Hước 10 Phút",
+   "kiem_lai": "Studio báo đúng mốc giờ trước khi lưu",
+   "khoi_phuc": "Mở mục Thẻ, xóa thẻ"
+  },
+  {
+   "luc": "30/12/2026 11:40–13:00",
+   "doi_tuong": "Phim 90 (PxvntJzs3aA)",
+   "thay_doi": "Mô tả thêm link playlist và link kênh; thêm 3 thẻ từ khóa; chọn playlist đúng chủ đề; gắn màn hình kết thúc 3 thành phần",
+   "truoc": "Mô tả không có link; chỉ ở Nhà Bông; chưa có màn hình kết thúc",
+   "sau": "Playlist Vũ Trụ Xàm Xí; nút đăng ký + video phù hợp nhất + playlist Vũ Trụ Xàm Xí",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:37–13:57",
+   "doi_tuong": "Phim 90 (PxvntJzs3aA)",
+   "thay_doi": "Gắn 1 thẻ (Card) ở 75% thời lượng",
+   "truoc": "Chưa có thẻ",
+   "sau": "Playlist Phim Hoạt Hình 3D Hài Hước 10 Phút",
+   "kiem_lai": "Studio báo đúng mốc giờ trước khi lưu",
+   "khoi_phuc": "Mở mục Thẻ, xóa thẻ"
+  },
+  {
+   "luc": "30/12/2026 11:40–13:00",
+   "doi_tuong": "Phim 91 (_Mj5Ef4Bk8c)",
+   "thay_doi": "Mô tả thêm link playlist và link kênh; thêm 3 thẻ từ khóa; chọn playlist đúng chủ đề; gắn màn hình kết thúc 3 thành phần",
+   "truoc": "Mô tả không có link; chỉ ở Nhà Bông; chưa có màn hình kết thúc",
+   "sau": "Playlist Vũ Trụ Xàm Xí; nút đăng ký + video phù hợp nhất + playlist Vũ Trụ Xàm Xí",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:37–13:57",
+   "doi_tuong": "Phim 91 (_Mj5Ef4Bk8c)",
+   "thay_doi": "Gắn 1 thẻ (Card) ở 75% thời lượng",
+   "truoc": "Chưa có thẻ",
+   "sau": "Playlist Phim Hoạt Hình 3D Hài Hước 10 Phút",
+   "kiem_lai": "Studio báo đúng mốc giờ trước khi lưu",
+   "khoi_phuc": "Mở mục Thẻ, xóa thẻ"
+  },
+  {
+   "luc": "30/12/2026 11:40–13:00",
+   "doi_tuong": "Phim 92 (JxCv7VFMDQY)",
+   "thay_doi": "Mô tả thêm link playlist và link kênh; thêm 3 thẻ từ khóa; chọn playlist đúng chủ đề; gắn màn hình kết thúc 3 thành phần",
+   "truoc": "Mô tả không có link; chỉ ở Nhà Bông; chưa có màn hình kết thúc",
+   "sau": "Playlist Vũ Trụ Xàm Xí; nút đăng ký + video phù hợp nhất + playlist Vũ Trụ Xàm Xí",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:37–13:57",
+   "doi_tuong": "Phim 92 (JxCv7VFMDQY)",
+   "thay_doi": "Gắn 1 thẻ (Card) ở 75% thời lượng",
+   "truoc": "Chưa có thẻ",
+   "sau": "Playlist Phim Hoạt Hình 3D Hài Hước 10 Phút",
+   "kiem_lai": "Studio báo đúng mốc giờ trước khi lưu",
+   "khoi_phuc": "Mở mục Thẻ, xóa thẻ"
+  },
+  {
+   "luc": "30/12/2026 11:40–13:00",
+   "doi_tuong": "Phim 96 (3Y8WW1ljKQw)",
+   "thay_doi": "Mô tả thêm link playlist và link kênh; thêm 3 thẻ từ khóa; chọn playlist đúng chủ đề; gắn màn hình kết thúc 3 thành phần",
+   "truoc": "Mô tả không có link; chỉ ở Nhà Bông; chưa có màn hình kết thúc",
+   "sau": "Playlist Vũ Trụ Xàm Xí; nút đăng ký + video phù hợp nhất + playlist Vũ Trụ Xàm Xí",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:37–13:57",
+   "doi_tuong": "Phim 96 (3Y8WW1ljKQw)",
+   "thay_doi": "Gắn 1 thẻ (Card) ở 75% thời lượng",
+   "truoc": "Chưa có thẻ",
+   "sau": "Playlist Phim Hoạt Hình 3D Hài Hước 10 Phút",
+   "kiem_lai": "Studio báo đúng mốc giờ trước khi lưu",
+   "khoi_phuc": "Mở mục Thẻ, xóa thẻ"
+  },
+  {
+   "luc": "30/12/2026 11:40–13:00",
+   "doi_tuong": "Phim 98 (haDky8O054A)",
+   "thay_doi": "Mô tả thêm link playlist và link kênh; thêm 3 thẻ từ khóa; chọn playlist đúng chủ đề; gắn màn hình kết thúc 3 thành phần",
+   "truoc": "Mô tả không có link; chỉ ở Nhà Bông; chưa có màn hình kết thúc",
+   "sau": "Playlist Phố Xá Kỳ Quặc; nút đăng ký + video phù hợp nhất + playlist Phố Xá Kỳ Quặc",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:37–13:57",
+   "doi_tuong": "Phim 98 (haDky8O054A)",
+   "thay_doi": "Gắn 1 thẻ (Card) ở 75% thời lượng",
+   "truoc": "Chưa có thẻ",
+   "sau": "Playlist Phim Hoạt Hình 3D Hài Hước 10 Phút",
+   "kiem_lai": "Studio báo đúng mốc giờ trước khi lưu",
+   "khoi_phuc": "Mở mục Thẻ, xóa thẻ"
+  },
+  {
+   "luc": "30/12/2026 11:40–13:00",
+   "doi_tuong": "Phim 58 (j77DDBs0yaA)",
+   "thay_doi": "Mô tả thêm link playlist và link kênh; thêm 3 thẻ từ khóa; chọn playlist đúng chủ đề; gắn màn hình kết thúc 3 thành phần",
+   "truoc": "Mô tả không có link; chỉ ở Nhà Bông; chưa có màn hình kết thúc",
+   "sau": "Playlist Sân Trường Lá Xanh; nút đăng ký + video phù hợp nhất + playlist Sân Trường Lá Xanh",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:37–13:57",
+   "doi_tuong": "Phim 58 (j77DDBs0yaA)",
+   "thay_doi": "Gắn 1 thẻ (Card) ở 75% thời lượng",
+   "truoc": "Chưa có thẻ",
+   "sau": "Playlist Phim Hoạt Hình 3D Hài Hước 10 Phút",
+   "kiem_lai": "Studio báo đúng mốc giờ trước khi lưu",
+   "khoi_phuc": "Mở mục Thẻ, xóa thẻ"
+  },
+  {
+   "luc": "30/12/2026 11:40–13:00",
+   "doi_tuong": "Phim 51 (b2gnpyGvLz8)",
+   "thay_doi": "Mô tả thêm link playlist và link kênh; thêm 3 thẻ từ khóa; chọn playlist đúng chủ đề; gắn màn hình kết thúc 3 thành phần",
+   "truoc": "Mô tả không có link; chỉ ở Nhà Bông; chưa có màn hình kết thúc",
+   "sau": "Playlist Nhà Bông; nút đăng ký + video phù hợp nhất + playlist Nhà Bông",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:37–13:57",
+   "doi_tuong": "Phim 51 (b2gnpyGvLz8)",
+   "thay_doi": "Gắn 1 thẻ (Card) ở 75% thời lượng",
+   "truoc": "Chưa có thẻ",
+   "sau": "Playlist Phim Hoạt Hình 3D Hài Hước 10 Phút",
+   "kiem_lai": "Studio báo đúng mốc giờ trước khi lưu",
+   "khoi_phuc": "Mở mục Thẻ, xóa thẻ"
+  },
+  {
+   "luc": "30/12/2026 11:40–13:00",
+   "doi_tuong": "Phim 67 (672Q2ahqaEQ)",
+   "thay_doi": "Mô tả thêm link playlist và link kênh; thêm 3 thẻ từ khóa; chọn playlist đúng chủ đề; gắn màn hình kết thúc 3 thành phần",
+   "truoc": "Mô tả không có link; chỉ ở Nhà Bông; chưa có màn hình kết thúc",
+   "sau": "Playlist Hội Thú Cưng; nút đăng ký + video phù hợp nhất + playlist Hội Thú Cưng",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:37–13:57",
+   "doi_tuong": "Phim 67 (672Q2ahqaEQ)",
+   "thay_doi": "Gắn 1 thẻ (Card) ở 75% thời lượng",
+   "truoc": "Chưa có thẻ",
+   "sau": "Playlist Phim Hoạt Hình 3D Hài Hước 10 Phút",
+   "kiem_lai": "Studio báo đúng mốc giờ trước khi lưu",
+   "khoi_phuc": "Mở mục Thẻ, xóa thẻ"
+  },
+  {
+   "luc": "30/12/2026 11:40–13:00",
+   "doi_tuong": "Phim 57 (X2QbMprx7iM)",
+   "thay_doi": "Mô tả thêm link playlist và link kênh; thêm 3 thẻ từ khóa; chọn playlist đúng chủ đề; gắn màn hình kết thúc 3 thành phần",
+   "truoc": "Mô tả không có link; chỉ ở Nhà Bông; chưa có màn hình kết thúc",
+   "sau": "Playlist Sân Trường Lá Xanh; nút đăng ký + video phù hợp nhất + playlist Sân Trường Lá Xanh",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:37–13:57",
+   "doi_tuong": "Phim 57 (X2QbMprx7iM)",
+   "thay_doi": "Gắn 1 thẻ (Card) ở 75% thời lượng",
+   "truoc": "Chưa có thẻ",
+   "sau": "Playlist Phim Hoạt Hình 3D Hài Hước 10 Phút",
+   "kiem_lai": "Studio báo đúng mốc giờ trước khi lưu",
+   "khoi_phuc": "Mở mục Thẻ, xóa thẻ"
+  },
+  {
+   "luc": "30/12/2026 11:40–13:00",
+   "doi_tuong": "Phim 100 (qDAvwOU5oK8)",
+   "thay_doi": "Mô tả thêm link playlist và link kênh; thêm 3 thẻ từ khóa; chọn playlist đúng chủ đề; gắn màn hình kết thúc 3 thành phần",
+   "truoc": "Mô tả không có link; chỉ ở Nhà Bông; chưa có màn hình kết thúc",
+   "sau": "Playlist Cổ Tích Bị Lỗi; nút đăng ký + video phù hợp nhất + playlist Cổ Tích Bị Lỗi",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:37–13:57",
+   "doi_tuong": "Phim 100 (qDAvwOU5oK8)",
+   "thay_doi": "Gắn 1 thẻ (Card) ở 75% thời lượng",
+   "truoc": "Chưa có thẻ",
+   "sau": "Playlist Phim Hoạt Hình 3D Hài Hước 10 Phút",
+   "kiem_lai": "Studio báo đúng mốc giờ trước khi lưu",
+   "khoi_phuc": "Mở mục Thẻ, xóa thẻ"
+  },
+  {
+   "luc": "30/12/2026 10:50–12:35",
+   "doi_tuong": "Phim 73 (ZtI7pzzAqgM)",
+   "thay_doi": "Tải lên kèm phụ đề, ảnh bìa, SEO; hẹn giờ",
+   "truoc": "Chưa có trên kênh",
+   "sau": "08/02/2027 18:00",
+   "kiem_lai": "YouTube xác nhận đúng ngày giờ; đọc lại danh sách Studio",
+   "khoi_phuc": "Không cần"
+  },
+  {
+   "luc": "30/12/2026 11:40–13:00",
+   "doi_tuong": "Phim 73 (ZtI7pzzAqgM)",
+   "thay_doi": "Mô tả thêm link playlist và link kênh; thêm 3 thẻ từ khóa; chọn playlist đúng chủ đề; gắn màn hình kết thúc 3 thành phần",
+   "truoc": "Mô tả không có link; mới tải; chưa có màn hình kết thúc",
+   "sau": "Playlist Công Nghệ Dở Khóc Dở Cười; nút đăng ký + video phù hợp nhất + playlist Công Nghệ Dở Khóc Dở Cười",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:37–13:57",
+   "doi_tuong": "Phim 73 (ZtI7pzzAqgM)",
+   "thay_doi": "Gắn 1 thẻ (Card) ở 75% thời lượng",
+   "truoc": "Chưa có thẻ",
+   "sau": "Playlist Phim Hoạt Hình 3D Hài Hước 10 Phút",
+   "kiem_lai": "Studio báo đúng mốc giờ trước khi lưu",
+   "khoi_phuc": "Mở mục Thẻ, xóa thẻ"
+  },
+  {
+   "luc": "30/12/2026 10:50–12:35",
+   "doi_tuong": "Phim 75 (wWZ8HzdbpY0)",
+   "thay_doi": "Tải lên kèm phụ đề, ảnh bìa, SEO; hẹn giờ",
+   "truoc": "Chưa có trên kênh",
+   "sau": "09/02/2027 18:00",
+   "kiem_lai": "YouTube xác nhận đúng ngày giờ; đọc lại danh sách Studio",
+   "khoi_phuc": "Không cần"
+  },
+  {
+   "luc": "30/12/2026 11:40–13:00",
+   "doi_tuong": "Phim 75 (wWZ8HzdbpY0)",
+   "thay_doi": "Mô tả thêm link playlist và link kênh; thêm 3 thẻ từ khóa; chọn playlist đúng chủ đề; gắn màn hình kết thúc 3 thành phần",
+   "truoc": "Mô tả không có link; mới tải; chưa có màn hình kết thúc",
+   "sau": "Playlist Phố Xá Kỳ Quặc; nút đăng ký + video phù hợp nhất + playlist Phố Xá Kỳ Quặc",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:37–13:57",
+   "doi_tuong": "Phim 75 (wWZ8HzdbpY0)",
+   "thay_doi": "Gắn 1 thẻ (Card) ở 75% thời lượng",
+   "truoc": "Chưa có thẻ",
+   "sau": "Playlist Phim Hoạt Hình 3D Hài Hước 10 Phút",
+   "kiem_lai": "Studio báo đúng mốc giờ trước khi lưu",
+   "khoi_phuc": "Mở mục Thẻ, xóa thẻ"
+  },
+  {
+   "luc": "30/12/2026 10:50–12:35",
+   "doi_tuong": "Phim 79 (FyOe1BXco1w)",
+   "thay_doi": "Tải lên kèm phụ đề, ảnh bìa, SEO; hẹn giờ",
+   "truoc": "Chưa có trên kênh",
+   "sau": "10/02/2027 18:00",
+   "kiem_lai": "YouTube xác nhận đúng ngày giờ; đọc lại danh sách Studio",
+   "khoi_phuc": "Không cần"
+  },
+  {
+   "luc": "30/12/2026 11:40–13:00",
+   "doi_tuong": "Phim 79 (FyOe1BXco1w)",
+   "thay_doi": "Mô tả thêm link playlist và link kênh; thêm 3 thẻ từ khóa; chọn playlist đúng chủ đề; gắn màn hình kết thúc 3 thành phần",
+   "truoc": "Mô tả không có link; mới tải; chưa có màn hình kết thúc",
+   "sau": "Playlist Cổ Tích Bị Lỗi; nút đăng ký + video phù hợp nhất + playlist Cổ Tích Bị Lỗi",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:37–13:57",
+   "doi_tuong": "Phim 79 (FyOe1BXco1w)",
+   "thay_doi": "Gắn 1 thẻ (Card) ở 75% thời lượng",
+   "truoc": "Chưa có thẻ",
+   "sau": "Playlist Phim Hoạt Hình 3D Hài Hước 10 Phút",
+   "kiem_lai": "Studio báo đúng mốc giờ trước khi lưu",
+   "khoi_phuc": "Mở mục Thẻ, xóa thẻ"
+  },
+  {
+   "luc": "30/12/2026 10:50–12:35",
+   "doi_tuong": "Phim 80 (imAQ8teggpM)",
+   "thay_doi": "Tải lên kèm phụ đề, ảnh bìa, SEO; hẹn giờ",
+   "truoc": "Chưa có trên kênh",
+   "sau": "11/02/2027 18:00",
+   "kiem_lai": "YouTube xác nhận đúng ngày giờ; đọc lại danh sách Studio",
+   "khoi_phuc": "Không cần"
+  },
+  {
+   "luc": "30/12/2026 11:40–13:00",
+   "doi_tuong": "Phim 80 (imAQ8teggpM)",
+   "thay_doi": "Mô tả thêm link playlist và link kênh; thêm 3 thẻ từ khóa; chọn playlist đúng chủ đề; gắn màn hình kết thúc 3 thành phần",
+   "truoc": "Mô tả không có link; mới tải; chưa có màn hình kết thúc",
+   "sau": "Playlist Phố Xá Kỳ Quặc; nút đăng ký + video phù hợp nhất + playlist Phố Xá Kỳ Quặc",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:37–13:57",
+   "doi_tuong": "Phim 80 (imAQ8teggpM)",
+   "thay_doi": "Gắn 1 thẻ (Card) ở 75% thời lượng",
+   "truoc": "Chưa có thẻ",
+   "sau": "Playlist Phim Hoạt Hình 3D Hài Hước 10 Phút",
+   "kiem_lai": "Studio báo đúng mốc giờ trước khi lưu",
+   "khoi_phuc": "Mở mục Thẻ, xóa thẻ"
+  },
+  {
+   "luc": "30/12/2026 10:50–12:35",
+   "doi_tuong": "Phim 81 (HXC_3fJz5uw)",
+   "thay_doi": "Tải lên kèm phụ đề, ảnh bìa, SEO; hẹn giờ",
+   "truoc": "Chưa có trên kênh",
+   "sau": "12/02/2027 18:00",
+   "kiem_lai": "YouTube xác nhận đúng ngày giờ; đọc lại danh sách Studio",
+   "khoi_phuc": "Không cần"
+  },
+  {
+   "luc": "30/12/2026 11:40–13:00",
+   "doi_tuong": "Phim 81 (HXC_3fJz5uw)",
+   "thay_doi": "Mô tả thêm link playlist và link kênh; thêm 3 thẻ từ khóa; chọn playlist đúng chủ đề; gắn màn hình kết thúc 3 thành phần",
+   "truoc": "Mô tả không có link; mới tải; chưa có màn hình kết thúc",
+   "sau": "Playlist Nhà Bông; nút đăng ký + video phù hợp nhất + playlist Nhà Bông",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:37–13:57",
+   "doi_tuong": "Phim 81 (HXC_3fJz5uw)",
+   "thay_doi": "Gắn 1 thẻ (Card) ở 75% thời lượng",
+   "truoc": "Chưa có thẻ",
+   "sau": "Playlist Phim Hoạt Hình 3D Hài Hước 10 Phút",
+   "kiem_lai": "Studio báo đúng mốc giờ trước khi lưu",
+   "khoi_phuc": "Mở mục Thẻ, xóa thẻ"
+  },
+  {
+   "luc": "30/12/2026 10:50–12:35",
+   "doi_tuong": "Phim 82 (K8IQVe98S6M)",
+   "thay_doi": "Tải lên kèm phụ đề, ảnh bìa, SEO; hẹn giờ",
+   "truoc": "Chưa có trên kênh",
+   "sau": "13/02/2027 18:00",
+   "kiem_lai": "YouTube xác nhận đúng ngày giờ; đọc lại danh sách Studio",
+   "khoi_phuc": "Không cần"
+  },
+  {
+   "luc": "30/12/2026 11:40–13:00",
+   "doi_tuong": "Phim 82 (K8IQVe98S6M)",
+   "thay_doi": "Mô tả thêm link playlist và link kênh; thêm 3 thẻ từ khóa; chọn playlist đúng chủ đề; gắn màn hình kết thúc 3 thành phần",
+   "truoc": "Mô tả không có link; mới tải; chưa có màn hình kết thúc",
+   "sau": "Playlist Phố Xá Kỳ Quặc; nút đăng ký + video phù hợp nhất + playlist Phố Xá Kỳ Quặc",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:37–13:57",
+   "doi_tuong": "Phim 82 (K8IQVe98S6M)",
+   "thay_doi": "Gắn 1 thẻ (Card) ở 75% thời lượng",
+   "truoc": "Chưa có thẻ",
+   "sau": "Playlist Phim Hoạt Hình 3D Hài Hước 10 Phút",
+   "kiem_lai": "Studio báo đúng mốc giờ trước khi lưu",
+   "khoi_phuc": "Mở mục Thẻ, xóa thẻ"
+  },
+  {
+   "luc": "30/12/2026 10:50–12:35",
+   "doi_tuong": "Phim 93 (YTC2vJCZ4rE)",
+   "thay_doi": "Tải lên kèm phụ đề, ảnh bìa, SEO; hẹn giờ",
+   "truoc": "Chưa có trên kênh",
+   "sau": "14/02/2027 18:00",
+   "kiem_lai": "YouTube xác nhận đúng ngày giờ; đọc lại danh sách Studio",
+   "khoi_phuc": "Không cần"
+  },
+  {
+   "luc": "30/12/2026 11:40–13:00",
+   "doi_tuong": "Phim 93 (YTC2vJCZ4rE)",
+   "thay_doi": "Mô tả thêm link playlist và link kênh; thêm 3 thẻ từ khóa; chọn playlist đúng chủ đề; gắn màn hình kết thúc 3 thành phần",
+   "truoc": "Mô tả không có link; mới tải; chưa có màn hình kết thúc",
+   "sau": "Playlist Công Nghệ Dở Khóc Dở Cười; nút đăng ký + video phù hợp nhất + playlist Công Nghệ Dở Khóc Dở Cười",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:37–13:57",
+   "doi_tuong": "Phim 93 (YTC2vJCZ4rE)",
+   "thay_doi": "Gắn 1 thẻ (Card) ở 75% thời lượng",
+   "truoc": "Chưa có thẻ",
+   "sau": "Playlist Phim Hoạt Hình 3D Hài Hước 10 Phút",
+   "kiem_lai": "Studio báo đúng mốc giờ trước khi lưu",
+   "khoi_phuc": "Mở mục Thẻ, xóa thẻ"
+  },
+  {
+   "luc": "30/12/2026 10:50–12:35",
+   "doi_tuong": "Phim 94 (dOMjeOiGYX4)",
+   "thay_doi": "Tải lên kèm phụ đề, ảnh bìa, SEO; hẹn giờ",
+   "truoc": "Chưa có trên kênh",
+   "sau": "15/02/2027 18:00",
+   "kiem_lai": "YouTube xác nhận đúng ngày giờ; đọc lại danh sách Studio",
+   "khoi_phuc": "Không cần"
+  },
+  {
+   "luc": "30/12/2026 11:40–13:00",
+   "doi_tuong": "Phim 94 (dOMjeOiGYX4)",
+   "thay_doi": "Mô tả thêm link playlist và link kênh; thêm 3 thẻ từ khóa; chọn playlist đúng chủ đề; gắn màn hình kết thúc 3 thành phần",
+   "truoc": "Mô tả không có link; mới tải; chưa có màn hình kết thúc",
+   "sau": "Playlist Phố Xá Kỳ Quặc; nút đăng ký + video phù hợp nhất + playlist Phố Xá Kỳ Quặc",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:37–13:57",
+   "doi_tuong": "Phim 94 (dOMjeOiGYX4)",
+   "thay_doi": "Gắn 1 thẻ (Card) ở 75% thời lượng",
+   "truoc": "Chưa có thẻ",
+   "sau": "Playlist Phim Hoạt Hình 3D Hài Hước 10 Phút",
+   "kiem_lai": "Studio báo đúng mốc giờ trước khi lưu",
+   "khoi_phuc": "Mở mục Thẻ, xóa thẻ"
+  },
+  {
+   "luc": "30/12/2026 10:50–12:35",
+   "doi_tuong": "Phim 95 (ELnBNOOgd9M)",
+   "thay_doi": "Tải lên kèm phụ đề, ảnh bìa, SEO; hẹn giờ",
+   "truoc": "Chưa có trên kênh",
+   "sau": "16/02/2027 18:00",
+   "kiem_lai": "YouTube xác nhận đúng ngày giờ; đọc lại danh sách Studio",
+   "khoi_phuc": "Không cần"
+  },
+  {
+   "luc": "30/12/2026 11:40–13:00",
+   "doi_tuong": "Phim 95 (ELnBNOOgd9M)",
+   "thay_doi": "Mô tả thêm link playlist và link kênh; thêm 3 thẻ từ khóa; chọn playlist đúng chủ đề; gắn màn hình kết thúc 3 thành phần",
+   "truoc": "Mô tả không có link; mới tải; chưa có màn hình kết thúc",
+   "sau": "Playlist Vũ Trụ Xàm Xí; nút đăng ký + video phù hợp nhất + playlist Vũ Trụ Xàm Xí",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:37–13:57",
+   "doi_tuong": "Phim 95 (ELnBNOOgd9M)",
+   "thay_doi": "Gắn 1 thẻ (Card) ở 75% thời lượng",
+   "truoc": "Chưa có thẻ",
+   "sau": "Playlist Phim Hoạt Hình 3D Hài Hước 10 Phút",
+   "kiem_lai": "Studio báo đúng mốc giờ trước khi lưu",
+   "khoi_phuc": "Mở mục Thẻ, xóa thẻ"
+  },
+  {
+   "luc": "30/12/2026 10:50–12:35",
+   "doi_tuong": "Phim 99 (-sCH46tJg78)",
+   "thay_doi": "Tải lên kèm phụ đề, ảnh bìa, SEO; hẹn giờ",
+   "truoc": "Chưa có trên kênh",
+   "sau": "17/02/2027 18:00",
+   "kiem_lai": "YouTube xác nhận đúng ngày giờ; đọc lại danh sách Studio",
+   "khoi_phuc": "Không cần"
+  },
+  {
+   "luc": "30/12/2026 11:40–13:00",
+   "doi_tuong": "Phim 99 (-sCH46tJg78)",
+   "thay_doi": "Mô tả thêm link playlist và link kênh; thêm 3 thẻ từ khóa; chọn playlist đúng chủ đề; gắn màn hình kết thúc 3 thành phần",
+   "truoc": "Mô tả không có link; mới tải; chưa có màn hình kết thúc",
+   "sau": "Playlist Phố Xá Kỳ Quặc; nút đăng ký + video phù hợp nhất + playlist Phố Xá Kỳ Quặc",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:37–13:57",
+   "doi_tuong": "Phim 99 (-sCH46tJg78)",
+   "thay_doi": "Gắn 1 thẻ (Card) ở 75% thời lượng",
+   "truoc": "Chưa có thẻ",
+   "sau": "Playlist Phim Hoạt Hình 3D Hài Hước 10 Phút",
+   "kiem_lai": "Studio báo đúng mốc giờ trước khi lưu",
+   "khoi_phuc": "Mở mục Thẻ, xóa thẻ"
+  },
+  {
+   "luc": "30/12/2026 10:50–12:35",
+   "doi_tuong": "Phim 101 (GOOQXeFQB3U)",
+   "thay_doi": "Tải lên kèm phụ đề, ảnh bìa, SEO; hẹn giờ",
+   "truoc": "Chưa có trên kênh",
+   "sau": "18/02/2027 18:00",
+   "kiem_lai": "YouTube xác nhận đúng ngày giờ; đọc lại danh sách Studio",
+   "khoi_phuc": "Không cần"
+  },
+  {
+   "luc": "30/12/2026 11:40–13:00",
+   "doi_tuong": "Phim 101 (GOOQXeFQB3U)",
+   "thay_doi": "Mô tả thêm link playlist và link kênh; thêm 3 thẻ từ khóa; chọn playlist đúng chủ đề; gắn màn hình kết thúc 3 thành phần",
+   "truoc": "Mô tả không có link; mới tải; chưa có màn hình kết thúc",
+   "sau": "Playlist Tủ Đồ Phép Thuật; nút đăng ký + video phù hợp nhất + playlist Tủ Đồ Phép Thuật",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:37–13:57",
+   "doi_tuong": "Phim 101 (GOOQXeFQB3U)",
+   "thay_doi": "Gắn 1 thẻ (Card) ở 75% thời lượng",
+   "truoc": "Chưa có thẻ",
+   "sau": "Playlist Phim Hoạt Hình 3D Hài Hước 10 Phút",
+   "kiem_lai": "Studio báo đúng mốc giờ trước khi lưu",
+   "khoi_phuc": "Mở mục Thẻ, xóa thẻ"
+  },
+  {
+   "luc": "30/12/2026 10:50–12:35",
+   "doi_tuong": "Phim 102 (ybEbDsVAoLY)",
+   "thay_doi": "Tải lên kèm phụ đề, ảnh bìa, SEO; hẹn giờ",
+   "truoc": "Chưa có trên kênh",
+   "sau": "19/02/2027 18:00",
+   "kiem_lai": "YouTube xác nhận đúng ngày giờ; đọc lại danh sách Studio",
+   "khoi_phuc": "Không cần"
+  },
+  {
+   "luc": "30/12/2026 11:40–13:00",
+   "doi_tuong": "Phim 102 (ybEbDsVAoLY)",
+   "thay_doi": "Mô tả thêm link playlist và link kênh; thêm 3 thẻ từ khóa; chọn playlist đúng chủ đề; gắn màn hình kết thúc 3 thành phần",
+   "truoc": "Mô tả không có link; mới tải; chưa có màn hình kết thúc",
+   "sau": "Playlist Tủ Đồ Phép Thuật; nút đăng ký + video phù hợp nhất + playlist Tủ Đồ Phép Thuật",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:37–13:57",
+   "doi_tuong": "Phim 102 (ybEbDsVAoLY)",
+   "thay_doi": "Gắn 1 thẻ (Card) ở 75% thời lượng",
+   "truoc": "Chưa có thẻ",
+   "sau": "Playlist Phim Hoạt Hình 3D Hài Hước 10 Phút",
+   "kiem_lai": "Studio báo đúng mốc giờ trước khi lưu",
+   "khoi_phuc": "Mở mục Thẻ, xóa thẻ"
+  },
+  {
+   "luc": "30/12/2026 10:50–12:35",
+   "doi_tuong": "Phim 103 (q5cf3GI7xmI)",
+   "thay_doi": "Tải lên kèm phụ đề, ảnh bìa, SEO; hẹn giờ",
+   "truoc": "Chưa có trên kênh",
+   "sau": "20/02/2027 18:00",
+   "kiem_lai": "YouTube xác nhận đúng ngày giờ; đọc lại danh sách Studio",
+   "khoi_phuc": "Không cần"
+  },
+  {
+   "luc": "30/12/2026 11:40–13:00",
+   "doi_tuong": "Phim 103 (q5cf3GI7xmI)",
+   "thay_doi": "Mô tả thêm link playlist và link kênh; thêm 3 thẻ từ khóa; chọn playlist đúng chủ đề; gắn màn hình kết thúc 3 thành phần",
+   "truoc": "Mô tả không có link; mới tải; chưa có màn hình kết thúc",
+   "sau": "Playlist Tủ Đồ Phép Thuật; nút đăng ký + video phù hợp nhất + playlist Tủ Đồ Phép Thuật",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:37–13:57",
+   "doi_tuong": "Phim 103 (q5cf3GI7xmI)",
+   "thay_doi": "Gắn 1 thẻ (Card) ở 75% thời lượng",
+   "truoc": "Chưa có thẻ",
+   "sau": "Playlist Phim Hoạt Hình 3D Hài Hước 10 Phút",
+   "kiem_lai": "Studio báo đúng mốc giờ trước khi lưu",
+   "khoi_phuc": "Mở mục Thẻ, xóa thẻ"
+  },
+  {
+   "luc": "30/12/2026 10:50–12:35",
+   "doi_tuong": "Phim 104 (9hzPzSV_4y0)",
+   "thay_doi": "Tải lên kèm phụ đề, ảnh bìa, SEO; hẹn giờ",
+   "truoc": "Chưa có trên kênh",
+   "sau": "21/02/2027 18:00",
+   "kiem_lai": "YouTube xác nhận đúng ngày giờ; đọc lại danh sách Studio",
+   "khoi_phuc": "Không cần"
+  },
+  {
+   "luc": "30/12/2026 11:40–13:00",
+   "doi_tuong": "Phim 104 (9hzPzSV_4y0)",
+   "thay_doi": "Mô tả thêm link playlist và link kênh; thêm 3 thẻ từ khóa; chọn playlist đúng chủ đề; gắn màn hình kết thúc 3 thành phần",
+   "truoc": "Mô tả không có link; mới tải; chưa có màn hình kết thúc",
+   "sau": "Playlist Tủ Đồ Phép Thuật; nút đăng ký + video phù hợp nhất + playlist Tủ Đồ Phép Thuật",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:37–13:57",
+   "doi_tuong": "Phim 104 (9hzPzSV_4y0)",
+   "thay_doi": "Gắn 1 thẻ (Card) ở 75% thời lượng",
+   "truoc": "Chưa có thẻ",
+   "sau": "Playlist Phim Hoạt Hình 3D Hài Hước 10 Phút",
+   "kiem_lai": "Studio báo đúng mốc giờ trước khi lưu",
+   "khoi_phuc": "Mở mục Thẻ, xóa thẻ"
+  },
+  {
+   "luc": "30/12/2026 10:50–12:35",
+   "doi_tuong": "Phim 105 (tga0ajevQhc)",
+   "thay_doi": "Tải lên kèm phụ đề, ảnh bìa, SEO; hẹn giờ",
+   "truoc": "Chưa có trên kênh",
+   "sau": "22/02/2027 18:00",
+   "kiem_lai": "YouTube xác nhận đúng ngày giờ; đọc lại danh sách Studio",
+   "khoi_phuc": "Không cần"
+  },
+  {
+   "luc": "30/12/2026 11:40–13:00",
+   "doi_tuong": "Phim 105 (tga0ajevQhc)",
+   "thay_doi": "Mô tả thêm link playlist và link kênh; thêm 3 thẻ từ khóa; chọn playlist đúng chủ đề; gắn màn hình kết thúc 3 thành phần",
+   "truoc": "Mô tả không có link; mới tải; chưa có màn hình kết thúc",
+   "sau": "Playlist Tủ Đồ Phép Thuật; nút đăng ký + video phù hợp nhất + playlist Tủ Đồ Phép Thuật",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:37–13:57",
+   "doi_tuong": "Phim 105 (tga0ajevQhc)",
+   "thay_doi": "Gắn 1 thẻ (Card) ở 75% thời lượng",
+   "truoc": "Chưa có thẻ",
+   "sau": "Playlist Phim Hoạt Hình 3D Hài Hước 10 Phút",
+   "kiem_lai": "Studio báo đúng mốc giờ trước khi lưu",
+   "khoi_phuc": "Mở mục Thẻ, xóa thẻ"
+  },
+  {
+   "luc": "30/12/2026 10:50–12:35",
+   "doi_tuong": "Phim 106 (Nn87bVmdDsQ)",
+   "thay_doi": "Tải lên kèm phụ đề, ảnh bìa, SEO; hẹn giờ",
+   "truoc": "Chưa có trên kênh",
+   "sau": "23/02/2027 18:00",
+   "kiem_lai": "YouTube xác nhận đúng ngày giờ; đọc lại danh sách Studio",
+   "khoi_phuc": "Không cần"
+  },
+  {
+   "luc": "30/12/2026 11:40–13:00",
+   "doi_tuong": "Phim 106 (Nn87bVmdDsQ)",
+   "thay_doi": "Mô tả thêm link playlist và link kênh; thêm 3 thẻ từ khóa; chọn playlist đúng chủ đề; gắn màn hình kết thúc 3 thành phần",
+   "truoc": "Mô tả không có link; mới tải; chưa có màn hình kết thúc",
+   "sau": "Playlist Tủ Đồ Phép Thuật; nút đăng ký + video phù hợp nhất + playlist Tủ Đồ Phép Thuật",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:37–13:57",
+   "doi_tuong": "Phim 106 (Nn87bVmdDsQ)",
+   "thay_doi": "Gắn 1 thẻ (Card) ở 75% thời lượng",
+   "truoc": "Chưa có thẻ",
+   "sau": "Playlist Phim Hoạt Hình 3D Hài Hước 10 Phút",
+   "kiem_lai": "Studio báo đúng mốc giờ trước khi lưu",
+   "khoi_phuc": "Mở mục Thẻ, xóa thẻ"
+  },
+  {
+   "luc": "30/12/2026 10:50–12:35",
+   "doi_tuong": "Phim 107 (If-5CH8kdAw)",
+   "thay_doi": "Tải lên kèm phụ đề, ảnh bìa, SEO; hẹn giờ",
+   "truoc": "Chưa có trên kênh",
+   "sau": "24/02/2027 18:00",
+   "kiem_lai": "YouTube xác nhận đúng ngày giờ; đọc lại danh sách Studio",
+   "khoi_phuc": "Không cần"
+  },
+  {
+   "luc": "30/12/2026 11:40–13:00",
+   "doi_tuong": "Phim 107 (If-5CH8kdAw)",
+   "thay_doi": "Mô tả thêm link playlist và link kênh; thêm 3 thẻ từ khóa; chọn playlist đúng chủ đề; gắn màn hình kết thúc 3 thành phần",
+   "truoc": "Mô tả không có link; mới tải; chưa có màn hình kết thúc",
+   "sau": "Playlist Tủ Đồ Phép Thuật; nút đăng ký + video phù hợp nhất + playlist Tủ Đồ Phép Thuật",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:37–13:57",
+   "doi_tuong": "Phim 107 (If-5CH8kdAw)",
+   "thay_doi": "Gắn 1 thẻ (Card) ở 75% thời lượng",
+   "truoc": "Chưa có thẻ",
+   "sau": "Playlist Phim Hoạt Hình 3D Hài Hước 10 Phút",
+   "kiem_lai": "Studio báo đúng mốc giờ trước khi lưu",
+   "khoi_phuc": "Mở mục Thẻ, xóa thẻ"
+  },
+  {
+   "luc": "30/12/2026 10:50–12:35",
+   "doi_tuong": "Phim 108 (-V3-Bmsy6H4)",
+   "thay_doi": "Tải lên kèm phụ đề, ảnh bìa, SEO; hẹn giờ",
+   "truoc": "Chưa có trên kênh",
+   "sau": "25/02/2027 18:00",
+   "kiem_lai": "YouTube xác nhận đúng ngày giờ; đọc lại danh sách Studio",
+   "khoi_phuc": "Không cần"
+  },
+  {
+   "luc": "30/12/2026 11:40–13:00",
+   "doi_tuong": "Phim 108 (-V3-Bmsy6H4)",
+   "thay_doi": "Mô tả thêm link playlist và link kênh; thêm 3 thẻ từ khóa; chọn playlist đúng chủ đề; gắn màn hình kết thúc 3 thành phần",
+   "truoc": "Mô tả không có link; mới tải; chưa có màn hình kết thúc",
+   "sau": "Playlist Tủ Đồ Phép Thuật; nút đăng ký + video phù hợp nhất + playlist Tủ Đồ Phép Thuật",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:37–13:57",
+   "doi_tuong": "Phim 108 (-V3-Bmsy6H4)",
+   "thay_doi": "Gắn 1 thẻ (Card) ở 75% thời lượng",
+   "truoc": "Chưa có thẻ",
+   "sau": "Playlist Phim Hoạt Hình 3D Hài Hước 10 Phút",
+   "kiem_lai": "Studio báo đúng mốc giờ trước khi lưu",
+   "khoi_phuc": "Mở mục Thẻ, xóa thẻ"
+  },
+  {
+   "luc": "30/12/2026 10:50–12:35",
+   "doi_tuong": "Phim 109 (PixxgpVuQII)",
+   "thay_doi": "Tải lên kèm phụ đề, ảnh bìa, SEO; hẹn giờ",
+   "truoc": "Chưa có trên kênh",
+   "sau": "26/02/2027 18:00",
+   "kiem_lai": "YouTube xác nhận đúng ngày giờ; đọc lại danh sách Studio",
+   "khoi_phuc": "Không cần"
+  },
+  {
+   "luc": "30/12/2026 11:40–13:00",
+   "doi_tuong": "Phim 109 (PixxgpVuQII)",
+   "thay_doi": "Mô tả thêm link playlist và link kênh; thêm 3 thẻ từ khóa; chọn playlist đúng chủ đề; gắn màn hình kết thúc 3 thành phần",
+   "truoc": "Mô tả không có link; mới tải; chưa có màn hình kết thúc",
+   "sau": "Playlist Tủ Đồ Phép Thuật; nút đăng ký + video phù hợp nhất + playlist Tủ Đồ Phép Thuật",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:37–13:57",
+   "doi_tuong": "Phim 109 (PixxgpVuQII)",
+   "thay_doi": "Gắn 1 thẻ (Card) ở 75% thời lượng",
+   "truoc": "Chưa có thẻ",
+   "sau": "Playlist Phim Hoạt Hình 3D Hài Hước 10 Phút",
+   "kiem_lai": "Studio báo đúng mốc giờ trước khi lưu",
+   "khoi_phuc": "Mở mục Thẻ, xóa thẻ"
+  },
+  {
+   "luc": "30/12/2026 10:50–12:35",
+   "doi_tuong": "Phim 110 (JC1YCgF1h0w)",
+   "thay_doi": "Tải lên kèm phụ đề, ảnh bìa, SEO; hẹn giờ",
+   "truoc": "Chưa có trên kênh",
+   "sau": "27/02/2027 18:00",
+   "kiem_lai": "YouTube xác nhận đúng ngày giờ; đọc lại danh sách Studio",
+   "khoi_phuc": "Không cần"
+  },
+  {
+   "luc": "30/12/2026 11:40–13:00",
+   "doi_tuong": "Phim 110 (JC1YCgF1h0w)",
+   "thay_doi": "Mô tả thêm link playlist và link kênh; thêm 3 thẻ từ khóa; chọn playlist đúng chủ đề; gắn màn hình kết thúc 3 thành phần",
+   "truoc": "Mô tả không có link; mới tải; chưa có màn hình kết thúc",
+   "sau": "Playlist Tủ Đồ Phép Thuật; nút đăng ký + video phù hợp nhất + playlist Tủ Đồ Phép Thuật",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:37–13:57",
+   "doi_tuong": "Phim 110 (JC1YCgF1h0w)",
+   "thay_doi": "Gắn 1 thẻ (Card) ở 75% thời lượng",
+   "truoc": "Chưa có thẻ",
+   "sau": "Playlist Phim Hoạt Hình 3D Hài Hước 10 Phút",
+   "kiem_lai": "Studio báo đúng mốc giờ trước khi lưu",
+   "khoi_phuc": "Mở mục Thẻ, xóa thẻ"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 3 (ynCZ_f_BkrQ)",
+   "thay_doi": "Đổi đuôi tiêu đề; thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Thầy Gọi Nhầm Tên Cái Bàn, Cả Lớp Hóa Tượng! | Bông Đại Tỷ",
+   "sau": "Thầy Gọi Nhầm Tên Cái Bàn, Cả Lớp Hóa Tượng! | Hoạt Hình Hài Hước",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 4 (BmL6Vs85_Dc)",
+   "thay_doi": "thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Bát Phở Có Một Sợi Dài Hai Cây Số! Cả Phố Ăn Chung | Hoạt Hình Hài",
+   "sau": "Bát Phở Có Một Sợi Dài Hai Cây Số! Cả Phố Ăn Chung | Hoạt Hình Hài",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 5 (_LRE4qW_P64)",
+   "thay_doi": "thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Mèo Tuyển Người Chăm! Bông Đi Xin Việc Làm Người Cho Mèo | Hoạt Hình Hài",
+   "sau": "Mèo Tuyển Người Chăm! Bông Đi Xin Việc Làm Người Cho Mèo | Hoạt Hình Hài",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 6 (-HRWd7uNleE)",
+   "thay_doi": "thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Lỡ Tay Nén Cả Nhà Thành Một Tệp! Nhà To Bằng Hộp Diêm | Hoạt Hình Hài",
+   "sau": "Lỡ Tay Nén Cả Nhà Thành Một Tệp! Nhà To Bằng Hộp Diêm | Hoạt Hình Hài",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 7 (m1-ECvbC2P8)",
+   "thay_doi": "thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Thang Máy Chỉ Biết Đi Ngang! Bấm Lên Tầng, Trượt Sang Tiệm Bánh | Hoạt Hình",
+   "sau": "Thang Máy Chỉ Biết Đi Ngang! Bấm Lên Tầng, Trượt Sang Tiệm Bánh | Hoạt Hình",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 8 (8RhAR6LeZgU)",
+   "thay_doi": "thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Sút Trượt Là Bóng Nhân Đôi! Trận Cầu Loạn Nhất Phố | Hoạt Hình Hài",
+   "sau": "Sút Trượt Là Bóng Nhân Đôi! Trận Cầu Loạn Nhất Phố | Hoạt Hình Hài",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 9 (4WVS8lOvvLE)",
+   "thay_doi": "thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Con Ma Nhát Gan Nhất Lâu Đài! Càng Dọa Càng Bé | Hoạt Hình Hài",
+   "sau": "Con Ma Nhát Gan Nhất Lâu Đài! Càng Dọa Càng Bé | Hoạt Hình Hài",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 10 (TX1LflzHWJc)",
+   "thay_doi": "thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Người Sao Hỏa Hiểu Nhầm Cái Nơ! Mặc Áo Nào Làm Chức Đó | Hoạt Hình Hài",
+   "sau": "Người Sao Hỏa Hiểu Nhầm Cái Nơ! Mặc Áo Nào Làm Chức Đó | Hoạt Hình Hài",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 11 (V8gbkHWIvHg)",
+   "thay_doi": "thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Cái Nơ Điều Khiển Gió! Lắc Đầu Một Cái, Cả Phố Bay Rau | Hoạt Hình Hài",
+   "sau": "Cái Nơ Điều Khiển Gió! Lắc Đầu Một Cái, Cả Phố Bay Rau | Hoạt Hình Hài",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 12 (DrU_3AYfGCQ)",
+   "thay_doi": "thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Nút Bỏ Qua Lời Bố Mẹ! Bấm Một Cái, Hết Bài Ca Dọn Phòng | Hoạt Hình Hài",
+   "sau": "Nút Bỏ Qua Lời Bố Mẹ! Bấm Một Cái, Hết Bài Ca Dọn Phòng | Hoạt Hình Hài",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 13 (FsRvyXHCHGQ)",
+   "thay_doi": "Đổi đuôi tiêu đề; thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Xin Thêm Một Tờ Giấy, Đề Dài Thêm Một Trang! | Bông Đại Tỷ",
+   "sau": "Xin Thêm Một Tờ Giấy, Đề Dài Thêm Một Trang! | Hoạt Hình Hài Hước",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 14 (sTugt_bulGY)",
+   "thay_doi": "thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Gõ Trứng Ốp La, Bữa Sáng Làm Lại Từ Đầu! Lặp Mãi Không Hết | Hoạt Hình",
+   "sau": "Gõ Trứng Ốp La, Bữa Sáng Làm Lại Từ Đầu! Lặp Mãi Không Hết | Hoạt Hình",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 15 (kk2hs8S4QYM)",
+   "thay_doi": "thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Đàn Vịt Có Xi Nhan! Nháy Mắt Bên Nào, Rẽ Bên Ấy | Hoạt Hình Hài",
+   "sau": "Đàn Vịt Có Xi Nhan! Nháy Mắt Bên Nào, Rẽ Bên Ấy | Hoạt Hình Hài",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 16 (FH_lhEwgJ3Q)",
+   "thay_doi": "thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Mẹ Ơi, Con Còn 1%! Hết Pin Là Đứng Hình | Hoạt Hình Hài",
+   "sau": "Mẹ Ơi, Con Còn 1%! Hết Pin Là Đứng Hình | Hoạt Hình Hài",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 17 (O_q00AAyzYo)",
+   "thay_doi": "thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Cả Phố Xếp Hàng Ngang! Mua Rau Dài Ba Con Ngõ | Hoạt Hình Hài",
+   "sau": "Cả Phố Xếp Hàng Ngang! Mua Rau Dài Ba Con Ngõ | Hoạt Hình Hài",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 18 (bN0VbQjy74c)",
+   "thay_doi": "thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Thi Chạy Tiếp Sức Bằng Ghế! Người Thua, Ghế Thắng | Hoạt Hình Hài",
+   "sau": "Thi Chạy Tiếp Sức Bằng Ghế! Người Thua, Ghế Thắng | Hoạt Hình Hài",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 19 (1xj560evatM)",
+   "thay_doi": "thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Bông Làm Bà Tiên Tập Sự! Hóa Xe Thành... Xô | Hoạt Hình Hài",
+   "sau": "Bông Làm Bà Tiên Tập Sự! Hóa Xe Thành... Xô | Hoạt Hình Hài",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 20 (y7UaQOjEf1Q)",
+   "thay_doi": "thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Dán Mũi Tên Lên Hộp, Hộp Bay Lên Trần! Giao Hàng Mặt Trăng | Hoạt Hình",
+   "sau": "Dán Mũi Tên Lên Hộp, Hộp Bay Lên Trần! Giao Hàng Mặt Trăng | Hoạt Hình",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 21 (JbmoIldS8T4)",
+   "thay_doi": "thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Áo Khoác Thần Kỳ! Thò Tay Vào Túi, Rút Ra Bó Rau Ở Chợ | Hoạt Hình Hài",
+   "sau": "Áo Khoác Thần Kỳ! Thò Tay Vào Túi, Rút Ra Bó Rau Ở Chợ | Hoạt Hình Hài",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 22 (CvXE0PYx9N8)",
+   "thay_doi": "Đổi đuôi tiêu đề; thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Cởi Áo Không Lộn, Cả Nhà Bị Lật Trái! | Bông Đại Tỷ",
+   "sau": "Cởi Áo Không Lộn, Cả Nhà Bị Lật Trái! | Hoạt Hình Hài Hước",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 23 (Ec3o65tYQGM)",
+   "thay_doi": "thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Bục Giảng Biết Lùi Thời Gian! Cô Bảo Lùi, Lùi Về Tiết Trước | Hoạt Hình",
+   "sau": "Bục Giảng Biết Lùi Thời Gian! Cô Bảo Lùi, Lùi Về Tiết Trước | Hoạt Hình",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 24 (SyRawNTvEXE)",
+   "thay_doi": "Đổi đuôi tiêu đề; thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Bánh Mì Kẹp Luôn Cả Buổi Họp! | Bông Đại Tỷ",
+   "sau": "Bánh Mì Kẹp Luôn Cả Buổi Họp! | Hoạt Hình Hài Hước",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 25 (x3GMmE-e9kQ)",
+   "thay_doi": "thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Con Chó Ăn Mất Chữ KHÔNG! Càng Cấm Càng Làm | Hoạt Hình Hài",
+   "sau": "Con Chó Ăn Mất Chữ KHÔNG! Càng Cấm Càng Làm | Hoạt Hình Hài",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 26 (nGj84Scyl50)",
+   "thay_doi": "thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Gõ Nhầm Dấu, Gà Rán Thành Gà Rắn! Bàn Phím Biến Hình | Hoạt Hình Hài",
+   "sau": "Gõ Nhầm Dấu, Gà Rán Thành Gà Rắn! Bàn Phím Biến Hình | Hoạt Hình Hài",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 27 (Eq9tTLDMNP8)",
+   "thay_doi": "thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Qua Đường Được Tặng Ô Gạch! Ô Gạch Biết Đi Theo Người | Hoạt Hình Hài",
+   "sau": "Qua Đường Được Tặng Ô Gạch! Ô Gạch Biết Đi Theo Người | Hoạt Hình Hài",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 28 (FZ_uGFi6xDI)",
+   "thay_doi": "thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Quân Cờ Ngáp Là Bỏ Đi Ngủ! Ván Cờ Buồn Ngủ Nhất | Hoạt Hình Hài",
+   "sau": "Quân Cờ Ngáp Là Bỏ Đi Ngủ! Ván Cờ Buồn Ngủ Nhất | Hoạt Hình Hài",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 29 (N6GRE8QRCLE)",
+   "thay_doi": "Đổi đuôi tiêu đề; thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Rồng Đỏ Giữ Đồ, Thấy Gì Đỏ Là Ôm Hết! | Bông Đại Tỷ",
+   "sau": "Rồng Đỏ Giữ Đồ, Thấy Gì Đỏ Là Ôm Hết! | Hoạt Hình Hài Hước",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 30 (cI7z3cFoYfk)",
+   "thay_doi": "thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Mua Một Mét Vuông Chân Không! Đi Lấy Muối Phải Đi Xe | Hoạt Hình Hài",
+   "sau": "Mua Một Mét Vuông Chân Không! Đi Lấy Muối Phải Đi Xe | Hoạt Hình Hài",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 31 (j5Hba5YI4xc)",
+   "thay_doi": "Đổi đuôi tiêu đề; thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Kéo Khóa Áo, Kéo Luôn Cả Bầu Trời! | Bông Đại Tỷ",
+   "sau": "Kéo Khóa Áo, Kéo Luôn Cả Bầu Trời! | Hoạt Hình Hài Hước",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 32 (-sIxOsaI7vc)",
+   "thay_doi": "Đổi đuôi tiêu đề; thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Xin Phòng Riêng, Được Hẳn Một Toa Tàu! | Bông Đại Tỷ",
+   "sau": "Xin Phòng Riêng, Được Hẳn Một Toa Tàu! | Hoạt Hình Hài Hước",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 33 (aFwwZWTZgjo)",
+   "thay_doi": "thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Bài Văn Có Mùi Hành Phi! Chấm Văn Phải Ngửi | Hoạt Hình Hài",
+   "sau": "Bài Văn Có Mùi Hành Phi! Chấm Văn Phải Ngửi | Hoạt Hình Hài",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 34 (4tsJAKbDurY)",
+   "thay_doi": "thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Tô Bún Tự Thắt Nơ! Gọi Món Vòng Vo Là Bún Rối | Hoạt Hình Hài",
+   "sau": "Tô Bún Tự Thắt Nơ! Gọi Món Vòng Vo Là Bún Rối | Hoạt Hình Hài",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 35 (BZ0Xgn8bfmg)",
+   "thay_doi": "Đổi đuôi tiêu đề; thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Cá Vàng Bán Vé Xem... Người! | Bông Đại Tỷ",
+   "sau": "Cá Vàng Bán Vé Xem... Người! | Hoạt Hình Hài Hước",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 36 (4I2x1hZdJJs)",
+   "thay_doi": "Đổi đuôi tiêu đề; thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Robot Hút Bụi Hút Mất Cả Cánh Cửa! | Bông Đại Tỷ",
+   "sau": "Robot Hút Bụi Hút Mất Cả Cánh Cửa! | Hoạt Hình Hài Hước",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 37 (dUNL1MX6q1w)",
+   "thay_doi": "thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Mua Một Mét Rau, Hai Mét Hành! Chợ Bán Theo Chiều Dài | Hoạt Hình",
+   "sau": "Mua Một Mét Rau, Hai Mét Hành! Chợ Bán Theo Chiều Dài | Hoạt Hình",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 38 (JP9rIzp6aL8)",
+   "thay_doi": "thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Càng Reo Hò, Đường Đua Càng Dài! Cuộc Đua Không Có Đích | Hoạt Hình",
+   "sau": "Càng Reo Hò, Đường Đua Càng Dài! Cuộc Đua Không Có Đích | Hoạt Hình",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 39 (SzMp2QMAilg)",
+   "thay_doi": "Đổi đuôi tiêu đề; thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Vua Mất Chữ VƯƠNG, Ngai Vàng Hóa Ghế Đẩu! | Bông Đại Tỷ",
+   "sau": "Vua Mất Chữ VƯƠNG, Ngai Vàng Hóa Ghế Đẩu! | Hoạt Hình Hài Hước",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 40 (zRGCt9wrS14)",
+   "thay_doi": "Đổi đuôi tiêu đề; thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Cả Trạm Vũ Trụ Chỉ Có Giày Trái! | Bông Đại Tỷ",
+   "sau": "Cả Trạm Vũ Trụ Chỉ Có Giày Trái! | Hoạt Hình Hài Hước",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 41 (qtAN7iJHWug)",
+   "thay_doi": "Đổi đuôi tiêu đề; thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Hình In Trên Áo Bỏ Đi Ăn Trưa! | Bông Đại Tỷ",
+   "sau": "Hình In Trên Áo Bỏ Đi Ăn Trưa! | Hoạt Hình Hài Hước",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 42 (MVwCv7Vhlx4)",
+   "thay_doi": "thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Muốn Hỏi Chị Phải Mua Vé! Em Trai Mở Quầy Bán Vé | Hoạt Hình Hài",
+   "sau": "Muốn Hỏi Chị Phải Mua Vé! Em Trai Mở Quầy Bán Vé | Hoạt Hình Hài",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 43 (0O0inplCIRc)",
+   "thay_doi": "Đổi đuôi tiêu đề; thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Bông Làm Tổ Trưởng... Của Cả Tổ Kiến! | Bông Đại Tỷ",
+   "sau": "Bông Làm Tổ Trưởng... Của Cả Tổ Kiến! | Hoạt Hình Hài Hước",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 44 (cAdmJj6xo14)",
+   "thay_doi": "thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Nồi Cơm Họp Quốc Hội! Hơn Nửa Số Hạt Mới Được Ăn | Hoạt Hình Hài",
+   "sau": "Nồi Cơm Họp Quốc Hội! Hơn Nửa Số Hạt Mới Được Ăn | Hoạt Hình Hài",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 45 (5ZSMKtWW28k)",
+   "thay_doi": "Đổi đuôi tiêu đề; thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Ban Công Hóa Sân Bay Cho Chim Sẻ! | Bông Đại Tỷ",
+   "sau": "Ban Công Hóa Sân Bay Cho Chim Sẻ! | Hoạt Hình Hài Hước",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 46 (3jJM2l35XmQ)",
+   "thay_doi": "Đổi đuôi tiêu đề; thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Ảnh Lớp Hiện Ra 42 Chiếc Nơ Có Răng! | Bông Đại Tỷ",
+   "sau": "Ảnh Lớp Hiện Ra 42 Chiếc Nơ Có Răng! | Hoạt Hình Hài Hước",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 47 (re6a_C1xM2s)",
+   "thay_doi": "thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Ghế Công Viên Ôm Vừa Khít Cái Bụng Của Bố! | Hoạt Hình Hài",
+   "sau": "Ghế Công Viên Ôm Vừa Khít Cái Bụng Của Bố! | Hoạt Hình Hài",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 48 (vdJRqE2lkBc)",
+   "thay_doi": "Đổi đuôi tiêu đề; thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Trọng Tài Có Ba Cái Còi, Thổi Nhầm Là Đứng Hình! | Bông Đại Tỷ",
+   "sau": "Trọng Tài Có Ba Cái Còi, Thổi Nhầm Là Đứng Hình! | Hoạt Hình Hài Hước",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 49 (4h2HFy9m5ao)",
+   "thay_doi": "thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Xin Thần Đèn Điều Ước Phải Lấy Số Thứ Tự! | Hoạt Hình Hài",
+   "sau": "Xin Thần Đèn Điều Ước Phải Lấy Số Thứ Tự! | Hoạt Hình Hài",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 50 (o5xuwY2yLwA)",
+   "thay_doi": "Đổi đuôi tiêu đề; thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Cầm Bản Đồ Dựng Đứng, Mặt Đất Chạy Lên Tường! | Bông Đại Tỷ",
+   "sau": "Cầm Bản Đồ Dựng Đứng, Mặt Đất Chạy Lên Tường! | Hoạt Hình Hài Hước",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 51 (5lAylLF_5L8)",
+   "thay_doi": "Đổi đuôi tiêu đề; thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Đi Tất Sọc, Mất Luôn Đôi Chân! | Bông Đại Tỷ",
+   "sau": "Đi Tất Sọc, Mất Luôn Đôi Chân! | Hoạt Hình Hài Hước",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 52 (YtQnAhl8Wxw)",
+   "thay_doi": "Đổi đuôi tiêu đề; thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Bố Bị Kẹt Trong Ảnh Gia Đình! | Bông Đại Tỷ",
+   "sau": "Bố Bị Kẹt Trong Ảnh Gia Đình! | Hoạt Hình Hài Hước",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 53 (4kudiSbIiNo)",
+   "thay_doi": "Đổi đuôi tiêu đề; thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Chung Cư Tí Hon Trong Vở Ô Ly! | Bông Đại Tỷ",
+   "sau": "Chung Cư Tí Hon Trong Vở Ô Ly! | Hoạt Hình Hài Hước",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 54 (mH7x9-JzGbs)",
+   "thay_doi": "thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Viên Trân Châu Phồng To Bằng Quả Bóng! | Hoạt Hình Hài",
+   "sau": "Viên Trân Châu Phồng To Bằng Quả Bóng! | Hoạt Hình Hài",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 55 (cf5BZwVHdEI)",
+   "thay_doi": "thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Thỏ Dựng Tai Lên Là Đặt Hai Củ Cà Rốt! | Hoạt Hình Hài",
+   "sau": "Thỏ Dựng Tai Lên Là Đặt Hai Củ Cà Rốt! | Hoạt Hình Hài",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 56 (LMCI2N-Efl0)",
+   "thay_doi": "Đổi đuôi tiêu đề; thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Con Trỏ Chuột Rơi Ra Ngoài, Bố Bị \"Đã Chọn\"! | Bông Đại Tỷ",
+   "sau": "Con Trỏ Chuột Rơi Ra Ngoài, Bố Bị \"Đã Chọn\"! | Hoạt Hình Hài Hước",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 57 (sO4E-1I1NQw)",
+   "thay_doi": "Đổi đuôi tiêu đề; thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Tiệm Cắt Tóc Cắt Luôn... Cái Hàng Rào! | Bông Đại Tỷ",
+   "sau": "Tiệm Cắt Tóc Cắt Luôn... Cái Hàng Rào! | Hoạt Hình Hài Hước",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 58 (57d5V9G_VOw)",
+   "thay_doi": "Đổi đuôi tiêu đề; thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Thi Nhảy Xa Mà Tính Cả Cái Nơ! | Bông Đại Tỷ",
+   "sau": "Thi Nhảy Xa Mà Tính Cả Cái Nơ! | Hoạt Hình Hài Hước",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 59 (qKp6iGRjNP8)",
+   "thay_doi": "Đổi đuôi tiêu đề; thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Cửa Lâu Đài Chỉ Mở Khi Trả Lời SAI! | Bông Đại Tỷ",
+   "sau": "Cửa Lâu Đài Chỉ Mở Khi Trả Lời SAI! | Hoạt Hình Hài Hước",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 60 (BSQF4XdqBsU)",
+   "thay_doi": "thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Đầu Bếp Ngoài Hành Tinh Nấu Theo Nét Mặt! | Hoạt Hình Hài",
+   "sau": "Đầu Bếp Ngoài Hành Tinh Nấu Theo Nét Mặt! | Hoạt Hình Hài",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 61 (kMH8d1bHHjE)",
+   "thay_doi": "Đổi đuôi tiêu đề; thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Đội Mũ Trong Nhà, Bãi Biển Hiện Ra! | Bông Đại Tỷ",
+   "sau": "Đội Mũ Trong Nhà, Bãi Biển Hiện Ra! | Hoạt Hình Hài Hước",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 62 (InGUImuUymE)",
+   "thay_doi": "Đổi đuôi tiêu đề; thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Gọi \"Bà Ơi\" Một Tiếng, Thêm Một Bà! | Bông Đại Tỷ",
+   "sau": "Gọi \"Bà Ơi\" Một Tiếng, Thêm Một Bà! | Hoạt Hình Hài Hước",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 63 (xodb7rf5wRQ)",
+   "thay_doi": "Đổi đuôi tiêu đề; thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Mỗi Dấu Phẩy, Cả Lớp Nghỉ Một Phút! | Bông Đại Tỷ",
+   "sau": "Mỗi Dấu Phẩy, Cả Lớp Nghỉ Một Phút! | Hoạt Hình Hài Hước",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 64 (xeoynDhJnrU)",
+   "thay_doi": "Đổi đuôi tiêu đề; thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Ai Nhìn Bánh Là Được Chia Bánh! | Bông Đại Tỷ",
+   "sau": "Ai Nhìn Bánh Là Được Chia Bánh! | Hoạt Hình Hài Hước",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 65 (pDdj7Uq_ta8)",
+   "thay_doi": "thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Giẫm Vào Vệt Ốc Sên, Chạy Mà Như Bò! | Hoạt Hình Hài",
+   "sau": "Giẫm Vào Vệt Ốc Sên, Chạy Mà Như Bò! | Hoạt Hình Hài",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 66 (vINcj7AmEyg)",
+   "thay_doi": "Đổi đuôi tiêu đề; thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Mất Mạng Một Cái, Cả Xóm Đứng Hình! | Bông Đại Tỷ",
+   "sau": "Mất Mạng Một Cái, Cả Xóm Đứng Hình! | Hoạt Hình Hài Hước",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 67 (PdedtV7CFWs)",
+   "thay_doi": "Đổi đuôi tiêu đề; thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Bác Bảo Vệ Giữ Hộ... Cái Bóng Của Bạn! | Bông Đại Tỷ",
+   "sau": "Bác Bảo Vệ Giữ Hộ... Cái Bóng Của Bạn! | Hoạt Hình Hài Hước",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 68 (irxJz2ZU-EE)",
+   "thay_doi": "thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Đánh Trúng Chữ Nào, Cầu Lông Bay Theo Chữ Ấy! | Hoạt Hình",
+   "sau": "Đánh Trúng Chữ Nào, Cầu Lông Bay Theo Chữ Ấy! | Hoạt Hình",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 69 (GiuMwGioqhE)",
+   "thay_doi": "Đổi đuôi tiêu đề; thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Mượn Cánh Tiên, Chỉ Vào Đâu Cánh Mọc Ở Đó! | Bông Đại Tỷ",
+   "sau": "Mượn Cánh Tiên, Chỉ Vào Đâu Cánh Mọc Ở Đó! | Hoạt Hình Hài Hước",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 70 (hc06tahNAxA)",
+   "thay_doi": "Đổi đuôi tiêu đề; thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Máy Giặt Vũ Trụ Giặt Mất Màu Bầu Trời! | Bông Đại Tỷ",
+   "sau": "Máy Giặt Vũ Trụ Giặt Mất Màu Bầu Trời! | Hoạt Hình Hài Hước",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 71 (LIdcJxFh_j8)",
+   "thay_doi": "Đổi đuôi tiêu đề; thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Thắt Nơ Một Cái, Truyện Đổi Kết! | Bông Đại Tỷ",
+   "sau": "Thắt Nơ Một Cái, Truyện Đổi Kết! | Hoạt Hình Hài Hước",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 72 (XzkPFESAEpM)",
+   "thay_doi": "Đổi đuôi tiêu đề; thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Cả Nhà Bị Hút Vào Cuộc Gọi Video! | Bông Đại Tỷ",
+   "sau": "Cả Nhà Bị Hút Vào Cuộc Gọi Video! | Hoạt Hình Hài Hước",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 73 (_eS8rfDQw_s)",
+   "thay_doi": "Đổi đuôi tiêu đề; thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Tẩy Một Nét, Mất Luôn Phòng Học! | Bông Đại Tỷ",
+   "sau": "Tẩy Một Nét, Mất Luôn Phòng Học! | Hoạt Hình Hài Hước",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 74 (PQCMIERKBU0)",
+   "thay_doi": "Đổi đuôi tiêu đề; thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Bánh Sinh Nhật 80 Tầng Đâm Thủng Mái Nhà! | Bông Đại Tỷ",
+   "sau": "Bánh Sinh Nhật 80 Tầng Đâm Thủng Mái Nhà! | Hoạt Hình Hài Hước",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 75 (RfK9wA4GoLk)",
+   "thay_doi": "thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Gà Đẻ Trứng Phải Có Mật Khẩu Mới Mở Được! | Hoạt Hình Hài",
+   "sau": "Gà Đẻ Trứng Phải Có Mật Khẩu Mới Mở Được! | Hoạt Hình Hài",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 76 (85BRSlWJJdM)",
+   "thay_doi": "Đổi đuôi tiêu đề; thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Máy In 3D Hết Mực... Chiều Cao! | Bông Đại Tỷ",
+   "sau": "Máy In 3D Hết Mực... Chiều Cao! | Hoạt Hình Hài Hước",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 77 (tPKR7e04Rw4)",
+   "thay_doi": "Đổi đuôi tiêu đề; thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Máy Đổi Tiếng Động Thành Đồ Vật! | Bông Đại Tỷ",
+   "sau": "Máy Đổi Tiếng Động Thành Đồ Vật! | Hoạt Hình Hài Hước",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 78 (fuzEO6fRrjE)",
+   "thay_doi": "Đổi đuôi tiêu đề; thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Kéo Co Mà Kéo Mất Luôn Vạch Giữa! | Bông Đại Tỷ",
+   "sau": "Kéo Co Mà Kéo Mất Luôn Vạch Giữa! | Hoạt Hình Hài Hước",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 79 (UfWs2yGn-H8)",
+   "thay_doi": "thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Treo Biển \"Đang Sửa\", Ngai Vàng Bay Tới! | Hoạt Hình Hài",
+   "sau": "Treo Biển \"Đang Sửa\", Ngai Vàng Bay Tới! | Hoạt Hình Hài",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 80 (FNeFh0_ZQcE)",
+   "thay_doi": "Đổi đuôi tiêu đề; thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Bấm Nút Nào, Cả Hành Tinh Có Đồ Khổng Lồ! | Bông Đại Tỷ",
+   "sau": "Bấm Nút Nào, Cả Hành Tinh Có Đồ Khổng Lồ! | Hoạt Hình Hài Hước",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 81 (iAIxDzlp48E)",
+   "thay_doi": "Đổi đuôi tiêu đề; thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Muốn Mở Túi Phải Tranh Luận Với Nó! | Bông Đại Tỷ",
+   "sau": "Muốn Mở Túi Phải Tranh Luận Với Nó! | Hoạt Hình Hài Hước",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 82 (EK75PlKAO-w)",
+   "thay_doi": "Đổi đuôi tiêu đề; thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Kéo Chăn Về Bên Nào, Phòng Rộng Bên Đó! | Bông Đại Tỷ",
+   "sau": "Kéo Chăn Về Bên Nào, Phòng Rộng Bên Đó! | Hoạt Hình Hài Hước",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 83 (iKLJVS4IVLo)",
+   "thay_doi": "Đổi đuôi tiêu đề; thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Quay Lưng Một Cái, Bảng Đổi Đề Kiểm Tra! | Bông Đại Tỷ",
+   "sau": "Quay Lưng Một Cái, Bảng Đổi Đề Kiểm Tra! | Hoạt Hình Hài Hước",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 84 (79kidUfER-E)",
+   "thay_doi": "Đổi đuôi tiêu đề; thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Bánh Cuốn Cuốn Luôn Cả Thực Đơn! | Bông Đại Tỷ",
+   "sau": "Bánh Cuốn Cuốn Luôn Cả Thực Đơn! | Hoạt Hình Hài Hước",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 85 (ZJ4Lwk3eVTo)",
+   "thay_doi": "thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Kêu Giống Cái Gì, Hóa Thành Cái Đó! | Hoạt Hình Hài",
+   "sau": "Kêu Giống Cái Gì, Hóa Thành Cái Đó! | Hoạt Hình Hài",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 86 (PyODI0_6jUQ)",
+   "thay_doi": "Đổi đuôi tiêu đề; thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Mở Khóa Bằng Khuôn Mặt Hôm Qua! | Bông Đại Tỷ",
+   "sau": "Mở Khóa Bằng Khuôn Mặt Hôm Qua! | Hoạt Hình Hài Hước",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 87 (hHn9AiX4qnA)",
+   "thay_doi": "Đổi đuôi tiêu đề; thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Xe Buýt Chỉ Mở Cửa Khi Cả Xe Đồng Ý! | Bông Đại Tỷ",
+   "sau": "Xe Buýt Chỉ Mở Cửa Khi Cả Xe Đồng Ý! | Hoạt Hình Hài Hước",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 88 (KhXg3b7lRV0)",
+   "thay_doi": "thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Trống Vang Lên, Tòa Tháp Lật Ngược! | Hoạt Hình Hài",
+   "sau": "Trống Vang Lên, Tòa Tháp Lật Ngược! | Hoạt Hình Hài",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 89 (QDZbuDymUP0)",
+   "thay_doi": "Đổi đuôi tiêu đề; thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Vẽ Tượng Kiểu Gì, Tượng Đứng Kiểu Đó! | Bông Đại Tỷ",
+   "sau": "Vẽ Tượng Kiểu Gì, Tượng Đứng Kiểu Đó! | Hoạt Hình Hài Hước",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 90 (cXvku8dpqFg)",
+   "thay_doi": "Đổi đuôi tiêu đề; thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Bưu Thiếp Bay Tới Đúng Nơi Mình Vẽ! | Bông Đại Tỷ",
+   "sau": "Bưu Thiếp Bay Tới Đúng Nơi Mình Vẽ! | Hoạt Hình Hài Hước",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 91 (bgisx5b8LNE)",
+   "thay_doi": "Đổi đuôi tiêu đề; thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Váy Xếp Ly Xòe Ra Cả Khán Đài! | Bông Đại Tỷ",
+   "sau": "Váy Xếp Ly Xòe Ra Cả Khán Đài! | Hoạt Hình Hài Hước",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 92 (_IVu5WVmCRk)",
+   "thay_doi": "Đổi đuôi tiêu đề; thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Ai Giành Được Điều Khiển, Người Đó Lên Tivi! | Bông Đại Tỷ",
+   "sau": "Ai Giành Được Điều Khiển, Người Đó Lên Tivi! | Hoạt Hình Hài Hước",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 93 (p-ZI1MDGyfU)",
+   "thay_doi": "Đổi đuôi tiêu đề; thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Điền Vào Chỗ Trống, Nó Ngồi Luôn Bàn Cuối! | Bông Đại Tỷ",
+   "sau": "Điền Vào Chỗ Trống, Nó Ngồi Luôn Bàn Cuối! | Hoạt Hình Hài Hước",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 94 (OKjcOiWUJfs)",
+   "thay_doi": "Đổi đuôi tiêu đề; thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Kem Chảy Tới Đâu, Hết Mùa Hè Tới Đó! | Bông Đại Tỷ",
+   "sau": "Kem Chảy Tới Đâu, Hết Mùa Hè Tới Đó! | Hoạt Hình Hài Hước",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 95 (qmbhI_P2Ppk)",
+   "thay_doi": "Đổi đuôi tiêu đề; thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Muỗi Ăn Mất Nốt Nhạc Của Đội Hát! | Bông Đại Tỷ",
+   "sau": "Muỗi Ăn Mất Nốt Nhạc Của Đội Hát! | Hoạt Hình Hài Hước",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 96 (iYLa_3UUIIs)",
+   "thay_doi": "Đổi đuôi tiêu đề; thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Bà Vuốt Điện Thoại, Kéo Cả Bầu Trời Xuống! | Bông Đại Tỷ",
+   "sau": "Bà Vuốt Điện Thoại, Kéo Cả Bầu Trời Xuống! | Hoạt Hình Hài Hước",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 97 (JFigP0pkYI0)",
+   "thay_doi": "Đổi đuôi tiêu đề; thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Biển Chỉ Đường Quay Mặt Nhìn Người Lạc! | Bông Đại Tỷ",
+   "sau": "Biển Chỉ Đường Quay Mặt Nhìn Người Lạc! | Hoạt Hình Hài Hước",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 98 (i6kTg8kbWFA)",
+   "thay_doi": "Đổi đuôi tiêu đề; thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Múa Sai Một Nhịp, Mọc Thêm Một Bông! | Bông Đại Tỷ",
+   "sau": "Múa Sai Một Nhịp, Mọc Thêm Một Bông! | Hoạt Hình Hài Hước",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:00–13:27",
+   "doi_tuong": "Shorts 99 (0vjUPFh7BlE)",
+   "thay_doi": "Đổi đuôi tiêu đề; thêm thẻ từ khóa có lượng tìm",
+   "truoc": "Đội Vương Miện Là Cả Đàn Ngỗng Theo Sau! | Bông Đại Tỷ",
+   "sau": "Đội Vương Miện Là Cả Đàn Ngỗng Theo Sau! | Hoạt Hình Hài Hước",
+   "kiem_lai": "Tiêu đề, mô tả, lịch đăng khớp repo khi đọc lại",
+   "khoi_phuc": "Lấy metadata gốc ở commit c6228b4 của repo"
+  },
+  {
+   "luc": "30/12/2026 13:33",
+   "doi_tuong": "Playlist PLVmF_sG_WXl0",
+   "thay_doi": "Tạo playlist cho 60 phim dài",
+   "truoc": "Chưa có",
+   "sau": "Phim Hoạt Hình 3D Hài Hước 10 Phút | Bông Đại Tỷ, 60 video, công khai",
+   "kiem_lai": "Studio đếm 60 video",
+   "khoi_phuc": "Xóa playlist"
+  },
+  {
+   "luc": "30/12/2026 13:36",
+   "doi_tuong": "Trang chủ kênh",
+   "thay_doi": "Thêm phần kênh",
+   "truoc": "7 phần",
+   "sau": "Thêm phần playlist phim 10 phút",
+   "kiem_lai": "Studio báo đã áp dụng",
+   "khoi_phuc": "Gỡ phần kênh"
+  },
+  {
+   "luc": "30/12/2026 13:36",
+   "doi_tuong": "Mô tả kênh",
+   "thay_doi": "Sửa 2 chỗ",
+   "truoc": "“Sứt trượt”; “⏰ Tập mới lúc 19:00 mỗi tối”",
+   "sau": "“Sút trượt”; “⏰ Mỗi ngày một phim dài hơn 10 phút và một tập ngắn lúc 19:30”",
+   "kiem_lai": "Studio báo đã áp dụng",
+   "khoi_phuc": "Sửa lại theo cột Trước"
+  },
+  {
+   "luc": "30/12/2026 13:37",
+   "doi_tuong": "Từ khóa kênh",
+   "thay_doi": "Thêm 4 từ khóa",
+   "truoc": "18 từ khóa",
+   "sau": "22 từ khóa",
+   "kiem_lai": "Studio báo đã lưu",
+   "khoi_phuc": "Xóa 4 từ khóa mới"
+  }
+ ]
+}
