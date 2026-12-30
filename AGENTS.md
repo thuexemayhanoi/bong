@@ -43,6 +43,7 @@
 - Mỗi tập nằm ở `phim/tap-xxx/kich-ban.txt` và dựng bằng `xuong/lam.sh`. Xem `--xem 1` trước khi quay cả tập.
 - Trạng thái từng tài sản ở `tai-san/qa.csv`. Không ghi "đạt" cho âm thanh hay giọng khi chưa có người nghe.
 - Nội dung 100 tập nằm trong `BONG_DAI_TY_100_Y_TUONG.xlsx`. Không tự đổi luật kỳ lạ của tập.
+- Matrix 60 phim dài 51–110 (luật kỳ lạ, chút phép thuật, tài sản từng phim) nằm trong `BONG_DAI_TY_60_PHIM_DAI.xlsx`. Matrix SEO nằm trong `kenh/seo/`.
 
 ## 4. Khi giao việc
 
