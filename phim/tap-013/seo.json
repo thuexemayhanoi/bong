@@ -1,7 +1,7 @@
 {
  "tap": 13,
  "kenh": "Bống Đến Đây",
- "tieu_de": "Xin Thêm Một Tờ Giấy, Đề Dài Thêm Một Trang! | Bông Đại Tỷ",
+ "tieu_de": "Xin Thêm Một Tờ Giấy, Đề Dài Thêm Một Trang! | Hoạt Hình Hài Hước",
  "mo_ta": "Giờ kiểm tra ở lớp Bông có luật lạ: cứ xin thêm giấy là đề dài thêm một trang. Bông xin một tờ, Tèo xin cả xấp, thế là cuộn đề lăn thẳng xuống căng tin!\n\nGiọng đọc trong phim là giọng AI. Hình 3D, nhạc và tiếng động do kênh tự làm.\n\n#Shorts #hoathinh #hoathinh3D #haihuoc #BongDaiTy",
  "tu_khoa": [
   "giờ kiểm tra",
@@ -15,7 +15,10 @@
   "phim hoạt hình ngắn",
   "Bông Đại Tỷ",
   "chuyện hài hước",
-  "shorts hoạt hình"
+  "shorts hoạt hình",
+  "hoạt hình học đường",
+  "hoạt hình hài hước",
+  "video hoạt hình hài hước ngắn"
  ],
  "hashtag": [
   "#Shorts",
@@ -31,5 +34,11 @@
  "anh_bia": "anh-bia.jpg",
  "noi_dung_ai": true,
  "danh_cho_tre_em": null,
- "ghi_chu": "danh_cho_tre_em để trống: chủ kênh tự chọn khi đăng. Nhớ bật nhãn nội dung AI."
+ "ghi_chu": "danh_cho_tre_em để trống: chủ kênh tự chọn khi đăng. Nhớ bật nhãn nội dung AI.",
+ "video_id": "FsRvyXHCHGQ",
+ "link": "https://youtube.com/shorts/FsRvyXHCHGQ",
+ "lich_dang": "09/01/2027 19:30",
+ "danh_sach_phat": [
+  "Sân Trường Lá Xanh"
+ ]
 }

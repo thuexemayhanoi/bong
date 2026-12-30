@@ -1,7 +1,7 @@
 {
  "tap": 83,
  "kenh": "Bống Đến Đây",
- "tieu_de": "Quay Lưng Một Cái, Bảng Đổi Đề Kiểm Tra! | Bông Đại Tỷ",
+ "tieu_de": "Quay Lưng Một Cái, Bảng Đổi Đề Kiểm Tra! | Hoạt Hình Hài Hước",
  "mo_ta": "Chỉ cần một người quay lưng là bảng đen đổi đề. Lần đầu là phép cộng, lần hai là bài toán quãng đường. Bác bảo vệ đi ngang quay lưng, cả lớp phải tính bác đi bao giờ tới Huế!\n\nGiọng đọc trong phim là giọng AI. Hình 3D, nhạc và tiếng động do kênh tự làm.\n\n#Shorts #hoathinh #hoathinh3D #haihuoc #BongDaiTy",
  "tu_khoa": [
   "bài kiểm tra",
@@ -15,7 +15,10 @@
   "phim hoạt hình ngắn",
   "Bông Đại Tỷ",
   "chuyện hài hước",
-  "shorts hoạt hình"
+  "shorts hoạt hình",
+  "hoạt hình học đường",
+  "hoạt hình hài hước",
+  "video hoạt hình hài hước ngắn"
  ],
  "hashtag": [
   "#Shorts",
@@ -31,5 +34,11 @@
  "anh_bia": "anh-bia.jpg",
  "noi_dung_ai": true,
  "danh_cho_tre_em": null,
- "ghi_chu": "danh_cho_tre_em để trống: chủ kênh tự chọn khi đăng. Nhớ bật nhãn nội dung AI."
+ "ghi_chu": "danh_cho_tre_em để trống: chủ kênh tự chọn khi đăng. Nhớ bật nhãn nội dung AI.",
+ "video_id": "iKLJVS4IVLo",
+ "link": "https://youtube.com/shorts/iKLJVS4IVLo",
+ "lich_dang": "20/03/2027 19:30",
+ "danh_sach_phat": [
+  "Sân Trường Lá Xanh"
+ ]
 }

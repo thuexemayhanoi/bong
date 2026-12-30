@@ -1,7 +1,7 @@
 {
  "tap": 24,
  "kenh": "Bống Đến Đây",
- "tieu_de": "Bánh Mì Kẹp Luôn Cả Buổi Họp! | Bông Đại Tỷ",
+ "tieu_de": "Bánh Mì Kẹp Luôn Cả Buổi Họp! | Hoạt Hình Hài Hước",
  "mo_ta": "Gập ổ bánh mì lại là thứ đang nằm giữa hai nửa bánh bị kẹp gọn. Bông kẹp được con ruồi, Bi kẹp được tiếng khoan, còn bác tổ trưởng kẹp nhầm cả buổi họp khu phố!\n\nGiọng đọc trong phim là giọng AI. Hình 3D, nhạc và tiếng động do kênh tự làm.\n\n#Shorts #hoathinh #hoathinh3D #haihuoc #BongDaiTy",
  "tu_khoa": [
   "bánh mì Việt Nam",
@@ -15,7 +15,10 @@
   "phim hoạt hình ngắn",
   "Bông Đại Tỷ",
   "chuyện hài hước",
-  "shorts hoạt hình"
+  "shorts hoạt hình",
+  "hoạt hình hài hước",
+  "hoạt hình ngắn hài hước",
+  "video hoạt hình hài hước ngắn"
  ],
  "hashtag": [
   "#Shorts",
@@ -31,5 +34,11 @@
  "anh_bia": "anh-bia.jpg",
  "noi_dung_ai": true,
  "danh_cho_tre_em": null,
- "ghi_chu": "danh_cho_tre_em để trống: chủ kênh tự chọn khi đăng. Nhớ bật nhãn nội dung AI."
+ "ghi_chu": "danh_cho_tre_em để trống: chủ kênh tự chọn khi đăng. Nhớ bật nhãn nội dung AI.",
+ "video_id": "SyRawNTvEXE",
+ "link": "https://youtube.com/shorts/SyRawNTvEXE",
+ "lich_dang": "20/01/2027 19:30",
+ "danh_sach_phat": [
+  "Ăn Gì Hôm Nay?"
+ ]
 }

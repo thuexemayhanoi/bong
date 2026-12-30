@@ -1,7 +1,7 @@
 {
  "tap": 77,
  "kenh": "Bống Đến Đây",
- "tieu_de": "Máy Đổi Tiếng Động Thành Đồ Vật! | Bông Đại Tỷ",
+ "tieu_de": "Máy Đổi Tiếng Động Thành Đồ Vật! | Hoạt Hình Hài Hước",
  "mo_ta": "Cái máy ở lễ hội nghe tiếng gì là nhả ra món đồ có hình dáng giống tiếng ấy. Còi thành sợi dây, trống thành quả cầu nảy, bố ho ra hai cục bông. Rồi cả dàn nhạc biến thành đống đồ!\n\nGiọng đọc trong phim là giọng AI. Hình 3D, nhạc và tiếng động do kênh tự làm.\n\n#Shorts #hoathinh #hoathinh3D #haihuoc #BongDaiTy",
  "tu_khoa": [
   "âm thanh",
@@ -15,7 +15,10 @@
   "phim hoạt hình ngắn",
   "Bông Đại Tỷ",
   "chuyện hài hước",
-  "shorts hoạt hình"
+  "shorts hoạt hình",
+  "hoạt hình hài hước",
+  "hoạt hình ngắn hài hước",
+  "video hoạt hình hài hước ngắn"
  ],
  "hashtag": [
   "#Shorts",
@@ -31,5 +34,11 @@
  "anh_bia": "anh-bia.jpg",
  "noi_dung_ai": true,
  "danh_cho_tre_em": null,
- "ghi_chu": "danh_cho_tre_em để trống: chủ kênh tự chọn khi đăng. Nhớ bật nhãn nội dung AI."
+ "ghi_chu": "danh_cho_tre_em để trống: chủ kênh tự chọn khi đăng. Nhớ bật nhãn nội dung AI.",
+ "video_id": "tPKR7e04Rw4",
+ "link": "https://youtube.com/shorts/tPKR7e04Rw4",
+ "lich_dang": "14/03/2027 19:30",
+ "danh_sach_phat": [
+  "Phố Xá Kỳ Quặc"
+ ]
 }

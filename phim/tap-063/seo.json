@@ -1,7 +1,7 @@
 {
  "tap": 63,
  "kenh": "Bống Đến Đây",
- "tieu_de": "Mỗi Dấu Phẩy, Cả Lớp Nghỉ Một Phút! | Bông Đại Tỷ",
+ "tieu_de": "Mỗi Dấu Phẩy, Cả Lớp Nghỉ Một Phút! | Hoạt Hình Hài Hước",
  "mo_ta": "Cứ đọc tới dấu phẩy là cả lớp được nghỉ đúng một phút. Tèo lén chèn phẩy sau từng chữ, cả lớp đá cầu xong mà câu vẫn chưa hết. Bài còn bốn trang, buổi diễn thì sắp bắt đầu!\n\nGiọng đọc trong phim là giọng AI. Hình 3D, nhạc và tiếng động do kênh tự làm.\n\n#Shorts #hoathinh #hoathinh3D #haihuoc #BongDaiTy",
  "tu_khoa": [
   "dấu phẩy",
@@ -15,7 +15,10 @@
   "phim hoạt hình ngắn",
   "Bông Đại Tỷ",
   "chuyện hài hước",
-  "shorts hoạt hình"
+  "shorts hoạt hình",
+  "hoạt hình học đường",
+  "hoạt hình hài hước",
+  "video hoạt hình hài hước ngắn"
  ],
  "hashtag": [
   "#Shorts",
@@ -31,5 +34,11 @@
  "anh_bia": "anh-bia.jpg",
  "noi_dung_ai": true,
  "danh_cho_tre_em": null,
- "ghi_chu": "danh_cho_tre_em để trống: chủ kênh tự chọn khi đăng. Nhớ bật nhãn nội dung AI."
+ "ghi_chu": "danh_cho_tre_em để trống: chủ kênh tự chọn khi đăng. Nhớ bật nhãn nội dung AI.",
+ "video_id": "xodb7rf5wRQ",
+ "link": "https://youtube.com/shorts/xodb7rf5wRQ",
+ "lich_dang": "28/02/2027 19:30",
+ "danh_sach_phat": [
+  "Sân Trường Lá Xanh"
+ ]
 }

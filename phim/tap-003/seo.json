@@ -1,7 +1,7 @@
 {
  "tap": 3,
  "kenh": "Bống Đến Đây",
- "tieu_de": "Thầy Gọi Nhầm Tên Cái Bàn, Cả Lớp Hóa Tượng! | Bông Đại Tỷ",
+ "tieu_de": "Thầy Gọi Nhầm Tên Cái Bàn, Cả Lớp Hóa Tượng! | Hoạt Hình Hài Hước",
  "mo_ta": "Ở lớp Bông, ai được điểm danh mới cử động được. Hôm nay thầy cầm nhầm sổ kiểm kê, thế là ba mươi cái bàn đứng dậy, quạt trần giơ tay, còn cả lớp ngồi im như ảnh thẻ!\n\nGiọng đọc trong phim là giọng AI. Hình 3D, nhạc và tiếng động do kênh tự làm.\n\n#Shorts #hoathinh #hoathinh3D #haihuoc #BongDaiTy",
  "tu_khoa": [
   "điểm danh lớp học",
@@ -15,7 +15,10 @@
   "phim hoạt hình ngắn",
   "Bông Đại Tỷ",
   "chuyện hài hước",
-  "shorts hoạt hình"
+  "shorts hoạt hình",
+  "hoạt hình học đường",
+  "hoạt hình hài hước",
+  "video hoạt hình hài hước ngắn"
  ],
  "hashtag": [
   "#Shorts",
@@ -31,5 +34,11 @@
  "anh_bia": "anh-bia.jpg",
  "noi_dung_ai": true,
  "danh_cho_tre_em": null,
- "ghi_chu": "danh_cho_tre_em để trống: chủ kênh tự chọn khi đăng. Nhớ bật nhãn nội dung AI."
+ "ghi_chu": "danh_cho_tre_em để trống: chủ kênh tự chọn khi đăng. Nhớ bật nhãn nội dung AI.",
+ "video_id": "ynCZ_f_BkrQ",
+ "link": "https://youtube.com/shorts/ynCZ_f_BkrQ",
+ "lich_dang": "30/12/2026 19:30",
+ "danh_sach_phat": [
+  "Sân Trường Lá Xanh"
+ ]
 }

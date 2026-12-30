@@ -1,7 +1,7 @@
 {
  "tap": 81,
  "kenh": "Bống Đến Đây",
- "tieu_de": "Muốn Mở Túi Phải Tranh Luận Với Nó! | Bông Đại Tỷ",
+ "tieu_de": "Muốn Mở Túi Phải Tranh Luận Với Nó! | Hoạt Hình Hài Hước",
  "mo_ta": "Cái túi xách của Bông chỉ chịu mở khi bị thuyết phục. Bông trích ba trang nội quy, nó ngủ gật. Cốm khen nó đẹp, nó đòi dẫn chứng. Mà thẻ dự thi hùng biện thì đang nằm bên trong!\n\nGiọng đọc trong phim là giọng AI. Hình 3D, nhạc và tiếng động do kênh tự làm.\n\n#Shorts #hoathinh #hoathinh3D #haihuoc #BongDaiTy",
  "tu_khoa": [
   "hùng biện",
@@ -15,7 +15,10 @@
   "phim hoạt hình ngắn",
   "Bông Đại Tỷ",
   "chuyện hài hước",
-  "shorts hoạt hình"
+  "shorts hoạt hình",
+  "hoạt hình hài hước",
+  "hoạt hình ngắn hài hước",
+  "video hoạt hình hài hước ngắn"
  ],
  "hashtag": [
   "#Shorts",
@@ -31,5 +34,11 @@
  "anh_bia": "anh-bia.jpg",
  "noi_dung_ai": true,
  "danh_cho_tre_em": null,
- "ghi_chu": "danh_cho_tre_em để trống: chủ kênh tự chọn khi đăng. Nhớ bật nhãn nội dung AI."
+ "ghi_chu": "danh_cho_tre_em để trống: chủ kênh tự chọn khi đăng. Nhớ bật nhãn nội dung AI.",
+ "video_id": "iAIxDzlp48E",
+ "link": "https://youtube.com/shorts/iAIxDzlp48E",
+ "lich_dang": "18/03/2027 19:30",
+ "danh_sach_phat": [
+  "Tủ Đồ Phép Thuật"
+ ]
 }

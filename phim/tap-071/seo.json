@@ -1,7 +1,7 @@
 {
  "tap": 71,
  "kenh": "Bống Đến Đây",
- "tieu_de": "Thắt Nơ Một Cái, Truyện Đổi Kết! | Bông Đại Tỷ",
+ "tieu_de": "Thắt Nơ Một Cái, Truyện Đổi Kết! | Hoạt Hình Hài Hước",
  "mo_ta": "Khăn quàng của Bông biết biên tập: thắt nơ là cảnh vừa quay có cái kết khác. Hoàng tử bay mất, hai phù thủy đòi chia tiền công, mà hạn nộp bài thi kể chuyện chỉ còn đúng một phút!\n\nGiọng đọc trong phim là giọng AI. Hình 3D, nhạc và tiếng động do kênh tự làm.\n\n#Shorts #hoathinh #hoathinh3D #haihuoc #BongDaiTy",
  "tu_khoa": [
   "khăn quàng",
@@ -15,7 +15,10 @@
   "phim hoạt hình ngắn",
   "Bông Đại Tỷ",
   "chuyện hài hước",
-  "shorts hoạt hình"
+  "shorts hoạt hình",
+  "hoạt hình hài hước",
+  "hoạt hình ngắn hài hước",
+  "video hoạt hình hài hước ngắn"
  ],
  "hashtag": [
   "#Shorts",
@@ -31,5 +34,11 @@
  "anh_bia": "anh-bia.jpg",
  "noi_dung_ai": true,
  "danh_cho_tre_em": null,
- "ghi_chu": "danh_cho_tre_em để trống: chủ kênh tự chọn khi đăng. Nhớ bật nhãn nội dung AI."
+ "ghi_chu": "danh_cho_tre_em để trống: chủ kênh tự chọn khi đăng. Nhớ bật nhãn nội dung AI.",
+ "video_id": "LIdcJxFh_j8",
+ "link": "https://youtube.com/shorts/LIdcJxFh_j8",
+ "lich_dang": "08/03/2027 19:30",
+ "danh_sach_phat": [
+  "Tủ Đồ Phép Thuật"
+ ]
 }
